@@ -403,3 +403,70 @@ def test_caption_with_separator_binds(text):
         blk("b", 9, "<table><tr><td>x</td></tr></table>")])
     assert f"<caption>{text}</caption>" in out
     assert events == [("caption_bound", 9, 1)]
+
+
+# --- repair-document-text-and-tables: HTML-only repairs (3.x) ---
+
+def cleanups(blocks, **kw):
+    seen = []
+    html = render_section(blocks, asset_src=stub,
+                          on_cleanup=lambda k, p, c: seen.append((k, p, c)), **kw)
+    return html, seen
+
+
+def test_per_word_bold_heading_becomes_plain_text():
+    html, seen = cleanups([blk("h", 4, "<h3><strong>4.4</strong> <strong>The</strong> "
+                               "<strong>Public</strong> <strong>Sector</strong></h3>",
+                               type="SectionHeader", level=3)])
+    assert html == '<h2 data-page="4">4.4 The Public Sector</h2>'
+    assert any(k == "inline_merge" for k, _, _ in seen)
+
+
+def test_split_emphasis_merged_to_one_element():
+    html = render([blk("p", 1, "<ul><li><em> Carbon Budget 2 (2026</em><em>-2030): 96 MtCO2eq.</em></li></ul>",
+                       type="ListGroup")])
+    assert "<em> Carbon Budget 2 (2026-2030): 96 MtCO2eq.</em>" in html
+    assert html.count("<em>") == 1
+
+
+def test_whitespace_between_merged_siblings_is_kept():
+    assert render([blk("p", 1, "<p><strong>a</strong> <strong>b</strong></p>")]) \
+        == '<p data-page="1"><strong>a b</strong></p>'
+
+
+def test_empty_inline_dropped():
+    assert render([blk("p", 1, "<p>x<strong></strong>y</p>")]) == '<p data-page="1">xy</p>'
+
+
+def test_inline_repairs_idempotent():
+    once = render([blk("p", 1, "<p><em>a</em><em>b</em> <strong></strong> <em>c</em></p>")])
+    inner = once.split(">", 1)[1].rsplit("</p>", 1)[0]
+    assert render([blk("p", 1, f"<p>{inner}</p>")]) == once
+
+
+def test_all_empty_row_dropped_and_reported():
+    html, seen = cleanups([blk("t", 5, "<table><tr><td>a</td><td>b</td></tr>"
+                               "<tr><td></td><td> </td></tr></table>", type="Table")])
+    assert html.count("<tr>") == 1
+    assert ("empty_table_row", 5, 1) in seen
+
+
+def test_colspan_trimmed_in_two_column_table():
+    html, seen = cleanups([blk("t", 5, "<table><tr><th>ID</th><th>Action</th></tr>"
+                               "<tr><td>BE/26/1</td><td colspan=\"2\">Text</td></tr></table>",
+                               type="Table")])
+    assert "colspan" not in html
+    assert ("cell_span_trimmed", 5, 1) in seen
+
+
+def test_colspan_kept_when_it_fits():
+    html = render([blk("t", 5, "<table><tr><th>a</th><th>b</th><th>c</th></tr>"
+                       "<tr><td colspan=\"2\">x</td><td>y</td></tr></table>", type="Table")])
+    assert 'colspan="2"' in html
+
+
+def test_row_page_kept_only_when_different_from_table():
+    same = render([blk("t", 5, '<table><tr data-page="5"><td>a</td></tr></table>', type="Table")])
+    assert "<tr>" in same
+    diff = render([blk("t", 5, '<table><tr data-page="6"><td>a</td></tr></table>', type="Table")])
+    assert '<tr data-page="6">' in diff

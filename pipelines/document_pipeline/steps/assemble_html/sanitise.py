@@ -80,6 +80,7 @@ _NH3_ATTRIBUTES = {
     **{t: {"data-page", "data-ocr"} for t in BLOCK_TAGS | {"h1", "h5", "h6"}},
     "th": {"colspan", "rowspan", "scope"},
     "td": {"colspan", "rowspan", "scope"},
+    "tr": {"data-page"},
     "img": {"src", "alt"},
 }
 
@@ -240,7 +241,8 @@ def _text_is_empty(text: str) -> bool:
 
 
 # Recursive empty-artefact kinds counted during the walk (design D3).
-_EMPTY_KINDS = ("empty_paragraph", "empty_list_item", "empty_list", "empty_figure")
+_EMPTY_KINDS = ("empty_paragraph", "empty_list_item", "empty_list", "empty_figure",
+                "empty_table_row", "cell_span_trimmed")
 
 
 def _has_content(node: Node) -> bool:
@@ -265,6 +267,117 @@ def _empty_kind(child: Node) -> str | None:
     if child.tag == "figure" and not _has_content(child):
         return "empty_figure"
     return None
+
+
+_MERGE_TAGS = ("em", "strong", "sub", "sup")
+
+
+def _is_blank(node: Node) -> bool:
+    return node.tag is None and not node.text.strip()
+
+
+def _merge_inline(children: list, counter: list | None) -> list:
+    """Drop empty inline elements and merge adjacent same-type inline siblings
+    separated only by whitespace (design D6; spec "Split and empty inline
+    markup is merged"). Text is unchanged; idempotent. Counts each event in
+    `counter[1]`."""
+    def bump():
+        if counter is not None:
+            counter[1] += 1
+
+    kept: list = []
+    for c in children:
+        if c.tag in _MERGE_TAGS and not _has_img(c) and not _node_text(c):
+            bump()          # no text at all: dropped
+            continue
+        if c.tag in _MERGE_TAGS and not _has_img(c) and not c.attrs \
+                and not _node_text(c).strip() and _node_text(c):
+            bump()          # whitespace-only: keep the space, lose the element
+            kept.append(Node(None, text=_node_text(c)))
+            continue
+        kept.append(c)
+    out: list = []
+    for c in kept:
+        if c.tag in _MERGE_TAGS and not c.attrs:
+            j = len(out)
+            while j > 0 and _is_blank(out[j - 1]):
+                j -= 1
+            if j > 0 and out[j - 1].tag == c.tag and not out[j - 1].attrs:
+                prev = out[j - 1]
+                prev.children.extend(n for n in out[j:])
+                prev.children.extend(c.children)
+                del out[j:]
+                bump()
+                continue
+        out.append(c)
+    return out
+
+
+def _unwrap_heading_strong(heading: Node, counter: list | None) -> None:
+    """A `strong` wrapping the whole text of a heading is removed."""
+    heading.children = _merge_inline(heading.children, counter)
+    live = [c for c in heading.children if not _is_blank(c)]
+    if len(live) == 1 and live[0].tag == "strong":
+        heading.children = live[0].children
+        if counter is not None:
+            counter[1] += 1
+
+
+def _row_width(row: Node) -> int:
+    return sum(int(c.attrs.get("colspan", "1") or 1)
+               for c in row.children if c.tag in ("td", "th"))
+
+
+def _trim_spans(table: Node, empties: dict | None) -> None:
+    """A cell whose `colspan` pushes its row past the table's first-row width
+    loses the excess span (design: overhanging cells). Tables with `rowspan`
+    are left alone: row widths there depend on cells in earlier rows."""
+    rows = [r for r in _iter_rows(table)]
+    if not rows or any(c.attrs.get("rowspan", "1") != "1"
+                       for r in rows for c in r.children):
+        return
+    width = _row_width(rows[0])
+    for row in rows[1:]:
+        over = _row_width(row) - width
+        if over <= 0:
+            continue
+        for cell in reversed([c for c in row.children if c.tag in ("td", "th")]):
+            span = int(cell.attrs.get("colspan", "1") or 1)
+            if span > 1 and over > 0:
+                cut = min(span - 1, over)
+                new = span - cut
+                if new == 1:
+                    cell.attrs.pop("colspan", None)
+                else:
+                    cell.attrs["colspan"] = str(new)
+                over -= cut
+                if empties is not None:
+                    empties["cell_span_trimmed"] = empties.get("cell_span_trimmed", 0) + 1
+
+
+def _drop_empty_rows(table: Node, empties: dict | None) -> None:
+    """Drop all-empty `tr`s, but only from a table that has other content (a
+    table with no cell text is dropped whole as `empty_table`), and never in a
+    table using `rowspan`."""
+    rows = list(_iter_rows(table))
+    if any(c.attrs.get("rowspan", "1") != "1" for r in rows for c in r.children):
+        return
+    empty = [r for r in rows if not _has_content(r)]
+    if not empty or len(empty) == len(rows):
+        return
+    ids = {id(r) for r in empty}
+    for container in [table] + [c for c in table.children if c.tag in ("thead", "tbody", "tfoot")]:
+        container.children = [c for c in container.children if id(c) not in ids]
+    if empties is not None:
+        empties["empty_table_row"] = empties.get("empty_table_row", 0) + len(empty)
+
+
+def _iter_rows(node: Node):
+    for c in node.children:
+        if c.tag == "tr":
+            yield c
+        elif c.tag in ("thead", "tbody", "tfoot"):
+            yield from _iter_rows(c)
 
 
 def _walk(node: Node, *, keep_images: bool, repairs: list | None = None,
@@ -299,6 +412,11 @@ def _walk(node: Node, *, keep_images: bool, repairs: list | None = None,
             continue
         kept.append(child)
     node.children = _merge_split_repairs(kept, repairs)
+    if node.tag not in ("table", "thead", "tbody", "tr", "ul", "ol", "root", "figure", "details"):
+        node.children = _merge_inline(node.children, repairs)
+    elif node.tag == "table":
+        _drop_empty_rows(node, empties)
+        _trim_spans(node, empties)
 
 
 def _flatten_inline(node: Node) -> list[Node]:
@@ -386,7 +504,7 @@ def sanitise_fragment(html: str) -> str:
     with their content. `b`/`i` become `strong`/`em`. `h1`/`h2` become `h2`,
     `h3` stays, `h4`-`h6` become `h4` (section-level rank mapping lives in
     `render_section`). An `img` without a bundle-relative `src` is dropped."""
-    root = _clean_tree(html, repairs=[0])
+    root = _clean_tree(html, repairs=[0, 0])
     _rewrite_headings(root, _default_heading)
     return "".join(c.serialise() for c in root.children)
 
@@ -422,6 +540,10 @@ def _stamp(node: Node, block: dict) -> Node:
     node.attrs["data-page"] = str(block["page"])
     if block.get("ocr"):
         node.attrs["data-ocr"] = "true"
+    if node.tag == "table":      # a row's own page is kept only where it differs
+        for row in _iter_rows(node):
+            if row.attrs.get("data-page") == node.attrs["data-page"]:
+                del row.attrs["data-page"]
     return node
 
 
@@ -472,11 +594,13 @@ def render_section(blocks: list, *,
     for block in blocks:
         if block.get("furniture"):
             continue
-        repairs = [0]
+        repairs = [0, 0]
         empties: dict = {}
         nodes = _render_block(block, mapping, fallback, asset_src, repairs, empties)
         if repairs[0]:
             emit("escaped_markup_repair", block, repairs[0])
+        if repairs[1]:
+            emit("inline_merge", block, repairs[1])
         for kind in _EMPTY_KINDS:
             if empties.get(kind):
                 emit(kind, block, empties[kind])
@@ -556,6 +680,7 @@ def _render_block(block, mapping, fallback, asset_src, repairs=None, empties=Non
         tag = mapping.get(block.get("level"), fallback)
         heading = Node(tag)
         heading.children = _flatten_inline(root)
+        _unwrap_heading_strong(heading, repairs)
         return [heading] if heading.serialise() != f"<{tag}></{tag}>" and html_text(
             heading.serialise()) else []
     _rewrite_headings(root, _demote_heading)

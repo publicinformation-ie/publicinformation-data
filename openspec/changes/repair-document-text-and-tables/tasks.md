@@ -2,27 +2,27 @@
 
 ## 1. Baseline audit
 
-- [ ] 1.1 Write a failing test, then add a read-only defect audit (`pipelines/document_pipeline/audit_text_defects.py`). For each published bundle it counts: fused superscript markers (against `extract_pages` spans), `<sup>` lost in `full.md`, joined compounds, adjacent or empty `**`, heading-level jumps, empty-key rows in keyed tables, page-split table pairs and repeated headers, all-empty rows, overhanging rows, spaced action IDs in key cells and prose, images with empty `alt` on OCR pages, flattened/unanchored action rows (CAP24 annex Industry), broken KPI cells (CAP24 Table 15.5; Tables 14.5/14.6 "280,0006"), broken progress-report contents tables, glyph-only status cells, and infographic subset labels. Verify: the test passes on fixture bundles, and running the audit over `public/documents/` writes nothing.
+- [x] 1.1 Write a failing test, then add a read-only defect audit (`pipelines/document_pipeline/audit_text_defects.py`). For each published bundle it counts: fused superscript markers (against `extract_pages` spans), `<sup>` lost in `full.md`, joined compounds, adjacent or empty `**`, heading-level jumps, empty-key rows in keyed tables, page-split table pairs and repeated headers, all-empty rows, overhanging rows, spaced action IDs in key cells and prose, images with empty `alt` on OCR pages, flattened/unanchored action rows (CAP24 annex Industry), broken KPI cells (CAP24 Table 15.5; Tables 14.5/14.6 "280,0006"), broken progress-report contents tables, glyph-only status cells, and infographic subset labels. Verify: the test passes on fixture bundles, and running the audit over `public/documents/` writes nothing.
 - [ ] 1.2 Run the audit on the CAP corpus and save the output as `openspec/changes/repair-document-text-and-tables/baseline.md`. Verify the totals match design.md's evidence table: 182 fused markers, 342 flattened `<sup>`, 63 joined compounds, 305/20/6 bold lines, 53 heading jumps, 76 continuation rows, 33 repeated headers, 69 empty rows, 45 overhanging rows, 1 spaced ID. Also record the round-2 counts (CAP24 flattened Industry rows, unanchored IDs vs the review's 97/125, broken KPI cells, broken contents pages, glyph status cells, subset infographics) and the named-figure pages (governance chart; Figs 5.1, 5.2, 15.1; "Gap to Target"). Explain any difference in the file and flag claims that do not reproduce.
 
 ## 2. Recall foundation
 
-- [ ] 2.1 Add failing tests in `test_assemble_html_recall.py`. First, `climate-related` published against a text layer broken `climate-` / `related` counts as found. Second, a `<tr data-page="84">` inside `<table data-page="83">` adds its words to page 84. Then change `normalise_words` (remove in-word hyphens on both sides) and `_Pages` (nearest `data-page` wins). Verify the tests pass.
-- [ ] 2.2 Re-assemble the corpus with only 2.1 applied and run `compare_bundles.py`. Record every page whose recall changed in `baseline.md`. Verify that no page crosses below the threshold. If one does, narrow the rule to line-end breaks and re-run.
-- [ ] 2.3 Update the recall section of `steps/assemble_html/README.md` (hyphen-agnostic comparison, row pages). Verify the README states both rules.
+- [x] 2.1 Add failing tests in `test_assemble_html_recall.py`. First, `climate-related` published against a text layer broken `climate-` / `related` counts as found. Second, a `<tr data-page="84">` inside `<table data-page="83">` adds its words to page 84. Then change `normalise_words` (remove in-word hyphens on both sides) and `_Pages` (nearest `data-page` wins). Verify the tests pass.
+- [x] 2.2 Re-assemble the corpus with only 2.1 applied and run `compare_bundles.py`. Record every page whose recall changed in `baseline.md`. Verify that no page crosses below the threshold. If one does, narrow the rule to line-end breaks and re-run.
+- [x] 2.3 Update the recall section of `steps/assemble_html/README.md` (hyphen-agnostic comparison, row pages). Verify the README states both rules.
 
 ## 3. HTML-only repairs (sanitise.py)
 
-- [ ] 3.1 Add failing tests for these cases:
+- [x] 3.1 Add failing tests for these cases:
   - `<strong>4.4</strong> <strong>The</strong> <strong>Public</strong> <strong>Sector</strong>` in a heading becomes plain text.
   - `<em> Carbon Budget 2 (2026</em><em>-2030): 96 MtCO2eq.</em>` becomes one `em`.
   - An empty `<strong></strong>` is dropped.
   - Re-sanitising the output is a no-op.
 
   Implement inline merge and heading-strong unwrap, counted in `html_cleanup.inline_merges`. Verify the tests pass.
-- [ ] 3.2 Add failing tests: an all-empty `<tr>` is dropped (`EmptyArtefactRemoved`, artefact `table_row`), and `<td colspan="2">` in a 2-column table loses its `colspan` (`CellSpanTrimmed`). Implement both. Verify the tests pass, and that the CAP26/27 BE table fixture renders `BE/26/1` with two cells.
-- [ ] 3.3 Allow `data-page` on `tr` in the nh3 allowlist only when it differs from the table's. Add a test that a `tr data-page` equal to the table's is stripped. Verify the HTML-validate test still passes.
-- [ ] 3.4 Document the new cleanup kinds in `steps/assemble_html/README.md` step 5. Verify each counter name appears.
+- [x] 3.2 Add failing tests: an all-empty `<tr>` is dropped (`EmptyArtefactRemoved`, artefact `table_row`), and `<td colspan="2">` in a 2-column table loses its `colspan` (`CellSpanTrimmed`). Implement both. Verify the tests pass, and that the CAP26/27 BE table fixture renders `BE/26/1` with two cells.
+- [x] 3.3 Allow `data-page` on `tr` in the nh3 allowlist only when it differs from the table's. Add a test that a `tr data-page` equal to the table's is stripped. Verify the HTML-validate test still passes.
+- [x] 3.4 Document the new cleanup kinds in `steps/assemble_html/README.md` step 5. Verify each counter name appears.
 
 ## 4. Text-layer repairs (repair.py)
 
