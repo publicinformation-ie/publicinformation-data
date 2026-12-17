@@ -31,9 +31,9 @@
 
 ## 5. Metric definitions
 
-- [ ] 5.1 Add the declarative evaluator `src/lib/metric_eval.py`, covering `count`, `count_distinct`, `sum` and `ratio`; the operators `eq`, `in`, `not_in`, `gte`, `lte`, `blank` and `not_blank`; group-by including `year()`; and automatic missingness exclusion from denominators with an `include_missing` override (design D6). Verify with `tests/test_metric_eval.py` hand-computed fixtures for each aggregate, operator, group-by and the exclusion.
-- [ ] 5.2 Write `reference/semantics/metrics/active-travel-allocations.yml` and `motions.yml` with the eight metrics in design D6. Each has a definition, unit, time grain, source columns, a coverage caveat, a link to the dataset's `status.json` entry, and example parameters. Verify the generator rejects a formula that refers to a field missing from the dataset schema.
-- [ ] 5.3 Generate `public/semantics/metrics.json`, with worked-example values computed from the published CSVs and stamped with each dataset's `content_sha256`. Verify with a test that the committed example values recompute exactly, and that check mode fails after a fixture data change.
+- [x] 5.1 Add the declarative evaluator `src/lib/metric_eval.py`, covering `count`, `count_distinct`, `sum` and `ratio`; the operators `eq`, `in`, `not_in`, `gte`, `lte`, `blank` and `not_blank`; group-by including `year()`; and automatic missingness exclusion from denominators with an `include_missing` override (design D6). Verify with `tests/test_metric_eval.py` hand-computed fixtures for each aggregate, operator, group-by and the exclusion.
+- [x] 5.2 Write `reference/semantics/metrics/active-travel-allocations.yml` and `motions.yml` with the eight metrics in design D6. Each has a definition, unit, time grain, source columns, a coverage caveat, a link to the dataset's `status.json` entry, and example parameters. Verify the generator rejects a formula that refers to a field missing from the dataset schema.
+- [x] 5.3 Generate `public/semantics/metrics.json`, with worked-example values computed from the published CSVs and stamped with each dataset's `content_sha256`. Verify with a test that the committed example values recompute exactly, and that check mode fails after a fixture data change.
 - [ ] 5.4 Have the user review the metric list, definitions and caveats. Verify the reviewed sources regenerate with no diff.
 
 ## 6. Vocabulary registry and glossary
