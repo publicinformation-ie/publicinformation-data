@@ -1,0 +1,145 @@
+"""Join tables split by a page break (design D1, D4, D6).
+
+Runs on a section's ordered block list after the cut and before render. Two
+tables on consecutive pages join when only furniture and converter `Footnote`
+blocks stand between them, they have the same column count, and the second
+either repeats the first's header row, starts with an empty-key (continuation)
+row, or is keyed by the same identifier prefix. The repeated header is dropped.
+Each row from a later page carries its own `data-page`; footnotes between the
+parts move after the joined table. Nothing else is touched.
+"""
+import re
+
+from steps.assemble_html import repair
+
+_TABLE_RE = re.compile(r"^\s*<table\b[^>]*>.*</table>\s*$", re.S | re.I)
+_ROW_RE = re.compile(r"<tr\b[^>]*>.*?</tr>", re.S | re.I)
+_CELL_RE = re.compile(r"<(t[dh])\b([^>]*)>(.*?)</\1>", re.S | re.I)
+_TAG_RE = re.compile(r"<[^>]+>")
+
+
+def _is_table(block: dict) -> bool:
+    html = block.get("html") or ""
+    return (block.get("type") == "Table" and bool(_TABLE_RE.match(html))
+            and len(re.findall(r"<table\b", html, re.I)) == 1)
+
+
+def _rows(html: str) -> list:
+    return _ROW_RE.findall(html)
+
+
+def _cells(row: str) -> list:
+    """[(tag, attrs, inner)] for a row string."""
+    return _CELL_RE.findall(row)
+
+
+def _text(inner: str) -> str:
+    return " ".join(_TAG_RE.sub(" ", inner).replace("&nbsp;", " ").split())
+
+
+def _width(row: str) -> int:
+    total = 0
+    for _tag, attrs, _inner in _cells(row):
+        m = re.search(r'colspan="?(\d+)', attrs)
+        total += int(m.group(1)) if m else 1
+    return total
+
+
+def _row_key(row: str) -> str:
+    return "|".join(_text(inner).casefold() for _t, _a, inner in _cells(row))
+
+
+def _first_cell(row: str) -> str:
+    cells = _cells(row)
+    return _text(cells[0][2]) if cells else ""
+
+
+def _prefix(ident: str) -> str | None:
+    ident = ident.strip()
+    if repair.ACTION_ID_RE.match(ident):
+        return re.sub(r"\s", "", ident).rsplit("/", 1)[0]
+    return None
+
+
+def _keyed_prefix(rows: list) -> str | None:
+    firsts = [_first_cell(r) for r in rows]
+    if not repair.is_keyed(firsts):
+        return None
+    prefixes = {_prefix(f) for f in firsts if f.strip()}
+    prefixes.discard(None)
+    return prefixes.pop() if len(prefixes) == 1 else None
+
+
+def _signal(a_rows: list, b_rows: list) -> str | None:
+    """Which join signal holds, or None."""
+    if not a_rows or not b_rows:
+        return None
+    if _width(a_rows[0]) != _width(b_rows[0]) or not _width(a_rows[0]):
+        return None
+    if _row_key(b_rows[0]) == _row_key(a_rows[0]) and _row_key(a_rows[0]).strip("|"):
+        return "repeated_header"
+    first = _first_cell(b_rows[0])
+    if not first and any(_text(i) for _t, _a, i in _cells(b_rows[0])[1:]):
+        return "continuation"
+    pa, pb = _keyed_prefix(a_rows[1:]), _keyed_prefix(b_rows)
+    if pa and pa == pb:
+        return "same_prefix"
+    return None
+
+
+def _stamp_row(row: str, page: int) -> str:
+    return re.sub(r"^<tr\b", f'<tr data-page="{page}"', row, count=1, flags=re.I)
+
+
+def join_split_tables(blocks: list, on_event=None) -> list:
+    """The block list with split tables joined. `on_event(kind, page, count)`
+    reports `table_joined` / `footnote_moved` (page = the first part's page)."""
+    out: list = []
+    pending: list = []          # footnotes held between the current table and what follows
+    last: dict | None = None    # index into `out` of the table being extended
+    last_page = 0
+    header_rows: list = []
+    counted = 0
+    for block in blocks:
+        if block.get("furniture"):
+            out.append(block)
+            continue
+        if last is not None and block.get("type") == "Footnote":
+            pending.append(block)
+            continue
+        if last is not None and _is_table(block) and int(block["page"]) == last_page + 1:
+            a = out[last]
+            a_rows = header_rows
+            b_rows = _rows(block["html"])
+            signal = _signal(a_rows, b_rows)
+            if signal:
+                drop = 1 if signal == "repeated_header" else 0
+                add = "".join(_stamp_row(r, int(block["page"])) for r in b_rows[drop:])
+                html = a["html"]
+                cut = html.lower().rfind("</tbody>")
+                if cut < 0:
+                    cut = html.lower().rfind("</table>")
+                out[last] = {**a, "html": html[:cut] + add + html[cut:]}
+                last_page = int(block["page"])
+                if on_event:
+                    on_event("table_joined", int(a["page"]), 1)
+                    if len(pending) > counted:
+                        on_event("footnote_moved", int(a["page"]), len(pending) - counted)
+                        counted = len(pending)
+                continue
+        # anything else ends the run: flush held footnotes after the table
+        if pending:
+            out.extend(pending)
+            pending = []
+            counted = 0
+        if _is_table(block):
+            out.append(block)
+            last = len(out) - 1
+            last_page = int(block["page"])
+            header_rows = _rows(block["html"])
+        else:
+            out.append(block)
+            last = None
+    if pending:
+        out.extend(pending)
+    return out
