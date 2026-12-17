@@ -92,7 +92,7 @@
 
 ## 10. Corpus comparison report
 
-- [ ] 10.1 Add failing `test_compare_bundles.py` cases. The report shows each new repair counter per document, plus `table_row` removals, and lists pages whose recall went down with old and new values. Extend `_CLEANUP_KEYS` and the Markdown renderer. Verify the tests pass.
+- [x] 10.1 Add failing `test_compare_bundles.py` cases. The report shows each new repair counter per document, plus `table_row` removals, and lists pages whose recall went down with old and new values. Extend `_CLEANUP_KEYS` and the Markdown renderer. Verify the tests pass.
 
 ## 10b. Round-2 repairs (CAP24 annex, progress reports, status text)
 

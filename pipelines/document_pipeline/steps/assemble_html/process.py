@@ -323,6 +323,8 @@ def build_document(slug: str, *, convert_record: dict, blocks_payload: dict,
             error_type, counter = _CLEANUP_KINDS[kind]
             cleanup_counts[counter] += count
             extra = {"artefact": _EMPTY_ARTEFACT[kind]} if kind in _EMPTY_ARTEFACT else {}
+            if kind in ("key_id_normalised", "prose_id_normalised"):
+                extra = {"where": kind.split("_")[0]}
             what = {"empty_paragraph": "empty paragraph", "empty_table": "empty table",
                     "empty_list_item": "empty list item", "empty_list": "empty list",
                     "empty_figure": "empty figure",
