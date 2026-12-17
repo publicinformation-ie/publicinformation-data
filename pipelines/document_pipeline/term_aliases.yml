@@ -1,0 +1,59 @@
+# Curated series-level term and metric wording aliases for the Climate Action
+# Plan editions (change publish-plan-targets-and-glossary).
+#
+# Each entry links the wording printed in each edition, in edition order when
+# published. Source wording is never rewritten. `kind: metric` entries must
+# name a metric_key present in an edition's targets.json or plan_targets.yml
+# metric_aliases; `kind: term` entries have metric_key: null.
+reviewed_on: "2026-12-17"
+aliases:
+  - key: private-wires
+    kind: term
+    metric_key: null
+    terms:
+      - doc_slug: climate-action-plan-2024
+        term: "Private Wires"
+        note: "CAP24 action EL/24/9 'Develop a Private Wires Policy Framework'; review #15 term drift"
+      - doc_slug: climate-action-plan-2026-2027
+        term: "privately owned electricity wires"
+        note: "CAP26/27 EL/26/15-16 and narrative use the longer wording"
+  - key: microgeneration
+    kind: term
+    metric_key: null
+    terms:
+      - doc_slug: climate-action-plan-2024
+        term: "micro-generation"
+        note: "CAP24 electricity chapter uses hyphenated micro-generation"
+      - doc_slug: climate-action-plan-2026-2027
+        term: "Microgeneration"
+        note: "CAP26/27 glossary spells Microgeneration"
+  - key: zero-emission-gas
+    kind: term
+    metric_key: null
+    terms:
+      - doc_slug: climate-action-plan-2024
+        term: "zero-emission gas"
+        note: "CAP24 industry chapter term; review #15 term drift"
+      - doc_slug: climate-action-plan-2026-2027
+        term: "biomethane"
+        note: "CAP26/27 uses biomethane for the same renewable gas"
+  - key: inhibited-urea-replacement
+    kind: term
+    metric_key: null
+    terms:
+      - doc_slug: climate-action-plan-2024
+        term: "inhibited urea"
+        note: "CAP24 Table 16.5 'Increased Adoption of Inhibited Urea'"
+      - doc_slug: climate-action-plan-2026-2027
+        term: "replacement of CAN"
+        note: "CAP26/27 Table 9 KPI 'Target 90-100% replacement of CAN with Inhibited urea'"
+  - key: district-heating-capacity-words
+    kind: metric
+    metric_key: district-heating-capacity
+    terms:
+      - doc_slug: climate-action-plan-2024
+        term: "Up to 2.5 TWh of district heating"
+        note: "CAP24 Table 14.5 p.209; CAP24 narrative p.200 prints 2.7 TWh"
+      - doc_slug: climate-action-plan-2026-2027
+        term: "Deliver up to 2.7 terawatt-hours (TWh) per year of heating through district heating networks by 2030"
+        note: "CAP26/27 wording includes 'per year' (review #10 metric wording drift)"

@@ -2,7 +2,7 @@
 
 **Date:** 2026-08-10
 **Status:** Authoritative. Both repos plan against this file. Current contract
-version: **3.5.0** (2026-12-17). Earlier versions are in section 8.
+version: **3.6.0** (2026-12-17). Earlier versions are in section 8.
 **Producer:** `publicinformation-data`, `pipelines/document_pipeline/steps/publish_bundles/`
 **Consumer:** `publicinformation-web`, a new `scripts/seed/documents.ts` stage
 
@@ -42,6 +42,9 @@ https://data.publicinformation.ie/documents/<doc-slug>/full.md
 https://data.publicinformation.ie/documents/<doc-slug>/full.html
 https://data.publicinformation.ie/documents/<doc-slug>/toc.json
 https://data.publicinformation.ie/documents/<doc-slug>/actions.json
+https://data.publicinformation.ie/documents/<doc-slug>/targets.json
+https://data.publicinformation.ie/documents/<doc-slug>/glossary.json
+https://data.publicinformation.ie/documents/<doc-slug>/term-aliases.json
 https://data.publicinformation.ie/documents/<doc-slug>/sections/<chapter-slug>/<section-slug>.md
 ```
 
@@ -55,11 +58,12 @@ images. One archive per document, rather than thousands of loose files, because:
 - The web build fetches one object per document instead of one per asset.
 - `bundle_sha256` in `index.json` gives the seed a cheap skip-if-unchanged check.
 
-`llms.txt`, `full.md`, `full.html`, `toc.json` and `actions.json` are published
-**both** inside the bundle and as loose files at the URLs above, so an LLM or crawler can fetch
-them without unpacking. `actions.json` exists only for a document that prints
-actions (section 4, `actions.json`); for any other document the loose URL
-returns not found. The `full.md` URL is unchanged from 1.x. Per-section
+`llms.txt`, `full.md`, `full.html`, `toc.json` and the optional files
+(`actions.json`, `targets.json`, `glossary.json`, `term-aliases.json`) are
+published **both** inside the bundle and as loose files at the URLs above, so an
+LLM or crawler can fetch them without unpacking. An optional file exists only
+when the document qualifies for it (section 4); otherwise the loose URL returns
+not found. The `full.md` URL is unchanged from 1.x. Per-section
 Markdown (`.md`) is published **loose only** at the path named by the section's
 `md_file` (`sections/<chapter-slug>/<section-slug>.md`); it is never inside the
 bundle.
@@ -73,7 +77,7 @@ fail to build.
 
 ```json
 {
-  "version": "3.5.0",
+  "version": "3.6.0",
   "generated_at": "2026-08-10T09:14:22Z",
   "documents": [
     {
@@ -152,6 +156,9 @@ document that disappears from `index.json` should disappear from the site.
 meta.json
 toc.json
 actions.json        (only when the document prints actions)
+targets.json        (only when the document has extracted target rows)
+glossary.json       (only when the document has a glossary section)
+term-aliases.json   (newest Plan edition only)
 llms.txt
 full.html
 full.md
@@ -160,8 +167,9 @@ sections/<chapter-slug>/<section-slug>.html
 assets/<asset-id>.webp
 ```
 
-A bundle contains these files and nothing else. `actions.json` is the only
-optional file. In particular a 3.x bundle has
+A bundle contains these files and nothing else. The four files marked optional
+are the only optional members; a missing optional file means "none published"
+and is never an error. In particular a 3.x bundle has
 **no** `sections/**/*.md`; every section file listed in `meta.json` ends in
 `.html` and exists in the bundle, and `style.css` exists at the bundle root.
 Per-section Markdown is published loose beside the bundle only (section §2 and
@@ -312,7 +320,7 @@ and there are no timestamps, so builds are reproducible. It carries no assets.
   "doc_slug": "gda-transport-strategy-2022-2042",
   "title": "Greater Dublin Area Transport Strategy 2022–2042",
   "page_count": 412,
-  "contract_version": "3.5.0",
+  "contract_version": "3.6.0",
   "printed_contents": [
     {"title": "Foreword", "number": null, "level": 1, "source_page": 8},
     {"title": "The Critical Nature of the Challenge", "number": "1", "level": 1, "source_page": 23}
@@ -351,7 +359,7 @@ and there are no timestamps, so builds are reproducible. It carries no assets.
 | Field | Guarantee |
 |---|---|
 | `doc_slug`, `title`, `page_count` | Same as `meta.json` and `index.json`. |
-| `contract_version` | The contract version at publish time (`3.5.0`). |
+| `contract_version` | The contract version at publish time (`3.6.0`). |
 | `printed_contents` | The parsed printed contents list, in printed order: `title`, `number` (printed heading number or null), `level` (1-based printed level) and `source_page` (printed page number, roman or null when none). Empty when the document prints no parseable contents list. |
 | chapter/section `slug`, `title`, `title_source`, `title_confidence`, `source_pages`, `word_count`, `table_word_count`, `md_file` | Equal to the same field in `meta.json`, in the same order. Chapters add `number`; sections add `md_file`; chapters also nest `sections`. |
 | chapter and section `action_count`, `action_count_by_theme` | Null when the document has no `actions.json`. When it does, the section count is the number of rows whose `chapter_slug`/`section_slug` name it, and `action_count_by_theme` maps sector code (from `cap-sectors`) to count for the same rows (null sectors are not themed). A chapter sums its sections; rows with null slugs count in no chapter. |
@@ -385,7 +393,7 @@ illustrative.
 ```json
 {
   "doc_slug": "climate-action-plan-2025",
-  "contract_version": "3.5.0",
+  "contract_version": "3.6.0",
   "actions": [
     {
       "id": "AG/25/6",
@@ -444,6 +452,97 @@ Every `action_id` is an action in the dataset release published in the same run.
 Publication stops when it is not. For a row that is not joined, `text`, `in_annex`,
 `in_annex_source`, `chapter_slug`, `section_slug`, `sector`, `original_due` and
 `recurring` equal the dataset values.
+
+### `targets.json`
+
+Published only when a Climate Action Plan edition has rows extracted from a
+curated target/KPI table (`plan_targets.yml`). It sits at the bundle root and
+loose beside the bundle with identical bytes. A missing file means the
+document publishes no targets, not an error. Rows are in source page, table and
+row order; keys are in the order shown; two builds give the same bytes.
+
+```json
+{
+  "doc_slug": "climate-action-plan-2024",
+  "contract_version": "3.6.0",
+  "targets": [
+    {
+      "metric": "Up to 2.5 TWh of district heating",
+      "metric_key": "district-heating-capacity",
+      "sector": "built-environment",
+      "year": 2030,
+      "value": 0.6,
+      "unit": "MtCO2 eq.",
+      "baseline_year": 2018,
+      "baseline_value": null,
+      "source_cell": "Up to 2.5 TWh of district heating · 2030 abatement (vs 2018) MtCO eq. 2",
+      "source_table": "Table 14.5",
+      "source_page": 209,
+      "confidence": "high"
+    }
+  ]
+}
+```
+
+| Field | Guarantee |
+|---|---|
+| `doc_slug`, `contract_version` | The document and the contract version at publish time. |
+| `metric` | The edition's own printed wording; never rewritten. |
+| `metric_key` | A lowercase kebab identifier, canonicalised by curated `metric_aliases`; fallback keys are listed in the extraction audit. |
+| `sector` | A `cap-sectors` code, or null when the section has no mapped heading. |
+| `year`, `baseline_year` | Four-digit target/baseline year, or null when not printed or ambiguous. |
+| `value`, `baseline_value` | JSON number, or null when the cell has no single unambiguous text-layer reading. |
+| `unit` | Unit as printed (whitespace normalised), or null. |
+| `source_cell`, `source_table`, `source_page` | Human-readable row label + column heading, nearest caption/heading (or curated table label), and 1-based PDF page. |
+| `confidence` | `high` only for a clean text-layer reading or an evidence-backed curated override; `low` rows carry `value: null`. |
+
+### `glossary.json`
+
+Published only when a Climate Action Plan edition has a glossary or
+defined-terms section. Shape: `{doc_slug, contract_version, terms:[{term,
+definition, source_page}]}`. Terms keep the edition's wording and source order;
+a missing file means the document publishes no glossary, not an error. Two
+builds give the same bytes.
+
+```json
+{
+  "doc_slug": "climate-action-plan-2024",
+  "contract_version": "3.6.0",
+  "terms": [
+    {"term": "AA", "definition": "Appropriate Assessment", "source_page": 10}
+  ]
+}
+```
+
+### `term-aliases.json`
+
+Published on the newest published Climate Action Plan edition only, in its
+bundle and loose, with identical bytes. Shape: `{series, contract_version,
+reviewed_on, aliases:[{key, kind, metric_key, terms:[{doc_slug, term, note}]}]}`.
+Alias order is curated file order; each alias's `terms` are ordered oldest
+first by edition `published_date`. `kind` is `term` or `metric`; `metric`
+aliases carry a `metric_key` present in an edition's `targets.json` (or a
+curated metric alias), `term` aliases carry null. Source wording is never
+rewritten.
+
+```json
+{
+  "series": "climate-action-plan",
+  "contract_version": "3.6.0",
+  "reviewed_on": "2026-12-17",
+  "aliases": [
+    {
+      "key": "private-wires",
+      "kind": "term",
+      "metric_key": null,
+      "terms": [
+        {"doc_slug": "climate-action-plan-2024", "term": "Private Wires", "note": ""},
+        {"doc_slug": "climate-action-plan-2026-2027", "term": "privately owned electricity wires", "note": ""}
+      ]
+    }
+  ]
+}
+```
 
 ### Section HTML
 
@@ -723,6 +822,12 @@ OCR models are in scope: they are pinned and recorded in `meta.json` (section 4)
 
 Version history:
 
+- 3.6.0 (2026-12-17) — **non-breaking.** Optional `targets.json` and
+  `glossary.json` join a Climate Action Plan edition's bundle and loose files
+  when extraction finds rows/terms; `term-aliases.json` joins the newest
+  published Plan edition only. Layout, section format and slugs are unchanged.
+  `index.json` `version` is `"3.6.0"`; bundles that gain a file get a new
+  `bundle_sha256`, while documents without these files keep their bundle bytes.
 - 3.5.0 (2026-12-17) — **non-breaking.** A document that prints actions gains
   `actions.json`, in the bundle and loose at
   `documents/<doc-slug>/actions.json`. `toc.json` `action_count` and
@@ -855,6 +960,18 @@ publish commit.
 - In loose/bundled `full.html` the embedded CSS is now `style.css` plus one
   trailing page-frame `body` rule; treat the first rules as the bundle
   stylesheet.
+
+**Migration notes for consumers (3.5.0 to 3.6.0)**
+
+- Accept `version` `"3.6.0"` (any 3.x check already passes). Nothing was removed
+  or retyped; ignore files and fields you do not use.
+- Read `targets.json` and `glossary.json` (in the bundle or loose) when present.
+  A missing file means the document publishes none, not an error.
+- Read `term-aliases.json` from the newest Plan edition only; ignore it if a
+  bundle does not carry it.
+- `metric_key` matches metrics across editions; `metric` and glossary `term`
+  preserve each edition's own wording. A low-confidence target row carries
+  `value: null`; do not infer a number from `metric` or layout.
 
 **Migration notes for consumers (3.4.0 to 3.5.0)**
 

@@ -59,7 +59,7 @@ Extraction SHALL read published target/KPI tables with the PDF text layer. A row
 
 ### Requirement: targets.json is an additive optional bundle file
 
-`targets.json` SHALL be published as an additive optional file under the next minor contract version (3.2.0 if it lands first). A missing file SHALL mean the document publishes no targets, not an error. Extraction SHALL NOT modify section HTML or slugs and SHALL be deterministic.
+`targets.json` SHALL be published as an additive optional file under the next minor contract version (3.6.0 in this landing). A missing file SHALL mean the document publishes no targets, not an error. Extraction SHALL NOT modify section HTML or slugs and SHALL be deterministic.
 
 #### Scenario: Contract version
 
