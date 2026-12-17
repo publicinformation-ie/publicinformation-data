@@ -55,7 +55,7 @@ The library manifest, contract §3. Rewritten in full on every run from this ste
 | `full.md` | yes |
 | `sections/<chapter-slug>/<section-slug>.md` | no (loose only; stale `.md` files removed) |
 
-### Bundle interior (contract 3.3.0 §4)
+### Bundle interior (contract 3.4.0 §4)
 
 ```
 meta.json
