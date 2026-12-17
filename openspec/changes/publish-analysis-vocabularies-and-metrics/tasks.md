@@ -2,10 +2,10 @@
 
 ## 1. Shared vocabulary publication library
 
-- [ ] 1.1 Add the scheme YAML loader and validator in `src/lib/vocabulary_publish.py`. It enforces required scheme metadata, required concept fields, verified Irish labels, case-folded label uniqueness and valid status values (design D1–D2). Verify with `uv run pytest tests/test_vocabulary_publish.py -q`, using fixture sources for each failure case in the `local-vocabulary-publication` spec.
-- [ ] 1.2 Add writers for Turtle, JSON, CSV (`uri,notation,name,description` first), CSVW metadata, the Markdown page, the resolver `index.html` (one element `id` per notation) and the DCAT record, matching the COFOG output layout. Verify with tests that all distributions list the same URIs, notations and labels, and that each resolver page has an `id` per concept.
-- [ ] 1.3 Add deprecate-not-delete and idempotence checks: fail when a concept URI in the committed `.ttl` is missing from the source, and make a second unchanged run leave every file, including `dct:modified`, untouched. Verify with tests covering a removed concept and a double run.
-- [ ] 1.4 Add `scripts/build_semantics.py` with `--check`, so far wired only to schemes. Verify `uv run python scripts/build_semantics.py --check` exits 0 with no sources, and exits non-zero after a hand edit to a generated fixture file. Run `uv run pyright` and confirm 0 errors.
+- [x] 1.1 Add the scheme YAML loader and validator in `src/lib/vocabulary_publish.py`. It enforces required scheme metadata, required concept fields, verified Irish labels, case-folded label uniqueness and valid status values (design D1–D2). Verify with `uv run pytest tests/test_vocabulary_publish.py -q`, using fixture sources for each failure case in the `local-vocabulary-publication` spec.
+- [x] 1.2 Add writers for Turtle, JSON, CSV (`uri,notation,name,description` first), CSVW metadata, the Markdown page, the resolver `index.html` (one element `id` per notation) and the DCAT record, matching the COFOG output layout. Verify with tests that all distributions list the same URIs, notations and labels, and that each resolver page has an `id` per concept.
+- [x] 1.3 Add deprecate-not-delete and idempotence checks: fail when a concept URI in the committed `.ttl` is missing from the source, and make a second unchanged run leave every file, including `dct:modified`, untouched. Verify with tests covering a removed concept and a double run.
+- [x] 1.4 Add `scripts/build_semantics.py` with `--check`, so far wired only to schemes. Verify `uv run python scripts/build_semantics.py --check` exits 0 with no sources, and exits non-zero after a hand edit to a generated fixture file. Run `uv run pyright` and confirm 0 errors.
 
 ## 2. Missingness vocabulary
 
