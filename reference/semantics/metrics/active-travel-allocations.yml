@@ -1,0 +1,66 @@
+# Formulas are declarative (see src/lib/metric_eval.py); worked-example values are computed by
+# scripts/build_semantics.py, never typed here.
+review:
+  reviewed_by: "PublicInformation.ie maintainer"
+  reviewed_on: "2026-12-17"
+dataset: active-travel-allocations
+metrics:
+  - id: active-travel.total-allocation-eur
+    title: Total allocation in euro
+    definition: >-
+      The sum of allocation_eur over the published allocation rows, in euro, for each year. Add public_body_id
+      to see one recipient, or funding_stream to split the two streams.
+    formula: {aggregate: sum, field: allocation_eur, group_by: [year]}
+    optional_group_by: [public_body_id, funding_stream]
+    unit: euro
+    time_grain: year
+    caveat: >-
+      Streams that fail reconciliation are withheld and absent from the file, so the total is a lower bound, not
+      the full national allocation. The withheld count is not yet published; the coverage entry says why.
+    version: 1.0.0
+    examples:
+      - {group_by: [year], select: {year: "2024"}}
+      - {group_by: [year, funding_stream], select: {year: "2024", funding_stream: active_travel}}
+  - id: active-travel.recipient-count
+    title: Recipients with an allocation
+    definition: The number of distinct public bodies (public_body_id) that have at least one published allocation row, for each year.
+    formula: {aggregate: count_distinct, field: public_body_id, group_by: [year]}
+    unit: public bodies
+    time_grain: year
+    caveat: >-
+      A recipient whose only allocations sit in a withheld stream is not counted. Recipients are local authorities
+      and other bodies named in the NTA documents.
+    version: 1.0.0
+    examples:
+      - {group_by: [year], select: {year: "2024"}}
+  - id: active-travel.project-count
+    title: Projects with an allocation
+    definition: The number of distinct project_code values among the published allocation rows, for each year.
+    formula: {aggregate: count_distinct, field: project_code, group_by: [year]}
+    unit: project codes
+    time_grain: year
+    caveat: >-
+      A provisional code (project_code_provisional is true) is a placeholder that does not identify one project,
+      so the count mixes real and placeholder codes. The same code can repeat across years and recipients.
+      Withheld streams are absent.
+    version: 1.0.0
+    examples:
+      - {group_by: [year], select: {year: "2024"}}
+  - id: active-travel.active-travel-stream-share
+    title: Share of the allocation in the active-travel stream
+    definition: >-
+      The sum of allocation_eur where funding_stream is active_travel, divided by the sum of allocation_eur over
+      all published rows, for each year.
+    formula:
+      aggregate: ratio
+      numerator: {aggregate: sum, field: allocation_eur, filters: [{field: funding_stream, op: eq, value: active_travel}]}
+      denominator: {aggregate: sum, field: allocation_eur}
+      group_by: [year]
+    unit: ratio (0 to 1)
+    time_grain: year
+    caveat: >-
+      Both sums leave out withheld streams, so the share describes only the rows that are published. The other
+      funding stream is other_nta_streams, which is not a policy category.
+    version: 1.0.0
+    examples:
+      - {group_by: [year], select: {year: "2024"}}

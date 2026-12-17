@@ -1,0 +1,101 @@
+# match: scheme (every value of the field is a concept of the target scheme), exact | close |
+# broad | narrow (one source value mapped to one concept; exact and close cite evidence), or
+# unbound (no vocabulary yet; the caveat says why).
+# target: {scheme: <vocabulary id>} or {concept: "<vocabulary id>:<notation>"}.
+# value: "" means a blank cell. field "*" is a row state: the rows are absent from the published file.
+# A dotted path such as known_issues[].issue_type reaches into an array of objects.
+# file: data file under public/latest/<dataset>/ when the primary table is not the right one.
+review:
+  reviewed_by: "PublicInformation.ie maintainer"
+  reviewed_on: "2026-12-17"
+last_verified: "2026-12-17"
+bindings:
+  # ---- motions (fully bound) ----
+  - {dataset: motions, field: status, match: scheme, target: {scheme: motion-status},
+     evidence: "public/latest/motions/README.md; motions.schema.json status enum",
+     caveat: "Closed set of six terms. `not_recorded` means the minutes record no outcome: it is also bound to the missingness concept and must not be counted as carried or not carried."}
+  - {dataset: motions, field: status, value: not_recorded, match: exact, target: {concept: "missingness:not_recorded"},
+     evidence: "motion-status term not_recorded is defined as 'No outcome for the motion was recorded in the minutes.'",
+     caveat: "Exclude from carried-rate numerators and denominators."}
+  - {dataset: motions, field: meeting_type, match: unbound,
+     caveat: "Enum council, municipal_district, committee. No published vocabulary exists yet. District and committee motions are labelled by scope, not excluded, so counts across values are not comparable without checking scope."}
+  - {dataset: motions, field: municipal_district, match: unbound,
+     caveat: "Free-text district name. A controlled vocabulary is planned in the minutes-committee-vocabulary change."}
+  - {dataset: motions, field: committee, match: unbound,
+     caveat: "Free-text committee name. A controlled vocabulary is planned in the minutes-committee-vocabulary change."}
+  - {dataset: motions, field: municipal_district, value: "", match: close, target: {concept: "missingness:not_applicable"},
+     evidence: "motions.schema.json: municipal_district is 'absent for full-council and committee meetings'",
+     caveat: "Blank is not applicable only for council and committee meetings; a blank on a municipal_district meeting would be unknown."}
+  - {dataset: motions, field: committee, value: "", match: close, target: {concept: "missingness:not_applicable"},
+     evidence: "motions.schema.json: committee is 'absent for full-council and municipal district meetings'",
+     caveat: "Blank is not applicable only for council and municipal district meetings; a blank on a committee meeting would be unknown."}
+  - {dataset: motions, field: "*", match: exact, target: {concept: "missingness:held"},
+     evidence: "pipelines/minutes_pipeline/steps/export_motions/held_back.json lists motions held back from publication; public/latest/motions/README.md 'Doubtful meeting dates are held back'",
+     caveat: "Held motions are absent from the published rows: counts and rates omit them. Coverage counts are in public/status.json."}
+
+  # ---- active-travel-allocations (fully bound) ----
+  - {dataset: active-travel-allocations, field: funding_stream, match: unbound,
+     caveat: "Allowed values: active_travel, other_nta_streams. No published vocabulary exists yet (planned for a later stage). The two values are streams of NTA funding, not a policy classification."}
+  - {dataset: active-travel-allocations, field: project_code_provisional, match: unbound,
+     caveat: "Boolean, not a vocabulary field. True means the printed project code is a placeholder that does not identify the project, so distinct project_code counts include provisional codes."}
+  - {dataset: active-travel-allocations, field: "*", match: exact, target: {concept: "missingness:withheld"},
+     evidence: "public/latest/active-travel-allocations/README.md: 'Withheld streams are absent, not zero.'",
+     caveat: "A stream that fails reconciliation is withheld entirely, so totals are lower bounds. The withheld count is not published (it is recorded only in a non-committed pipeline output)."}
+
+  # ---- foi-disclosures (fully bound) ----
+  - {dataset: foi-disclosures, field: decision_status, match: scheme, target: {scheme: foi-decision-status},
+     evidence: "src/lib/status_map.py canonical statuses",
+     caveat: "Canonical outcomes as bodies report them after mapping; Unknown is a status value, not a missing one, and a blank decision_status is bound to missingness unknown. A row whose text could not be mapped keeps that raw text and carries an UnrecognizedDecisionStatus entry in known_issues: such values are not concepts of the scheme."}
+  - {dataset: foi-disclosures, field: decision_status, value: "", match: close, target: {concept: "missingness:unknown"},
+     evidence: "public/latest/foi-disclosures/README.md says an absent optional field is an empty cell and does not say the field is inapplicable in any case",
+     caveat: "A blank decision_status often carries an UnrecognizedDecisionStatus entry in known_issues."}
+  - {dataset: foi-disclosures, field: requester_type, match: scheme, target: {scheme: foi-requester-type},
+     evidence: "src/lib/requester_type_map.py canonical requester types",
+     caveat: "Source categories overlap (for example Journalist and Media); do not sum them as disjoint groups. A row whose text could not be mapped keeps that raw text and carries an UnrecognizedRequesterType entry in known_issues: such values are not concepts of the scheme."}
+  - {dataset: foi-disclosures, field: requester_type, value: "", match: close, target: {concept: "missingness:unknown"},
+     evidence: "public/latest/foi-disclosures/README.md says an absent optional field is an empty cell and does not say the field is inapplicable in any case",
+     caveat: "No-data sentinels such as N/A are cleared to blank rather than mapped to a requester type."}
+  - {dataset: foi-disclosures, field: "known_issues[].issue_type", match: scheme, target: {scheme: foi-known-issue},
+     evidence: "public/latest/foi-disclosures/bodies/*.ndjson entries",
+     caveat: "Schema mismatch: foi-disclosures.schema.json declares known_issues as an array of strings, while the per-body files hold {field, issue_type, raw_value} objects. The CSV flattens them to a |-delimited string. A follow-up change fixes the schema."}
+  - {dataset: foi-disclosures, field: review_status, match: unbound,
+     caveat: "Raw source text: the pipeline has no canonical map for review outcomes, so values are not normalised. A review-handling vocabulary is not published until a map exists."}
+  - {dataset: foi-disclosures, field: date_received, value: "", match: close, target: {concept: "missingness:unknown"},
+     evidence: "public/latest/foi-disclosures/README.md says an absent optional field is an empty cell and does not say the field is inapplicable in any case",
+     caveat: "Also blank where the source cell was unparseable or held text; see known_issues."}
+  - {dataset: foi-disclosures, field: decision_date, value: "", match: close, target: {concept: "missingness:unknown"},
+     evidence: "public/latest/foi-disclosures/README.md says an absent optional field is an empty cell and does not say the field is inapplicable in any case",
+     caveat: "Also blank where the source cell was unparseable or held text; see known_issues."}
+
+  # ---- partial scheme bindings: fields that already have a vocabulary ----
+  - {dataset: public-bodies, field: type, match: scheme, target: {scheme: body-type}, caveat: "Closed set of three body types."}
+  - {dataset: public-bodies, field: foi_scope, match: scheme, target: {scheme: foi-scope},
+     caveat: "Values are concept URIs (FullScope, NoScope), not short notations."}
+  - {dataset: public-body-actions, field: status, file: action-status-observations.csv, match: scheme, target: {scheme: action-status},
+     caveat: "A reported progress status of an action in one progress report, not the state of the action today."}
+  - {dataset: public-body-actions, field: relationship, file: action-relationships.csv, match: scheme, target: {scheme: action-relationship},
+     caveat: "A relationship between two actions across plans or reports."}
+  - {dataset: spc-meetings, field: text_source, file: meetings.csv, match: scheme, target: {scheme: spc-text-source}}
+  - {dataset: spc-meetings, field: category, file: attendance.csv, match: scheme, target: {scheme: spc-attendee-category}}
+  - {dataset: spc-meetings, field: status, file: attendance.csv, match: scheme, target: {scheme: spc-attendance-status},
+     caveat: "Attendance status of a person at a meeting; unrelated to motion or action status."}
+  - {dataset: spc-meetings, field: mode, file: attendance.csv, match: scheme, target: {scheme: spc-attendance-mode}}
+  - {dataset: spc-meetings, field: mode, value: not_stated, file: attendance.csv, match: exact, target: {concept: "missingness:not_stated"},
+     evidence: "public/latest/spc-meetings/README.md: mode is 'remote, in_person or not_stated'",
+     caveat: "Exclude from remote and in-person shares."}
+  - {dataset: spc-meetings, field: decision_type, file: decisions.csv, match: scheme, target: {scheme: spc-decision-type}}
+  - {dataset: transport-raci, field: evidence, file: assignments.csv, match: scheme, target: {scheme: raci-evidence-level}}
+  - {dataset: transport-raci, field: activity, file: assignments.csv, match: scheme, target: {scheme: transport-activity}}
+  - {dataset: transport-raci, field: stage, file: assignments.csv, match: scheme, target: {scheme: transport-stage}}
+  - {dataset: transport-raci, field: party, file: assignment-roles.csv, match: scheme, target: {scheme: transport-raci-party}}
+
+  # ---- missingness-only bindings ----
+  - {dataset: transport-raci, field: coverage, value: Not assessed, file: rows.csv, match: exact, target: {concept: "missingness:not_assessed"},
+     evidence: "public/latest/transport-raci/README.md: 'Not assessed is a gap, not a finding that nobody is responsible.'",
+     caveat: "Never read as 'no role'; exclude from role counts."}
+  - {dataset: staff-numbers, field: match_status, value: unmatched, match: close, target: {concept: "missingness:unmatched"},
+     evidence: "public/latest/staff-numbers/README.md: unmatched rows have public_body null",
+     caveat: "Linkage did not resolve to one body; some unmatched rows are aggregates or sub-units, which is not the same as an absent body."}
+  - {dataset: documents, field: "*", match: exact, target: {concept: "missingness:held"},
+     evidence: "public/documents/index.json lists documents with reason: held",
+     caveat: "Held documents are not published in the library; counts of documents omit them."}

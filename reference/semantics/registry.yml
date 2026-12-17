@@ -1,0 +1,31 @@
+# Stewardship, licence and status for vocabularies in public/vocabularies/ that
+# scripts/build_semantics.py does not generate (the hand-authored CSVs and the COFOG,
+# RACI and SPC families). Everything else about them (distribution links, resolver page,
+# concept count, definition presence, bound fields, gaps, and the version) is derived from
+# the published files and the bindings, so it is not typed here.
+#
+# `scheme_uri` is the scheme the concept URIs in the CSV `uri` column live under.
+# `version_from` names the dataset whose catalogue `owl:versionInfo` stands as the version of a
+# CSV-only vocabulary, which has no version of its own.
+#
+# DRAFT: stewards are set to the publisher and need the user's confirmation (task 4.5).
+license: &by "https://creativecommons.org/licenses/by/4.0/"
+steward: &steward "PublicInformation.ie"
+vocabularies:
+  action-relationship: {scheme_uri: "https://data.publicinformation.ie/ns/action", title: "Action relationship", license: *by, steward: *steward, status: active, version_from: {dataset: public-body-actions}}
+  action-status: {scheme_uri: "https://data.publicinformation.ie/ns/action", title: "Action status", license: *by, steward: *steward, status: active, version_from: {dataset: public-body-actions}}
+  body-type: {scheme_uri: "https://data.publicinformation.ie/ns/body-type", title: "Public body type", license: *by, steward: *steward, status: active, version_from: {dataset: public-bodies}}
+  cofog-1999: {scheme_uri: "https://data.publicinformation.ie/ns/cofog", title: "Classification of the Functions of Government (COFOG) 1999", license: *by, steward: *steward, status: active}
+  cofog-1999-x-transport: {scheme_uri: "https://data.publicinformation.ie/ns/cofog-1999-x-transport", title: "COFOG 1999 level 4 extension: transport", license: *by, steward: *steward, status: active}
+  foi-scope: {scheme_uri: "https://data.publicinformation.ie/ns/foi", title: "FOI scope", license: *by, steward: *steward, status: active, version_from: {dataset: public-bodies}}
+  motion-status: {scheme_uri: "https://data.publicinformation.ie/ns/motions", title: "Motion status", license: *by, steward: *steward, status: active, version_from: {dataset: motions}}
+  raci-evidence-level: {scheme_uri: "https://data.publicinformation.ie/ns/raci-evidence-level", title: "RACI evidence levels", license: *by, steward: *steward, status: active}
+  spc-attendance-mode: {scheme_uri: "https://data.publicinformation.ie/ns/spc", title: "SPC attendance mode", license: *by, steward: *steward, status: active, version_from: {dataset: spc-meetings}}
+  spc-attendance-status: {scheme_uri: "https://data.publicinformation.ie/ns/spc", title: "SPC attendance status", license: *by, steward: *steward, status: active, version_from: {dataset: spc-meetings}}
+  spc-attendee-category: {scheme_uri: "https://data.publicinformation.ie/ns/spc", title: "SPC attendee category", license: *by, steward: *steward, status: active, version_from: {dataset: spc-meetings}}
+  spc-decision-type: {scheme_uri: "https://data.publicinformation.ie/ns/spc", title: "SPC decision type", license: *by, steward: *steward, status: active, version_from: {dataset: spc-meetings}}
+  spc-text-source: {scheme_uri: "https://data.publicinformation.ie/ns/spc", title: "SPC text source", license: *by, steward: *steward, status: active, version_from: {dataset: spc-meetings}}
+  transport-activity: {scheme_uri: "https://data.publicinformation.ie/ns/transport-activity", title: "Transport activities and L4 groupings", license: *by, steward: *steward, status: active}
+  transport-raci-party: {scheme_uri: "https://data.publicinformation.ie/ns/transport-raci-party", title: "Transport RACI parties", license: *by, steward: *steward, status: active}
+  transport-stage: {scheme_uri: "https://data.publicinformation.ie/ns/transport-stage", title: "Transport lifecycle stages", license: *by, steward: *steward, status: active}
+  transport-subdomain: {scheme_uri: "https://data.publicinformation.ie/ns/transport-subdomain", title: "Transport subdomains (retired)", license: *by, steward: *steward, status: deprecated}
