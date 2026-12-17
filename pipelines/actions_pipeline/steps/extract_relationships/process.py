@@ -15,9 +15,10 @@ Methods, deliberately unequal in trust:
     commitment as", and an automated lineage guess would splice two unrelated
     commitments into one history.
   * **structure and edition links** — `part_of` (a sub-action to its parent,
-    same edition, `family: structure`) and `carried_forward_to` (the same
-    printed reference in two editions, earlier to later, `lineage`). Both come
-    from the printed reference alone, so both are `extracted`.
+    same edition, `family: structure`) and `shares_reference_with` (the same
+    printed reference in two editions, earlier to later, `reference`). Both
+    come from the printed reference alone, so both are `extracted`. A shared
+    reference is never lineage: lineage comes only from the curated file.
   * **declared** — narrative continuity phrases in report prose. Detected and
     logged as `RelationshipCandidate` for a human to promote. Never
     auto-published.
@@ -184,11 +185,16 @@ def structure_edges(actions) -> list:
 
 
 def edition_edges(actions) -> list:
-    """`carried_forward_to` edges between editions printing the same reference.
+    """`shares_reference_with` edges between editions printing the same reference.
 
     A forward-year code (for example `LU/25/1`) can be printed as its own
-    action by more than one edition. Both are published; the earlier links to
-    the later. Plain ordinals are plan-local, so they are never linked.
+    action by more than one edition. The printed reference alone does not say
+    whether the two rows are one commitment: `AD/25/1` in the 2023 and 2025
+    annexes are unrelated actions. So the edge is `reference` family, never
+    lineage. Every pair of editions that print a reference is linked, earlier
+    to later, so each collision is listed. Lineage between the rows comes only
+    from the curated `action_relationships.yml`. Plain ordinals are plan-local,
+    so they are never linked.
     """
     from action_references import edition_year, is_coded_reference
     by_number = {}
@@ -204,21 +210,24 @@ def edition_edges(actions) -> list:
     for number in sorted(by_number):
         group = sorted(by_number[number], key=lambda a: (
             edition_year(a["plan_slug"]) or 0, a["plan_slug"]))
-        for earlier, later in zip(group, group[1:]):
-            if earlier["plan_slug"] == later["plan_slug"]:
-                continue
-            edges.append({
-                "from_action_id": earlier["action_id"],
-                "to_action_id": later["action_id"],
-                "to_plan_hint": later["plan_slug"],
-                "to_action_number": number,
-                "relationship": "carried_forward_to",
-                "family": "lineage",
-                "method": "extracted",
-                "asserted_in": later["plan_slug"],
-                "evidence": (f"{earlier['plan_slug']} and {later['plan_slug']} "
-                             f"both print {number} as their own action"),
-            })
+        for index, earlier in enumerate(group):
+            for later in group[index + 1:]:
+                if earlier["plan_slug"] == later["plan_slug"]:
+                    continue
+                edges.append({
+                    "from_action_id": earlier["action_id"],
+                    "to_action_id": later["action_id"],
+                    "to_plan_hint": later["plan_slug"],
+                    "to_action_number": number,
+                    "relationship": "shares_reference_with",
+                    "family": "reference",
+                    "method": "extracted",
+                    "asserted_in": later["plan_slug"],
+                    "evidence": (f"{earlier['plan_slug']} and {later['plan_slug']} "
+                                 f"both print {number} as their own action; the "
+                                 f"shared reference does not say they are the "
+                                 f"same commitment"),
+                })
     return edges
 
 
