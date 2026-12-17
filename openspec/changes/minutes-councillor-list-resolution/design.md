@@ -1,7 +1,7 @@
 # Design: minutes-councillor-list-resolution
 
 Status: draft for maintainer approval (2026-12-15). Follows
-`openspec/changes/minutes-vocabulary-normalisation/followups.md` (on branch
+`openspec/changes/archive/2026-12-17-minutes-vocabulary-normalisation/followups.md` (on branch
 `feat/minutes-vocabulary-normalisation`).
 
 ## Intent
