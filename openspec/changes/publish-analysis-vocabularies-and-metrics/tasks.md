@@ -56,12 +56,12 @@
 
 ## 9. README count accuracy
 
-- [ ] 9.1 Fix the root `README.md` dataset count and add the missing `spc-meetings` and `transport-raci` rows. Extend `tests/test_readme_dataset_counts.py` to check the stated count and the table rows against `status.json`. Verify that the test passes and fails on a fixture with a missing row.
-- [ ] 9.2 Add `<!-- count:<name> -->` markers and correct values for the public-bodies crawled-body count and the public-body-actions observation count. Add the marker checker, which fails on unknown names and on mismatches (design D9). Verify with `uv run pytest tests/test_readme_dataset_counts.py -q`, plus a fixture with a stale value and one with an unknown marker.
+- [x] 9.1 Fix the root `README.md` dataset count and add the missing `spc-meetings` and `transport-raci` rows. Extend `tests/test_readme_dataset_counts.py` to check the stated count and the table rows against `status.json`. Verify that the test passes and fails on a fixture with a missing row.
+- [x] 9.2 Add `<!-- count:<name> -->` markers and correct values for the public-bodies crawled-body count and the public-body-actions observation count. Add the marker checker, which fails on unknown names and on mismatches (design D9). Verify with `uv run pytest tests/test_readme_dataset_counts.py -q`, plus a fixture with a stale value and one with an unknown marker.
 
 ## 10. Publication record and integration
 
-- [ ] 10.1 Add `public/CHANGELOG.md` entries for the four new vocabularies, `bindings.json`, `metrics.json`, `registry.json`, `glossary.md`, `llms.txt` and the `status.json` v2 bump, stating that v2 is additive. Verify the existing CHANGELOG tests pass.
+- [x] 10.1 Add `public/CHANGELOG.md` entries for the four new vocabularies, `bindings.json`, `metrics.json`, `registry.json`, `glossary.md`, `llms.txt` and the `status.json` v2 bump, stating that v2 is additive. Verify the existing CHANGELOG tests pass.
 - [ ] 10.2 Run the full verification and confirm every command passes:
   - `uv run python scripts/build_semantics.py --check`
   - `uv run python scripts/build_status.py --check`
