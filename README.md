@@ -29,7 +29,7 @@ Start at [`public/README.md`](public/README.md) — the data hub, with one entry
 
 #### Curated Linked Data datasets
 
-Fifteen datasets are published as versioned Linked Data under `public/latest/<dataset>/` (always the newest release) and `public/vX.Y.Z/<dataset>/` (immutable per-version snapshots), each with its own README, CSV and CSV metadata, and JSON-LD where the dataset provides it (Transport Policies is CSV/CSVW only; SPC Meetings publishes per-table JSON-LD; Transport RACI publishes CSV/CSVW, JSON and TTL variants):
+<!-- count:datasets -->15<!-- /count --> datasets are published as versioned Linked Data under `public/latest/<dataset>/` (always the newest release) and `public/vX.Y.Z/<dataset>/` (immutable per-version snapshots), each with its own README, CSV and CSV metadata, and JSON-LD where the dataset provides it (Transport Policies is CSV/CSVW only; SPC Meetings publishes per-table JSON-LD; Transport RACI publishes CSV/CSVW, JSON and TTL variants):
 
 | Dataset | Version | Records | Docs |
 |---------|---------|---------|------|

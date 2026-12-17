@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Missingness and coverage states — PublicInformation.ie</title>
+<link rel="alternate" type="application/json" title="Missingness and coverage states (JSON)" href="../../vocabularies/missingness.json">
+<link rel="alternate" type="text/csv" title="Missingness and coverage states (CSV)" href="../../vocabularies/missingness.csv">
+<link rel="describedby" type="application/ld+json" title="Missingness and coverage states (CSVW metadata)" href="../../vocabularies/missingness.csv-metadata.json">
+<link rel="alternate" type="text/turtle" title="Missingness and coverage states (Turtle)" href="../../vocabularies/missingness.ttl">
+<style>
+  body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+         max-width: 64rem; margin: 2rem auto; padding: 0 1rem; color: #1a1a1a; line-height: 1.6; }
+  a { color: #0645ad; text-decoration: none; }
+  section.concept { border-top: 1px solid #ddd; padding-top: 0.5rem; }
+  section.concept:target { background: #fffbe0; }
+  code { background: #f2f2f2; padding: 0.1em 0.35em; border-radius: 3px; }
+</style>
+</head>
+<body>
+<h1>Missingness and coverage states</h1>
+<p class="lead">The ways a published value or row can be absent from a PublicInformation.ie dataset. Each state says whether the absence was verified at the source or whether the project could not determine the value. A value in any of these states is not a zero, a &quot;no&quot; or a negative outcome.</p>
+<p>Version 1.0.0 (active); steward: PublicInformation.ie; 9 terms. Every term has the URI <code>https://data.publicinformation.ie/ns/missingness#&lt;notation&gt;</code>.</p>
+<h2>Downloads</h2>
+<ul>
+  <li><a href="../../vocabularies/missingness.json">JSON</a></li>
+  <li><a href="../../vocabularies/missingness.csv">CSV</a> (<a href="../../vocabularies/missingness.csv-metadata.json">CSVW metadata</a>)</li>
+  <li><a href="../../vocabularies/missingness.ttl">Turtle (SKOS)</a></li>
+  <li><a href="../../vocabularies/missingness.md">Markdown</a></li>
+</ul>
+<h2>Terms</h2>
+<section class="concept" id="not_recorded">
+<h3>Not recorded <code>not_recorded</code></h3>
+<p>The source document was checked and does not record this value, for example a council minute that names a motion but not its outcome.</p>
+<p><strong>Scope:</strong> Exclude from totals and averages; never count as zero, false or a negative outcome. A motion with this status must not be counted as carried or as not carried.</p>
+<p><strong>Absence verified:</strong> yes</p>
+<p><strong>Status:</strong> active</p>
+</section>
+<section class="concept" id="not_assessed">
+<h3>Not assessed <code>not_assessed</code></h3>
+<p>The project has not yet assessed this item, so no judgement exists, for example a transport RACI cell no reviewer has examined.</p>
+<p><strong>Scope:</strong> Exclude from totals and averages; never count as zero, or read as &quot;no role&quot;, &quot;no evidence&quot; or any negative finding. The value may exist once the item is assessed.</p>
+<p><strong>Absence verified:</strong> no</p>
+<p><strong>Status:</strong> active</p>
+</section>
+<section class="concept" id="not_stated">
+<h3>Not stated <code>not_stated</code></h3>
+<p>The source was checked and does not state this value, for example an SPC agenda that gives no attendance mode.</p>
+<p><strong>Scope:</strong> Exclude from totals and averages; never count as zero, false or a negative outcome. It differs from not_recorded in that the source gives no value rather than no outcome.</p>
+<p><strong>Absence verified:</strong> yes</p>
+<p><strong>Status:</strong> active</p>
+</section>
+<section class="concept" id="unknown">
+<h3>Unknown <code>unknown</code></h3>
+<p>The value is blank and the project could not determine why, or what the value is. Used for a blank field where the dataset documentation does not say the field is inapplicable.</p>
+<p><strong>Scope:</strong> Exclude from totals and averages; never count as zero, false or a negative outcome. Do not assume the source lacked the value: it may have been lost in extraction or never reported.</p>
+<p><strong>Absence verified:</strong> no</p>
+<p><strong>Status:</strong> active</p>
+</section>
+<section class="concept" id="unmatched">
+<h3>Unmatched <code>unmatched</code></h3>
+<p>The project&#x27;s linkage to another record failed, for example a staff-numbers row that could not be matched to a public body. It says the link failed, not that no matching entity exists.</p>
+<p><strong>Scope:</strong> Exclude from totals and averages computed over the linked attribute; never count as zero, false or &quot;no such body&quot;. Counting unmatched rows as absent entities understates coverage.</p>
+<p><strong>Absence verified:</strong> no</p>
+<p><strong>Status:</strong> active</p>
+</section>
+<section class="concept" id="withheld">
+<h3>Withheld <code>withheld</code></h3>
+<p>The source withheld the value, or the value in the source was unreadable. The project recorded that this value exists but is not available to it.</p>
+<p><strong>Scope:</strong> Exclude from totals and averages; never count as zero. Totals that omit withheld values are lower bounds, so state that when reporting them.</p>
+<p><strong>Absence verified:</strong> yes</p>
+<p><strong>Status:</strong> active</p>
+</section>
+<section class="concept" id="held">
+<h3>Held <code>held</code></h3>
+<p>The project holds the item back from publication pending review, for example a motion or a document that failed a quality or scope check. The source has the item; this dataset does not yet publish it.</p>
+<p><strong>Scope:</strong> Exclude from totals and averages; never count as zero or as an item that does not exist. Held items are absent from the published rows, so counts omit them until release.</p>
+<p><strong>Absence verified:</strong> no</p>
+<p><strong>Status:</strong> active</p>
+</section>
+<section class="concept" id="failed">
+<h3>Failed <code>failed</code></h3>
+<p>A pipeline step tried to produce this value and failed, so it is empty because of a processing error rather than because of the source.</p>
+<p><strong>Scope:</strong> Exclude from totals and averages; never count as zero, false or a negative outcome. The value may be recoverable by fixing and re-running the step.</p>
+<p><strong>Absence verified:</strong> no</p>
+<p><strong>Status:</strong> active</p>
+</section>
+<section class="concept" id="not_applicable">
+<h3>Not applicable <code>not_applicable</code></h3>
+<p>The field does not apply to this record, as the dataset documentation states, so no value is expected.</p>
+<p><strong>Scope:</strong> Exclude from totals and averages of that field; never count as zero or false. Use it only where the documentation says the field does not apply; otherwise use unknown.</p>
+<p><strong>Absence verified:</strong> yes</p>
+<p><strong>Status:</strong> active</p>
+</section>
+</body>
+</html>

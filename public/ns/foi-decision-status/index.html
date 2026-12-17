@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>FOI decision status — PublicInformation.ie</title>
+<link rel="alternate" type="application/json" title="FOI decision status (JSON)" href="../../vocabularies/foi-decision-status.json">
+<link rel="alternate" type="text/csv" title="FOI decision status (CSV)" href="../../vocabularies/foi-decision-status.csv">
+<link rel="describedby" type="application/ld+json" title="FOI decision status (CSVW metadata)" href="../../vocabularies/foi-decision-status.csv-metadata.json">
+<link rel="alternate" type="text/turtle" title="FOI decision status (Turtle)" href="../../vocabularies/foi-decision-status.ttl">
+<style>
+  body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+         max-width: 64rem; margin: 2rem auto; padding: 0 1rem; color: #1a1a1a; line-height: 1.6; }
+  a { color: #0645ad; text-decoration: none; }
+  section.concept { border-top: 1px solid #ddd; padding-top: 0.5rem; }
+  section.concept:target { background: #fffbe0; }
+  code { background: #f2f2f2; padding: 0.1em 0.35em; border-radius: 3px; }
+</style>
+</head>
+<body>
+<h1>FOI decision status</h1>
+<p class="lead">The nine canonical outcomes the pipeline assigns to the `decision_status` field of FOI disclosure logs. Each describes a category as public bodies report it, after the pipeline maps their wording to a canonical value; it is not a harmonised legal scale, and bodies differ in what they log under each outcome.</p>
+<p>Version 1.0.0 (active); steward: PublicInformation.ie; 9 terms. Every term has the URI <code>https://data.publicinformation.ie/ns/foi-decision-status#&lt;notation&gt;</code>.</p>
+<h2>Downloads</h2>
+<ul>
+  <li><a href="../../vocabularies/foi-decision-status.json">JSON</a></li>
+  <li><a href="../../vocabularies/foi-decision-status.csv">CSV</a> (<a href="../../vocabularies/foi-decision-status.csv-metadata.json">CSVW metadata</a>)</li>
+  <li><a href="../../vocabularies/foi-decision-status.ttl">Turtle (SKOS)</a></li>
+  <li><a href="../../vocabularies/foi-decision-status.md">Markdown</a></li>
+</ul>
+<h2>Terms</h2>
+<section class="concept" id="granted">
+<h3>Granted <code>granted</code></h3>
+<p>The body reports that the request was granted in full: the records sought were released.</p>
+<p><strong>Status:</strong> active</p>
+</section>
+<section class="concept" id="refused">
+<h3>Refused <code>refused</code></h3>
+<p>The body reports that the request was refused: access to the records was denied, whether on an exemption, because no records exist, or because the request was invalid.</p>
+<p><strong>Scope:</strong> Bodies log refusals for different reasons under this one label, so a count of Refused does not measure any single ground.</p>
+<p><strong>Status:</strong> active</p>
+</section>
+<section class="concept" id="part-granted">
+<h3>Part-Granted <code>part-granted</code></h3>
+<p>The body reports that the request was granted in part: some records or parts of records were released and others withheld.</p>
+<p><strong>Status:</strong> active</p>
+</section>
+<section class="concept" id="withdrawn">
+<h3>Withdrawn <code>withdrawn</code></h3>
+<p>The body reports that the request was withdrawn by the requester, or closed without a decision after the requester did not progress it.</p>
+<p><strong>Scope:</strong> Some bodies use this label when the request was withdrawn and dealt with outside FOI; the pipeline keeps those spellings under Withdrawn, and Handled outside of FOI is a separate category.</p>
+<p><strong>Status:</strong> active</p>
+</section>
+<section class="concept" id="handled-outside-of-foi">
+<h3>Handled outside of FOI <code>handled-outside-of-foi</code></h3>
+<p>The body reports that the request was dealt with outside the FOI process, for example because the information was provided informally or under another access regime.</p>
+<p><strong>Status:</strong> active</p>
+</section>
+<section class="concept" id="transferred">
+<h3>Transferred <code>transferred</code></h3>
+<p>The body reports that the request was transferred to another public body, so this body made no decision on it.</p>
+<p><strong>Status:</strong> active</p>
+</section>
+<section class="concept" id="deemed-refused">
+<h3>Deemed Refused <code>deemed-refused</code></h3>
+<p>The body reports that the request is treated as refused because no decision was given within the statutory time limit, or a required fee was not paid.</p>
+<p><strong>Scope:</strong> A deemed refusal is a lapse of time, not a decision on the merits; it is counted separately from Refused.</p>
+<p><strong>Status:</strong> active</p>
+</section>
+<section class="concept" id="personal">
+<h3>Personal <code>personal</code></h3>
+<p>The body logs the request only as a personal request, for the requester&#x27;s own records, without a published outcome.</p>
+<p><strong>Scope:</strong> Not a decision outcome: it records the type of request. The log carries no grant or refusal for these rows.</p>
+<p><strong>Status:</strong> active</p>
+</section>
+<section class="concept" id="unknown">
+<h3>Unknown <code>unknown</code></h3>
+<p>No final outcome is available in the log: the request is still open, extended, queried, on hold, or the status cell was blank or unusable.</p>
+<p><strong>Scope:</strong> Unknown is not a refusal and not a grant. Exclude it from outcome rates, as with any missingness state.</p>
+<p><strong>Status:</strong> active</p>
+</section>
+</body>
+</html>
