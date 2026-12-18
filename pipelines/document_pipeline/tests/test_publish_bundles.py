@@ -166,7 +166,7 @@ def test_index_json_matches_contract_shape_and_lists_one_document(
     _s, public_root = _publish(tmp_path, record, fetch_record, structure_record, assemble_dir)
 
     index = json.loads((public_root / "index.json").read_text())
-    assert index["version"] == CONTRACT_VERSION == "3.7.0"
+    assert index["version"] == CONTRACT_VERSION == "3.8.0"
     assert "generated_at" in index
     assert [d["doc_slug"] for d in index["documents"]] == [DOC]
     assert index["failed"] == []
@@ -1854,7 +1854,7 @@ def test_optional_files_do_not_change_toc_counts_or_builds_are_reproducible(
     assert toc["chapters"][0]["action_count"] is None
 
 
-# --- coverage.json and index coverage_flags (contract 3.7.0) -----------------
+# --- coverage.json and index coverage_flags (contract 3.8.0) -----------------
 
 COVERAGE_BYTES = (json.dumps({
     "doc_slug": DOC, "contract_version": CONTRACT_VERSION,
@@ -1953,3 +1953,171 @@ def test_index_coverage_flags_update_on_a_cached_entry_without_rebuilding(
     entry = json.loads((public_root / "index.json").read_text())["documents"][0]
     assert entry["coverage_flags"] == ["image_placeholders", "pages_gap"]
     assert (public_root / DOC / "bundle.tar.gz").read_bytes() == before
+
+
+# --- index.json series fields (change climate-action-plan-crosswalk-and-legacy-register) ---
+
+def test_index_entry_copies_role_reports_on_and_status_annex_url():
+    meta = {"doc_slug": "report-x", "title": "Report X", "publisher": "P",
+            "public_body_id": 1, "source_url": "https://example.org/x.pdf",
+            "published_date": "2026-07-29", "page_count": 1,
+            "detection_method": "flat", "source_sha256": "a" * 64,
+            "built_at": "2026-07-29T00:00:00Z", "chapters": []}
+    fetch = {"policy_id": "climate-action-plan", "policy_role": "progress-report"}
+    doc = {"role": "report", "reports_on": "climate-action-plan-2025-annex-of-actions",
+           "status_annex": {"url": "https://example.org/annex.xlsx", "format": "xlsx",
+                            "sha256": "b" * 64}}
+    entry = index_entry(fetch, meta, "report-x/bundle.tar.gz", "c" * 64, 10,
+                        document_entry=doc)
+    assert entry["role"] == "report"
+    assert entry["reports_on"] == ["climate-action-plan-2025-annex-of-actions"]
+    assert entry["status_annex_url"] == "https://example.org/annex.xlsx"
+
+
+def test_index_entry_publishes_nulls_when_document_has_no_series_fields():
+    meta = {"doc_slug": "doc-x", "title": "Doc X", "publisher": "P",
+            "public_body_id": 1, "source_url": "https://example.org/x.pdf",
+            "published_date": "2026-07-29", "page_count": 1,
+            "detection_method": "flat", "source_sha256": "a" * 64,
+            "built_at": "2026-07-29T00:00:00Z", "chapters": []}
+    entry = index_entry({"policy_id": "p", "policy_role": "primary"}, meta,
+                        "doc-x/bundle.tar.gz", "c" * 64, 10)
+    assert entry["role"] is None
+    assert entry["reports_on"] is None
+    assert entry["status_annex_url"] is None
+
+
+def test_index_entry_publishes_reports_on_list_in_curated_order():
+    meta = {"doc_slug": "report-x", "title": "Report X", "publisher": "P",
+            "public_body_id": 1, "source_url": "https://example.org/x.pdf",
+            "published_date": "2026-07-29", "page_count": 1,
+            "detection_method": "flat", "source_sha256": "a" * 64,
+            "built_at": "2026-07-29T00:00:00Z", "chapters": []}
+    doc = {"role": "report", "reports_on": ["plan-c", "plan-b"], "status_annex": None}
+    entry = index_entry({"policy_id": "p", "policy_role": "progress-report"}, meta,
+                        "report-x/bundle.tar.gz", "c" * 64, 10, document_entry=doc)
+    assert entry["reports_on"] == ["plan-c", "plan-b"]
+    assert entry["status_annex_url"] is None
+
+
+def test_process_uses_curated_document_entry_for_index_fields(
+        record, fetch_record, structure_record, assemble_dir, tmp_path):
+    step_dir = tmp_path / "publish_bundles"
+    step_dir.mkdir(parents=True, exist_ok=True)
+    public_root = tmp_path / "public" / "documents"
+    writer = IncrementalWriter(step_dir / "output.json", "publish_bundles",
+                               key_field="doc_slug", force=True)
+    process([record], {DOC: fetch_record}, {DOC: structure_record}, assemble_dir,
+            step_dir, public_root, writer,
+            documents_by_doc={DOC: {"role": "report", "reports_on": ["plan-a"],
+                                    "status_annex": {"url": "https://example.org/a.xlsx"}}})
+    writer.finalize()
+    index = json.loads((public_root / "index.json").read_text())
+    entry = index["documents"][0]
+    assert entry["role"] == "report"
+    assert entry["reports_on"] == ["plan-a"]
+    assert entry["status_annex_url"] == "https://example.org/a.xlsx"
+
+
+# --- crosswalk.json, changelog.json and action-register.json (contract 3.8.0) --
+
+CROSSWALK_BYTES = (json.dumps({
+    "from_doc": "plan-a", "to_doc": DOC, "contract_version": CONTRACT_VERSION,
+    "reviewed_on": "2026-12-18", "mappings": []},
+    indent=2, ensure_ascii=False) + "\n").encode("utf-8")
+CHANGELOG_BYTES = (json.dumps({
+    "from_doc": "plan-a", "to_doc": DOC, "contract_version": CONTRACT_VERSION,
+    "entries": []}, indent=2, ensure_ascii=False) + "\n").encode("utf-8")
+ACTION_REGISTER_BYTES = (json.dumps({
+    "series": "climate-action-plan", "newest_doc": DOC,
+    "contract_version": CONTRACT_VERSION, "dataset_version": "3.4.0",
+    "counts": {"complete": 0, "succeeded": 0, "reviewed-no-successor": 0,
+               "open": 0, "unreported": 0},
+    "unmatched_ids": [], "actions": []},
+    indent=2, ensure_ascii=False) + "\n").encode("utf-8")
+
+
+def _publish_with_series(tmp_path, record, fetch_record, structure_record, assemble_dir,
+                         *, crosswalk_bytes=CROSSWALK_BYTES,
+                         changelog_bytes=CHANGELOG_BYTES,
+                         action_register_bytes=ACTION_REGISTER_BYTES, force=True):
+    step_dir = tmp_path / "publish_bundles"
+    step_dir.mkdir(parents=True, exist_ok=True)
+    public_root = tmp_path / "public" / "documents"
+    writer = IncrementalWriter(step_dir / "output.json", "publish_bundles",
+                               key_field="doc_slug", force=force)
+    process([record], {DOC: fetch_record}, {DOC: structure_record}, assemble_dir,
+            step_dir, public_root, writer,
+            crosswalk_bytes_by_doc=({DOC: crosswalk_bytes} if crosswalk_bytes else {}),
+            changelog_bytes_by_doc=({DOC: changelog_bytes} if changelog_bytes else {}),
+            action_register_bytes_by_doc=(
+                {DOC: action_register_bytes} if action_register_bytes else {}))
+    writer.finalize()
+    return step_dir, public_root
+
+
+def test_series_files_are_in_the_tar_and_loose_with_identical_bytes(
+        record, fetch_record, structure_record, assemble_dir, tmp_path):
+    _s, public_root = _publish_with_series(
+        tmp_path, record, fetch_record, structure_record, assemble_dir)
+    members = _read_bundle(public_root)
+    for name, wanted in (("crosswalk.json", CROSSWALK_BYTES),
+                         ("changelog.json", CHANGELOG_BYTES),
+                         ("action-register.json", ACTION_REGISTER_BYTES)):
+        assert members[name] == wanted
+        assert (public_root / DOC / name).read_bytes() == wanted
+
+
+def test_a_document_without_series_files_has_none_anywhere(
+        record, fetch_record, structure_record, assemble_dir, tmp_path):
+    _s, public_root = _publish_with_series(
+        tmp_path, record, fetch_record, structure_record, assemble_dir,
+        crosswalk_bytes=None, changelog_bytes=None, action_register_bytes=None)
+    members = _read_bundle(public_root)
+    for name in ("crosswalk.json", "changelog.json", "action-register.json"):
+        assert name not in members
+        assert not (public_root / DOC / name).exists()
+
+
+def test_stale_loose_series_files_are_removed(
+        record, fetch_record, structure_record, assemble_dir, tmp_path):
+    _publish_with_series(tmp_path, record, fetch_record, structure_record, assemble_dir)
+    _s, public_root = _publish_with_series(
+        tmp_path, record, fetch_record, structure_record, assemble_dir,
+        crosswalk_bytes=None, changelog_bytes=None, action_register_bytes=None)
+    for name in ("crosswalk.json", "changelog.json", "action-register.json"):
+        assert not (public_root / DOC / name).exists()
+
+
+def test_resumed_run_repacks_when_a_series_file_changes(
+        record, fetch_record, structure_record, assemble_dir, tmp_path):
+    _publish_with_series(tmp_path, record, fetch_record, structure_record, assemble_dir)
+    changed = CHANGELOG_BYTES.replace(b"entries", b"entries")
+    changed = (json.dumps({"from_doc": "plan-a", "to_doc": DOC,
+                           "contract_version": CONTRACT_VERSION,
+                           "entries": [{"item_type": "chapter"}]},
+                          indent=2, ensure_ascii=False) + "\n").encode("utf-8")
+    _s, public_root = _publish_with_series(
+        tmp_path, record, fetch_record, structure_record, assemble_dir,
+        changelog_bytes=changed, force=False)
+    assert (public_root / DOC / "changelog.json").read_bytes() == changed
+    assert _read_bundle(public_root)["changelog.json"] == changed
+
+
+def test_index_json_does_not_leak_series_resume_hashes(
+        record, fetch_record, structure_record, assemble_dir, tmp_path):
+    _s, public_root = _publish_with_series(
+        tmp_path, record, fetch_record, structure_record, assemble_dir)
+    entry = json.loads((public_root / "index.json").read_text())["documents"][0]
+    for key in ("crosswalk_sha256", "changelog_sha256", "action_register_sha256"):
+        assert key not in entry
+
+
+def test_series_files_give_identical_tar_bytes(
+        record, fetch_record, structure_record, assemble_dir, tmp_path):
+    _s, first = _publish_with_series(
+        tmp_path / "one", record, fetch_record, structure_record, assemble_dir)
+    _s, second = _publish_with_series(
+        tmp_path / "two", record, fetch_record, structure_record, assemble_dir)
+    assert ((first / DOC / "bundle.tar.gz").read_bytes()
+            == (second / DOC / "bundle.tar.gz").read_bytes())

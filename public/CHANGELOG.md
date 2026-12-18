@@ -4,6 +4,23 @@ All notable changes to the Public Bodies dataset will be documented in this file
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
+## [documents 3.8.0] - 2026-12-18
+
+Additive (MINOR) bundle-contract change: `index.json` `version` 3.7.0 -> 3.8.0; 49 published documents and 2 held documents. No slug, section path or section HTML changes.
+
+### Added
+- `crosswalk.json` on the newer edition of the CAP 2025 -> CAP 2026/2027 pair (inside the bundle and loose, identical bytes): 27 mappings covering all 27 CAP 2025 and 13 CAP 2026/2027 chapter slugs (9 carried, 12 merged, 6 dropped), each with a stable `chapter_key`, `relation`, `reason` (for dropped mappings) and curated `note`; titles copied from published `meta.json`. Curated in `plan_crosswalks.yml` with strict load-time validation against both editions' chapters.
+- `changelog.json` on `climate-action-plan-2026-2027` (inside the bundle and loose, identical bytes): 567 deterministic entries built from published data — 27 chapter, 289 action (including the `EL/24/3` reprint due-date change Q3 2024 -> Q2 2024), 40 target and 211 term entries (including five drifted-term alias entries); no free-form prose. A missing source file yields an empty group.
+- `action-register.json` on `climate-action-plan-2026-2027` (inside the bundle and loose, identical bytes): 954 CAP actions across CAP23–CAP27 (annex and Plan-only; transport excluded), newest edition first then natural ID order; 110 report citations attached across 90 rows as `report_mentions` with `unmatched_ids: []`; reconciliation counts `complete` 376, `succeeded` 15, `reviewed-no-successor` 50, `open` 56, `unreported` 457. The register is a derived view of the actions release, never a dataset table; the legacy-report subset is a view filtered by its observation.
+- `index.json` `documents[]` entries carry `role`, `reports_on` (always null or a list; single curated slug becomes a one-item list) and `status_annex_url`; the legacy progress report entry shows its three annex slugs and the status-annex XLSX URL, and report entries without a status annex carry null.
+- New always-run step `build_series_files` after `extract_targets_glossary` and before `publish_bundles`, with its own README and tests; `publish_bundles` packs the three files and publishes loose copies with identical bytes. A release invariant in `transform_public_body_actions.py` fails the run without writing if the register rebuilt from the finished release differs from the published `action-register.json`.
+
+### Changed
+- All 49 published bundles are repacked under contract 3.8.0; `actions.json`, `targets.json`, `glossary.json`, `term-aliases.json` and `coverage.json` carry `contract_version` 3.8.0.
+- Curated lineage in `pipelines/actions_pipeline/action_relationships.yml`: 19 new lineage edges with evidence (8 `carried_forward_to`, 6 `split_into`, 3 `merged_into`, 2 `supersedes`, alongside the pre-existing `LU/25/1` carried-forward edge), plus 4 `references` and 2 `complements` reference edges, and 50 `reviewed_without_successor` records with evidence; all 64 open legacy-report actions (31 CAP25 annex, 33 CAP23/CAP24 annex) are now accounted for (14 succeeded, 50 reviewed-no-successor). The actions dataset relationship table grows from 164 to 189 relationships (content refresh in dataset 3.4.0; no schema change).
+- `document-bundle-contract.md` documents contract 3.8.0: the three series file URLs and §4 shapes, `index.json` `role`/`reports_on`/`status_annex_url` notes, and consumer migration notes (`legacy-register.json` is not published; filter register rows by the legacy report observation; missing series files are non-errors).
+- Baseline and curation evidence: `docs/analysis/2026-12-cap-legacy-reconciliation.md`, `docs/analysis/2026-12-cap-legacy-successor-candidates.md` and `docs/analysis/2026-12-cap-legacy-curation.md`; owner review of the crosswalk and legacy curation recorded 2026-12-18; the owner accepted the recommended defaults (including the develop-to-implement policy ruling).
+
 ## [documents 3.7.0] - 2026-12-18
 
 Additive (MINOR) bundle-contract change: `index.json` `version` 3.6.0 -> 3.7.0; 49 published documents and 2 held documents. No slug, section path or section HTML changes.

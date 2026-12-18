@@ -55,7 +55,7 @@ from typing import NoReturn
 
 from markdownify import MarkdownConverter
 
-from documents import load_documents
+from documents import load_curated_roles, load_documents
 from lib.cli_utils import add_doc_arg
 from lib.file_utils import (IncrementalWriter, append_error, append_errors, read_json,
                             write_json, write_status)
@@ -69,6 +69,8 @@ ACTIONS_STEP = "build_action_files"
 TARGETS_STEP = "extract_targets_glossary"
 # Where coverage.json is built before packing.
 COVERAGE_STEP = "build_coverage"
+# Where crosswalk.json / changelog.json / action-register.json are built.
+SERIES_STEP = "build_series_files"
 STEP_DIR = Path(__file__).parent
 
 # SemVer over the bundle contract (pipelines/document_pipeline/document-bundle-contract.md
@@ -98,7 +100,11 @@ STEP_DIR = Path(__file__).parent
 # `term-aliases.json`, all optional and packed inside the bundle and loose.
 # 3.7.0 (publish-document-coverage-manifest): every document gains
 # `coverage.json` (packed and loose) and `index.json` gains `coverage_flags`.
-CONTRACT_VERSION = "3.7.0"
+# 3.8.0 (climate-action-plan-crosswalk-and-legacy-register): the newer/newest
+# Plan edition gains `crosswalk.json`, `changelog.json` and
+# `action-register.json`; `index.json` documents gain `role`, `reports_on` and
+# `status_annex_url`.
+CONTRACT_VERSION = "3.8.0"
 
 # The bundle stylesheet (contract §4): written byte-identically as the
 # bundle's `style.css` and embedded in `full.html`. Sections-only since
@@ -575,10 +581,25 @@ def figure_count(meta: dict) -> int:
                 for a in s["assets"] if _FIGURE_ASSET_RE.match(a)})
 
 
+def _reports_on_list(value):
+    """`reports_on` as a list, or None when the document declares none."""
+    if value is None:
+        return None
+    if isinstance(value, str):
+        return [value]
+    return list(value)
+
+
 def index_entry(fetch_record: dict, meta: dict, bundle_rel_path: str,
-                bundle_sha256: str, bundle_bytes: int) -> dict:
+                bundle_sha256: str, bundle_bytes: int,
+                document_entry: dict | None = None) -> dict:
     """One `index.json` `documents[]` entry (contract §3)."""
     section_count = sum(len(c["sections"]) for c in meta["chapters"])
+    doc = document_entry if document_entry is not None else fetch_record
+    annex = doc.get("status_annex")
+    status_annex_url = (annex.get("url") if isinstance(annex, dict) else None)
+    if status_annex_url is None:
+        status_annex_url = doc.get("status_annex_url")
     return {
         "doc_slug": meta["doc_slug"],
         "title": meta["title"],
@@ -601,6 +622,12 @@ def index_entry(fetch_record: dict, meta: dict, bundle_rel_path: str,
         # publishes null rather than failing the whole index.
         "policy_id": fetch_record.get("policy_id"),
         "policy_role": fetch_record.get("policy_role"),
+        # Series place and report links, copied from the curated entry:
+        # `role` is the curated value (null when not stated), `reports_on`
+        # is null or a list, `status_annex_url` is the companion XLSX URL.
+        "role": doc.get("role"),
+        "reports_on": _reports_on_list(doc.get("reports_on")),
+        "status_annex_url": status_annex_url,
         # The companions exactly as this bundle's meta.json has them. Cached
         # in output.json so a resumed run can tell when they changed;
         # _write_index_json adds the watcher fields.
@@ -788,7 +815,10 @@ def bundle_entries(meta: dict, section_bodies: dict[str, str], asset_bytes: dict
                    coverage_bytes: bytes | None = None,
                    targets_bytes: bytes | None = None,
                    glossary_bytes: bytes | None = None,
-                   term_aliases_bytes: bytes | None = None) -> list[tuple[str, bytes]]:
+                   term_aliases_bytes: bytes | None = None,
+                   crosswalk_bytes: bytes | None = None,
+                   changelog_bytes: bytes | None = None,
+                   action_register_bytes: bytes | None = None) -> list[tuple[str, bytes]]:
     """The bundle's file list, sorted by path (contract §7: reproducibility).
     An optional JSON argument is the exact file: the tar member and the loose
     file carry the same bytes. Without it the member is absent."""
@@ -806,7 +836,10 @@ def bundle_entries(meta: dict, section_bodies: dict[str, str], asset_bytes: dict
                        ("coverage.json", coverage_bytes),
                        ("targets.json", targets_bytes),
                        ("glossary.json", glossary_bytes),
-                       ("term-aliases.json", term_aliases_bytes)):
+                       ("term-aliases.json", term_aliases_bytes),
+                       ("crosswalk.json", crosswalk_bytes),
+                       ("changelog.json", changelog_bytes),
+                       ("action-register.json", action_register_bytes)):
         if data is not None:
             entries[name] = data
     for path, body in section_bodies.items():
@@ -912,6 +945,16 @@ def _load_coverage_flags(steps_dir: Path) -> dict:
     results = read_json(path).get("results", [])
     return {r["doc_slug"]: list(r.get("coverage_flags") or [])
             for r in results if "doc_slug" in r}
+
+
+def _load_series_bytes(steps_dir: Path, slugs: list, filename: str) -> dict:
+    """doc_slug -> exact bytes of one build_series_files output file."""
+    found = {}
+    for slug in slugs:
+        path = Path(steps_dir) / SERIES_STEP / slug / filename
+        if path.is_file():
+            found[slug] = path.read_bytes()
+    return found
 
 
 def _sha256_or_none(data: bytes | None) -> str | None:
@@ -1089,7 +1132,11 @@ def _write_document(record: dict, fetch_record: dict, structure_record: dict | N
                     targets_bytes: bytes | None = None,
                     glossary_bytes: bytes | None = None,
                     term_aliases_bytes: bytes | None = None,
-                    step_dir: Path | None = None) -> dict:
+                    crosswalk_bytes: bytes | None = None,
+                    changelog_bytes: bytes | None = None,
+                    action_register_bytes: bytes | None = None,
+                    step_dir: Path | None = None,
+                    document_entry: dict | None = None) -> dict:
     """Build and write one document's bundle + loose files. Returns the
     index.json entry. Raises on any problem — the caller isolates failures
     per document. Raises SlugSetChangedError before writing anything when
@@ -1140,7 +1187,10 @@ def _write_document(record: dict, fetch_record: dict, structure_record: dict | N
                              toc=toc, actions_bytes=actions_bytes,
                              coverage_bytes=coverage_bytes,
                              targets_bytes=targets_bytes, glossary_bytes=glossary_bytes,
-                             term_aliases_bytes=term_aliases_bytes)
+                             term_aliases_bytes=term_aliases_bytes,
+                             crosswalk_bytes=crosswalk_bytes,
+                             changelog_bytes=changelog_bytes,
+                             action_register_bytes=action_register_bytes)
     bundle = build_bundle_bytes(entries)
     bundle_sha256 = hashlib.sha256(bundle).hexdigest()
 
@@ -1159,7 +1209,10 @@ def _write_document(record: dict, fetch_record: dict, structure_record: dict | N
                        ("coverage.json", coverage_bytes),
                        ("targets.json", targets_bytes),
                        ("glossary.json", glossary_bytes),
-                       ("term-aliases.json", term_aliases_bytes)):
+                       ("term-aliases.json", term_aliases_bytes),
+                       ("crosswalk.json", crosswalk_bytes),
+                       ("changelog.json", changelog_bytes),
+                       ("action-register.json", action_register_bytes)):
         path = doc_root / name
         if data is not None:
             path.write_bytes(data)
@@ -1168,13 +1221,17 @@ def _write_document(record: dict, fetch_record: dict, structure_record: dict | N
 
     entry = index_entry(fetch_record, meta,
                         bundle_rel_path=f"{doc_slug}/bundle.tar.gz",
-                        bundle_sha256=bundle_sha256, bundle_bytes=len(bundle))
+                        bundle_sha256=bundle_sha256, bundle_bytes=len(bundle),
+                        document_entry=document_entry)
     # Resume state only: process() compares it to spot a changed actions.json.
     # _write_index_json drops it, so index.json keeps its contract shape.
     entry["actions_sha256"] = _sha256_or_none(actions_bytes)
     entry["targets_sha256"] = _sha256_or_none(targets_bytes)
     entry["glossary_sha256"] = _sha256_or_none(glossary_bytes)
     entry["term_aliases_sha256"] = _sha256_or_none(term_aliases_bytes)
+    entry["crosswalk_sha256"] = _sha256_or_none(crosswalk_bytes)
+    entry["changelog_sha256"] = _sha256_or_none(changelog_bytes)
+    entry["action_register_sha256"] = _sha256_or_none(action_register_bytes)
     return entry
 
 
@@ -1239,7 +1296,9 @@ def process(records, fetched_by_doc, structures_by_doc, assemble_dir,
            actions_by_doc=None, section_titles_by_doc=None,
            actions_bytes_by_doc=None, coverage_bytes_by_doc=None,
            coverage_by_doc=None, targets_bytes_by_doc=None,
-           glossary_bytes_by_doc=None, term_aliases_bytes_by_doc=None):
+           glossary_bytes_by_doc=None, term_aliases_bytes_by_doc=None,
+           crosswalk_bytes_by_doc=None, changelog_bytes_by_doc=None,
+           action_register_bytes_by_doc=None, documents_by_doc=None):
     """Pack every publishable document into a bundle and (re)write
     `public/documents/index.json` from the full accumulated result set.
 
@@ -1277,6 +1336,10 @@ def process(records, fetched_by_doc, structures_by_doc, assemble_dir,
     targets_bytes_by_doc = targets_bytes_by_doc or {}
     glossary_bytes_by_doc = glossary_bytes_by_doc or {}
     term_aliases_bytes_by_doc = term_aliases_bytes_by_doc or {}
+    crosswalk_bytes_by_doc = crosswalk_bytes_by_doc or {}
+    changelog_bytes_by_doc = changelog_bytes_by_doc or {}
+    action_register_bytes_by_doc = action_register_bytes_by_doc or {}
+    documents_by_doc = documents_by_doc or {}
     wanted = {r["doc_slug"]: meta_companions((companions_by_doc or {}).get(r["doc_slug"]),
                                              actions_by_doc.get(r["doc_slug"]))
               for r in records}
@@ -1291,7 +1354,13 @@ def process(records, fetched_by_doc, structures_by_doc, assemble_dir,
                   or r.get("glossary_sha256")
                   != _sha256_or_none(glossary_bytes_by_doc.get(r["doc_slug"]))
                   or r.get("term_aliases_sha256")
-                  != _sha256_or_none(term_aliases_bytes_by_doc.get(r["doc_slug"])))}
+                  != _sha256_or_none(term_aliases_bytes_by_doc.get(r["doc_slug"]))
+                  or r.get("crosswalk_sha256")
+                  != _sha256_or_none(crosswalk_bytes_by_doc.get(r["doc_slug"]))
+                  or r.get("changelog_sha256")
+                  != _sha256_or_none(changelog_bytes_by_doc.get(r["doc_slug"]))
+                  or r.get("action_register_sha256")
+                  != _sha256_or_none(action_register_bytes_by_doc.get(r["doc_slug"])))}
     if stale:
         writer.results = [r for r in writer.results if r.get("doc_slug") not in stale]
         writer.processed_keys -= stale
@@ -1360,7 +1429,11 @@ def process(records, fetched_by_doc, structures_by_doc, assemble_dir,
                 targets_bytes=targets_bytes_by_doc.get(slug),
                 glossary_bytes=glossary_bytes_by_doc.get(slug),
                 term_aliases_bytes=term_aliases_bytes_by_doc.get(slug),
-                step_dir=step_dir)
+                crosswalk_bytes=crosswalk_bytes_by_doc.get(slug),
+                changelog_bytes=changelog_bytes_by_doc.get(slug),
+                action_register_bytes=action_register_bytes_by_doc.get(slug),
+                step_dir=step_dir,
+                document_entry=documents_by_doc.get(slug))
         except SlugSetChangedError as e:
             # Design D8: the existing published directory stays untouched.
             # Recording the document as failed (not merely unprocessed) keeps
@@ -1425,7 +1498,9 @@ def _write_index_json(results: list, public_root: Path, companions_by_doc: dict 
     def entry(r):
         out = {k: v for k, v in r.items()
                if k not in ("status", "actions_sha256", "targets_sha256",
-                            "glossary_sha256", "term_aliases_sha256")}
+                            "glossary_sha256", "term_aliases_sha256",
+                            "crosswalk_sha256", "changelog_sha256",
+                            "action_register_sha256")}
         slug = r["doc_slug"]
         base = (r["companions"] if r["status"] == "published" and "companions" in r
                 else companions_by_doc.get(slug, []))
@@ -1485,6 +1560,11 @@ def main():
     # an edit reaches meta.json without a forced re-fetch; check results come
     # from check_companions, which runs just before this step.
     documents = load_documents()
+    curated_roles = load_curated_roles()
+    documents_by_doc = {
+        d["doc_slug"]: {**d, "role": curated_roles.get(d["doc_slug"])}
+        for d in documents
+    }
     companions_by_doc = {d["doc_slug"]: d["companions"] or [] for d in documents}
     section_titles_by_doc = {d["doc_slug"]: d.get("section_titles") or {} for d in documents}
     checks_by_doc = _index_by_doc(steps_dir / "check_companions" / "output.json")
@@ -1496,6 +1576,10 @@ def main():
     term_aliases_bytes_by_doc = _load_optional_bytes(steps_dir, slugs, "term-aliases.json")
     coverage_bytes_by_doc = _load_coverage_bytes(steps_dir, slugs)
     coverage_by_doc = _load_coverage_flags(steps_dir)
+    crosswalk_bytes_by_doc = _load_series_bytes(steps_dir, slugs, "crosswalk.json")
+    changelog_bytes_by_doc = _load_series_bytes(steps_dir, slugs, "changelog.json")
+    action_register_bytes_by_doc = _load_series_bytes(
+        steps_dir, slugs, "action-register.json")
 
     public_root = args.public_root or (step_dir.parents[3] / "public" / "documents")
 
@@ -1525,7 +1609,11 @@ def main():
                 targets_bytes_by_doc=targets_bytes_by_doc,
                 glossary_bytes_by_doc=glossary_bytes_by_doc,
                 term_aliases_bytes_by_doc=term_aliases_bytes_by_doc,
-                section_titles_by_doc=section_titles_by_doc)
+                crosswalk_bytes_by_doc=crosswalk_bytes_by_doc,
+                changelog_bytes_by_doc=changelog_bytes_by_doc,
+                action_register_bytes_by_doc=action_register_bytes_by_doc,
+                section_titles_by_doc=section_titles_by_doc,
+                documents_by_doc=documents_by_doc)
     except PublishGuardError as e:
         # process() has already appended these to errors.json.
         _exit_refused(e.errors)
