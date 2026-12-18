@@ -67,6 +67,8 @@ STEP_NAME = "publish_bundles"
 ACTIONS_STEP = "build_action_files"
 # Where targets.json / glossary.json / term-aliases.json are built before packing.
 TARGETS_STEP = "extract_targets_glossary"
+# Where coverage.json is built before packing.
+COVERAGE_STEP = "build_coverage"
 STEP_DIR = Path(__file__).parent
 
 # SemVer over the bundle contract (pipelines/document_pipeline/document-bundle-contract.md
@@ -94,7 +96,9 @@ STEP_DIR = Path(__file__).parent
 # 3.6.0 (publish-plan-targets-and-glossary): a Plan edition may gain
 # `targets.json` and `glossary.json`, and the newest Plan edition gains
 # `term-aliases.json`, all optional and packed inside the bundle and loose.
-CONTRACT_VERSION = "3.6.0"
+# 3.7.0 (publish-document-coverage-manifest): every document gains
+# `coverage.json` (packed and loose) and `index.json` gains `coverage_flags`.
+CONTRACT_VERSION = "3.7.0"
 
 # The bundle stylesheet (contract §4): written byte-identically as the
 # bundle's `style.css` and embedded in `full.html`. Sections-only since
@@ -781,6 +785,7 @@ def bundle_entries(meta: dict, section_bodies: dict[str, str], asset_bytes: dict
                    llms_txt: str, full_html: str, full_md: str,
                    toc: dict | None = None,
                    actions_bytes: bytes | None = None,
+                   coverage_bytes: bytes | None = None,
                    targets_bytes: bytes | None = None,
                    glossary_bytes: bytes | None = None,
                    term_aliases_bytes: bytes | None = None) -> list[tuple[str, bytes]]:
@@ -798,6 +803,7 @@ def bundle_entries(meta: dict, section_bodies: dict[str, str], asset_bytes: dict
         "style.css": STYLESHEET.encode("utf-8"),
     }
     for name, data in (("actions.json", actions_bytes),
+                       ("coverage.json", coverage_bytes),
                        ("targets.json", targets_bytes),
                        ("glossary.json", glossary_bytes),
                        ("term-aliases.json", term_aliases_bytes)):
@@ -887,6 +893,25 @@ def _load_optional_bytes(steps_dir: Path, slugs: list, filename: str) -> dict:
         if path.is_file():
             found[slug] = path.read_bytes()
     return found
+
+def _load_coverage_bytes(steps_dir: Path, slugs: list) -> dict:
+    """doc_slug -> exact bytes of its coverage.json from COVERAGE_STEP."""
+    found = {}
+    for slug in slugs:
+        path = Path(steps_dir) / COVERAGE_STEP / slug / "coverage.json"
+        if path.is_file():
+            found[slug] = path.read_bytes()
+    return found
+
+
+def _load_coverage_flags(steps_dir: Path) -> dict:
+    """doc_slug -> list of coverage_flags from build_coverage/output.json."""
+    path = Path(steps_dir) / COVERAGE_STEP / "output.json"
+    if not path.is_file():
+        return {}
+    results = read_json(path).get("results", [])
+    return {r["doc_slug"]: list(r.get("coverage_flags") or [])
+            for r in results if "doc_slug" in r}
 
 
 def _sha256_or_none(data: bytes | None) -> str | None:
@@ -1060,6 +1085,7 @@ def _write_document(record: dict, fetch_record: dict, structure_record: dict | N
                     section_titles: dict | None = None,
                     actions_doc: dict | None = None,
                     actions_bytes: bytes | None = None,
+                    coverage_bytes: bytes | None = None,
                     targets_bytes: bytes | None = None,
                     glossary_bytes: bytes | None = None,
                     term_aliases_bytes: bytes | None = None,
@@ -1112,6 +1138,7 @@ def _write_document(record: dict, fetch_record: dict, structure_record: dict | N
     full_html = wrap_full_html(fragment, meta)
     entries = bundle_entries(meta, section_bodies, asset_bytes, llms_txt, full_html, full_md,
                              toc=toc, actions_bytes=actions_bytes,
+                             coverage_bytes=coverage_bytes,
                              targets_bytes=targets_bytes, glossary_bytes=glossary_bytes,
                              term_aliases_bytes=term_aliases_bytes)
     bundle = build_bundle_bytes(entries)
@@ -1129,6 +1156,7 @@ def _write_document(record: dict, fetch_record: dict, structure_record: dict | N
     (doc_root / "full.md").write_text(full_md, encoding="utf-8")
     _write_section_markdowns(doc_root, meta, section_bodies)
     for name, data in (("actions.json", actions_bytes),
+                       ("coverage.json", coverage_bytes),
                        ("targets.json", targets_bytes),
                        ("glossary.json", glossary_bytes),
                        ("term-aliases.json", term_aliases_bytes)):
@@ -1209,7 +1237,8 @@ def process(records, fetched_by_doc, structures_by_doc, assemble_dir,
            step_dir, public_root, writer, doc_slug=None, verbose=False,
            allow_slug_changes=False, companions_by_doc=None, checks_by_doc=None,
            actions_by_doc=None, section_titles_by_doc=None,
-           actions_bytes_by_doc=None, targets_bytes_by_doc=None,
+           actions_bytes_by_doc=None, coverage_bytes_by_doc=None,
+           coverage_by_doc=None, targets_bytes_by_doc=None,
            glossary_bytes_by_doc=None, term_aliases_bytes_by_doc=None):
     """Pack every publishable document into a bundle and (re)write
     `public/documents/index.json` from the full accumulated result set.
@@ -1243,6 +1272,8 @@ def process(records, fetched_by_doc, structures_by_doc, assemble_dir,
     # rebuild any in-scope document whose companions changed (D3, task 3.1).
     actions_by_doc = actions_by_doc or {}
     actions_bytes_by_doc = actions_bytes_by_doc or {}
+    coverage_bytes_by_doc = coverage_bytes_by_doc or {}
+    coverage_by_doc = coverage_by_doc or {}
     targets_bytes_by_doc = targets_bytes_by_doc or {}
     glossary_bytes_by_doc = glossary_bytes_by_doc or {}
     term_aliases_bytes_by_doc = term_aliases_bytes_by_doc or {}
@@ -1325,6 +1356,7 @@ def process(records, fetched_by_doc, structures_by_doc, assemble_dir,
                 section_titles=(section_titles_by_doc or {}).get(slug),
                 actions_doc=actions_by_doc.get(slug),
                 actions_bytes=actions_bytes_by_doc.get(slug),
+                coverage_bytes=coverage_bytes_by_doc.get(slug),
                 targets_bytes=targets_bytes_by_doc.get(slug),
                 glossary_bytes=glossary_bytes_by_doc.get(slug),
                 term_aliases_bytes=term_aliases_bytes_by_doc.get(slug),
@@ -1360,7 +1392,8 @@ def process(records, fetched_by_doc, structures_by_doc, assemble_dir,
     # Backstop for what this run wrote.
     verify_index()
 
-    _write_index_json(writer.results, public_root, wanted, checks_by_doc or {})
+    _write_index_json(writer.results, public_root, wanted, checks_by_doc or {},
+                      coverage_by_doc)
 
     # General orphan-prune (contract §3, "never half-published"): remove any
     # public_root subdirectory that isn't a slug in the index we just wrote.
@@ -1369,8 +1402,17 @@ def process(records, fetched_by_doc, structures_by_doc, assemble_dir,
     _prune_orphaned_doc_dirs(public_root, valid_slugs, step_dir)
 
 
+def _coverage_flags(value) -> list:
+    if isinstance(value, dict):
+        value = value.get("coverage_flags") or []
+    if not isinstance(value, (list, tuple, set)):
+        return []
+    return sorted({str(flag) for flag in value if flag})
+
+
 def _write_index_json(results: list, public_root: Path, companions_by_doc: dict | None = None,
-                      checks_by_doc: dict | None = None) -> None:
+                      checks_by_doc: dict | None = None,
+                      coverage_by_doc: dict | None = None) -> None:
     """Write index.json and index.html. Every entry's `companions` is
     overlaid here, not cached, so the latest check shows even when no bundle
     was rebuilt (design D3). A published entry keeps the companions its
@@ -1378,6 +1420,7 @@ def _write_index_json(results: list, public_root: Path, companions_by_doc: dict 
     so a held document still lists a pending annex."""
     companions_by_doc = companions_by_doc or {}
     checks_by_doc = checks_by_doc or {}
+    coverage_by_doc = coverage_by_doc or {}
 
     def entry(r):
         out = {k: v for k, v in r.items()
@@ -1387,6 +1430,7 @@ def _write_index_json(results: list, public_root: Path, companions_by_doc: dict 
         base = (r["companions"] if r["status"] == "published" and "companions" in r
                 else companions_by_doc.get(slug, []))
         out["companions"] = index_companions(base, checks_by_doc.get(slug))
+        out["coverage_flags"] = _coverage_flags(coverage_by_doc.get(slug))
         return out
 
     published = sorted((r for r in results if r["status"] == "published"),
@@ -1450,6 +1494,8 @@ def main():
     targets_bytes_by_doc = _load_optional_bytes(steps_dir, slugs, "targets.json")
     glossary_bytes_by_doc = _load_optional_bytes(steps_dir, slugs, "glossary.json")
     term_aliases_bytes_by_doc = _load_optional_bytes(steps_dir, slugs, "term-aliases.json")
+    coverage_bytes_by_doc = _load_coverage_bytes(steps_dir, slugs)
+    coverage_by_doc = _load_coverage_flags(steps_dir)
 
     public_root = args.public_root or (step_dir.parents[3] / "public" / "documents")
 
@@ -1474,6 +1520,8 @@ def main():
                 companions_by_doc=companions_by_doc, checks_by_doc=checks_by_doc,
                 actions_by_doc=actions_by_doc,
                 actions_bytes_by_doc=actions_bytes_by_doc,
+                coverage_bytes_by_doc=coverage_bytes_by_doc,
+                coverage_by_doc=coverage_by_doc,
                 targets_bytes_by_doc=targets_bytes_by_doc,
                 glossary_bytes_by_doc=glossary_bytes_by_doc,
                 term_aliases_bytes_by_doc=term_aliases_bytes_by_doc,

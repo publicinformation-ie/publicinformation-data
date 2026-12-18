@@ -108,7 +108,7 @@ def test_published_plan_targets_and_glossary_files_match_bundle_and_rules():
             loose = (docs / slug / name).read_bytes()
             assert members[name] == loose
         targets = json.loads((docs / slug / "targets.json").read_text())
-        assert targets["contract_version"] == "3.6.0"
+        assert targets["contract_version"] == "3.7.0"
         assert all(row["value"] is None for row in targets["targets"]
                    if row["confidence"] == "low")
 
@@ -131,3 +131,44 @@ def test_published_plan_targets_and_glossary_files_match_bundle_and_rules():
     assert {a["key"] for a in aliases["aliases"]} >= {
         "private-wires", "microgeneration", "zero-emission-gas",
         "inhibited-urea-replacement", "district-heating-capacity-words"}
+
+
+def test_published_coverage_manifests_match_bundles_and_index_flags():
+    import tarfile
+    from steps.build_coverage.process import coverage_flags
+
+    docs = INDEX.parent
+    index = json.loads(INDEX.read_text(encoding="utf-8"))
+    assert index["version"] == "3.7.0"
+    for entry in index["documents"]:
+        slug = entry["doc_slug"]
+        loose = (docs / slug / "coverage.json").read_bytes()
+        with tarfile.open(docs / slug / "bundle.tar.gz") as tar:
+            members = {m.name: tar.extractfile(m).read()
+                       for m in tar.getmembers() if m.isfile()}
+        assert members["coverage.json"] == loose, slug
+        manifest = json.loads(loose)
+        assert manifest["doc_slug"] == slug
+        assert manifest["contract_version"] == "3.7.0"
+        assert entry["coverage_flags"] == coverage_flags(manifest), slug
+    for entry in index["failed"]:
+        assert entry["coverage_flags"] == []
+
+    for slug in ("climate-action-plan-2024-q3-q4-progress-report",
+                 "climate-action-plan-2025-q1-progress-report",
+                 "climate-action-plan-2025-q2-q3-progress-report",
+                 "climate-action-plan-2025-q4-progress-report"):
+        manifest = json.loads((docs / slug / "coverage.json").read_text())
+        assert manifest["parts"][0]["status"] == "absent-in-source"
+        entry = next(e for e in index["documents"] if e["doc_slug"] == slug)
+        assert "part_absent_in_source" in entry["coverage_flags"]
+
+    cap24 = json.loads((docs / "climate-action-plan-2024" / "coverage.json").read_text())
+    assert cap24["parts"][0]["label"] == "Appendix 1 Sectoral Emissions Graphics"
+    assert cap24["parts"][0]["status"] == "present"
+    for slug, expected in (("climate-action-plan-2025-annex-of-actions", 82),
+                           ("climate-action-plan-2024-annex-of-actions", 126),
+                           ("climate-action-plan-2026-2027", 107)):
+        actions = json.loads((docs / slug / "coverage.json").read_text())["actions"]
+        assert (actions["expected"], actions["extracted"]) == (expected, expected)
+        assert actions["missing_ids"] == []

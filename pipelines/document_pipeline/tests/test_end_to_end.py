@@ -42,7 +42,7 @@ FIXTURE_PDF = PIPELINE_SRC / "tests" / "fixtures" / "fixture.pdf"
 STEPS = ("fetch_pdfs", "extract_pages", "ocr_pages", "detect_structure", "extract_figures",
          "clean_text", "extract_actions", "assemble_sections",
          "convert_pdfs", "detect_graphic_pages", "rasterise_graphic_pages", "assemble_html",
-         "publish_bundles")
+         "build_coverage", "publish_bundles")
 # convert_pdfs would run a local layout-model converter. This chain never does:
 # `_seed_conversion_cache` pre-writes the cache entry convert_pdfs looks up (keyed by
 # the fixture PDF's sha256 and the pinned converter version and config hash), so
@@ -152,7 +152,8 @@ def fixture_run(tmp_path_factory):
                    "assemble_sections": "clean_text", "convert_pdfs": "fetch_pdfs",
                    "detect_graphic_pages": "extract_pages",
                    "rasterise_graphic_pages": "detect_graphic_pages",
-                   "assemble_html": "convert_pdfs", "publish_bundles": "assemble_html"}
+                   "assemble_html": "convert_pdfs", "build_coverage": "assemble_html",
+                   "publish_bundles": "assemble_html"}
     for step in STEPS:
         step_dir = steps_dir / step
         out = step_dir / "output.json"
@@ -204,7 +205,7 @@ def test_all_chain_steps_exit_zero(fixture_run):
 def test_index_json_lists_the_fixture_document_with_its_page_count(fixture_run):
     public_root = _public_root(fixture_run)
     index = json.loads((public_root / "index.json").read_text(encoding="utf-8"))
-    assert index["version"] == "3.6.0"
+    assert index["version"] == "3.7.0"
     assert index["failed"] == []
     (entry,) = [d for d in index["documents"] if d["doc_slug"] == DOC_SLUG]
     assert entry["page_count"] == 4
@@ -216,6 +217,7 @@ def test_bundle_unpacks_and_every_meta_json_path_resolves(fixture_run):
     members = _read_bundle(public_root)
 
     assert "meta.json" in members
+    assert "coverage.json" in members
     assert "style.css" in members  # contract 3.0.0+ (sections-only since 3.1.0)
     assert members["full.html"].decode().startswith("<!DOCTYPE html>")
     meta = json.loads(members["meta.json"])
@@ -295,6 +297,7 @@ def test_same_inputs_give_the_same_bundle_sha256_twice_with_repairs_on(fixture_r
            "PYTHONPATH": f"{pipeline_copy}{os.pathsep}{REPO_ROOT / 'src'}"}
     steps_dir = pipeline_copy / "steps"
     for step, input_step in (("assemble_html", "convert_pdfs"),
+                             ("build_coverage", "assemble_html"),
                              ("publish_bundles", "assemble_html")):
         step_dir = steps_dir / step
         cmd = [sys.executable, str(step_dir / "process.py"),
