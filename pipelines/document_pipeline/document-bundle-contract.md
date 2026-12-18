@@ -2,7 +2,7 @@
 
 **Date:** 2026-08-10
 **Status:** Authoritative. Both repos plan against this file. Current contract
-version: **3.7.0** (2026-12-18). Earlier versions are in section 8.
+version: **3.8.0** (2026-12-18). Earlier versions are in section 8.
 **Producer:** `publicinformation-data`, `pipelines/document_pipeline/steps/publish_bundles/`
 **Consumer:** `publicinformation-web`, a new `scripts/seed/documents.ts` stage
 
@@ -46,6 +46,9 @@ https://data.publicinformation.ie/documents/<doc-slug>/coverage.json
 https://data.publicinformation.ie/documents/<doc-slug>/targets.json
 https://data.publicinformation.ie/documents/<doc-slug>/glossary.json
 https://data.publicinformation.ie/documents/<doc-slug>/term-aliases.json
+https://data.publicinformation.ie/documents/<doc-slug>/crosswalk.json
+https://data.publicinformation.ie/documents/<doc-slug>/changelog.json
+https://data.publicinformation.ie/documents/<doc-slug>/action-register.json
 https://data.publicinformation.ie/documents/<doc-slug>/sections/<chapter-slug>/<section-slug>.md
 ```
 
@@ -60,12 +63,13 @@ images. One archive per document, rather than thousands of loose files, because:
 - `bundle_sha256` in `index.json` gives the seed a cheap skip-if-unchanged check.
 
 `llms.txt`, `full.md`, `full.html`, `toc.json`, `coverage.json` and the optional
-files (`actions.json`, `targets.json`, `glossary.json`, `term-aliases.json`) are
+files (`actions.json`, `targets.json`, `glossary.json`, `term-aliases.json`,
+`crosswalk.json`, `changelog.json`, `action-register.json`) are
 published **both** inside the bundle and as loose files at the URLs above, so an
 LLM or crawler can fetch them without unpacking. An optional file exists only
 when the document qualifies for it (section 4); otherwise the loose URL returns
 not found. `coverage.json` is published for every document from 3.7.0; a bundle
-built before 3.7.0 lacks it and consumers treat it as no coverage published. The `full.md` URL is unchanged from 1.x. Per-section
+built before 3.7.0 lacks it and consumers treat it as no coverage published. `crosswalk.json`, `changelog.json` and `action-register.json` are published from 3.8.0 on the applicable newer/newest Plan edition; a missing file means the publish is older or the document is not a crosswalk's `to_doc`. The `full.md` URL is unchanged from 1.x. Per-section
 Markdown (`.md`) is published **loose only** at the path named by the section's
 `md_file` (`sections/<chapter-slug>/<section-slug>.md`); it is never inside the
 bundle.
@@ -79,7 +83,7 @@ fail to build.
 
 ```json
 {
-  "version": "3.7.0",
+  "version": "3.8.0",
   "generated_at": "2026-08-10T09:14:22Z",
   "documents": [
     {
@@ -101,6 +105,9 @@ fail to build.
       "built_at": "2026-08-10T09:12:07Z",
       "policy_id": "greater-dublin-area-transport-strategy",
       "policy_role": "primary",
+      "role": null,
+      "reports_on": null,
+      "status_annex_url": null,
       "coverage_flags": [],
       "companions": [
         {
@@ -144,6 +151,9 @@ fail to build.
 | `source_sha256` | sha256 of the original PDF. Lets the site prove provenance. |
 | `policy_id` | Optional, nullable string. Slug of the policy this document belongs to in the `transport-policies` dataset. |
 | `policy_role` | Optional, nullable. One of `primary`, `action-plan`, `progress-report`: the document's capacity within its policy. |
+| `role` | (3.8.0) Nullable. The curated series role, `plan` or `report`; null when the curated entry states no role. Copied from `documents.yml`; never inferred. |
+| `reports_on` | (3.8.0) Nullable. On a report, a list of doc slugs of the Plans/annexes it reports on in curated order; a single curated slug is published as a one-item list. Null on a plan or when not declared. A listed held plan is still named here and is found in `failed[]`. |
+| `status_annex_url` | (3.8.0) Nullable. The declared `status_annex` URL (the companion XLSX) of a progress report, or null when it has none. |
 | `coverage_flags` | (3.7.0) Present on every `documents[]` and `failed[]` entry, sorted, possibly empty. Short codes derived from `coverage.json`: `actions_missing`, `image_placeholders`, `pages_gap`, `part_absent_in_source`, `part_missing`, `part_unverified`, `sections_missing` (§4 `coverage.json`). A failed entry or a document with no coverage result has `[]`. The index is overlaid from the latest coverage result even when the bundle was not rebuilt. |
 | `companions` | (3.2.0) Present on every `documents[]` and `failed[]` entry, possibly empty. Documents that this document refers to but that are separate documents, such as an Annex of Actions its publisher has not released yet. Each object has the `meta.json` companion fields (§4) plus `last_checked_at` and `check_outcome`. A held document still lists its companions in `failed[]`. |
 | companion `last_checked_at` | (3.2.0) Nullable ISO-8601 timestamp of the data side's latest automated check of `landing_url`, successful or not. Null when the companion was never checked or is `published`. Changes on most runs; it is **only** in `index.json`, never in `meta.json`, so it never changes `bundle_sha256`. |
@@ -165,6 +175,9 @@ coverage.json       (every published document from 3.7.0)
 targets.json        (only when the document has extracted target rows)
 glossary.json       (only when the document has a glossary section)
 term-aliases.json   (newest Plan edition only)
+crosswalk.json      (a crosswalk's newer Plan edition only, from 3.8.0)
+changelog.json      (a crosswalk's newer Plan edition only, from 3.8.0)
+action-register.json (the newest Plan edition only, from 3.8.0)
 llms.txt
 full.html
 full.md
@@ -175,10 +188,10 @@ assets/<asset-id>.webp
 
 A bundle contains these files and nothing else. `coverage.json` is present on
 every document published from 3.7.0; older bundles may lack it, which means no
-coverage was published and is never an error. The four conditional files
-(`actions.json`, `targets.json`, `glossary.json`, `term-aliases.json`) are
-optional members; a missing optional file means "none published" and is never
-an error. In particular a 3.x bundle has
+coverage was published and is never an error. The conditional files
+(`actions.json`, `targets.json`, `glossary.json`, `term-aliases.json`,
+`crosswalk.json`, `changelog.json`, `action-register.json`) are optional
+members; a missing optional file means "none published" and is never an error. In particular a 3.x bundle has
 **no** `sections/**/*.md`; every section file listed in `meta.json` ends in
 `.html` and exists in the bundle, and `style.css` exists at the bundle root.
 Per-section Markdown is published loose beside the bundle only (section §2 and
@@ -329,7 +342,7 @@ and there are no timestamps, so builds are reproducible. It carries no assets.
   "doc_slug": "gda-transport-strategy-2022-2042",
   "title": "Greater Dublin Area Transport Strategy 2022–2042",
   "page_count": 412,
-  "contract_version": "3.7.0",
+  "contract_version": "3.8.0",
   "printed_contents": [
     {"title": "Foreword", "number": null, "level": 1, "source_page": 8},
     {"title": "The Critical Nature of the Challenge", "number": "1", "level": 1, "source_page": 23}
@@ -368,7 +381,7 @@ and there are no timestamps, so builds are reproducible. It carries no assets.
 | Field | Guarantee |
 |---|---|
 | `doc_slug`, `title`, `page_count` | Same as `meta.json` and `index.json`. |
-| `contract_version` | The contract version at publish time (`3.7.0`). |
+| `contract_version` | The contract version at publish time (`3.8.0`). |
 | `printed_contents` | The parsed printed contents list, in printed order: `title`, `number` (printed heading number or null), `level` (1-based printed level) and `source_page` (printed page number, roman or null when none). Empty when the document prints no parseable contents list. |
 | chapter/section `slug`, `title`, `title_source`, `title_confidence`, `source_pages`, `word_count`, `table_word_count`, `md_file` | Equal to the same field in `meta.json`, in the same order. Chapters add `number`; sections add `md_file`; chapters also nest `sections`. |
 | chapter and section `action_count`, `action_count_by_theme` | Null when the document has no `actions.json`. When it does, the section count is the number of rows whose `chapter_slug`/`section_slug` name it, and `action_count_by_theme` maps sector code (from `cap-sectors`) to count for the same rows (null sectors are not themed). A chapter sums its sections; rows with null slugs count in no chapter. |
@@ -402,7 +415,7 @@ illustrative.
 ```json
 {
   "doc_slug": "climate-action-plan-2025",
-  "contract_version": "3.7.0",
+  "contract_version": "3.8.0",
   "actions": [
     {
       "id": "AG/25/6",
@@ -473,7 +486,7 @@ give the same bytes.
 ```json
 {
   "doc_slug": "climate-action-plan-2025-q4-progress-report",
-  "contract_version": "3.7.0",
+  "contract_version": "3.8.0",
   "pages": {"expected": 24, "extracted": 24},
   "sections": {"printed_toc": 8, "extracted": 8},
   "actions": {"expected": null, "extracted": 0, "missing_ids": []},
@@ -490,7 +503,7 @@ give the same bytes.
 
 | Field | Guarantee |
 |---|---|
-| `doc_slug`, `contract_version` | The document and the contract version at publish time (`3.7.0`). |
+| `doc_slug`, `contract_version` | The document and the contract version at publish time (`3.8.0`). |
 | `pages.expected` | The document's source `page_count` from `meta.json`. |
 | `pages.extracted` | Number of distinct pages in the union of every section's `source_pages` range. A lower value is a `pages_gap`. |
 | `sections.printed_toc` | Number of level-1 entries in `toc.json` `printed_contents`, or null when the document has no parsed printed contents. |
@@ -521,7 +534,7 @@ row order; keys are in the order shown; two builds give the same bytes.
 ```json
 {
   "doc_slug": "climate-action-plan-2024",
-  "contract_version": "3.7.0",
+  "contract_version": "3.8.0",
   "targets": [
     {
       "metric": "Up to 2.5 TWh of district heating",
@@ -564,7 +577,7 @@ builds give the same bytes.
 ```json
 {
   "doc_slug": "climate-action-plan-2024",
-  "contract_version": "3.7.0",
+  "contract_version": "3.8.0",
   "terms": [
     {"term": "AA", "definition": "Appropriate Assessment", "source_page": 10}
   ]
@@ -585,7 +598,7 @@ rewritten.
 ```json
 {
   "series": "climate-action-plan",
-  "contract_version": "3.7.0",
+  "contract_version": "3.8.0",
   "reviewed_on": "2026-12-17",
   "aliases": [
     {
@@ -600,6 +613,163 @@ rewritten.
   ]
 }
 ```
+
+### `crosswalk.json`
+
+Published on the newer edition of each crosswalk pair (`plan_crosswalks.yml`, first
+pair `climate-action-plan-2025` -> `climate-action-plan-2026-2027`), in the bundle
+and loose with identical bytes. A bundle with no incoming crosswalk has no
+`crosswalk.json`. Every chapter slug of both editions' published `meta.json` appears at
+least once; titles are copied from `meta.json` at build time, never curated. Mapping
+order is curated order; `relation` is `carried`, `merged`, `split`, `dropped` or `new`.
+
+```json
+{
+  "from_doc": "climate-action-plan-2025",
+  "to_doc": "climate-action-plan-2026-2027",
+  "contract_version": "3.8.0",
+  "reviewed_on": "2026-12-18",
+  "mappings": [
+    {
+      "from_chapter_slug": "chapter-15-agriculture",
+      "from_title": "Agriculture",
+      "to_chapter_slug": "chapter-9-agriculture-and-the-marine",
+      "to_title": "Agriculture and the Marine",
+      "chapter_key": "agriculture-and-marine",
+      "relation": "merged",
+      "reason": null,
+      "note": "Merged with CAP25 chapter 17; CAP26/27 chapter 9 has no marine subheading."
+    }
+  ]
+}
+```
+
+| Field | Guarantee |
+|---|---|
+| `from_doc`, `to_doc`, `reviewed_on` | The consecutive Plan pair and the date the curated map was reviewed (`YYYY-MM-DD`). |
+| `from_chapter_slug`, `from_title` | Chapter slug and title in the older edition, or null for `new`. Titles come from published `meta.json`. |
+| `to_chapter_slug`, `to_title` | Chapter slug and title in the newer edition, or null for `dropped`. |
+| `chapter_key` | Stable lowercase-kebab topic key; one key never names different targets and a shared target uses one key. A carried pair uses one key for both sides. |
+| `relation` | `carried` (one-to-one), `merged` (two or more older chapters into one target), `split` (one older chapter into two or more targets), `dropped` (no target, null `to_*`) or `new` (null `from_*`). |
+| `reason` | For `dropped` only: `delivered`, `subsumed`, `deferred`, `discontinued` or `unknown`; otherwise null. |
+| `note` | Curated evidence/explanation, including structural absences inside a chapter (for example the missing marine subheading); empty string when none. |
+
+### `changelog.json`
+
+Published on a crosswalk's newer edition, in the bundle and loose with identical
+bytes. It is built only from published data files: chapters from `crosswalk.json`,
+actions from both editions' `actions.json` (matched by lineage `replaces` or canonical
+`id`+`sector`, plus reprint due-date changes), targets from `targets.json`, and terms
+from `term-aliases.json` and glossaries. A missing source file makes that group empty,
+never an error. Entries are ordered chapter, action, target, term, then
+deterministically (crosswalk order / natural action ID / sector+metric_key+year /
+newest-term A–Z, then field order). Equal published values produce no entry; `note`
+is empty unless curated.
+
+```json
+{
+  "from_doc": "climate-action-plan-2025",
+  "to_doc": "climate-action-plan-2026-2027",
+  "contract_version": "3.8.0",
+  "entries": [
+    {
+      "item_type": "action",
+      "item": "EL/24/3",
+      "field": "original_due",
+      "old_value": "Q3 2024",
+      "new_value": "Q2 2024",
+      "status": "changed",
+      "note": ""
+    }
+  ]
+}
+```
+
+| Field | Guarantee |
+|---|---|
+| `item_type` | `chapter`, `action`, `target` or `term`. |
+| `item` | Chapter `chapter_key`; action printed `id`; target `"<metric_key>:<year>"`; term alias key or glossary term. |
+| `field` | Changed field name: chapter `relation`; action `text`, `lead_body`, `timeline`, `original_due`, `stated_due`, `in_annex`, `sector`, `status`; target `metric`, `value`, `unit`, `baseline_year`, `baseline_value`; term `term` (alias wording) or `definition`. |
+| `old_value`, `new_value` | Published values as strings, or null for an added/removed side. Never fabricated. |
+| `status` | `changed`, `added` or `removed`. |
+| `note` | Curated note copied from the crosswalk mapping or term alias; empty string when none. |
+
+### `action-register.json`
+
+Published on the newest Plan edition only (a crosswalk's `to_doc` with no newer
+crosswalk entry), in the bundle and loose with identical bytes. It is a derived view
+of the actions release built in the same run, never a dataset table or a new schema
+version: no action, observation or relationship is created by it. It contains every
+Climate Action Plan action across editions (annex and Plan-only), newest edition first,
+natural ID order within an edition. `reconciliation` is evaluated in order: `complete`
+(latest status Complete), `succeeded` (has a lineage successor),
+`reviewed-no-successor` (curated `reviewed_without_successor` record),
+`open` (has a status, no successor), `unreported` (no status). `counts` has one key per
+value. The legacy-report subset is a view of this file (rows with an observation from
+the legacy report), not a separate file.
+
+```json
+{
+  "series": "climate-action-plan",
+  "newest_doc": "climate-action-plan-2026-2027",
+  "contract_version": "3.8.0",
+  "dataset_version": "3.4.0",
+  "counts": {
+    "complete": 376,
+    "succeeded": 1,
+    "reviewed-no-successor": 0,
+    "open": 120,
+    "unreported": 457
+  },
+  "unmatched_ids": [
+    {"id": "AG/99/9", "printed_form": "AG/99/9", "report_slug": "climate-action-plan-2025-q4-progress-report"}
+  ],
+  "actions": [
+    {
+      "action_id": "climate-action-plan-2025-annex-of-actions#AG/25/1",
+      "id": "AG/25/1",
+      "plan_slug": "climate-action-plan-2025-annex-of-actions",
+      "edition_year": 2025,
+      "in_annex": true,
+      "text": "Published action text.",
+      "lead": "DECC",
+      "chapter_slug": "ag-agriculture",
+      "plan_chapter_slug": "chapter-15-agriculture",
+      "original_due": {"start": "2025-10-01", "end": "2025-12-31", "precision": "quarter"},
+      "stated_due": null,
+      "latest_status": "Delayed",
+      "latest_status_as_of": "2026-07-29",
+      "latest_status_report": "climate-action-plan-2026-q1-q2-legacy-progress-report",
+      "status_timeline": [
+        {"as_of": "2026-01-31", "report_slug": "climate-action-plan-2025-q2-q3-progress-report", "status": "Delayed"},
+        {"as_of": "2026-07-29", "report_slug": "climate-action-plan-2026-q1-q2-legacy-progress-report", "status": "Delayed"}
+      ],
+      "predecessors": [],
+      "successors": [],
+      "report_mentions": [
+        {"report_slug": "climate-action-plan-2025-q4-progress-report", "printed_form": "AG/25/1"}
+      ],
+      "reconciliation": "open",
+      "reviewed_without_successor": false
+    }
+  ]
+}
+```
+
+| Field | Guarantee |
+|---|---|
+| `series`, `newest_doc`, `contract_version`, `dataset_version` | Series policy id, newest Plan edition slug, bundle contract version and the actions dataset version the register was built from. |
+| `counts` | Counts per reconciliation value (`complete`, `succeeded`, `reviewed-no-successor`, `open`, `unreported`). |
+| `unmatched_ids` | Sorted list of `{id, printed_form, report_slug}`: an action ID cited in a progress report that matches no register action. Never creates an action. |
+| action row `action_id`, `id`, `plan_slug`, `edition_year` | Dataset identity, printed reference, source Plan/annex slug and edition year. |
+| `in_annex`, `text`, `lead`, `chapter_slug` | Release values; `chapter_slug` is the placement in the action's own document (null for the held CAP23 annex). |
+| `plan_chapter_slug` | The chapter in the Plan edition's `actions.json` row for this action (joined row for an annex action); null when there is none (CAP23). |
+| `original_due`, `stated_due` | Published due objects `{start, end, precision}` or null; `stated_due` is a later stated/reprint date only when it differs. |
+| `latest_status`, `latest_status_as_of`, `latest_status_report` | Latest observation by `as_of`; null fields and empty `status_timeline` when no observation. Two observations on the latest date fail the build. |
+| `status_timeline` | All observations oldest first: `{as_of, report_slug, status}`. |
+| `predecessors`, `successors` | Sorted lineage-family edges `{action_id, relationship}`; reference/structure edges never appear. |
+| `report_mentions` | Sorted `{report_slug, printed_form}` for progress-report citations matched to this row. Citations never create observations or actions. |
+| `reconciliation`, `reviewed_without_successor` | Reconciliation value and whether a curated review record exists. |
 
 ### Section HTML
 
@@ -879,6 +1049,7 @@ OCR models are in scope: they are pinned and recorded in `meta.json` (section 4)
 
 Version history:
 
+- 3.8.0 (2026-12-18) — **non-breaking.** A crosswalk's newer Plan edition gains optional `crosswalk.json` and `changelog.json`, and the newest Plan edition gains `action-register.json`, each in the bundle and loose with identical bytes. `index.json` `documents[]` entries gain `role`, `reports_on` and `status_annex_url`. Layout, section format and slugs are otherwise unchanged. `index.json` `version` is `"3.8.0"`; bundles that gain a series file get a new `bundle_sha256`, and every `index.json` entry carries the three new fields. The `legacy-register.json` name is not published.
 - 3.7.0 (2026-12-18) — **non-breaking.** Every published document gains
   `coverage.json` at the bundle root and loose at
   `documents/<doc-slug>/coverage.json`; `index.json` `documents[]` and
@@ -1023,6 +1194,15 @@ publish commit.
 - In loose/bundled `full.html` the embedded CSS is now `style.css` plus one
   trailing page-frame `body` rule; treat the first rules as the bundle
   stylesheet.
+
+**Migration notes for consumers (3.7.0 to 3.8.0)**
+
+- Accept `version` `"3.8.0"` (any 3.x check already passes). Nothing was removed or retyped; ignore files and fields you do not use.
+- Read `crosswalk.json` and `changelog.json` (in the bundle or loose) when present; a missing file means the edition is older or has no crosswalk.
+- Read `action-register.json` (in the bundle or loose) from the newest Plan edition; filter rows to the legacy-report subset by checking `status_timeline` for the legacy report slug rather than expecting a separate `legacy-register.json`.
+- Read `role`, `reports_on` and `status_annex_url` on `index.json` entries; `reports_on` is null or a list, and a single curated slug is a one-item list.
+- `chapter_key` is a stable topic key across editions; `relation` values are `carried`, `merged`, `split`, `dropped`, `new`; a dropped mapping always names a `reason` from `deferred`, `delivered`, `subsumed`, `discontinued`, `unknown`.
+- `reconciliation` values are `complete`, `succeeded`, `reviewed-no-successor`, `open`, `unreported`; `unmatched_ids` never creates an action. Display wording for `reviewed-no-successor` is the web's choice.
 
 **Migration notes for consumers (3.6.0 to 3.7.0)**
 

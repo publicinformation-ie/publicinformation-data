@@ -1,4 +1,4 @@
-"""Tests for the build_coverage step (contract 3.7.0)."""
+"""Tests for the build_coverage step (contract 3.8.0)."""
 import json
 from pathlib import Path
 
@@ -14,7 +14,7 @@ from steps.build_coverage.process import (
 
 DOC = "fixture-doc"
 
-CONTRACT = "3.7.0"
+CONTRACT = "3.8.0"
 
 
 def meta(page_count=4, chapters=None):

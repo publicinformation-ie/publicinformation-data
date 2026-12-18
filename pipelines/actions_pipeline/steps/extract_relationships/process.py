@@ -341,12 +341,12 @@ def main():
     repo_root = _repo_root()
     pipeline_dir = step_dir.parents[1]
     sys.path.insert(0, str(pipeline_dir))
-    from relationships import RELATIONSHIPS_PATH, load_relationships
+    from relationships import RELATIONSHIPS_PATH, load_relationship_file
 
     # InvalidRelationshipFile is intentionally uncaught: a malformed
     # hand-authored input is process-fatal, matching documents.yml.
-    curated = load_relationships(RELATIONSHIPS_PATH,
-                                 {action["action_id"] for action in actions})
+    curated = load_relationship_file(
+        RELATIONSHIPS_PATH, {action["action_id"] for action in actions})["relationships"]
 
     # Section-level groupings exist only in the 2022-2025 plan; scan every plan
     # in the corpus so a future plan with the same convention is picked up.

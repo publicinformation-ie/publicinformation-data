@@ -687,3 +687,57 @@ def test_the_actions_csv_keeps_the_3_3_0_columns_as_a_prefix():
         "original_timeline_raw", "lead", "support", "output", "source_page",
         "source_ref", "action_text_clean", "original_deadline_label",
         "original_deadline_milestones", "action_reference_printed", "action_flags"]
+
+
+# --- action-register.json release invariant (change climate-action-plan-crosswalk-and-legacy-register) ---
+
+def _register_inputs():
+    return {
+        "documents": [{"doc_slug": PLAN, "policy_id": "smp",
+                       "role": "plan", "policy_role": "primary"}],
+        "newest_doc": PLAN,
+        "contract_version": "3.8.0",
+        "dataset_version": "3.4.0",
+        "plan_action_files": {},
+        "reviewed_without_successor": [],
+        "report_texts": {},
+        "stated_records": [],
+        "reprints": [],
+    }
+
+
+def _write_published_register(tmp_path, actions, observations, relationships):
+    from steps.build_series_files.builders import build_register, render_json
+    register = build_register(actions=actions, observations=observations,
+                              relationships=relationships, **_register_inputs())
+    path = tmp_path / "action-register.json"
+    path.write_bytes(render_json(register))
+    return path
+
+
+def test_the_release_register_invariant_accepts_a_matching_register(tmp_path, monkeypatch):
+    monkeypatch.setattr(transform, "stamp_if_changed", lambda ttl, paths, generated: False)
+    actions, observations, relationships = [action(1)], [observation(1)], []
+    path = _write_published_register(tmp_path, actions, observations, relationships)
+    ttl = tmp_path / "d.ttl"
+    out = tmp_path / "out"
+    out.mkdir()
+    transform.publish_all(
+        actions, observations, relationships, {},
+        VOCABULARIES["status"], VOCABULARIES["relationship"],
+        output_dir=out, ttl_path=ttl,
+        register_path=path, register_inputs=_register_inputs())
+
+
+def test_a_changed_observation_fails_the_register_invariant_and_writes_nothing(tmp_path):
+    actions, observations, relationships = [action(1)], [observation(1)], []
+    path = _write_published_register(tmp_path, actions, observations, relationships)
+    changed = [observation(1, status="Complete")]
+    out = tmp_path / "out"
+    with pytest.raises(transform.InvariantViolation, match="action-register.json"):
+        transform.publish_all(
+            actions, changed, relationships, {},
+            VOCABULARIES["status"], VOCABULARIES["relationship"],
+            output_dir=out, ttl_path=tmp_path / "d.ttl",
+            register_path=path, register_inputs=_register_inputs())
+    assert not out.exists() or list(out.iterdir()) == []
