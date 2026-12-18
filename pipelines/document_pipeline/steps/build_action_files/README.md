@@ -1,6 +1,6 @@
 # build_action_files
 
-Writes one `actions.json` for each published action-source document. `publish_bundles` packs it into the bundle and publishes it beside the bundle (contract 3.6.0, section 4 `actions.json`).
+Writes one `actions.json` for each published action-source document. `publish_bundles` packs it into the bundle and publishes it beside the bundle (contract 3.7.0, section 4 `actions.json`).
 
 ## Run order
 
