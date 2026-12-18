@@ -27,7 +27,7 @@ _OPTIONAL = ("publisher", "public_body_id", "published_date", "role",
              "reference_corrections", "status_annex", "graphic_pages",
              "converter_options", "table_format", "companions", "section_titles",
              "text_alternatives", "status_glyphs", "infographic_subset",
-             "action_anchor", "annex_marker_font")
+             "action_anchor", "annex_marker_font", "expected_parts")
 _ENTRY_KEYS = set(_REQUIRED) | set(_OPTIONAL) | {"converter"}
 _FILE_KEYS = {"converter_default", "documents"}
 
@@ -200,6 +200,49 @@ def _validate_text_alternatives(items, where: str) -> list:
         out.append({"page": page, "caption": caption.strip(), "columns": list(columns),
                     "rows": [list(r) for r in rows], "source_pages": sorted(source)})
     return sorted(out, key=lambda i: i["page"])
+
+
+def _validate_expected_parts(items, name: str) -> list:
+    """Validate one entry's `expected_parts` and return it normalised.
+
+    Each part is an in-document part the source says it has:
+    {label, evidence, absent_from_pdf}. `absent_from_pdf` defaults false;
+    true records a curator-confirmed absence from the source PDF.
+    """
+    if not isinstance(items, list) or not items:
+        raise ValueError(f"{name} {items!r}; must be a non-empty list")
+    allowed = {"label", "evidence", "absent_from_pdf"}
+    required = {"label", "evidence"}
+    out = []
+    seen = set()
+    for index, item in enumerate(items, 1):
+        part = f"{name} part {index}"
+        if not isinstance(item, dict):
+            raise ValueError(f"{part} {item!r}; must be a mapping")
+        unknown = sorted(set(item) - allowed)
+        missing = sorted(required - set(item))
+        if unknown or missing:
+            raise ValueError(
+                f"{part} has unknown key(s) {unknown} and missing key(s) {missing}; "
+                f"allowed: {sorted(allowed)}")
+        label = item["label"]
+        if not isinstance(label, str) or not label.strip():
+            raise ValueError(f"{part} label {label!r}; must be a non-empty string")
+        evidence = item["evidence"]
+        if not isinstance(evidence, str) or not evidence.strip():
+            raise ValueError(
+                f"{part} evidence {evidence!r}; must be a non-empty quote or reference")
+        absent = item.get("absent_from_pdf", False)
+        if not isinstance(absent, bool):
+            raise ValueError(
+                f"{part} absent_from_pdf {absent!r}; must be a boolean")
+        label = label.strip()
+        if label in seen:
+            raise ValueError(f"{name} has duplicate expected part {label!r}")
+        seen.add(label)
+        out.append({"label": label, "evidence": evidence.strip(),
+                    "absent_from_pdf": absent})
+    return out
 
 
 def _validate_companions(companions, name: str) -> list:
@@ -523,6 +566,10 @@ def load_documents(path=DOCUMENTS_PATH, policy_ids=None) -> list:
         if "text_alternatives" in entry:
             entry["text_alternatives"] = _validate_text_alternatives(
                 entry["text_alternatives"], where)
+
+        if "expected_parts" in entry:
+            entry["expected_parts"] = _validate_expected_parts(
+                entry["expected_parts"], f"{where} ({entry.get('doc_slug')}) has expected_parts")
 
         # An action source: an action-plan, or a primary Plan that opts in with
         # an explicit table_format. The keys below belong to action sources only.

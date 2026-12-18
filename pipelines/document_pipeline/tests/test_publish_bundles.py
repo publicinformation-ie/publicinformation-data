@@ -166,7 +166,7 @@ def test_index_json_matches_contract_shape_and_lists_one_document(
     _s, public_root = _publish(tmp_path, record, fetch_record, structure_record, assemble_dir)
 
     index = json.loads((public_root / "index.json").read_text())
-    assert index["version"] == CONTRACT_VERSION == "3.6.0"
+    assert index["version"] == CONTRACT_VERSION == "3.7.0"
     assert "generated_at" in index
     assert [d["doc_slug"] for d in index["documents"]] == [DOC]
     assert index["failed"] == []
@@ -217,7 +217,8 @@ def test_held_publishable_document_is_failed_as_held_with_no_bundle(
     index = json.loads((public_root / "index.json").read_text())
     assert index["documents"] == []
     assert index["failed"] == [{"doc_slug": DOC, "reason": "held",
-                                "message": "Withheld on purpose.", "companions": []}]
+                                "message": "Withheld on purpose.", "companions": [],
+                                "coverage_flags": []}]
     assert not (public_root / DOC).exists()
 
 
@@ -229,7 +230,8 @@ def test_hold_wins_over_not_publishable(
 
     index = json.loads((public_root / "index.json").read_text())
     assert index["failed"] == [{"doc_slug": "broken-doc", "reason": "held",
-                                "message": "Held, not a gap.", "companions": []}]
+                                "message": "Held, not a gap.", "companions": [],
+                                "coverage_flags": []}]
     assert not (public_root / "broken-doc").exists()
 
 
@@ -1850,3 +1852,104 @@ def test_optional_files_do_not_change_toc_counts_or_builds_are_reproducible(
             == (second / DOC / "bundle.tar.gz").read_bytes())
     toc = json.loads((first / DOC / "toc.json").read_text())
     assert toc["chapters"][0]["action_count"] is None
+
+
+# --- coverage.json and index coverage_flags (contract 3.7.0) -----------------
+
+COVERAGE_BYTES = (json.dumps({
+    "doc_slug": DOC, "contract_version": CONTRACT_VERSION,
+    "pages": {"expected": 4, "extracted": 3},
+    "sections": {"printed_toc": 2, "extracted": 2},
+    "actions": {"expected": None, "extracted": 0, "missing_ids": []},
+    "parts": [], "image_placeholders": 0,
+}, indent=2, ensure_ascii=False) + "\n").encode("utf-8")
+
+
+def _publish_with_coverage(tmp_path, record, fetch_record, structure_record, assemble_dir,
+                           *, coverage_bytes=COVERAGE_BYTES,
+                           coverage_by_doc=None, force=True):
+    step_dir = tmp_path / "publish_bundles"
+    step_dir.mkdir(parents=True, exist_ok=True)
+    public_root = tmp_path / "public" / "documents"
+    writer = IncrementalWriter(step_dir / "output.json", "publish_bundles",
+                               key_field="doc_slug", force=force)
+    if coverage_by_doc is None:
+        coverage_by_doc = {DOC: ["pages_gap"]} if coverage_bytes is not None else {}
+    process([record], {DOC: fetch_record}, {DOC: structure_record}, assemble_dir,
+            step_dir, public_root, writer,
+            coverage_bytes_by_doc=({DOC: coverage_bytes} if coverage_bytes else {}),
+            coverage_by_doc=coverage_by_doc)
+    writer.finalize()
+    return step_dir, public_root
+
+
+def test_coverage_json_is_packed_and_loose_with_identical_bytes(
+        record, fetch_record, structure_record, assemble_dir, tmp_path):
+    _s, public_root = _publish_with_coverage(
+        tmp_path, record, fetch_record, structure_record, assemble_dir)
+    members = _read_bundle(public_root)
+    assert members["coverage.json"] == COVERAGE_BYTES
+    assert (public_root / DOC / "coverage.json").read_bytes() == COVERAGE_BYTES
+    assert "coverage_sha256" not in json.loads(
+        (public_root / "index.json").read_text())["documents"][0]
+
+
+def test_coverage_packing_gives_identical_tar_bytes(
+        record, fetch_record, structure_record, assemble_dir, tmp_path):
+    _s, first = _publish_with_coverage(
+        tmp_path / "one", record, fetch_record, structure_record, assemble_dir)
+    _s, second = _publish_with_coverage(
+        tmp_path / "two", record, fetch_record, structure_record, assemble_dir)
+    assert ((first / DOC / "bundle.tar.gz").read_bytes()
+            == (second / DOC / "bundle.tar.gz").read_bytes())
+
+
+def test_coverage_still_packs_when_actions_and_printed_contents_are_missing(
+        record, fetch_record, structure_record, assemble_dir, tmp_path):
+    structure_without_toc = {DOC: {**structure_record, "printed_contents": []}}
+    _s, public_root = _publish_with_coverage(
+        tmp_path, record, fetch_record, structure_without_toc, assemble_dir,
+        coverage_bytes=COVERAGE_BYTES, coverage_by_doc={DOC: []})
+    members = _read_bundle(public_root)
+    assert members["coverage.json"] == COVERAGE_BYTES
+    assert "actions.json" not in members
+    parsed = json.loads(members["coverage.json"])
+    assert parsed["actions"]["expected"] is None
+    assert parsed["actions"]["missing_ids"] == []
+    assert parsed["sections"]["printed_toc"] == 2  # fixture bytes stay valid
+
+
+def test_index_entries_carry_coverage_flags_and_failed_entries_get_empty(
+        record, not_publishable_record, fetch_record, structure_record,
+        assemble_dir, tmp_path):
+    broken_fetch = dict(fetch_record, doc_slug="broken-doc")
+    _write_bundle_dir(assemble_dir, "broken-doc", not_publishable_record)
+    not_publishable_record["bundle_dir"] = "bundles/broken-doc"
+    step_dir = tmp_path / "publish_bundles"
+    step_dir.mkdir(parents=True)
+    public_root = tmp_path / "public" / "documents"
+    writer = IncrementalWriter(step_dir / "output.json", "publish_bundles",
+                               key_field="doc_slug", force=True)
+    process([record, not_publishable_record],
+            {DOC: fetch_record, "broken-doc": broken_fetch},
+            {DOC: structure_record}, assemble_dir, step_dir, public_root, writer,
+            coverage_bytes_by_doc={DOC: COVERAGE_BYTES},
+            coverage_by_doc={DOC: ["pages_gap", "actions_missing"]})
+    writer.finalize()
+    index = json.loads((public_root / "index.json").read_text())
+    assert index["documents"][0]["coverage_flags"] == ["actions_missing", "pages_gap"]
+    assert index["failed"][0]["coverage_flags"] == []
+
+
+def test_index_coverage_flags_update_on_a_cached_entry_without_rebuilding(
+        record, fetch_record, structure_record, assemble_dir, tmp_path):
+    _s, public_root = _publish_with_coverage(
+        tmp_path, record, fetch_record, structure_record, assemble_dir,
+        coverage_by_doc={DOC: []})
+    before = (public_root / DOC / "bundle.tar.gz").read_bytes()
+    _s, public_root = _publish_with_coverage(
+        tmp_path, record, fetch_record, structure_record, assemble_dir,
+        coverage_by_doc={DOC: ["image_placeholders", "pages_gap"]}, force=False)
+    entry = json.loads((public_root / "index.json").read_text())["documents"][0]
+    assert entry["coverage_flags"] == ["image_placeholders", "pages_gap"]
+    assert (public_root / DOC / "bundle.tar.gz").read_bytes() == before
