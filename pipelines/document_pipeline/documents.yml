@@ -387,6 +387,11 @@ documents:
     table_format: cap-further-actions
     action_anchor: climate-action-plan-2024-annex-of-actions
     expected_action_count: 109
+    # The published chapter matches the printed contents entry (source page
+    # 402, "Appendix 1 Sectoral Emissions Graphics"), so this part is present.
+    expected_parts:
+      - label: "Appendix 1 Sectoral Emissions Graphics"
+        evidence: "Printed contents lists 'Appendix 1 Sectoral Emissions Graphics' at source page 402; the published chapter has that title (pages 402-416)."
 
   - doc_slug: climate-action-plan-2025
     ocr_pages: [164, 188]
@@ -538,6 +543,10 @@ documents:
     expected_status_counts:   # post-exclusion, as published; enforced by transform_public_body_actions
       Complete: 101
       Delayed: 102
+    expected_parts:
+      - label: "Appendix 2"
+        evidence: "A legacy exercise on actions that were not completed during 2023 (approx.100) was also undertaken this quarter and is at Appendix 2."
+        absent_from_pdf: true
 
   - doc_slug: climate-action-plan-2024-q1-q2-progress-report
     ocr_pages: [1, 13, 16, 19, 22, 25, 28, 31]
@@ -579,6 +588,10 @@ documents:
     expected_status_counts:   # post-exclusion, as published; enforced by transform_public_body_actions
       Complete: 68
       Delayed: 63
+    expected_parts:
+      - label: "Appendix 1"
+        evidence: "Information on every reportable action from the CAP24 Annex of Actions is contained at Appendix 1."
+        absent_from_pdf: true
 
   - doc_slug: climate-action-plan-2025-q1-progress-report
     title: "Climate Action Plan 2025 Q1 Progress Report"
@@ -598,6 +611,10 @@ documents:
     expected_status_counts:   # post-exclusion, as published; enforced by transform_public_body_actions
       Complete: 14
       Delayed: 56
+    expected_parts:
+      - label: "Appendix 1"
+        evidence: "Information on each reportable action from the CAP25 Annex of Actions is contained at Appendix 1."
+        absent_from_pdf: true
     # Pages that are full-page images with no text layer; extract_pages OCRs exactly these.
     # Other image pages already covered by a figure are deliberately left out (chart OCR is noise).
     ocr_pages: [1, 2, 8, 11, 14, 17, 20, 22, 24, 25]
@@ -622,6 +639,10 @@ documents:
       url: "https://assets.gov.ie/static/documents/702c6fd6/Climate_Action_Plan_2025_Q2_and_Q3_Annex.xlsx"
       format: xlsx
       sha256: "462f942fd2c00f4d2896879d48ea5a5b87e0b0b3ba1042e3291d75b53fc808dc"
+    expected_parts:
+      - label: "Appendix 1"
+        evidence: "Information on each reportable action from the CAP25 Annex of Actions is contained at Appendix 1."
+        absent_from_pdf: true
 
   - doc_slug: climate-action-plan-2025-q4-progress-report
     title: "Climate Action Plan 2025 Q4 Progress Report"
@@ -643,6 +664,10 @@ documents:
       url: "https://assets.gov.ie/static/documents/595303db/Climate_Action_Plan_2025_Q4_Annex.xlsx"
       format: xlsx
       sha256: "34f8838c6060acc6c49ea5c8dffdce9c8e3e9692d3e877d431886a6eb01033b9"
+    expected_parts:
+      - label: "Appendix 1"
+        evidence: "Information on each reportable action from the CAP25 Annex of Actions is contained at Appendix 1."
+        absent_from_pdf: true
     # Pages that are full-page images with no text layer; extract_pages OCRs exactly these.
     # Other image pages already covered by a figure are deliberately left out (chart OCR is noise).
     ocr_pages: [1, 4, 6, 7, 9, 10, 11, 12, 13, 15, 16, 18, 19, 20, 21, 23, 24]

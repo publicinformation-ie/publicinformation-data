@@ -18,6 +18,7 @@
     "check_companions",
     "build_action_files",
     "extract_targets_glossary",
+    "build_coverage",
     "publish_bundles"
   ],
   "input_steps": {
@@ -35,7 +36,8 @@
     "publish_bundles": "assemble_html",
     "check_companions": "fetch_pdfs",
     "build_action_files": "assemble_html",
-    "extract_targets_glossary": "assemble_html"
+    "extract_targets_glossary": "assemble_html",
+    "build_coverage": "assemble_html"
   },
   "slow_steps": {
     "convert_pdfs": "local-compute"
@@ -43,6 +45,7 @@
   "always_run": [
     "fetch_status_annexes",
     "check_companions",
-    "build_action_files"
+    "build_action_files",
+    "build_coverage"
   ]
 }

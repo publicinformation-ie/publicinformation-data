@@ -2,7 +2,7 @@
 
 **Date:** 2026-08-10
 **Status:** Authoritative. Both repos plan against this file. Current contract
-version: **3.6.0** (2026-12-17). Earlier versions are in section 8.
+version: **3.7.0** (2026-12-18). Earlier versions are in section 8.
 **Producer:** `publicinformation-data`, `pipelines/document_pipeline/steps/publish_bundles/`
 **Consumer:** `publicinformation-web`, a new `scripts/seed/documents.ts` stage
 
@@ -42,6 +42,7 @@ https://data.publicinformation.ie/documents/<doc-slug>/full.md
 https://data.publicinformation.ie/documents/<doc-slug>/full.html
 https://data.publicinformation.ie/documents/<doc-slug>/toc.json
 https://data.publicinformation.ie/documents/<doc-slug>/actions.json
+https://data.publicinformation.ie/documents/<doc-slug>/coverage.json
 https://data.publicinformation.ie/documents/<doc-slug>/targets.json
 https://data.publicinformation.ie/documents/<doc-slug>/glossary.json
 https://data.publicinformation.ie/documents/<doc-slug>/term-aliases.json
@@ -58,12 +59,13 @@ images. One archive per document, rather than thousands of loose files, because:
 - The web build fetches one object per document instead of one per asset.
 - `bundle_sha256` in `index.json` gives the seed a cheap skip-if-unchanged check.
 
-`llms.txt`, `full.md`, `full.html`, `toc.json` and the optional files
-(`actions.json`, `targets.json`, `glossary.json`, `term-aliases.json`) are
+`llms.txt`, `full.md`, `full.html`, `toc.json`, `coverage.json` and the optional
+files (`actions.json`, `targets.json`, `glossary.json`, `term-aliases.json`) are
 published **both** inside the bundle and as loose files at the URLs above, so an
 LLM or crawler can fetch them without unpacking. An optional file exists only
 when the document qualifies for it (section 4); otherwise the loose URL returns
-not found. The `full.md` URL is unchanged from 1.x. Per-section
+not found. `coverage.json` is published for every document from 3.7.0; a bundle
+built before 3.7.0 lacks it and consumers treat it as no coverage published. The `full.md` URL is unchanged from 1.x. Per-section
 Markdown (`.md`) is published **loose only** at the path named by the section's
 `md_file` (`sections/<chapter-slug>/<section-slug>.md`); it is never inside the
 bundle.
@@ -77,7 +79,7 @@ fail to build.
 
 ```json
 {
-  "version": "3.6.0",
+  "version": "3.7.0",
   "generated_at": "2026-08-10T09:14:22Z",
   "documents": [
     {
@@ -99,6 +101,7 @@ fail to build.
       "built_at": "2026-08-10T09:12:07Z",
       "policy_id": "greater-dublin-area-transport-strategy",
       "policy_role": "primary",
+      "coverage_flags": [],
       "companions": [
         {
           "kind": "annex-of-actions",
@@ -121,6 +124,7 @@ fail to build.
       "doc_slug": "some-scanned-report",
       "reason": "no_text_layer",
       "message": "Document appears to be scanned and has no listed ocr_pages.",
+      "coverage_flags": [],
       "companions": []
     }
   ]
@@ -140,6 +144,7 @@ fail to build.
 | `source_sha256` | sha256 of the original PDF. Lets the site prove provenance. |
 | `policy_id` | Optional, nullable string. Slug of the policy this document belongs to in the `transport-policies` dataset. |
 | `policy_role` | Optional, nullable. One of `primary`, `action-plan`, `progress-report`: the document's capacity within its policy. |
+| `coverage_flags` | (3.7.0) Present on every `documents[]` and `failed[]` entry, sorted, possibly empty. Short codes derived from `coverage.json`: `actions_missing`, `image_placeholders`, `pages_gap`, `part_absent_in_source`, `part_missing`, `part_unverified`, `sections_missing` (§4 `coverage.json`). A failed entry or a document with no coverage result has `[]`. The index is overlaid from the latest coverage result even when the bundle was not rebuilt. |
 | `companions` | (3.2.0) Present on every `documents[]` and `failed[]` entry, possibly empty. Documents that this document refers to but that are separate documents, such as an Annex of Actions its publisher has not released yet. Each object has the `meta.json` companion fields (§4) plus `last_checked_at` and `check_outcome`. A held document still lists its companions in `failed[]`. |
 | companion `last_checked_at` | (3.2.0) Nullable ISO-8601 timestamp of the data side's latest automated check of `landing_url`, successful or not. Null when the companion was never checked or is `published`. Changes on most runs; it is **only** in `index.json`, never in `meta.json`, so it never changes `bundle_sha256`. |
 | companion `check_outcome` | (3.2.0) Nullable. `unchanged` (the page's set of document links is as last seen), `changed` (it differs; a maintainer is alerted and will curate), `unreachable` (the check failed, for example HTTP 403; the curated `checked_on` still dates the last human check), or null when never checked or `published`. A check never changes `status`. |
@@ -156,6 +161,7 @@ document that disappears from `index.json` should disappear from the site.
 meta.json
 toc.json
 actions.json        (only when the document prints actions)
+coverage.json       (every published document from 3.7.0)
 targets.json        (only when the document has extracted target rows)
 glossary.json       (only when the document has a glossary section)
 term-aliases.json   (newest Plan edition only)
@@ -167,9 +173,12 @@ sections/<chapter-slug>/<section-slug>.html
 assets/<asset-id>.webp
 ```
 
-A bundle contains these files and nothing else. The four files marked optional
-are the only optional members; a missing optional file means "none published"
-and is never an error. In particular a 3.x bundle has
+A bundle contains these files and nothing else. `coverage.json` is present on
+every document published from 3.7.0; older bundles may lack it, which means no
+coverage was published and is never an error. The four conditional files
+(`actions.json`, `targets.json`, `glossary.json`, `term-aliases.json`) are
+optional members; a missing optional file means "none published" and is never
+an error. In particular a 3.x bundle has
 **no** `sections/**/*.md`; every section file listed in `meta.json` ends in
 `.html` and exists in the bundle, and `style.css` exists at the bundle root.
 Per-section Markdown is published loose beside the bundle only (section §2 and
@@ -320,7 +329,7 @@ and there are no timestamps, so builds are reproducible. It carries no assets.
   "doc_slug": "gda-transport-strategy-2022-2042",
   "title": "Greater Dublin Area Transport Strategy 2022–2042",
   "page_count": 412,
-  "contract_version": "3.6.0",
+  "contract_version": "3.7.0",
   "printed_contents": [
     {"title": "Foreword", "number": null, "level": 1, "source_page": 8},
     {"title": "The Critical Nature of the Challenge", "number": "1", "level": 1, "source_page": 23}
@@ -359,7 +368,7 @@ and there are no timestamps, so builds are reproducible. It carries no assets.
 | Field | Guarantee |
 |---|---|
 | `doc_slug`, `title`, `page_count` | Same as `meta.json` and `index.json`. |
-| `contract_version` | The contract version at publish time (`3.6.0`). |
+| `contract_version` | The contract version at publish time (`3.7.0`). |
 | `printed_contents` | The parsed printed contents list, in printed order: `title`, `number` (printed heading number or null), `level` (1-based printed level) and `source_page` (printed page number, roman or null when none). Empty when the document prints no parseable contents list. |
 | chapter/section `slug`, `title`, `title_source`, `title_confidence`, `source_pages`, `word_count`, `table_word_count`, `md_file` | Equal to the same field in `meta.json`, in the same order. Chapters add `number`; sections add `md_file`; chapters also nest `sections`. |
 | chapter and section `action_count`, `action_count_by_theme` | Null when the document has no `actions.json`. When it does, the section count is the number of rows whose `chapter_slug`/`section_slug` name it, and `action_count_by_theme` maps sector code (from `cap-sectors`) to count for the same rows (null sectors are not themed). A chapter sums its sections; rows with null slugs count in no chapter. |
@@ -393,7 +402,7 @@ illustrative.
 ```json
 {
   "doc_slug": "climate-action-plan-2025",
-  "contract_version": "3.6.0",
+  "contract_version": "3.7.0",
   "actions": [
     {
       "id": "AG/25/6",
@@ -453,6 +462,54 @@ Publication stops when it is not. For a row that is not joined, `text`, `in_anne
 `in_annex_source`, `chapter_slug`, `section_slug`, `sector`, `original_due` and
 `recurring` equal the dataset values.
 
+### `coverage.json`
+
+Published for every document at the bundle root and loose beside it, with
+identical bytes. A missing file in a pre-3.7.0 bundle means no coverage was
+published, not an error. It compares what the source says it contains with what
+was extracted; nothing is guessed and there are no timestamps, so two builds
+give the same bytes.
+
+```json
+{
+  "doc_slug": "climate-action-plan-2025-q4-progress-report",
+  "contract_version": "3.7.0",
+  "pages": {"expected": 24, "extracted": 24},
+  "sections": {"printed_toc": 8, "extracted": 8},
+  "actions": {"expected": null, "extracted": 0, "missing_ids": []},
+  "parts": [
+    {
+      "label": "Appendix 1",
+      "status": "absent-in-source",
+      "evidence": "Information on each reportable action from the CAP25 Annex of Actions is contained at Appendix 1."
+    }
+  ],
+  "image_placeholders": 0
+}
+```
+
+| Field | Guarantee |
+|---|---|
+| `doc_slug`, `contract_version` | The document and the contract version at publish time (`3.7.0`). |
+| `pages.expected` | The document's source `page_count` from `meta.json`. |
+| `pages.extracted` | Number of distinct pages in the union of every section's `source_pages` range. A lower value is a `pages_gap`. |
+| `sections.printed_toc` | Number of level-1 entries in `toc.json` `printed_contents`, or null when the document has no parsed printed contents. |
+| `sections.extracted` | Number of top-level chapters in `meta.json` whose normalised title matches a printed contents entry. A lower value (when `printed_toc` is not null) is `sections_missing`. |
+| `actions.expected` | Curated `expected_action_count` when declared, else null. |
+| `actions.extracted` | Number of rows in this run's `actions.json`, or 0 when the document has none. |
+| `actions.missing_ids` | Sorted action IDs resolved from the source action tables (including plan-only rows) that are not published in this document's `actions.json`. Empty on an exact match. |
+| `parts` | Curated `expected_parts` in curated order, each `{label, status, evidence}` with `evidence` copied from the curated entry. No undeclared parts are invented. |
+| part `status` | `present` when the normalised label matches a published chapter/section title or an HTML heading (or is a leading phrase of one); `absent-in-source` when `absent_from_pdf: true` and no match; `missing-from-extraction` when not found and not declared absent; `unverified` when the document has no published chapter/section structure to check. |
+| `image_placeholders` | Number of table cells whose content is only image(s) and no text. Standalone figures (including a blank page or back cover) are not cells and are not counted. A non-zero value is an `image_placeholders` note. |
+
+`index.json` `coverage_flags` are derived from this file: `pages_gap` when
+`pages.extracted < pages.expected`; `sections_missing` when `printed_toc` is
+known and `sections.extracted < printed_toc`; `actions_missing` when
+`actions.extracted < actions.expected` (when expected is known) or
+`missing_ids` is non-empty; `part_missing`, `part_absent_in_source` and
+`part_unverified` when a part has that status; `image_placeholders` when the
+count is non-zero. The list is sorted and empty when none applies.
+
 ### `targets.json`
 
 Published only when a Climate Action Plan edition has rows extracted from a
@@ -464,7 +521,7 @@ row order; keys are in the order shown; two builds give the same bytes.
 ```json
 {
   "doc_slug": "climate-action-plan-2024",
-  "contract_version": "3.6.0",
+  "contract_version": "3.7.0",
   "targets": [
     {
       "metric": "Up to 2.5 TWh of district heating",
@@ -507,7 +564,7 @@ builds give the same bytes.
 ```json
 {
   "doc_slug": "climate-action-plan-2024",
-  "contract_version": "3.6.0",
+  "contract_version": "3.7.0",
   "terms": [
     {"term": "AA", "definition": "Appropriate Assessment", "source_page": 10}
   ]
@@ -528,7 +585,7 @@ rewritten.
 ```json
 {
   "series": "climate-action-plan",
-  "contract_version": "3.6.0",
+  "contract_version": "3.7.0",
   "reviewed_on": "2026-12-17",
   "aliases": [
     {
@@ -822,6 +879,12 @@ OCR models are in scope: they are pinned and recorded in `meta.json` (section 4)
 
 Version history:
 
+- 3.7.0 (2026-12-18) — **non-breaking.** Every published document gains
+  `coverage.json` at the bundle root and loose at
+  `documents/<doc-slug>/coverage.json`; `index.json` `documents[]` and
+  `failed[]` entries gain sorted `coverage_flags`. Layout, section format and
+  slugs are otherwise unchanged. `index.json` `version` is `"3.7.0"`; every
+  document's bundle gets a new `bundle_sha256`.
 - 3.6.0 (2026-12-17) — **non-breaking.** Optional `targets.json` and
   `glossary.json` join a Climate Action Plan edition's bundle and loose files
   when extraction finds rows/terms; `term-aliases.json` joins the newest
@@ -960,6 +1023,18 @@ publish commit.
 - In loose/bundled `full.html` the embedded CSS is now `style.css` plus one
   trailing page-frame `body` rule; treat the first rules as the bundle
   stylesheet.
+
+**Migration notes for consumers (3.6.0 to 3.7.0)**
+
+- Accept `version` `"3.7.0"` (any 3.x check already passes). Nothing was removed
+  or retyped; ignore fields you do not use.
+- Read `coverage.json` (in the bundle or loose) when present. A missing file in
+  an older bundle means no coverage was published, not an error.
+- Read `coverage_flags` from every `index.json` `documents[]` and `failed[]`
+  entry; an empty list means no flags. Treat unknown flag codes as future
+  additions, not errors.
+- A part with `status: "missing-from-extraction"` or `"absent-in-source"` is a
+  visible coverage note; do not infer a missing appendix from body prose.
 
 **Migration notes for consumers (3.5.0 to 3.6.0)**
 

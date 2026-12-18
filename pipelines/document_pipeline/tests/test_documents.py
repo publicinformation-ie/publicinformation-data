@@ -64,6 +64,7 @@ def test_load_documents_returns_one_normalised_record(tmp_path):
         "text_alternatives": None,
         "status_glyphs": None,
         "infographic_subset": None,
+        "expected_parts": None,
         "converter": "marker",
     }]
 
@@ -1074,3 +1075,42 @@ def test_readme_text_alternatives_example_passes_validation(tmp_path):
     assert record["text_alternatives"][0]["page"] == 35
     assert record["status_glyphs"] == {"cross": "Delayed", "tick": "Delivered"}
     assert record["infographic_subset"]["count"] == 24
+
+
+# --- expected_parts (publish-document-coverage-manifest) ---------------------
+
+def test_expected_parts_accepts_entries_with_and_without_absent_from_pdf(tmp_path):
+    body = (PLAN + "    expected_parts:\n"
+            "      - label: 'Appendix 1'\n"
+            "        evidence: 'Information on each reportable action is contained at Appendix 1'\n"
+            "        absent_from_pdf: true\n"
+            "      - label: 'Appendix 2'\n"
+            "        evidence: 'The legacy exercise is at Appendix 2'\n")
+    (record,) = _load(write_yaml(tmp_path, body))
+    assert record["expected_parts"] == [
+        {"label": "Appendix 1",
+         "evidence": "Information on each reportable action is contained at Appendix 1",
+         "absent_from_pdf": True},
+        {"label": "Appendix 2",
+         "evidence": "The legacy exercise is at Appendix 2",
+         "absent_from_pdf": False},
+    ]
+    assert _load(write_yaml(tmp_path, PLAN))[0]["expected_parts"] is None
+
+
+@pytest.mark.parametrize("bad", [
+    "[]",
+    "not-a-list",
+    "[not-a-mapping]",
+    "[{label: '', evidence: 'quoted', absent_from_pdf: true}]",
+    "[{label: '   ', evidence: 'quoted'}]",
+    "[{label: 'Appendix 1', evidence: ''}]",
+    "[{label: 'Appendix 1', evidence: 3}]",
+    "[{label: 3, evidence: 'quoted'}]",
+    "[{label: 'Appendix 1', evidence: 'quoted', absent_from_pdf: 'yes'}]",
+    "[{label: 'Appendix 1', evidence: 'quoted', unknown: true}]",
+    "[{label: 'Appendix 1'}]",
+])
+def test_expected_parts_rejects_malformed_entries_naming_doc_and_part(tmp_path, bad):
+    with pytest.raises(ValueError, match=r"a-plan.*expected_parts"):
+        _load(write_yaml(tmp_path, PLAN + f"    expected_parts: {bad}\n"))

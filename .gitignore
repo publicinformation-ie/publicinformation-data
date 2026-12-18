@@ -26,6 +26,7 @@ pipelines/minutes_pipeline/steps/normalize_person_names/roster-review.md
 **/pipeline-status.json
 **/changes.json
 **/coverage.json
+!public/documents/*/coverage.json
 **/dirty_ids.json
 **/failed_ids.json
 **/quarantined_ids.json
@@ -62,6 +63,7 @@ pipelines/document_pipeline/steps/*/sections/
 pipelines/document_pipeline/steps/*/bundles/
 pipelines/document_pipeline/steps/*/contact-sheets/
 pipelines/document_pipeline/steps/build_action_files/*/
+pipelines/document_pipeline/steps/build_coverage/*/
 pipelines/document_pipeline/steps/extract_targets_glossary/*/
 pipelines/document_pipeline/steps/extract_targets_glossary/audit.json
 pipelines/minutes_pipeline/steps/*/pdf_cache/

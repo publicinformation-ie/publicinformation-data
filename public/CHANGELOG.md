@@ -4,6 +4,21 @@ All notable changes to the Public Bodies dataset will be documented in this file
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
+## [documents 3.7.0] - 2026-12-18
+
+Additive (MINOR) bundle-contract change: `index.json` `version` 3.6.0 -> 3.7.0; 49 published documents and 2 held documents. No slug, section path or section HTML changes.
+
+### Added
+- `coverage.json` for every published document, inside `bundle.tar.gz` and loose at `documents/<doc-slug>/coverage.json` with identical bytes. Shape: `{doc_slug, contract_version, pages:{expected, extracted}, sections:{printed_toc, extracted}, actions:{expected, extracted, missing_ids}, parts:[{label, status, evidence}], image_placeholders}`. It is deterministic (no timestamps) and compares source expectations with extraction: page count against section page ranges, top-level printed contents against matched chapters, curated `expected_action_count` and resolved source action IDs against `actions.json`, curated `expected_parts` against published titles/headings and PDF-absence declarations, and image-only table cells (`image_placeholders`; standalone blank-page/back-cover figures are not cells and are excluded).
+- New `expected_parts` key in `documents.yml`: curated in-document parts with `label`, `evidence` and optional `absent_from_pdf` (default false), strictly validated. Curated/owner-reviewed entries: the four 2025–2026 progress reports' `Appendix 1` (`absent-in-source`; the detail is each report's separately published `status_annex` XLSX), the Q4 2023 report's `Appendix 2` (`absent-in-source`; published as a separate legacy workbook, not ingested by this change), and CAP 2024 `Appendix 1 Sectoral Emissions Graphics` (`present`, chapter pages 402–416).
+- `index.json` `documents[]` and `failed[]` entries carry sorted `coverage_flags`: `actions_missing`, `image_placeholders`, `pages_gap`, `part_absent_in_source`, `part_missing`, `part_unverified`, `sections_missing`; empty when none applies or when there is no coverage result. Flags are overlaid from fresh `build_coverage/output.json` at index write time, so cached bundles get the latest flags without a rebuild.
+- New always-run step `build_coverage` after `extract_targets_glossary` and before `publish_bundles`, with its own README and tests. It reads section HTML, structure/printed contents, curated entries, `build_action_files` output and the actions pipeline's resolved source IDs; out-of-edition annex reprints are not counted as missing actions.
+
+### Changed
+- All 49 published bundles are repacked under contract 3.7.0; `actions.json`, `targets.json`, `glossary.json` and `term-aliases.json` carry `contract_version` 3.7.0.
+- `document-bundle-contract.md` documents contract 3.7.0: `coverage.json` URL and §4 shape, `index.json` `coverage_flags`, and consumer migration notes (read coverage when present; missing file in an older bundle means none published; ignore unknown flag codes).
+- Owner review of the six curated `expected_parts` entries recorded on 2026-12-18; evidence and computed results are in `docs/analysis/2026-12-document-coverage-baseline.md`.
+
 ## [documents 3.6.0] - 2026-12-17
 
 Additive (MINOR) bundle-contract change: `index.json` `version` 3.5.0 -> 3.6.0; 49 published documents and 2 held documents. No slug, section path or section HTML changes.
