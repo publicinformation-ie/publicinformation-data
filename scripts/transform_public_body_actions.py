@@ -31,10 +31,38 @@ from pathlib import Path
 REPO_ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(REPO_ROOT))
 sys.path.insert(0, str(REPO_ROOT / "pipelines" / "document_pipeline"))
+sys.path.insert(0, str(REPO_ROOT / "pipelines" / "actions_pipeline"))
 sys.path.insert(0, str(REPO_ROOT / "src"))
 
 from src.lib.body_refs import BASE_URI, slugify
 from src.lib.dataset_publish import render_csv, render_jsonld, stamp_if_changed
+from src.lib.action_dataset import (
+    ACTION_FIELDS,
+    ACTIONS_CSV,
+    BOOLEAN_FIELDS,
+    DATASET_VERSION,
+    JSONLD,
+    LATEST_DIR,
+    LIST_FIELDS,
+    LIST_SEPARATOR,
+    MILESTONE_FIELDS,
+    MILESTONES_CSV,
+    OBSERVATION_FIELDS,
+    OBSERVATIONS_CSV,
+    OUTPUT_DIR,
+    RELATIONSHIP_FIELDS,
+    RELATIONSHIPS_CSV,
+    STATED_FIELDS,
+    TTL_PATH,
+    _cell,
+    _rows,
+    attach_placement,
+    build_action_rows,
+    build_observation_rows,
+    build_milestone_rows,
+    build_relationship_rows,
+    due_object,
+)
 from src.lib.date_parse import PRECISIONS
 
 RESOLVED_PATH = "pipelines/actions_pipeline/steps/resolve_action_identity/output.json"
@@ -46,56 +74,10 @@ RESOLVE_ERRORS_PATH = "pipelines/actions_pipeline/steps/resolve_action_identity/
 # loose files that the document pipeline published (checked as a release rule).
 ACTION_FILES_GLOB = "pipelines/document_pipeline/steps/build_action_files/*/actions.json"
 PUBLISHED_ACTION_FILES_GLOB = "public/documents/*/actions.json"
+PUBLISHED_REGISTER_GLOB = "public/documents/*/action-register.json"
 FIND_PUBLIC_BODIES_PATH = "pipelines/foi_pipeline/steps/find_public_bodies/output.json"
 STATUS_VOCABULARY_PATH = "public/vocabularies/action-status.csv"
 RELATIONSHIP_VOCABULARY_PATH = "public/vocabularies/action-relationship.csv"
-
-OUTPUT_DIR = "public/v3.4.0/public-body-actions"
-LATEST_DIR = "public/latest/public-body-actions"
-TTL_PATH = "public/catalog/dataset-public-body-actions.ttl"
-
-ACTIONS_CSV = "actions.csv"
-OBSERVATIONS_CSV = "action-status-observations.csv"
-RELATIONSHIPS_CSV = "action-relationships.csv"
-MILESTONES_CSV = "action-milestones.csv"
-JSONLD = "public-body-actions.jsonld"
-
-ACTION_FIELDS = [
-    "action_id", "public_body_id", "plan_slug", "plan_title", "source_url",
-    "action_number", "action_text", "original_deadline_raw",
-    "original_deadline_start", "original_deadline_end",
-    "original_deadline_precision", "original_deadline_confidence",
-    "original_timeline_raw", "lead", "support", "output", "source_page",
-    "source_ref", "action_text_clean", "original_deadline_label",
-    "original_deadline_milestones", "action_reference_printed", "action_flags",
-    "in_annex", "in_annex_source", "chapter_slug", "section_slug", "sector",
-    "recurring",
-]
-# Booleans render as `true` / `false` in CSV, and as empty when unknown.
-BOOLEAN_FIELDS = {"in_annex", "recurring"}
-# Fields holding a list. CSV renders them `;`-joined (declared as a list in the
-# CSVW); JSON-LD keeps them as arrays.
-LIST_FIELDS = {"action_flags"}
-LIST_SEPARATOR = ";"
-STATED_FIELDS = [
-    "stated_deadline_start", "stated_deadline_end",
-    "stated_deadline_precision", "stated_deadline_quote",
-]
-OBSERVATION_FIELDS = [
-    "action_id", "report_slug", "report_title", "as_of", "status",
-    "reported_deadline_raw", "reported_deadline_start", "reported_deadline_end",
-    "reported_deadline_precision", "progress_text", "asi", "source_page",
-    "source_ref", "progress_text_clean",
-    *STATED_FIELDS,
-]
-RELATIONSHIP_FIELDS = [
-    "from_action_id", "to_action_id", "to_plan_hint", "to_action_number",
-    "relationship", "family", "method", "asserted_in", "evidence",
-]
-MILESTONE_FIELDS = [
-    "milestone_id", "action_id", "ordinal", "due_label", "due_start",
-    "due_end", "due_precision", "milestone_text",
-]
 
 CONFIDENCES = ("stated", "interpreted")
 OPEN_ENDED_PRECISIONS = ("annual", "ongoing")
@@ -111,57 +93,11 @@ class InvariantViolation(Exception):
 # --------------------------------------------------------------------------
 
 
-def _cell(value):
-    """None renders as an empty CSV cell, never the string "None"."""
-    return "" if value is None else value
-
-
-def _rows(records, fields):
-    rows = []
-    for record in records:
-        row = {}
-        for field in fields:
-            value = record.get(field)
-            if field in LIST_FIELDS:
-                value = LIST_SEPARATOR.join(value or [])
-            elif field in BOOLEAN_FIELDS and value is not None:
-                value = "true" if value else "false"
-            row[field] = _cell(value)
-        rows.append(row)
-    return rows
-
-
-def attach_placement(actions: list, action_files: dict) -> list:
-    """Copies of `actions` with `chapter_slug` and `section_slug` from the own
-    rows of the `actions.json` files. An own row is a row whose `action_id`
-    belongs to the file's own document. A joined row, which shows another
-    document's action under a Plan, never places that action. An action with no
-    own row has null slugs."""
-    placed = {}
-    for doc_slug, content in action_files.items():
-        for row in content.get("actions", []):
-            if row["action_id"].split("#")[0] == doc_slug:
-                placed[row["action_id"]] = (row.get("chapter_slug"), row.get("section_slug"))
-    result = []
-    for action in actions:
-        chapter, section = placed.get(action["action_id"], (None, None))
-        result.append({**action, "chapter_slug": chapter, "section_slug": section})
-    return result
-
-
 def due_date_disagreements(errors: list) -> list:
     """One line per `DueDateDisagreement` of the identity step, for the release
     output. The dataset keeps the original date; a person decides which is right."""
     return [f"{e['error_message']} ({(e.get('context') or {}).get('action_id', '')})"
             for e in errors if e.get("error_type") == "DueDateDisagreement"]
-
-
-def _due_object(action: dict):
-    precision = action.get("original_deadline_precision")
-    if not precision:
-        return None
-    return {"start": action.get("original_deadline_start"),
-            "end": action.get("original_deadline_end"), "precision": precision}
 
 
 def check_action_files(actions: list, action_files: dict) -> list:
@@ -192,7 +128,7 @@ def check_action_files(actions: list, action_files: dict) -> list:
                 "chapter_slug": action.get("chapter_slug"),
                 "section_slug": action.get("section_slug"),
                 "sector": action.get("sector"),
-                "original_due": _due_object(action),
+                "original_due": due_object(action),
                 "recurring": bool(action.get("recurring")),
             }
             for field, value in expected.items():
@@ -584,11 +520,36 @@ def copy_to_latest():
     shutil.copytree(OUTPUT_DIR, LATEST_DIR, dirs_exist_ok=True)
 
 
+def check_register_against_release(register_path, *, actions, observations,
+                                   relationships, register_inputs) -> list:
+    """The published action-register.json must equal a fresh rebuild from the
+    finished release; otherwise the run fails before writing anything."""
+    from steps.build_series_files.builders import build_register, render_json
+    label = "action-register.json"
+    if not register_inputs:
+        return [f"{label}: register rebuild inputs were not provided"]
+    try:
+        rebuilt = build_register(
+            actions=actions, observations=observations,
+            relationships=relationships, **register_inputs)
+    except Exception as err:  # noqa: BLE001 - surface the build failure as an invariant
+        return [f"{label}: rebuild from the finished release failed: {err}"]
+    expected = render_json(rebuilt)
+    path = Path(register_path)
+    if not path.is_file():
+        return [f"{label}: published file {path} does not exist"]
+    if path.read_bytes() != expected:
+        return [f"{label}: {path} differs from the register rebuilt from the "
+                f"finished release"]
+    return []
+
+
 def publish_all(actions, observations, relationships, expectations,
                 status_terms, relationship_terms, body_slug_lookup=None,
                 output_dir=Path(OUTPUT_DIR), ttl_path=Path(TTL_PATH),
                 *, milestones=None, action_files=None,
-                published_action_files=None) -> bool:
+                published_action_files=None, register_path=None,
+                register_inputs=None) -> bool:
     """Assert every invariant, then write. Returns True if content changed.
 
     `action_files` places each own row in its bundle section (build_action_files
@@ -602,6 +563,10 @@ def publish_all(actions, observations, relationships, expectations,
     violations += check_action_files(
         actions, published_action_files if published_action_files is not None
         else (action_files or {}))
+    if register_path is not None:
+        violations += check_register_against_release(
+            register_path, actions=actions, observations=observations,
+            relationships=relationships, register_inputs=register_inputs)
     if violations:
         raise InvariantViolation(
             f"{len(violations)} validation invariant(s) failed; nothing "
@@ -672,14 +637,48 @@ def main():
     body_slug_lookup = {b["public_body_id"]: slugify(b["name"])
                         for b in public_bodies}
 
+    from documents import load_documents
+    from relationships import (
+        RELATIONSHIPS_PATH as CURATED_RELATIONSHIPS_PATH, load_relationship_file)
+    from steps.build_series_files.builders import render_json
+    from steps.build_series_files.process import load_report_texts
+    from steps.publish_bundles.process import CONTRACT_VERSION
+    from src.lib.action_dataset import DATASET_VERSION
+
+    documents = load_documents()
+    action_files = load_action_files(ACTION_FILES_GLOB)
+    published_action_files = load_action_files(PUBLISHED_ACTION_FILES_GLOB)
+    register_paths = sorted(Path(".").glob(PUBLISHED_REGISTER_GLOB))
+    if len(register_paths) != 1:
+        raise InvariantViolation(
+            f"expected exactly one published action-register.json matching "
+            f"{PUBLISHED_REGISTER_GLOB}, found {len(register_paths)}; nothing written")
+    register_path = register_paths[0]
+    newest_doc = register_path.parent.name
+    reviews = load_relationship_file(
+        CURATED_RELATIONSHIPS_PATH, {a["action_id"] for a in resolved["actions"]}
+    )["reviewed_without_successor"]
+    register_inputs = {
+        "documents": documents,
+        "newest_doc": newest_doc,
+        "contract_version": CONTRACT_VERSION,
+        "dataset_version": DATASET_VERSION,
+        "plan_action_files": action_files,
+        "reviewed_without_successor": reviews,
+        "report_texts": load_report_texts(REPO_ROOT, documents),
+        "stated_records": stated["stated_deadlines"],
+        "reprints": resolved.get("reprints") or [],
+    }
+
     changed = publish_all(
         actions, observations, relationships,
         load_expectations(),
         load_vocabulary(STATUS_VOCABULARY_PATH),
         load_vocabulary(RELATIONSHIP_VOCABULARY_PATH),
         body_slug_lookup=body_slug_lookup, milestones=milestones,
-        action_files=load_action_files(ACTION_FILES_GLOB),
-        published_action_files=load_action_files(PUBLISHED_ACTION_FILES_GLOB))
+        action_files=action_files,
+        published_action_files=published_action_files,
+        register_path=register_path, register_inputs=register_inputs)
 
     stated_count = sum(1 for o in observations if o.get("stated_deadline_precision"))
     summary = (f"{len(actions)} action(s), {len(observations)} observation(s), "

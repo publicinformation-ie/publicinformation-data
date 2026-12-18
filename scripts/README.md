@@ -257,3 +257,11 @@ uv run python scripts/build_semantics.py --allow-unreviewed  # draft run that sk
 ```
 
 Run it after any `transform_*` refresh and after any scheme, bindings or metrics edit.
+
+## legacy_successor_candidates.py
+
+Review aid for the Climate Action Plan legacy action curation. Reads the derived `action-register.json`, `crosswalk.json` and the newer edition's `actions.json`; lists every action with `reconciliation: "open"` and up to three candidate successors from chapters mapped by the crosswalk, ranked by token overlap. An explicit `In addition to <ref>` citation is always included and flagged `complements`. Candidates are never published in any dataset table or bundle, and the script refuses to write its report under `public/`.
+
+```bash
+uv run python scripts/legacy_successor_candidates.py --output docs/analysis/2026-12-cap-legacy-successor-candidates.md
+```

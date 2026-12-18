@@ -106,6 +106,22 @@ def reports_on_slugs(reports_on) -> list:
     return list(reports_on)
 
 
+def load_curated_roles(path=DOCUMENTS_PATH) -> dict:
+    """doc_slug -> the `role` explicitly curated in documents.yml, or None.
+
+    `load_documents()` uses `plan` for an omitted role (the default for a Plan
+    document). Publishing `role` wants the curated value itself, so a document
+    outside a series publishes null rather than an inferred default.
+    """
+    raw = yaml.safe_load(Path(path).read_text(encoding="utf-8")) or {}
+    entries = raw.get("documents") if isinstance(raw, dict) else None
+    if not isinstance(entries, list):
+        return {}
+    return {entry.get("doc_slug"): entry.get("role")
+            for entry in entries
+            if isinstance(entry, dict) and entry.get("doc_slug")}
+
+
 def converter_option_keys(converter: str) -> set:
     """The option names in `converters/<converter>/config.json`.
 

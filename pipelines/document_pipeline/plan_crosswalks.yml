@@ -1,0 +1,162 @@
+# Curated chapter crosswalks between consecutive Climate Action Plan editions
+# (change climate-action-plan-crosswalk-and-legacy-register).
+#
+# Sits next to documents.yml because it maps document chapters, not actions.
+# Validated strictly at load time against both editions' published meta.json
+# chapter slugs: a stale or missing slug is process-fatal.
+#
+# Each mapping has:
+#   from_chapter_slug / to_chapter_slug  chapter slugs (null for new/dropped)
+#   chapter_key   stable lowercase-kebab topic key; one key names one target
+#   relation      carried | merged | split | dropped | new
+#   reason        dropped only: delivered | subsumed | deferred | discontinued | unknown
+#   note          evidence/explanation; structural absences inside a chapter
+#
+# Owner review of this mapping and its dropped reasons is task 2.4 (2026-12-18).
+crosswalks:
+- from_doc: climate-action-plan-2025
+  to_doc: climate-action-plan-2026-2027
+  reviewed_on: '2026-12-18'
+  mappings:
+  - from_chapter_slug: front-matter
+    to_chapter_slug: front-matter
+    chapter_key: front-matter
+    relation: carried
+    note: ''
+  - from_chapter_slug: foreword
+    to_chapter_slug: null
+    chapter_key: foreword
+    relation: dropped
+    reason: subsumed
+    note: CAP26/27 has no standalone Foreword; its Table of Contents lists no Foreword and chapter 1 Introduction opens the Plan with the Government's context.
+  - from_chapter_slug: glossary-of-acronyms
+    to_chapter_slug: glossary-of-acronyms
+    chapter_key: glossary
+    relation: carried
+    note: ''
+  - from_chapter_slug: executive-summary
+    to_chapter_slug: null
+    chapter_key: executive-summary
+    relation: dropped
+    reason: subsumed
+    note: CAP26/27 has no standalone Executive Summary; every sector chapter carries Key Messages and chapter 1 Introduction provides the plan overview.
+  - from_chapter_slug: chapter-1-the-critical-nature-of-the-challenge
+    to_chapter_slug: chapter-1-introduction
+    chapter_key: introduction
+    relation: merged
+    note: CAP26/27 chapter 1 Introduction (1.1 Context) covers the climate challenge; 1.2-1.6 add delivery, affordability and plan structure. CAP25 chapter 1.2 (Paris Agreement) has no counterpart in CAP26/27.
+  - from_chapter_slug: chapter-2-where-we-stand
+    to_chapter_slug: chapter-2-state-of-play
+    chapter_key: state-of-play
+    relation: carried
+    note: ''
+  - from_chapter_slug: chapter-3-policy-to-date-and-expected-impact-of-planned-policies
+    to_chapter_slug: chapter-1-introduction
+    chapter_key: introduction
+    relation: merged
+    note: CAP26/27 chapter 1.4 Building on Previous Climate Action Plans covers policy to date; carbon budgets and sectoral progress move to chapter 2 State of Play. CAP26/27 has no SEA/AA section and no mention of 'unallocated' emissions savings.
+  - from_chapter_slug: chapter-4-research-and-innovation
+    to_chapter_slug: chapter-3-ireland-s-climate-priorities
+    chapter_key: climate-priorities
+    relation: merged
+    note: CAP26/27 chapter 3.5 Research & Innovation is the dedicated section.
+  - from_chapter_slug: chapter-5-governance
+    to_chapter_slug: chapter-4-climate-governance-and-delivery
+    chapter_key: governance-and-delivery
+    relation: merged
+    note: CAP26/27 chapter 4 Climate Governance and Delivery renews the governance structures (Delivery Board, Programme Board, Taskforces).
+  - from_chapter_slug: chapter-6-ensuring-a-just-transition-to-a-climate-neutral-ireland
+    to_chapter_slug: chapter-3-ireland-s-climate-priorities
+    chapter_key: climate-priorities
+    relation: merged
+    note: Just Transition is a CAP26/27 chapter 3 priority and chapter 3.6 Workforce and skills; chapter 1.3 also covers Just Transition.
+  - from_chapter_slug: chapter-7-delivering-a-just-transition-in-the-midlands-region
+    to_chapter_slug: null
+    chapter_key: just-transition-midlands
+    relation: dropped
+    reason: unknown
+    note: CAP26/27 has no Midlands chapter; whole-Plan search finds zero occurrences of 'Midlands'. No dropped reason is stated, and chapter 1.2 says other policies and measures from previous Plans continue to be progressed.
+  - from_chapter_slug: chapter-8-citizen-engagement
+    to_chapter_slug: chapter-3-ireland-s-climate-priorities
+    chapter_key: climate-priorities
+    relation: merged
+    reason: null
+    note: CAP26/27 chapter 3 Priority 16 commits to engaging with citizens and to holding a National Climate Dialogue in 2027.
+  - from_chapter_slug: chapter-9-public-sector-leading-by-example
+    to_chapter_slug: chapter-4-climate-governance-and-delivery
+    chapter_key: governance-and-delivery
+    relation: merged
+    note: CAP26/27 chapter 4.4 The Public Sector covers the public sector; the Public Sector Climate Action Mandate remains Appendix 1.
+  - from_chapter_slug: chapter-10-carbon-pricing-and-cross-cutting-policies
+    to_chapter_slug: null
+    chapter_key: carbon-pricing
+    relation: dropped
+    reason: unknown
+    note: CAP26/27 has no carbon pricing or cross-cutting policies chapter; carbon tax revenues (up to €3.7 billion to 2030) appear in chapter 7 and ETS/ETS2 in chapter 6, with related investment content in 2.6 and 4.5.1. No dropped reason is stated.
+  - from_chapter_slug: chapter-11-electricity
+    to_chapter_slug: chapter-5-electricity
+    chapter_key: electricity
+    relation: carried
+    note: ''
+  - from_chapter_slug: chapter-12-industry
+    to_chapter_slug: chapter-8-industry
+    chapter_key: industry
+    relation: carried
+    note: ''
+  - from_chapter_slug: chapter-13-built-environment
+    to_chapter_slug: chapter-7-built-environment
+    chapter_key: built-environment
+    relation: carried
+    note: ''
+  - from_chapter_slug: chapter-14-transport
+    to_chapter_slug: chapter-6-transport
+    chapter_key: transport
+    relation: carried
+    note: ''
+  - from_chapter_slug: chapter-15-agriculture
+    to_chapter_slug: chapter-9-agriculture-and-the-marine
+    chapter_key: agriculture-and-marine
+    relation: merged
+    note: Merged with CAP25 chapter 17; CAP26/27 chapter 9 is titled Agriculture and the Marine but has no marine subheading (its section headings cover agriculture only).
+  - from_chapter_slug: chapter-16-land-use-land-use-change-forestry
+    to_chapter_slug: chapter-10-land-use-land-use-change-and-forestry
+    chapter_key: land-use-and-forestry
+    relation: carried
+    note: ''
+  - from_chapter_slug: chapter-17-the-marine-environment
+    to_chapter_slug: chapter-9-agriculture-and-the-marine
+    chapter_key: agriculture-and-marine
+    relation: merged
+    note: Merged with CAP25 chapter 15; CAP26/27 chapter 9 has no marine subheading. Marine/fisheries appear in actions AG/26/14 (Energy Transition Partnership for EU Fisheries & Aquaculture) and AG/26/15 (Seafood Energy and Emissions Reduction Pathway); marine protected areas are absent and the national marine area plan is in chapter 5.
+  - from_chapter_slug: chapter-18-local-government
+    to_chapter_slug: chapter-4-climate-governance-and-delivery
+    chapter_key: governance-and-delivery
+    relation: merged
+    note: CAP26/27 chapter 4.2.5 Supporting Accelerated Local Authority and Community Climate Action covers local authority delivery, and chapter 3 Priority 18 is 'An increased role for local authorities'.
+  - from_chapter_slug: chapter-19-the-circular-economy-and-other-emissions
+    to_chapter_slug: chapter-3-ireland-s-climate-priorities
+    chapter_key: climate-priorities
+    relation: merged
+    note: CAP26/27 chapter 3.4 The Circular Economy covers the circular economy, and circular measures are not duplicated in the Plan; there is no standalone Other Emissions section — F-gases, landfill and petroleum refining have zero hits.
+  - from_chapter_slug: chapter-20-international-climate-action
+    to_chapter_slug: null
+    chapter_key: international-climate-action
+    relation: dropped
+    reason: unknown
+    note: CAP26/27 has no standalone international climate action chapter; 'Paris', 'UNFCCC', 'climate finance' and 'multilateral' have zero hits, and chapter 4.6 covers the EU framework only. No dropped reason is stated.
+  - from_chapter_slug: chapter-21-sustainable-development-goals
+    to_chapter_slug: null
+    chapter_key: sustainable-development-goals
+    relation: dropped
+    reason: unknown
+    note: CAP26/27 has no Sustainable Development Goals chapter or SDG section heading; 'SDG' appears zero times in all published sections. No dropped reason is stated.
+  - from_chapter_slug: chapter-22-adaptation
+    to_chapter_slug: chapter-3-ireland-s-climate-priorities
+    chapter_key: climate-priorities
+    relation: merged
+    note: CAP26/27 does not contain a stand-alone section on adaptation; adaptation is a Climate Priority (Priority 13, chapter 3.3) and mainstreamed across sector chapters.
+  - from_chapter_slug: appendix-1-public-sector-climate-action-mandate
+    to_chapter_slug: appendix-1-public-sector-climate-action-mandate
+    chapter_key: public-sector-mandate
+    relation: carried
+    note: ''
