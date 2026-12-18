@@ -21,7 +21,7 @@ Each record is one project allocation row: a project listed under one recipient 
 | `@id` | URI | Persistent URI, `https://data.publicinformation.ie/allocation/{recipient}/{year}/{stream}/{key}` | Yes |
 | `@type` | String | Entity type (`Allocation`) | Yes |
 | `year` | Integer | Allocation year, from the committed publication list | Yes |
-| `public_body` | URI | The `@id` of the recipient local authority in the [Public Bodies dataset](../public-bodies/public-bodies.jsonld); absent for a non-local-authority recipient | No |
+| `public_body` | URI | The `@id` of the recipient local authority in the [Public Bodies dataset](https://data.publicinformation.ie/latest/public-bodies/public-bodies.jsonld); absent for a non-local-authority recipient | No |
 | `public_body_id` | Integer | The body's internal `public_body_id`, retained as a join key; absent for a non-local-authority recipient | No |
 | `recipient_name` | String | Recipient as printed in the source document | Yes |
 | `funding_stream` | String | `active_travel` or `other_nta_streams` | Yes |
@@ -35,10 +35,10 @@ Each record is one project allocation row: a project listed under one recipient 
 
 ## Files
 
-- **[active-travel-allocations.jsonld](active-travel-allocations.jsonld)** — JSON-LD, single `@context` + `@graph` of all records
-- **[active-travel-allocations.csv](active-travel-allocations.csv)** — CSV, one row per allocation
-- **[active-travel-allocations.csv-metadata.json](active-travel-allocations.csv-metadata.json)** — CSV on the Web (CSVW) metadata for the CSV file
-- **[../../schemas/active-travel-allocations.schema.json](../../schemas/active-travel-allocations.schema.json)** — JSON Schema
+- **[active-travel-allocations.jsonld](https://data.publicinformation.ie/latest/active-travel-allocations/active-travel-allocations.jsonld)** — JSON-LD, single `@context` + `@graph` of all records
+- **[active-travel-allocations.csv](https://data.publicinformation.ie/latest/active-travel-allocations/active-travel-allocations.csv)** — CSV, one row per allocation
+- **[active-travel-allocations.csv-metadata.json](https://data.publicinformation.ie/latest/active-travel-allocations/active-travel-allocations.csv-metadata.json)** — CSV on the Web (CSVW) metadata for the CSV file
+- **[../../schemas/active-travel-allocations.schema.json](https://data.publicinformation.ie/schemas/active-travel-allocations.schema.json)** — JSON Schema
 - **[../../catalog/dataset-active-travel-allocations.ttl](../../catalog/dataset-active-travel-allocations.ttl)** — DCAT-AP 3.0 dataset metadata (RDF/Turtle), related to the Public Bodies dataset via `dct:relation`
 
 ## Funding streams
@@ -65,7 +65,7 @@ Only real project codes should be used to follow a project across years; provisi
 
 ## Relationship to Public Bodies
 
-For a local-authority recipient, `public_body` is the exact same URI published as `@id` in the [Public Bodies dataset](../public-bodies/public-bodies.jsonld), resolved through the same permanent slug machinery (seeded in `slug_seed.json`). A local authority that does not resolve to a known body fails publication rather than being guessed or dropped. The non-local-authority block (`Campuses, Hospitals, Educational Institutions and Others`) is published by its printed name with no `public_body`, because those recipients are not public bodies in that dataset.
+For a local-authority recipient, `public_body` is the exact same URI published as `@id` in the [Public Bodies dataset](https://data.publicinformation.ie/latest/public-bodies/public-bodies.jsonld), resolved through the same permanent slug machinery (seeded in `slug_seed.json`). A local authority that does not resolve to a known body fails publication rather than being guessed or dropped. The non-local-authority block (`Campuses, Hospitals, Educational Institutions and Others`) is published by its printed name with no `public_body`, because those recipients are not public bodies in that dataset.
 
 To join, match `active-travel-allocations[].public_body` against `public-bodies[].@id`, or use the retained `public_body_id`.
 

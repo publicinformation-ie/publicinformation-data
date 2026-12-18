@@ -5,6 +5,8 @@ from pathlib import Path
 import jsonschema
 from jsonschema.validators import validator_for
 
+from src.lib.public_links import absolutize_data_links
+
 REPO_ROOT = Path(__file__).resolve().parent.parent
 SCHEMA_PATH = REPO_ROOT / "public/schemas/datacatalogue-gov-ie-links.schema.json"
 VERSIONED = REPO_ROOT / "public/v1.0.0/datacatalogue-gov-ie-links"
@@ -83,8 +85,14 @@ def test_the_csv_header_matches_the_csvw_metadata():
     assert header == [column["name"] for column in csvw["tableSchema"]["columns"]]
 
 
-def test_latest_mirrors_the_versioned_release_byte_for_byte():
+def test_latest_mirrors_the_versioned_release():
     for path in sorted(VERSIONED.iterdir()):
         mirror = LATEST / path.name
         assert mirror.exists(), path.name
-        assert mirror.read_bytes() == path.read_bytes(), path.name
+        if path.name == "README.md":
+            assert mirror.read_text(encoding="utf-8") == absolutize_data_links(
+                path.read_text(encoding="utf-8"),
+                "latest/datacatalogue-gov-ie-links",
+            )
+        else:
+            assert mirror.read_bytes() == path.read_bytes(), path.name

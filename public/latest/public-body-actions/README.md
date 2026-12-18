@@ -47,7 +47,7 @@ This dataset records what a plan or progress report *stated* — the action as p
 | `in_annex_source` | String | How `in_annex` was decided: `annex-document`, `bold-marker` or `not-applicable` | No |
 | `chapter_slug` | String | Slug of the published document chapter that prints the action (for example `chapter-15-agriculture`); empty when the plan has no published bundle or the row cannot be placed | No |
 | `section_slug` | String | Slug of the published document section that prints the action, inside `chapter_slug`; empty with `chapter_slug` | No |
-| `sector` | String | A code from the [`cap-sectors`](../../vocabularies/cap-sectors.csv) vocabulary for the Climate Action Plan sector of the action's reference prefix; empty for plans with ordinal references and no sector prefix | No |
+| `sector` | String | A code from the [`cap-sectors`](https://data.publicinformation.ie/vocabularies/cap-sectors.csv) vocabulary for the Climate Action Plan sector of the action's reference prefix; empty for plans with ordinal references and no sector prefix | No |
 | `recurring` | Boolean | `true` when the printed timeline repeats on a schedule (`Annual`, `Q1 and Q3`, `Q2 and Q4 Annually`); `false` for a single date or no schedule | No |
 
 ### `action-status-observations.csv` — one row per report per action it mentions
@@ -58,7 +58,7 @@ This dataset records what a plan or progress report *stated* — the action as p
 | `report_slug` | String | `doc_slug` of the progress report making this observation | Yes |
 | `report_title` | String | Title of the progress report | Yes |
 | `as_of` | Date | The report's own publication date; never inferred from document content | Yes |
-| `status` | String | A notation from the [`action-status`](../../vocabularies/action-status.csv) vocabulary | Yes |
+| `status` | String | A notation from the [`action-status`](https://data.publicinformation.ie/vocabularies/action-status.csv) vocabulary | Yes |
 | `reported_deadline_raw` | String | The report's restated deadline cell, verbatim | Yes |
 | `reported_deadline_start` | Date | Normalised restated deadline start | No |
 | `reported_deadline_end` | Date | Normalised restated deadline end | No |
@@ -85,7 +85,7 @@ A plan with zero observations is correct, not missing data — the 2026-2030 pla
 | `to_action_id` | String | Joins to `actions.csv.action_id`; empty when the target plan is not in the corpus — a first-class state, not an error | No |
 | `to_plan_hint` | String | The target plan exactly as the source document names it | Yes |
 | `to_action_number` | String | The target action number as written; empty for a plan-level edge, where the source document names a plan but no action number | No |
-| `relationship` | String | A notation from the [`action-relationship`](../../vocabularies/action-relationship.csv) vocabulary | Yes |
+| `relationship` | String | A notation from the [`action-relationship`](https://data.publicinformation.ie/vocabularies/action-relationship.csv) vocabulary | Yes |
 | `family` | String | `lineage`, `reference` or `structure`. Only `lineage` edges are valid for reconstructing an action's history across plan editions | Yes |
 | `method` | String | `extracted`, `declared` or `curated` | Yes |
 | `asserted_in` | String | `doc_slug` of the document making the assertion | Yes |
@@ -154,17 +154,17 @@ The source PDFs contain ligature-reordering artifacts introduced by PDF text ext
 
 ## Files
 
-- **[actions.csv](actions.csv)** — one row per published action
-- **[action-status-observations.csv](action-status-observations.csv)** — one row per report's observation of an action
-- **[action-relationships.csv](action-relationships.csv)** — one row per asserted relationship between actions
-- **[action-milestones.csv](action-milestones.csv)** — one row per interim milestone of an action
-- **[public-body-actions.csv-metadata.json](public-body-actions.csv-metadata.json)** — CSV on the Web (CSVW) `TableGroup` metadata covering all four CSVs and their foreign keys
-- **[public-body-actions.jsonld](public-body-actions.jsonld)** — JSON-LD, single `@context` + `@graph` of all records across all four tables
-- **[../../schemas/public-body-actions.schema.json](../../schemas/public-body-actions.schema.json)** — JSON Schema, one `$defs` entry per table
+- **[actions.csv](https://data.publicinformation.ie/latest/public-body-actions/actions.csv)** — one row per published action
+- **[action-status-observations.csv](https://data.publicinformation.ie/latest/public-body-actions/action-status-observations.csv)** — one row per report's observation of an action
+- **[action-relationships.csv](https://data.publicinformation.ie/latest/public-body-actions/action-relationships.csv)** — one row per asserted relationship between actions
+- **[action-milestones.csv](https://data.publicinformation.ie/latest/public-body-actions/action-milestones.csv)** — one row per interim milestone of an action
+- **[public-body-actions.csv-metadata.json](https://data.publicinformation.ie/latest/public-body-actions/public-body-actions.csv-metadata.json)** — CSV on the Web (CSVW) `TableGroup` metadata covering all four CSVs and their foreign keys
+- **[public-body-actions.jsonld](https://data.publicinformation.ie/latest/public-body-actions/public-body-actions.jsonld)** — JSON-LD, single `@context` + `@graph` of all records across all four tables
+- **[../../schemas/public-body-actions.schema.json](https://data.publicinformation.ie/schemas/public-body-actions.schema.json)** — JSON Schema, one `$defs` entry per table
 - **[../../catalog/dataset-public-body-actions.ttl](../../catalog/dataset-public-body-actions.ttl)** — DCAT-AP metadata (RDF/Turtle), related to the Public Bodies and Documents datasets via `dct:relation`
-- **[../../vocabularies/action-status.csv](../../vocabularies/action-status.csv)** — controlled vocabulary for `status`
-- **[../../vocabularies/action-relationship.csv](../../vocabularies/action-relationship.csv)** — controlled vocabulary for `relationship`
-- **[../../vocabularies/cap-sectors.csv](../../vocabularies/cap-sectors.csv)** — controlled vocabulary for `sector`
+- **[../../vocabularies/action-status.csv](https://data.publicinformation.ie/vocabularies/action-status.csv)** — controlled vocabulary for `status`
+- **[../../vocabularies/action-relationship.csv](https://data.publicinformation.ie/vocabularies/action-relationship.csv)** — controlled vocabulary for `relationship`
+- **[../../vocabularies/cap-sectors.csv](https://data.publicinformation.ie/vocabularies/cap-sectors.csv)** — controlled vocabulary for `sector`
 
 ## Versioning
 

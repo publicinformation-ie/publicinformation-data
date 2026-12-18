@@ -39,6 +39,7 @@ if str(REPO) not in sys.path:
 
 from src.lib.dataset_publish import stamp_if_changed  # noqa: E402
 from src.lib.cofog_l4 import TRANSPORT_SUBJECT, term_uri  # noqa: E402
+from src.lib.public_links import absolutize_data_links  # noqa: E402
 from src.lib.transport_raci import (  # noqa: E402
     ASSESSED,
     NOT_ASSESSED,
@@ -1642,13 +1643,17 @@ def build_catalogue(master: Master, modified: str) -> str:
 def build_all(master: Master) -> dict[Path, bytes]:
     outputs = build_vocabularies(master)
     tables = build_dataset_tables(master)
-    readme = build_readme(master, tables).encode("utf-8")
+    readme_text = build_readme(master, tables)
+    versioned_readme = readme_text.encode("utf-8")
+    latest_readme = absolutize_data_links(
+        readme_text, "latest/transport-raci").encode("utf-8")
     llms = build_llms(master).encode("utf-8")
     methodology = (LATEST_DIR / "METHODOLOGY.md").read_bytes()
     for base in (LATEST_DIR, VERSION_DIR):
         for name, data in tables.items():
             outputs[base / name] = data
-        outputs[base / "README.md"] = readme
+        outputs[base / "README.md"] = (
+            latest_readme if base == LATEST_DIR else versioned_readme)
         outputs[base / "llms.txt"] = llms
         outputs[base / "METHODOLOGY.md"] = methodology
     modified = date.today().isoformat()

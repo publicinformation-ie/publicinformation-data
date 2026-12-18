@@ -171,6 +171,22 @@ Reads `pipelines/minutes_pipeline/steps/export_motions/output.json` and the auth
 uv run python scripts/transform_motions.py
 ```
 
+## absolutize_public_links.py
+
+Makes the data-file links in the published documentation absolute.
+
+Every `public/**/*.csv`, `*.json`, `*.jsonld` and `*.xlsx` file is stored in Git LFS, so a *relative* link to one serves a ~130-byte pointer file when the repository is browsed on GitHub. This script rewrites those links as `https://data.publicinformation.ie/<path from public/>`, resolving each against the linking file's own directory (`src/lib/public_links.py`), and leaves `.md`, `.ttl`, directory and already-absolute links alone.
+
+By default it covers the mutable docs only: `public/*.md`, `public/*.html` and `public/latest/*/README.md`. Versioned snapshots are never touched by default because they are documented as immutable; pass a new snapshot's README explicitly when cutting it, and its links are pinned to that `vX.Y.Z` path:
+
+```bash
+uv run python scripts/absolutize_public_links.py                       # rewrite
+uv run python scripts/absolutize_public_links.py --check                # verify only
+uv run python scripts/absolutize_public_links.py public/v3.3.0/motions/README.md
+```
+
+Every `transform_*.py` that mirrors a dataset into `latest/` calls the same helper, as does `build_transport_raci.py`, so a re-run cannot reintroduce relative links.
+
 ## transform_consultation_feeds.py
 
 Publishes the Consultation Feeds dataset from the hand-kept register `reference/consultation-feeds/feeds.csv` (one row per council that publishes a working consultation RSS feed).

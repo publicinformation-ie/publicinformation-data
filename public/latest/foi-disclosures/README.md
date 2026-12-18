@@ -28,7 +28,7 @@ Each FOI disclosure record contains:
 |----------|------|--------------|----------|
 | `@id` | URI | Persistent URI for the disclosure record, derived from a hash of `file_url` and the record's position within that file | Yes |
 | `@type` | String | Entity type (`foi:FoiDisclosure`) | Yes |
-| `public_body` | URI | The `@id` of the public body this disclosure belongs to, from the [Public Bodies dataset](../public-bodies/public-bodies.jsonld) | Yes |
+| `public_body` | URI | The `@id` of the public body this disclosure belongs to, from the [Public Bodies dataset](https://data.publicinformation.ie/latest/public-bodies/public-bodies.jsonld) | Yes |
 | `name` | String | Public body name as it appears in the source disclosure log | Yes |
 | `file_url` | URI | URL of the source disclosure log file this row was extracted from | Yes |
 | `file_type` | String | `pdf`, `xlsx`, or `xls` | Yes |
@@ -47,17 +47,17 @@ Optional fields are omitted entirely (not `null`) when absent in JSON-LD; the CS
 
 ## Files
 
-- **[foi-disclosures.jsonld](foi-disclosures.jsonld)** — JSON-LD, single `@context` + `@graph` of all records, plus a root-level `version` field
-- **[foi-disclosures.csv](foi-disclosures.csv)** — CSV, one row per disclosure
+- **[foi-disclosures.jsonld](https://data.publicinformation.ie/latest/foi-disclosures/foi-disclosures.jsonld)** — JSON-LD, single `@context` + `@graph` of all records, plus a root-level `version` field
+- **[foi-disclosures.csv](https://data.publicinformation.ie/latest/foi-disclosures/foi-disclosures.csv)** — CSV, one row per disclosure
 - **foi-disclosures.xlsx** — the same rows and columns as the CSV, as a workbook
 - **[bodies/](bodies/)** — one NDJSON file per public body, plus `manifest.json`
-- **[foi-disclosures.csv-metadata.json](foi-disclosures.csv-metadata.json)** — CSV on the Web (CSVW) metadata for the CSV file
-- **[../../schemas/foi-disclosures.schema.json](../../schemas/foi-disclosures.schema.json)** — JSON Schema
+- **[foi-disclosures.csv-metadata.json](https://data.publicinformation.ie/latest/foi-disclosures/foi-disclosures.csv-metadata.json)** — CSV on the Web (CSVW) metadata for the CSV file
+- **[../../schemas/foi-disclosures.schema.json](https://data.publicinformation.ie/schemas/foi-disclosures.schema.json)** — JSON Schema
 - **[../../catalog/dataset-foi-disclosures.ttl](../../catalog/dataset-foi-disclosures.ttl)** — DCAT-AP 3.0 dataset metadata (RDF/Turtle), related to the Public Bodies dataset via `dct:relation`
 
 ## Relationship to Public Bodies
 
-Every record's `public_body` field is the exact same URI published as `@id` in the [Public Bodies dataset](../public-bodies/public-bodies.jsonld). To join the two datasets, match `foi-disclosures[].public_body` against `public-bodies[].@id`.
+Every record's `public_body` field is the exact same URI published as `@id` in the [Public Bodies dataset](https://data.publicinformation.ie/latest/public-bodies/public-bodies.jsonld). To join the two datasets, match `foi-disclosures[].public_body` against `public-bodies[].@id`.
 
 ## Provenance
 

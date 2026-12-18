@@ -10,14 +10,14 @@ are inspectable instead of silent.
 
 ### Dataset-level: did a body produce data at all?
 
-[`pipeline-data.json`](pipeline-data.json) records,
+[`pipeline-data.json`](https://data.publicinformation.ie/pipeline-data.json) records,
 per public body, whether each processing stage succeeded or failed:
 finding its website, its FOI page, its FOI contact email, its disclosures
 page, its disclosure files, and its FOI requests. This tells you
 *coverage* — which bodies produced data and where extraction
 stopped for the ones that didn't.
 
-[`disclosure-files.json`](disclosure-files.json)
+[`disclosure-files.json`](https://data.publicinformation.ie/disclosure-files.json)
 lists the source documents the pipeline discovered and attempted to
 process, so you can see exactly what went in.
 

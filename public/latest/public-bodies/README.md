@@ -88,15 +88,15 @@ See [docs/body-hierarchy.md](https://github.com/publicinformation-ie/publicinfor
 
 ## Files
 
-- **[public-bodies.jsonld](public-bodies.jsonld)** — JSON-LD, single `@context` + `@graph` of all 883 records
-- **[public-bodies.csv](public-bodies.csv)** — CSV, one row per body
-- **[public-bodies.csv-metadata.json](public-bodies.csv-metadata.json)** — CSV on the Web (CSVW) metadata for the CSV file
-- **[../../schemas/public-bodies.schema.json](../../schemas/public-bodies.schema.json)** — JSON Schema, with `enum` constraints matching the vocabularies below
+- **[public-bodies.jsonld](https://data.publicinformation.ie/latest/public-bodies/public-bodies.jsonld)** — JSON-LD, single `@context` + `@graph` of all 883 records
+- **[public-bodies.csv](https://data.publicinformation.ie/latest/public-bodies/public-bodies.csv)** — CSV, one row per body
+- **[public-bodies.csv-metadata.json](https://data.publicinformation.ie/latest/public-bodies/public-bodies.csv-metadata.json)** — CSV on the Web (CSVW) metadata for the CSV file
+- **[../../schemas/public-bodies.schema.json](https://data.publicinformation.ie/schemas/public-bodies.schema.json)** — JSON Schema, with `enum` constraints matching the vocabularies below
 - **[../../catalog/dataset-public-bodies.ttl](../../catalog/dataset-public-bodies.ttl)** — DCAT-AP 3.0 dataset metadata (RDF/Turtle)
 
 ## Vocabularies
 
-### body-type ([CSV](../../vocabularies/body-type.csv))
+### body-type ([CSV](https://data.publicinformation.ie/vocabularies/body-type.csv))
 
 | notation | name |
 |---|---|
@@ -104,7 +104,7 @@ See [docs/body-hierarchy.md](https://github.com/publicinformation-ie/publicinfor
 | `local_authority` | Local Authority |
 | `public_body` | Public Body |
 
-### foi-scope ([CSV](../../vocabularies/foi-scope.csv))
+### foi-scope ([CSV](https://data.publicinformation.ie/vocabularies/foi-scope.csv))
 
 | notation | name |
 |---|---|
