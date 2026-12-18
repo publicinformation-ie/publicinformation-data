@@ -22,6 +22,9 @@ for _p in (REPO_ROOT, REPO_ROOT / "src", REPO_ROOT / "pipelines" / "document_pip
 from documents import load_documents
 from policies import load_policies
 from src.lib.dataset_publish import render_csv, stamp_if_changed
+from src.lib.public_links import absolutize_readme
+
+PUBLIC_DIR = REPO_ROOT / "public"
 
 OUTPUT_DIR = "public/v1.0.0/transport-policies"
 LATEST_DIR = "public/latest/transport-policies"
@@ -76,8 +79,11 @@ def build_rows(policies, documents):
 
 def copy_to_latest():
     """Copy the versioned directory (CSV, CSVW, README) to latest/ as a
-    build-time snapshot — not a symlink, same as the other datasets."""
+    build-time snapshot — not a symlink, same as the other datasets. Data
+    links in the copied README are made absolute so they resolve on GitHub,
+    where the data files are LFS pointers."""
     shutil.copytree(OUTPUT_DIR, LATEST_DIR, dirs_exist_ok=True)
+    absolutize_readme(Path(LATEST_DIR) / "README.md", PUBLIC_DIR)
 
 
 def publish(rows, csv_path=Path(CSV_OUTPUT_PATH), ttl_path=Path(TTL_PATH)):

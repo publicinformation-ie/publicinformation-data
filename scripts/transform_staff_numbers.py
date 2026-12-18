@@ -24,12 +24,14 @@ if str(REPO_ROOT) not in sys.path:
 
 from src.lib.body_refs import BASE_URI, body_uri, build_body_slug_lookup, slugify
 from src.lib.dataset_publish import render_csv, render_jsonld, stamp_if_changed
+from src.lib.public_links import absolutize_readme
 
 APPLY_OVERRIDES_OUTPUT_PATH = "pipelines/staffnumbers_pipeline/steps/apply_overrides/output.json"
 FIND_PUBLIC_BODIES_PATH = "pipelines/foi_pipeline/steps/find_public_bodies/output.json"
 SLUG_SEED_PATH = "pipelines/foi_pipeline/steps/db_upload/slug_seed.json"
 OUTPUT_DIR = "public/v1.0.0/staff-numbers"
 LATEST_DIR = "public/latest/staff-numbers"
+PUBLIC_DIR = REPO_ROOT / "public"
 JSONLD_OUTPUT_PATH = f"{OUTPUT_DIR}/staff-numbers.jsonld"
 CSV_OUTPUT_PATH = f"{OUTPUT_DIR}/staff-numbers.csv"
 TTL_PATH = "public/catalog/dataset-staff-numbers.ttl"
@@ -104,7 +106,13 @@ def transform_to_csv_rows(records):
 
 
 def copy_to_latest():
+    """Copy the versioned directory to latest/, absolutising README data links.
+
+    Data links are absolute so they resolve on GitHub, where the data files
+    are LFS pointers.
+    """
     shutil.copytree(OUTPUT_DIR, LATEST_DIR, dirs_exist_ok=True)
+    absolutize_readme(Path(LATEST_DIR) / "README.md", PUBLIC_DIR)
 
 
 def publish(jsonld_data, fieldnames, rows,

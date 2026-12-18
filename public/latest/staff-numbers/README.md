@@ -18,7 +18,7 @@ Each record is one row of the source file for the reporting quarter:
 |----------|------|-------------|----------|
 | `@id` | URI | Persistent URI for the record, under `/staff-numbers/<year>-q<quarter>/` plus a slug of `source_key` | Yes |
 | `@type` | String | `sn:StaffNumbersRecord` | Yes |
-| `public_body` | URI or null | The `@id` of the public body this row belongs to, from the [Public Bodies dataset](../public-bodies/public-bodies.jsonld). `null` when `match_status` is `unmatched` | Yes |
+| `public_body` | URI or null | The `@id` of the public body this row belongs to, from the [Public Bodies dataset](https://data.publicinformation.ie/latest/public-bodies/public-bodies.jsonld). `null` when `match_status` is `unmatched` | Yes |
 | `match_status` | String | How the row was tied to a public body: `exact`, `rule`, `override` or `unmatched` (see below) | Yes |
 | `year` | Integer | Calendar year of the reporting quarter | Yes |
 | `quarter` | Integer | Calendar quarter, 1-4 | Yes |
@@ -43,10 +43,10 @@ There is deliberately no fuzzy-match threshold. Near-misses are decided by a per
 
 ## Files
 
-- **[staff-numbers.jsonld](staff-numbers.jsonld)** — JSON-LD, single `@context` + `@graph` of all records
-- **[staff-numbers.csv](staff-numbers.csv)** — CSV, one row per record
-- **[staff-numbers.csv-metadata.json](staff-numbers.csv-metadata.json)** — CSV on the Web (CSVW) metadata
-- **[../../schemas/staff-numbers.schema.json](../../schemas/staff-numbers.schema.json)** — JSON Schema
+- **[staff-numbers.jsonld](https://data.publicinformation.ie/latest/staff-numbers/staff-numbers.jsonld)** — JSON-LD, single `@context` + `@graph` of all records
+- **[staff-numbers.csv](https://data.publicinformation.ie/latest/staff-numbers/staff-numbers.csv)** — CSV, one row per record
+- **[staff-numbers.csv-metadata.json](https://data.publicinformation.ie/latest/staff-numbers/staff-numbers.csv-metadata.json)** — CSV on the Web (CSVW) metadata
+- **[../../schemas/staff-numbers.schema.json](https://data.publicinformation.ie/schemas/staff-numbers.schema.json)** — JSON Schema
 - **[../../catalog/dataset-staff-numbers.ttl](../../catalog/dataset-staff-numbers.ttl)** — DCAT-AP 3.0 dataset metadata (RDF/Turtle)
 
 ## Provenance
@@ -67,7 +67,7 @@ This release: 220 rows for 2025 Q4, of which 173 are linked to 172 distinct publ
 
 ## Relationship to Public Bodies
 
-Every non-null `public_body` is exactly the `@id` published in the [Public Bodies dataset](../public-bodies/public-bodies.jsonld). To join the two datasets, match `staff-numbers[].public_body` against `public-bodies[].@id`.
+Every non-null `public_body` is exactly the `@id` published in the [Public Bodies dataset](https://data.publicinformation.ie/latest/public-bodies/public-bodies.jsonld). To join the two datasets, match `staff-numbers[].public_body` against `public-bodies[].@id`.
 
 ## Conformance
 

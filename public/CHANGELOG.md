@@ -695,7 +695,7 @@ Changes from the first public review of the published CSVs.
 ### Added
 - The COFOG 1999 classification is now published as a first-class vocabulary,
   not only the flat CSV. New files under `public/vocabularies/`:
-  [cofog-1999.json](vocabularies/cofog-1999.json) (scheme metadata, the nested
+  [cofog-1999.json](https://data.publicinformation.ie/vocabularies/cofog-1999.json) (scheme metadata, the nested
   divisions → groups → classes tree and a flat concept index, with each
   class's collective/individual service type),
   [cofog-1999.ttl](vocabularies/cofog-1999.ttl) (SKOS: one concept per term,

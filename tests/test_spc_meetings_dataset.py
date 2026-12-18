@@ -13,6 +13,7 @@ from scripts.transform_spc_meetings import (
     mirror_to_latest,
     write_if_changed,
 )
+from src.lib.public_links import absolutize_data_links
 
 REPO = Path(__file__).resolve().parents[1]
 SCHEMA = json.loads((REPO / "public/schemas/spc-meetings.schema.json").read_text())
@@ -359,11 +360,16 @@ def test_latest_mirrors_the_versioned_release_and_unchanged_rerun_is_a_noop(tmp_
     records = build_records(export, BODY_LOOKUP)
     generated = build_outputs(export, records, output_dir)
     assert write_if_changed(generated, ttl, output_dir) is True
-    mirror_to_latest(output_dir, latest_dir)
+    mirror_to_latest(output_dir, latest_dir, public_dir=tmp_path)
 
     for path in generated:
         relative = path.relative_to(output_dir)
-        assert path.read_bytes() == (latest_dir / relative).read_bytes()
+        if path.name == "README.md":
+            assert (latest_dir / relative).read_text(encoding="utf-8") == absolutize_data_links(
+                path.read_text(encoding="utf-8"), "latest/spc-meetings"
+            )
+        else:
+            assert path.read_bytes() == (latest_dir / relative).read_bytes()
 
     after_first = ttl.read_text()
     changed_again = write_if_changed(
@@ -443,7 +449,7 @@ def test_every_real_exported_record_validates_and_links_its_body():
     not (REPO / "public/latest/spc-meetings").exists(),
     reason="the dataset has not been published in this checkout",
 )
-def test_published_latest_and_versioned_files_are_byte_identical():
+def test_published_latest_and_versioned_files_are_identical():
     from scripts.transform_spc_meetings import OUTPUT_DIR
 
     versioned = REPO / OUTPUT_DIR
@@ -452,7 +458,13 @@ def test_published_latest_and_versioned_files_are_byte_identical():
     latest_files = sorted(p.relative_to(latest) for p in latest.rglob("*") if p.is_file())
     assert versioned_files == latest_files
     for relative in versioned_files:
-        assert (versioned / relative).read_bytes() == (latest / relative).read_bytes()
+        if relative.name == "README.md":
+            assert (latest / relative).read_text(encoding="utf-8") == absolutize_data_links(
+                (versioned / relative).read_text(encoding="utf-8"),
+                "latest/spc-meetings",
+            )
+        else:
+            assert (versioned / relative).read_bytes() == (latest / relative).read_bytes()
 
 
 def test_a_content_change_stamps_dct_modified(tmp_path):
@@ -606,11 +618,11 @@ def test_readme_links_the_vocabularies_as_the_published_readme_does(tmp_path):
     from scripts.transform_spc_meetings import OUTPUT_DIR
 
     repo = Path(__file__).resolve().parents[1]
-    # The current release and its latest/ mirror; older releases are frozen.
-    for published in (repo / OUTPUT_DIR / "README.md",
-                      repo / "public/latest/spc-meetings/README.md"):
-        lines = published.read_text(encoding="utf-8").splitlines()
-        assert related in lines, published
+    # The current release keeps relative links; its latest/ mirror absolutises data links.
+    versioned = (repo / OUTPUT_DIR / "README.md").read_text(encoding="utf-8")
+    latest = (repo / "public/latest/spc-meetings/README.md").read_text(encoding="utf-8")
+    assert related in versioned.splitlines()
+    assert absolutize_data_links(related, "latest/spc-meetings") in latest.splitlines()
 
 
 def test_minutes_have_a_resolvable_index_and_the_catalogue_links_to_it(tmp_path):

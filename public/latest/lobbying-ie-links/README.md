@@ -18,22 +18,22 @@ Each lobbying.ie link record contains:
 |----------|------|--------------|----------|
 | `@id` | URI | Persistent Cool URI for the link record, under `/lobbying-ie-links/` (not the public body's own `@id` — this is an annotation record); path segment is lobbying.ie's own numeric ID, since lobbying.ie has no org slug | Yes |
 | `@type` | String | Entity type (`lil:LobbyingIeLink`) | Yes |
-| `public_body` | URI | The `@id` of the public body this link belongs to, from the [Public Bodies dataset](../public-bodies/public-bodies.jsonld) | Yes |
+| `public_body` | URI | The `@id` of the public body this link belongs to, from the [Public Bodies dataset](https://data.publicinformation.ie/latest/public-bodies/public-bodies.jsonld) | Yes |
 | `lobbyingie_id` | Integer | lobbying.ie's own numeric ID for the public body | Yes |
 | `lobbyingie_url` | URI | Link to the body's filtered search results on lobbying.ie | Yes |
 | `lobbyingie_returns_count` | Integer or null | Number of lobbying returns naming this body, as of the pipeline run that produced this record; `null` if that body's Search call failed | Yes |
 
 ## Files
 
-- **[lobbying-ie-links.jsonld](lobbying-ie-links.jsonld)** — JSON-LD, single `@context` + `@graph` of all records
-- **[lobbying-ie-links.csv](lobbying-ie-links.csv)** — CSV, one row per link
-- **[lobbying-ie-links.csv-metadata.json](lobbying-ie-links.csv-metadata.json)** — CSV on the Web (CSVW) metadata for the CSV file
-- **[../../schemas/lobbying-ie-links.schema.json](../../schemas/lobbying-ie-links.schema.json)** — JSON Schema
+- **[lobbying-ie-links.jsonld](https://data.publicinformation.ie/latest/lobbying-ie-links/lobbying-ie-links.jsonld)** — JSON-LD, single `@context` + `@graph` of all records
+- **[lobbying-ie-links.csv](https://data.publicinformation.ie/latest/lobbying-ie-links/lobbying-ie-links.csv)** — CSV, one row per link
+- **[lobbying-ie-links.csv-metadata.json](https://data.publicinformation.ie/latest/lobbying-ie-links/lobbying-ie-links.csv-metadata.json)** — CSV on the Web (CSVW) metadata for the CSV file
+- **[../../schemas/lobbying-ie-links.schema.json](https://data.publicinformation.ie/schemas/lobbying-ie-links.schema.json)** — JSON Schema
 - **[../../catalog/dataset-lobbying-ie-links.ttl](../../catalog/dataset-lobbying-ie-links.ttl)** — DCAT-AP 3.0 dataset metadata (RDF/Turtle), related to the Public Bodies dataset via `dct:relation`
 
 ## Relationship to Public Bodies
 
-Every record's `public_body` field is the exact same URI published as `@id` in the [Public Bodies dataset](../public-bodies/public-bodies.jsonld). To join the two datasets, match `lobbying-ie-links[].public_body` against `public-bodies[].@id`.
+Every record's `public_body` field is the exact same URI published as `@id` in the [Public Bodies dataset](https://data.publicinformation.ie/latest/public-bodies/public-bodies.jsonld). To join the two datasets, match `lobbying-ie-links[].public_body` against `public-bodies[].@id`.
 
 ## Provenance
 

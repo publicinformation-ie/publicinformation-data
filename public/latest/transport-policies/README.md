@@ -29,9 +29,9 @@ Each row of `transport-policies.csv` is one policy:
 
 ## Files
 
-- **[transport-policies.csv](transport-policies.csv)** — CSV, one row per policy
-- **[transport-policies.csv-metadata.json](transport-policies.csv-metadata.json)** — CSV on the Web (CSVW) metadata for the CSV file
-- **[../../schemas/transport-policies.schema.json](../../schemas/transport-policies.schema.json)** — JSON Schema for a row after CSVW parsing
+- **[transport-policies.csv](https://data.publicinformation.ie/latest/transport-policies/transport-policies.csv)** — CSV, one row per policy
+- **[transport-policies.csv-metadata.json](https://data.publicinformation.ie/latest/transport-policies/transport-policies.csv-metadata.json)** — CSV on the Web (CSVW) metadata for the CSV file
+- **[../../schemas/transport-policies.schema.json](https://data.publicinformation.ie/schemas/transport-policies.schema.json)** — JSON Schema for a row after CSVW parsing
 - **[../../catalog/dataset-transport-policies.ttl](../../catalog/dataset-transport-policies.ttl)** — DCAT-AP 3.0 dataset metadata (RDF/Turtle)
 
 This is a CSV-only dataset; there is no JSON-LD file.

@@ -10,6 +10,7 @@ from pathlib import Path
 import pytest
 
 from scripts import build_transport_raci as generator
+from src.lib.public_links import absolutize_data_links
 from src.lib.transport_raci import load_master
 from src.lib.transport_raci.model import INTERNAL_REF, LEAK_REF
 
@@ -28,12 +29,18 @@ def read_csv(path: Path) -> list[dict[str, str]]:
         return list(csv.DictReader(handle))
 
 
-def test_latest_and_versioned_trees_are_byte_identical() -> None:
+def test_latest_and_versioned_trees_are_identical() -> None:
     names = sorted(path.name for path in LATEST.iterdir() if path.is_file())
     assert names == sorted(
         path.name for path in VERSIONED.iterdir() if path.is_file())
     for name in names:
-        assert (LATEST / name).read_bytes() == (VERSIONED / name).read_bytes(), name
+        if name == "README.md":
+            assert (LATEST / name).read_text(encoding="utf-8") == absolutize_data_links(
+                (VERSIONED / name).read_text(encoding="utf-8"),
+                "latest/transport-raci",
+            )
+        else:
+            assert (LATEST / name).read_bytes() == (VERSIONED / name).read_bytes(), name
 
 
 def test_roles_reference_party_vocabulary_uris() -> None:
@@ -680,7 +687,9 @@ def test_catalogue_json_distribution_conforms_to_schema() -> None:
 def test_readme_and_llms_link_the_schema() -> None:
     readme = (LATEST / "README.md").read_text(encoding="utf-8")
     llms = (LATEST / "llms.txt").read_text(encoding="utf-8")
-    assert "(../../schemas/transport-raci.schema.json)" in readme
+    assert f"({SCHEMA_URL})" in readme
+    assert "(../../schemas/transport-raci.schema.json)" in (
+        VERSIONED / "README.md").read_text(encoding="utf-8")
     assert (LATEST / "../../schemas/transport-raci.schema.json").resolve(
         ).exists()
     assert f"({SCHEMA_URL})" in llms

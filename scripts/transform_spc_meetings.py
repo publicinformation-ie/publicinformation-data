@@ -23,6 +23,7 @@ if str(REPO_ROOT) not in sys.path:
 
 from src.lib.body_refs import BASE_URI, build_body_slug_lookup, body_uri
 from src.lib.dataset_publish import render_jsonld, stamp_if_changed, stamp_modified
+from src.lib.public_links import absolutize_readme
 
 EXPORT_PATH = "pipelines/spc_pipeline/steps/export_spc_meetings/output.json"
 FIND_PUBLIC_BODIES_PATH = "pipelines/foi_pipeline/steps/find_public_bodies/output.json"
@@ -31,6 +32,7 @@ CROSSWALK_PATH = "pipelines/spc_pipeline/reference/transport_subdomains.json"
 ACTIVITY_VOCABULARY_PATH = "public/vocabularies/transport-activity.csv"
 OUTPUT_DIR = "public/v2.0.0/spc-meetings"
 LATEST_DIR = "public/latest/spc-meetings"
+PUBLIC_DIR = REPO_ROOT / "public"
 TTL_PATH = "public/catalog/dataset-spc-meetings.ttl"
 
 KINDS = ("meetings", "people", "attendance", "items", "decisions")
@@ -566,10 +568,18 @@ def _remove_empty_directories(output_dir: Path, removed: list[Path]) -> None:
             path = path.parent
 
 
-def mirror_to_latest(output_dir: Path, latest_dir: Path) -> None:
+def mirror_to_latest(output_dir: Path, latest_dir: Path,
+                     public_dir: Path | None = None) -> None:
+    """Copy the release to latest/, absolutising the README's data links.
+
+    Data links are absolute so they resolve on GitHub, where the data files
+    are LFS pointers.
+    """
     if latest_dir.exists():
         shutil.rmtree(latest_dir)
     shutil.copytree(output_dir, latest_dir)
+    absolutize_readme(latest_dir / "README.md",
+                      PUBLIC_DIR if public_dir is None else public_dir)
 
 
 def main() -> None:

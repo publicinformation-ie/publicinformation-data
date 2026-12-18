@@ -28,11 +28,13 @@ for _p in (REPO_ROOT, REPO_ROOT / "src"):
 
 from src.lib.body_refs import BASE_URI, body_uri
 from src.lib.dataset_publish import render_csv, render_jsonld, stamp_if_changed
+from src.lib.public_links import absolutize_readme
 
 REGISTER_PATH = Path("reference/consultation-feeds/feeds.csv")
 PUBLIC_BODIES_CSV = Path("public/latest/public-bodies/public-bodies.csv")
 OUTPUT_DIR = "public/v1.0.0/consultation-feeds"
 LATEST_DIR = "public/latest/consultation-feeds"
+PUBLIC_DIR = REPO_ROOT / "public"
 JSONLD_OUTPUT_PATH = f"{OUTPUT_DIR}/consultation-feeds.jsonld"
 CSV_OUTPUT_PATH = f"{OUTPUT_DIR}/consultation-feeds.csv"
 OPML_OUTPUT_PATH = f"{OUTPUT_DIR}/consultation-feeds.opml"
@@ -177,8 +179,10 @@ def render_opml(records, body_names):
 def copy_to_latest():
     """Copy the versioned output directory to latest/ as a build-time snapshot.
     Not a symlink: static hosts and various git checkout paths don't reliably
-    serve/preserve symlinks."""
+    serve/preserve symlinks. Data links in the copied README are made absolute
+    so they resolve on GitHub, where the data files are LFS pointers."""
     shutil.copytree(OUTPUT_DIR, LATEST_DIR, dirs_exist_ok=True)
+    absolutize_readme(Path(LATEST_DIR) / "README.md", PUBLIC_DIR)
 
 
 def publish(

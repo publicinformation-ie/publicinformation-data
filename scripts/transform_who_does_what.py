@@ -10,6 +10,9 @@ from pathlib import Path
 
 from src.lib.body_refs import BASE_URI, slugify
 from src.lib.dataset_publish import render_csv, render_jsonld, stamp_if_changed
+from src.lib.public_links import absolutize_readme
+
+PUBLIC_DIR = Path(__file__).resolve().parents[1] / "public"
 
 APPLY_OVERRIDES_OUTPUT_PATH = "pipelines/wdw_pipeline/steps/apply_overrides/output.json"
 FIND_PUBLIC_BODIES_PATH = "pipelines/foi_pipeline/steps/find_public_bodies/output.json"
@@ -83,9 +86,12 @@ def copy_to_latest():
     """Copy the versioned output directory to latest/ as a build-time snapshot.
 
     Not a symlink: Static hosts and various git checkout paths don't
-    reliably serve/preserve symlinks.
+    reliably serve/preserve symlinks. Data links in the copied README are
+    made absolute so they resolve on GitHub, where the data files are LFS
+    pointers.
     """
     shutil.copytree(OUTPUT_DIR, LATEST_DIR, dirs_exist_ok=True)
+    absolutize_readme(Path(LATEST_DIR) / "README.md", PUBLIC_DIR)
 
 
 def publish(
