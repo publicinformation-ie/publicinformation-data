@@ -1,10 +1,10 @@
-# Spec Delta
+# action-register Specification
 
 ## Purpose
 
 Shows every Climate Action Plan action across editions on one machine-readable register: identity, edition, text, lead, due dates, status timeline, lineage, progress-report mentions and reconciliation. It is derived from the actions dataset, so actions can be traced across editions without a separate, drifting table.
 
-## ADDED Requirements
+## Requirements
 
 ### Requirement: The register is a derived view of the actions release
 
@@ -98,7 +98,7 @@ For each progress report in the library, the build SHALL read the action IDs cit
 #### Scenario: Baseline counts
 
 - **WHEN** the register is built from release 3.4.0 before any new curation
-- **THEN** its counts are derived from the release, and equal the analysis file's baseline (complete 374, succeeded 7, open 120, unreported 152 across earlier-edition actions)
+- **THEN** its counts are derived from the release, and equal the analysis file's baseline (complete 376, succeeded 1, open 120, unreported 156 across earlier-edition actions after change 4's corrections)
 
 ### Requirement: action-register.json is published with the newest edition
 

@@ -8,12 +8,19 @@ documents never made.
 Renumbering can only ever arrive this way, because no document in the corpus
 states it machine-readably. The schema and validation exist from day one so
 that recording a renumbering later is a data addition, not a migration.
+
+The same file carries `reviewed_without_successor`: curated records that an
+open action was reviewed and has no successor. `load_relationship_file()`
+validates both lists; `load_relationships()` keeps returning just the edges.
 """
+import datetime
+import re
 from pathlib import Path
 
 import yaml
 
 RELATIONSHIPS_PATH = Path(__file__).parent / "action_relationships.yml"
+DATE_RE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 
 # notation -> family. Only lineage edges are valid for reconstructing an
 # action's history across plan editions; `complements` does not imply
@@ -42,25 +49,37 @@ def _split_action_id(action_id: str):
     return plan_slug, (number or None)
 
 
-def load_relationships(path, known_action_ids) -> list:
-    """Parse and validate the curated file into published edge records.
+def _iso_date(value, where: str) -> str:
+    if isinstance(value, datetime.datetime):
+        raise InvalidRelationshipFile(
+            f"{where} has reviewed_on {value!r}; must be an ISO date YYYY-MM-DD")
+    if isinstance(value, datetime.date):
+        text = value.isoformat()
+    elif isinstance(value, str) and DATE_RE.match(value):
+        text = value
+    else:
+        raise InvalidRelationshipFile(
+            f"{where} has reviewed_on {value!r}; must be an ISO date YYYY-MM-DD")
+    try:
+        datetime.date.fromisoformat(text)
+    except ValueError as err:
+        raise InvalidRelationshipFile(
+            f"{where} has reviewed_on {value!r}; must be an ISO date YYYY-MM-DD") from err
+    return text
 
-    `path` may be None or a missing file — an absent curated file is valid and
-    means no curated edges.
-    """
-    if path is None:
-        return []
+
+def _read_raw(path):
     path = Path(path)
-    if not path.exists():
-        return []
-
     try:
         raw = yaml.safe_load(path.read_text(encoding="utf-8")) or {}
     except yaml.YAMLError as e:
         raise InvalidRelationshipFile(f"{path} is not valid YAML: {e}") from e
     if not isinstance(raw, dict):
         raise InvalidRelationshipFile(f"{path} must be a mapping")
+    return raw
 
+
+def _parse_edges(path, raw, known_action_ids) -> list:
     entries = raw.get("relationships")
     if entries is None:
         entries = []
@@ -139,3 +158,96 @@ def load_relationships(path, known_action_ids) -> list:
         })
 
     return edges
+
+
+def _parse_reviews(path, raw, known_action_ids, edges) -> list:
+    entries = raw.get("reviewed_without_successor")
+    if entries is None:
+        entries = []
+    if not isinstance(entries, list):
+        raise InvalidRelationshipFile(
+            f"{path} 'reviewed_without_successor' must be a list")
+    successor_ids = {e["from_action_id"] for e in edges
+                     if e.get("family") == "lineage" and e.get("to_action_id")}
+    allowed = {"action_id", "reviewed_on", "evidence"}
+    required = allowed
+    out = []
+    seen = set()
+    for index, entry in enumerate(entries):
+        where = f"{path} reviewed_without_successor[{index}]"
+        if not isinstance(entry, dict):
+            raise InvalidRelationshipFile(f"{where} is not a mapping")
+        unknown = sorted(set(entry) - allowed)
+        missing = sorted(required - set(entry))
+        if unknown or missing:
+            raise InvalidRelationshipFile(
+                f"{where} has unknown key(s) {unknown} and missing key(s) {missing}; "
+                f"allowed: {sorted(allowed)}")
+        action_id = entry["action_id"]
+        if not isinstance(action_id, str) or not action_id.strip():
+            raise InvalidRelationshipFile(
+                f"{where} has action_id {action_id!r}; must be a non-empty string")
+        action_id = action_id.strip()
+        if action_id not in known_action_ids:
+            raise InvalidRelationshipFile(
+                f"{where} has action_id {action_id!r}, which resolves to no action")
+        if action_id in seen:
+            raise InvalidRelationshipFile(
+                f"{where} repeats action_id {action_id!r}")
+        seen.add(action_id)
+        if action_id in successor_ids:
+            raise InvalidRelationshipFile(
+                f"{where} marks {action_id!r} reviewed without a successor, but that "
+                f"action has a successor lineage edge")
+        reviewed_on = _iso_date(entry["reviewed_on"], where)
+        evidence = entry["evidence"]
+        if not isinstance(evidence, str) or not evidence.strip():
+            raise InvalidRelationshipFile(
+                f"{where} has evidence {evidence!r}; must be a non-empty string")
+        out.append({"action_id": action_id, "reviewed_on": reviewed_on,
+                    "evidence": evidence.strip()})
+    return out
+
+
+def load_relationship_file(path, known_action_ids) -> dict:
+    """Load and strictly validate both curated lists.
+
+    Returns `{"relationships": [...], "reviewed_without_successor": [...]}`.
+    `path` may be None or a missing file — an absent curated file is valid and
+    means no curated edges or review records.
+    """
+    if path is None:
+        return {"relationships": [], "reviewed_without_successor": []}
+    path = Path(path)
+    if not path.exists():
+        return {"relationships": [], "reviewed_without_successor": []}
+    raw = _read_raw(path)
+    allowed = {"relationships", "reviewed_without_successor"}
+    unknown = sorted(set(raw) - allowed)
+    if unknown:
+        raise InvalidRelationshipFile(
+            f"{path} has unknown top-level key(s) {unknown}; allowed: {sorted(allowed)}")
+    edges = _parse_edges(path, raw, known_action_ids)
+    reviews = _parse_reviews(path, raw, known_action_ids, edges)
+    return {"relationships": edges, "reviewed_without_successor": reviews}
+
+
+def load_relationships(path, known_action_ids) -> list:
+    """Parse and validate the curated edge list into published edge records.
+
+    Review records are validated by `load_relationship_file` (used by the
+    actions pipeline's extract step and the register builder); this wrapper
+    keeps the edge-only API callers and tests already use.
+    """
+    if path is None:
+        return []
+    path = Path(path)
+    if not path.exists():
+        return []
+    raw = _read_raw(path)
+    return _parse_edges(path, raw, known_action_ids)
+
+
+def load_reviewed_without_successor(path, known_action_ids) -> list:
+    """The curated `reviewed_without_successor` records, fully validated."""
+    return load_relationship_file(path, known_action_ids)["reviewed_without_successor"]

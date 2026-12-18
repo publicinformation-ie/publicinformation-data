@@ -332,14 +332,18 @@ def test_the_two_recovered_sub_action_observations_are_the_only_observation_addi
 def test_relationships_replace_automatic_lineage_with_reference_family_edges():
     old = _read_dir(PREVIOUS_DIR, "action-relationships.csv")
     new = _read_dir(PUBLISHED_DIR, "action-relationships.csv")
-    assert len(old) == 156 and len(new) == 164
+    assert len(old) == 156 and len(new) == 189
     old_carried = [r for r in old if r["relationship"] == "carried_forward_to"]
     assert len(old_carried) == 7
     assert all(r["method"] == "extracted" for r in old_carried)
-    new_carried = [r for r in new if r["relationship"] == "carried_forward_to"]
-    assert [(r["from_action_id"], r["to_action_id"], r["method"]) for r in new_carried] == [(
+    new_lineage = [r for r in new if r["family"] == "lineage"]
+    assert len(new_lineage) == 20
+    assert all(r["method"] == "curated" and r["evidence"].strip() for r in new_lineage)
+    assert sum(1 for r in new_lineage if r["relationship"] == "carried_forward_to") == 9
+    assert (
         "climate-action-plan-2023-annex-of-actions#LU/25/1",
-        "climate-action-plan-2025-annex-of-actions#LU/25/1", "curated")]
+        "climate-action-plan-2025-annex-of-actions#LU/25/1", "curated") in [
+        (r["from_action_id"], r["to_action_id"], r["method"]) for r in new_lineage]
     assert not [r for r in new if r["family"] == "lineage" and r["method"] != "curated"]
     shares = [r for r in new if r["relationship"] == "shares_reference_with"]
     assert len(shares) == 14
@@ -348,9 +352,11 @@ def test_relationships_replace_automatic_lineage_with_reference_family_edges():
         "AD/25/1", "AD/25/2", "AG/24/1", "AG/24/2", "LU/25/1", "MA/24/1",
         "RE/24/1", "RE/24/2", "RE/24/3", "RE/25/1"}
     old_other = {tuple(r.items()) for r in old
-                 if r["relationship"] != "carried_forward_to"}
+                 if r["method"] == "extracted"
+                 and r["relationship"] not in ("carried_forward_to", "shares_reference_with")}
     new_other = {tuple(r.items()) for r in new
-                 if r["relationship"] not in ("carried_forward_to", "shares_reference_with")}
+                 if r["method"] == "extracted"
+                 and r["relationship"] not in ("carried_forward_to", "shares_reference_with")}
     assert old_other == new_other
 
 

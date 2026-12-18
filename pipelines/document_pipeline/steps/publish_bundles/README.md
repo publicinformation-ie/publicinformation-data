@@ -27,6 +27,7 @@ A **three-way fan-in**, resolved by path — the shared runner passes exactly on
 | `check_companions/output.json` | sibling | `last_checked_at`, `check_outcome` per pending companion, keyed by `(kind, landing_url)`; absent → null |
 | `build_action_files/<doc_slug>/actions.json` | sibling (`ACTIONS_STEP`) | `in_annex` flags for companion `expected_action_count`, and `chapter_slug`/`section_slug`/`sector` for `toc.json` `action_count` `action_count_by_theme`; absent → null |
 | `build_coverage/<doc_slug>/coverage.json` | sibling (`COVERAGE_STEP`) | packed inside the bundle and written loose with identical bytes; absent → no coverage file |
+| `build_series_files/<doc_slug>/crosswalk.json`, `changelog.json`, `action-register.json` | sibling (`SERIES_STEP`) | packed inside the bundle and written loose with identical bytes when present; absent → no series file |
 | `build_coverage/output.json` | sibling | `coverage_flags` per document, overlaid on every `index.json` `documents[]` and `failed[]` entry at write time |
 
 A document `assemble_html` marked `publishable: false` is skipped and listed under `index.json`'s `failed` (`reason: "not_publishable"`, the blocking error types and pages in `message`). A `hold` in `documents.yml` wins over it (`reason: "held"`). Any other per-document build failure (a missing asset, a `bundle_dir` outside `assemble_html/`) logs `PublishBundlesFailed` and skips just that document.
@@ -45,6 +46,7 @@ The library manifest, contract §3. Rewritten in full on every run from this ste
 | `failed[]` | `{doc_slug, reason, message, companions, coverage_flags}` for every non-publishable or build-failed document, sorted by `doc_slug` |
 | `companions` (each entry) | (3.2.0) The `meta.json` companions plus `last_checked_at` and `check_outcome`, overlaid at write time so the latest check shows even when no bundle was rebuilt. A published entry uses the companions its `meta.json` has; a failed entry (no bundle) takes them from `documents.yml`, so a held document still lists a pending annex |
 | `coverage_flags` (each entry) | (3.7.0) Sorted short codes derived by `build_coverage`: `actions_missing`, `image_placeholders`, `pages_gap`, `part_absent_in_source`, `part_missing`, `part_unverified`, `sections_missing`. Empty list when none applies or for a failed/no-coverage entry. Overlaid from fresh `build_coverage/output.json` at write time so a cached bundle gets the latest flags |
+| `role`, `reports_on`, `status_annex_url` (each published entry) | (3.8.0) The curated series role (`plan`, `report` or null), the reported-on doc slugs as a list (or null; a single curated slug becomes a one-item list) and the declared status-annex URL (or null). Copied from the curated entry; null when not stated. |
 
 ### `public/documents/<doc_slug>/`
 
@@ -54,12 +56,13 @@ The library manifest, contract §3. Rewritten in full on every run from this ste
 | `meta.json` | yes |
 | `toc.json` | yes (compact JSON) |
 | `coverage.json` | yes (3.7.0; identical bytes) |
+| `crosswalk.json`, `changelog.json`, `action-register.json` | yes (3.8.0 when applicable; identical bytes) |
 | `llms.txt` | yes |
 | `full.html` | yes |
 | `full.md` | yes |
 | `sections/<chapter-slug>/<section-slug>.md` | no (loose only; stale `.md` files removed) |
 
-### Bundle interior (contract 3.7.0 §4)
+### Bundle interior (contract 3.8.0 §4)
 
 ```
 meta.json
@@ -69,6 +72,9 @@ coverage.json       (every published document from 3.7.0)
 targets.json        (only when target rows exist)
 glossary.json       (only when a glossary section exists)
 term-aliases.json   (newest Plan edition only)
+crosswalk.json      (a crosswalk's newer Plan edition only, from 3.8.0)
+changelog.json      (a crosswalk's newer Plan edition only, from 3.8.0)
+action-register.json (the newest Plan edition only, from 3.8.0)
 llms.txt
 full.html
 full.md
@@ -86,7 +92,7 @@ assets/<asset-id>.webp
 - `full.md` is **derived** from `full.html` by the pinned `markdownify` (`requirements.txt`; its output is part of `bundle_sha256`, so bumping it changes every bundle). ATX headings, `-` bullets, pipe tables; a `colspan=N` cell keeps its text in the first column and is padded with N-1 empty cells, `rowspan` is not expressed, a literal `|` in a cell is escaped. `<sup>` and `<sub>` stay as inline HTML (`MtCO2eq.<sup>25</sup>`) because Markdown has no superscript, and no other inline HTML is written.
 - `llms.txt` links the section `.html` files and credits the converter by name and version ("Converted with Marker 1.10.2").
 - `figure_count` counts distinct `f` assets only. Only assets referenced by some section's `assets` list are copied.
-- `full.html`, `full.md`, `llms.txt`, `meta.json`, `toc.json`, `coverage.json` and any applicable `actions.json`/`targets.json`/`glossary.json`/`term-aliases.json` are also written loose beside `bundle.tar.gz`; each section's Markdown is written loose at its `md_file` path (`sections/<chapter-slug>/<section-slug>.md`).
+- `full.html`, `full.md`, `llms.txt`, `meta.json`, `toc.json`, `coverage.json` and any applicable `actions.json`/`targets.json`/`glossary.json`/`term-aliases.json`/`crosswalk.json`/`changelog.json`/`action-register.json` are also written loose beside `bundle.tar.gz`; each section's Markdown is written loose at its `md_file` path (`sections/<chapter-slug>/<section-slug>.md`).
 - Tar-entry names and `doc_slug` are validated against `..` and leading `/` before use.
 
 ## Guards

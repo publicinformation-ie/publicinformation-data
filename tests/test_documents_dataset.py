@@ -108,7 +108,7 @@ def test_published_plan_targets_and_glossary_files_match_bundle_and_rules():
             loose = (docs / slug / name).read_bytes()
             assert members[name] == loose
         targets = json.loads((docs / slug / "targets.json").read_text())
-        assert targets["contract_version"] == "3.7.0"
+        assert targets["contract_version"] == "3.8.0"
         assert all(row["value"] is None for row in targets["targets"]
                    if row["confidence"] == "low")
 
@@ -139,7 +139,7 @@ def test_published_coverage_manifests_match_bundles_and_index_flags():
 
     docs = INDEX.parent
     index = json.loads(INDEX.read_text(encoding="utf-8"))
-    assert index["version"] == "3.7.0"
+    assert index["version"] == "3.8.0"
     for entry in index["documents"]:
         slug = entry["doc_slug"]
         loose = (docs / slug / "coverage.json").read_bytes()
@@ -149,7 +149,7 @@ def test_published_coverage_manifests_match_bundles_and_index_flags():
         assert members["coverage.json"] == loose, slug
         manifest = json.loads(loose)
         assert manifest["doc_slug"] == slug
-        assert manifest["contract_version"] == "3.7.0"
+        assert manifest["contract_version"] == "3.8.0"
         assert entry["coverage_flags"] == coverage_flags(manifest), slug
     for entry in index["failed"]:
         assert entry["coverage_flags"] == []
@@ -172,3 +172,47 @@ def test_published_coverage_manifests_match_bundles_and_index_flags():
         actions = json.loads((docs / slug / "coverage.json").read_text())["actions"]
         assert (actions["expected"], actions["extracted"]) == (expected, expected)
         assert actions["missing_ids"] == []
+
+
+def test_published_series_files_and_index_fields_match_contract():
+    import tarfile
+    docs = INDEX.parent
+    index = json.loads(INDEX.read_text(encoding="utf-8"))
+    slug = "climate-action-plan-2026-2027"
+    with tarfile.open(docs / slug / "bundle.tar.gz") as tar:
+        members = {m.name: tar.extractfile(m).read()
+                   for m in tar.getmembers() if m.isfile()}
+    for name in ("crosswalk.json", "changelog.json", "action-register.json"):
+        loose = (docs / slug / name).read_bytes()
+        assert members[name] == loose, name
+    crosswalk = json.loads((docs / slug / "crosswalk.json").read_text())
+    assert len(crosswalk["mappings"]) == 27
+    assert all(m["chapter_key"] for m in crosswalk["mappings"])
+    assert all(m["reason"] in ("delivered", "subsumed", "deferred", "discontinued", "unknown")
+               for m in crosswalk["mappings"] if m["relation"] == "dropped")
+    changelog = json.loads((docs / slug / "changelog.json").read_text())
+    assert any(e["item"] == "EL/24/3" and e["field"] == "original_due"
+               for e in changelog["entries"])
+    assert any(e["item_type"] == "term" and e["field"] == "term"
+               for e in changelog["entries"])
+    register = json.loads((docs / slug / "action-register.json").read_text())
+    assert len(register["actions"]) == 954
+    assert register["counts"] == {
+        "complete": 376, "succeeded": 15, "reviewed-no-successor": 50,
+        "open": 56, "unreported": 457}
+    assert register["unmatched_ids"] == []
+
+    legacy = next(e for e in index["documents"]
+                  if e["doc_slug"] == "climate-action-plan-2026-q1-q2-legacy-progress-report")
+    assert legacy["role"] == "report"
+    assert legacy["reports_on"] == [
+        "climate-action-plan-2025-annex-of-actions",
+        "climate-action-plan-2024-annex-of-actions",
+        "climate-action-plan-2023-annex-of-actions"]
+    assert legacy["status_annex_url"].endswith("Climate_Action_Plan_Q1__Q2_2026_Annex.xlsx")
+    outside = next(e for e in index["documents"]
+                   if e["doc_slug"] == "gda-transport-strategy-2022-2042")
+    assert (outside["role"], outside["reports_on"], outside["status_annex_url"]) == (
+        None, None, None)
+    assert any(e["role"] == "report" and e["status_annex_url"] is None
+               for e in index["documents"])
