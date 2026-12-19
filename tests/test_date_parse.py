@@ -70,3 +70,22 @@ def test_every_precision_the_parser_emits_is_declared():
                 "3 March 2025", "2025-03-03", "2024-2026", "Ongoing",
                 "Annual")}
     assert emitted <= set(PRECISIONS)
+
+
+def test_half_year_labels_parse_to_bounded_ranges():
+    h1 = parse_date("H1 2024")
+    assert h1["precision"] == "range"
+    assert (h1["start"], h1["end"]) == ("2024-01-01", "2024-06-30")
+    h2 = parse_date("H2 2026")
+    assert h2["precision"] == "range"
+    assert (h2["start"], h2["end"]) == ("2026-07-01", "2026-12-31")
+
+
+def test_adjacent_quarters_with_a_year_parse_to_a_range():
+    parsed = parse_date("Q3 and Q4 2026")
+    assert parsed["precision"] == "range"
+    assert (parsed["start"], parsed["end"]) == ("2026-07-01", "2026-12-31")
+
+
+def test_non_adjacent_quarters_with_a_year_are_not_guessed():
+    assert parse_date("Q1 and Q3 2026") is None

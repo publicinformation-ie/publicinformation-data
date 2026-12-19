@@ -79,6 +79,11 @@ DATE_KEYWORDS = frozenset({
 # Cell / header normalization
 # --------------------------------------------------------------------------
 
+_REFERENCE_HEADER_LABELS = frozenset({
+    "action number", "action no", "action no.", "action reference",
+    "reference", "ref", "ref.",
+})
+
 
 def _normalize_cell(value):
     return normalize_text(value, file_type="pdf")
@@ -251,6 +256,20 @@ def extract_table(rows, page_number, table_index, verdict, doc_slug, errors,
     # header from the previous page (carry_header); its rows start at 0.
     if header is None:
         header = [_normalize_cell(c) for c in rows[verdict.header_index]]
+    # A blank header cell after a reference header is the other physical half
+    # of a merged "Action Number" cell that PDF extraction split across two
+    # columns, with some rows printing the reference in either half.
+    labels = []
+    label = ""
+    for cell in header:
+        if cell:
+            label = cell
+        inherited = (label if label.casefold() in _REFERENCE_HEADER_LABELS else "")
+        labels.append(cell or inherited)
+    action_label = (_cell_at(header, verdict.action_col) if verdict.action_col is not None
+                    else "")
+    date_label = (_cell_at(header, verdict.date_col) if verdict.date_col is not None
+                  else "")
     actions = []
     row_number = 0
 
@@ -291,10 +310,13 @@ def extract_table(rows, page_number, table_index, verdict, doc_slug, errors,
         for index in range(len(header)):
             if index == verdict.action_col or index == verdict.date_col:
                 continue
-            key = header[index]
+            key = labels[index]
             value = _cell_at(cells, index)
-            if key and value:
-                columns[key] = value
+            if key and key not in {action_label, date_label} and value:
+                if key in columns:
+                    columns[key] = f"{columns[key]} {value}".strip()
+                else:
+                    columns[key] = value
 
         actions.append({
             "action_id": f"p{page_number:03d}-t{table_index + 1:02d}-r{row_number:02d}",
