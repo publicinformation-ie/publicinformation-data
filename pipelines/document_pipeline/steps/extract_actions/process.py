@@ -57,6 +57,7 @@ from lib.date_parse import parse_date, structured_fields
 from lib.file_utils import (IncrementalWriter, append_error, read_json, retained_errors,
                             write_json, write_status)
 from lib.text_utils import normalize_text
+from lib.timeline_cells import is_quiet_date_cell as _is_quiet_date_cell
 from steps.extract_actions.cap_further_actions import extract_cap_further_actions
 from steps.extract_actions.rss_primary_actions import extract_primary_actions
 
@@ -235,31 +236,6 @@ def classify_table(rows, action_number_header=False) -> TableVerdict:
 # --------------------------------------------------------------------------
 
 DASHES = {"-", "\u2013", "\u2014"}
-
-# Deadline cells that carry no parse failure: a dash states "no deadline", and
-# a quarter cell may carry a known status annotation (the CAP25 annex prints
-# `Q3 2023 Delayed`) or list more than one quarter separated only by
-# punctuation/whitespace. The raw text is always kept and the structured fields
-# stay null here; the downstream resolver reads these forms confidently. Any
-# other prose in the cell (e.g. `Q3 2023 subject to funding`) is still logged.
-_TIMELINE_STATUS_ANNOTATIONS = frozenset({"delayed"})
-_QUIET_QUARTER_DATE_RE = re.compile(
-    r"^(?:q\s?[1-4]\s+\d{4})"
-    r"(?:\s*[,;/]?\s*(?:q\s?[1-4]\s+\d{4}))*"
-    r"\s*[,;]?"
-    r"(?:\s+(?P<status>[A-Za-z]+))?$",
-    re.IGNORECASE)
-
-
-def _is_quiet_date_cell(raw_date) -> bool:
-    cell = raw_date.strip()
-    if cell in DASHES:
-        return True
-    match = _QUIET_QUARTER_DATE_RE.match(cell)
-    if match is None:
-        return False
-    status = match.group("status")
-    return status is None or status.casefold() in _TIMELINE_STATUS_ANNOTATIONS
 
 
 def _error_dict(error_type: str, message: str, context: dict) -> dict:
