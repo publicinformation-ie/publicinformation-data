@@ -5,6 +5,7 @@ import zipfile
 
 import openpyxl
 
+from lib.file_utils import IncrementalWriter
 from steps.fetch_status_annexes.process import process
 
 
@@ -165,6 +166,30 @@ def test_checksum_mismatch_is_recorded_and_emits_no_record(tmp_path, make_writer
     assert declared in errs[0]["error_message"] and _FIXED_SHA in errs[0]["error_message"]
     assert errs[0]["context"]["doc_slug"] == "rep"
     assert not (tmp_path / "annexes" / "rep.xlsx").exists()
+
+
+def test_doc_scoped_run_keeps_other_documents_records_and_errors(
+        tmp_path, make_writer, monkeypatch):
+    _serve(monkeypatch, {"https://example.org/a.xlsx": _fixed_xlsx,
+                         "https://example.org/b.xlsx": _fixed_xlsx})
+    docs = [_doc("a", "https://example.org/a.xlsx"),
+            _doc("b", "https://example.org/b.xlsx")]
+    _run(tmp_path, make_writer, docs)
+    old_a = {"step": "fetch_status_annexes", "error_type": "OldA",
+             "error_message": "a", "context": {"doc_slug": "a"}}
+    old_b = {"step": "fetch_status_annexes", "error_type": "OldB",
+             "error_message": "b", "context": {"doc_slug": "b"}}
+    (tmp_path / "errors.json").write_text(json.dumps([old_a, old_b]))
+
+    writer = IncrementalWriter(tmp_path / "output.json", "fetch_status_annexes",
+                               key_field="doc_slug", force=False, target_key="a")
+    process(docs, tmp_path, writer, doc_slug="a")
+    writer.finalize()
+
+    out = json.loads((tmp_path / "output.json").read_text())["results"]
+    errs = json.loads((tmp_path / "errors.json").read_text())
+    assert sorted(r["doc_slug"] for r in out) == ["a", "b"]
+    assert errs == [old_b]
 
 
 def test_unreachable_uncached_source_is_a_fetch_error_not_a_crash(tmp_path, make_writer, monkeypatch):

@@ -24,7 +24,8 @@ from pathlib import Path
 
 from documents import is_action_source, load_documents, slug_edition_year
 from lib.cli_utils import add_doc_arg
-from lib.file_utils import append_errors, read_json, write_json, write_status
+from lib.file_utils import (append_errors, read_json, retained_errors, write_json,
+                            write_status)
 from steps.build_action_files.placement import place_row
 from steps.publish_bundles.process import CONTRACT_VERSION
 
@@ -252,9 +253,24 @@ def select_documents(records: list, fetched_by_doc: dict, source_slugs: set,
 
 
 def process(records, fetched_by_doc, source_slugs, ctx, assemble_dir, step_dir,
-            doc_slug=None, dry_run=False, verbose=False) -> list:
+            doc_slug=None, dry_run=False, verbose=False, force=False) -> list:
     step_dir = Path(step_dir)
+    errors_path = step_dir / "errors.json"
+    previous_errors = read_json(errors_path) if errors_path.exists() else []
+    input_keys = {r["doc_slug"] for r in records}
     build, skipped = select_documents(records, fetched_by_doc, source_slugs, ctx, doc_slug)
+    eligible = set()
+    for record in records:
+        slug = record["doc_slug"]
+        if slug not in source_slugs or slug not in ctx.doc_slugs():
+            continue
+        if (fetched_by_doc.get(slug) or {}).get("hold") or not record.get("publishable"):
+            continue
+        eligible.add(slug)
+    if force and doc_slug is None:
+        processed_keys = input_keys
+    else:
+        processed_keys = (input_keys - eligible) | set(build)
     by_slug = {r["doc_slug"]: r for r in records}
     results, errors = [], []
     for slug in sorted(build):
@@ -281,7 +297,8 @@ def process(records, fetched_by_doc, source_slugs, ctx, assemble_dir, step_dir,
         if not dry_run and stale.is_file():
             stale.unlink()
     if not dry_run:
-        write_json(step_dir / "errors.json", [])
+        write_json(errors_path,
+                   retained_errors(previous_errors, input_keys, processed_keys))
         append_errors(step_dir, errors)
     return results, errors
 
@@ -332,7 +349,8 @@ def main():
     source_slugs = {d["doc_slug"] for d in load_documents() if is_action_source(d)}
 
     results, errors = process(merged, fetched, source_slugs, ctx, assemble_dir, step_dir,
-                              doc_slug=args.doc, dry_run=args.dry_run, verbose=args.verbose)
+                              doc_slug=args.doc, dry_run=args.dry_run, verbose=args.verbose,
+                              force=args.force)
     if args.dry_run:
         return
     write_json(output_path, {"metadata": {

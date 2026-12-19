@@ -119,7 +119,7 @@ A refusal by the first run of the check changes neither `public/documents/` nor 
 
 ## Notable files
 
-- `errors.json` — truncated to `[]` at the start of every run.
+- `errors.json` — entries for skipped documents (already processed or outside `--doc`) are kept; processed documents' entries are replaced, entries for documents no longer in the input are dropped, and run-level entries are recomputed. `--force` without `--doc` starts clean.
 
   | `error_type` | Scope | Cause |
   |---|---|---|

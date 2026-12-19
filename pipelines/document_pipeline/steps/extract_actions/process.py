@@ -54,7 +54,8 @@ from pathlib import Path
 from documents import is_action_source
 from lib.cli_utils import add_doc_arg
 from lib.date_parse import parse_date, structured_fields
-from lib.file_utils import IncrementalWriter, append_error, read_json, write_json, write_status
+from lib.file_utils import (IncrementalWriter, append_error, read_json, retained_errors,
+                            write_json, write_status)
 from lib.text_utils import normalize_text
 from steps.extract_actions.cap_further_actions import extract_cap_further_actions
 from steps.extract_actions.rss_primary_actions import extract_primary_actions
@@ -598,11 +599,33 @@ def process(clean_records, meta, step_dir, writer, doc_slug=None, verbose=False)
     fetch_pdfs provenance keyed by doc_slug (resolved by sibling path in
     main(), the same way assemble_sections does)."""
     step_dir = Path(step_dir)
-    write_json(step_dir / "errors.json", [])
+    errors_path = step_dir / "errors.json"
+    previous_errors = read_json(errors_path) if errors_path.exists() else []
+    input_keys = {r["doc_slug"] for r in clean_records}
 
     documents = clean_records
     if doc_slug is not None:
         documents = [r for r in documents if r["doc_slug"] == doc_slug]
+    eligible = set()
+    for record in clean_records:
+        slug = record["doc_slug"]
+        source = meta.get(slug) or {}
+        if source.get("role", "plan") != "plan":
+            continue
+        if not is_action_source({
+                "policy_role": source.get("policy_role") or "action-plan",
+                "table_format": source.get("table_format")}):
+            continue
+        eligible.add(slug)
+    in_scope = {r["doc_slug"] for r in documents}
+    force = bool(getattr(writer, "_force", False))
+    if force and doc_slug is None:
+        processed_keys = input_keys
+    else:
+        processed_keys = (input_keys - eligible) | {
+            slug for slug in eligible & in_scope if not writer.is_processed(slug)}
+    write_json(errors_path,
+               retained_errors(previous_errors, input_keys, processed_keys))
 
     for record in documents:
         slug = record["doc_slug"]

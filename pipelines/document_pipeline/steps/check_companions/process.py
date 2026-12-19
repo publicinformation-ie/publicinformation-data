@@ -41,7 +41,7 @@ from urllib.parse import urldefrag, urljoin, urlsplit
 
 from documents import load_documents
 from lib.cli_utils import add_doc_arg
-from lib.file_utils import append_error, read_json, write_json, write_status
+from lib.file_utils import append_error, read_json, retained_errors, write_json, write_status
 from lib.http_utils import fetch
 
 STEP_NAME = "check_companions"
@@ -182,7 +182,16 @@ def process(documents, step_dir, output_path, fetch_page=fetch_page, now=None,
     scoped) and write output.json and errors.json. Returns the records."""
     step_dir = Path(step_dir)
     output_path = Path(output_path)
-    write_json(step_dir / "errors.json", [])
+    errors_path = step_dir / "errors.json"
+    previous_errors = read_json(errors_path) if errors_path.exists() else []
+    input_keys = {doc["doc_slug"] for doc in documents}
+    eligible = {
+        doc["doc_slug"] for doc in documents
+        if any(c["status"] == "pending" for c in doc.get("companions") or [])}
+    in_scope = input_keys if doc_slug is None else ({doc_slug} & input_keys)
+    processed_keys = (input_keys - eligible) | (eligible & in_scope)
+    write_json(errors_path,
+               retained_errors(previous_errors, input_keys, processed_keys))
     now = now or _now()
     prior_by_doc = _prior_records(output_path)
 

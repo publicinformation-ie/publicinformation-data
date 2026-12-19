@@ -58,7 +58,7 @@ Each action's `action_id` is `p<page>-t<table>-r<row>` (page zero-padded to 3, t
 
 ## Notable files
 
-- `errors.json` — truncated to `[]` at the start of every run. Nothing here is process-fatal.
+- `errors.json` — entries for already-processed skipped documents (and documents outside `--doc`) are kept; entries for processed documents and for documents not eligible this run (not a plan or not an action source) are dropped/replaced, entries for documents no longer in the input are dropped, and run-level entries are recomputed. `--force` without `--doc` starts clean. Nothing here is process-fatal.
 
   | `error_type` | Scope | Cause |
   |---|---|---|

@@ -316,6 +316,35 @@ def test_doc_scoped_run_keeps_other_documents_errors(env, monkeypatch):
     assert env.errors() == []
 
 
+def test_resumed_skipped_document_keeps_its_error_and_force_starts_clean(env):
+    env.run()
+    old = {"step": "convert_pdfs", "timestamp": "2026-01-01T00:00:00+00:00",
+           "error_type": "OldError", "error_message": "old",
+           "context": {"doc_slug": "doc-a"}}
+    (env.step_dir / "errors.json").write_text(json.dumps([old]))
+    env.run()                       # cache hit / prior record: doc-a skipped
+    assert env.errors() == [old]
+    env.run(force=True)             # --force starts clean; cache hit leaves no error
+    assert env.errors() == []
+
+
+def test_successful_conversion_clears_old_error_before_record_append(env, monkeypatch):
+    env.run()
+    (env.step_dir / "output.json").write_text(json.dumps({"results": []}))
+    old = {"step": "convert_pdfs", "timestamp": "2026-01-01T00:00:00+00:00",
+           "error_type": "OldError", "error_message": "old",
+           "context": {"doc_slug": "doc-a"}}
+    (env.step_dir / "errors.json").write_text(json.dumps([old]))
+
+    def boom(self, items):
+        raise RuntimeError("crashed appending the record")
+
+    monkeypatch.setattr(IncrementalWriter, "append", boom)
+    with pytest.raises(RuntimeError, match="crashed appending"):
+        env.run()
+    assert env.errors() == []
+
+
 # --- --workers: concurrent workers, deterministic output -----------------------------
 
 THREE = ("a", "b", "doc-b")     # three distinct PDFs; sorted order is a, b, doc-b

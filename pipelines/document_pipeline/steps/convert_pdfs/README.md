@@ -84,7 +84,7 @@ Create each converter environment once, without running the step: `python conver
 
 ## Errors
 
-Logged to `errors.json`, which each run starts empty.
+Logged to `errors.json`. On a non-forced rerun, entries for skipped documents (already converted or outside `--doc`) are kept; processed documents' entries are replaced, entries for documents no longer in the input are dropped, and run-level entries are recomputed. `--force` without `--doc` starts clean. Errors are written as each document commits, so a successful conversion clears its old entry immediately; `ConverterVersionMismatch` and `InsufficientDiskSpace` are run-level (no `doc_slug`) and are not carried to the next run.
 
 | Type | Meaning | Action |
 |---|---|---|
