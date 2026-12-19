@@ -81,7 +81,7 @@ Repeated headings — `1.1 Introduction` continued onto the next page, or the sa
 
 ## Notable files
 
-- `errors.json` — truncated to `[]` at the start of every run.
+- `errors.json` — entries for skipped documents (already processed or outside `--doc`) are kept; processed documents' entries are replaced, entries for documents no longer in the input are dropped, and run-level entries are recomputed. `--force` starts clean.
 
   | `error_type` | Cause |
   |---|---|

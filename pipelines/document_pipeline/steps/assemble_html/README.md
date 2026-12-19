@@ -130,7 +130,7 @@ Image-only pages are not fixed here: list them under `ocr_pages` (or `graphic_pa
 
 ## Errors
 
-Logged to `errors.json`. Entries for documents this run does not touch are kept; entries for re-assembled documents are replaced.
+Logged to `errors.json`. Entries for documents this run skips (already processed or outside `--doc`) are kept; entries for processed documents are replaced, entries for documents no longer in the input are dropped, and run-level entries are recomputed.
 
 | Type | Blocking? | Meaning | Action |
 |---|---|---|---|

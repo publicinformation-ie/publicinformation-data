@@ -79,7 +79,8 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 from lib.cli_utils import add_doc_arg
-from lib.file_utils import IncrementalWriter, append_error, read_json, write_json, write_status
+from lib.file_utils import (IncrementalWriter, append_error, read_json, retained_errors,
+                            write_json, write_status)
 from steps.detect_structure.process import SLUG_RE, slugify
 
 STEP_NAME = "assemble_sections"
@@ -679,12 +680,18 @@ def process(clean_records, structures, figures, meta, step_dir, writer,
             doc_slug=None, verbose=False):
     """Assemble every document's sections and write one Markdown file each."""
     step_dir = Path(step_dir)
-    write_json(step_dir / "errors.json", [])
+    errors_path = step_dir / "errors.json"
+    previous_errors = read_json(errors_path) if errors_path.exists() else []
+    input_keys = {r["doc_slug"] for r in clean_records}
     overrides = _load_overrides(step_dir)
 
     documents = clean_records
     if doc_slug is not None:
         documents = [r for r in documents if r["doc_slug"] == doc_slug]
+    processed_keys = {r["doc_slug"] for r in documents
+                      if not writer.is_processed(r["doc_slug"])}
+    write_json(errors_path,
+               retained_errors(previous_errors, input_keys, processed_keys))
 
     for record in documents:
         slug = record["doc_slug"]

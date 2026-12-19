@@ -54,7 +54,7 @@ Also produces `pages/<doc_slug>/NNN.json` for each page of each successfully-ext
 
 ## Notable files
 
-- `errors.json` — one entry per skipped document. Truncated to `[]` at the start of every run.
+- `errors.json` — one entry per skipped document. Entries for skipped documents (already processed or outside `--doc`) are kept; processed documents' entries are replaced, entries for documents no longer in the input are dropped, and run-level entries are recomputed. `--force` starts clean.
 
   | `error_type` | Cause |
   |---|---|

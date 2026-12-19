@@ -22,6 +22,8 @@ Input: `extract_pages/output.json` (`--input`). Output: `output.json` with the s
 
 ## errors.json
 
+On a non-forced rerun, entries for skipped documents (already processed or outside `--doc`) are kept; processed documents' entries are replaced, entries for documents no longer in the input are dropped, and run-level entries are recomputed. `--force` starts clean.
+
 | `error_type` | Cause |
 |---|---|
 | `OcrPageNotScanned` | Listed page is not a scanned full-page image, or is out of range; not OCR'd. Fix `documents.yml` |

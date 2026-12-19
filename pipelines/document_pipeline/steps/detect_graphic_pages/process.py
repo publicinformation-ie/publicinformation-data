@@ -22,7 +22,8 @@ from pathlib import Path
 
 from documents import load_documents
 from lib.cli_utils import add_doc_arg
-from lib.file_utils import IncrementalWriter, append_errors, read_json, write_json, write_status
+from lib.file_utils import (IncrementalWriter, append_errors, read_json, retained_errors,
+                            write_json, write_status)
 
 STEP_NAME = "detect_graphic_pages"
 THRESHOLDS_PATH = Path(__file__).parent / "thresholds.json"
@@ -163,11 +164,17 @@ def process(upstream_records, pages_base_dir, graphic_config, step_dir, writer,
             thresholds=None, doc_slug=None, verbose=False):
     """`graphic_config` maps doc_slug -> the curator's `graphic_pages` list."""
     step_dir = Path(step_dir)
+    errors_path = step_dir / "errors.json"
+    previous_errors = read_json(errors_path) if errors_path.exists() else []
+    input_keys = {r["doc_slug"] for r in upstream_records}
     thresholds = thresholds or load_thresholds()
-    write_json(step_dir / "errors.json", [])
     documents = upstream_records
     if doc_slug is not None:
         documents = [r for r in documents if r["doc_slug"] == doc_slug]
+    processed_keys = {r["doc_slug"] for r in documents
+                      if not writer.is_processed(r["doc_slug"])}
+    write_json(errors_path,
+               retained_errors(previous_errors, input_keys, processed_keys))
     all_errors = []
     for record in documents:
         slug = record["doc_slug"]

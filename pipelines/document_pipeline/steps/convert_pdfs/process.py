@@ -32,7 +32,8 @@ import pymupdf
 
 from documents import load_documents
 from lib.cli_utils import add_doc_arg
-from lib.file_utils import IncrementalWriter, append_errors, read_json, write_json, write_status
+from lib.file_utils import (IncrementalWriter, append_errors, read_json, retained_errors,
+                            write_json, write_status)
 
 # converters/ is a plain directory of stdlib helpers shared with the workers (no package).
 sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "converters"))
@@ -263,11 +264,11 @@ def process(records, pdf_paths, converters, step_dir, writer, store, config,
     n_workers = int(workers if workers is not None else config.get("workers", 1))
     if n_workers < 1:
         raise ValueError(f"workers must be >= 1, got {n_workers}")
-    # A --doc run keeps the other documents' entries; a full run starts clean.
-    kept = [] if doc_slug is None else [
-        e for e in _read_errors(step_dir)
-        if e.get("context", {}).get("doc_slug") not in (None, doc_slug)]
-    write_json(step_dir / "errors.json", kept)
+    errors_path = step_dir / "errors.json"
+    previous_errors = _read_errors(step_dir)
+    input_keys = {r["doc_slug"] for r in records}
+    processed_keys: set[str] = set()
+    new_errors: list[dict] = []
     (store / "conversions").mkdir(parents=True, exist_ok=True)
     tmp_root = clean_tmp(store)
     min_free = float(config["min_free_gib"]) * GIB
@@ -287,7 +288,9 @@ def process(records, pdf_paths, converters, step_dir, writer, store, config,
     slots: dict[str, dict] = {}
     failure = low_disk(started=False)
     if failure:
-        append_errors(step_dir, [failure])
+        new_errors.append(failure)
+        write_json(errors_path,
+                   retained_errors(previous_errors, input_keys, processed_keys) + new_errors)
         return
 
     documents = sorted((r for r in records if doc_slug is None or r["doc_slug"] == doc_slug),
@@ -301,7 +304,7 @@ def process(records, pdf_paths, converters, step_dir, writer, store, config,
         nonlocal committed
         while committed < len(order) and slots[order[committed]]["done"]:
             slot = slots[order[committed]]
-            append_errors(step_dir, slot["errors"])
+            new_errors.extend(slot["errors"])
             if slot["record"] is not None:
                 writer.append([slot["record"]])
             committed += 1
@@ -341,6 +344,7 @@ def process(records, pdf_paths, converters, step_dir, writer, store, config,
     try:
         for record in documents:
             slug = record["doc_slug"]
+            processed_keys.add(slug)
             name = converters.get(slug)
             pdf_path = pdf_paths.get(slug)
             ctx = {"doc_slug": slug, "converter": name}
@@ -373,6 +377,7 @@ def process(records, pdf_paths, converters, step_dir, writer, store, config,
             prior = next((r for r in writer.results if r.get("doc_slug") == slug), None)
             if prior is not None and not writer._force:
                 if prior.get("cache_dir") == rel and (final / "meta.json").exists():
+                    processed_keys.discard(slug)     # skipped: its old errors are kept
                     settle(slug)
                     continue
                 writer.results = [r for r in writer.results if r.get("doc_slug") != slug]
@@ -441,6 +446,8 @@ def process(records, pdf_paths, converters, step_dir, writer, store, config,
             os.wait4(job.proc.pid, 0)
             job.err_handle.close()
         shutil.rmtree(tmp_root, ignore_errors=True)
+    write_json(errors_path,
+               retained_errors(previous_errors, input_keys, processed_keys) + new_errors)
 
 
 def _record(slug: str, meta: dict, rel: str, cached: bool) -> dict:

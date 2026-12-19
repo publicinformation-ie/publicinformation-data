@@ -32,7 +32,8 @@ from pathlib import Path
 
 from lib.cli_utils import add_doc_arg
 from lib.date_parse import parse_date
-from lib.file_utils import IncrementalWriter, append_errors, read_json, write_json, write_status
+from lib.file_utils import (IncrementalWriter, append_errors, read_json, retained_errors,
+                            write_json, write_status)
 
 STEP_NAME = "extract_annex_status"
 
@@ -484,7 +485,15 @@ def extract_document(annex_path, document, errors):
 def process(annex_records, meta, annex_root, step_dir, writer, doc_slug=None,
             verbose=False):
     step_dir = Path(step_dir)
-    write_json(step_dir / "errors.json", [])
+    errors_path = step_dir / "errors.json"
+    previous_errors = read_json(errors_path) if errors_path.exists() else []
+    input_keys = {r["doc_slug"] for r in annex_records if r.get("doc_slug")}
+    processed_keys = {
+        r["doc_slug"] for r in annex_records
+        if r.get("doc_slug") and (doc_slug is None or r["doc_slug"] == doc_slug)
+        and not writer.is_processed(r["doc_slug"])}
+    write_json(errors_path,
+               retained_errors(previous_errors, input_keys, processed_keys))
     errors = []
 
     fetched = {r["doc_slug"] for r in annex_records}

@@ -84,7 +84,7 @@ Create each converter environment once, without running the step: `python conver
 
 ## Errors
 
-Logged to `errors.json`, which each run starts empty.
+Logged to `errors.json`. On a non-forced rerun, entries for skipped documents (already converted or outside `--doc`) are kept; processed documents' entries are replaced, entries for documents no longer in the input are dropped, and run-level entries are recomputed. `--force` starts clean.
 
 | Type | Meaning | Action |
 |---|---|---|
