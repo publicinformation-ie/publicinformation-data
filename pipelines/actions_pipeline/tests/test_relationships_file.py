@@ -17,8 +17,14 @@ def test_the_vocabulary_declares_a_family_for_every_term():
         "split_into": "lineage", "merged_into": "lineage",
         "carried_forward_to": "lineage",
         "complements": "reference", "references": "reference",
-        "shares_reference_with": "reference",
+        "shares_reference_with": "reference", "reported_under": "reference",
         "part_of": "structure"}
+
+
+def test_reported_under_is_a_reference_term_not_lineage():
+    assert VOCABULARY["reported_under"] == "reference"
+    assert "reported_under" not in {
+        term for term, family in VOCABULARY.items() if family == "lineage"}
 
 
 def test_an_empty_file_is_valid():

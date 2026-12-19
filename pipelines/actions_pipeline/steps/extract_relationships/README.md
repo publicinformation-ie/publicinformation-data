@@ -4,13 +4,13 @@ Second step in `actions_pipeline`'s own step sequence, after `resolve_action_ide
 
 ## Why three methods, deliberately unequal in trust
 
-- **extracted** — parenthetical cross-references (`(RSS action 8)`, `(Complements CAP action 233)`) and section-level groupings (a `COMPLEMENTARY ACTIONS IN <plan>` heading in the document's structure tree). Both are mechanical and published directly, but only ever as `complements` or `references` — never as a lineage term. "Complements" does not mean "is the same commitment as"; an automated lineage guess from a cross-reference would splice two unrelated commitments into one history.
+- **extracted** — parenthetical cross-references (`(RSS action 8)`, `(Complements CAP action 233)`), section-level groupings (a `COMPLEMENTARY ACTIONS IN <plan>` heading in the document's structure tree), and delivery-step redirects. A plan row whose `Steps necessary for delivery` cell says explicitly that the action is **reported under** or **delivered through** one or more printed action references (including comma/and lists) yields a `reported_under` edge to each named target in the same plan edition. A named target that resolves to no published action is logged as `RedirectTargetUnresolved`, never guessed. Progress-report prose is not scanned for redirects. All of these are mechanical and published directly, but only ever as `complements`, `references`, `shares_reference_with` or `reported_under` — never as a lineage term. "Complements" does not mean "is the same commitment as"; an automated lineage guess from a cross-reference would splice two unrelated commitments into one history.
 - **declared** — narrative continuity phrases in report prose ("carried forward", "superseded by", "which incorporated…"). These are only ever *detected and logged* as `RelationshipCandidate` for a human to review and promote into the curated file. Prose does not state a lineage edge precisely enough to publish one automatically — the same phrase could describe a genuine renumbering or a loose paraphrase.
 - **curated** — `action_relationships.yml`, loaded and strictly validated by `relationships.py`. This is the *only* way a lineage edge (`renumbered_as`, `supersedes`, `split_into`, `merged_into`, `carried_forward_to`) can enter the dataset, because no document in the corpus states a renumbering machine-readably.
 
 ## The two families
 
-Every edge's `relationship` term maps to a `family` (`relationships.VOCABULARY`): `lineage` or `reference`. `family` is published as data on every edge rather than left for each consumer to infer from the term, because that inference is exactly the failure mode this step exists to prevent — a consumer deciding on its own that "complements" implies continuity and silently splicing two unrelated commitments into one timeline. Only curated edges can carry `lineage`; every extracted edge is `reference`.
+Every edge's `relationship` term maps to a `family` (`relationships.VOCABULARY`): `lineage`, `reference` or `structure`. `family` is published as data on every edge rather than left for each consumer to infer from the term, because that inference is exactly the failure mode this step exists to prevent — a consumer deciding on its own that "complements" implies continuity and silently splicing two unrelated commitments into one timeline. Only curated edges can carry `lineage`; every extracted edge is `reference` (including `reported_under`) or `structure` (`part_of`). `reported_under` states that the source document says the source action is reported or delivered under the target: it is a cross-reference, not history, and does not imply the target replaces or continues the source.
 
 ## Null `to_action_id` is a first-class state, not an error
 
@@ -22,7 +22,7 @@ The obvious candidate for resolution, `RSS` (Road Safety Strategy), is *not* saf
 
 ## Inputs
 
-- `--input`: `resolve_action_identity/output.json` (wired via `pipeline.json`) — `actions` and `observations`.
+- `--input`: `resolve_action_identity/output.json` (wired via `pipeline.json`) — `actions` and `observations`. Each action carries `delivery_steps`, the plan row's `Steps necessary for delivery` cell verbatim (from `extract_actions`), used only for `reported_under` extraction and never published in the dataset.
 - `document_pipeline/steps/detect_structure/output.json`, located by repo-root path — the structure tree used for section-level groupings. Missing or absent is not fatal; that plan simply contributes no section edges.
 - `pipelines/actions_pipeline/action_relationships.yml`, via `relationships.load_relationships()` — the curated file. A missing file is valid (no curated edges); a malformed one is process-fatal (`InvalidRelationshipFile`), uncaught here on purpose, exactly like `documents.yml`.
 
@@ -34,7 +34,7 @@ The obvious candidate for resolution, `RSS` (Road Safety Strategy), is *not* saf
 |---|---|
 | `from_action_id` | The action asserting the relationship |
 | `to_action_id` | The resolved target action, or `null` if the target plan isn't in the corpus |
-| `to_plan_hint` | The plan name/abbreviation as cited in the source text |
+| `to_plan_hint` | The plan name/abbreviation as cited in the source text, or the plan slug for same-edition `part_of`/`shares_reference_with`/`reported_under` edges |
 | `to_action_number` | The cited action number, or `null` for a plan-level (section grouping) edge |
 | `relationship` | A term from `relationships.VOCABULARY` |
 | `family` | `"lineage"` or `"reference"`, denormalised from `relationship` |
@@ -49,6 +49,7 @@ The obvious candidate for resolution, `RSS` (Road Safety Strategy), is *not* saf
 | `error_type` | Scope | Cause |
 |---|---|---|
 | `RelationshipCandidate` | observation | Progress text contains a narrative continuity phrase; logged for a human to promote into `action_relationships.yml`, never auto-published |
+| `RedirectTargetUnresolved` | plan action | The delivery-steps cell names an explicit `reported under` / `delivered through` target reference that resolves to no published action in the same edition; no edge is published. Context carries `action_id`, `target_reference`, `source_page`, `evidence` (verbatim phrase) and `delivery_steps` (verbatim cell) |
 
 `InvalidRelationshipFile` (from `relationships.py`) is process-fatal, not logged here — a malformed curated file halts the run, matching `documents.yml`.
 
