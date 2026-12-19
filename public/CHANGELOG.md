@@ -4,6 +4,16 @@ All notable changes to the Public Bodies dataset will be documented in this file
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
+## [public-body-actions 3.5.0] - 2026-12-19 (content refresh: delayed quarter timelines)
+
+Content refresh. `owl:versionInfo` stays 3.5.0: existing vocabulary only, no schema change. The release has 1,169 actions, 1,191 status observations, 203 relationships and 214 milestones.
+
+### Changed
+- 153 annex status observations whose timeline cell prints exactly `Q1`-`Q4 2023 Delayed` now carry `reported_deadline_start`, `reported_deadline_end` and `reported_deadline_precision` `quarter` for that quarter; `reported_deadline_raw` and the `status` column are unchanged. The shared narrow rule in `src/lib/timeline_cells.py` is used by both `extract_actions` and `extract_annex_status`.
+- `extract_annex_status` errors: `UnparsedTimeline` 157 -> 4 (the four comma-separated quarter-list cells `Q1 2023, Q4 2023` / `Q3 2023, Q4 2023`, which stay blank and logged). `public/status-errors/public-body-actions.json` total 3,112 -> 2,959 (`fault` 2,969 -> 2,816).
+- `public/documents/index.json` changes only `generated_at`; all 49 bundles and their members are unchanged.
+- No action, original deadline, label, confidence, milestone, relationship, stated deadline or published status changed; no new `DeadlineDivergedAtFirstReport` or `DueDateDisagreement` findings.
+
 ## [public-body-actions 3.5.0] - 2026-12-19 (content refresh)
 
 Content refresh. `owl:versionInfo` stays 3.5.0: existing vocabulary only, no schema change. The release has 1,169 actions, 1,191 status observations, 203 relationships and 214 milestones.
