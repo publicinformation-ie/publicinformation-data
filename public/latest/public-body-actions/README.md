@@ -91,7 +91,9 @@ A plan with zero observations is correct, not missing data — the 2026-2030 pla
 | `asserted_in` | String | `doc_slug` of the document making the assertion | Yes |
 | `evidence` | String | Verbatim source text for the assertion | Yes |
 
-`part_of` (family `structure`) links a sub-action such as `EL/23/6/A` to its parent `EL/23/6`; it records how a plan is organised, not history. `family` before traversal: only `lineage` edges (`renumbered_as`, `supersedes`, `split_into`, `merged_into`, `carried_forward_to`) reconstruct an action's history across plan editions, and they come only from curated entries in `action_relationships.yml`. `complements`, `references` and `shares_reference_with` are `reference`-family — `shares_reference_with` records that two editions print the same reference without saying they are the same commitment, and following any reference-family edge as if it were lineage would fabricate a history that was never asserted.
+`part_of` (family `structure`) links a sub-action such as `EL/23/6/A` to its parent `EL/23/6`; it records how a plan is organised, not history. `family` before traversal: only `lineage` edges (`renumbered_as`, `supersedes`, `split_into`, `merged_into`, `carried_forward_to`) reconstruct an action's history across plan editions, and they come only from curated entries in `action_relationships.yml`. `complements`, `references`, `shares_reference_with` and `reported_under` are `reference`-family — `shares_reference_with` records that two editions print the same reference without saying they are the same commitment, and `reported_under` records that the source document states the source action is reported or delivered under the target action; following any reference-family edge as if it were lineage would fabricate a history that was never asserted. `reported_under` is a cross-reference, not history: it does not imply that the target replaces or continues the source.
+
+Every edge reads source (`from_action_id`) -> target (`to_action_id`). Note the wording of `supersedes`: it reads source -> target as "the target action replaces the source action" (old -> new), despite the English word order.
 
 A null `to_action_id` means the target plan is not in the corpus. A null `to_action_number` means the source document named a plan but no numbered action within it (a plan-level edge).
 
@@ -168,7 +170,7 @@ The source PDFs contain ligature-reordering artifacts introduced by PDF text ext
 
 ## Versioning
 
-This directory (`v3.4.0/`) is an immutable, versioned release. `../../latest/public-body-actions/` always mirrors the newest version. Releases are also tagged in git (`public-body-actions-v3.4.0`).
+This directory (`v3.5.0/`) is an immutable, versioned release. `../../latest/public-body-actions/` always mirrors the newest version.
 
 ## Accessing Data
 

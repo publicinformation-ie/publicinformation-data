@@ -7,7 +7,7 @@ shapes as the dataset itself.
 """
 from __future__ import annotations
 
-DATASET_VERSION = "3.4.0"
+DATASET_VERSION = "3.5.0"
 OUTPUT_DIR = f"public/v{DATASET_VERSION}/public-body-actions"
 LATEST_DIR = "public/latest/public-body-actions"
 TTL_PATH = "public/catalog/dataset-public-body-actions.ttl"

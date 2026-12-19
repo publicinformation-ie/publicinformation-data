@@ -54,6 +54,22 @@ _COMPLEMENTS_RE = re.compile(r"^\s*complements\b", re.IGNORECASE)
 _SECTION_RE = re.compile(r"^complementary\s+actions?\s+in\s+(?P<plan>.+)$",
                          re.IGNORECASE)
 
+# Plan rows whose "Steps necessary for delivery" cell redirects the action to
+# another printed action reference. Only these explicit phrases count; a bare
+# reference in prose does not.
+_REDIRECT_PHRASE_RE = re.compile(r"\b(?:reported\s+under|delivered\s+through)\b",
+                                 re.IGNORECASE)
+_REDIRECT_TARGET_RE = re.compile(
+    r"(?:"
+    r"[A-Z]{2}\s*/\s*\d{2}\s*/\s*\d+(?:\s*/\s*[A-Z]|[A-Z])?"
+    r"|\d{1,3}"
+    r")"
+    r"(?:\*\*|\*|\(\s*(?:TF|NR)\s*\)|\s+TF)*"
+    r"(?=$|[\s,.;:)!?'\"&\]])"
+)
+_REDIRECT_LIST_SEP_RE = re.compile(
+    r"\s*(?:,\s*(?:and\s+)?|and\s+|&\s*)", re.IGNORECASE)
+
 # Narrative phrases that *suggest* continuity without stating it
 # machine-readably. Logged for human promotion, never published.
 _CONTINUITY_RE = re.compile(
@@ -104,6 +120,101 @@ def extract_references(text) -> list:
                     "evidence": match.group(0),
                 })
     return references
+
+
+def extract_redirects(text) -> list:
+    """Explicit redirect phrases in one delivery-steps cell, with their targets.
+
+    Matches only "reported under" or "delivered through" followed by one or
+    more printed action references (a comma/and list is allowed), validating
+    each reference through `action_references.parse_reference`. A phrase with
+    no reference after it, such as "delivered through Quiet Road pilot
+    projects", yields nothing rather than an error.
+    """
+    from action_references import InvalidReference, parse_reference
+    text = str(text or "")
+    redirects = []
+    for phrase in _REDIRECT_PHRASE_RE.finditer(text):
+        pos = phrase.end()
+        if pos >= len(text) or not text[pos].isspace():
+            continue
+        pos += len(text[pos:]) - len(text[pos:].lstrip())
+        first = _REDIRECT_TARGET_RE.match(text, pos)
+        if not first:
+            continue
+        raw_references = [first.group(0)]
+        end = first.end()
+        while True:
+            separator = _REDIRECT_LIST_SEP_RE.match(text, end)
+            if not separator:
+                break
+            following = _REDIRECT_TARGET_RE.match(text, separator.end())
+            if not following:
+                break
+            raw_references.append(following.group(0))
+            end = following.end()
+        evidence = text[phrase.start():end]
+        for raw in raw_references:
+            try:
+                parsed = parse_reference(raw)
+            except InvalidReference:
+                continue
+            redirects.append({"target_reference": parsed.number,
+                              "evidence": evidence})
+    return redirects
+
+
+def redirect_edges(actions) -> tuple:
+    """`(edges, errors)` for `reported_under` links from delivery-steps cells.
+
+    The target must be a published action in the same plan edition; a named
+    reference that resolves to none is logged as `RedirectTargetUnresolved`
+    and publishes no edge. Progress-report prose is never consulted.
+    """
+    by_id = {action["action_id"] for action in actions}
+    edges = []
+    errors = []
+    for action in actions:
+        text = action.get("delivery_steps") or ""
+        if not text:
+            continue
+        slug = action["plan_slug"]
+        for redirect in extract_redirects(text):
+            target = redirect["target_reference"]
+            target_id = f"{slug}#{target}"
+            if target_id not in by_id:
+                errors.append(_error_dict(
+                    "RedirectTargetUnresolved",
+                    f"Delivery steps name {target!r}, which resolves to no "
+                    f"published action in {slug!r}; no edge published.",
+                    {"action_id": action["action_id"],
+                     "target_reference": target,
+                     "source_page": action.get("source_page"),
+                     "evidence": redirect["evidence"],
+                     "delivery_steps": text}))
+                continue
+            edges.append({
+                "from_action_id": action["action_id"],
+                "to_action_id": target_id,
+                "to_plan_hint": slug,
+                "to_action_number": target,
+                "relationship": "reported_under",
+                "family": "reference",
+                "method": "extracted",
+                "asserted_in": slug,
+                "evidence": redirect["evidence"],
+            })
+    return edges, errors
+
+
+def append_redirects(edges, redirects) -> list:
+    """Append redirect edges after every other relationship type.
+
+    Relationship JSON-LD `@id`s are positional (`action-relationship/<n>`), so
+    new redirect edges must come after existing edges: that keeps every existing
+    edge at its published position and id.
+    """
+    return [*edges, *redirects]
 
 
 def section_edges(actions, nodes, plan_slug) -> list:
@@ -352,6 +463,7 @@ def main():
     # in the corpus so a future plan with the same convention is picked up.
     edges = []
     errors = []
+    redirects = []
     for plan_slug in sorted({action["plan_slug"] for action in actions}):
         plan_actions = [a for a in actions if a["plan_slug"] == plan_slug]
         nodes = _structure_nodes(repo_root, plan_slug)
@@ -360,6 +472,9 @@ def main():
             hint_slugs=PLAN_HINT_SLUGS, curated=[])
         edges.extend(plan_edges)
         errors.extend(plan_errors)
+        plan_redirects, redirect_errors = redirect_edges(plan_actions)
+        redirects.extend(plan_redirects)
+        errors.extend(redirect_errors)
 
     edges.extend(structure_edges(actions))
     edges.extend(edition_edges(actions))
@@ -369,6 +484,10 @@ def main():
         curated=curated)
     edges.extend(observation_edges)
     errors.extend(observation_errors)
+
+    # Append after all other edges so existing published relationship ids keep
+    # their positions (the JSON-LD ids are positional).
+    edges = append_redirects(edges, redirects)
 
     by_method = {}
     for edge in edges:

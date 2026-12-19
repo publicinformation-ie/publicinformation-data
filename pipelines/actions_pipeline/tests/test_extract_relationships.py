@@ -1,10 +1,13 @@
 import pytest
 
 from steps.extract_relationships.process import (
+    append_redirects,
     build_edges,
     extract_references,
+    extract_redirects,
     is_continuity_phrase,
     edition_edges,
+    redirect_edges,
     section_edges,
     structure_edges,
 )
@@ -291,3 +294,128 @@ def test_lettered_plan_local_numbers_never_share_a_reference():
         {"action_id": f"{rss}#1A", "plan_slug": rss, "action_number": "1A"},
         {"action_id": f"{other}#1A", "plan_slug": other, "action_number": "1A"},
     ]) == []
+
+
+# --- reported_under: delivery-steps redirects -----------------------------
+
+REDIRECT_ROWS = [
+    ("JT/23/4", "Action will be reported under BE/23/18", ["BE/23/18"]),
+    ("JM/23/7", "Action will be reported under LU/23/15", ["LU/23/15"]),
+    ("JM/23/8", "Action will be reported under LU/23/15", ["LU/23/15"]),
+    ("BE/23/20", "Action will be delivered through BE/23/3, BE/23/5 "
+                 "and BE/23/12 and BE/23/13",
+     ["BE/23/3", "BE/23/5", "BE/23/12", "BE/23/13"]),
+    ("PS/23/7", "Action will be reported under CZ/23/6/A", ["CZ/23/6/A"]),
+    ("PS/23/9/B", "Public sector to be included in \u201cClimate and the Irish "
+                  "Mind survey\u201d to monitor effectiveness of the training "
+                  "and capacity uilding delivered. Action to be reported under "
+                  "CZ/23/10/B", ["CZ/23/10/B"]),
+    ("EL/23/1", "Action reported under GV/23/2", ["GV/23/2"]),
+    ("TR/23/11", "Action will be reported under TR/23/1", ["TR/23/1"]),
+    ("TR/23/26", "Engagement with D/ECC on drafting of LA guidelines to ensure "
+                 "appropriate reflection of CAP23 transport considerations. "
+                 "Action will be reported under TR/23/4.", ["TR/23/4"]),
+]
+
+
+def redirect_action(number, delivery_steps="", page=23):
+    return {"action_id": f"{CAP23}#{number}", "plan_slug": CAP23,
+            "action_number": number, "action_reference_printed": number,
+            "action_flags": [], "action_text": "", "source_page": page,
+            "delivery_steps": delivery_steps}
+
+
+@pytest.mark.parametrize("source, cell, targets", REDIRECT_ROWS)
+def test_a_delivery_steps_redirect_gives_the_named_targets(source, cell, targets):
+    actions = [redirect_action(n, cell if n == source else "")
+               for n in [source, *targets]]
+    edges, errors = redirect_edges(actions)
+    assert errors == []
+    assert [(e["from_action_id"], e["to_action_id"]) for e in edges] == [
+        (f"{CAP23}#{source}", f"{CAP23}#{target}") for target in targets]
+    assert {e["relationship"] for e in edges} == {"reported_under"}
+    assert {e["family"] for e in edges} == {"reference"}
+    assert {e["method"] for e in edges} == {"extracted"}
+    assert {e["asserted_in"] for e in edges} == {CAP23}
+    assert {e["to_plan_hint"] for e in edges} == {CAP23}
+    assert [e["to_action_number"] for e in edges] == targets
+    assert {e["evidence"] for e in edges} == {
+        extract_redirects(cell)[0]["evidence"]}
+
+
+def test_the_redirect_evidence_is_the_verbatim_phrase_from_the_cell():
+    cell = "Action will be delivered through BE/23/3, BE/23/5 and BE/23/12 and BE/23/13"
+    refs = extract_redirects(cell)
+    assert [r["target_reference"] for r in refs] == [
+        "BE/23/3", "BE/23/5", "BE/23/12", "BE/23/13"]
+    assert {r["evidence"] for r in refs} == {
+        "delivered through BE/23/3, BE/23/5 and BE/23/12 and BE/23/13"}
+    cell = ("Engagement with D/ECC. Action will be reported under TR/23/4.")
+    assert extract_redirects(cell) == [{
+        "target_reference": "TR/23/4",
+        "evidence": "reported under TR/23/4",
+    }]
+
+
+def test_en_23_13_with_a_duplicate_flag_names_no_target_and_gives_no_error():
+    actions = [{
+        "action_id": f"{CAP23}#EN/23/13", "plan_slug": CAP23,
+        "action_number": "EN/23/13", "action_reference_printed": "EN/23/13**",
+        "action_flags": ["duplicate"], "action_text": "", "source_page": 47,
+        "delivery_steps": "As per Headline Action",
+    }]
+    assert extract_redirects("As per Headline Action") == []
+    assert redirect_edges(actions) == ([], [])
+
+
+def test_a_delivery_phrase_without_an_action_reference_gives_no_edge_and_no_error():
+    cell = "10km delivered through Quiet Road pilot projects."
+    assert extract_redirects(cell) == []
+    assert redirect_edges([redirect_action("TR/23/1", cell)]) == ([], [])
+
+
+def test_a_reference_with_an_invalid_suffix_is_not_read_as_a_target():
+    assert extract_redirects("Action will be reported under EL/23/1#") == []
+
+
+def test_an_unresolvable_redirect_target_is_logged_and_publishes_no_edge():
+    cell = "Action will be reported under BE/23/999"
+    edges, errors = redirect_edges([redirect_action("JT/23/4", cell, page=23)])
+    assert edges == []
+    assert [e["error_type"] for e in errors] == ["RedirectTargetUnresolved"]
+    context = errors[0]["context"]
+    assert context["action_id"] == f"{CAP23}#JT/23/4"
+    assert context["target_reference"] == "BE/23/999"
+    assert context["source_page"] == 23
+    assert context["evidence"] == "reported under BE/23/999"
+    assert context["delivery_steps"] == cell
+
+
+def test_redirects_are_never_extracted_from_progress_report_prose():
+    edges, errors = build_edges(
+        [], [action(19)],
+        [{"action_id": f"{PLAN}#19", "report_slug": "year-one",
+          "progress_text": "Action will be reported under BE/23/18"}],
+        [], PLAN, hint_slugs={}, curated=[])
+    assert edges == [] and errors == []
+
+
+def test_redirect_edges_are_appended_after_the_other_edges():
+    other = [
+        {"from_action_id": f"{CAP23}#JT/23/4", "to_action_id": None,
+         "relationship": "references", "family": "reference",
+         "method": "extracted", "asserted_in": CAP23},
+        {"from_action_id": f"{CAP23}#JM/23/7",
+         "to_action_id": f"{CAP23}#LU/23/15", "relationship": "carried_forward_to",
+         "family": "lineage", "method": "curated",
+         "asserted_in": "action_relationships.yml"},
+    ]
+    redirect, errors = redirect_edges([
+        redirect_action("JT/23/4", "Action will be reported under BE/23/18"),
+        redirect_action("BE/23/18"),
+    ])
+    assert errors == []
+    edges = append_redirects(other, redirect)
+    assert edges[:len(other)] == other
+    assert [e["relationship"] for e in edges[len(other):]] == ["reported_under"]
+    assert edges[-1] is redirect[0]

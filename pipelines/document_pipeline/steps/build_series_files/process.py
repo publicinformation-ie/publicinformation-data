@@ -17,7 +17,7 @@ import sys
 from pathlib import Path
 
 from documents import load_documents, slug_edition_year
-from lib.action_dataset import attach_placement
+from lib.action_dataset import DATASET_VERSION, attach_placement
 from lib.cli_utils import add_doc_arg
 from lib.file_utils import read_json, write_json, write_status
 from plan_crosswalks import PLAN_CROSSWALKS_PATH, load_plan_crosswalks
@@ -124,7 +124,7 @@ def load_report_texts(repo_root: Path, documents) -> dict:
 def process(records, fetched_by_doc, documents, crosswalks, *, resolved, stated,
             relationships, reviews, action_files, targets_by_doc, glossaries_by_doc,
             term_aliases_by_doc, meta_by_doc, report_texts, step_dir,
-            contract_version=CONTRACT_VERSION, dataset_version="3.4.0",
+            contract_version=CONTRACT_VERSION, dataset_version=DATASET_VERSION,
             doc_slug=None, dry_run=False, verbose=False) -> list[dict]:
     step_dir = Path(step_dir)
     by_slug = {r["doc_slug"]: r for r in records}
@@ -318,7 +318,6 @@ def main():
                    for slug in slugs}
     report_texts = _report_texts(records, documents, assemble_dir)
 
-    from lib.action_dataset import DATASET_VERSION
     try:
         results = process(
             records, fetched, documents, crosswalks,

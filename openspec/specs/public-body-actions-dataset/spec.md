@@ -381,6 +381,25 @@ A printed reference reused in two editions SHALL NOT automatically become a line
 - **WHEN** `action_relationships.yml` records one lineage edge with evidence
 - **THEN** that edge is published, and the six incorrect automatic edges are replaced as listed in the changelog
 
+### Requirement: Delivery-step redirects are published as reference edges
+
+Where a plan row's delivery-steps cell explicitly says the action is reported under or delivered through one or more printed action references, the dataset SHALL record a `reported_under` relationship (family `reference`, never lineage) from the redirecting action to each named target action in the same edition. A named target that resolves to no published action SHALL NOT be guessed: the action id, target reference, page and verbatim text SHALL be logged as `RedirectTargetUnresolved`, and no edge published. Progress-report prose SHALL NOT produce these edges.
+
+#### Scenario: Delivery step names target actions
+
+- **WHEN** a CAP 2023 annex row's "Steps necessary for delivery" states "Action will be reported under BE/23/18"
+- **THEN** a reference-family `reported_under` edge links the row to `BE/23/18`, with the verbatim phrase as evidence
+
+#### Scenario: Delivery step list of targets
+
+- **WHEN** a CAP 2023 annex row's delivery-steps cell states "Action will be delivered through BE/23/3, BE/23/5 and BE/23/12 and BE/23/13"
+- **THEN** four `reported_under` edges link the row to those four published actions, each carrying the verbatim phrase as evidence
+
+#### Scenario: Unresolved redirect target
+
+- **WHEN** a delivery-steps phrase names a printed action reference that resolves to no published action
+- **THEN** `RedirectTargetUnresolved` is logged with the action id, target reference, page and verbatim text, and no edge is published
+
 ### Requirement: Quarter-code deadlines are normalised and recurring schedules marked
 
 Spaced quarter codes such as "Q 4 2024" SHALL be parsed as the stated quarter, not the whole year. Multi-quarter codes such as "Q1 and Q3" and annual schedules such as "Q2 and Q4 Annually" SHALL be parsed as recurring schedules (precision `annual`, no date bounds) and marked `recurring: true`. Where two editions state different due dates for the same action, the disagreement SHALL be surfaced, not silently resolved.
