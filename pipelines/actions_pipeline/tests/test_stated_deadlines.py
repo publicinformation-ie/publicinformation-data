@@ -182,6 +182,11 @@ def test_extract_target_normalizes_comma_and_month_forms():
         ("end March 2026", "month", "2026-03-01", "2026-03-31", "due by end March 2026."),
         ("early July 2026", "month", "2026-07-01", "2026-07-31", "complete in early July 2026."),
         ("end of 2026", "year", "2026-01-01", "2026-12-31", "before the end of 2026."),
+        ("H2 2026", "range", "2026-07-01", "2026-12-31", "due in H2 2026."),
+        ("first six months of 2024", "range", "2024-01-01", "2024-06-30",
+         "due in the first six months of 2024."),
+        ("Q3 and Q4 2026", "range", "2026-07-01", "2026-12-31",
+         "due across Q3 and Q4 2026."),
     ]
     for target, precision, start, end, quote in cases:
         row = observation(progress_text=f"Something is {quote}",

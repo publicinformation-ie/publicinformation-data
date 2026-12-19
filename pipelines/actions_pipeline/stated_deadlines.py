@@ -117,6 +117,11 @@ def _normalise_target(target: str) -> str:
     text = re.sub(
         r"^(?:by\s+)?(?:the\s+)?(?:end\s+of|end|early|late|beginning\s+of|beginning)\s+",
         "", text, flags=re.I)
+    text = re.sub(
+        r"^first\s+(?:six|6)\s+months\s+of\s+(\d{4})$", r"H1 \1", text, flags=re.I)
+    text = re.sub(
+        r"^(?:second\s+(?:six|6)\s+months|last\s+(?:six|6)\s+months)\s+of\s+(\d{4})$",
+        r"H2 \1", text, flags=re.I)
     return text.strip()
 
 
