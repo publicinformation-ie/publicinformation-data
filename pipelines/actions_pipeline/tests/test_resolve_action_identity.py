@@ -285,6 +285,16 @@ def test_lead_support_and_timeline_are_read_from_the_plans_columns():
     assert actions[0]["original_timeline_raw"] == "Q4 2024"
 
 
+def test_delivery_steps_text_is_carried_through_for_relationship_extraction():
+    actions, _ = build_actions([plan_record([plan_action(
+        "1. Do a thing",
+        columns={"Steps necessary for delivery":
+                 "Action will be reported under BE/23/18"})])], {})
+    assert actions[0]["delivery_steps"] == "Action will be reported under BE/23/18"
+    other, _ = build_actions([plan_record([plan_action("1. Do a thing")])], {})
+    assert other[0]["delivery_steps"] == ""
+
+
 def test_the_positional_reference_is_kept_as_source_ref_not_identity():
     actions, _ = build_actions(
         [plan_record([plan_action("1. Do a thing", ref="p009-t01-r01")])], {})

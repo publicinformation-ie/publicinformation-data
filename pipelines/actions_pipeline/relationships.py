@@ -36,6 +36,7 @@ VOCABULARY = {
     "complements": "reference",
     "references": "reference",
     "shares_reference_with": "reference",
+    "reported_under": "reference",
     "part_of": "structure",
 }
 

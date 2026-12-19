@@ -64,6 +64,7 @@ OUTPUT_ALIASES = ("output", "outputs", "proposed output")
 TIMELINE_ALIASES = ("timeline & output", "timeline and output", "timeline",
                     "timeline & outputs", "timeframe", "deadline", "target date")
 MILESTONE_ALIASES = ("interim milestones", "milestones", "interim milestone")
+DELIVERY_STEPS_ALIASES = ("steps necessary for delivery",)
 # A column that carries the action's printed reference (Climate Action Plan
 # annexes: `Action Number`). Plans that number their actions with a leading
 # ordinal in the action cell have no such column.
@@ -446,6 +447,7 @@ def _mint_record(record, meta, sector_map, errors, legacy):
             "lead": column_value(columns, LEAD_ALIASES),
             "support": column_value(columns, SUPPORT_ALIASES),
             "output": column_value(columns, OUTPUT_ALIASES),
+            "delivery_steps": column_value(columns, DELIVERY_STEPS_ALIASES),
             "sector": sector,
             "recurring": is_recurring(parsed),
             "source_page": raw.get("source_page"),
