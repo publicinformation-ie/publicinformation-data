@@ -268,8 +268,10 @@ def _load_actions_pipeline(pipelines_root: Path) -> tuple[dict, dict, dict, list
         if actions_pipeline_dir not in sys.path:
             sys.path.insert(0, actions_pipeline_dir)
         from relationships import load_relationship_file
+        from steps.extract_relationships.process import candidate_pairs
         loaded = load_relationship_file(
-            rel_file, {a["action_id"] for a in resolved.get("actions") or []})
+            rel_file, {a["action_id"] for a in resolved.get("actions") or []},
+            candidates=candidate_pairs(resolved.get("observations") or []))
         reviews = loaded["reviewed_without_successor"]
     return resolved, stated, relationships, reviews
 

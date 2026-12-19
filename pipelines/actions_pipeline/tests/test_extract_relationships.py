@@ -145,6 +145,56 @@ def test_a_continuity_phrase_in_progress_text_is_logged_never_published():
     assert [e["error_type"] for e in errors] == ["RelationshipCandidate"]
 
 
+def test_a_reviewed_candidate_disposition_suppresses_its_own_action_and_report():
+    edges, errors = build_edges(
+        [], [action(48)],
+        [{"action_id": f"{PLAN}#48", "report_slug": "year-one",
+          "progress_text": "Action 48, which incorporated various outputs"}],
+        [], PLAN, hint_slugs={}, curated=[],
+        dispositions={(f"{PLAN}#48", "year-one")})
+    assert edges == []
+    assert errors == []
+
+
+def test_the_same_action_in_a_different_report_is_still_logged():
+    edges, errors = build_edges(
+        [], [action(48)],
+        [{"action_id": f"{PLAN}#48", "report_slug": "year-two",
+          "progress_text": "This action has been carried forward to the new plan"}],
+        [], PLAN, hint_slugs={}, curated=[],
+        dispositions={(f"{PLAN}#48", "year-one")})
+    assert edges == []
+    assert [e["error_type"] for e in errors] == ["RelationshipCandidate"]
+    assert errors[0]["context"]["report_slug"] == "year-two"
+
+
+def test_one_disposition_covers_every_candidate_text_for_the_same_action_and_report():
+    observations = [
+        {"action_id": f"{PLAN}#48", "report_slug": "year-one",
+         "progress_text": "Action 48, which incorporated various outputs"},
+        {"action_id": f"{PLAN}#48", "report_slug": "year-one",
+         "progress_text": "This action has been carried forward to the new plan"},
+    ]
+    _, errors = build_edges(
+        [], [action(48)], observations, [], PLAN, hint_slugs={}, curated=[],
+        dispositions={(f"{PLAN}#48", "year-one")})
+    assert errors == []
+
+
+def test_a_dismissed_candidate_does_not_suppress_another_action_or_report():
+    observations = [
+        {"action_id": f"{PLAN}#48", "report_slug": "year-one",
+         "progress_text": "Action 48, which incorporated various outputs"},
+        {"action_id": f"{PLAN}#49", "report_slug": "year-one",
+         "progress_text": "This action has been carried forward to the new plan"},
+    ]
+    _, errors = build_edges(
+        [], [action(48), action(49)], observations, [], PLAN,
+        hint_slugs={}, curated=[],
+        dispositions={(f"{PLAN}#48", "year-one")})
+    assert [e["context"]["action_id"] for e in errors] == [f"{PLAN}#49"]
+
+
 def test_a_parenthetical_in_progress_text_is_published_and_credited_to_the_report():
     """Reports cross-reference other plans in the same parenthetical forms the
     plan does. The edge is real; the difference is who asserted it."""

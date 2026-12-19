@@ -143,12 +143,16 @@ def test_malformed_yaml_is_fatal(tmp_path):
         load_relationships(write(tmp_path, "relationships: [oops\n"), KNOWN)
 
 
-def _shipped_known_ids():
-    """Every action id named by the shipped file itself (for its parse test)."""
+def _shipped_raw():
     import yaml
     from pathlib import Path
-    raw = yaml.safe_load((Path(__file__).parents[1] / "action_relationships.yml")
-                         .read_text(encoding="utf-8")) or {}
+    return yaml.safe_load((Path(__file__).parents[1] / "action_relationships.yml")
+                          .read_text(encoding="utf-8")) or {}
+
+
+def _shipped_known_ids():
+    """Every action id named by the shipped file itself (for its parse test)."""
+    raw = _shipped_raw()
     known = set()
     for entry in raw.get("relationships") or []:
         if entry.get("from"):
@@ -157,17 +161,28 @@ def _shipped_known_ids():
             known.add(entry["to"])
     for entry in raw.get("reviewed_without_successor") or []:
         known.add(entry["action_id"])
+    for entry in raw.get("reviewed_candidates") or []:
+        known.add(entry["action_id"])
     return known
+
+
+def _shipped_candidate_pairs():
+    return {(entry["action_id"], entry["report_slug"])
+            for entry in _shipped_raw().get("reviewed_candidates") or []}
 
 
 def test_the_shipped_file_parses_against_an_empty_corpus():
     """The committed file must always load — it is a process-fatal input."""
     from pathlib import Path
+    from relationships import load_relationship_file
     shipped = Path(__file__).parents[1] / "action_relationships.yml"
     known = _shipped_known_ids()
     relationships = load_relationships(shipped, known)
     assert relationships
     assert all(e["relationship"] in VOCABULARY for e in relationships)
+    loaded = load_relationship_file(shipped, known,
+                                    candidates=_shipped_candidate_pairs())
+    assert loaded["relationships"] == relationships
 
 
 def test_the_shipped_curated_file_carries_lu_25_1_with_evidence():
@@ -183,11 +198,36 @@ def test_the_shipped_curated_file_carries_lu_25_1_with_evidence():
 
 def test_the_shipped_file_covers_the_legacy_curation_in_full():
     from relationships import RELATIONSHIPS_PATH, load_relationship_file
-    loaded = load_relationship_file(RELATIONSHIPS_PATH, _shipped_known_ids())
+    loaded = load_relationship_file(RELATIONSHIPS_PATH, _shipped_known_ids(),
+                                    candidates=_shipped_candidate_pairs())
     assert len(loaded["relationships"]) == 26
     assert len(loaded["reviewed_without_successor"]) == 50
     assert all(e["evidence"] for e in loaded["relationships"])
     assert all(r["evidence"] and r["reviewed_on"] for r in loaded["reviewed_without_successor"])
+
+
+def test_the_shipped_file_records_six_reviewed_candidates():
+    from relationships import RELATIONSHIPS_PATH, load_relationship_file
+    loaded = load_relationship_file(RELATIONSHIPS_PATH, _shipped_known_ids(),
+                                    candidates=_shipped_candidate_pairs())
+    entries = loaded["reviewed_candidates"]
+    assert len(entries) == 6
+    assert {(e["action_id"], e["report_slug"], e["disposition"], e["reviewed_on"])
+            for e in entries} == {
+        ("climate-action-plan-2023-annex-of-actions#GV/23/8",
+         "climate-action-plan-2024-q1-q2-progress-report", "curated_edge", "2026-12-19"),
+        ("climate-action-plan-2023-annex-of-actions#TR/23/46",
+         "climate-action-plan-2025-q1-progress-report", "curated_edge", "2026-12-19"),
+        ("climate-action-plan-2024-annex-of-actions#TR/24/22",
+         "climate-action-plan-2026-q1-q2-legacy-progress-report", "curated_edge", "2026-12-19"),
+        ("climate-action-plan-2024-annex-of-actions#TR/24/25",
+         "climate-action-plan-2026-q1-q2-legacy-progress-report", "curated_edge", "2026-12-19"),
+        ("climate-action-plan-2025-annex-of-actions#TR/25/3",
+         "climate-action-plan-2025-q4-progress-report", "no_successor", "2026-12-18"),
+        ("climate-action-plan-2025-annex-of-actions#TR/25/3",
+         "climate-action-plan-2026-q1-q2-legacy-progress-report", "no_successor", "2026-12-18"),
+    }
+    assert all(e["reason"] for e in entries)
 
 
 def test_a_shared_reference_term_can_be_curated_but_stays_reference_family(tmp_path):
@@ -275,3 +315,206 @@ def test_duplicate_review_is_fatal(tmp_path):
 
 def test_load_relationships_still_returns_edges_from_a_file_with_reviews(tmp_path):
     assert load_relationships(write(tmp_path, _review_body()), KNOWN) == []
+
+
+# --- reviewed_candidates ----------------------------------------------------
+
+def _with_candidate_body(candidate=None, extra=""):
+    import yaml
+    entry = candidate or {
+        "action_id": "plan-a#1",
+        "report_slug": "report-a",
+        "disposition": "curated_edge",
+        "reason": "Curated edge already records the successor.",
+        "reviewed_on": "2026-12-19",
+    }
+    text = """\
+relationships:
+  - from: plan-a#1
+    to: plan-b#7
+    relationship: carried_forward_to
+    evidence: "x"
+reviewed_without_successor:
+  - action_id: plan-a#2
+    reviewed_on: "2026-12-18"
+    evidence: "y"
+reviewed_candidates:
+"""
+    dumped = yaml.safe_dump([entry], sort_keys=False)
+    text += "".join("  " + line + "\n" for line in dumped.splitlines())
+    return text + extra
+
+
+CANDIDATE_PAIRS = {("plan-a#1", "report-a")}
+
+
+def test_a_valid_reviewed_candidate_loads(tmp_path):
+    from relationships import load_relationship_file
+    loaded = load_relationship_file(write(tmp_path, _with_candidate_body()),
+                                    KNOWN, candidates=CANDIDATE_PAIRS)
+    assert loaded["reviewed_candidates"] == [{
+        "action_id": "plan-a#1", "report_slug": "report-a",
+        "disposition": "curated_edge",
+        "reason": "Curated edge already records the successor.",
+        "reviewed_on": "2026-12-19",
+    }]
+
+
+def test_reviewed_candidate_with_unknown_action_is_fatal(tmp_path):
+    from relationships import load_relationship_file
+    body = _with_candidate_body().replace("plan-a#1\n    report_slug", "plan-z#99\n    report_slug")
+    with pytest.raises(InvalidRelationshipFile, match="plan-z#99"):
+        load_relationship_file(write(tmp_path, body), KNOWN,
+                               candidates={("plan-z#99", "report-a")})
+
+
+def test_reviewed_candidate_with_a_report_that_produced_no_candidate_is_fatal(tmp_path):
+    from relationships import load_relationship_file
+    body = _with_candidate_body().replace("report_slug: report-a", "report_slug: report-other")
+    with pytest.raises(InvalidRelationshipFile, match="report-other"):
+        load_relationship_file(write(tmp_path, body), KNOWN,
+                               candidates=CANDIDATE_PAIRS)
+
+
+def test_reviewed_candidate_with_unknown_disposition_is_fatal(tmp_path):
+    from relationships import load_relationship_file
+    body = _with_candidate_body().replace("disposition: curated_edge",
+                                          "disposition: ignored")
+    with pytest.raises(InvalidRelationshipFile, match="disposition"):
+        load_relationship_file(write(tmp_path, body), KNOWN,
+                               candidates=CANDIDATE_PAIRS)
+
+
+def test_reviewed_candidate_requires_non_empty_reason(tmp_path):
+    from relationships import load_relationship_file
+    body = _with_candidate_body().replace(
+        "reason: Curated edge already records the successor.", "reason: '  '")
+    with pytest.raises(InvalidRelationshipFile, match="reason"):
+        load_relationship_file(write(tmp_path, body), KNOWN,
+                               candidates=CANDIDATE_PAIRS)
+
+
+@pytest.mark.parametrize("reviewed_on", ["18/12/2026", "2026-13-01"])
+def test_reviewed_candidate_requires_an_iso_date(tmp_path, reviewed_on):
+    from relationships import load_relationship_file
+    body = _with_candidate_body().replace("reviewed_on: '2026-12-19'",
+                                          f"reviewed_on: '{reviewed_on}'")
+    with pytest.raises(InvalidRelationshipFile, match="reviewed_on"):
+        load_relationship_file(write(tmp_path, body), KNOWN,
+                               candidates=CANDIDATE_PAIRS)
+
+
+def test_reviewed_candidate_rejects_unknown_and_missing_fields(tmp_path):
+    from relationships import load_relationship_file
+    body = _with_candidate_body().replace(
+        "    reason: Curated edge already records the successor.\n",
+        "    evidence: not allowed\n")
+    with pytest.raises(InvalidRelationshipFile, match="unknown key"):
+        load_relationship_file(write(tmp_path, body), KNOWN,
+                               candidates=CANDIDATE_PAIRS)
+
+
+def test_curated_edge_disposition_requires_a_lineage_edge_from_or_to_the_action(tmp_path):
+    from relationships import load_relationship_file
+    candidate = {
+        "action_id": "plan-a#2", "report_slug": "report-a",
+        "disposition": "curated_edge",
+        "reason": "No lineage edge touches this action.",
+        "reviewed_on": "2026-12-19",
+    }
+    with pytest.raises(InvalidRelationshipFile, match="lineage"):
+        load_relationship_file(write(tmp_path, _with_candidate_body(candidate)),
+                               KNOWN, candidates={("plan-a#2", "report-a")})
+
+
+def test_curated_edge_disposition_accepts_a_lineage_edge_to_the_action(tmp_path):
+    from relationships import load_relationship_file
+    candidate = {
+        "action_id": "plan-b#7", "report_slug": "report-a",
+        "disposition": "curated_edge",
+        "reason": "Curated edge targets this action.",
+        "reviewed_on": "2026-12-19",
+    }
+    loaded = load_relationship_file(
+        write(tmp_path, _with_candidate_body(candidate)), KNOWN,
+        candidates={("plan-b#7", "report-a")})
+    assert loaded["reviewed_candidates"][0]["action_id"] == "plan-b#7"
+
+
+def test_no_successor_disposition_requires_a_reviewed_without_successor_entry(tmp_path):
+    from relationships import load_relationship_file
+    candidate = {
+        "action_id": "plan-a#1", "report_slug": "report-a",
+        "disposition": "no_successor",
+        "reason": "No successor exists.",
+        "reviewed_on": "2026-12-19",
+    }
+    with pytest.raises(InvalidRelationshipFile, match="reviewed_without_successor"):
+        load_relationship_file(write(tmp_path, _with_candidate_body(candidate)),
+                               KNOWN, candidates=CANDIDATE_PAIRS)
+
+
+def test_no_successor_disposition_accepts_a_reviewed_without_successor_entry(tmp_path):
+    from relationships import load_relationship_file
+    candidate = {
+        "action_id": "plan-a#2", "report_slug": "report-a",
+        "disposition": "no_successor",
+        "reason": "Reviewed without a successor.",
+        "reviewed_on": "2026-12-18",
+    }
+    loaded = load_relationship_file(
+        write(tmp_path, _with_candidate_body(candidate)), KNOWN,
+        candidates={("plan-a#2", "report-a")})
+    assert loaded["reviewed_candidates"][0]["action_id"] == "plan-a#2"
+
+
+def test_dismissed_disposition_needs_neither_edge_nor_review(tmp_path):
+    from relationships import load_relationship_file
+    candidate = {
+        "action_id": "plan-a#2", "report_slug": "report-a",
+        "disposition": "dismissed",
+        "reason": "The phrase was a false match.",
+        "reviewed_on": "2026-12-19",
+    }
+    loaded = load_relationship_file(
+        write(tmp_path, _with_candidate_body(candidate)), KNOWN,
+        candidates={("plan-a#2", "report-a")})
+    assert loaded["reviewed_candidates"][0]["disposition"] == "dismissed"
+
+
+def test_duplicate_reviewed_candidate_for_action_and_report_is_fatal(tmp_path):
+    from relationships import load_relationship_file
+    duplicate = """\
+  - action_id: plan-a#1
+    report_slug: report-a
+    disposition: dismissed
+    reason: "again"
+    reviewed_on: "2026-12-19"
+"""
+    with pytest.raises(InvalidRelationshipFile, match="repeats"):
+        load_relationship_file(write(tmp_path, _with_candidate_body(extra=duplicate)),
+                               KNOWN, candidates=CANDIDATE_PAIRS)
+
+
+def test_the_same_action_in_two_reports_may_each_have_a_disposition(tmp_path):
+    from relationships import load_relationship_file
+    second = """\
+  - action_id: plan-a#1
+    report_slug: report-b
+    disposition: dismissed
+    reason: "second report"
+    reviewed_on: "2026-12-19"
+"""
+    loaded = load_relationship_file(
+        write(tmp_path, _with_candidate_body(extra=second)), KNOWN,
+        candidates={("plan-a#1", "report-a"), ("plan-a#1", "report-b")})
+    assert [(e["report_slug"], e["disposition"])
+            for e in loaded["reviewed_candidates"]] == [
+        ("report-a", "curated_edge"), ("report-b", "dismissed")]
+
+
+def test_a_stale_reviewed_candidate_is_fatal(tmp_path):
+    from relationships import load_relationship_file
+    with pytest.raises(InvalidRelationshipFile, match="no candidate|stale"):
+        load_relationship_file(write(tmp_path, _with_candidate_body()), KNOWN,
+                               candidates=set())

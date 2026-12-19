@@ -10,8 +10,10 @@ states it machine-readably. The schema and validation exist from day one so
 that recording a renumbering later is a data addition, not a migration.
 
 The same file carries `reviewed_without_successor`: curated records that an
-open action was reviewed and has no successor. `load_relationship_file()`
-validates both lists; `load_relationships()` keeps returning just the edges.
+open action was reviewed and has no successor, and `reviewed_candidates`:
+dispositions for logged relationship candidates, keyed to action and report.
+`load_relationship_file()` validates all three lists; `load_relationships()`
+keeps returning just the edges.
 """
 import datetime
 import re
@@ -39,6 +41,8 @@ VOCABULARY = {
     "reported_under": "reference",
     "part_of": "structure",
 }
+
+DISPOSITIONS = ("curated_edge", "no_successor", "dismissed")
 
 
 class InvalidRelationshipFile(ValueError):
@@ -210,27 +214,113 @@ def _parse_reviews(path, raw, known_action_ids, edges) -> list:
     return out
 
 
-def load_relationship_file(path, known_action_ids) -> dict:
-    """Load and strictly validate both curated lists.
+def _parse_reviewed_candidates(path, raw, known_action_ids, edges, reviews,
+                               candidate_pairs) -> list:
+    entries = raw.get("reviewed_candidates")
+    if entries is None:
+        entries = []
+    if not isinstance(entries, list):
+        raise InvalidRelationshipFile(
+            f"{path} 'reviewed_candidates' must be a list")
+    candidate_pairs = set(candidate_pairs or ())
+    lineage_actions = set()
+    for edge in edges:
+        if edge.get("family") != "lineage":
+            continue
+        if edge.get("from_action_id"):
+            lineage_actions.add(edge["from_action_id"])
+        if edge.get("to_action_id"):
+            lineage_actions.add(edge["to_action_id"])
+    reviewed_actions = {review["action_id"] for review in reviews}
+    allowed = {"action_id", "report_slug", "disposition", "reason", "reviewed_on"}
+    required = allowed
+    out = []
+    seen = set()
+    for index, entry in enumerate(entries):
+        where = f"{path} reviewed_candidates[{index}]"
+        if not isinstance(entry, dict):
+            raise InvalidRelationshipFile(f"{where} is not a mapping")
+        unknown = sorted(set(entry) - allowed)
+        missing = sorted(required - set(entry))
+        if unknown or missing:
+            raise InvalidRelationshipFile(
+                f"{where} has unknown key(s) {unknown} and missing key(s) {missing}; "
+                f"allowed: {sorted(allowed)}")
+        action_id = entry["action_id"]
+        if not isinstance(action_id, str) or not action_id.strip():
+            raise InvalidRelationshipFile(
+                f"{where} has action_id {action_id!r}; must be a non-empty string")
+        action_id = action_id.strip()
+        if action_id not in known_action_ids:
+            raise InvalidRelationshipFile(
+                f"{where} has action_id {action_id!r}, which resolves to no action")
+        report_slug = entry["report_slug"]
+        if not isinstance(report_slug, str) or not report_slug.strip():
+            raise InvalidRelationshipFile(
+                f"{where} has report_slug {report_slug!r}; must be a non-empty string")
+        report_slug = report_slug.strip()
+        key = (action_id, report_slug)
+        if key in seen:
+            raise InvalidRelationshipFile(
+                f"{where} repeats candidate ({action_id!r}, {report_slug!r})")
+        seen.add(key)
+        if key not in candidate_pairs:
+            raise InvalidRelationshipFile(
+                f"{where} has report_slug {report_slug!r}, which is unknown or "
+                f"produced no candidate for action {action_id!r}; stale entry")
+        disposition = entry["disposition"]
+        if disposition not in DISPOSITIONS:
+            raise InvalidRelationshipFile(
+                f"{where} has disposition {disposition!r}; must be one of "
+                f"{sorted(DISPOSITIONS)}")
+        if disposition == "curated_edge" and action_id not in lineage_actions:
+            raise InvalidRelationshipFile(
+                f"{where} has disposition 'curated_edge' for {action_id!r}, but "
+                f"the file has no lineage edge from or to that action")
+        if disposition == "no_successor" and action_id not in reviewed_actions:
+            raise InvalidRelationshipFile(
+                f"{where} has disposition 'no_successor' for {action_id!r}, but "
+                f"the file has no reviewed_without_successor entry for that action")
+        reason = entry["reason"]
+        if not isinstance(reason, str) or not reason.strip():
+            raise InvalidRelationshipFile(
+                f"{where} has reason {reason!r}; must be a non-empty string")
+        reviewed_on = _iso_date(entry["reviewed_on"], where)
+        out.append({"action_id": action_id, "report_slug": report_slug,
+                    "disposition": disposition, "reason": reason.strip(),
+                    "reviewed_on": reviewed_on})
+    return out
 
-    Returns `{"relationships": [...], "reviewed_without_successor": [...]}`.
-    `path` may be None or a missing file — an absent curated file is valid and
-    means no curated edges or review records.
+
+def load_relationship_file(path, known_action_ids, *, candidates=None) -> dict:
+    """Load and strictly validate all three curated lists.
+
+    Returns `{"relationships": [...], "reviewed_without_successor": [...],
+    "reviewed_candidates": [...]}`. `path` may be None or a missing file — an
+    absent curated file is valid and means no curated edges or review records.
+    `candidates` is the set of `(action_id, report_slug)` pairs that currently
+    yield a `RelationshipCandidate`; a disposition for any other pair is stale
+    and fatal.
     """
     if path is None:
-        return {"relationships": [], "reviewed_without_successor": []}
+        return {"relationships": [], "reviewed_without_successor": [],
+                "reviewed_candidates": []}
     path = Path(path)
     if not path.exists():
-        return {"relationships": [], "reviewed_without_successor": []}
+        return {"relationships": [], "reviewed_without_successor": [],
+                "reviewed_candidates": []}
     raw = _read_raw(path)
-    allowed = {"relationships", "reviewed_without_successor"}
+    allowed = {"relationships", "reviewed_without_successor", "reviewed_candidates"}
     unknown = sorted(set(raw) - allowed)
     if unknown:
         raise InvalidRelationshipFile(
             f"{path} has unknown top-level key(s) {unknown}; allowed: {sorted(allowed)}")
     edges = _parse_edges(path, raw, known_action_ids)
     reviews = _parse_reviews(path, raw, known_action_ids, edges)
-    return {"relationships": edges, "reviewed_without_successor": reviews}
+    reviewed_candidates = _parse_reviewed_candidates(
+        path, raw, known_action_ids, edges, reviews, candidates)
+    return {"relationships": edges, "reviewed_without_successor": reviews,
+            "reviewed_candidates": reviewed_candidates}
 
 
 def load_relationships(path, known_action_ids) -> list:
@@ -249,6 +339,7 @@ def load_relationships(path, known_action_ids) -> list:
     return _parse_edges(path, raw, known_action_ids)
 
 
-def load_reviewed_without_successor(path, known_action_ids) -> list:
+def load_reviewed_without_successor(path, known_action_ids, *, candidates=None) -> list:
     """The curated `reviewed_without_successor` records, fully validated."""
-    return load_relationship_file(path, known_action_ids)["reviewed_without_successor"]
+    return load_relationship_file(
+        path, known_action_ids, candidates=candidates)["reviewed_without_successor"]
