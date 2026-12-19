@@ -354,6 +354,14 @@ def test_divergence_at_the_first_report_is_informational_not_an_error():
                                     reported_deadline_end="2025-12-31")])], actions)
     assert len(observations) == 1
     assert [e["error_type"] for e in errors] == ["DeadlineDivergedAtFirstReport"]
+    (error,) = errors
+    assert error["context"]["original_deadline_start"] == "2024-10-01"
+    assert error["context"]["reported_deadline_start"] == "2025-10-01"
+    assert "2024-10-01" in error["error_message"]
+    assert "2025-10-01" in error["error_message"]
+    assert "slippage" not in error["error_message"].lower()
+
+
 
 
 def test_only_the_earliest_report_can_raise_the_divergence_marker():

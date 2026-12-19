@@ -105,7 +105,7 @@ In Google Sheets, use `=IMPORTDATA("https://data.publicinformation.ie/latest/act
 
 ## Data status
 
-[status.json](https://data.publicinformation.ie/status.json) reports, for each dataset, how current it is. `data_as_of` is when the pipeline that produces it last completed. `newest_record_date` is the newest date in the records themselves. `refresh_target_days` is the intended maximum age, and `null` means it is refreshed on demand. The file states dates only; whether a dataset is overdue is for the reader to work out. `pipeline_state` and `errors` (counts by step) describe the last run.
+[status.json](https://data.publicinformation.ie/status.json) reports, for each dataset, how current it is. `data_as_of` is when the pipeline that produces it last completed. `newest_record_date` is the newest date in the records themselves. `refresh_target_days` is the intended maximum age, and `null` means it is refreshed on demand. The file states dates only; whether a dataset is overdue is for the reader to work out. `pipeline_state` and `errors` (total, counts by step and counts by category: `fault`, `finding` or `review`) describe the last run.
 
 ## Worked example: find a body's FOI contact email
 

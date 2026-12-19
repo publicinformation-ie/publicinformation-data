@@ -17,6 +17,9 @@ rows are held or withheld) and a `known_limitations` list. Coverage numbers come
 read committed files only, so `--check` can recompute them in CI. A number that cannot be computed is null
 with a reason, never 0. For each dataset with errors, a sanitised summary (step, error type, count, nothing
 else) is written to public/status-errors/<dataset>.json and linked from `errors.summary_url`.
+Each summary entry carries its category (`fault`, `finding` or `review`); dataset
+and summary error blocks publish `by_category` counts that always include all
+three keys and sum to the total.
 
 Usage:
   uv run python scripts/build_status.py          # write public/status.json and public/status-errors/
@@ -39,8 +42,9 @@ if str(REPO_ROOT) not in sys.path:
 
 from scripts.pipeline_status import PipelineReport, build_report, load_config
 from scripts.status_datasets import CoverageSpec, DatasetSpec, Measure, content_sha256, load_specs, record_stats, resolve_files
+from src.lib.error_categories import CATEGORIES, category_for
 
-SCHEMA_VERSION = 2
+SCHEMA_VERSION = 3
 DATA_HOST = "https://data.publicinformation.ie/"
 ERRORS_DIR = "public/status-errors"
 STATUS_SCHEMA_PATH = "public/schemas/status.schema.json"
@@ -178,7 +182,21 @@ def _summarise_errors(reports: list[PipelineReport]) -> list[dict]:
                 et = rec.get("error_type") if isinstance(rec, dict) else None
                 et = et if isinstance(et, str) and ERROR_TYPE.match(et) else "Other"
                 counts[(step.name, et)] = counts.get((step.name, et), 0) + 1
-    return [{"step": st, "error_type": et, "count": n} for (st, et), n in sorted(counts.items(), key=lambda kv: (-kv[1], kv[0]))]
+    return [{"step": st, "error_type": et, "category": category_for(et), "count": n}
+            for (st, et), n in sorted(counts.items(), key=lambda kv: (-kv[1], kv[0]))]
+
+
+def _category_totals(entries: list) -> dict[str, int]:
+    """Counts by category for one summary, always with all three keys present."""
+    counts = {category: 0 for category in CATEGORIES}
+    for entry in entries:
+        if not isinstance(entry, dict):
+            continue
+        category = entry.get("category")
+        count = entry.get("count")
+        if category in counts and isinstance(count, int) and not isinstance(count, bool):
+            counts[category] += count
+    return counts
 
 
 def _read_errors(path: Path) -> list:
@@ -240,7 +258,7 @@ def _dataset_entry(repo_root: Path, spec: DatasetSpec, now: datetime, pipelines_
         "record_count": stats.record_count,
         "body_count": stats.body_count,
         "pipeline_state": None,
-        "errors": {"total": 0, "by_step": []},
+        "errors": {"total": 0, "by_category": _category_totals([]), "by_step": []},
         "content_sha256": content_sha256(public, files),
         "file_count": len(files),
         "coverage": coverage_entry(repo_root, spec.coverage) if spec.coverage else None,
@@ -253,17 +271,20 @@ def _dataset_entry(repo_root: Path, spec: DatasetSpec, now: datetime, pipelines_
         for step, count in report.top_error_steps:
             by_step[step] = by_step.get(step, 0) + count
     targets = [t for _, t, _ in reports if t is not None]
+    total = sum(r.error_total for r, _, _ in reports)
+    summary = _summarise_errors([r for r, _, _ in reports]) if total else []
+    errors_entry = {
+        "total": total,
+        "by_category": _category_totals(summary),
+        "by_step": [[s, c] for s, c in sorted(by_step.items(), key=lambda kv: (-kv[1], kv[0]))[:BY_STEP_LIMIT]],
+    }
+    if summary:
+        errors_entry["summary_url"] = f"{DATA_HOST}status-errors/{spec.id}.json"
     entry.update(
         refresh_target_days=min(targets) if targets else None,
         pipeline_state=max((r.status for r, _, _ in reports), key=STATE_SEVERITY.__getitem__),
-        errors={
-            "total": sum(r.error_total for r, _, _ in reports),
-            "by_step": [[s, c] for s, c in sorted(by_step.items(), key=lambda kv: (-kv[1], kv[0]))[:BY_STEP_LIMIT]],
-        },
+        errors=errors_entry,
     )
-    summary = _summarise_errors([r for r, _, _ in reports]) if entry["errors"]["total"] else []
-    if summary:
-        entry["errors"]["summary_url"] = f"{DATA_HOST}status-errors/{spec.id}.json"
     return entry, summary
 
 
@@ -296,7 +317,8 @@ def write_status(repo_root: Path | None = None, now: datetime | None = None, pip
             stale.unlink()
     for dataset_id, summary in summaries.items():
         errors_dir.mkdir(parents=True, exist_ok=True)
-        body = {"dataset": dataset_id, "total": sum(e["count"] for e in summary), "errors": summary}
+        body = {"dataset": dataset_id, "total": sum(e["count"] for e in summary),
+                "by_category": _category_totals(summary), "errors": summary}
         (errors_dir / f"{dataset_id}.json").write_text(json.dumps(body, indent=2) + "\n")
     path = repo_root / STATUS_PATH
     path.write_text(json.dumps(doc, indent=2) + "\n")
@@ -357,6 +379,15 @@ def _verify_extras(repo_root: Path, spec: DatasetSpec, entry: dict) -> list[str]
     errors = entry.get("errors", {})
     summary_url = errors.get("summary_url")
     summary_path = repo_root / ERRORS_DIR / f"{spec.id}.json"
+    expected_categories = set(CATEGORIES)
+    by_category = errors.get("by_category")
+    if not isinstance(by_category, dict) or set(by_category) != expected_categories:
+        out.append(f"{spec.id}: errors.by_category must have exactly the categories {', '.join(CATEGORIES)}")
+        by_category = None
+    elif any(not isinstance(v, int) or isinstance(v, bool) or v < 0 for v in by_category.values()):
+        out.append(f"{spec.id}: errors.by_category counts must be non-negative integers")
+    elif sum(by_category.values()) != errors.get("total"):
+        out.append(f"{spec.id}: error category counts do not sum to errors.total {errors.get('total')}")
     if not errors.get("total"):
         if summary_url or summary_path.exists():
             out.append(f"{spec.id}: no errors, but an error summary is published")
@@ -365,14 +396,35 @@ def _verify_extras(repo_root: Path, spec: DatasetSpec, entry: dict) -> list[str]
         out.append(f"{spec.id}: errors.summary_url is missing or its file does not exist")
         return out
     summary = json.loads(summary_path.read_text())
+    allowed_summary_keys = {"dataset", "total", "by_category", "errors"}
+    unexpected_keys = sorted(set(summary) - allowed_summary_keys)
+    if unexpected_keys:
+        out.append(f"{spec.id}: error summary has unexpected top-level key(s) {unexpected_keys}")
     by_step: dict[str, int] = {}
+    entry_categories = {category: 0 for category in CATEGORIES}
     for e in summary.get("errors", []):
-        if set(e) != {"step", "error_type", "count"}:
-            out.append(f"{spec.id}: error summary has fields other than step, error_type and count")
+        if set(e) != {"step", "error_type", "count", "category"}:
+            out.append(f"{spec.id}: error summary has fields other than step, error_type, count and category")
+            break
+        if e["category"] not in expected_categories:
+            out.append(f"{spec.id}: error summary has unknown category {e['category']!r}")
             break
         by_step[e["step"]] = by_step.get(e["step"], 0) + e["count"]
+        entry_categories[e["category"]] += e["count"]
     if sum(by_step.values()) != errors["total"] or summary.get("total") != errors["total"]:
         out.append(f"{spec.id}: error summary total does not match errors.total {errors['total']}")
+    summary_categories = summary.get("by_category")
+    if not isinstance(summary_categories, dict) or set(summary_categories) != expected_categories:
+        out.append(f"{spec.id}: error summary by_category must have exactly the categories {', '.join(CATEGORIES)}")
+    elif any(not isinstance(v, int) or isinstance(v, bool) or v < 0 for v in summary_categories.values()):
+        out.append(f"{spec.id}: error summary by_category counts must be non-negative integers")
+    else:
+        if sum(summary_categories.values()) != errors["total"]:
+            out.append(f"{spec.id}: error summary category counts do not sum to errors.total {errors['total']}")
+        if summary_categories != entry_categories:
+            out.append(f"{spec.id}: error summary by_category does not match its entries")
+        if by_category is not None and by_category != summary_categories:
+            out.append(f"{spec.id}: errors.by_category does not match the error summary")
     for step, count in errors.get("by_step", []):
         if by_step.get(step) != count:
             out.append(f"{spec.id}: error summary for step {step} does not match errors.by_step")
