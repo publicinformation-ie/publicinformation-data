@@ -658,8 +658,10 @@ def test_annex_text_differing_only_in_punctuation_spacing_or_case_is_not_a_misma
 @pytest.mark.parametrize("plan_text,annex_text", [
     ("Support Ireland", "Support reland"),
     ("Support GPP", "Support Green Public Procurement"),
+    ("Support café", "Support cafe"),
+    ("Deliver 2 reports", "Deliver 3 reports"),
 ])
-def test_annex_text_that_changes_letters_is_still_a_mismatch(plan_text, annex_text):
+def test_annex_text_that_changes_letters_or_digits_is_still_a_mismatch(plan_text, annex_text):
     actions = cap_actions((CAP23, ["EN/23/1"]))
     actions[0]["action_text"] = plan_text
     actions[0]["action_text_clean"] = plan_text
@@ -671,6 +673,8 @@ def test_annex_text_that_changes_letters_is_still_a_mismatch(plan_text, annex_te
 def test_the_text_comparison_key_ignores_unicode_width_and_punctuation():
     from steps.resolve_action_identity.process import _comparison_key
     assert _comparison_key("ＡＢＣ—déf, ghi") == _comparison_key("abc déf ghi")
+    assert _comparison_key("café") != _comparison_key("cafe")
+    assert _comparison_key("2") != _comparison_key("3")
 
 
 def test_an_explicit_action_number_from_the_extractor_is_the_identity():
@@ -961,8 +965,10 @@ def test_a_joined_row_differing_only_in_punctuation_spacing_or_case_is_not_logge
 @pytest.mark.parametrize("plan_text,annex_text", [
     ("Support Ireland", "Support reland"),
     ("Support GPP", "Support Green Public Procurement"),
+    ("Support café", "Support cafe"),
+    ("Deliver 2 reports", "Deliver 3 reports"),
 ])
-def test_a_joined_row_that_changes_letters_is_still_logged(plan_text, annex_text):
+def test_a_joined_row_that_changes_letters_or_digits_is_still_logged(plan_text, annex_text):
     _, errors = build_actions(anchored_records(
         plan_rows=[font_row("AG/25/1", LATO_HEAVY, text=plan_text)],
         annex_rows=[annex_row("AG/25/1", text=annex_text)]), {})
