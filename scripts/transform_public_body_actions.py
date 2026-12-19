@@ -646,6 +646,7 @@ def main():
     from documents import load_documents
     from relationships import (
         RELATIONSHIPS_PATH as CURATED_RELATIONSHIPS_PATH, load_relationship_file)
+    from steps.extract_relationships.process import candidate_pairs
     from steps.build_series_files.builders import render_json
     from steps.build_series_files.process import load_report_texts
     from steps.publish_bundles.process import CONTRACT_VERSION
@@ -662,7 +663,8 @@ def main():
     register_path = register_paths[0]
     newest_doc = register_path.parent.name
     reviews = load_relationship_file(
-        CURATED_RELATIONSHIPS_PATH, {a["action_id"] for a in resolved["actions"]}
+        CURATED_RELATIONSHIPS_PATH, {a["action_id"] for a in resolved["actions"]},
+        candidates=candidate_pairs(observations),
     )["reviewed_without_successor"]
     register_inputs = {
         "documents": documents,

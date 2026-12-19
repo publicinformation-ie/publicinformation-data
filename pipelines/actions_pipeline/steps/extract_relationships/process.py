@@ -19,9 +19,15 @@ Methods, deliberately unequal in trust:
     printed reference in two editions, earlier to later, `reference`). Both
     come from the printed reference alone, so both are `extracted`. A shared
     reference is never lineage: lineage comes only from the curated file.
+  * **delivery-step redirects** — a plan row whose delivery-steps cell says
+    "reported under" or "delivered through" one or more printed references
+    yields `reported_under` (`reference` family, `extracted`) to each resolved
+    target in the same edition. A named target that resolves to no published
+    action is logged as `RedirectTargetUnresolved` and publishes no edge.
   * **declared** — narrative continuity phrases in report prose. Detected and
-    logged as `RelationshipCandidate` for a human to promote. Never
-    auto-published.
+    logged as `RelationshipCandidate` for a human to promote, unless
+    `action_relationships.yml`'s `reviewed_candidates` already records a
+    disposition for that action and report. Never auto-published.
   * **curated** — action_relationships.yml, validated strictly (relationships.py).
 
 A `to_action_id` of null is a first-class state, not an error. "SMP action 19
@@ -262,6 +268,13 @@ def is_continuity_phrase(text) -> bool:
     return bool(_CONTINUITY_RE.search(text or ""))
 
 
+def candidate_pairs(observations) -> set:
+    """Every `(action_id, report_slug)` pair whose prose yields a candidate."""
+    return {(observation.get("action_id"), observation.get("report_slug"))
+            for observation in observations or []
+            if is_continuity_phrase(observation.get("progress_text"))}
+
+
 def structure_edges(actions) -> list:
     """`part_of` edges from each sub-action to its parent, within one edition.
 
@@ -343,13 +356,15 @@ def edition_edges(actions) -> list:
 
 
 def build_edges(action_texts, actions, observations, nodes, section_plan_slug,
-                hint_slugs, curated) -> tuple:
+                hint_slugs, curated, dispositions=None) -> tuple:
     """`(edges, errors)` — the full link table plus the candidates log.
 
     `action_texts` are the records whose `action_text` is scanned for
     parentheticals; `actions` is the canonical action set used to resolve
-    targets.
+    targets. `dispositions` is the set of reviewed `(action_id, report_slug)`
+    pairs whose candidates are suppressed.
     """
+    dispositions = dispositions or set()
     by_id = {action["action_id"] for action in actions}
     edges = []
     errors = []
@@ -393,15 +408,18 @@ def build_edges(action_texts, actions, observations, nodes, section_plan_slug,
                                       observation.get("report_slug"),
                                       observation.get("progress_text")))
         if is_continuity_phrase(observation.get("progress_text")):
-            errors.append(_error_dict(
-                "RelationshipCandidate",
-                "Progress text contains a narrative continuity phrase. Logged "
-                "for a human to promote into action_relationships.yml; never "
-                "auto-published, because prose does not state a lineage edge "
-                "precisely enough to publish one.",
-                {"action_id": observation.get("action_id"),
-                 "report_slug": observation.get("report_slug"),
-                 "progress_text": observation.get("progress_text")}))
+            pair = (observation.get("action_id"),
+                    observation.get("report_slug"))
+            if pair not in dispositions:
+                errors.append(_error_dict(
+                    "RelationshipCandidate",
+                    "Progress text contains a narrative continuity phrase. Logged "
+                    "for a human to promote into action_relationships.yml; never "
+                    "auto-published, because prose does not state a lineage edge "
+                    "precisely enough to publish one.",
+                    {"action_id": observation.get("action_id"),
+                     "report_slug": observation.get("report_slug"),
+                     "progress_text": observation.get("progress_text")}))
 
     edges.extend(curated)
     return edges, errors
@@ -456,8 +474,12 @@ def main():
 
     # InvalidRelationshipFile is intentionally uncaught: a malformed
     # hand-authored input is process-fatal, matching documents.yml.
-    curated = load_relationship_file(
-        RELATIONSHIPS_PATH, {action["action_id"] for action in actions})["relationships"]
+    loaded = load_relationship_file(
+        RELATIONSHIPS_PATH, {action["action_id"] for action in actions},
+        candidates=candidate_pairs(observations))
+    curated = loaded["relationships"]
+    dispositions = {(entry["action_id"], entry["report_slug"])
+                    for entry in loaded["reviewed_candidates"]}
 
     # Section-level groupings exist only in the 2022-2025 plan; scan every plan
     # in the corpus so a future plan with the same convention is picked up.
@@ -481,7 +503,7 @@ def main():
 
     observation_edges, observation_errors = build_edges(
         [], actions, observations, [], "", hint_slugs=PLAN_HINT_SLUGS,
-        curated=curated)
+        curated=curated, dispositions=dispositions)
     edges.extend(observation_edges)
     errors.extend(observation_errors)
 
