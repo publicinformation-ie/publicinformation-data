@@ -46,6 +46,7 @@ A legacy reprint (an annex row whose delivery year is earlier than its edition) 
 - `--input`: `document_pipeline/steps/extract_actions/output.json` (wired via `pipeline.json`'s `input_steps` — the runner asserts it exists and is non-empty, exiting with "run document_pipeline first" otherwise).
 - `document_pipeline/steps/extract_action_status/output.json` — located as a sibling of `--input`'s parent step directory; missing it is fatal (`sys.exit`), since this step's join is meaningless without it.
 - `documents.yml`, via `document_pipeline.documents.load_documents()` — plan `doc_title`/`url`/`public_body_id` provenance, keyed by `doc_slug`.
+- `pipelines/actions_pipeline/action_text_reviews.yml`, via `text_reviews.load_text_reviews()` — owner-reviewed dispositions for accepted `JoinedRowTextMismatch` / `ActionTextMismatch` differences. Each entry is keyed to error type, action, source slug and both exact texts; a matching difference is not logged. Malformed, duplicate, unknown-action or stale entries (no current mismatch for that error type/action/source) are process-fatal (`InvalidTextReviewFile`); if either text changes or a new report raises a difference it is logged again.
 
 ## Output
 
@@ -88,13 +89,13 @@ A legacy reprint (an annex row whose delivery year is earlier than its edition) 
 | `UnresolvedActionNumber` | plan action / observation | No leading ordinal on a plan action cell, or an observation's `action_number` (under its report's `reports_on`) matches no plan action; skipped, never guessed onto a neighbour |
 | `DateParseError` | plan action | A non-empty timeline cell yielded no confident deadline; raw text kept, structured fields null |
 | `AnchorNotPublished` / `AnchorIsAnchored` | document | The `action_anchor` names no published document, or one with an anchor of its own; no row is joined |
-| `JoinedRowTextMismatch` | joined row | The anchored document words the action differently after ignoring punctuation, spacing and case; non-blocking |
+| `JoinedRowTextMismatch` | joined row | The anchored document words the action differently after ignoring punctuation, spacing and case; non-blocking; suppressed when `action_text_reviews.yml` has an exact-text entry |
 | `AnnexMembershipDisagreement` | plan action | Marker font and anchor disagree; non-blocking, the anchor decides |
 | `AnnexMarkerUnusable` | document | `annex_marker_font` marks every row or none; `in_annex` stays empty |
 | `UnmappedSectorPrefix` | plan action | The reference prefix is not in `cap_sectors.yml`; `sector` is null |
 | `DueDateDisagreement` | reprint | A legacy reprint states a different due date than the original edition; both are kept |
 | `OutOfEditionReference` | plan action | A row prints a reference from an earlier edition; excluded from this edition and handed to the reprint path |
-| `ActionTextMismatch` | annex observation | The report annex action text differs from the plan's published text after ignoring punctuation, spacing and case; non-blocking, the observation still publishes |
+| `ActionTextMismatch` | annex observation | The report annex action text differs from the plan's published text after ignoring punctuation, spacing and case; non-blocking, the observation still publishes; suppressed when `action_text_reviews.yml` has an exact-text entry |
 | `UnresolvedReprintTarget` | legacy reprint | The reprint's reference matches no published action; no reprint recorded |
 | `AmbiguousReprintTarget` | legacy reprint | The reference matches several actions and the reference year does not name exactly one; no reprint recorded |
 | `DeadlineDivergedAtFirstReport` | observation | Informational only — the earliest report's deadline for an action differs from the plan's original deadline, i.e. the first reported deadline was earlier or later than the plan's |
