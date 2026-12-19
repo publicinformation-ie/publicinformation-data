@@ -396,6 +396,10 @@ def _verify_extras(repo_root: Path, spec: DatasetSpec, entry: dict) -> list[str]
         out.append(f"{spec.id}: errors.summary_url is missing or its file does not exist")
         return out
     summary = json.loads(summary_path.read_text())
+    allowed_summary_keys = {"dataset", "total", "by_category", "errors"}
+    unexpected_keys = sorted(set(summary) - allowed_summary_keys)
+    if unexpected_keys:
+        out.append(f"{spec.id}: error summary has unexpected top-level key(s) {unexpected_keys}")
     by_step: dict[str, int] = {}
     entry_categories = {category: 0 for category in CATEGORIES}
     for e in summary.get("errors", []):
