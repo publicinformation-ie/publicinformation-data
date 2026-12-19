@@ -350,6 +350,16 @@ def test_verify_flags_a_summary_with_extra_fields(tmp_path):
     assert any("fields other than" in p for p in bs.verify_status(repo))
 
 
+def test_verify_flags_a_summary_with_an_unexpected_top_level_key(tmp_path):
+    repo = errored_repo(tmp_path)
+    bs.write_status(repo, NOW)
+    f = repo / "public/status-errors/ds.json"
+    body = json.loads(f.read_text())
+    body["leaked"] = "secret"
+    f.write_text(json.dumps(body))
+    assert any("unexpected top-level key" in p for p in bs.verify_status(repo))
+
+
 def test_error_summary_and_dataset_publish_category_counts(tmp_path):
     make_ran(tmp_path, "x_pipeline", errors=[
         {"error_type": "DeadlineDivergedAtFirstReport"},

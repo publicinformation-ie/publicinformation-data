@@ -14,7 +14,7 @@ The plan edition is deliberately part of the key. An action renumbered in a late
 
 Two further jobs:
 
-- **The original deadline comes from the plan that declares the action, never from a progress report.** A deadline in a report is a *reported* deadline. Sourcing the baseline from the earliest report instead was considered and rejected: it agrees with the plan on ~91% of the SMP corpus, which is what makes it dangerous rather than merely imprecise — it would look right almost everywhere while being wrong on exactly the actions that slipped earliest, the highest-value rows in a dataset about slippage.
+- **The original deadline comes from the plan that declares the action, never from a progress report.** A deadline in a report is a *reported* deadline. Sourcing the baseline from the earliest report instead was considered and rejected: it agrees with the plan on ~91% of the SMP corpus, which is what makes it dangerous rather than merely imprecise — it would look right almost everywhere while being wrong on exactly the actions whose first reported deadline differs from the plan's, whether earlier or later.
 - **Observations join to actions via the report's explicit `reports_on`**, never inferred from content or filename. An observation whose number has no matching plan action is `UnresolvedActionNumber`: skipped and logged, never guessed onto a neighbouring action.
 
 ## What it does
@@ -26,7 +26,7 @@ Two further jobs:
 5. Joins every `role: report` document's observations (`extract_action_status/output.json`) onto their action via the report's own `reports_on` + the observation's `action_number`. An observation naming an unknown plan, or a number with no match in that plan, is `UnresolvedActionNumber` — skipped, never attached to a neighbour.
    - **Annex observations** (`extract_annex_status`, `report_format: annex-xlsx`) are attributed by the observation's own declared reference to a plan listed in the report's `reports_on` (a list or one slug). If several listed plans declare it, the plan whose edition year equals the reference's code year wins when exactly one does. There is no fallback to the observing report's own plan: no listed plan declares it → `UnattributableObservation`; an unbreakable tie, or a multi-plan report observing a bare ordinal → `AmbiguousAttribution`. Both are excluded and logged.
    - `ActionTextMismatch` is a non-blocking warning: the annex action text (whitespace-normalised) differs from the plan's text; the observation still publishes.
-6. For the *earliest* report mentioning each action, compares its reported deadline against the action's original deadline. A mismatch is `DeadlineDivergedAtFirstReport` — informational, not a fault: it means the action had already slipped before the first progress report was written, which is exactly the kind of row this dataset exists to surface.
+6. For the *earliest* report mentioning each action, compares its reported deadline against the action's original deadline. A mismatch is `DeadlineDivergedAtFirstReport` — informational, not a fault: the first reported deadline can be earlier or later than the plan's, which is exactly the kind of row this dataset exists to surface.
 
 ## Anchors, annex membership and joined rows
 
@@ -97,7 +97,7 @@ A legacy reprint (an annex row whose delivery year is earlier than its edition) 
 | `ActionTextMismatch` | annex observation | The report annex action text differs from the plan's published text; non-blocking, the observation still publishes |
 | `UnresolvedReprintTarget` | legacy reprint | The reprint's reference matches no published action; no reprint recorded |
 | `AmbiguousReprintTarget` | legacy reprint | The reference matches several actions and the reference year does not name exactly one; no reprint recorded |
-| `DeadlineDivergedAtFirstReport` | observation | Informational only — the earliest report's deadline for an action differs from the plan's original deadline, i.e. the action had already slipped before the first report |
+| `DeadlineDivergedAtFirstReport` | observation | Informational only — the earliest report's deadline for an action differs from the plan's original deadline, i.e. the first reported deadline was earlier or later than the plan's |
 
 ## Running it
 
