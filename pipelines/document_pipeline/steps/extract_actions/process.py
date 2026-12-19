@@ -233,6 +233,33 @@ def classify_table(rows, action_number_header=False) -> TableVerdict:
 # Row extraction (one row = one action)
 # --------------------------------------------------------------------------
 
+DASHES = {"-", "\u2013", "\u2014"}
+
+# Deadline cells that carry no parse failure: a dash states "no deadline", and
+# a quarter cell may carry a known status annotation (the CAP25 annex prints
+# `Q3 2023 Delayed`) or list more than one quarter separated only by
+# punctuation/whitespace. The raw text is always kept and the structured fields
+# stay null here; the downstream resolver reads these forms confidently. Any
+# other prose in the cell (e.g. `Q3 2023 subject to funding`) is still logged.
+_TIMELINE_STATUS_ANNOTATIONS = frozenset({"delayed"})
+_QUIET_QUARTER_DATE_RE = re.compile(
+    r"^(?:q\s?[1-4]\s+\d{4})"
+    r"(?:\s*[,;/]?\s*(?:q\s?[1-4]\s+\d{4}))*"
+    r"\s*[,;]?"
+    r"(?:\s+(?P<status>[A-Za-z]+))?$",
+    re.IGNORECASE)
+
+
+def _is_quiet_date_cell(raw_date) -> bool:
+    cell = raw_date.strip()
+    if cell in DASHES:
+        return True
+    match = _QUIET_QUARTER_DATE_RE.match(cell)
+    if match is None:
+        return False
+    status = match.group("status")
+    return status is None or status.casefold() in _TIMELINE_STATUS_ANNOTATIONS
+
 
 def _error_dict(error_type: str, message: str, context: dict) -> dict:
     return {"step": STEP_NAME,
@@ -249,8 +276,8 @@ def extract_table(rows, page_number, table_index, verdict, doc_slug, errors,
     One data row is one action; there is no row-level classification (a
     continuation row is out of scope per the design). Returns a list of action
     dicts and appends a `DateParseError` to `errors` for any non-empty date
-    cell that no pattern matched — the action is still emitted with its raw
-    date.
+    cell that no pattern matched and that is not a quiet no-deadline or
+    quarter-annotation cell — the action is still emitted with its raw date.
     """
     # `header` is passed only for a continuation table that inherited its
     # header from the previous page (carry_header); its rows start at 0.
@@ -298,7 +325,8 @@ def extract_table(rows, page_number, table_index, verdict, doc_slug, errors,
 
         raw_date = _cell_at(cells, verdict.date_col) if verdict.dated else ""
         parsed = parse_date(raw_date) if raw_date else None
-        if raw_date and parsed is None:
+        if (raw_date and parsed is None
+                and not _is_quiet_date_cell(raw_date)):
             errors.append(_error_dict(
                 "DateParseError",
                 "Deadline cell is non-empty but matched no supported date "
@@ -390,9 +418,6 @@ def _continuation_verdict(rows, header, previous, spacers=()):
             return None
     return (TableVerdict(True, previous.dated, action_col=previous.action_col,
                          date_col=previous.date_col, header_index=-1), expanded)
-
-
-DASHES = {"-", "\u2013", "\u2014"}
 
 
 class ReferenceCorrectionNotFound(Exception):

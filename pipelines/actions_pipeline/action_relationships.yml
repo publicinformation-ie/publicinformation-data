@@ -326,22 +326,22 @@ reviewed_candidates:
     report_slug: climate-action-plan-2024-q1-q2-progress-report
     disposition: curated_edge
     reason: "Curated split_into edges to PW/24/1 - PW/24/4 and carried_forward_to GV/25/1 record the disposition."
-    reviewed_on: "2026-12-19"
+    reviewed_on: "2026-12-18"
   - action_id: climate-action-plan-2023-annex-of-actions#TR/23/46
     report_slug: climate-action-plan-2025-q1-progress-report
     disposition: curated_edge
     reason: "Curated carried_forward_to edge to TR/24/15 records the disposition."
-    reviewed_on: "2026-12-19"
+    reviewed_on: "2026-12-18"
   - action_id: climate-action-plan-2024-annex-of-actions#TR/24/22
     report_slug: climate-action-plan-2026-q1-q2-legacy-progress-report
     disposition: curated_edge
     reason: "Curated supersedes edge to TR/25/15 records the disposition; the legacy report names that supersession."
-    reviewed_on: "2026-12-19"
+    reviewed_on: "2026-12-18"
   - action_id: climate-action-plan-2024-annex-of-actions#TR/24/25
     report_slug: climate-action-plan-2026-q1-q2-legacy-progress-report
     disposition: curated_edge
     reason: "Curated supersedes edge to TR/25/13 records the disposition; the legacy report names that supersession."
-    reviewed_on: "2026-12-19"
+    reviewed_on: "2026-12-18"
   - action_id: climate-action-plan-2025-annex-of-actions#TR/25/3
     report_slug: climate-action-plan-2025-q4-progress-report
     disposition: no_successor
