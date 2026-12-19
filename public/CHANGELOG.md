@@ -4,6 +4,16 @@ All notable changes to the Public Bodies dataset will be documented in this file
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
+## [status 3] - 2026-12-19
+
+Additive change. No dataset row, field value or concept URI changed, and no dataset version changed.
+
+### Added
+- Error categories in `status.json` and `status-errors/<dataset>.json`: every published error summary entry carries `category` (`fault`, `finding` or `review`), and each dataset `errors` block and error summary carries `by_category` with all three keys always present. Unmapped error types count as `fault`.
+
+### Changed
+- `status.json` `schema_version` is now 3. This is additive: every version 2 field keeps its name, type and meaning; `errors` gains `by_category`.
+
 ## [public-body-actions 3.5.0] - 2026-12-19
 
 Additive (MINOR) dataset change: `owl:versionInfo` 3.4.0 -> 3.5.0; new immutable release `public/v3.5.0/public-body-actions/`, with `latest` mirroring it. The release has 1,169 actions, 1,191 status observations, 201 relationships and 214 milestones.

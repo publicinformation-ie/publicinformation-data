@@ -24,8 +24,8 @@ Two further jobs:
     deadline. Sourcing the baseline from the earliest report was considered and
     rejected: it agrees with the plan on ~91% of the SMP corpus, which is what
     makes it dangerous rather than merely imprecise — it would look right
-    almost everywhere while being wrong on exactly the actions that slipped
-    earliest, the highest-value rows in a dataset about slippage.
+    almost everywhere while being wrong on exactly the actions whose first
+    reported deadline differs from the plan's, whether earlier or later.
   * **Observations join to actions via the report's explicit `reports_on`**,
     never inferred from content or filename. An observation whose number has no
     matching plan action is `UnresolvedActionNumber`: skipped and logged, never
@@ -825,9 +825,9 @@ def build_observations(report_records, actions, printed_forms=None):
 
     Also emits the informational `DeadlineDivergedAtFirstReport` marker, and
     only for the *earliest* report that mentions an action: a plan baseline
-    that already differs from the first thing anyone reported about it is
-    evidence of slippage before the first report was written — the dataset's
-    headline signal, not a fault.
+    that already differs from the first thing anyone reported about it is the
+    dataset's headline signal — the first reported deadline can be earlier or
+    later than the plan's — not a fault.
     """
     by_id = {action["action_id"]: action for action in actions}
     observations = []
@@ -917,9 +917,9 @@ def build_observations(report_records, actions, printed_forms=None):
             if baseline and reported_start and baseline != reported_start:
                 errors.append(_error_dict(
                     "DeadlineDivergedAtFirstReport",
-                    "The plan's original deadline differs from the earliest "
-                    "reported deadline: slippage that predates the first "
-                    "progress report. Informational — a finding, not a fault.",
+                    f"The plan's original deadline ({baseline}) differs from "
+                    f"the earliest reported deadline ({reported_start}). "
+                    f"Informational — a finding, not a fault.",
                     {"action_id": action_id, "report_slug": record["doc_slug"],
                      "original_deadline_start": baseline,
                      "reported_deadline_start": reported_start}))

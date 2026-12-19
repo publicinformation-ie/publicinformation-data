@@ -26,6 +26,19 @@
 # reviewed_on date and non-empty evidence, and an action with a successor edge
 # cannot be listed. The action register reports the flag and classifies the
 # row `reviewed-no-successor` (change climate-action-plan-crosswalk-and-legacy-register).
+#
+# `reviewed_candidates` records dispositions for the review queue logged by
+# extract_relationships as `RelationshipCandidate`. Each entry is keyed to an
+# action AND a report, so new continuity prose in a later report about the
+# same action is still logged. One entry covers every candidate text that
+# action+report pair yields, however many continuity phrases its prose
+# contains. Fields: action_id (must resolve), report_slug (must be a report
+# that produced a candidate for that action), disposition (`curated_edge`,
+# `no_successor` or `dismissed`), reason (non-empty) and reviewed_on
+# (YYYY-MM-DD). `curated_edge` needs a lineage edge from or to the action in
+# this file; `no_successor` needs a `reviewed_without_successor` entry for the
+# action. A malformed, duplicate or stale entry (no matching candidate any
+# more) is process-fatal, like the rest of this file.
 relationships:
   - from: climate-action-plan-2023-annex-of-actions#LU/25/1
     to: climate-action-plan-2025-annex-of-actions#LU/25/1
@@ -308,3 +321,34 @@ reviewed_without_successor:
   - action_id: climate-action-plan-2025-annex-of-actions#TR/25/4
     reviewed_on: "2026-12-18"
     evidence: "Reviewed 2026-12-18 against all CAP26/2027 actions and published status texts; no later action continues this commitment as its successor."
+reviewed_candidates:
+  - action_id: climate-action-plan-2023-annex-of-actions#GV/23/8
+    report_slug: climate-action-plan-2024-q1-q2-progress-report
+    disposition: curated_edge
+    reason: "Curated split_into edges to PW/24/1 - PW/24/4 and carried_forward_to GV/25/1 record the disposition."
+    reviewed_on: "2026-12-19"
+  - action_id: climate-action-plan-2023-annex-of-actions#TR/23/46
+    report_slug: climate-action-plan-2025-q1-progress-report
+    disposition: curated_edge
+    reason: "Curated carried_forward_to edge to TR/24/15 records the disposition."
+    reviewed_on: "2026-12-19"
+  - action_id: climate-action-plan-2024-annex-of-actions#TR/24/22
+    report_slug: climate-action-plan-2026-q1-q2-legacy-progress-report
+    disposition: curated_edge
+    reason: "Curated supersedes edge to TR/25/15 records the disposition; the legacy report names that supersession."
+    reviewed_on: "2026-12-19"
+  - action_id: climate-action-plan-2024-annex-of-actions#TR/24/25
+    report_slug: climate-action-plan-2026-q1-q2-legacy-progress-report
+    disposition: curated_edge
+    reason: "Curated supersedes edge to TR/25/13 records the disposition; the legacy report names that supersession."
+    reviewed_on: "2026-12-19"
+  - action_id: climate-action-plan-2025-annex-of-actions#TR/25/3
+    report_slug: climate-action-plan-2025-q4-progress-report
+    disposition: no_successor
+    reason: "Reviewed without a successor; see the reviewed_without_successor entry for TR/25/3."
+    reviewed_on: "2026-12-18"
+  - action_id: climate-action-plan-2025-annex-of-actions#TR/25/3
+    report_slug: climate-action-plan-2026-q1-q2-legacy-progress-report
+    disposition: no_successor
+    reason: "Reviewed without a successor; see the reviewed_without_successor entry for TR/25/3."
+    reviewed_on: "2026-12-18"

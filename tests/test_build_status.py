@@ -61,7 +61,7 @@ def tmp_repo(tmp_path):
 def test_single_pipeline_dataset(tmp_repo):
     doc = build_status(tmp_repo, NOW)
     d = doc["datasets"][0]
-    assert doc["schema_version"] == 2 and doc["generated_at"] == "2026-12-02T10:00:00Z"
+    assert doc["schema_version"] == 3 and doc["generated_at"] == "2026-12-02T10:00:00Z"
     assert d["data_as_of"] == "2026-11-15T19:08:00+00:00"
     assert d["refresh_target_days"] == 7
     assert d["newest_record_date"] == "2026-11-07" and d["record_count"] == 1
@@ -145,7 +145,7 @@ def test_curated_dataset_nulls(tmp_path):
     write_spec(tmp_path, SINGLE.replace("[x_pipeline]", "[]"))
     d = build_status(tmp_path, NOW)["datasets"][0]
     assert (d["data_as_of"], d["pipeline_state"], d["refresh_target_days"]) == (None, None, None)
-    assert d["errors"] == {"total": 0, "by_step": []}
+    assert d["errors"] == {"total": 0, "by_category": {"fault": 0, "finding": 0, "review": 0}, "by_step": []}
 
 
 def test_no_target_configured_is_null(tmp_path):
@@ -176,7 +176,7 @@ def test_write_status_writes_file(tmp_repo):
     (tmp_repo / "public").mkdir(exist_ok=True)
     path = bs.write_status(tmp_repo, NOW)
     assert path == tmp_repo / "public/status.json"
-    assert path.read_text().endswith("}\n") and json.loads(path.read_text())["schema_version"] == 2
+    assert path.read_text().endswith("}\n") and json.loads(path.read_text())["schema_version"] == 3
 
 
 def test_refresh_status_warns_instead_of_raising(tmp_path, capsys, monkeypatch):
@@ -311,7 +311,11 @@ def test_error_summary_has_step_type_count_and_no_raw_value(tmp_path):
     assert summary["total"] == 4
     assert {(e["error_type"], e["count"]) for e in summary["errors"]} == {("TextInDateColumn", 2), ("Other", 2)}
     assert {e["error_type"] for e in summary["errors"]} == {"TextInDateColumn", "Other"}
-    assert all(set(e) == {"step", "error_type", "count"} for e in summary["errors"])
+    assert all(set(e) == {"step", "error_type", "count", "category"} for e in summary["errors"])
+    assert summary["by_category"] == {"fault": 4, "finding": 0, "review": 0}
+    assert entry["errors"]["by_category"] == {"fault": 4, "finding": 0, "review": 0}
+    assert sum(summary["by_category"].values()) == summary["total"]
+    assert sum(entry["errors"]["by_category"].values()) == entry["errors"]["total"]
     for leaked in ("Smith", "example.ie", "x.ie", "/Users", "secret", "no type"):
         assert leaked not in text
 
@@ -344,6 +348,100 @@ def test_verify_flags_a_summary_with_extra_fields(tmp_path):
     body["errors"][0]["message"] = "leak"
     f.write_text(json.dumps(body))
     assert any("fields other than" in p for p in bs.verify_status(repo))
+
+
+def test_verify_flags_a_summary_with_an_unexpected_top_level_key(tmp_path):
+    repo = errored_repo(tmp_path)
+    bs.write_status(repo, NOW)
+    f = repo / "public/status-errors/ds.json"
+    body = json.loads(f.read_text())
+    body["leaked"] = "secret"
+    f.write_text(json.dumps(body))
+    assert any("unexpected top-level key" in p for p in bs.verify_status(repo))
+
+
+def test_error_summary_and_dataset_publish_category_counts(tmp_path):
+    make_ran(tmp_path, "x_pipeline", errors=[
+        {"error_type": "DeadlineDivergedAtFirstReport"},
+        {"error_type": "RelationshipCandidate"},
+        {"error_type": "RelationshipCandidate"},
+        {"error_type": "TextInDateColumn"},
+        {"error_type": "UnknownFutureType"},
+    ])
+    add_file(tmp_path, "latest/ds/ds.csv")
+    write_spec(tmp_path, SINGLE)
+    path = bs.write_status(tmp_path, NOW)
+    entry = json.loads(path.read_text())["datasets"][0]
+    summary = json.loads((tmp_path / "public/status-errors/ds.json").read_text())
+    expected = {"fault": 2, "finding": 1, "review": 2}
+    assert entry["errors"]["total"] == 5
+    assert entry["errors"]["by_category"] == expected
+    assert sum(entry["errors"]["by_category"].values()) == entry["errors"]["total"]
+    assert summary["total"] == 5
+    assert summary["by_category"] == expected
+    assert sum(summary["by_category"].values()) == summary["total"]
+    categories = {(e["error_type"], e["category"]) for e in summary["errors"]}
+    assert categories == {
+        ("DeadlineDivergedAtFirstReport", "finding"),
+        ("RelationshipCandidate", "review"),
+        ("TextInDateColumn", "fault"),
+        ("UnknownFutureType", "fault"),
+    }
+
+
+def test_verify_flags_unknown_category_in_summary(tmp_path):
+    repo = errored_repo(tmp_path)
+    bs.write_status(repo, NOW)
+    f = repo / "public/status-errors/ds.json"
+    body = json.loads(f.read_text())
+    body["errors"][0]["category"] = "warning"
+    f.write_text(json.dumps(body))
+    assert any("unknown category" in p for p in bs.verify_status(repo))
+
+
+def test_verify_flags_missing_category_in_summary(tmp_path):
+    repo = errored_repo(tmp_path)
+    bs.write_status(repo, NOW)
+    f = repo / "public/status-errors/ds.json"
+    body = json.loads(f.read_text())
+    del body["errors"][0]["category"]
+    f.write_text(json.dumps(body))
+    assert any("fields other than" in p for p in bs.verify_status(repo))
+
+
+def test_verify_flags_gap_in_category_counts(tmp_path):
+    repo = errored_repo(tmp_path)
+    bs.write_status(repo, NOW)
+    f = repo / "public/status-errors/ds.json"
+    body = json.loads(f.read_text())
+    body["by_category"]["fault"] -= 1
+    f.write_text(json.dumps(body))
+    assert any("category counts" in p for p in bs.verify_status(repo))
+    f = repo / "public/status.json"
+    body = json.loads(f.read_text())
+    body["datasets"][0]["errors"]["by_category"]["fault"] += 1
+    f.write_text(json.dumps(body))
+    assert any("category counts" in p or "does not match" in p for p in bs.verify_status(repo))
+
+
+def test_verify_flags_wrong_dataset_category_sum(tmp_path):
+    repo = errored_repo(tmp_path)
+    bs.write_status(repo, NOW)
+    f = repo / "public/status.json"
+    body = json.loads(f.read_text())
+    body["datasets"][0]["errors"]["by_category"]["fault"] = 99
+    f.write_text(json.dumps(body))
+    assert any("sum" in p for p in bs.verify_status(repo))
+
+
+def test_verify_flags_unknown_category_key_in_dataset(tmp_path):
+    repo = errored_repo(tmp_path)
+    bs.write_status(repo, NOW)
+    f = repo / "public/status.json"
+    body = json.loads(f.read_text())
+    body["datasets"][0]["errors"]["by_category"]["warning"] = 0
+    f.write_text(json.dumps(body))
+    assert any("by_category" in p for p in bs.verify_status(repo))
 
 
 def test_verify_flags_changed_coverage_and_dead_limitation_url(tmp_path):
