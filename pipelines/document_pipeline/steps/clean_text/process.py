@@ -51,7 +51,8 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 from lib.cli_utils import add_doc_arg
-from lib.file_utils import IncrementalWriter, append_error, read_json, write_json, write_status
+from lib.file_utils import (IncrementalWriter, append_error, read_json, retained_errors,
+                            write_json, write_status)
 from lib.text_utils import normalize_text
 from steps.detect_structure.process import Line, body_size, heading_levels, page_lines
 
@@ -373,11 +374,17 @@ def process(upstream_records, pages_base_dir, step_dir, writer, doc_slug=None, v
     """Reflow every document's extracted spans into typed blocks per page."""
     step_dir = Path(step_dir)
     pages_base_dir = Path(pages_base_dir)
-    write_json(step_dir / "errors.json", [])
+    errors_path = step_dir / "errors.json"
+    previous_errors = read_json(errors_path) if errors_path.exists() else []
+    input_keys = {r["doc_slug"] for r in upstream_records}
 
     documents = upstream_records
     if doc_slug is not None:
         documents = [r for r in documents if r["doc_slug"] == doc_slug]
+    processed_keys = {r["doc_slug"] for r in documents
+                      if not writer.is_processed(r["doc_slug"])}
+    write_json(errors_path,
+               retained_errors(previous_errors, input_keys, processed_keys))
 
     for record in documents:
         slug = record["doc_slug"]

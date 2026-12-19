@@ -41,7 +41,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 from lib.cli_utils import add_doc_arg
-from lib.file_utils import IncrementalWriter, read_json, write_json, write_status
+from lib.file_utils import IncrementalWriter, read_json, retained_errors, write_json, write_status
 
 from steps.assemble_html.assets import (
     asset_src_for, assign_figure_ids, convert_to_webp, copy_graphic_assets,
@@ -645,11 +645,10 @@ def process(slugs, *, converts, structures, extracts, detect, rasterised, declar
         writer.results.remove(r)
         writer.processed_keys.discard(r["doc_slug"])
     todo = [s for s in targets if not writer.is_processed(s)]
-    # errors.json keeps entries for documents this run does not touch.
-    kept = [e for e in _read_errors(step_dir)
-            if e.get("context", {}).get("doc_slug") in writer.processed_keys
-            and e["context"]["doc_slug"] not in todo]
-    write_json(step_dir / "errors.json", kept)
+    # errors.json keeps entries for documents this run skips; processed
+    # documents' entries are replaced below.
+    write_json(step_dir / "errors.json",
+               retained_errors(_read_errors(step_dir), set(slugs), set(todo)))
 
     for slug in todo:
         if verbose:

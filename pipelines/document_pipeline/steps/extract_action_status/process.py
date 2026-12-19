@@ -33,7 +33,8 @@ from pathlib import Path
 
 from lib.cli_utils import add_doc_arg
 from lib.date_parse import parse_date
-from lib.file_utils import IncrementalWriter, append_error, read_json, write_json, write_status
+from lib.file_utils import (IncrementalWriter, append_error, read_json, retained_errors,
+                            write_json, write_status)
 from lib.text_utils import normalize_text
 
 STEP_NAME = "extract_action_status"
@@ -403,11 +404,25 @@ def process(clean_records, meta, step_dir, writer, doc_slug=None,
     """Extract observations from every `role: report` document. Plans are
     skipped without error — they declare actions, they do not observe them."""
     step_dir = Path(step_dir)
-    write_json(step_dir / "errors.json", [])
+    errors_path = step_dir / "errors.json"
+    previous_errors = read_json(errors_path) if errors_path.exists() else []
+    input_keys = {r["doc_slug"] for r in clean_records}
 
     documents = clean_records
     if doc_slug is not None:
         documents = [r for r in documents if r["doc_slug"] == doc_slug]
+    processed_keys = set()
+    for record in documents:
+        slug = record["doc_slug"]
+        document = meta.get(slug) or {}
+        if document.get("role", "plan") != "report":
+            continue
+        if document.get("status_source"):
+            continue
+        if not writer.is_processed(slug):
+            processed_keys.add(slug)
+    write_json(errors_path,
+               retained_errors(previous_errors, input_keys, processed_keys))
 
     for record in documents:
         slug = record["doc_slug"]

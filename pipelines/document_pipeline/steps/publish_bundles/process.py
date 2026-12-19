@@ -58,7 +58,7 @@ from markdownify import MarkdownConverter
 from documents import load_curated_roles, load_documents
 from lib.cli_utils import add_doc_arg
 from lib.file_utils import (IncrementalWriter, append_error, append_errors, read_json,
-                            write_json, write_status)
+                            retained_errors, write_json, write_status)
 from steps.assemble_html.cut import html_text, html_word_counts
 from steps.detect_structure.process import is_artefact_title
 
@@ -1309,7 +1309,10 @@ def process(records, fetched_by_doc, structures_by_doc, assemble_dir,
     step_dir = Path(step_dir)
     assemble_dir = Path(assemble_dir)
     public_root = Path(public_root)
-    write_json(step_dir / "errors.json", [])
+    errors_path = step_dir / "errors.json"
+    previous_errors = read_json(errors_path) if errors_path.exists() else []
+    input_keys = {r["doc_slug"] for r in records}
+    write_json(errors_path, [])
 
     def verify_index():
         # Against the unfiltered records: --doc must not make other documents stale.
@@ -1319,7 +1322,15 @@ def process(records, fetched_by_doc, structures_by_doc, assemble_dir,
             raise PublishGuardError(errors)
 
     # Resumed results first, so a refusal leaves everything published as it was.
-    verify_index()
+    try:
+        verify_index()
+    except PublishGuardError:
+        new_errors = read_json(errors_path) or []
+        replaced = {(e.get("context") or {}).get("doc_slug")
+                    for e in new_errors if isinstance(e, dict)}
+        write_json(errors_path,
+                   retained_errors(previous_errors, input_keys, replaced) + new_errors)
+        raise
 
     documents = records
     if doc_slug is not None:
@@ -1364,6 +1375,11 @@ def process(records, fetched_by_doc, structures_by_doc, assemble_dir,
     if stale:
         writer.results = [r for r in writer.results if r.get("doc_slug") not in stale]
         writer.processed_keys -= stale
+
+    processed_keys = {r["doc_slug"] for r in documents
+                      if not writer.is_processed(r["doc_slug"])}
+    write_json(errors_path,
+               retained_errors(previous_errors, input_keys, processed_keys))
 
     for record in documents:
         slug = record["doc_slug"]
@@ -1588,8 +1604,14 @@ def main():
     errors = preflight_errors(records, fetched_by_doc, structures_by_doc,
                               assemble_dir, doc_slug=args.doc)
     if errors:
-        write_json(step_dir / "errors.json", [])
-        append_errors(step_dir, errors)
+        errors_path = step_dir / "errors.json"
+        previous_errors = [] if args.force else (
+            read_json(errors_path) if errors_path.exists() else [])
+        input_keys = {r["doc_slug"] for r in records}
+        replaced = {(e.get("context") or {}).get("doc_slug")
+                    for e in errors if isinstance(e, dict)}
+        write_json(errors_path,
+                   retained_errors(previous_errors, input_keys, replaced) + errors)
         _exit_refused(errors)
 
     writer = IncrementalWriter(output_path, STEP_NAME, key_field="doc_slug",

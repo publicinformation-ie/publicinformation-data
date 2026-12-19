@@ -45,7 +45,7 @@ Also produces `pdfs/<doc_slug>.pdf` for each successfully-fetched document.
 
 ## Notable files
 
-- `errors.json` — one entry per skipped document; see the `error_type` table above. Truncated to `[]` at the start of every run.
+- `errors.json` — one entry per skipped document; see the `error_type` table above. Entries for skipped documents (already processed or outside `--doc`) are kept; processed documents' entries are replaced, entries for documents no longer in the input are dropped, and run-level entries are recomputed. `--force` starts clean.
 - `pdfs/` — cached source PDFs, one per successfully-fetched `doc_slug`.
 
 ## Flags

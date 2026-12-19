@@ -51,7 +51,8 @@ from pathlib import Path
 import pymupdf
 
 from lib.cli_utils import add_doc_arg
-from lib.file_utils import IncrementalWriter, append_error, read_json, write_json, write_status
+from lib.file_utils import (IncrementalWriter, append_error, read_json, retained_errors,
+                            write_json, write_status)
 # Aliased so `body_size` stays available as a parameter name in the heuristics
 # below without shadowing the function that computes it.
 from steps.detect_structure.process import body_size as document_body_size
@@ -430,11 +431,17 @@ def process(upstream_records, pages_base_dir, pdf_paths, step_dir, writer,
     """
     step_dir = Path(step_dir)
     pages_base_dir = Path(pages_base_dir)
-    write_json(step_dir / "errors.json", [])
+    errors_path = step_dir / "errors.json"
+    previous_errors = read_json(errors_path) if errors_path.exists() else []
+    input_keys = {r["doc_slug"] for r in upstream_records}
 
     documents = upstream_records
     if doc_slug is not None:
         documents = [r for r in documents if r["doc_slug"] == doc_slug]
+    processed_keys = {r["doc_slug"] for r in documents
+                      if not writer.is_processed(r["doc_slug"])}
+    write_json(errors_path,
+               retained_errors(previous_errors, input_keys, processed_keys))
 
     for record in documents:
         slug = record["doc_slug"]

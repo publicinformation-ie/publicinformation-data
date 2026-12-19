@@ -45,6 +45,8 @@ The thresholds are in `thresholds.json` and were calibrated so that cycle plan p
 
 ## errors.json
 
+On a non-forced rerun, entries for skipped documents (already processed or outside `--doc`) are kept; processed documents' entries are replaced, entries for documents no longer in the input are dropped, and run-level entries are recomputed. `--force` starts clean.
+
 | `error_type` | Meaning | Action |
 |---|---|---|
 | `UndeclaredGraphicPage` | Candidate not listed in `graphic_pages`. Informational; not rasterised, does not block | Add the page to `graphic_pages` if it is an infographic or map |

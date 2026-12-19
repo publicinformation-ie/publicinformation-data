@@ -408,6 +408,30 @@ def errors_outside_bodies(errors_path, body_ids):
     return kept
 
 
+def retained_errors(previous, input_keys, processed_keys, *, document_key="doc_slug"):
+    """Previous errors.json records a resumable run must keep.
+
+    A non-forced rerun skips documents already processed. Their previous
+    records are kept; the records of documents processed this run are replaced
+    by the caller's new entries; records for documents no longer in the input
+    are dropped, and run-level records (no document key in `context`) are left
+    to be recomputed by the current run.
+    """
+    input_keys = set(input_keys)
+    processed_keys = set(processed_keys)
+    kept = []
+    for error in previous if isinstance(previous, list) else []:
+        if not isinstance(error, dict):
+            continue
+        context = error.get("context")
+        doc_key = context.get(document_key) if isinstance(context, dict) else None
+        if doc_key is None:
+            continue
+        if doc_key in input_keys and doc_key not in processed_keys:
+            kept.append(error)
+    return kept
+
+
 def write_status(step_dir, record_count):
     write_json(
         Path(step_dir) / "pipeline-status.json",

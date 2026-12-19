@@ -31,7 +31,8 @@ from pathlib import Path
 
 from documents import load_documents
 from lib.cli_utils import add_doc_arg
-from lib.file_utils import IncrementalWriter, append_error, write_json, write_status
+from lib.file_utils import (IncrementalWriter, append_error, read_json, retained_errors,
+                            write_json, write_status)
 from lib.http_utils import fetch
 
 STEP_NAME = "fetch_status_annexes"
@@ -93,19 +94,25 @@ def _declared(doc: dict) -> dict:
     return {"url": annex["url"], "format": annex["format"], "sha256": annex["sha256"]}
 
 
-def process(documents, step_dir, writer, verbose=False):
+def process(documents, step_dir, writer, verbose=False, doc_slug=None):
     step_dir = Path(step_dir)
-    write_json(step_dir / "errors.json", [])
+    errors_path = step_dir / "errors.json"
+    previous_errors = read_json(errors_path) if errors_path.exists() else []
+    input_keys = {d["doc_slug"] for d in documents}
     annex_dir = step_dir / "annexes"
     annex_dir.mkdir(parents=True, exist_ok=True)
 
     declared = {d["doc_slug"]: _declared(d) for d in documents if d.get("status_annex")}
 
     # Evict records whose declaration changed or was removed (documents.yml is
-    # the input this step is stale against), or whose file has gone.
+    # the input this step is stale against), or whose file has gone. A scoped
+    # run leaves every other document's record untouched.
     keep = []
     for record in writer.results:
         slug = record.get("doc_slug")
+        if doc_slug is not None and slug != doc_slug:
+            keep.append(record)
+            continue
         want = declared.get(slug)
         if (want is not None and record.get("status_annex") == want
                 and (step_dir / record.get("annex_path", "")).is_file()):
@@ -114,8 +121,17 @@ def process(documents, step_dir, writer, verbose=False):
             writer.processed_keys.discard(slug)
     writer.results = keep
 
+    processed_keys = {
+        d["doc_slug"] for d in documents
+        if (doc_slug is None or d["doc_slug"] == doc_slug)
+        and d["doc_slug"] in declared and not writer.is_processed(d["doc_slug"])}
+    write_json(errors_path,
+               retained_errors(previous_errors, input_keys, processed_keys))
+
     for doc in documents:
         slug = doc["doc_slug"]
+        if doc_slug is not None and slug != doc_slug:
+            continue
         if slug not in declared or writer.is_processed(slug):
             continue
         want = declared[slug]
@@ -185,12 +201,10 @@ def main():
     output_path = Path(args.output) if args.output else step_dir / "output.json"
 
     documents = load_documents()
-    if args.doc is not None:
-        documents = [d for d in documents if d["doc_slug"] == args.doc]
 
     writer = IncrementalWriter(output_path, STEP_NAME, key_field="doc_slug",
                                force=args.force, target_key=args.doc)
-    process(documents, step_dir, writer, verbose=args.verbose)
+    process(documents, step_dir, writer, verbose=args.verbose, doc_slug=args.doc)
     count = writer.finalize()
     write_status(step_dir, count)
     print(f"Wrote {count} status annex record(s) to {output_path}")
