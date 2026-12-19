@@ -34,6 +34,7 @@ from lib.cli_utils import add_doc_arg
 from lib.date_parse import parse_date
 from lib.file_utils import (IncrementalWriter, append_errors, read_json, retained_errors,
                             write_json, write_status)
+from lib.timeline_cells import parse_delayed_quarter
 
 STEP_NAME = "extract_annex_status"
 
@@ -310,10 +311,16 @@ def map_status(raw):
 
 
 def parse_timeline(raw: str):
-    """Structured deadline for a strict `Q[1-4] YYYY`, else None (raw kept)."""
-    if not _QUARTER_RE.match(raw):
+    """Structured deadline for a strict `Q[1-4] YYYY` or the annotated
+    `Q<n> YYYY Delayed` form, else None (raw kept). The annotation word is
+    never read as a status; the status column is separate."""
+    if _QUARTER_RE.match(raw):
+        return parse_date(raw)
+    delayed = parse_delayed_quarter(raw)
+    if delayed is None:
         return None
-    return parse_date(raw)
+    year, quarter = delayed
+    return parse_date(f"Q{quarter} {year}")
 
 
 def _cell(row, index):

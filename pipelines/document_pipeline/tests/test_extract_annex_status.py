@@ -169,18 +169,80 @@ def test_duplicate_reference_excludes_both_and_names_locations(tmp_path):
     assert e["context"]["locations"] == [{"sheet": "A", "row": 2}, {"sheet": "B", "row": 2}]
 
 
+@pytest.mark.parametrize(("quarter", "start", "end"), [
+    (1, "2023-01-01", "2023-03-31"),
+    (2, "2023-04-01", "2023-06-30"),
+    (3, "2023-07-01", "2023-09-30"),
+    (4, "2023-10-01", "2023-12-31"),
+])
+def test_delayed_quarter_annotation_parses_as_that_quarter(
+        tmp_path, quarter, start, end):
+    timeline = f"Q{quarter} 2023 Delayed"
+    rec, errors = _extract(tmp_path, {"S": [HEADER, _row("EN/23/1", "Complete", timeline)]})
+    assert errors == []
+    (obs,) = rec["observations"]
+    assert obs["reported_deadline_raw"] == timeline
+    assert obs["reported_deadline_start"] == start
+    assert obs["reported_deadline_end"] == end
+    assert obs["reported_deadline_precision"] == "quarter"
+    # The status word in the timeline is never read as the status column.
+    assert obs["status"] == "Complete"
+
+
+@pytest.mark.parametrize("timeline", [
+    "Q1 2023, Q4 2023", "Q3 2023, Q4 2023",
+])
+def test_a_quarter_list_is_not_newly_parsed(tmp_path, timeline):
+    rec, errors = _extract(tmp_path, {"S": [HEADER, _row("EN/23/1", "Complete", timeline)]})
+    (obs,) = rec["observations"]
+    assert obs["reported_deadline_raw"] == timeline
+    assert obs["reported_deadline_start"] is None
+    assert obs["reported_deadline_end"] is None
+    assert obs["reported_deadline_precision"] is None
+    assert _types(errors) == ["UnparsedTimeline"]
+
+
+@pytest.mark.parametrize("timeline", [
+    "Delayed", "Q3 2023 Delayed pending review", "Q3 2023 subject to funding",
+    "Q3 2023 delayed by sponsor", "Delayed Q3 2023",
+])
+def test_delayed_with_any_other_words_stays_blank_and_logged(tmp_path, timeline):
+    rec, errors = _extract(tmp_path, {"S": [HEADER, _row("EN/23/1", "Complete", timeline)]})
+    (obs,) = rec["observations"]
+    assert obs["reported_deadline_raw"] == timeline
+    assert obs["reported_deadline_start"] is None
+    assert obs["reported_deadline_end"] is None
+    assert obs["reported_deadline_precision"] is None
+    assert _types(errors) == ["UnparsedTimeline"]
+
+
+@pytest.mark.parametrize("timeline", ["", None, "   "])
+def test_a_blank_timeline_stays_blank_without_an_error(tmp_path, timeline):
+    rec, errors = _extract(tmp_path, {"S": [HEADER, _row("EN/23/1", "Complete", timeline)]})
+    (obs,) = rec["observations"]
+    assert obs["reported_deadline_raw"] == ""
+    assert obs["reported_deadline_start"] is None
+    assert obs["reported_deadline_end"] is None
+    assert obs["reported_deadline_precision"] is None
+    assert errors == []
+
+
 def test_timeline_must_be_strict_quarter_year(tmp_path):
-    rec, errors = _extract(tmp_path, {"S": [HEADER, _row("EN/23/1", "Complete", "Q3 2023 Delayed"),
-                                            _row("EN/23/2", "Complete", "Q 3 2023"),
+    rec, errors = _extract(tmp_path, {"S": [HEADER, _row("EN/23/1", "Complete", "Q 3 2023"),
+                                            _row("EN/23/2", "Complete", "Q5 2023"),
                                             _row("EN/23/3", "Complete", "Q4 2024")]})
     a, b, c = rec["observations"]
-    assert a["reported_deadline_raw"] == "Q3 2023 Delayed" and a["reported_deadline_start"] is None
+    assert a["reported_deadline_raw"] == "Q 3 2023" and a["reported_deadline_start"] is None
     assert b["reported_deadline_precision"] is None
     assert c["reported_deadline_start"] == "2024-10-01"
     assert _types(errors) == ["UnparsedTimeline", "UnparsedTimeline"]
     parsed = parse_timeline("Q1 2025")
     assert parsed is not None and parsed["quarter"] == 1
     assert parse_timeline("Q5 2025") is None
+    delayed = parse_timeline("Q3 2023 Delayed")
+    assert delayed is not None and delayed["quarter"] == 3
+    assert parse_timeline("Q1 2023, Q4 2023") is None
+    assert parse_timeline("Delayed") is None
 
 
 def test_undated_report_emits_nothing_and_one_error(tmp_path):
