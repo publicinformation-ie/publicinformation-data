@@ -4,6 +4,18 @@ All notable changes to the Public Bodies dataset will be documented in this file
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
+## [public-body-actions 3.5.0] - 2026-12-19 (content refresh)
+
+Content refresh. `owl:versionInfo` stays 3.5.0: existing vocabulary only, no schema change. The release has 1,169 actions, 1,191 status observations, 203 relationships and 214 milestones.
+
+### Added
+- Two curated `supersedes` lineage edges (old -> new): `climate-action-plan-2023-annex-of-actions#EN/23/6` -> `climate-action-plan-2024-annex-of-actions#PW/24/4` and `sustainable-mobility-policy-action-plan-2022-2025#87` -> `sustainable-mobility-policy-action-plan-2026-2030#82` (not `#15`). Relationship rows are 201 -> 203; JSON-LD relationship `@id`s 1-201 are unchanged and the two new edges are 202 and 203.
+- Document bundles updated for the two edges: `actions.json` `replaces` on `PW/24/4` (CAP 2024 and its annex) and on `sustainable-mobility-policy-action-plan-2026-2030#82`; CAP 2026/2027 `action-register.json` gains the `PW/24/4` `EN/23/6` predecessor and `EN/23/6` `PW/24/4` successor. Bundles repacked for `climate-action-plan-2024`, `climate-action-plan-2024-annex-of-actions`, `climate-action-plan-2026-2027` and `sustainable-mobility-policy-action-plan-2026-2030`, and `index.json` records their new sizes and hashes.
+
+### Changed
+- `public/status.json` `public-body-actions` errors total 3,170 -> 3,112 and `review` 58 -> 0: the 28 `JoinedRowTextMismatch` and 25 `ActionTextMismatch` records accepted by the owner on 2026-12-19 (dispositions in `pipelines/actions_pipeline/action_text_reviews.yml`) plus the 5 `RelationshipCandidate` records are no longer logged. `resolve_action_identity` errors 197 -> 144; `extract_relationships` errors 5 -> 0.
+- No action dates, labels, confidence, milestones, observations, `actions.csv`, `action-status-observations.csv` or `action-milestones.csv` changed.
+
 ## [status 3] - 2026-12-19
 
 Additive change. No dataset row, field value or concept URI changed, and no dataset version changed.
