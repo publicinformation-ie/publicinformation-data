@@ -52,7 +52,7 @@ def test_each_vocabulary_has_a_matching_csvw_descriptor():
             assert next(csv.reader(f)) == declared
 
 
-CSVW_PATH = REPO_ROOT / "public" / "v3.4.0" / "public-body-actions" / "public-body-actions.csv-metadata.json"
+CSVW_PATH = REPO_ROOT / "public" / "v3.5.0" / "public-body-actions" / "public-body-actions.csv-metadata.json"
 SCHEMA_PATH = REPO_ROOT / "public" / "schemas" / "public-body-actions.schema.json"
 TTL_PATH = REPO_ROOT / "public" / "catalog" / "dataset-public-body-actions.ttl"
 
@@ -103,12 +103,13 @@ def test_the_ttl_has_a_stampable_dct_modified():
     assert len(re.findall(r'(dct:modified\s+")[^"]*("\^\^xsd:date\s*;)', text)) == 1
 
 
-def test_the_ttl_declares_version_3_4_0_and_points_at_the_v3_4_0_files():
+def test_the_ttl_declares_version_3_5_0_and_points_at_the_v3_5_0_files():
     ttl = TTL_PATH.read_text()
-    assert 'owl:versionInfo "3.4.0"' in ttl
+    assert 'owl:versionInfo "3.5.0"' in ttl
     assert "v2.0.0/public-body-actions" not in ttl
     assert "v3.3.0/public-body-actions" not in ttl
-    assert "v3.4.0/public-body-actions/actions.csv" in ttl
+    assert "v3.4.0/public-body-actions" not in ttl
+    assert "v3.5.0/public-body-actions/actions.csv" in ttl
 
 
 def test_the_schema_action_properties_include_the_display_columns():

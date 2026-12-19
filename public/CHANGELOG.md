@@ -4,6 +4,16 @@ All notable changes to the Public Bodies dataset will be documented in this file
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
+## [public-body-actions 3.5.0] - 2026-12-19
+
+Additive (MINOR) dataset change: `owl:versionInfo` 3.4.0 -> 3.5.0; new immutable release `public/v3.5.0/public-body-actions/`, with `latest` mirroring it. The release has 1,169 actions, 1,191 status observations, 201 relationships and 214 milestones.
+
+### Added
+- `reported_under`, a `reference`-family relationship term, published for nine 2023 Climate Action Plan annex actions that state they are reported or delivered under another action (12 edges): `JT/23/4 -> BE/23/18`, `JM/23/7` and `JM/23/8 -> LU/23/15`, `BE/23/20 -> BE/23/3`, `BE/23/5`, `BE/23/12` and `BE/23/13`, `PS/23/7 -> CZ/23/6/A`, `PS/23/9/B -> CZ/23/10/B`, `EL/23/1 -> GV/23/2`, `TR/23/11 -> TR/23/1` and `TR/23/26 -> TR/23/4`. The term is defined in `public/vocabularies/action-relationship.csv` and the JSON Schema, with the dataset README now describing it and the `supersedes` direction.
+
+### Notes
+- Only the `action-relationships.csv` data gained rows (189 -> 201 relationships): nine 2023 actions now link to the action they are reported under, in 12 edges. No action dates, labels, confidence, milestones, status observations or existing lineage edges changed.
+
 ## [documents 3.8.0] - 2026-12-18
 
 Additive (MINOR) bundle-contract change: `index.json` `version` 3.7.0 -> 3.8.0; 49 published documents and 2 held documents. No slug, section path or section HTML changes.

@@ -318,7 +318,7 @@ def test_an_observation_links_to_its_actions_uri():
 
 
 def test_output_lands_in_both_the_versioned_and_latest_directories():
-    assert transform.OUTPUT_DIR == "public/v3.4.0/public-body-actions"
+    assert transform.OUTPUT_DIR == "public/v3.5.0/public-body-actions"
     assert transform.LATEST_DIR == "public/latest/public-body-actions"
 
 
@@ -560,8 +560,8 @@ def test_jsonld_keeps_booleans_as_booleans():
     assert node["in_annex"] is True and node["recurring"] is False
 
 
-def test_the_dataset_directory_is_3_4_0():
-    assert transform.OUTPUT_DIR == "public/v3.4.0/public-body-actions"
+def test_the_dataset_directory_is_3_5_0():
+    assert transform.OUTPUT_DIR == "public/v3.5.0/public-body-actions"
 
 
 def actions_file(slug, *rows):
@@ -697,7 +697,7 @@ def _register_inputs():
                        "role": "plan", "policy_role": "primary"}],
         "newest_doc": PLAN,
         "contract_version": "3.8.0",
-        "dataset_version": "3.4.0",
+        "dataset_version": "3.5.0",
         "plan_action_files": {},
         "reviewed_without_successor": [],
         "report_texts": {},

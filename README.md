@@ -43,7 +43,7 @@ Start at [`public/README.md`](public/README.md) — the data hub, with one entry
 | lobbying.ie Links | v1.0.0 | 121 | [`public/latest/lobbying-ie-links/README.md`](public/latest/lobbying-ie-links/README.md) |
 | Consultation Feeds | v1.0.0 | 26 | [`public/latest/consultation-feeds/README.md`](public/latest/consultation-feeds/README.md) |
 | Staff Numbers | v1.0.0 | 220 | [`public/latest/staff-numbers/README.md`](public/latest/staff-numbers/README.md) |
-| Public Body Actions | v3.4.0 | 1,169 | [`public/latest/public-body-actions/README.md`](public/latest/public-body-actions/README.md) |
+| Public Body Actions | v3.5.0 | 1,169 | [`public/latest/public-body-actions/README.md`](public/latest/public-body-actions/README.md) |
 | Motions | v3.1.0 | 53,519 | [`public/latest/motions/README.md`](public/latest/motions/README.md) |
 | Active Travel Allocations | v1.0.0 | 5,060 | [`public/latest/active-travel-allocations/README.md`](public/latest/active-travel-allocations/README.md) |
 | SPC Meetings | v2.0.0 | 17 | [`public/latest/spc-meetings/README.md`](public/latest/spc-meetings/README.md) |

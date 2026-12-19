@@ -65,6 +65,7 @@ A legacy reprint (an annex row whose delivery year is earlier than its edition) 
 | `original_deadline_milestones` | The plan's interim-milestone prose — the separate `INTERIM MILESTONES` column when the plan publishes one, else the timeline cell when it carries more than the bare date, else `""`; published repaired (`repair_text`), with `original_deadline_raw` keeping the verbatim cell as the audit trail where milestones derive from the timeline cell; where a separate milestone column supplies the prose, it is published only in repaired form — its verbatim source remains in the upstream `extract_actions` output |
 | `original_timeline_raw` | The plan's own timeline cell text, preserved verbatim regardless of parse outcome |
 | `lead` / `support` / `output` | Read off the plan table's own columns |
+| `delivery_steps` | The plan table's `Steps necessary for delivery` cell verbatim, carried through internally for `extract_relationships`' `reported_under` extraction; never published in the dataset |
 | `in_annex` / `in_annex_source` | Annex membership (see above): `true`/`false`/null, and `annex-document`, `bold-marker` or `not-applicable` |
 | `sector` | A code from `cap_sectors.yml` by the reference prefix, or null. An unknown prefix is `UnmappedSectorPrefix` |
 | `recurring` | `true` for a repeating schedule (`Annual`, `Q1 and Q3`, `Q2 and Q4 Annually`) |
