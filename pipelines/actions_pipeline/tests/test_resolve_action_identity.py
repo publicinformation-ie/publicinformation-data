@@ -962,6 +962,46 @@ def test_a_reprint_with_the_same_due_date_is_recorded_without_a_disagreement():
     assert not [e for e in errors if e["error_type"] == "DueDateDisagreement"]
 
 
+def test_a_reprint_prefers_the_edition_matching_its_reference_year():
+    extras = {}
+    cap24 = "climate-action-plan-2024-annex-of-actions"
+    forward = plan_record([coded_action("RE/24/1", timeline="Q4 2024", page=13)], slug=CAP23)
+    original = plan_record([coded_action("RE/24/1", timeline="Q4 2024", page=10)], slug=cap24)
+    reprint = plan_record([coded_action("RE/24/1", timeline="Q4 2024", page=80)], slug=CAP25)
+    actions, errors = build_actions([forward, original, reprint], {}, extras)
+    assert [a["action_id"] for a in actions] == [
+        f"{CAP23}#RE/24/1", f"{cap24}#RE/24/1"]
+    (record,) = extras["reprints"]
+    assert record["action_id"] == f"{cap24}#RE/24/1"
+    assert [e["error_type"] for e in errors] == ["OutOfEditionReference"]
+
+
+def test_an_ambiguous_reprint_target_is_skipped_and_logged():
+    extras = {}
+    plan = plan_record([coded_action("EL/24/3", timeline="Q3 2024")],
+                       slug="climate-action-plan-2024")
+    annex = plan_record([coded_action("EL/24/3", timeline="Q3 2024")],
+                        slug="climate-action-plan-2024-annex-of-actions")
+    reprint = plan_record([coded_action("EL/24/3", timeline="Q2 2024", page=3)], slug=CAP25)
+    actions, errors = build_actions([plan, annex, reprint], {}, extras)
+    assert len(actions) == 2 and extras["reprints"] == []
+    (error,) = [e for e in errors if e["error_type"] == "AmbiguousReprintTarget"]
+    assert error["context"]["raw_reference"] == "EL/24/3"
+    assert error["context"]["candidates"] == [
+        "climate-action-plan-2024#EL/24/3",
+        "climate-action-plan-2024-annex-of-actions#EL/24/3"]
+
+
+def test_a_reprint_with_no_target_action_is_logged_not_silently_dropped():
+    extras = {}
+    reprint = plan_record([coded_action("EL/24/9", timeline="Q4 2024", page=3)], slug=CAP25)
+    _, errors = build_actions([reprint], {}, extras)
+    assert extras["reprints"] == []
+    (error,) = [e for e in errors if e["error_type"] == "UnresolvedReprintTarget"]
+    assert error["context"]["raw_reference"] == "EL/24/9"
+    assert error["context"]["source_page"] == 3
+
+
 # --- provenance of the input ---------------------------------------------------
 
 def test_metadata_records_the_sha256_of_the_extract_actions_input():

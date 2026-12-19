@@ -42,6 +42,12 @@ _QUARTER_SINGLE_RE = re.compile(r"^q\s?([1-4])\s+(\d{4})$", re.IGNORECASE)
 # year. It is recurring, so it parses as an annual schedule: no date bounds.
 _QUARTER_LIST_RE = re.compile(
     r"^q[1-4](?:\s*(?:,|and|&)\s*q[1-4])+(?:\s+annually)?$", re.IGNORECASE)
+# `Q3 and Q4 2026`: two adjacent quarters in a stated year are one bounded
+# delivery window (range), not a recurring schedule.
+_ADJACENT_QUARTERS_YEAR_RE = re.compile(
+    r"^q([1-4])\s*(?:and|&)\s*q([1-4])\s+(\d{4})$", re.IGNORECASE)
+# `H1 2024` / `H2 2026`: a stated half-year is a bounded range.
+_HALF_YEAR_RE = re.compile(r"^h([12])\s+(\d{4})$", re.IGNORECASE)
 _QUARTER_SINGLE_YEAR_FIRST_RE = re.compile(r"^(\d{4})\s+q([1-4])$", re.IGNORECASE)
 _YEAR_RANGE_RE = re.compile(rf"^(\d{{4}})\s*{_DASH}\s*(\d{{4}})$")
 _YEAR_RE = re.compile(r"^(\d{4})$")
@@ -92,6 +98,23 @@ def parse_date(raw):
 
     if _QUARTER_LIST_RE.match(text):
         return _structured("annual")
+
+    match = _HALF_YEAR_RE.match(text)
+    if match:
+        half, year = int(match[1]), int(match[2])
+        start_month = 1 if half == 1 else 7
+        end_month = 6 if half == 1 else 12
+        start, end = _month_bounds(year, start_month)[0], _month_bounds(year, end_month)[1]
+        return _structured("range", start=start, end=end)
+
+    match = _ADJACENT_QUARTERS_YEAR_RE.match(text)
+    if match:
+        first, second, year = (int(match[i]) for i in range(1, 4))
+        if second == first + 1:
+            start, _ = _quarter_bounds(year, first)
+            _, end = _quarter_bounds(year, second)
+            return _structured("range", start=start, end=end)
+        return None
 
     match = _QUARTER_RANGE_RE.match(text)
     if match:

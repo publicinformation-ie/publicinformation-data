@@ -319,8 +319,47 @@ def test_the_two_recovered_sub_action_observations_are_the_only_observation_addi
            for r in _read_dir(PUBLISHED_DIR, "action-status-observations.csv")}
     assert len(old) == 1189 and len(new) == 1191
     assert set(old) <= set(new)
+    recovered_stated = {
+        ("climate-action-plan-2023-annex-of-actions#BE/23/15/A",
+         "climate-action-plan-2023-q4-progress-report"): {
+            "stated_deadline_start": "2024-07-01",
+            "stated_deadline_end": "2024-12-31",
+            "stated_deadline_precision": "range",
+            "stated_deadline_quote": "Postponed until H2 2024 due to priority being given to processing a high demand for construction products certification.",
+        },
+        ("climate-action-plan-2023-annex-of-actions#EL/23/6/B",
+         "climate-action-plan-2023-q4-progress-report"): {
+            "stated_deadline_start": "2024-01-01",
+            "stated_deadline_end": "2024-06-30",
+            "stated_deadline_precision": "range",
+            "stated_deadline_quote": "The CRU detailed consultation on Electricity Generation and System Services Connection Policy was published on 20 December 2023 with a target for decision in H1 2024.",
+        },
+        ("climate-action-plan-2023-annex-of-actions#MA/23/8",
+         "climate-action-plan-2023-q4-progress-report"): {
+            "stated_deadline_start": "2024-01-01",
+            "stated_deadline_end": "2024-06-30",
+            "stated_deadline_precision": "range",
+            "stated_deadline_quote": "It is planned to complete this work in the first six months of 2024.",
+        },
+        ("climate-action-plan-2025-annex-of-actions#JT/25/4",
+         "climate-action-plan-2026-q1-q2-legacy-progress-report"): {
+            "stated_deadline_start": "2026-07-01",
+            "stated_deadline_end": "2026-12-31",
+            "stated_deadline_precision": "range",
+            "stated_deadline_quote": "with a view to course delivery commencing in Q3 and Q4 2026",
+        },
+        ("climate-action-plan-2025-annex-of-actions#CP/25/1",
+         "climate-action-plan-2026-q1-q2-legacy-progress-report"): {
+            "stated_deadline_start": "2026-07-01",
+            "stated_deadline_end": "2026-12-31",
+            "stated_deadline_precision": "range",
+            "stated_deadline_quote": "To facilitate this level of engagement, the Plan will be submitted to the Commission, for approval, in H2 2026.",
+        },
+    }
     for key, row in old.items():
-        assert new[key] == row
+        expected = recovered_stated.get(key, {})
+        for column, value in row.items():
+            assert new[key][column] == expected.get(column, value), (key, column)
     assert sorted(set(new) - set(old)) == [
         ("climate-action-plan-2023-annex-of-actions#EL/23/10/A",
          "climate-action-plan-2023-q3-progress-report"),

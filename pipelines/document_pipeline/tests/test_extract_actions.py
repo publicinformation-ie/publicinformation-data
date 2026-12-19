@@ -559,6 +559,22 @@ def test_action_number_header_skips_theme_kpi_measure_and_actions_rows():
     assert [a["columns"]["Action Number"] for a in actions] == ["EL/24/1"]
 
 
+def test_a_split_action_number_header_keeps_reference_cells_in_both_columns():
+    # PDF table extraction can split the merged Action Number cell across
+    # two physical columns; references then land in either column per row.
+    rows = [
+        ["Action\nNumber", "", "Actions", "Steps", "Output", "Timeline", "Lead"],
+        ["AD/24/2", "", "Complete review", "s", "o", "Q4 2024", "OPW"],
+        ["", "AD/24/5", "Improve water", "s", "o", "Q4 2024", "Uisce Éireann"],
+        ["", "AG/24/7", "Review allowances", "s", "o", "Q1 2024", "DHLGH"],
+    ]
+    verdict = classify_table(rows, action_number_header=True)
+    assert verdict.is_action_table
+    actions = extract_table(rows, 67, 0, verdict, "doc", [])
+    assert [a["columns"]["Action Number"] for a in actions] == [
+        "AD/24/2", "AD/24/5", "AG/24/7"]
+
+
 def test_a_table_without_an_action_number_row_is_not_an_action_table_with_the_flag():
     rows = [["RE/24/4", "Establish centres", "Launch", "List", "Q4 2024", "SFI"]]
     verdict = classify_table(rows, action_number_header=True)

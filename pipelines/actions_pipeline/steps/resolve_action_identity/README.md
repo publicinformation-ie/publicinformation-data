@@ -92,6 +92,10 @@ A legacy reprint (an annex row whose delivery year is earlier than its edition) 
 | `AnnexMarkerUnusable` | document | `annex_marker_font` marks every row or none; `in_annex` stays empty |
 | `UnmappedSectorPrefix` | plan action | The reference prefix is not in `cap_sectors.yml`; `sector` is null |
 | `DueDateDisagreement` | reprint | A legacy reprint states a different due date than the original edition; both are kept |
+| `OutOfEditionReference` | plan action | A row prints a reference from an earlier edition; excluded from this edition and handed to the reprint path |
+| `ActionTextMismatch` | annex observation | The report annex action text differs from the plan's published text; non-blocking, the observation still publishes |
+| `UnresolvedReprintTarget` | legacy reprint | The reprint's reference matches no published action; no reprint recorded |
+| `AmbiguousReprintTarget` | legacy reprint | The reference matches several actions and the reference year does not name exactly one; no reprint recorded |
 | `DeadlineDivergedAtFirstReport` | observation | Informational only — the earliest report's deadline for an action differs from the plan's original deadline, i.e. the action had already slipped before the first report |
 
 ## Running it
