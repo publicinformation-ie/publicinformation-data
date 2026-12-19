@@ -6,6 +6,8 @@ records for documents no longer in its input, and recomputes run-level records.
 """
 import json
 
+import pytest
+
 from lib.file_utils import IncrementalWriter, read_json, write_json
 
 from steps.assemble_html.process import process as assemble_html_process
@@ -32,11 +34,13 @@ def _err(slug="keep", message="old", field="doc_slug"):
             "context": {field: slug}}
 
 
-def _seeded_writer(step_dir, results, errors, *, step="old", key="doc_slug"):
+def _seeded_writer(step_dir, results, errors, *, step="old", key="doc_slug",
+                   force=False):
     step_dir.mkdir(parents=True, exist_ok=True)
     write_json(step_dir / "output.json", {"metadata": {"step": step}, "results": results})
     write_json(step_dir / "errors.json", errors)
-    return IncrementalWriter(step_dir / "output.json", step, key_field=key, force=False)
+    return IncrementalWriter(step_dir / "output.json", step, key_field=key,
+                             force=force)
 
 
 def test_fetch_pdfs_skipped_document_keeps_errors(tmp_path):
@@ -204,6 +208,51 @@ def _companion_doc(slug):
     }]}
 
 
+def test_extract_annex_status_scoped_run_keeps_another_reports_annex_not_fetched(tmp_path):
+    step_dir = tmp_path / "step"
+    step_dir.mkdir()
+    old_b = {**_err("b", "b was not fetched"), "error_type": "AnnexNotFetched"}
+    writer = _seeded_writer(step_dir, [], [old_b], step="extract_annex_status")
+    meta = {
+        "a": {"doc_slug": "a", "published_date": "2024-01-31",
+              "status_annex": {"url": "https://example.org/a.xlsx", "format": "xlsx"}},
+        "b": {"doc_slug": "b", "published_date": "2024-01-31",
+              "status_annex": {"url": "https://example.org/b.xlsx", "format": "xlsx"}},
+    }
+    records = [{"doc_slug": "a", "annex_path": "missing-a.xlsx"}]
+    extract_annex_status_process(records, meta, tmp_path, step_dir, writer,
+                                 doc_slug="a")
+    writer.finalize()
+    errors = read_json(step_dir / "errors.json")
+    assert old_b in errors
+    assert sum(1 for e in errors
+               if e["context"].get("doc_slug") == "b"
+               and e["error_type"] == "AnnexNotFetched") == 1
+
+
+def test_check_companions_drops_error_for_document_with_no_pending_companion(tmp_path):
+    docs = [_companion_doc("a"), _companion_doc("b")]
+
+    def unreachable(url):
+        raise RuntimeError("HTTP 403")
+
+    check_companions_process(docs, tmp_path, tmp_path / "output.json",
+                             fetch_page=unreachable, now="2026-01-01T00:00:00+00:00")
+    before = read_json(tmp_path / "errors.json")
+    assert [e["context"]["doc_slug"] for e in before] == ["a", "b"]
+
+    b = json.loads(json.dumps(docs[1]))
+    b["companions"][0]["status"] = "published"
+
+    def ok(url):
+        return '<a href="https://example.org/file.pdf">x</a>'
+
+    check_companions_process([docs[0], b], tmp_path, tmp_path / "output.json",
+                             fetch_page=ok, now="2026-01-02T00:00:00+00:00",
+                             doc_slug="a")
+    assert read_json(tmp_path / "errors.json") == []
+
+
 def test_check_companions_scoped_run_keeps_skipped_document_errors(tmp_path):
     docs = [_companion_doc("a"), _companion_doc("b")]
 
@@ -225,12 +274,63 @@ def test_check_companions_scoped_run_keeps_skipped_document_errors(tmp_path):
     assert after == [before[1]]
 
 
-def test_build_action_files_skipped_document_keeps_errors(tmp_path):
+@pytest.mark.parametrize("force", [False, True])
+def test_extract_actions_ineligible_document_loses_old_errors(tmp_path, force):
+    step_dir = tmp_path / "step"
+    old = _err("keep")
+    writer = _seeded_writer(step_dir, [], [old], step="extract_actions", force=force)
+    meta = {"keep": {"role": "report"}}
+    extract_actions_process([{"doc_slug": "keep"}], meta, step_dir, writer)
+    writer.finalize()
+    assert read_json(step_dir / "errors.json") == []
+
+
+@pytest.mark.parametrize("force", [False, True])
+def test_extract_action_status_ineligible_document_loses_old_errors(tmp_path, force):
+    step_dir = tmp_path / "step"
+    old = _err("keep")
+    writer = _seeded_writer(step_dir, [], [old], step="extract_action_status", force=force)
+    meta = {"keep": {"role": "plan"}}
+    extract_action_status_process([{"doc_slug": "keep"}], meta, step_dir, writer)
+    writer.finalize()
+    assert read_json(step_dir / "errors.json") == []
+
+
+@pytest.mark.parametrize("force", [False, True])
+def test_fetch_status_annexes_undeclared_document_loses_old_errors(tmp_path, force):
+    step_dir = tmp_path / "step"
+    old = _err("keep")
+    writer = _seeded_writer(step_dir, [], [old], step="fetch_status_annexes",
+                            force=force)
+    fetch_status_annexes_process([{"doc_slug": "keep"}], step_dir, writer)
+    writer.finalize()
+    assert read_json(step_dir / "errors.json") == []
+
+
+class _Ctx:
+    def doc_slugs(self):
+        return {"keep"}
+
+
+@pytest.mark.parametrize("force", [False, True])
+def test_build_action_files_ineligible_document_loses_old_errors(tmp_path, force):
     step_dir = tmp_path / "step"
     step_dir.mkdir()
     old = _err("keep")
     write_json(step_dir / "errors.json", [old])
-    build_action_files_process([{"doc_slug": "keep"}], {}, set(), None, tmp_path, step_dir)
+    build_action_files_process([{"doc_slug": "keep"}], {}, set(), None, tmp_path,
+                               step_dir, force=force)
+    assert read_json(step_dir / "errors.json") == []
+
+
+def test_build_action_files_scoped_out_of_scope_eligible_keeps_errors(tmp_path):
+    step_dir = tmp_path / "step"
+    step_dir.mkdir()
+    old = _err("keep")
+    write_json(step_dir / "errors.json", [old])
+    build_action_files_process(
+        [{"doc_slug": "keep", "publishable": True}], {}, {"keep"}, _Ctx(),
+        tmp_path, step_dir, doc_slug="other")
     assert read_json(step_dir / "errors.json") == [old]
 
 

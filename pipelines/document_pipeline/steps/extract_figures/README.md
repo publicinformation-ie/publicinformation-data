@@ -70,7 +70,7 @@ Each figure:
 
 - `contact-sheets/<doc_slug>.html` — every rendered region of one document with its id, kind, page, bbox and pixel size, and the threshold values the run used. This is the tuning affordance: threshold tuning is a visual task, and a number whose effect you can see is worth more than a number you can justify. Generated and gitignored; open it after any change to the constants above.
 
-- `errors.json` — entries for skipped documents (already processed or outside `--doc`) are kept; processed documents' entries are replaced, entries for documents no longer in the input are dropped, and run-level entries are recomputed. `--force` starts clean. Nothing here is process-fatal: failures are isolated per figure and per document, so one bad region cannot cost a document its other figures and one bad document cannot abort the batch.
+- `errors.json` — entries for skipped documents (already processed or outside `--doc`) are kept; processed documents' entries are replaced, entries for documents no longer in the input are dropped, and run-level entries are recomputed. `--force` without `--doc` starts clean. Nothing here is process-fatal: failures are isolated per figure and per document, so one bad region cannot cost a document its other figures and one bad document cannot abort the batch.
 
   | `error_type` | Scope | Cause |
   |---|---|---|

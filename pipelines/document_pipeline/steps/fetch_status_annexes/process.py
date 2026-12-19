@@ -103,6 +103,7 @@ def process(documents, step_dir, writer, verbose=False, doc_slug=None):
     annex_dir.mkdir(parents=True, exist_ok=True)
 
     declared = {d["doc_slug"]: _declared(d) for d in documents if d.get("status_annex")}
+    eligible = set(declared) & input_keys
 
     # Evict records whose declaration changed or was removed (documents.yml is
     # the input this step is stale against), or whose file has gone. A scoped
@@ -121,10 +122,14 @@ def process(documents, step_dir, writer, verbose=False, doc_slug=None):
             writer.processed_keys.discard(slug)
     writer.results = keep
 
-    processed_keys = {
-        d["doc_slug"] for d in documents
-        if (doc_slug is None or d["doc_slug"] == doc_slug)
-        and d["doc_slug"] in declared and not writer.is_processed(d["doc_slug"])}
+    in_scope = {d["doc_slug"] for d in documents
+                if doc_slug is None or d["doc_slug"] == doc_slug}
+    force = bool(getattr(writer, "_force", False))
+    if force and doc_slug is None:
+        processed_keys = input_keys
+    else:
+        processed_keys = (input_keys - eligible) | {
+            slug for slug in eligible & in_scope if not writer.is_processed(slug)}
     write_json(errors_path,
                retained_errors(previous_errors, input_keys, processed_keys))
 

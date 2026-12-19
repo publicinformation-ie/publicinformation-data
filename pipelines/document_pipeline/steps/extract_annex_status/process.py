@@ -487,11 +487,21 @@ def process(annex_records, meta, annex_root, step_dir, writer, doc_slug=None,
     step_dir = Path(step_dir)
     errors_path = step_dir / "errors.json"
     previous_errors = read_json(errors_path) if errors_path.exists() else []
-    input_keys = {r["doc_slug"] for r in annex_records if r.get("doc_slug")}
-    processed_keys = {
-        r["doc_slug"] for r in annex_records
-        if r.get("doc_slug") and (doc_slug is None or r["doc_slug"] == doc_slug)
-        and not writer.is_processed(r["doc_slug"])}
+    fetched_slugs = {r["doc_slug"] for r in annex_records if r.get("doc_slug")}
+    declared_slugs = {slug for slug, document in meta.items()
+                      if document.get("status_annex")}
+    input_keys = fetched_slugs | declared_slugs
+    force = bool(getattr(writer, "_force", False))
+    if force and doc_slug is None:
+        processed_keys = input_keys
+    else:
+        processed_keys = {
+            slug for slug in fetched_slugs
+            if (doc_slug is None or slug == doc_slug)
+            and not writer.is_processed(slug)}
+        processed_keys |= {
+            slug for slug in declared_slugs - fetched_slugs
+            if doc_slug is None or slug == doc_slug}
     write_json(errors_path,
                retained_errors(previous_errors, input_keys, processed_keys))
     errors = []

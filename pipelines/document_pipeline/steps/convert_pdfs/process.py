@@ -269,6 +269,13 @@ def process(records, pdf_paths, converters, step_dir, writer, store, config,
     input_keys = {r["doc_slug"] for r in records}
     processed_keys: set[str] = set()
     new_errors: list[dict] = []
+    force = bool(getattr(writer, "_force", False))
+
+    def write_errors() -> None:
+        drop = input_keys if (force and doc_slug is None) else processed_keys
+        write_json(errors_path,
+                   retained_errors(previous_errors, input_keys, drop) + new_errors)
+
     (store / "conversions").mkdir(parents=True, exist_ok=True)
     tmp_root = clean_tmp(store)
     min_free = float(config["min_free_gib"]) * GIB
@@ -289,8 +296,7 @@ def process(records, pdf_paths, converters, step_dir, writer, store, config,
     failure = low_disk(started=False)
     if failure:
         new_errors.append(failure)
-        write_json(errors_path,
-                   retained_errors(previous_errors, input_keys, processed_keys) + new_errors)
+        write_errors()
         return
 
     documents = sorted((r for r in records if doc_slug is None or r["doc_slug"] == doc_slug),
@@ -305,6 +311,7 @@ def process(records, pdf_paths, converters, step_dir, writer, store, config,
         while committed < len(order) and slots[order[committed]]["done"]:
             slot = slots[order[committed]]
             new_errors.extend(slot["errors"])
+            write_errors()
             if slot["record"] is not None:
                 writer.append([slot["record"]])
             committed += 1
@@ -446,8 +453,7 @@ def process(records, pdf_paths, converters, step_dir, writer, store, config,
             os.wait4(job.proc.pid, 0)
             job.err_handle.close()
         shutil.rmtree(tmp_root, ignore_errors=True)
-    write_json(errors_path,
-               retained_errors(previous_errors, input_keys, processed_keys) + new_errors)
+    write_errors()
 
 
 def _record(slug: str, meta: dict, rel: str, cached: bool) -> dict:

@@ -57,7 +57,7 @@ For each `role: report` document in `clean_text/output.json`:
 
 ## Errors
 
-Nothing here is process-fatal for the batch; each is logged to `errors.json` and the affected observation, table, or document is skipped. On a non-forced rerun, entries for skipped documents are kept, processed documents' entries are replaced, entries for documents no longer in the input are dropped, and run-level entries are recomputed; `--force` starts clean.
+Nothing here is process-fatal for the batch; each is logged to `errors.json` and the affected observation, table, or document is skipped. On a non-forced rerun, entries for already-processed skipped documents (and documents outside `--doc`) are kept; entries for processed documents and for documents not eligible this run (not a report or declaring `status_source`) are dropped/replaced, entries for documents no longer in the input are dropped, and run-level entries are recomputed; `--force` without `--doc` starts clean.
 
 | `error_type` | Scope | Cause |
 |---|---|---|

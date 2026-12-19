@@ -1312,25 +1312,20 @@ def process(records, fetched_by_doc, structures_by_doc, assemble_dir,
     errors_path = step_dir / "errors.json"
     previous_errors = read_json(errors_path) if errors_path.exists() else []
     input_keys = {r["doc_slug"] for r in records}
-    write_json(errors_path, [])
 
-    def verify_index():
+    def check_index():
         # Against the unfiltered records: --doc must not make other documents stale.
-        errors = index_errors(writer.results, {r["doc_slug"] for r in records}, public_root)
-        if errors:
-            append_errors(step_dir, errors)
-            raise PublishGuardError(errors)
+        return index_errors(writer.results, {r["doc_slug"] for r in records}, public_root)
 
     # Resumed results first, so a refusal leaves everything published as it was.
-    try:
-        verify_index()
-    except PublishGuardError:
-        new_errors = read_json(errors_path) or []
+    guard_errors = check_index()
+    if guard_errors:
         replaced = {(e.get("context") or {}).get("doc_slug")
-                    for e in new_errors if isinstance(e, dict)}
+                    for e in guard_errors if isinstance(e, dict)}
         write_json(errors_path,
-                   retained_errors(previous_errors, input_keys, replaced) + new_errors)
-        raise
+                   retained_errors(previous_errors, input_keys, replaced))
+        append_errors(step_dir, guard_errors)
+        raise PublishGuardError(guard_errors)
 
     documents = records
     if doc_slug is not None:
@@ -1376,8 +1371,12 @@ def process(records, fetched_by_doc, structures_by_doc, assemble_dir,
         writer.results = [r for r in writer.results if r.get("doc_slug") not in stale]
         writer.processed_keys -= stale
 
-    processed_keys = {r["doc_slug"] for r in documents
-                      if not writer.is_processed(r["doc_slug"])}
+    force = bool(getattr(writer, "_force", False))
+    if force and doc_slug is None:
+        processed_keys = input_keys
+    else:
+        processed_keys = {r["doc_slug"] for r in documents
+                          if not writer.is_processed(r["doc_slug"])}
     write_json(errors_path,
                retained_errors(previous_errors, input_keys, processed_keys))
 
@@ -1479,7 +1478,10 @@ def process(records, fetched_by_doc, structures_by_doc, assemble_dir,
             print("published", flush=True)
 
     # Backstop for what this run wrote.
-    verify_index()
+    backstop = check_index()
+    if backstop:
+        append_errors(step_dir, backstop)
+        raise PublishGuardError(backstop)
 
     _write_index_json(writer.results, public_root, wanted, checks_by_doc or {},
                       coverage_by_doc)
