@@ -833,6 +833,28 @@ def test_resumed_run_keeps_skipped_document_errors(
     (step_dir / "errors.json").write_text(json.dumps([old]))
     _publish(tmp_path, record, fetch_record, structure_record, assemble_dir, force=False)
     assert json.loads((step_dir / "errors.json").read_text()) == [old]
+    _publish(tmp_path, record, fetch_record, structure_record, assemble_dir, force=True)
+    assert all(e.get("error_type") != "OldError"
+               for e in json.loads((step_dir / "errors.json").read_text()))
+
+
+def test_verification_exception_leaves_previous_errors_untouched(
+        record, fetch_record, structure_record, assemble_dir, tmp_path, monkeypatch):
+    step_dir, _public_root = _publish(tmp_path, record, fetch_record, structure_record,
+                                       assemble_dir)
+    old = {"step": "publish_bundles", "timestamp": "2026-01-01T00:00:00+00:00",
+           "error_type": "OldError", "error_message": "old",
+           "context": {"doc_slug": DOC}}
+    (step_dir / "errors.json").write_text(json.dumps([old]))
+
+    def boom(*args, **kwargs):
+        raise RuntimeError("verification crashed")
+
+    monkeypatch.setattr(publish_module, "index_errors", boom)
+    with pytest.raises(RuntimeError, match="verification crashed"):
+        _publish(tmp_path, record, fetch_record, structure_record, assemble_dir,
+                 force=False)
+    assert json.loads((step_dir / "errors.json").read_text()) == [old]
 
 
 def test_resume_into_a_different_public_root_stops_before_writing_the_index(record, fetch_record, structure_record, assemble_dir, tmp_path):

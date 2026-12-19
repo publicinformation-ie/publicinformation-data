@@ -63,7 +63,7 @@ A scoped run (`--doc <slug>`) replaces only that document's record. A document t
 
 ## Alerts (`errors.json`)
 
-`errors.json` shows the latest run's alerts for the documents the run checked. An unscoped run rewrites them; a `--doc` run replaces only the scoped document's entries and keeps other documents' entries. Act on an alert in the run that raised it.
+`errors.json` shows the latest run's alerts for the documents the run checked. An unscoped run rewrites them; a `--doc` run replaces only the scoped document's entries and keeps other eligible documents' entries. A document with no pending companion is not eligible and drops its previous entries. Act on an alert in the run that raised it.
 
 - `CompanionLandingChanged`: the alert. The message and `context` name the document (`doc_slug`), the companion (`kind`, `title`, `landing_url`), `new_links` and `removed_links`. The step also prints a one-line `ALERT` summary. A maintainer opens the page, and if the companion is out, curates it.
 - `CompanionUnreachable`: informational. It names the document, the companion and the failure. It is not an alert and does not fail the run.

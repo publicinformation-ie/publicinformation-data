@@ -45,7 +45,7 @@ The thresholds are in `thresholds.json` and were calibrated so that cycle plan p
 
 ## errors.json
 
-On a non-forced rerun, entries for skipped documents (already processed or outside `--doc`) are kept; processed documents' entries are replaced, entries for documents no longer in the input are dropped, and run-level entries are recomputed. `--force` starts clean.
+On a non-forced rerun, entries for skipped documents (already processed or outside `--doc`) are kept; processed documents' entries are replaced, entries for documents no longer in the input are dropped, and run-level entries are recomputed. `--force` without `--doc` starts clean.
 
 | `error_type` | Meaning | Action |
 |---|---|---|

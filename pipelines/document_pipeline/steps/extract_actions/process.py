@@ -606,8 +606,8 @@ def process(clean_records, meta, step_dir, writer, doc_slug=None, verbose=False)
     documents = clean_records
     if doc_slug is not None:
         documents = [r for r in documents if r["doc_slug"] == doc_slug]
-    processed_keys = set()
-    for record in documents:
+    eligible = set()
+    for record in clean_records:
         slug = record["doc_slug"]
         source = meta.get(slug) or {}
         if source.get("role", "plan") != "plan":
@@ -616,8 +616,14 @@ def process(clean_records, meta, step_dir, writer, doc_slug=None, verbose=False)
                 "policy_role": source.get("policy_role") or "action-plan",
                 "table_format": source.get("table_format")}):
             continue
-        if not writer.is_processed(slug):
-            processed_keys.add(slug)
+        eligible.add(slug)
+    in_scope = {r["doc_slug"] for r in documents}
+    force = bool(getattr(writer, "_force", False))
+    if force and doc_slug is None:
+        processed_keys = input_keys
+    else:
+        processed_keys = (input_keys - eligible) | {
+            slug for slug in eligible & in_scope if not writer.is_processed(slug)}
     write_json(errors_path,
                retained_errors(previous_errors, input_keys, processed_keys))
 

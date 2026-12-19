@@ -185,7 +185,11 @@ def process(documents, step_dir, output_path, fetch_page=fetch_page, now=None,
     errors_path = step_dir / "errors.json"
     previous_errors = read_json(errors_path) if errors_path.exists() else []
     input_keys = {doc["doc_slug"] for doc in documents}
-    processed_keys = input_keys if doc_slug is None else ({doc_slug} & input_keys)
+    eligible = {
+        doc["doc_slug"] for doc in documents
+        if any(c["status"] == "pending" for c in doc.get("companions") or [])}
+    in_scope = input_keys if doc_slug is None else ({doc_slug} & input_keys)
+    processed_keys = (input_keys - eligible) | (eligible & in_scope)
     write_json(errors_path,
                retained_errors(previous_errors, input_keys, processed_keys))
     now = now or _now()

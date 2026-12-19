@@ -43,7 +43,7 @@ Re-running a document clears its `assets/<doc_id>/` first, so a page removed fro
 
 ## Errors
 
-`errors.json` keeps entries for skipped documents (already processed or outside `--doc`), replaces those for processed documents, drops entries for documents no longer in the input, and recomputes run-level entries (no document in context); `--force` starts clean. Nothing is process-fatal. A document with any error is not recorded and is retried next run: publishing a document with a declared page missing would silently lose it.
+`errors.json` keeps entries for skipped documents (already processed or outside `--doc`), replaces those for processed documents, drops entries for documents no longer in the input, and recomputes run-level entries (no document in context); `--force` without `--doc` starts clean. Nothing is process-fatal. A document with any error is not recorded and is retried next run: publishing a document with a declared page missing would silently lose it.
 
 | `error_type` | Scope | Meaning | Action |
 |---|---|---|---|

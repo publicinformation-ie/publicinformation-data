@@ -33,7 +33,7 @@ Rows are in source page order, then printed order.
 
 ## Placement
 
-`placement.py` gives each row its `chapter_slug` and `section_slug`. The section that holds the row's source page wins. If several sections hold the page, the one whose text prints the reference wins. If that leaves none or several, both slugs are null and the step appends an error to `errors.json` (entries for skipped documents — not built this run, or outside `--doc` — are kept; entries for documents no longer in the input are dropped). The dataset transform reads the slugs of own rows from this step.
+`placement.py` gives each row its `chapter_slug` and `section_slug`. The section that holds the row's source page wins. If several sections hold the page, the one whose text prints the reference wins. If that leaves none or several, both slugs are null and the step appends an error to `errors.json`. On a rerun, entries for out-of-scope (`--doc`) eligible documents are kept; entries for built documents and for documents not eligible this run (not an action source, no actions, held or not publishable) are dropped/replaced, entries for documents no longer in the input are dropped, and `--force` without `--doc` starts clean. The dataset transform reads the slugs of own rows from this step.
 
 ## Fields
 
