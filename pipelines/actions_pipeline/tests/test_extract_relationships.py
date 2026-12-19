@@ -469,3 +469,24 @@ def test_redirect_edges_are_appended_after_the_other_edges():
     assert edges[:len(other)] == other
     assert [e["relationship"] for e in edges[len(other):]] == ["reported_under"]
     assert edges[-1] is redirect[0]
+
+
+def test_late_curated_edges_are_appended_after_the_redirect_edges():
+    legacy = [{"from_action_id": f"{CAP23}#LU/25/1", "to_action_id": None,
+               "relationship": "carried_forward_to", "family": "lineage",
+               "method": "curated", "asserted_in": "action_relationships.yml"}]
+    redirect, errors = redirect_edges([
+        redirect_action("JT/23/4", "Action will be reported under BE/23/18"),
+        redirect_action("BE/23/18"),
+    ])
+    assert errors == []
+    late = [{"from_action_id": f"{CAP23}#EN/23/6", "to_action_id": None,
+             "relationship": "supersedes", "family": "lineage",
+             "method": "curated", "asserted_in": "action_relationships.yml"},
+            {"from_action_id": f"{CAP23}#TR/23/46", "to_action_id": None,
+             "relationship": "supersedes", "family": "lineage",
+             "method": "curated", "asserted_in": "action_relationships.yml"}]
+    edges = append_redirects(legacy, redirect, late)
+    assert edges[:len(legacy)] == legacy
+    assert edges[len(legacy):len(legacy) + len(redirect)] == redirect
+    assert edges[-2:] == late

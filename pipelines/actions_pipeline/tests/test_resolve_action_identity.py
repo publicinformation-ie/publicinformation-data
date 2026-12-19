@@ -953,6 +953,8 @@ def test_a_joined_row_with_different_wording_is_logged_but_not_blocking():
         annex_rows=[annex_row("AG/25/1", text="Support all farmers")]), {})
     (error,) = [e for e in errors if e["error_type"] == "JoinedRowTextMismatch"]
     assert error["context"]["action_id"] == f"{CAP25}#AG/25/1"
+    assert error["context"]["joined_text"] == "Support farmers"
+    assert error["context"]["anchor_text"] == "Support all farmers"
 
 
 def test_a_joined_row_differing_only_in_punctuation_spacing_or_case_is_not_logged():
