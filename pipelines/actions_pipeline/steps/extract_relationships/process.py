@@ -207,6 +207,16 @@ def redirect_edges(actions) -> tuple:
     return edges, errors
 
 
+def append_redirects(edges, redirects) -> list:
+    """Append redirect edges after every other relationship type.
+
+    Relationship JSON-LD `@id`s are positional (`action-relationship/<n>`), so
+    new redirect edges must come after existing edges: that keeps every existing
+    edge at its published position and id.
+    """
+    return [*edges, *redirects]
+
+
 def section_edges(actions, nodes, plan_slug) -> list:
     """`complements` edges for every action under a `COMPLEMENTARY ACTIONS IN
     <plan>` heading.
@@ -453,6 +463,7 @@ def main():
     # in the corpus so a future plan with the same convention is picked up.
     edges = []
     errors = []
+    redirects = []
     for plan_slug in sorted({action["plan_slug"] for action in actions}):
         plan_actions = [a for a in actions if a["plan_slug"] == plan_slug]
         nodes = _structure_nodes(repo_root, plan_slug)
@@ -461,8 +472,8 @@ def main():
             hint_slugs=PLAN_HINT_SLUGS, curated=[])
         edges.extend(plan_edges)
         errors.extend(plan_errors)
-        redirects, redirect_errors = redirect_edges(plan_actions)
-        edges.extend(redirects)
+        plan_redirects, redirect_errors = redirect_edges(plan_actions)
+        redirects.extend(plan_redirects)
         errors.extend(redirect_errors)
 
     edges.extend(structure_edges(actions))
@@ -473,6 +484,10 @@ def main():
         curated=curated)
     edges.extend(observation_edges)
     errors.extend(observation_errors)
+
+    # Append after all other edges so existing published relationship ids keep
+    # their positions (the JSON-LD ids are positional).
+    edges = append_redirects(edges, redirects)
 
     by_method = {}
     for edge in edges:

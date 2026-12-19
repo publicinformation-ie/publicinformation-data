@@ -1,6 +1,7 @@
 import pytest
 
 from steps.extract_relationships.process import (
+    append_redirects,
     build_edges,
     extract_references,
     extract_redirects,
@@ -397,3 +398,24 @@ def test_redirects_are_never_extracted_from_progress_report_prose():
           "progress_text": "Action will be reported under BE/23/18"}],
         [], PLAN, hint_slugs={}, curated=[])
     assert edges == [] and errors == []
+
+
+def test_redirect_edges_are_appended_after_the_other_edges():
+    other = [
+        {"from_action_id": f"{CAP23}#JT/23/4", "to_action_id": None,
+         "relationship": "references", "family": "reference",
+         "method": "extracted", "asserted_in": CAP23},
+        {"from_action_id": f"{CAP23}#JM/23/7",
+         "to_action_id": f"{CAP23}#LU/23/15", "relationship": "carried_forward_to",
+         "family": "lineage", "method": "curated",
+         "asserted_in": "action_relationships.yml"},
+    ]
+    redirect, errors = redirect_edges([
+        redirect_action("JT/23/4", "Action will be reported under BE/23/18"),
+        redirect_action("BE/23/18"),
+    ])
+    assert errors == []
+    edges = append_redirects(other, redirect)
+    assert edges[:len(other)] == other
+    assert [e["relationship"] for e in edges[len(other):]] == ["reported_under"]
+    assert edges[-1] is redirect[0]
