@@ -1,6 +1,8 @@
 import json
 from pathlib import Path
 
+import pytest
+
 from steps.extract_actions import process as extract_actions_process
 from steps.extract_actions.process import (
     ACTION_KEYWORDS,
@@ -347,6 +349,44 @@ def test_an_open_ended_deadline_is_not_an_error():
     assert action["precision"] == "ongoing"
     assert action["start"] is None
     assert errors == []
+
+
+@pytest.mark.parametrize("raw_date", [
+    "-", "\u2013", "\u2014",
+    "Q3 2023 Delayed", "Q4 2023 Delayed", "Q1 2023,",
+    "Q2 2023; Q4 2023", "Q1 2023 Q4 2023", "Q3 2023 Q4 2023",
+])
+def test_quiet_date_cells_are_kept_raw_without_a_parse_error(raw_date):
+    rows = [
+        ["ACTION", "DEADLINE"],
+        ["Build", raw_date],
+    ]
+    verdict = classify_table(rows)
+    errors = []
+    (action,) = extract_table(rows, 1, 0, verdict, "fixture-doc", errors)
+    assert errors == []
+    assert action["raw_date"] == raw_date
+    assert action["year"] is None
+    assert action["quarter"] is None
+    assert action["precision"] is None
+    assert action["start"] is None
+    assert action["end"] is None
+
+
+@pytest.mark.parametrize("raw_date", ["Q4", "Q3 2023 subject to funding"])
+def test_a_bare_quarter_or_qualified_quarter_is_still_logged(raw_date):
+    rows = [
+        ["ACTION", "DEADLINE"],
+        ["Build", raw_date],
+    ]
+    verdict = classify_table(rows)
+    errors = []
+    (action,) = extract_table(rows, 1, 0, verdict, "fixture-doc", errors)
+    (error,) = errors
+    assert error["error_type"] == "DateParseError"
+    assert error["context"]["raw_date"] == raw_date
+    assert action["raw_date"] == raw_date
+    assert action["precision"] is None
 
 
 # --- document-level classification ------------------------------------------
