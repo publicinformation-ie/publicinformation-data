@@ -663,6 +663,45 @@ def _assign_annex_membership(actions, joined_rows, records_by_slug, plan_meta,
             action["in_annex"], action["in_annex_source"] = None, "not-applicable"
 
 
+def _reprint_target(entry, targets, errors):
+    """The unambiguous action an out-of-edition reprint belongs to.
+
+    A reprint's reference year names its own edition. When more than one
+    published action carries the same bare reference (for example a forward
+    year printed in an earlier edition), prefer the action whose edition year
+    equals the reference year; anything still ambiguous, or with no target,
+    is logged rather than silently dropped."""
+    if not targets:
+        errors.append(_error_dict(
+            "UnresolvedReprintTarget",
+            "A legacy reprint states a date for a reference that matches no "
+            "published action; no reprint recorded.",
+            {"reprint_slug": entry["plan_slug"],
+             "raw_reference": entry["number"],
+             "source_page": entry["raw"].get("source_page")}))
+        return None
+    if len(targets) == 1:
+        return targets[0]
+    reference = parse_reference(entry["number"])
+    if reference.year is not None:
+        exact = [target for target in targets
+                 if edition_year(target["plan_slug"]) == reference.year]
+        if len(exact) == 1:
+            return exact[0]
+        candidates = exact or targets
+    else:
+        candidates = targets
+    errors.append(_error_dict(
+        "AmbiguousReprintTarget",
+        "A legacy reprint matches more than one published action and its "
+        "reference year does not name exactly one of them; no reprint recorded.",
+        {"reprint_slug": entry["plan_slug"],
+         "raw_reference": entry["number"],
+         "source_page": entry["raw"].get("source_page"),
+         "candidates": [target["action_id"] for target in candidates]}))
+    return None
+
+
 def _attach_reprints(legacy, actions, errors):
     """Attach each legacy reprint's stated due date to the action that
     declared the reference in its own edition.
@@ -676,10 +715,9 @@ def _attach_reprints(legacy, actions, errors):
         by_number.setdefault(action["action_number"], []).append(action)
     reprints = []
     for entry in legacy:
-        targets = by_number.get(entry["number"]) or []
-        if len(targets) != 1:
+        target = _reprint_target(entry, by_number.get(entry["number"]) or [], errors)
+        if target is None:
             continue
-        target = targets[0]
         timeline_raw, resolution = _row_deadline(entry["raw"], entry["columns"])
         parsed = resolution.parsed
         record = {
