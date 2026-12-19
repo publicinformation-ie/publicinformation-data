@@ -25,7 +25,8 @@ import pymupdf
 
 from documents import load_documents
 from lib.cli_utils import add_doc_arg
-from lib.file_utils import IncrementalWriter, append_error, read_json, write_json, write_status
+from lib.file_utils import (IncrementalWriter, append_error, read_json, retained_errors,
+                            write_json, write_status)
 from lib.http_utils import fetch
 
 STEP_NAME = "fetch_pdfs"
@@ -201,12 +202,20 @@ def _doc_metadata(doc: dict) -> dict:
     }
 
 
-def process(documents, step_dir, writer, verbose=False):
+def process(documents, step_dir, writer, verbose=False, doc_slug=None):
     """Fetch (or reuse) each document's PDF, appending one record per
     success and one errors.json entry per skipped document. Never raises for
     a single bad document — see module docstring."""
     step_dir = Path(step_dir)
-    write_json(step_dir / "errors.json", [])
+    errors_path = step_dir / "errors.json"
+    previous_errors = read_json(errors_path) if errors_path.exists() else []
+    input_keys = {doc["doc_slug"] for doc in documents}
+    documents = [doc for doc in documents
+                 if doc_slug is None or doc["doc_slug"] == doc_slug]
+    processed_keys = {doc["doc_slug"] for doc in documents
+                      if not writer.is_processed(doc["doc_slug"])}
+    write_json(errors_path,
+               retained_errors(previous_errors, input_keys, processed_keys))
     pdfs_dir = step_dir / "pdfs"
     pdfs_dir.mkdir(parents=True, exist_ok=True)
 
@@ -306,9 +315,6 @@ def main():
     output_path = Path(args.output) if args.output else step_dir / "output.json"
 
     documents = load_documents()
-    if args.doc is not None:
-        documents = [d for d in documents if d["doc_slug"] == args.doc]
-
     local_overrides = _parse_local_pdf_args(args.local_pdf)
     for doc in documents:
         if doc["doc_slug"] in local_overrides:
@@ -319,7 +325,7 @@ def main():
     if writer.processed_keys:
         print(f"Resuming: {len(writer.processed_keys)} already done, skipping...")
 
-    process(documents, step_dir, writer, verbose=args.verbose)
+    process(documents, step_dir, writer, verbose=args.verbose, doc_slug=args.doc)
 
     count = writer.finalize()
     write_status(step_dir, count)
