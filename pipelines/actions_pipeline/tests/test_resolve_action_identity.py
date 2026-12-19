@@ -642,9 +642,35 @@ def test_annex_text_mismatch_warns_but_still_publishes():
 def test_annex_text_differing_only_in_whitespace_is_not_a_mismatch():
     actions = cap_actions((CAP23, ["EN/23/1"]))
     obs, errors = build_observations(
-        [annex_report([annex_obs("EN/23/1", text="Do  the thing ")], [CAP23])], actions)
+        [annex_report([annex_obs("EN/23/1", text="Do  the thing ")], [CAP23])], actions)
     assert len(obs) == 1
     assert not [e for e in errors if e["error_type"] == "ActionTextMismatch"]
+
+
+def test_annex_text_differing_only_in_punctuation_spacing_or_case_is_not_a_mismatch():
+    actions = cap_actions((CAP23, ["EN/23/1"]))
+    obs, errors = build_observations(
+        [annex_report([annex_obs("EN/23/1", text="do the THING.")], [CAP23])], actions)
+    assert len(obs) == 1
+    assert not [e for e in errors if e["error_type"] == "ActionTextMismatch"]
+
+
+@pytest.mark.parametrize("plan_text,annex_text", [
+    ("Support Ireland", "Support reland"),
+    ("Support GPP", "Support Green Public Procurement"),
+])
+def test_annex_text_that_changes_letters_is_still_a_mismatch(plan_text, annex_text):
+    actions = cap_actions((CAP23, ["EN/23/1"]))
+    actions[0]["action_text"] = plan_text
+    actions[0]["action_text_clean"] = plan_text
+    _, errors = build_observations(
+        [annex_report([annex_obs("EN/23/1", text=annex_text)], [CAP23])], actions)
+    assert [e["error_type"] for e in errors] == ["ActionTextMismatch"]
+
+
+def test_the_text_comparison_key_ignores_unicode_width_and_punctuation():
+    from steps.resolve_action_identity.process import _comparison_key
+    assert _comparison_key("ＡＢＣ—déf, ghi") == _comparison_key("abc déf ghi")
 
 
 def test_an_explicit_action_number_from_the_extractor_is_the_identity():
@@ -923,6 +949,25 @@ def test_a_joined_row_with_different_wording_is_logged_but_not_blocking():
         annex_rows=[annex_row("AG/25/1", text="Support all farmers")]), {})
     (error,) = [e for e in errors if e["error_type"] == "JoinedRowTextMismatch"]
     assert error["context"]["action_id"] == f"{CAP25}#AG/25/1"
+
+
+def test_a_joined_row_differing_only_in_punctuation_spacing_or_case_is_not_logged():
+    _, errors = build_actions(anchored_records(
+        plan_rows=[font_row("AG/25/1", LATO_HEAVY, text="Support farmers, now.")],
+        annex_rows=[annex_row("AG/25/1", text="support  FARMERS now")]), {})
+    assert not [e for e in errors if e["error_type"] == "JoinedRowTextMismatch"]
+
+
+@pytest.mark.parametrize("plan_text,annex_text", [
+    ("Support Ireland", "Support reland"),
+    ("Support GPP", "Support Green Public Procurement"),
+])
+def test_a_joined_row_that_changes_letters_is_still_logged(plan_text, annex_text):
+    _, errors = build_actions(anchored_records(
+        plan_rows=[font_row("AG/25/1", LATO_HEAVY, text=plan_text)],
+        annex_rows=[annex_row("AG/25/1", text=annex_text)]), {})
+    assert [e["error_type"] for e in errors if e["error_type"] == "JoinedRowTextMismatch"] \
+        == ["JoinedRowTextMismatch"]
 
 
 # --- id variants ---------------------------------------------------------------

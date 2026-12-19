@@ -14,7 +14,7 @@ For each document in `clean_text/output.json`:
    - A header that matches an action column but whose column mapping (action vs date) is ambiguous is `ActionHeaderAmbiguous`; a header that matches but has a data row with an empty action cell is `UnclassifiedTable` — both informational, the table is skipped for extraction and a human can eyeball it in `errors.json`.
 2. Buckets the document: `dated-actions` (≥1 action table with a recognizable date column) > `undated-actions` (≥1 action table, none dated) > `no-action-tables`. The record carries `dated_table_count` and `undated_table_count` so a mixed document stays visible.
 3. Extracts each action row: the action column's cell is the action; the date column's cell (when the table is dated) is the target date; a stable `action_id` (`p010-t01-r01` — page, table index, row) is generated for the calendar to dedupe/reference. Optional columns (`LEAD`, `SUPPORT`, `OUTPUT`, …) are captured opportunistically as `{header: raw_text}` — raw text only, no interpretation. A blank header cell immediately after a reference header (for example a merged `Action Number` cell split across two physical columns) is mapped to that reference header, so references printed in either half are kept.
-4. Parses each target date raw-plus-structured: `raw_date` is always emitted; `year`/`quarter`/`month`/`day`/`precision`/`start`/`end` are filled only when a pattern matches confidently, otherwise null with a `DateParseError` logged. Nothing is silently dropped.
+4. Parses each target date raw-plus-structured: `raw_date` is always emitted; `year`/`quarter`/`month`/`day`/`precision`/`start`/`end` are filled only when a pattern matches confidently, otherwise null. A cell that matched no pattern logs `DateParseError` unless it is a quiet cell: a dash states no deadline, and a cell of one or more `Qn YYYY` tokens separated only by punctuation or whitespace, optionally followed by a status annotation (`Delayed`), is read confidently downstream; both keep their raw text with structured fields null and no error. Nothing is silently dropped.
 
 The action rows in `output.json` are consumed by `actions_pipeline`'s `resolve_action_identity` step and published as the `public-body-actions` dataset (which carries `public_body_id`, stable `action_id`s, and status history).
 
@@ -54,7 +54,7 @@ Each action's `action_id` is `p<page>-t<table>-r<row>` (page zero-padded to 3, t
 | `range` | `2026–2030` / `Q1 2026 – Q4 2027` | `start`/`end` only (`year`/`quarter` null — no single value) |
 | `annual` | `Annual`, `Annual campaigns` | none — open-ended, `start`/`end`/`year` null, no error |
 | `ongoing` | `Ongoing` | none — open-ended, `start`/`end`/`year` null, no error |
-| `null` | unrecognised text, e.g. `As soon as practicable` | none — `raw_date` kept, `DateParseError` logged |
+| `null` | unrecognised text, e.g. `As soon as practicable` / `Q3 2023 subject to funding` | none — `raw_date` kept, `DateParseError` logged (dashes and quiet quarter cells keep `null` without an error) |
 
 ## Notable files
 
@@ -63,7 +63,7 @@ Each action's `action_id` is `p<page>-t<table>-r<row>` (page zero-padded to 3, t
   | `error_type` | Scope | Cause |
   |---|---|---|
   | `UnclassifiedTable` | table, informational | Header contains an action column but at least one data row's action cell is empty; not confidently an action table |
-  | `DateParseError` | row, informational | Deadline cell non-empty but no pattern matched; `raw_date` kept, structured fields null |
+  | `DateParseError` | row, informational | Deadline cell non-empty but no pattern matched and it is not a dash or quiet quarter annotation; `raw_date` kept, structured fields null |
   | `ActionHeaderAmbiguous` | table, informational | Header matched an action column but the column mapping (action vs date) is ambiguous |
   | `ExtractActionsFailed` | document | Missing/corrupt upstream record; document skipped, batch continues |
 

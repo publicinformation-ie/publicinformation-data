@@ -35,6 +35,7 @@ import argparse
 import hashlib
 import re
 import sys
+import unicodedata
 from dataclasses import dataclass
 from datetime import datetime, timezone
 from pathlib import Path
@@ -556,8 +557,8 @@ def build_actions(plan_records, plan_meta, extras=None):
                 "reference_font": candidate["_reference_font"],
             })
             if (candidate["action_text_clean"] != anchor_action["action_text_clean"]
-                    and _normalise_text(candidate["action_text"])
-                    != _normalise_text(anchor_action["action_text"])):
+                    and _comparison_key(candidate["action_text"])
+                    != _comparison_key(anchor_action["action_text"])):
                 errors.append(_error_dict(
                     "JoinedRowTextMismatch",
                     "The anchored document prints different wording for an "
@@ -761,6 +762,16 @@ def _normalise_text(text) -> str:
     return " ".join(str(text or "").split())
 
 
+def _comparison_key(text) -> str:
+    """The shared wording-comparison key: NFKC, casefold, letters and digits.
+
+    Punctuation, spacing and case are presentation differences; a change in
+    letters or digits is a wording difference and stays a mismatch.
+    """
+    normalised = unicodedata.normalize("NFKC", str(text or "")).casefold()
+    return "".join(char for char in normalised if char.isalnum())
+
+
 _ATTACHED_SUB_RE = re.compile(r"^([A-Z]{2}/\d{2}/\d+)([A-Z])$")
 _SEGMENT_SUB_RE = re.compile(r"^([A-Z]{2}/\d{2}/\d+)/([A-Z])$")
 
@@ -879,9 +890,9 @@ def build_observations(report_records, actions, printed_forms=None):
 
             if is_annex:
                 reported = _normalise_text(raw.get("action_text"))
-                published = {_normalise_text(action.get("action_text")),
-                             _normalise_text(action.get("action_text_clean"))}
-                if reported and reported not in published:
+                published = {_comparison_key(action.get("action_text")),
+                             _comparison_key(action.get("action_text_clean"))}
+                if reported and _comparison_key(reported) not in published:
                     errors.append(_error_dict(
                         "ActionTextMismatch",
                         f"The annex text for {number!r} differs from the text "
