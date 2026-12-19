@@ -25,12 +25,12 @@ Two further jobs:
 4. Reads `lead`/`support`/`output` off the plan's own table columns (`column_value`, case-insensitive alias lookup — `extract_actions` keys `columns` with `normalize_text`, not `normalize_header`, so keys keep source casing like `LEAD`/`OWNER`).
 5. Joins every `role: report` document's observations (`extract_action_status/output.json`) onto their action via the report's own `reports_on` + the observation's `action_number`. An observation naming an unknown plan, or a number with no match in that plan, is `UnresolvedActionNumber` — skipped, never attached to a neighbour.
    - **Annex observations** (`extract_annex_status`, `report_format: annex-xlsx`) are attributed by the observation's own declared reference to a plan listed in the report's `reports_on` (a list or one slug). If several listed plans declare it, the plan whose edition year equals the reference's code year wins when exactly one does. There is no fallback to the observing report's own plan: no listed plan declares it → `UnattributableObservation`; an unbreakable tie, or a multi-plan report observing a bare ordinal → `AmbiguousAttribution`. Both are excluded and logged.
-   - `ActionTextMismatch` is a non-blocking warning: the annex action text (whitespace-normalised) differs from the plan's text; the observation still publishes.
+   - `ActionTextMismatch` is a non-blocking warning: the annex action text differs from the plan's text after ignoring punctuation, spacing and case (the shared comparison key NFKC-normalises, casefolds and keeps letters and digits only); the observation still publishes.
 6. For the *earliest* report mentioning each action, compares its reported deadline against the action's original deadline. A mismatch is `DeadlineDivergedAtFirstReport` — informational, not a fault: the first reported deadline can be earlier or later than the plan's, which is exactly the kind of row this dataset exists to surface.
 
 ## Anchors, annex membership and joined rows
 
-A Plan chapter table and an annex can print the same action. A document names the other with `action_anchor` in `documents.yml`. The anchor's rows always mint, so a published identity never moves when an anchor is added later. A row of the anchored document whose reference the anchor already declares is a **joined row**. It mints no action and is published only in `output.json` `joined_rows` (and later in `actions.json`). The rows the anchor does not declare mint under the anchored document's own slug (`climate-action-plan-2025#AG/25/6`). A missing anchor is `AnchorNotPublished`. An anchor that has an anchor itself is `AnchorIsAnchored`. The wording of a joined row can differ from the anchor's: `JoinedRowTextMismatch` logs it. Both texts stay.
+A Plan chapter table and an annex can print the same action. A document names the other with `action_anchor` in `documents.yml`. The anchor's rows always mint, so a published identity never moves when an anchor is added later. A row of the anchored document whose reference the anchor already declares is a **joined row**. It mints no action and is published only in `output.json` `joined_rows` (and later in `actions.json`). The rows the anchor does not declare mint under the anchored document's own slug (`climate-action-plan-2025#AG/25/6`). A missing anchor is `AnchorNotPublished`. An anchor that has an anchor itself is `AnchorIsAnchored`. The wording of a joined row can differ from the anchor's: `JoinedRowTextMismatch` logs it when they differ after ignoring punctuation, spacing and case with the same comparison key as `ActionTextMismatch`. Both texts stay.
 
 Every action carries `in_annex` and `in_annex_source`. The order of precedence is:
 
@@ -88,13 +88,13 @@ A legacy reprint (an annex row whose delivery year is earlier than its edition) 
 | `UnresolvedActionNumber` | plan action / observation | No leading ordinal on a plan action cell, or an observation's `action_number` (under its report's `reports_on`) matches no plan action; skipped, never guessed onto a neighbour |
 | `DateParseError` | plan action | A non-empty timeline cell yielded no confident deadline; raw text kept, structured fields null |
 | `AnchorNotPublished` / `AnchorIsAnchored` | document | The `action_anchor` names no published document, or one with an anchor of its own; no row is joined |
-| `JoinedRowTextMismatch` | joined row | The anchored document words the action differently; non-blocking |
+| `JoinedRowTextMismatch` | joined row | The anchored document words the action differently after ignoring punctuation, spacing and case; non-blocking |
 | `AnnexMembershipDisagreement` | plan action | Marker font and anchor disagree; non-blocking, the anchor decides |
 | `AnnexMarkerUnusable` | document | `annex_marker_font` marks every row or none; `in_annex` stays empty |
 | `UnmappedSectorPrefix` | plan action | The reference prefix is not in `cap_sectors.yml`; `sector` is null |
 | `DueDateDisagreement` | reprint | A legacy reprint states a different due date than the original edition; both are kept |
 | `OutOfEditionReference` | plan action | A row prints a reference from an earlier edition; excluded from this edition and handed to the reprint path |
-| `ActionTextMismatch` | annex observation | The report annex action text differs from the plan's published text; non-blocking, the observation still publishes |
+| `ActionTextMismatch` | annex observation | The report annex action text differs from the plan's published text after ignoring punctuation, spacing and case; non-blocking, the observation still publishes |
 | `UnresolvedReprintTarget` | legacy reprint | The reprint's reference matches no published action; no reprint recorded |
 | `AmbiguousReprintTarget` | legacy reprint | The reference matches several actions and the reference year does not name exactly one; no reprint recorded |
 | `DeadlineDivergedAtFirstReport` | observation | Informational only — the earliest report's deadline for an action differs from the plan's original deadline, i.e. the first reported deadline was earlier or later than the plan's |

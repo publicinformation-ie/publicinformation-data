@@ -215,13 +215,13 @@ def test_the_shipped_file_records_six_reviewed_candidates():
     assert {(e["action_id"], e["report_slug"], e["disposition"], e["reviewed_on"])
             for e in entries} == {
         ("climate-action-plan-2023-annex-of-actions#GV/23/8",
-         "climate-action-plan-2024-q1-q2-progress-report", "curated_edge", "2026-12-19"),
+         "climate-action-plan-2024-q1-q2-progress-report", "curated_edge", "2026-12-18"),
         ("climate-action-plan-2023-annex-of-actions#TR/23/46",
-         "climate-action-plan-2025-q1-progress-report", "curated_edge", "2026-12-19"),
+         "climate-action-plan-2025-q1-progress-report", "curated_edge", "2026-12-18"),
         ("climate-action-plan-2024-annex-of-actions#TR/24/22",
-         "climate-action-plan-2026-q1-q2-legacy-progress-report", "curated_edge", "2026-12-19"),
+         "climate-action-plan-2026-q1-q2-legacy-progress-report", "curated_edge", "2026-12-18"),
         ("climate-action-plan-2024-annex-of-actions#TR/24/25",
-         "climate-action-plan-2026-q1-q2-legacy-progress-report", "curated_edge", "2026-12-19"),
+         "climate-action-plan-2026-q1-q2-legacy-progress-report", "curated_edge", "2026-12-18"),
         ("climate-action-plan-2025-annex-of-actions#TR/25/3",
          "climate-action-plan-2025-q4-progress-report", "no_successor", "2026-12-18"),
         ("climate-action-plan-2025-annex-of-actions#TR/25/3",
