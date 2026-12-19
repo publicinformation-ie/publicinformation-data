@@ -34,13 +34,14 @@ Run the test suite with `uv run pytest pipelines/actions_pipeline/tests -q`.
 
 ## `errors.json` triage
 
-Every step writes `errors.json` (truncated to `[]` at the start of each run), tagged by `error_type`. `resolve_action_identity` logs the first three error types and `extract_relationships` logs the last two (see each step's README for the full table):
+Every step writes `errors.json` (truncated to `[]` at the start of each run), tagged by `error_type`. `resolve_action_identity` logs the text-mismatch types and `extract_relationships` logs the relationship types (see each step's README for the full table):
 
 | `error_type` | Cause |
 |---|---|
 | `UnresolvedActionNumber` | A plan action cell has no leading ordinal, or a report observation's action number matches no plan action |
 | `DateParseError` | A plan action's timeline cell is non-empty but yields no confident deadline |
 | `DeadlineDivergedAtFirstReport` | Informational — the earliest report's deadline for an action already differs from the plan's original deadline |
+| `JoinedRowTextMismatch` / `ActionTextMismatch` | Informational — plan/annex or plan/report wording differs after ignoring punctuation, spacing and case; suppressed when `action_text_reviews.yml` records an exact-text disposition |
 | `RelationshipCandidate` | Informational, any count — a narrative continuity phrase detected in report prose; logged for a human to review and promote into `action_relationships.yml` unless a `reviewed_candidates` disposition covers that action and report, never auto-published (see [`extract_relationships`'s README](steps/extract_relationships/README.md)) |
 | `RedirectTargetUnresolved` | A plan row's delivery-steps cell names an explicit `reported under` / `delivered through` target reference that resolves to no published action; logged and no edge published |
 

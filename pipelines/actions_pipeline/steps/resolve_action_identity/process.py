@@ -51,6 +51,12 @@ from action_references import (  # noqa: E402
     edition_year,
     parse_reference,
 )
+from text_reviews import (  # noqa: E402
+    TEXT_REVIEWS_PATH,
+    filter_text_mismatches,
+    load_text_reviews,
+    mismatch_key,
+)
 
 STEP_NAME = "resolve_action_identity"
 
@@ -566,7 +572,9 @@ def build_actions(plan_records, plan_meta, extras=None):
                     "kept, the anchor's identity is published.",
                     {"action_id": anchor_action["action_id"],
                      "source_slug": slug, "anchor_slug": anchor,
-                     "action_number": declared}))
+                     "action_number": declared,
+                     "joined_text": _normalise_text(candidate.get("action_text")),
+                     "anchor_text": _normalise_text(anchor_action.get("action_text"))}))
         candidates[slug] = keep
         annex_refs.setdefault(plan_side, set()).update(matched)
         anchored_plans.add(plan_side)
@@ -1023,6 +1031,21 @@ def main():
     actions, action_errors = build_actions(plan_records, _plan_meta(documents), extras)
     observations, observation_errors = build_observations(
         report_records, actions, extras["printed_forms"])
+
+    # Suppress text differences the owner already reviewed, keyed to the
+    # exact texts; validate the curated entries against the whole corpus so a
+    # stale, duplicate or malformed entry is process-fatal.
+    all_step_errors = action_errors + observation_errors
+    current_identities = {
+        (key[0], key[1], key[2])
+        for error in all_step_errors
+        if (key := mismatch_key(error)) is not None
+    }
+    reviews = load_text_reviews(
+        TEXT_REVIEWS_PATH, {action["action_id"] for action in actions},
+        current_identities=current_identities)
+    action_errors = filter_text_mismatches(action_errors, reviews)
+    observation_errors = filter_text_mismatches(observation_errors, reviews)
     apply_id_variants(actions, extras["printed_forms"])
 
     append_errors(step_dir, action_errors + observation_errors)

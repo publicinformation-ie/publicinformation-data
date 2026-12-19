@@ -84,7 +84,7 @@ def _read_raw(path):
     return raw
 
 
-def _parse_edges(path, raw, known_action_ids) -> list:
+def _parse_edges(path, raw, known_action_ids) -> tuple:
     entries = raw.get("relationships")
     if entries is None:
         entries = []
@@ -92,6 +92,7 @@ def _parse_edges(path, raw, known_action_ids) -> list:
         raise InvalidRelationshipFile(f"{path} 'relationships' must be a list")
 
     edges = []
+    late = []
     seen = set()
     for index, entry in enumerate(entries):
         where = f"{path} entry {index}"
@@ -150,7 +151,7 @@ def _parse_edges(path, raw, known_action_ids) -> list:
                 f"{where} is missing 'evidence'; a curated claim must say what "
                 f"it is based on")
 
-        edges.append({
+        edge = {
             "from_action_id": source,
             "to_action_id": target_id,
             "to_plan_hint": hint,
@@ -160,9 +161,18 @@ def _parse_edges(path, raw, known_action_ids) -> list:
             "method": "curated",
             "asserted_in": entry.get("asserted_in") or path.name,
             "evidence": str(evidence),
-        })
+        }
+        edges.append(edge)
+        # An optional reviewed_on marks a newer curated edge that must be
+        # emitted after the auto-extracted redirect edges, so already-published
+        # positional relationship ids never move. Legacy entries without it
+        # keep their original place before the redirects.
+        reviewed_on = entry.get("reviewed_on")
+        if reviewed_on is not None:
+            late.append((_iso_date(reviewed_on, where), index, edge))
 
-    return edges
+    late_edges = [edge for _, _, edge in sorted(late, key=lambda item: (item[0], item[1]))]
+    return edges, late_edges
 
 
 def _parse_reviews(path, raw, known_action_ids, edges) -> list:
@@ -295,31 +305,35 @@ def _parse_reviewed_candidates(path, raw, known_action_ids, edges, reviews,
 def load_relationship_file(path, known_action_ids, *, candidates=None) -> dict:
     """Load and strictly validate all three curated lists.
 
-    Returns `{"relationships": [...], "reviewed_without_successor": [...],
-    "reviewed_candidates": [...]}`. `path` may be None or a missing file — an
+    Returns `{"relationships": [...], "late_relationships": [...],
+    "reviewed_without_successor": [...], "reviewed_candidates": [...]}`.
+    `late_relationships` are the curated edges marked with `reviewed_on`
+    (ordered by review date, then file order), which `extract_relationships`
+    emits after the redirect edges. `path` may be None or a missing file — an
     absent curated file is valid and means no curated edges or review records.
     `candidates` is the set of `(action_id, report_slug)` pairs that currently
     yield a `RelationshipCandidate`; a disposition for any other pair is stale
     and fatal.
     """
     if path is None:
-        return {"relationships": [], "reviewed_without_successor": [],
-                "reviewed_candidates": []}
+        return {"relationships": [], "late_relationships": [],
+                "reviewed_without_successor": [], "reviewed_candidates": []}
     path = Path(path)
     if not path.exists():
-        return {"relationships": [], "reviewed_without_successor": [],
-                "reviewed_candidates": []}
+        return {"relationships": [], "late_relationships": [],
+                "reviewed_without_successor": [], "reviewed_candidates": []}
     raw = _read_raw(path)
     allowed = {"relationships", "reviewed_without_successor", "reviewed_candidates"}
     unknown = sorted(set(raw) - allowed)
     if unknown:
         raise InvalidRelationshipFile(
             f"{path} has unknown top-level key(s) {unknown}; allowed: {sorted(allowed)}")
-    edges = _parse_edges(path, raw, known_action_ids)
+    edges, late_edges = _parse_edges(path, raw, known_action_ids)
     reviews = _parse_reviews(path, raw, known_action_ids, edges)
     reviewed_candidates = _parse_reviewed_candidates(
         path, raw, known_action_ids, edges, reviews, candidates)
-    return {"relationships": edges, "reviewed_without_successor": reviews,
+    return {"relationships": edges, "late_relationships": late_edges,
+            "reviewed_without_successor": reviews,
             "reviewed_candidates": reviewed_candidates}
 
 
@@ -336,7 +350,8 @@ def load_relationships(path, known_action_ids) -> list:
     if not path.exists():
         return []
     raw = _read_raw(path)
-    return _parse_edges(path, raw, known_action_ids)
+    edges, _ = _parse_edges(path, raw, known_action_ids)
+    return edges
 
 
 def load_reviewed_without_successor(path, known_action_ids, *, candidates=None) -> list:

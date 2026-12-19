@@ -213,14 +213,16 @@ def redirect_edges(actions) -> tuple:
     return edges, errors
 
 
-def append_redirects(edges, redirects) -> list:
-    """Append redirect edges after every other relationship type.
+def append_redirects(edges, redirects, late_curated=()) -> list:
+    """Append redirect edges, then curated edges reviewed after them.
 
     Relationship JSON-LD `@id`s are positional (`action-relationship/<n>`), so
-    new redirect edges must come after existing edges: that keeps every existing
-    edge at its published position and id.
+    new redirect edges must come after existing edges, and any curated edge
+    added after the redirect batch (marked with `reviewed_on`) comes after the
+    redirects too. That keeps every already-published edge at its position and
+    id, and holds for the next curated edge added later.
     """
-    return [*edges, *redirects]
+    return [*edges, *redirects, *late_curated]
 
 
 def section_edges(actions, nodes, plan_slug) -> list:
@@ -478,6 +480,9 @@ def main():
         RELATIONSHIPS_PATH, {action["action_id"] for action in actions},
         candidates=candidate_pairs(observations))
     curated = loaded["relationships"]
+    late_curated = loaded.get("late_relationships") or []
+    late_ids = {id(edge) for edge in late_curated}
+    early_curated = [edge for edge in curated if id(edge) not in late_ids]
     dispositions = {(entry["action_id"], entry["report_slug"])
                     for entry in loaded["reviewed_candidates"]}
 
@@ -503,13 +508,15 @@ def main():
 
     observation_edges, observation_errors = build_edges(
         [], actions, observations, [], "", hint_slugs=PLAN_HINT_SLUGS,
-        curated=curated, dispositions=dispositions)
+        curated=early_curated, dispositions=dispositions)
     edges.extend(observation_edges)
     errors.extend(observation_errors)
 
     # Append after all other edges so existing published relationship ids keep
-    # their positions (the JSON-LD ids are positional).
-    edges = append_redirects(edges, redirects)
+    # their positions (the JSON-LD ids are positional): legacy curated edges
+    # stay where they were, redirects follow them, and curated edges marked
+    # reviewed_on come after the redirects.
+    edges = append_redirects(edges, redirects, late_curated)
 
     by_method = {}
     for edge in edges:

@@ -1,0 +1,439 @@
+# Hand-reviewed dispositions for action-text differences.
+#
+# `resolve_action_identity` logs `JoinedRowTextMismatch` (an anchored
+# plan chapter row prints different wording from its annex anchor) and
+# `ActionTextMismatch` (a report annex prints different wording from the
+# plan). Each entry below records the owner's accepted disposition for
+# one exact difference, reviewed against the source documents.
+#
+# Validated strictly (see text_reviews.py): a malformed, duplicate,
+# unknown-action or stale entry is process-fatal. An entry is keyed to
+# error_type + action_id + source_slug AND both exact texts: if either
+# text changes, or a new report raises the difference, it is logged
+# again. `disposition` is one of source_error, wording_change,
+# wrong_pairing or unsure.
+text_reviews:
+  - error_type: JoinedRowTextMismatch
+    action_id: climate-action-plan-2024-annex-of-actions#RE/24/2
+    source_slug: climate-action-plan-2024
+    source_text: "Establish a new Climate Science and Policy Analysis Unit within the EPA’s Climate Change Programme"
+    plan_text: "Establish a new Climate Science & Policy Analysis unit within the EPA’s Climate Change Programme"
+    disposition: wording_change
+    reason: "same commitment, \"&\" and lower-case \"unit\""
+    reviewed_on: "2026-12-19"
+  - error_type: JoinedRowTextMismatch
+    action_id: climate-action-plan-2024-annex-of-actions#RE/24/3
+    source_slug: climate-action-plan-2024
+    source_text: "Publish 2030+ Roadmap to determine pathways to deploy offshore/ ocean energy technology"
+    plan_text: "Publish 2030+ Roadmap to determine pathways to deploy offshore/ocean technology"
+    disposition: wording_change
+    reason: "annex drops \"energy\""
+    reviewed_on: "2026-12-19"
+  - error_type: JoinedRowTextMismatch
+    action_id: climate-action-plan-2024-annex-of-actions#PW/24/3
+    source_slug: climate-action-plan-2024
+    source_text: "Establish a Sustainable Food and Agriculture Working Group, for the purpose of addressing the currently unallocated emission savings"
+    plan_text: "Establish a Sustainable Food and Agriculture Working Group, for purpose of addressing the currently unallocated emission savings"
+    disposition: wording_change
+    reason: "drops \"the\""
+    reviewed_on: "2026-12-19"
+  - error_type: JoinedRowTextMismatch
+    action_id: climate-action-plan-2024-annex-of-actions#BE/24/1
+    source_slug: climate-action-plan-2024
+    source_text: "Development of regulations and DEAP to effectively ban fossil fuel boilers in new dwellings and those undergoing major renovation where practical"
+    plan_text: "Development of regulations and Dwelling Energy Assessment Procedure (DEAP) to effectively ban fossil fuel boilers in new dwellings and those undergoing major renovation where practical"
+    disposition: wording_change
+    reason: "annex spells out DEAP"
+    reviewed_on: "2026-12-19"
+  - error_type: JoinedRowTextMismatch
+    action_id: climate-action-plan-2024-annex-of-actions#BE/24/11
+    source_slug: climate-action-plan-2024
+    source_text: "Promotion of initiatives and initiatives aimed at reducing residential energy consumption"
+    plan_text: "Promotion of initiatives aimed at reducing residential energy consumption"
+    disposition: source_error
+    reason: "chapter repeats \"initiatives\"; printed in CAP24 PDF, not extraction"
+    reviewed_on: "2026-12-19"
+  - error_type: JoinedRowTextMismatch
+    action_id: climate-action-plan-2024-annex-of-actions#TR/24/14
+    source_slug: climate-action-plan-2024
+    source_text: "Continue investment in passenger and freight rail, informed by outcomes of All Island Strategic Rail Review"
+    plan_text: "Continue investment in passenger and freight rail, informed by outcomes of All- Island Strategic Rail Review (SRR)"
+    disposition: wording_change
+    reason: "adds \"(SRR)\" and hyphen"
+    reviewed_on: "2026-12-19"
+  - error_type: JoinedRowTextMismatch
+    action_id: climate-action-plan-2024-annex-of-actions#AG/24/10
+    source_slug: climate-action-plan-2024
+    source_text: "Review and identify measures from the Teagasc 2023 MACC that can contribute to reducing emissions from nitrogen fertiliser and incorporate them into the Climate Action Plan"
+    plan_text: "Develop a detailed implementation plan for the translation of the Teagasc 2023 MACC and incorporation where appropriate into the Climate Action Plan"
+    disposition: unsure
+    reason: "texts look swapped with the other action (see Summary); keep both as printed"
+    reviewed_on: "2026-12-19"
+  - error_type: JoinedRowTextMismatch
+    action_id: climate-action-plan-2024-annex-of-actions#AG/24/16
+    source_slug: climate-action-plan-2024
+    source_text: "Develop a system for the monitoring and reporting of methane reducing feed ingredients"
+    plan_text: "Develop a system for the monitoring and reporting of methane reducing feed and manure ingredients"
+    disposition: wording_change
+    reason: "annex adds \"and manure\""
+    reviewed_on: "2026-12-19"
+  - error_type: JoinedRowTextMismatch
+    action_id: climate-action-plan-2024-annex-of-actions#LU/24/1
+    source_slug: climate-action-plan-2024
+    source_text: "Implement the new Forest Strategy and Implementation Plan, including the Forestry Programme 2023- 2027"
+    plan_text: "Implement the new Forest Strategy and Implementation Plan, including Forestry Programme 2023- 2027"
+    disposition: wording_change
+    reason: "annex drops \"the\""
+    reviewed_on: "2026-12-19"
+  - error_type: JoinedRowTextMismatch
+    action_id: climate-action-plan-2024-annex-of-actions#LU/24/4
+    source_slug: climate-action-plan-2024
+    source_text: "Develop a detailed implementation plan for new and existing MACC 2023 measures"
+    plan_text: "Review the proposed measures detailed in the Teagasc MACC to determine which actions are possible to deliver sustainably across all land use types"
+    disposition: unsure
+    reason: "texts look swapped with the other action (see Summary); keep both as printed"
+    reviewed_on: "2026-12-19"
+  - error_type: JoinedRowTextMismatch
+    action_id: climate-action-plan-2025-annex-of-actions#EL/25/2
+    source_slug: climate-action-plan-2025
+    source_text: "Publish Long Duration Energy Storage Procurement recommendations paper."
+    plan_text: "Publish Long Duration Energy Storage (LDES) Procurement recommendations paper"
+    disposition: wording_change
+    reason: "adds \"(LDES)\""
+    reviewed_on: "2026-12-19"
+  - error_type: JoinedRowTextMismatch
+    action_id: climate-action-plan-2025-annex-of-actions#EL/25/3
+    source_slug: climate-action-plan-2025
+    source_text: "Develop a data sharing framework regarding Low Carbon Technologies connected to the electricity grid."
+    plan_text: "Develop a data sharing framework regarding Low Carbon Technologies (LCT) connected to the electricity grid"
+    disposition: wording_change
+    reason: "adds \"(LCT)\""
+    reviewed_on: "2026-12-19"
+  - error_type: JoinedRowTextMismatch
+    action_id: climate-action-plan-2025-annex-of-actions#IN/25/3
+    source_slug: climate-action-plan-2025
+    source_text: "CCUS Task Force, under the joint leadership of the DECC and the DETE to progress work programme."
+    plan_text: "CCUS Task Force, under the joint leadership of the DECC and DETE to progress work programme"
+    disposition: wording_change
+    reason: "drops second \"the\""
+    reviewed_on: "2026-12-19"
+  - error_type: JoinedRowTextMismatch
+    action_id: climate-action-plan-2025-annex-of-actions#TR/25/16
+    source_slug: climate-action-plan-2025
+    source_text: "Procurement Strategy for Shared Ireland Fund (SIF) Eastern Green Hydrogen Corridor Demonstrator Project."
+    plan_text: "Procurement Strategy for Shared Island Fund (SIF) Eastern Green Hydrogen Corridor Demonstrator Project"
+    disposition: source_error
+    reason: "chapter prints wrong fund name \"Ireland\"; printed in CAP25 PDF, not extraction"
+    reviewed_on: "2026-12-19"
+  - error_type: JoinedRowTextMismatch
+    action_id: climate-action-plan-2025-annex-of-actions#AG/25/1
+    source_slug: climate-action-plan-2025
+    source_text: "Launch a 60% grant-aided Nutrient Storage Scheme to reduce reliance on chemical fertiliser."
+    plan_text: "Launch a 60% grant- aided Nutrient Storage Scheme to support reduced reliance on chemical fertiliser"
+    disposition: wording_change
+    reason: "same commitment, reworded"
+    reviewed_on: "2026-12-19"
+  - error_type: JoinedRowTextMismatch
+    action_id: climate-action-plan-2025-annex-of-actions#LU/25/1
+    source_slug: climate-action-plan-2025
+    source_text: "Delivery of Phase 2 of the Land Use Review to Government and update on progress towards Phase 1 recommendations."
+    plan_text: "Delivery of Phase 2 of the Land Use Review by end of Q1 2025 and update on progress towards Phase 1 recommendations"
+    disposition: wording_change
+    reason: "annex states the deadline in the text"
+    reviewed_on: "2026-12-19"
+  - error_type: JoinedRowTextMismatch
+    action_id: climate-action-plan-2025-annex-of-actions#AD/25/2
+    source_slug: climate-action-plan-2025
+    source_text: "Develop Sectoral Adaptation Plan for the Tourism Sector."
+    plan_text: "Develop Sectoral Climate Adaptation Plan for the Tourism Sector"
+    disposition: wording_change
+    reason: "annex adds \"Climate\""
+    reviewed_on: "2026-12-19"
+  - error_type: JoinedRowTextMismatch
+    action_id: climate-action-plan-2025-annex-of-actions#AD/25/3
+    source_slug: climate-action-plan-2025
+    source_text: "Develop Sectoral Adaptation Plan for the Biodiversity sector."
+    plan_text: "Develop Sectoral Adaptation Plan for Biodiversity sector"
+    disposition: wording_change
+    reason: "drops \"the\" and full stop"
+    reviewed_on: "2026-12-19"
+  - error_type: JoinedRowTextMismatch
+    action_id: climate-action-plan-2025-annex-of-actions#AD/25/4
+    source_slug: climate-action-plan-2025
+    source_text: "Develop Sectoral Adaptation Plan for the Water Quality sector."
+    plan_text: "Develop Sectoral Adaptation Plan for Water Quality sector"
+    disposition: wording_change
+    reason: "drops \"the\" and full stop"
+    reviewed_on: "2026-12-19"
+  - error_type: JoinedRowTextMismatch
+    action_id: climate-action-plan-2025-annex-of-actions#AD/25/5
+    source_slug: climate-action-plan-2025
+    source_text: "Develop Sectoral Adaptation Plan for the Communications Network sector."
+    plan_text: "Develop Sectoral Adaptation Plan for Communications Network sector"
+    disposition: wording_change
+    reason: "drops \"the\" and full stop"
+    reviewed_on: "2026-12-19"
+  - error_type: JoinedRowTextMismatch
+    action_id: climate-action-plan-2025-annex-of-actions#AD/25/6
+    source_slug: climate-action-plan-2025
+    source_text: "Develop Sectoral Adaptation Plan for the Electricity and Gas Networks sector."
+    plan_text: "Develop Sectoral Adaptation Plan for Electricity and Gas Networks sector"
+    disposition: wording_change
+    reason: "drops \"the\" and full stop"
+    reviewed_on: "2026-12-19"
+  - error_type: JoinedRowTextMismatch
+    action_id: climate-action-plan-2025-annex-of-actions#AD/25/7
+    source_slug: climate-action-plan-2025
+    source_text: "Develop Sectoral Adaptation Plan for the Flood Risk Management sector."
+    plan_text: "Develop Sectoral Adaptation Plan for Flood Risk Management sector"
+    disposition: wording_change
+    reason: "drops \"the\" and full stop"
+    reviewed_on: "2026-12-19"
+  - error_type: JoinedRowTextMismatch
+    action_id: climate-action-plan-2025-annex-of-actions#AD/25/8
+    source_slug: climate-action-plan-2025
+    source_text: "Develop Sectoral Adaptation Plan for the Transport Infrastructure sector."
+    plan_text: "Develop Sectoral Adaptation Plan for Transport Infrastructure sector"
+    disposition: wording_change
+    reason: "drops \"the\" and full stop"
+    reviewed_on: "2026-12-19"
+  - error_type: JoinedRowTextMismatch
+    action_id: climate-action-plan-2025-annex-of-actions#AD/25/10
+    source_slug: climate-action-plan-2025
+    source_text: "Develop Sectoral Adaptation Plan for the Built and Archaeological Heritage sector."
+    plan_text: "Develop Sectoral Adaptation Plan for Built and Archaeological Heritage sector"
+    disposition: wording_change
+    reason: "drops \"the\" and full stop"
+    reviewed_on: "2026-12-19"
+  - error_type: JoinedRowTextMismatch
+    action_id: climate-action-plan-2025-annex-of-actions#AD/25/11
+    source_slug: climate-action-plan-2025
+    source_text: "Develop Sectoral Adaptation Plan for the Health sector."
+    plan_text: "Develop Sectoral Adaptation Plan for Health sector"
+    disposition: wording_change
+    reason: "drops \"the\" and full stop"
+    reviewed_on: "2026-12-19"
+  - error_type: JoinedRowTextMismatch
+    action_id: climate-action-plan-2025-annex-of-actions#AD/25/12
+    source_slug: climate-action-plan-2025
+    source_text: "Develop Sectoral Adaptation Plan for the Agriculture sector."
+    plan_text: "Develop Sectoral Adaptation Plan for Agriculture sector"
+    disposition: wording_change
+    reason: "drops \"the\" and full stop"
+    reviewed_on: "2026-12-19"
+  - error_type: JoinedRowTextMismatch
+    action_id: climate-action-plan-2025-annex-of-actions#AD/25/13
+    source_slug: climate-action-plan-2025
+    source_text: "Develop Sectoral Adaptation Plan for the Forestry sector."
+    plan_text: "Develop Sectoral Adaptation Plan for Forestry sector"
+    disposition: wording_change
+    reason: "drops \"the\" and full stop"
+    reviewed_on: "2026-12-19"
+  - error_type: JoinedRowTextMismatch
+    action_id: climate-action-plan-2025-annex-of-actions#AD/25/14
+    source_slug: climate-action-plan-2025
+    source_text: "Develop Sectoral Adaptation Plan for the Seafood sector."
+    plan_text: "Develop Sectoral Adaptation Plan for Seafood sector"
+    disposition: wording_change
+    reason: "drops \"the\" and full stop"
+    reviewed_on: "2026-12-19"
+  - error_type: ActionTextMismatch
+    action_id: climate-action-plan-2023-annex-of-actions#CZ/23/3/A
+    source_slug: climate-action-plan-2023-q1-progress-report
+    source_text: "Deliver the National Dialogue on Climate Action (NDCA)"
+    plan_text: "Deliver the National Dialogue on Climate Action"
+    disposition: wording_change
+    reason: "annex adds \"(NDCA)\""
+    reviewed_on: "2026-12-19"
+  - error_type: ActionTextMismatch
+    action_id: climate-action-plan-2023-annex-of-actions#PS/23/12/A
+    source_slug: climate-action-plan-2023-q1-progress-report
+    source_text: "Support implementation of Green Public Procurment (GPP) in public sector"
+    plan_text: "Support implementation of GPP in public sector"
+    disposition: wording_change
+    reason: "annex spells out GPP (and misspells \"Procurment\")"
+    reviewed_on: "2026-12-19"
+  - error_type: ActionTextMismatch
+    action_id: climate-action-plan-2023-annex-of-actions#AD/23/11
+    source_slug: climate-action-plan-2023-q4-progress-report
+    source_text: "Incorporate adaptation to climate change in the ongoing programme of renewal and maintenance by EirGrid, ESB Networks and Gas Networks Ireland"
+    plan_text: "Incorporate adaptation to climate change in the ongoing programme of renewal and maintenance by EirGrid, ESB Networks and Gas Networks reland"
+    disposition: source_error
+    reason: "plan PDF prints \"reland\" (missing I); printed, not extraction"
+    reviewed_on: "2026-12-19"
+  - error_type: ActionTextMismatch
+    action_id: climate-action-plan-2023-annex-of-actions#AD/23/8/A
+    source_slug: climate-action-plan-2023-q4-progress-report
+    source_text: "Make TRANSLATE the national standard set of climate projections"
+    plan_text: "Develop Climate Ireland portal as Ireland’s climate information platform as part of the NFCS"
+    disposition: source_error
+    reason: "workbook prints another action's text against AD/23/8/A"
+    reviewed_on: "2026-12-19"
+  - error_type: ActionTextMismatch
+    action_id: climate-action-plan-2023-annex-of-actions#AD/23/8/B
+    source_slug: climate-action-plan-2023-q4-progress-report
+    source_text: "Make TRANSLATE the national standard set of climate projections"
+    plan_text: "Develop Climate Ireland portal as Ireland’s climate information platform as part of the NFCS"
+    disposition: source_error
+    reason: "workbook prints another action's text against AD/23/8/B"
+    reviewed_on: "2026-12-19"
+  - error_type: ActionTextMismatch
+    action_id: climate-action-plan-2023-annex-of-actions#BE/23/19
+    source_slug: climate-action-plan-2023-q4-progress-report
+    source_text: "Host CPD programmes aimed at developing expertise for practising engineers in the area of Climate Action: Environmental Essentials for Engineering Projects and Retrofitting Domestic Buildings for Energy Efficiency"
+    plan_text: "Host CPD programmes aimed at developing expertise for practisng engineers in the area of Climate Action: Environmental Essentials for Engineering Projects and Retrofitting Domestic Buildings for Energy Efficiency"
+    disposition: source_error
+    reason: "plan PDF prints \"practisng\" (missing i); printed, not extraction"
+    reviewed_on: "2026-12-19"
+  - error_type: ActionTextMismatch
+    action_id: climate-action-plan-2023-annex-of-actions#LU/23/15
+    source_slug: climate-action-plan-2023-q4-progress-report
+    source_text: "Continue to restore and rehabilitate former peaE78:K79 production lands. Impact of activities on carbon emissions assessed using a network of flux towers, hydrometric stations and strategic flux chambers from representative ecologies"
+    plan_text: "Continue to restore and rehabilitate former peatland production lands. Impact of activities on carbon emissions assessed using a network of flux towers, hydrometric stations and strategic flux chambers from representative ecologies"
+    disposition: source_error
+    reason: "workbook cell is literally damaged (`peaE78:K79`), plan prints \"peatland\""
+    reviewed_on: "2026-12-19"
+  - error_type: ActionTextMismatch
+    action_id: climate-action-plan-2023-annex-of-actions#PS/23/12/C
+    source_slug: climate-action-plan-2023-q4-progress-report
+    source_text: "Relevant bodies shall, where practicable, ensure private sector investment is consistent with the Government’s Sectoral Emission Ceilings"
+    plan_text: "Support implementation of GPP in public sector"
+    disposition: source_error
+    reason: "workbook prints another action's text against PS/23/12/C"
+    reviewed_on: "2026-12-19"
+  - error_type: ActionTextMismatch
+    action_id: climate-action-plan-2024-annex-of-actions#PS/24/5
+    source_slug: climate-action-plan-2024-q1-q2-progress-report
+    source_text: "Monitor implementation of commitments in Commercial Semi-State Climate Action Framework and report to DECC on an biannual basis"
+    plan_text: "Monitor implementation of commitments in Commercial Semi-State Climate Action Framework and report to DECC on a biannual basis"
+    disposition: source_error
+    reason: "workbook typo \"an biannual\""
+    reviewed_on: "2026-12-19"
+  - error_type: ActionTextMismatch
+    action_id: climate-action-plan-2024-annex-of-actions#CE/24/1
+    source_slug: climate-action-plan-2024-q3-q4-progress-report
+    source_text: "Develop a new levy on single-use packaging for disposable cups for cold drinks"
+    plan_text: "Develop a new levy on single-use packaging, focusing on disposable cups for cold drinks"
+    disposition: wording_change
+    reason: "same commitment, shortened wording"
+    reviewed_on: "2026-12-19"
+  - error_type: ActionTextMismatch
+    action_id: climate-action-plan-2024-annex-of-actions#EL/24/5
+    source_slug: climate-action-plan-2025-q1-progress-report
+    source_text: "Develop Revised Wind Energy Development Guidelines for onshore wind"
+    plan_text: "Publish Revised Wind Energy Development Guidelines for onshore wind"
+    disposition: wording_change
+    reason: "same commitment, \"Develop\" vs \"Publish\""
+    reviewed_on: "2026-12-19"
+  - error_type: ActionTextMismatch
+    action_id: climate-action-plan-2024-annex-of-actions#CE/24/1
+    source_slug: climate-action-plan-2025-q1-progress-report
+    source_text: "Develop a new levy on single-use packaging for disposable cups for cold drinks"
+    plan_text: "Develop a new levy on single-use packaging, focusing on disposable cups for cold drinks"
+    disposition: wording_change
+    reason: "same commitment, shortened wording"
+    reviewed_on: "2026-12-19"
+  - error_type: ActionTextMismatch
+    action_id: climate-action-plan-2025-annex-of-actions#LU/25/1
+    source_slug: climate-action-plan-2025-q2-q3-progress-report
+    source_text: "Delivery of Phase 2 of the Land Use Review to government and update on progress towards Phase 1 recommendations"
+    plan_text: "Delivery of Phase 2 of the Land Use Review by end of Q1 2025 and update on progress towards Phase 1 recommendations"
+    disposition: wording_change
+    reason: "annex omits the deadline phrase"
+    reviewed_on: "2026-12-19"
+  - error_type: ActionTextMismatch
+    action_id: climate-action-plan-2024-annex-of-actions#CE/24/1
+    source_slug: climate-action-plan-2025-q2-q3-progress-report
+    source_text: "Develop a new levy on single-use packaging for disposable cups for cold drinks"
+    plan_text: "Develop a new levy on single-use packaging, focusing on disposable cups for cold drinks"
+    disposition: wording_change
+    reason: "same commitment, shortened wording"
+    reviewed_on: "2026-12-19"
+  - error_type: ActionTextMismatch
+    action_id: climate-action-plan-2024-annex-of-actions#EL/24/5
+    source_slug: climate-action-plan-2025-q2-q3-progress-report
+    source_text: "Develop Revised Wind Energy Development Guidelines for onshore wind"
+    plan_text: "Publish Revised Wind Energy Development Guidelines for onshore wind"
+    disposition: wording_change
+    reason: "same commitment, \"Develop\" vs \"Publish\""
+    reviewed_on: "2026-12-19"
+  - error_type: ActionTextMismatch
+    action_id: climate-action-plan-2025-annex-of-actions#TR/25/16
+    source_slug: climate-action-plan-2025-q4-progress-report
+    source_text: "Procurement Strategy for SIF Eastern Green Hydrogen Corridor Demonstrator Project"
+    plan_text: "Procurement Strategy for Shared Island Fund (SIF) Eastern Green Hydrogen Corridor Demonstrator Project"
+    disposition: wording_change
+    reason: "annex uses the abbreviation SIF"
+    reviewed_on: "2026-12-19"
+  - error_type: ActionTextMismatch
+    action_id: climate-action-plan-2025-annex-of-actions#IN/25/3
+    source_slug: climate-action-plan-2025-q4-progress-report
+    source_text: "CCUS Task Force, under the joint leadership of the DCEE and DETE to progress work programme"
+    plan_text: "CCUS Task Force, under the joint leadership of the DECC and DETE to progress work programme"
+    disposition: wording_change
+    reason: "DECC was renamed the Department of Climate, Energy and the Environment (DCEE) in 2025; the later reports use the new name"
+    reviewed_on: "2026-12-19"
+  - error_type: ActionTextMismatch
+    action_id: climate-action-plan-2025-annex-of-actions#LU/25/1
+    source_slug: climate-action-plan-2025-q4-progress-report
+    source_text: "Delivery of Phase 2 of the Land Use Review to government and update on progress towards Phase 1 recommendations"
+    plan_text: "Delivery of Phase 2 of the Land Use Review by end of Q1 2025 and update on progress towards Phase 1 recommendations"
+    disposition: wording_change
+    reason: "annex omits the deadline phrase"
+    reviewed_on: "2026-12-19"
+  - error_type: ActionTextMismatch
+    action_id: climate-action-plan-2024-annex-of-actions#EL/24/5
+    source_slug: climate-action-plan-2025-q4-progress-report
+    source_text: "Develop Revised Wind Energy Development Guidelines for onshore wind"
+    plan_text: "Publish Revised Wind Energy Development Guidelines for onshore wind"
+    disposition: wording_change
+    reason: "same commitment, \"Develop\" vs \"Publish\""
+    reviewed_on: "2026-12-19"
+  - error_type: ActionTextMismatch
+    action_id: climate-action-plan-2024-annex-of-actions#CE/24/1
+    source_slug: climate-action-plan-2025-q4-progress-report
+    source_text: "Develop a new levy on single-use packaging for disposable cups for cold drinks"
+    plan_text: "Develop a new levy on single-use packaging, focusing on disposable cups for cold drinks"
+    disposition: wording_change
+    reason: "same commitment, shortened wording"
+    reviewed_on: "2026-12-19"
+  - error_type: ActionTextMismatch
+    action_id: climate-action-plan-2024-annex-of-actions#EL/24/5
+    source_slug: climate-action-plan-2026-q1-q2-legacy-progress-report
+    source_text: "Develop Revised Wind Energy Development Guidelines for onshore wind"
+    plan_text: "Publish Revised Wind Energy Development Guidelines for onshore wind"
+    disposition: wording_change
+    reason: "same commitment, \"Develop\" vs \"Publish\""
+    reviewed_on: "2026-12-19"
+  - error_type: ActionTextMismatch
+    action_id: climate-action-plan-2025-annex-of-actions#TR/25/16
+    source_slug: climate-action-plan-2026-q1-q2-legacy-progress-report
+    source_text: "Procurement Strategy for SIF Eastern Green Hydrogen Corridor Demonstrator Project"
+    plan_text: "Procurement Strategy for Shared Island Fund (SIF) Eastern Green Hydrogen Corridor Demonstrator Project"
+    disposition: wording_change
+    reason: "annex uses the abbreviation SIF"
+    reviewed_on: "2026-12-19"
+  - error_type: ActionTextMismatch
+    action_id: climate-action-plan-2024-annex-of-actions#CE/24/1
+    source_slug: climate-action-plan-2026-q1-q2-legacy-progress-report
+    source_text: "Develop a new levy on single-use packaging for disposable cups for cold drinks"
+    plan_text: "Develop a new levy on single-use packaging, focusing on disposable cups for cold drinks"
+    disposition: wording_change
+    reason: "same commitment, shortened wording"
+    reviewed_on: "2026-12-19"
+  - error_type: ActionTextMismatch
+    action_id: climate-action-plan-2025-annex-of-actions#IN/25/3
+    source_slug: climate-action-plan-2026-q1-q2-legacy-progress-report
+    source_text: "CCUS Task Force, under the joint leadership of the DCEE and DETE to progress work programme"
+    plan_text: "CCUS Task Force, under the joint leadership of the DECC and DETE to progress work programme"
+    disposition: wording_change
+    reason: "DECC was renamed the Department of Climate, Energy and the Environment (DCEE) in 2025; the later reports use the new name"
+    reviewed_on: "2026-12-19"
+  - error_type: ActionTextMismatch
+    action_id: climate-action-plan-2025-annex-of-actions#LU/25/1
+    source_slug: climate-action-plan-2026-q1-q2-legacy-progress-report
+    source_text: "Delivery of Phase 2 of the Land Use Review to government and update on progress towards Phase 1 recommendations"
+    plan_text: "Delivery of Phase 2 of the Land Use Review by end of Q1 2025 and update on progress towards Phase 1 recommendations"
+    disposition: wording_change
+    reason: "annex omits the deadline phrase"
+    reviewed_on: "2026-12-19"

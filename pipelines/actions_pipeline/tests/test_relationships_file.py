@@ -200,18 +200,19 @@ def test_the_shipped_file_covers_the_legacy_curation_in_full():
     from relationships import RELATIONSHIPS_PATH, load_relationship_file
     loaded = load_relationship_file(RELATIONSHIPS_PATH, _shipped_known_ids(),
                                     candidates=_shipped_candidate_pairs())
-    assert len(loaded["relationships"]) == 26
+    assert len(loaded["relationships"]) == 28
+    assert len(loaded["late_relationships"]) == 2
     assert len(loaded["reviewed_without_successor"]) == 50
     assert all(e["evidence"] for e in loaded["relationships"])
     assert all(r["evidence"] and r["reviewed_on"] for r in loaded["reviewed_without_successor"])
 
 
-def test_the_shipped_file_records_six_reviewed_candidates():
+def test_the_shipped_file_records_eleven_reviewed_candidates():
     from relationships import RELATIONSHIPS_PATH, load_relationship_file
     loaded = load_relationship_file(RELATIONSHIPS_PATH, _shipped_known_ids(),
                                     candidates=_shipped_candidate_pairs())
     entries = loaded["reviewed_candidates"]
-    assert len(entries) == 6
+    assert len(entries) == 11
     assert {(e["action_id"], e["report_slug"], e["disposition"], e["reviewed_on"])
             for e in entries} == {
         ("climate-action-plan-2023-annex-of-actions#GV/23/8",
@@ -226,8 +227,95 @@ def test_the_shipped_file_records_six_reviewed_candidates():
          "climate-action-plan-2025-q4-progress-report", "no_successor", "2026-12-18"),
         ("climate-action-plan-2025-annex-of-actions#TR/25/3",
          "climate-action-plan-2026-q1-q2-legacy-progress-report", "no_successor", "2026-12-18"),
+        ("climate-action-plan-2023-annex-of-actions#EN/23/6",
+         "climate-action-plan-2024-q1-q2-progress-report", "curated_edge", "2026-12-19"),
+        ("sustainable-mobility-policy-action-plan-2022-2025#87",
+         "sustainable-mobility-policy-action-plan-2022-2025-final-progress-report",
+         "curated_edge", "2026-12-19"),
+        ("climate-action-plan-2023-annex-of-actions#CZ/23/5",
+         "climate-action-plan-2023-q4-progress-report", "dismissed", "2026-12-19"),
+        ("climate-action-plan-2023-annex-of-actions#LU/23/20/A",
+         "climate-action-plan-2023-q4-progress-report", "dismissed", "2026-12-19"),
+        ("climate-action-plan-2023-annex-of-actions#AG/23/23",
+         "climate-action-plan-2024-q1-q2-progress-report", "dismissed", "2026-12-19"),
     }
     assert all(e["reason"] for e in entries)
+
+
+def test_the_shipped_file_carries_the_two_reviewed_supersedes_edges():
+    from relationships import RELATIONSHIPS_PATH, load_relationship_file
+    loaded = load_relationship_file(RELATIONSHIPS_PATH, _shipped_known_ids(),
+                                    candidates=_shipped_candidate_pairs())
+    edges = loaded["relationships"]
+    en = [e for e in edges
+          if e["from_action_id"] == "climate-action-plan-2023-annex-of-actions#EN/23/6"]
+    (en_edge,) = en
+    assert (en_edge["to_action_id"],
+            en_edge["relationship"], en_edge["family"], en_edge["method"]) == (
+        "climate-action-plan-2024-annex-of-actions#PW/24/4",
+        "supersedes", "lineage", "curated")
+    assert "This action has been superseded by PW/24/4" in en_edge["evidence"]
+    assert "climate-action-plan-2024-q1-q2-progress-report" in en_edge["evidence"]
+    assert "Reviewed 2026-12-19" in en_edge["evidence"]
+    smp = [e for e in edges
+           if e["from_action_id"] == "sustainable-mobility-policy-action-plan-2022-2025#87"]
+    (smp_edge,) = smp
+    assert (smp_edge["to_action_id"],
+            smp_edge["relationship"], smp_edge["family"], smp_edge["method"]) == (
+        "sustainable-mobility-policy-action-plan-2026-2030#82",
+        "supersedes", "lineage", "curated")
+    assert "Mobility Hubs Pilot Programme" in smp_edge["evidence"]
+    assert "sustainable-mobility-policy-action-plan-2022-2025-final-progress-report" in \
+        smp_edge["evidence"]
+    assert "Reviewed 2026-12-19" in smp_edge["evidence"]
+    assert not [e for e in edges
+                if e["from_action_id"] == "sustainable-mobility-policy-action-plan-2022-2025#87"
+                and e["to_action_id"] == "sustainable-mobility-policy-action-plan-2026-2030#15"]
+
+
+def test_relationship_entries_with_a_review_date_are_late_curated_edges(tmp_path):
+    from relationships import load_relationship_file
+    body = """\
+relationships:
+  - from: plan-a#1
+    to: plan-b#7
+    relationship: carried_forward_to
+    evidence: "legacy edge, emitted before redirects"
+  - from: plan-a#2
+    to: plan-b#7
+    relationship: supersedes
+    reviewed_on: "2026-12-20"
+    evidence: "newer edge, emitted after redirects"
+  - from: plan-a#1
+    to: plan-a#2
+    relationship: references
+    reviewed_on: "2026-12-19"
+    evidence: "older late edge, emitted first among the late edges"
+"""
+    loaded = load_relationship_file(write(tmp_path, body), KNOWN)
+    assert len(loaded["relationships"]) == 3
+    early = [e for e in loaded["relationships"]
+             if e not in loaded["late_relationships"]]
+    assert [(e["from_action_id"], e["relationship"]) for e in early] == [
+        ("plan-a#1", "carried_forward_to")]
+    assert [(e["from_action_id"], e["relationship"])
+            for e in loaded["late_relationships"]] == [
+        ("plan-a#1", "references"), ("plan-a#2", "supersedes")]
+
+
+@pytest.mark.parametrize("reviewed_on", ["2026-12-19T00:00:00", "19/12/2026", "2026-13-01"])
+def test_a_relationship_entry_requires_an_iso_review_date(tmp_path, reviewed_on):
+    from relationships import load_relationship_file
+    body = f"""\
+relationships:
+  - from: plan-a#1
+    to: plan-b#7
+    relationship: supersedes
+    reviewed_on: "{reviewed_on}"
+    evidence: "x"
+"""
+    with pytest.raises(InvalidRelationshipFile, match="reviewed_on"):
+        load_relationship_file(write(tmp_path, body), KNOWN)
 
 
 def test_a_shared_reference_term_can_be_curated_but_stays_reference_family(tmp_path):

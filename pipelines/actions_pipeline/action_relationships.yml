@@ -16,6 +16,11 @@
 #                      to_plan_hint (required) and to_action_number
 #   relationship:      a term from relationships.VOCABULARY
 #   evidence:          verbatim source text, or the reviewed basis for the claim
+#   reviewed_on:       optional ISO date. An edge carrying it is emitted after
+#                      the auto-extracted reported_under edges, so its
+#                      positional JSON-LD relationship id never shifts an
+#                      already-published edge. Add it to every new curated edge;
+#                      legacy edges without it stay before the redirects.
 #
 # Every edge below was read against the printed text of both rows. A shared
 # printed reference alone is never enough: extract_relationships publishes it
@@ -170,6 +175,18 @@ relationships:
     relationship: references
     asserted_in: action_relationships.yml
     evidence: "Reviewed 2026-12-18 under the develop-to-implement ruling: CAP23 BE/23/31 develops the detailed commercial sector roadmap; CAP24 BE/24/18 commences implementation of the Commercial Built Environment Roadmap. The legacy report tracks both separately with different progress; reference, not lineage; BE/23/31 has no successor."
+  - from: climate-action-plan-2023-annex-of-actions#EN/23/6
+    to: climate-action-plan-2024-annex-of-actions#PW/24/4
+    relationship: supersedes
+    asserted_in: action_relationships.yml
+    reviewed_on: "2026-12-19"
+    evidence: "Report climate-action-plan-2024-q1-q2-progress-report (Legacy Actions!r29) status text: \"This action has been superseded by PW/24/4\". CAP23 EN/23/6 conducts a feasibility assessment on carbon capture storage; CAP24 PW/24/4 establishes a Carbon Capture, Removals and Hydrogen Working Group. Reviewed 2026-12-19."
+  - from: sustainable-mobility-policy-action-plan-2022-2025#87
+    to: sustainable-mobility-policy-action-plan-2026-2030#82
+    relationship: supersedes
+    asserted_in: action_relationships.yml
+    reviewed_on: "2026-12-19"
+    evidence: "Report sustainable-mobility-policy-action-plan-2022-2025-final-progress-report (p036-t01-r02) status text: \"Work to develop a strategy for expanded shared services has been superseded by two projects being delivered by the NTA – the Regional Micromobility Schemes in the regional cities; and the Mobility Hubs Pilot Programme.\" SMP 2026-2030 #82 implements the Mobility Hubs pilot programme. Reviewed 2026-12-19."
 reviewed_without_successor:
   - action_id: climate-action-plan-2023-annex-of-actions#BE/23/26
     reviewed_on: "2026-12-18"
@@ -352,3 +369,28 @@ reviewed_candidates:
     disposition: no_successor
     reason: "Reviewed without a successor; see the reviewed_without_successor entry for TR/25/3."
     reviewed_on: "2026-12-18"
+  - action_id: climate-action-plan-2023-annex-of-actions#EN/23/6
+    report_slug: climate-action-plan-2024-q1-q2-progress-report
+    disposition: curated_edge
+    reason: "Curated supersedes edge from EN/23/6 to PW/24/4 records the disposition; the report says the action has been superseded by PW/24/4."
+    reviewed_on: "2026-12-19"
+  - action_id: sustainable-mobility-policy-action-plan-2022-2025#87
+    report_slug: sustainable-mobility-policy-action-plan-2022-2025-final-progress-report
+    disposition: curated_edge
+    reason: "Curated supersedes edge to SMP 2026-2030 #82 records the disposition; #82 carries the exact Mobility Hubs pilot programme name, whereas #15 is an inference and is not linked."
+    reviewed_on: "2026-12-19"
+  - action_id: climate-action-plan-2023-annex-of-actions#CZ/23/5
+    report_slug: climate-action-plan-2023-q4-progress-report
+    disposition: dismissed
+    reason: '"which incorporates the IDWG" describes a working group being folded into a taskforce, not this action being replaced by another action.'
+    reviewed_on: "2026-12-19"
+  - action_id: climate-action-plan-2023-annex-of-actions#LU/23/20/A
+    report_slug: climate-action-plan-2023-q4-progress-report
+    disposition: dismissed
+    reason: "The sentence says the Interim Report's purpose was superseded by the publication of CAP24 as a whole, not by any named action, and the text names no edge target."
+    reviewed_on: "2026-12-19"
+  - action_id: climate-action-plan-2023-annex-of-actions#AG/23/23
+    report_slug: climate-action-plan-2024-q1-q2-progress-report
+    disposition: dismissed
+    reason: 'The phrase "merged into" refers to monitoring being absorbed into the Food Vision process, not to a published action; no action target is supported.'
+    reviewed_on: "2026-12-19"
