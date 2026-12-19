@@ -917,9 +917,9 @@ def build_observations(report_records, actions, printed_forms=None):
             if baseline and reported_start and baseline != reported_start:
                 errors.append(_error_dict(
                     "DeadlineDivergedAtFirstReport",
-                    "The plan's original deadline differs from the earliest "
-                    "reported deadline: slippage that predates the first "
-                    "progress report. Informational — a finding, not a fault.",
+                    f"The plan's original deadline ({baseline}) differs from "
+                    f"the earliest reported deadline ({reported_start}). "
+                    f"Informational — a finding, not a fault.",
                     {"action_id": action_id, "report_slug": record["doc_slug"],
                      "original_deadline_start": baseline,
                      "reported_deadline_start": reported_start}))

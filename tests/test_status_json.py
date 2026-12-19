@@ -81,7 +81,7 @@ def test_status_json_validates_against_its_schema():
 
 def test_every_v1_field_is_still_present_with_the_same_type():
     doc = published()
-    assert doc["schema_version"] == 2 and {"generated_at", "datasets"} <= set(doc)
+    assert doc["schema_version"] == 3 and {"generated_at", "datasets"} <= set(doc)
     for d in doc["datasets"]:
         for field, types in V1_FIELDS.items():
             assert field in d and type(d[field]) in types, (d["id"], field)
@@ -108,3 +108,22 @@ def test_error_summary_urls_point_at_published_files():
         assert (url is not None) == (d["errors"]["total"] > 0), d["id"]
         if url:
             assert (REPO / "public" / url[len(DATA_HOST):]).is_file()
+
+
+def test_every_dataset_publishes_all_three_category_counts_summing_to_total():
+    for d in published()["datasets"]:
+        by_category = d["errors"]["by_category"]
+        assert set(by_category) == {"fault", "finding", "review"}, d["id"]
+        assert sum(by_category.values()) == d["errors"]["total"], d["id"]
+
+
+def test_published_error_summaries_carry_categories_and_category_totals():
+    for d in published()["datasets"]:
+        url = d["errors"].get("summary_url")
+        if not url:
+            continue
+        summary = json.loads((REPO / "public" / url[len(DATA_HOST):]).read_text())
+        assert summary["by_category"] == d["errors"]["by_category"], d["id"]
+        for e in summary["errors"]:
+            assert set(e) == {"step", "error_type", "count", "category"}, (d["id"], e)
+            assert e["category"] in {"fault", "finding", "review"}, (d["id"], e)
