@@ -16,18 +16,18 @@ Tasks marked **(owner)** need an account, a credential or an approval that only 
 
 ## 1. Size guard
 
-- [ ] 1.1 Write a failing test, then add a check that measures the built `public/` tree after `build_foi_combined.py` and fails above 1,000,000,000 bytes, reporting the size and limit. Verify it passes on the current tree and fails on a fixture over the limit.
-- [ ] 1.2 Run the check in `ci.yml` and before upload in `deploy-pages.yml`. Update `tests/test_github_workflows.py` and the hosting section of `AGENTS.md`. Verify the size appears in the CI log.
+- [x] 1.1 Write a failing test, then add a check that measures the built `public/` tree after `build_foi_combined.py` and fails above 1,000,000,000 bytes, reporting the size and limit. Verify it passes on the current tree and fails on a fixture over the limit.
+- [x] 1.2 Run the check in `ci.yml` and before upload in `deploy-pages.yml`. Update `tests/test_github_workflows.py` and the hosting section of `AGENTS.md`. Verify the size appears in the CI log.
 
 ## 2. Publish tool and parity check
 
-- [ ] 2.1 Move the Bunny storage client from `scripts/publish_artifacts.py` to `src/lib/bunny_storage.py` and add list, delete, content type and retry support. Verify `tests/test_publish_artifacts.py` still passes and new tests cover each addition with a fake transport.
-- [ ] 2.2 Write failing tests, then build the planning half of `scripts/deploy_site.py`: part selection (`data` or `documents`), manifest comparison, index-last ordering, LFS pointer refusal, stray file exclusion, refusal of uncommitted changes or an older commit, and the 10% deletion limit. Verify each refusal has a test and a dry run lists uploads and deletions and writes nothing.
-- [ ] 2.3 Implement the execution half as one command that builds the FOI combined files, then uploads, purges, deletes and saves the manifest with the commit. Use provider-neutral environment variables. Verify with a fake zone that a failed upload leaves the old index and deletes nothing, that a failed deletion is retried next run, that a second run makes no writes, and that the command works with every `GITHUB_*` variable unset.
-- [ ] 2.4 Add the content type table. Verify a test fails if any extension in tracked `public/` files has no entry.
-- [ ] 2.5 Write failing tests, then build `scripts/check_site_parity.py` to compare status, sha256, type, CORS, byte ranges, directory redirects and 404s between two base URLs. Verify it reports each kind of difference against a local fixture server, and reports none when it compares the live site with itself.
-- [ ] 2.6 Document both scripts in `scripts/README.md` and `scripts/AGENTS.md`. Verify the documented commands run as written.
-- [ ] 2.7 Make the FOI workbook build reproducible: `write_xlsx` embeds the build time, so every build gives different bytes. Without this a repeated publish always uploads the file, and the two hosts never match. Do this before 2.3. Verify two builds at the same commit give identical files.
+- [x] 2.1 Move the Bunny storage client from `scripts/publish_artifacts.py` to `src/lib/bunny_storage.py` and add list, delete, content type and retry support. Verify `tests/test_publish_artifacts.py` still passes and new tests cover each addition with a fake transport.
+- [x] 2.2 Write failing tests, then build the planning half of `scripts/deploy_site.py`: part selection (`data` or `documents`), manifest comparison, index-last ordering, LFS pointer refusal, stray file exclusion, refusal of uncommitted changes or an older commit, and the 10% deletion limit. Verify each refusal has a test and a dry run lists uploads and deletions and writes nothing.
+- [x] 2.3 Implement the execution half as one command that builds the FOI combined files, then uploads, purges, deletes and saves the manifest with the commit. Use provider-neutral environment variables. Verify with a fake zone that a failed upload leaves the old index and deletes nothing, that a failed deletion is retried next run, that a second run makes no writes, and that the command works with every `GITHUB_*` variable unset.
+- [x] 2.4 Add the content type table. Verify a test fails if any extension in tracked `public/` files has no entry.
+- [x] 2.5 Write failing tests, then build `scripts/check_site_parity.py` to compare status, sha256, type, CORS, byte ranges, directory redirects and 404s between two base URLs. Verify it reports each kind of difference against a local fixture server, and reports none when it compares the live site with itself.
+- [x] 2.6 Document both scripts in `scripts/README.md` and `scripts/AGENTS.md`. Verify the documented commands run as written.
+- [x] 2.7 Make the FOI workbook build reproducible: `write_xlsx` embeds the build time, so every build gives different bytes. Without this a repeated publish always uploads the file, and the two hosts never match. Do this before 2.3. Verify two builds at the same commit give identical files.
 
 ## 3. Bunny in parallel, then cutover
 
