@@ -225,6 +225,14 @@ def _single_request(base: str, site_path: str,
                 response_headers[lower] += ", " + value
             else:
                 response_headers[lower] = value
+        expected_length: int | None = None
+        content_length = response_headers.get("content-length")
+        if content_length is not None:
+            text = content_length.strip()
+            if not text.isdigit():
+                return Fetch(None, f"error: invalid Content-Length {content_length!r}",
+                             {}, "", 0, b"")
+            expected_length = int(text)
         digest = hashlib.sha256()
         prefix = bytearray()
         length = 0
@@ -236,6 +244,10 @@ def _single_request(base: str, site_path: str,
             length += len(chunk)
             if len(prefix) < PREFIX_BYTES:
                 prefix.extend(chunk[:PREFIX_BYTES - len(prefix)])
+        # http.client returns a short body without raising when the peer drops it.
+        if expected_length is not None and length < expected_length:
+            return Fetch(None, f"error: truncated body ({length} of {expected_length} bytes)",
+                         {}, "", 0, b"")
         return Fetch(response.status, None, response_headers,
                      digest.hexdigest(), length, bytes(prefix))
     except (OSError, http.client.HTTPException) as exc:
@@ -336,6 +348,14 @@ def _slash_outcome(response: Fetch, full: Fetch) -> tuple[bool, str]:
     return True, "with-slash 200 ok"
 
 
+def _origin(parts: urllib.parse.SplitResult) -> tuple[str, str, int | None]:
+    scheme = parts.scheme.lower()
+    port = parts.port
+    if port is None:
+        port = 443 if scheme == "https" else 80 if scheme == "http" else None
+    return scheme, (parts.hostname or "").lower(), port
+
+
 def _noslash_outcome(response: Fetch, base: str, request_url: str,
                      required_url: str) -> tuple[bool, str]:
     if response.status not in REDIRECT_STATUSES:
@@ -347,10 +367,18 @@ def _noslash_outcome(response: Fetch, base: str, request_url: str,
     base_parts = urllib.parse.urlsplit(base)
     resolved_parts = urllib.parse.urlsplit(resolved)
     required_parts = urllib.parse.urlsplit(required_url)
-    if (resolved_parts.scheme != base_parts.scheme
-            or resolved_parts.netloc != base_parts.netloc):
+    try:
+        same_origin = _origin(resolved_parts) == _origin(base_parts)
+    except ValueError:
+        same_origin = False
+    if not same_origin:
         return False, f"no-slash {response.status} Location={location} (different host)"
-    if resolved_parts.path != required_parts.path:
+    if resolved_parts.query or resolved_parts.fragment:
+        return False, (
+            f"no-slash {response.status} Location={location} "
+            "(unexpected query or fragment)")
+    if (urllib.parse.unquote(resolved_parts.path)
+            != urllib.parse.unquote(required_parts.path)):
         return False, (
             f"no-slash {response.status} Location={location} "
             f"(expected path {required_parts.path})")
@@ -455,9 +483,14 @@ def _check_file(reference: str, candidate: str, site_path: str, root: Path,
 
     ref_type = ref_full.headers.get("content-type")
     cand_type = cand_full.headers.get("content-type")
-    if _normalize_type(ref_type) != _normalize_type(cand_type):
-        diffs.append(Difference("type", site_path,
-                                _show(ref_type), _show(cand_type)))
+    ref_missing = ref_type is None or not ref_type.strip()
+    cand_missing = cand_type is None or not cand_type.strip()
+    if (ref_missing or cand_missing
+            or _normalize_type(ref_type) != _normalize_type(cand_type)):
+        diffs.append(Difference(
+            "type", site_path,
+            MISSING_VALUE if ref_missing else ref_type,
+            MISSING_VALUE if cand_missing else cand_type))
 
     ref_cors = ref_full.headers.get("access-control-allow-origin")
     cand_cors = cand_full.headers.get("access-control-allow-origin")

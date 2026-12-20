@@ -57,14 +57,22 @@ class FixtureServer:
         self.httpd.server_close()
         self.thread.join(timeout=5)
 
-    def _send(self, handler, status, body, headers):
+    def _send(self, handler, status, body, headers, content_length=None):
         handler.send_response(status)
         for key, value in headers.items():
             handler.send_header(key, value)
-        handler.send_header("Content-Length", str(len(body)))
+        length = len(body) if content_length is None else content_length
+        handler.send_header("Content-Length", str(length))
         handler.end_headers()
         if body:
             handler.wfile.write(body)
+
+    def _send_body(self, handler, status, body, headers, truncate):
+        if truncate:
+            self._send(handler, status, body[:len(body) // 2], headers,
+                       content_length=len(body))
+        else:
+            self._send(handler, status, body, headers)
 
     def _unknown(self, handler):
         if self.switches.get("soft_404"):
@@ -84,10 +92,19 @@ class FixtureServer:
             ctype = " ; ".join(part.strip().upper() for part in ctype.split(";"))
         if self.switches.get("strip_charset_path") == site:
             ctype = ctype.split(";")[0]
+        if self.switches.get("force_type_path") == site:
+            ctype = self.switches.get("force_type_value", "text/plain")
         cors = "*"
         if self.switches.get("bad_cors_path") == site:
             cors = self.switches.get("bad_cors_value", "https://other.example")
-        headers = {"Content-Type": ctype, "Access-Control-Allow-Origin": cors}
+        headers = {"Access-Control-Allow-Origin": cors}
+        if self.switches.get("strip_type_path") != site:
+            headers["Content-Type"] = ctype
+        truncate = self.switches.get("truncate_path") == site
+        truncate_once = self.switches.get("truncate_once")
+        if truncate_once and truncate_once.get(site, 0) > 0:
+            truncate_once[site] -= 1
+            truncate = True
         ignoring = self.switches.get("ignore_range_path") == site
         if range_header and not ignoring:
             match = re.fullmatch(r"bytes=(\d+)-(\d+)", range_header.strip())
@@ -100,9 +117,9 @@ class FixtureServer:
                 return
             end = min(end, len(body) - 1)
             headers["Content-Range"] = f"bytes {start}-{end}/{len(body)}"
-            self._send(handler, 206, body[start:end + 1], headers)
+            self._send_body(handler, 206, body[start:end + 1], headers, truncate)
         else:
-            self._send(handler, 200, body, headers)
+            self._send_body(handler, 200, body, headers, truncate)
 
     def handle(self, handler):
         path = unquote(urlsplit(handler.path).path)
@@ -151,6 +168,10 @@ class FixtureServer:
                 location = f"{site}/"
             elif self.switches.get("absolute_redirect_prefix") == site:
                 location = f"{self.base}/{site}/"
+            elif self.switches.get("encoded_redirect_prefix") == site:
+                location = f"/%{ord(site[0]):02x}{site[1:]}/"
+            elif self.switches.get("query_redirect_prefix") == site:
+                location = f"/{site}/?x=1"
             else:
                 location = f"/{site}/"
             self._send(handler, self.switches.get("redirect_status", 301), b"", {
@@ -210,7 +231,7 @@ def test_equal_hosts_exit_0_and_identity_encoding(start, tmp_path, capsys):
         assert all(headers.get("Accept-Encoding") == "identity"
                    for _, headers in server.requests)
     out = capsys.readouterr().out.lower()
-    assert "no differences" in out or "ok" in out
+    assert "no differences" in out
 
 
 def test_type_comparison_ignores_case_and_spaces(start, tmp_path):
@@ -261,6 +282,34 @@ def test_charset_missing_is_a_type_difference(start, tmp_path):
     assert (diff.kind, diff.path, diff.reference, diff.candidate) == (
         "type", "ns/data.json",
         "application/json; charset=utf-8", "application/json")
+
+
+@pytest.mark.parametrize(("ref_switches", "cand_switches", "expected_ref", "expected_cand"), [
+    ({"strip_type_path": "ns/data.json"},
+     {"strip_type_path": "ns/data.json"},
+     "(missing)", "(missing)"),
+    ({"strip_type_path": "ns/data.json"}, {},
+     "(missing)", "application/json; charset=utf-8"),
+    ({}, {"strip_type_path": "ns/data.json"},
+     "application/json; charset=utf-8", "(missing)"),
+])
+def test_missing_content_type_is_a_type_difference(
+        start, tmp_path, ref_switches, cand_switches, expected_ref, expected_cand):
+    ref = start(ref_switches)
+    cand = start(cand_switches)
+    report = check(ref.base, cand.base, tmp_path)
+    assert len(report.differences) == 1
+    diff = report.differences[0]
+    assert (diff.kind, diff.path, diff.reference, diff.candidate) == (
+        "type", "ns/data.json", expected_ref, expected_cand)
+
+
+def test_url_hosts_do_not_compare_against_content_type_table(start, tmp_path):
+    switches = {"force_type_path": "ns/data.json",
+                "force_type_value": "application/octet-stream"}
+    ref = start(switches)
+    cand = start(switches)
+    assert check(ref.base, cand.base, tmp_path).differences == []
 
 
 def test_cors_difference_reported(start, tmp_path):
@@ -325,6 +374,24 @@ def test_relative_and_absolute_redirect_locations_accepted(start, tmp_path, swit
     ref = start()
     cand = start(switches)
     assert check(ref.base, cand.base, tmp_path).differences == []
+
+
+def test_percent_encoded_redirect_location_accepted(start, tmp_path):
+    ref = start()
+    cand = start({"encoded_redirect_prefix": "sub"})
+    assert check(ref.base, cand.base, tmp_path).differences == []
+
+
+def test_redirect_with_query_is_reported(start, tmp_path):
+    ref = start()
+    cand = start({"query_redirect_prefix": "sub"})
+    report = check(ref.base, cand.base, tmp_path)
+    assert len(report.differences) == 1
+    diff = report.differences[0]
+    assert (diff.kind, diff.path) == ("directory", "sub/index.html")
+    assert "301" in diff.reference
+    assert "Location=/sub/?x=1" in diff.candidate
+    assert "query" in diff.candidate.lower()
 
 
 def test_soft_404_is_a_missing_page_difference(start, tmp_path):
@@ -417,6 +484,35 @@ def test_retry_then_success(start, tmp_path):
     full = [r for r in cand.requests
             if r[0] == "/docs/file.txt" and "Range" not in r[1]]
     assert len(full) == 3
+    assert len(sleeps) == 2
+
+
+def test_truncated_body_then_good_retries(start, tmp_path):
+    ref = start()
+    cand = start({"truncate_once": {"docs/file.txt": 1}})
+    sleeps = []
+    report = check(ref.base, cand.base, tmp_path, files=["docs/file.txt"],
+                   sleep=sleeps.append)
+    assert report.differences == []
+    full = [r for r in cand.requests
+            if r[0] == "/docs/file.txt" and "Range" not in r[1]]
+    assert len(full) == 2
+    assert len(sleeps) == 1
+
+
+def test_always_truncated_body_reported_as_network(start, tmp_path):
+    ref = start()
+    cand = start({"truncate_path": "docs/file.txt"})
+    sleeps = []
+    report = check(ref.base, cand.base, tmp_path, files=["docs/file.txt"],
+                   sleep=sleeps.append)
+    assert len(report.differences) == 1
+    diff = report.differences[0]
+    assert (diff.kind, diff.path, diff.reference) == (
+        "network", "docs/file.txt", "200")
+    assert diff.candidate.startswith("error:")
+    attempts = [r for r in cand.requests if r[0] == "/docs/file.txt"]
+    assert len(attempts) == 3
     assert len(sleeps) == 2
 
 
