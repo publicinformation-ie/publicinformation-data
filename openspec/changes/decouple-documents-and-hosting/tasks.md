@@ -31,12 +31,12 @@ Tasks marked **(owner)** need an account, a credential or an approval that only 
 
 ## 3. Bunny in parallel, then cutover
 
-- [ ] 3.1 **(owner)** Create the `data` and `documents` storage zones in an EU region, one pull zone, and a purge-only API key. Store the credentials in a GitHub environment limited to `main`, and keep a copy in a password manager. Verify the workflow can read them and a PR from a branch cannot.
-- [ ] 3.2 Configure the pull zone: the `/documents/*` storage rule, CORS, the missing-slash redirect, 600 s browser cache, and a real 404. Record the settings in a new `HOSTING.md` at the repo root, with how to publish by hand, roll back and replace a credential. Verify each with one request on the pull zone hostname.
+- [ ] 3.1 **(owner)** Create the `data` and `documents` storage zones in an EU region, one pull zone, and a purge-only API key. Store the credentials in a GitHub environment limited to `main`, and keep a copy in a password manager. Verify the workflow can read them and a PR from a branch cannot. *Done on 2026-12-20 except `BUNNY_PURGE_KEY` (scoped keys can only be created in the dashboard), the password manager copy, and the check that the workflow can read the credentials, which needs 3.3.*
+- [x] 3.2 Configure the pull zone: the `/documents/*` storage rule, CORS, the missing-slash redirect, 600 s browser cache, and a real 404. Record the settings in a new `HOSTING.md` at the repo root, with how to publish by hand, roll back and replace a credential. Verify each with one request on the pull zone hostname.
 - [ ] 3.3 Add the Bunny publish workflow for pushes to `main` that change `public/`, and for manual runs, with the LFS cache from `ci.yml` and full commit history. It only prepares the checkout and credentials and calls `deploy_site.py`. Leave the Pages workflow running. Extend the workflow tests. Verify one merge publishes to both hosts.
 - [ ] 3.4 Run the parity check for the full file list, with Pages against the pull zone hostname at the same commit. Verify the only difference is the `.ndjson` type, and save the report in this change.
 - [ ] 3.5 In the web repo, run the document seed and the reference mirror against the pull zone hostname. Verify both give the same result as against the live host.
-- [ ] 3.6 Confirm the certificate for `data.publicinformation.ie` is active on the pull zone. Verify with a TLS request that sends that hostname to the pull zone address.
+- [x] 3.6 Confirm the certificate for `data.publicinformation.ie` is active on the pull zone. Verify with a TLS request that sends that hostname to the pull zone address.
 - [ ] 3.7 **(owner)** Lower the DNS TTL, wait for the old TTL to pass, then point `data.publicinformation.ie` to the pull zone. Verify responses come from Bunny, the UptimeRobot monitors stay green, and the parity check passes on the real hostname against the local build.
 
 ## 4. Retire Pages
