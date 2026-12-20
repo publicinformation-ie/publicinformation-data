@@ -1,6 +1,8 @@
 import hashlib
+import http.client
 import io
 import json
+import ssl
 import urllib.error
 from email.message import Message
 
@@ -204,6 +206,68 @@ def test_key_never_appears_in_errors_or_repr():
         assert exc.value.__suppress_context__
         failures.append(str(exc.value))
     assert all("s3cret" not in text for text in failures)
+
+
+@pytest.mark.parametrize("error", [
+    http.client.IncompleteRead(b"partial"),
+    ssl.SSLError("bad handshake"),
+    OSError("socket io error"),
+])
+def test_transport_errors_are_retried(error):
+    seq = [error, Resp(b"ok")]
+    client, calls, sleeps = make(lambda req: seq.pop(0))
+    assert client.get("f.txt") == b"ok"
+    assert len(calls) == 2
+    assert sleeps == [2]
+
+
+@pytest.mark.parametrize("error", [
+    http.client.IncompleteRead(b"partial"),
+    ssl.SSLError("bad handshake"),
+    OSError("socket io error"),
+])
+def test_transport_errors_exhausted_name_path_and_type(error):
+    client, calls, sleeps = make(lambda req: error)
+    with pytest.raises(StorageError) as exc:
+        client.get("folder/file.txt")
+    assert len(calls) == 3
+    assert sleeps == [2, 4]
+    text = str(exc.value)
+    assert "folder/file.txt" in text
+    assert type(error).__name__ in text
+    assert "s3cret" not in text
+
+
+def test_incomplete_read_while_reading_body_is_retried():
+    seq = [BrokenRead(http.client.IncompleteRead(b"partial")), Resp(b"body")]
+    client, calls, sleeps = make(lambda req: seq.pop(0))
+    assert client.get("f.txt") == b"body"
+    assert len(calls) == 2
+    assert sleeps == [2]
+
+
+def test_http_error_response_is_closed():
+    class TrackedFile:
+        closed = False
+
+        def close(self):
+            self.closed = True
+
+    fp = TrackedFile()
+    error = urllib.error.HTTPError("u", 401, "denied", Message(), fp)
+    client, _, _ = make(lambda req: error)
+    with pytest.raises(StorageError):
+        client.get("f.txt")
+    assert fp.closed
+
+
+def test_repr_uses_the_class_name():
+    assert repr(BunnyStorage("zone", "key")) == "BunnyStorage(zone='zone')"
+
+    class ReleaseTarget(BunnyStorage):
+        pass
+
+    assert repr(ReleaseTarget("zone", "key")) == "ReleaseTarget(zone='zone')"
 
 
 def test_body_read_error_never_leaks_key():

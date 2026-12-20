@@ -1,5 +1,6 @@
 """Minimal Bunny Storage HTTP client shared by the publishing scripts."""
 import hashlib
+import http.client
 import json
 import time
 import urllib.error
@@ -27,7 +28,7 @@ class BunnyStorage:
         self._sleep = sleep
 
     def __repr__(self):
-        return f"BunnyStorage(zone={self.zone!r})"
+        return f"{type(self).__name__}(zone={self.zone!r})"
 
     def _url(self, path):
         zone = urllib.parse.quote(self.zone, safe="")
@@ -57,11 +58,12 @@ class BunnyStorage:
                     body = resp.read() if read_body else b""
             except urllib.error.HTTPError as exc:
                 status = exc.code
+                exc.close()
                 body = b""
                 if not self._retryable(status):
                     return status, body
                 last = f"HTTP {status}"
-            except (urllib.error.URLError, TimeoutError, ConnectionError) as exc:
+            except (OSError, http.client.HTTPException) as exc:
                 last = type(exc).__name__
             else:
                 if not self._retryable(status):
