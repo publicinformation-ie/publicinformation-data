@@ -1,6 +1,67 @@
+import datetime as dt
+import types
+import zipfile
 from pathlib import Path
 
+import pytest
+
+from src.lib import dataset_publish as dp
 from src.lib.dataset_publish import render_jsonld, render_csv, stamp_if_changed
+
+
+def _set_openpyxl_clock(monkeypatch, moment):
+    class FakeDatetime(dt.datetime):
+        @classmethod
+        def now(cls, tz=None):
+            return moment
+
+    fake = types.SimpleNamespace(datetime=FakeDatetime, timezone=dt.timezone)
+    import openpyxl.packaging.core
+    import openpyxl.writer.excel
+    monkeypatch.setattr(openpyxl.packaging.core, "datetime", fake)
+    monkeypatch.setattr(openpyxl.writer.excel, "datetime", fake)
+
+
+def test_write_xlsx_is_reproducible_across_clock_changes(tmp_path, monkeypatch):
+    import openpyxl
+
+    fieldnames = ["id", "name", "formula"]
+    rows = [
+        {"id": 1, "name": "Áras an Uachtaráin", "formula": "=1+1"},
+        {"id": 2, "name": "Bord Bia", "formula": "plain"},
+    ]
+    first = tmp_path / "first.xlsx"
+    second = tmp_path / "second.xlsx"
+
+    _set_openpyxl_clock(monkeypatch, dt.datetime(2030, 1, 2, 3, 4, 5))
+    dp.write_xlsx(first, fieldnames, rows)
+    _set_openpyxl_clock(monkeypatch, dt.datetime(2035, 6, 7, 8, 9, 10))
+    dp.write_xlsx(second, fieldnames, rows)
+
+    assert first.read_bytes() == second.read_bytes()
+
+    wb = openpyxl.load_workbook(first)
+    ws = wb.active
+    assert ws.title == "foi-disclosures"
+    assert list(ws.iter_rows(values_only=True)) == [tuple(fieldnames), (1, "Áras an Uachtaráin", "=1+1"), (2, "Bord Bia", "plain")]
+    assert ws["C2"].value == "=1+1"
+    assert ws["C2"].data_type == "s"
+    assert wb.properties.created == dt.datetime(1980, 1, 1)
+    assert wb.properties.modified == dt.datetime(1980, 1, 1)
+
+    with zipfile.ZipFile(first) as zf:
+        assert zf.infolist()
+        assert all(i.date_time == (1980, 1, 1, 0, 0, 0) for i in zf.infolist())
+
+
+def test_write_xlsx_leaves_no_temp_file_on_failure(tmp_path, monkeypatch):
+    def fail_replace(src, dst):
+        raise OSError("replace failed")
+
+    monkeypatch.setattr(dp.os, "replace", fail_replace)
+    with pytest.raises(OSError, match="replace failed"):
+        dp.write_xlsx(tmp_path / "out.xlsx", ["name"], [{"name": "x"}])
+    assert list(tmp_path.iterdir()) == []
 
 
 def test_render_jsonld_produces_utf8_indented_bytes():
