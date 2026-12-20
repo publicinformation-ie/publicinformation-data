@@ -24,7 +24,7 @@ Before writing a new one-off analysis snippet, check whether one of these alread
 | Publish the transport RACI vocabularies and dataset | `build_transport_raci.py` — single writer of `public/vocabularies/transport-*`, `raci-evidence-level.*`, `public/ns/<vocabulary>/`, `public/latest/transport-raci/`, `public/v0.1.0/transport-raci/` and the DCAT record; validates and leak-checks fail closed. `--check` compares without writing. |
 | Rebuild the transport RACI master from the L4 handoff | `migrate_transport_raci_handoff.py` — exact mapping only, logs every unmappable value, applies human rulings, public-text rewrites, corrections and added sources as data. One-off; the committed master is the source of truth after it runs. |
 | Fix (or check) data-file links in the published docs | `absolutize_public_links.py` — rewrites relative `.csv`/`.json`/`.jsonld`/`.ndjson`/`.xlsx` links in the mutable docs under `public/` as absolute `data.publicinformation.ie` URLs; a relative link serves a Git LFS pointer on GitHub. `--check` verifies without writing. |
-| Plan a publish of the built `public/` tree to the data/documents storage zones | `deploy_site.py` — validates local files, manifests, commits and delete ratios; `--dry-run` prints the ordered upload/delete plan without writing (publishing execution is not implemented yet). |
+| Publish the built `public/` tree to the data/documents storage zones | `deploy_site.py` — validates local files, manifests, commits and delete ratios, then publishes with ordered batches and CDN purges; `--dry-run` prints the plan without writing. |
 
 ## Prefer extending over duplicating
 

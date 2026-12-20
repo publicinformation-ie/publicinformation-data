@@ -1,15 +1,17 @@
 import hashlib
 import io
 import json
+import os
 import subprocess
 import urllib.error
+from datetime import datetime, timezone
 from email.message import Message
 from pathlib import Path
 
 import pytest
 
 from scripts import deploy_site
-from src.lib import site_files
+from src.lib import bunny_storage, site_files, site_publish
 
 LFS_POINTER = b"version https://git-lfs.github.com/spec/v1\noid sha256:abc\nsize 3\n"
 BUILT_IGNORE = "\n".join(site_files.BUILT_FILES) + "\n"
@@ -753,16 +755,6 @@ def test_malformed_manifest_still_prints_excluded_files(tmp_path, capsys):
     assert "documents/.DS_Store" in out
 
 
-def test_without_dry_run_exits_not_implemented_and_writes_nothing(tmp_path, capsys):
-    root = make_repo(tmp_path, {"public/documents/a.json": "a"})
-    target = tmp_path / "target"
-    code, out, err = run_main(
-        capsys, ["documents", "--target", f"local:{target}", "--root", str(root)])
-    assert code == 1
-    assert "publishing is not implemented yet" in out + err
-    assert not target.exists()
-
-
 def opener_manifest_absent(calls):
     def opener(req, timeout=None):
         calls.append((req.get_method(), req.full_url))
@@ -918,3 +910,691 @@ def test_bunny_key_absent_from_output(tmp_path, capsys):
         env=env, opener=opener_manifest_absent(calls))
     assert code == 1
     assert key not in out + err
+
+
+class MemoryZone:
+    """In-memory zone that records calls in order and validates manifests."""
+
+    def __init__(self, part, manifest=None, files=None, events=None):
+        self.part = part
+        self.manifest = manifest
+        self.files = dict(files or {})
+        self.types = {}
+        self.events = [] if events is None else events
+        self.manifest_writes = []
+        self.fail_puts = {}
+        self.fail_deletes = {}
+
+    def fail_put(self, path, times=1):
+        self.fail_puts[path] = self.fail_puts.get(path, 0) + times
+
+    def fail_delete(self, path, times=1):
+        self.fail_deletes[path] = self.fail_deletes.get(path, 0) + times
+
+    @staticmethod
+    def _take(mapping, path):
+        remaining = mapping.get(path, 0)
+        if remaining <= 0:
+            return False
+        mapping[path] = remaining - 1
+        return True
+
+    def get(self, path):
+        self.events.append(("get", path))
+        if path == deploy_site.MANIFEST_PATH:
+            return self.manifest
+        return self.files.get(path)
+
+    def put(self, path, data, content_type="application/octet-stream"):
+        self.events.append(("put", path))
+        if self._take(self.fail_puts, path):
+            raise bunny_storage.StorageError(f"put {path} failed: HTTP 500")
+        if path == deploy_site.MANIFEST_PATH:
+            site_publish.parse_manifest(data, self.part)
+            self.manifest = data
+            self.manifest_writes.append(data)
+        else:
+            self.files[path] = bytes(data)
+            self.types[path] = content_type
+
+    def delete(self, path):
+        self.events.append(("delete", path))
+        if self._take(self.fail_deletes, path):
+            raise bunny_storage.StorageError(f"delete {path} failed: HTTP 500")
+        self.files.pop(path, None)
+        self.types.pop(path, None)
+
+    def list_files(self):
+        self.events.append(("list",))
+        return {p: sha(data) for p, data in self.files.items()}
+
+
+class FakePurger:
+    def __init__(self, events=None):
+        self.events = [] if events is None else events
+        self.urls = []
+        self.fail_next = 0
+
+    def purge(self, url):
+        self.events.append(("purge", url))
+        self.urls.append(url)
+        if self.fail_next > 0:
+            self.fail_next -= 1
+            raise bunny_storage.StorageError(f"purge {url} failed: HTTP 500")
+
+
+FIXED_NOW = datetime(2026, 12, 20, 12, 0, 0, tzinfo=timezone.utc)
+BASE = "https://example.test"
+
+
+def fixed_clock():
+    return FIXED_NOW
+
+
+def publish_plan(root, parts, zones, *, purger=None, clock=fixed_clock,
+                 workers=1, lines=None, warnings=None, **plan_kw):
+    plan = deploy_site.plan_deployment(root, parts, zones, **plan_kw)
+    assert plan.refusals == []
+    out = [] if lines is None else lines
+    warn = [] if warnings is None else warnings
+    summary = site_publish.publish(
+        plan, zones, purger=purger, clock=clock, workers=workers,
+        base_url=BASE, emit=out.append, warn=warn.append)
+    return plan, summary, out, warn
+
+
+def manifest_obj(zone):
+    return json.loads(zone.manifest.decode())
+
+
+def test_publish_first_then_second_run_writes_nothing(tmp_path):
+    root = make_repo(tmp_path, {"public/documents/a.json": "a"})
+    zone = MemoryZone("documents")
+    purger = FakePurger()
+    publish_plan(root, ["documents"], {"documents": zone}, purger=purger)
+    assert zone.files["documents/a.json"] == b"a"
+    assert manifest_obj(zone)["commit"] == head(root)
+    assert purger.urls
+
+    plan = plan_for(root, "documents", zone)
+    assert plan.refusals == []
+    zone.events.clear()
+    purger.urls.clear()
+    before = zone.manifest
+    lines = []
+    summary = site_publish.publish(
+        plan, {"documents": zone}, purger=purger, clock=fixed_clock,
+        workers=1, base_url=BASE, emit=lines.append, warn=lambda m: None)
+    assert zone.events == []
+    assert purger.urls == []
+    assert zone.manifest == before
+    assert summary.uploaded == 0
+    assert summary.deleted == 0
+    assert summary.failed_deletions == 0
+    assert summary.unchanged == 1
+    assert "nothing to do" in "\n".join(lines)
+
+
+def test_publish_new_commit_with_same_files_only_writes_manifest(tmp_path):
+    root = make_repo(tmp_path, {"public/documents/a.json": "a"})
+    zone = MemoryZone("documents")
+    purger = FakePurger()
+    publish_plan(root, ["documents"], {"documents": zone}, purger=purger)
+    git(root, "commit", "--allow-empty", "-qm", "empty")
+    new_head = head(root)
+
+    later = datetime(2026, 12, 21, 0, 0, 0, tzinfo=timezone.utc)
+    plan = plan_for(root, "documents", zone)
+    assert plan.refusals == []
+    zone.events.clear()
+    purger.urls.clear()
+    summary = site_publish.publish(
+        plan, {"documents": zone}, purger=purger, clock=lambda: later,
+        workers=1, base_url=BASE, emit=lambda m: None, warn=lambda m: None)
+    assert zone.events == [("put", deploy_site.MANIFEST_PATH)]
+    assert purger.urls == []
+    assert summary.uploaded == 0
+    assert summary.deleted == 0
+    obj = manifest_obj(zone)
+    assert obj["commit"] == new_head
+    assert obj["published_at"] == "2026-12-21T00:00:00Z"
+    assert "pending" not in obj
+
+
+def test_publish_order_pending_data_index_purge_delete_purge_final(tmp_path):
+    root = make_repo(tmp_path, {
+        "public/data.ndjson": "data",
+        "public/latest/foo/index.json": "{}",
+        "public/latest/bar/meta.json": "{}",
+        "public/catalog/terms.ttl": "@prefix x: <x:> .",
+        "public/index.html": "home",
+        "public/llms.txt": "llms",
+    })
+    old_files = {
+        "old.json": {
+            "sha256": sha(b"old"),
+            "type": "application/json; charset=utf-8",
+        }
+    }
+    events = []
+    zone = MemoryZone(
+        "data", manifest=manifest_for("data", head(root), old_files),
+        files={"old.json": b"old"}, events=events)
+    purger = FakePurger(events=events)
+    plan = plan_for(
+        root, "data", zone, builder=lambda r: None, built_files=(),
+        allow_mass_delete=True)
+    assert plan.refusals == []
+    expected_uploads = [
+        "data.ndjson",
+        "latest/bar/meta.json",
+        "latest/foo/index.json",
+        "catalog/terms.ttl",
+        "index.html",
+        "llms.txt",
+    ]
+    assert [f.path for f in plan.parts[0].uploads] == expected_uploads
+    events.clear()
+    summary = site_publish.publish(
+        plan, {"data": zone}, purger=purger, clock=fixed_clock,
+        workers=1, base_url=BASE, emit=lambda m: None, warn=lambda m: None)
+
+    assert events[0] == ("put", deploy_site.MANIFEST_PATH)
+    assert len(zone.manifest_writes) == 2
+    pending_obj = json.loads(zone.manifest_writes[0].decode())
+    assert pending_obj["pending"]["paths"] == sorted(
+        expected_uploads + ["old.json"])
+    uploads = [e for e in events if e[0] == "put"
+               and e[1] != deploy_site.MANIFEST_PATH]
+    assert [path for _, path in uploads] == expected_uploads
+    manifest_positions = [
+        i for i, e in enumerate(events)
+        if e == ("put", deploy_site.MANIFEST_PATH)]
+    assert len(manifest_positions) == 2
+    assert manifest_positions[0] == 0
+    assert manifest_positions[-1] == len(events) - 1
+
+    last_upload = max(
+        i for i, e in enumerate(events)
+        if e[0] == "put" and e[1] != deploy_site.MANIFEST_PATH)
+    delete_pos = events.index(("delete", "old.json"))
+    purges_before_delete = [
+        e[1] for e in events[last_upload + 1:delete_pos] if e[0] == "purge"]
+    purges_after_delete = [
+        e[1] for e in events[delete_pos + 1:manifest_positions[-1]]
+        if e[0] == "purge"]
+    assert purges_before_delete == [
+        f"{BASE}/{path}" for path in expected_uploads[:4]
+    ] + [f"{BASE}/index.html", f"{BASE}/", f"{BASE}/llms.txt"]
+    assert purges_after_delete == [f"{BASE}/old.json"]
+    assert summary.uploaded == len(expected_uploads)
+    assert summary.deleted == 1
+    assert summary.failed_deletions == 0
+    final = manifest_obj(zone)
+    assert "pending" not in final
+    assert set(final["files"]) == set(expected_uploads)
+    assert final["commit"] == head(root)
+    assert final["published_at"] == "2026-12-20T12:00:00Z"
+
+
+def test_failed_data_upload_keeps_old_index_and_next_run_repairs(tmp_path):
+    root = make_repo(tmp_path, {
+        "public/a.ndjson": "old data",
+        "public/index.html": "old index",
+        "public/obsolete.json": "{}",
+    })
+    zone = MemoryZone("data")
+    purger = FakePurger()
+    publish_plan(
+        root, ["data"], {"data": zone}, purger=purger,
+        builder=lambda r: None, built_files=())
+
+    write(root, "public/a.ndjson", "new data")
+    write(root, "public/index.html", "new index")
+    (root / "public/obsolete.json").unlink()
+    second = commit_all(root, "second")
+
+    plan = plan_for(
+        root, "data", zone, allow_mass_delete=True,
+        builder=lambda r: None, built_files=())
+    assert plan.refusals == []
+    assert [f.path for f in plan.parts[0].uploads] == [
+        "a.ndjson", "index.html"]
+    zone.fail_put("a.ndjson", 1)
+    zone.events.clear()
+    purger.urls.clear()
+    with pytest.raises(site_publish.PublishError) as exc:
+        site_publish.publish(
+            plan, {"data": zone}, purger=purger, clock=fixed_clock,
+            workers=1, base_url=BASE, emit=lambda m: None, warn=lambda m: None)
+    assert "a.ndjson" in str(exc.value)
+    assert zone.files["index.html"] == b"old index"
+    put_paths = [p for k, p in zone.events if k == "put" and p !=".deploy-manifest.json"]
+    assert put_paths == [] or "index.html" not in put_paths
+    assert purger.urls == []
+    assert not any(k == "delete" for k, _ in zone.events)
+    assert "obsolete.json" in zone.files
+    pending = manifest_obj(zone)["pending"]
+    assert pending["commit"] == second
+    assert set(pending["paths"]) == {
+        "a.ndjson", "index.html", "obsolete.json"}
+
+    plan2 = plan_for(
+        root, "data", zone, allow_mass_delete=True,
+        builder=lambda r: None, built_files=())
+    assert plan2.refusals == []
+    zone.events.clear()
+    purger.urls.clear()
+    summary = site_publish.publish(
+        plan2, {"data": zone}, purger=purger, clock=fixed_clock,
+        workers=1, base_url=BASE, emit=lambda m: None, warn=lambda m: None)
+    assert zone.files["a.ndjson"] == b"new data"
+    assert zone.files["index.html"] == b"new index"
+    assert "obsolete.json" not in zone.files
+    final = manifest_obj(zone)
+    assert "pending" not in final
+    assert final["commit"] == second
+    assert set(final["files"]) == {"a.ndjson", "index.html"}
+    assert summary.uploaded == 2
+    assert summary.deleted == 1
+
+
+def test_revert_reuploads_old_bytes_after_failed_run(tmp_path):
+    root = make_repo(tmp_path, {"public/documents/a.json": "A"})
+    zone = MemoryZone("documents")
+    purger = FakePurger()
+    publish_plan(root, ["documents"], {"documents": zone}, purger=purger)
+
+    write(root, "public/documents/a.json", "B")
+    commit_all(root, "change to B")
+    plan = plan_for(root, "documents", zone)
+    assert [f.path for f in plan.parts[0].uploads] == ["documents/a.json"]
+    purger.fail_next = 1
+    with pytest.raises(site_publish.PublishError):
+        site_publish.publish(
+            plan, {"documents": zone}, purger=purger, clock=fixed_clock,
+            workers=1, base_url=BASE, emit=lambda m: None, warn=lambda m: None)
+    assert zone.files["documents/a.json"] == b"B"
+    failed_manifest = manifest_obj(zone)
+    assert failed_manifest["files"]["documents/a.json"]["sha256"] == sha(b"A")
+    assert failed_manifest["pending"]["paths"] == ["documents/a.json"]
+
+    write(root, "public/documents/a.json", "A")
+    third = commit_all(root, "restore A")
+    plan2 = plan_for(root, "documents", zone)
+    assert plan2.refusals == []
+    assert [f.path for f in plan2.parts[0].uploads] == ["documents/a.json"]
+    zone.events.clear()
+    purger.urls.clear()
+    site_publish.publish(
+        plan2, {"documents": zone}, purger=purger, clock=fixed_clock,
+        workers=1, base_url=BASE, emit=lambda m: None, warn=lambda m: None)
+    assert zone.files["documents/a.json"] == b"A"
+    assert ("put", "documents/a.json") in zone.events
+    final = manifest_obj(zone)
+    assert final["commit"] == third
+    assert "pending" not in final
+    assert final["files"]["documents/a.json"]["sha256"] == sha(b"A")
+
+
+def test_failed_first_publish_resumes_and_keeps_listing_files_in_pending(tmp_path):
+    root = make_repo(tmp_path, {"public/documents/a.json": "a"})
+    zone = MemoryZone("documents", manifest=None, files={"documents/old.json": b"old"})
+    purger = FakePurger()
+    plan = plan_for(root, "documents", zone, allow_mass_delete=True)
+    assert plan.refusals == []
+    zone.fail_put("documents/a.json", 1)
+    with pytest.raises(site_publish.PublishError) as exc:
+        site_publish.publish(
+            plan, {"documents": zone}, purger=purger, clock=fixed_clock,
+            workers=1, base_url=BASE, emit=lambda m: None, warn=lambda m: None)
+    assert "documents/a.json" in str(exc.value)
+    parsed = site_publish.parse_manifest(zone.manifest, "documents")
+    assert parsed.commit is None
+    assert parsed.published_at is None
+    assert parsed.pending_commit == head(root)
+    assert set(parsed.pending_paths) == {"documents/a.json", "documents/old.json"}
+    raw = manifest_obj(zone)
+    assert raw["files"]["documents/old.json"]["sha256"] == sha(b"old")
+    assert raw["files"]["documents/old.json"]["type"] is None
+    assert b"old" in zone.files.values()
+
+    zone.events.clear()
+    purger.urls.clear()
+    plan2 = plan_for(root, "documents", zone, allow_mass_delete=True)
+    assert plan2.refusals == []
+    summary = site_publish.publish(
+        plan2, {"documents": zone}, purger=purger, clock=fixed_clock,
+        workers=1, base_url=BASE, emit=lambda m: None, warn=lambda m: None)
+    assert zone.files == {"documents/a.json": b"a"}
+    final = manifest_obj(zone)
+    assert final["commit"] == head(root)
+    assert "pending" not in final
+    assert set(final["files"]) == {"documents/a.json"}
+    assert summary.uploaded == 1
+    assert summary.deleted == 1
+
+
+def test_failed_deletion_warns_keeps_file_and_retries_next_run(tmp_path):
+    files = {f"public/documents/keep{i}.json": f"k{i}" for i in range(10)}
+    files["public/documents/old.json"] = "old"
+    root = make_repo(tmp_path, files)
+    zone = MemoryZone("documents")
+    purger = FakePurger()
+    publish_plan(root, ["documents"], {"documents": zone}, purger=purger)
+
+    (root / "public/documents/old.json").unlink()
+    commit_all(root, "remove old")
+    plan = plan_for(root, "documents", zone)
+    assert plan.refusals == []
+    assert plan.parts[0].deletes == ["documents/old.json"]
+    zone.fail_delete("documents/old.json", 1)
+    zone.events.clear()
+    purger.urls.clear()
+    warnings = []
+    summary = site_publish.publish(
+        plan, {"documents": zone}, purger=purger, clock=fixed_clock,
+        workers=1, base_url=BASE, emit=lambda m: None, warn=warnings.append)
+    assert summary.deleted == 0
+    assert summary.failed_deletions == 1
+    assert any("warning" in w and "documents/old.json" in w for w in warnings)
+    assert zone.files["documents/old.json"] == b"old"
+    final = manifest_obj(zone)
+    assert "pending" not in final
+    assert "documents/old.json" in final["files"]
+    assert "documents/old.json" not in purger.urls
+    assert ("delete", "documents/old.json") in zone.events
+
+    plan2 = plan_for(root, "documents", zone)
+    assert plan2.refusals == []
+    zone.events.clear()
+    purger.urls.clear()
+    warnings2 = []
+    summary2 = site_publish.publish(
+        plan2, {"documents": zone}, purger=purger, clock=fixed_clock,
+        workers=1, base_url=BASE, emit=lambda m: None, warn=warnings2.append)
+    assert warnings2 == []
+    assert summary2.deleted == 1
+    assert summary2.failed_deletions == 0
+    assert "documents/old.json" not in zone.files
+    assert "documents/old.json" not in manifest_obj(zone)["files"]
+    assert f"{BASE}/documents/old.json" in purger.urls
+
+
+def test_failed_purge_stops_before_delete_and_repairs_next_run(tmp_path):
+    files = {f"public/documents/keep{i}.json": f"k{i}" for i in range(10)}
+    files["public/documents/old.json"] = "old"
+    root = make_repo(tmp_path, files)
+    zone = MemoryZone("documents")
+    purger = FakePurger()
+    publish_plan(root, ["documents"], {"documents": zone}, purger=purger)
+
+    write(root, "public/documents/keep0.json", "changed")
+    (root / "public/documents/old.json").unlink()
+    second = commit_all(root, "change and remove")
+    plan = plan_for(root, "documents", zone)
+    assert plan.refusals == []
+    zone.events.clear()
+    purger.urls.clear()
+    purger.fail_next = 1
+    with pytest.raises(site_publish.PublishError) as exc:
+        site_publish.publish(
+            plan, {"documents": zone}, purger=purger, clock=fixed_clock,
+            workers=1, base_url=BASE, emit=lambda m: None, warn=lambda m: None)
+    assert "documents/keep0.json" in str(exc.value)
+    assert not any(k == "delete" for k, _ in zone.events)
+    assert zone.files["documents/old.json"] == b"old"
+    assert "pending" in manifest_obj(zone)
+    assert manifest_obj(zone)["pending"]["commit"] == second
+    assert zone.files["documents/keep0.json"] == b"changed"
+
+    plan2 = plan_for(root, "documents", zone)
+    assert plan2.refusals == []
+    zone.events.clear()
+    purger.urls.clear()
+    summary = site_publish.publish(
+        plan2, {"documents": zone}, purger=purger, clock=fixed_clock,
+        workers=1, base_url=BASE, emit=lambda m: None, warn=lambda m: None)
+    assert zone.files["documents/keep0.json"] == b"changed"
+    assert "documents/old.json" not in zone.files
+    final = manifest_obj(zone)
+    assert "pending" not in final
+    assert final["commit"] == second
+    assert summary.uploaded == 1
+    assert summary.deleted == 1
+
+
+def test_allow_older_commit_publishes_the_older_commit_files(tmp_path, capsys):
+    root = make_repo(tmp_path, {"public/documents/a.json": "A"})
+    commit_a = head(root)
+    write(root, "public/documents/a.json", "B")
+    commit_b = commit_all(root, "B")
+    git(root, "checkout", "-q", commit_a)
+    assert head(root) == commit_a
+
+    target = tmp_path / "target"
+    files_b = {"documents/a.json": {
+        "sha256": sha(b"B"), "type": "application/json; charset=utf-8"}}
+    write(target, "documents/.deploy-manifest.json",
+          manifest_for("documents", commit_b, files_b))
+    write(target, "documents/documents/a.json", b"B")
+
+    code, out, err = run_main(
+        capsys, ["documents", "--target", f"local:{target}", "--root", str(root)],
+        env={})
+    assert code == 1
+    assert (target / "documents/documents/a.json").read_bytes() == b"B"
+
+    code, out, err = run_main(
+        capsys, ["documents", "--target", f"local:{target}",
+                 "--allow-older-commit", "--root", str(root)],
+        env={})
+    assert code == 0, err
+    assert (target / "documents/documents/a.json").read_bytes() == b"A"
+    manifest = json.loads(
+        (target / "documents/.deploy-manifest.json").read_text())
+    assert manifest["commit"] == commit_a
+    assert manifest["files"]["documents/a.json"]["sha256"] == sha(b"A")
+
+
+def test_documents_publish_never_touches_data_zone(tmp_path):
+    root = make_repo(tmp_path, {
+        "public/documents/a.json": "a",
+        "public/index.html": "home",
+    })
+    docs = MemoryZone("documents")
+    data = MemoryZone("data", files={"index.html": b"home"})
+    purger = FakePurger()
+    plan = deploy_site.plan_deployment(
+        root, ["documents"], {"documents": docs, "data": data})
+    assert plan.refusals == []
+    data_before = data.manifest
+    data_files_before = dict(data.files)
+    site_publish.publish(
+        plan, {"documents": docs, "data": data}, purger=purger,
+        clock=fixed_clock, workers=1, base_url=BASE,
+        emit=lambda m: None, warn=lambda m: None)
+    assert data.events == []
+    assert data.manifest == data_before
+    assert data.files == data_files_before
+    assert all("/documents/" in url for url in purger.urls)
+
+
+@pytest.mark.parametrize("bad_part", ["documents", "data"])
+def test_all_refusal_in_either_part_writes_to_neither(tmp_path, capsys, bad_part):
+    root = make_repo(tmp_path, {
+        "public/documents/a.json": "a",
+        "public/index.html": "home",
+        f"public/{'documents/' if bad_part == 'documents' else ''}weird.bin": b"\x00",
+    }, ignore=BUILT_IGNORE)
+    target = tmp_path / "target"
+    code, out, err = run_main(
+        capsys, ["all", "--target", f"local:{target}", "--root", str(root)],
+        env={}, builder=write_built)
+    assert code == 1
+    assert "content type" in err
+    assert not target.exists()
+
+
+def test_purge_urls_directory_and_wildcard():
+    base = "https://data.publicinformation.ie"
+    assert site_publish.purge_urls(
+        base, "data", ["index.html"]) == [
+            f"{base}/index.html", f"{base}/"]
+    assert site_publish.purge_urls(
+        base, "documents", ["documents/slug/index.html"]) == [
+            f"{base}/documents/slug/index.html", f"{base}/documents/slug/"]
+    assert site_publish.purge_urls(
+        base, "documents", ["documents/my file.json"]) == [
+            f"{base}/documents/my%20file.json"]
+    fifty = [f"documents/f{i}.json" for i in range(50)]
+    assert len(site_publish.purge_urls(base, "documents", fifty)) == 50
+    fifty_one = [f"documents/f{i}.json" for i in range(51)]
+    assert site_publish.purge_urls(base, "documents", fifty_one) == [
+        f"{base}/documents/"]
+    assert site_publish.purge_urls(
+        base, "data", [f"f{i}.json" for i in range(51)]) == [f"{base}/"]
+    expanded = [f"f{i}.json" for i in range(49)] + ["index.html"]
+    assert site_publish.purge_urls(base, "data", expanded) == [f"{base}/"]
+
+
+def test_site_base_url_default_strip_and_https_check():
+    assert site_publish.site_base_url({}) == "https://data.publicinformation.ie"
+    assert site_publish.site_base_url(
+        {"SITE_BASE_URL": "https://example.test/"}) == "https://example.test"
+    for bad in ["http://example.test", "example.test", "https://"]:
+        with pytest.raises(site_publish.PublishError) as exc:
+            site_publish.site_base_url({"SITE_BASE_URL": bad})
+        assert "SITE_BASE_URL" in str(exc.value)
+        assert "https" in str(exc.value)
+
+
+def test_file_changed_after_planning_fails_the_run(tmp_path):
+    root = make_repo(tmp_path, {"public/documents/a.json": "a"})
+    zone = MemoryZone("documents")
+    purger = FakePurger()
+    plan = plan_for(root, "documents", zone)
+    assert plan.refusals == []
+    write(root, "public/documents/a.json", "changed")
+    zone.events.clear()
+    with pytest.raises(site_publish.PublishError) as exc:
+        site_publish.publish(
+            plan, {"documents": zone}, purger=purger, clock=fixed_clock,
+            workers=1, base_url=BASE, emit=lambda m: None, warn=lambda m: None)
+    assert "a.json" in str(exc.value)
+    assert "changed" in str(exc.value).lower()
+    assert ("put", "documents/a.json") not in zone.events
+    assert purger.urls == []
+    assert "pending" in manifest_obj(zone)
+
+
+def test_bunny_publish_requires_purge_key_and_valid_base_before_any_request(
+        tmp_path, capsys):
+    root = make_repo(tmp_path, {"public/documents/a.json": "a"})
+    storage_env = {
+        "BUNNY_DOCUMENTS_STORAGE_ZONE": "docs-zone",
+        "BUNNY_DOCUMENTS_STORAGE_KEY": "docs-key",
+    }
+    calls = []
+
+    def opener(req, timeout=None):
+        calls.append(req.full_url)
+        raise AssertionError("request made")
+
+    code, out, err = run_main(
+        capsys, ["documents", "--target", "bunny", "--root", str(root)],
+        env=storage_env, opener=opener)
+    assert code == 1
+    assert "BUNNY_PURGE_KEY" in err
+    assert "docs-key" not in out + err
+    assert calls == []
+
+    code, out, err = run_main(
+        capsys, ["documents", "--target", "bunny", "--root", str(root)],
+        env={}, opener=opener)
+    assert code == 1
+    for name in ["BUNNY_DOCUMENTS_STORAGE_ZONE",
+                 "BUNNY_DOCUMENTS_STORAGE_KEY", "BUNNY_PURGE_KEY"]:
+        assert name in err
+    assert calls == []
+
+    bad_env = {**storage_env, "BUNNY_PURGE_KEY": "purge-secret",
+               "SITE_BASE_URL": "http://example.test"}
+    code, out, err = run_main(
+        capsys, ["documents", "--target", "bunny", "--root", str(root)],
+        env=bad_env, opener=opener)
+    assert code == 1
+    assert "SITE_BASE_URL" in err and "https" in err
+    assert "purge-secret" not in out + err
+    assert calls == []
+
+    plan_calls = []
+    code, out, err = run_main(
+        capsys, ["documents", "--target", "bunny", "--dry-run",
+                 "--root", str(root)],
+        env=storage_env, opener=opener_manifest_absent(plan_calls))
+    assert code == 0, err
+
+
+def test_full_local_publish_through_main_without_github_env(
+        tmp_path, capsys, monkeypatch):
+    for name in list(os.environ):
+        if name.startswith("GITHUB_"):
+            monkeypatch.delenv(name, raising=False)
+    root = make_repo(tmp_path, {
+        "public/documents/a.json": "a",
+        "public/index.html": "home",
+    }, ignore=BUILT_IGNORE)
+    target = tmp_path / "target"
+    env = {k: v for k, v in os.environ.items() if not k.startswith("GITHUB_")}
+    code, out, err = run_main(
+        capsys, ["all", "--target", f"local:{target}", "--root", str(root),
+                 "--workers", "2"],
+        env=env, builder=write_built)
+    assert code == 0, err
+    assert (target / "documents/documents/a.json").read_bytes() == b"a"
+    assert (target / "data/index.html").read_bytes() == b"home"
+    assert "skipped (local target has no CDN)" in out
+    assert "uploaded" in out and "deleted" in out and "failed deletions" in out
+    assert "unchanged" in out
+    docs_manifest = target / "documents/.deploy-manifest.json"
+    data_manifest = target / "data/.deploy-manifest.json"
+    docs_manifest_bytes = docs_manifest.read_bytes()
+    data_manifest_bytes = data_manifest.read_bytes()
+    assert json.loads(docs_manifest_bytes)["commit"] == head(root)
+    assert json.loads(data_manifest_bytes)["commit"] == head(root)
+
+    code, out, err = run_main(
+        capsys, ["all", "--target", f"local:{target}", "--root", str(root)],
+        env=env, builder=write_built)
+    assert code == 0, err
+    assert "nothing to do" in out
+    assert "uploaded 0" in out
+    assert docs_manifest.read_bytes() == docs_manifest_bytes
+    assert data_manifest.read_bytes() == data_manifest_bytes
+
+
+def test_publish_failure_cli_exits_one_and_keeps_pending(tmp_path, capsys):
+    root = make_repo(tmp_path, {"public/documents/a.json": "a"})
+    target = tmp_path / "target"
+    (target / "documents/documents/a.json").mkdir(parents=True)
+    code, out, err = run_main(
+        capsys, ["documents", "--target", f"local:{target}", "--root", str(root)],
+        env={})
+    assert code == 1
+    assert "documents/a.json" in err
+    manifest = json.loads(
+        (target / "documents/.deploy-manifest.json").read_text())
+    assert manifest["pending"]["commit"] == head(root)
+    assert manifest["pending"]["paths"] == ["documents/a.json"]
+
+
+def test_sources_do_not_mention_github_ci_variables():
+    root = Path(__file__).resolve().parent.parent
+    for rel in [
+        "scripts/deploy_site.py",
+        "src/lib/site_publish.py",
+        "src/lib/site_files.py",
+        "src/lib/bunny_storage.py",
+    ]:
+        assert "GITHUB_" not in (root / rel).read_text(encoding="utf-8"), rel

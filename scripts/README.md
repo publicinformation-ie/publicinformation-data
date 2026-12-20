@@ -276,7 +276,7 @@ Run it after any `transform_*` refresh and after any scheme, bindings or metrics
 
 ## deploy_site.py
 
-Plans publishing the built `public/` tree as two storage parts: `data` (everything except `documents/`) and `documents` (`documents/`). It reads the tracked, untracked and built site files, reads each part's `.deploy-manifest.json` from its zone (or lists the zone when the manifest is absent), and prints the uploads in ordered batches and the deletions. Nothing is written yet; publishing execution is not implemented.
+Publishes the built `public/` tree as two storage parts: `data` (everything except `documents/`) and `documents` (`documents/`). It reads the tracked, untracked and built site files, reads each part's `.deploy-manifest.json` from its zone (or lists the zone when the manifest is absent), prints the uploads in ordered batches and the deletions, then writes a pending manifest, uploads, purges, deletes, purges, and writes the final manifest. A failed run can be retried.
 
 It refuses uncommitted or missing tracked files, non-descendant or missing commits, deletions over 10% of the zone, LFS pointers, unknown content types, wrong-zone remote paths, malformed manifests or listings, and a selected part with no local files. `--dry-run` prints the full per-file plan; without it, a refusal prints per-part counts and the refusals only. `data` runs `scripts/build_foi_combined.py` first. `local:<dir>` uses `<dir>/data` and `<dir>/documents` as zones; `bunny` reads `BUNNY_DATA_STORAGE_ZONE`/`BUNNY_DATA_STORAGE_KEY` and `BUNNY_DOCUMENTS_STORAGE_ZONE`/`BUNNY_DOCUMENTS_STORAGE_KEY` for the selected parts only.
 

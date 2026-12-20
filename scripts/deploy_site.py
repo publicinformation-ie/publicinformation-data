@@ -1,17 +1,14 @@
 #!/usr/bin/env python3
-"""Plan publishing the built public/ tree to storage zones.
+"""Publish the built public/ tree to storage zones.
 
-Prints what would be uploaded and deleted; writing is the next step.
+Plans uploads and deletes, refuses unsafe runs, then publishes in ordered
+batches with CDN purges. `--dry-run` prints the plan without writing.
 """
 import argparse
 import hashlib
-import json
 import os
-import re
 import subprocess
 import sys
-from dataclasses import dataclass, field
-from datetime import datetime
 from pathlib import Path, PurePosixPath
 
 REPO = Path(__file__).resolve().parent.parent
@@ -19,11 +16,21 @@ if str(REPO) not in sys.path:
     sys.path.insert(0, str(REPO))
 
 from src.lib import site_files  # noqa: E402
-from src.lib.bunny_storage import BunnyStorage, StorageError  # noqa: E402
+from src.lib.bunny_storage import BunnyCdn, BunnyStorage, StorageError  # noqa: E402
+from src.lib.site_publish import (  # noqa: E402
+    DeploymentPlan,
+    LocalFile,
+    MANIFEST_PATH,
+    PartPlan,
+    PublishError,
+    RemoteFile,
+    RemoteState,
+    UploadBatch,
+    publish,
+    read_remote_state,
+    site_base_url,
+)
 
-MANIFEST_PATH = ".deploy-manifest.json"
-OBJECT_ID_RE = re.compile(r"(?:[0-9a-f]{40}|[0-9a-f]{64})")
-SHA256_RE = re.compile(r"[0-9a-f]{64}")
 ALL_PARTS_ORDER = ("documents", "data")
 BUNNY_ENV = {
     "data": ("BUNNY_DATA_STORAGE_ZONE", "BUNNY_DATA_STORAGE_KEY"),
@@ -33,59 +40,6 @@ BUNNY_ENV = {
 
 class DeployError(Exception):
     pass
-
-
-@dataclass(frozen=True)
-class LocalFile:
-    path: str
-    sha256: str
-    content_type: str | None
-    size: int
-
-
-@dataclass(frozen=True)
-class RemoteFile:
-    sha256: str | None
-    content_type: str | None
-
-
-@dataclass
-class RemoteState:
-    part: str
-    commit: str | None
-    pending_commit: str | None
-    files: dict[str, RemoteFile]
-    notices: list[str] = field(default_factory=list)
-
-
-@dataclass(frozen=True)
-class UploadBatch:
-    index: bool
-    depth: int | None
-    files: tuple[LocalFile, ...]
-
-
-@dataclass
-class PartPlan:
-    part: str
-    local_files: list[LocalFile]
-    remote: RemoteState | None
-    uploads: list[LocalFile]
-    deletes: list[str]
-    batches: list[UploadBatch]
-    excluded: list[str]
-    upload_bytes: int
-    remote_count: int
-    notices: list[str] = field(default_factory=list)
-    remote_error: str | None = None
-
-
-@dataclass
-class DeploymentPlan:
-    root: Path
-    parts: list[PartPlan]
-    refusals: list[str]
-    head: str | None = None
 
 
 class LocalZone:
@@ -238,144 +192,8 @@ def _load_local_files(root, parts, built_files):
     return local_by_part, excluded_by_part, listing.missing, refusals
 
 
-class _ManifestError(Exception):
-    pass
-
-
-def _validate_site_path(path):
-    if not isinstance(path, str) or not path:
-        raise _ManifestError(f"invalid site path {path!r}")
-    if (path.startswith("/") or "\\" in path or "\x00" in path
-            or path.endswith("/")):
-        raise _ManifestError(f"invalid site path {path!r}")
-    segments = path.split("/")
-    if any(seg in {"", ".", ".."} for seg in segments):
-        raise _ManifestError(f"invalid site path {path!r}")
-    if segments[-1] == MANIFEST_PATH:
-        raise _ManifestError(f"invalid site path {path!r}: reserved manifest name")
-    return path
-
-
-def _is_utc_iso(value):
-    if not isinstance(value, str) or not value:
-        return False
-    try:
-        parsed = datetime.fromisoformat(value.replace("Z", "+00:00"))
-    except ValueError:
-        return False
-    offset = parsed.utcoffset()
-    return offset is not None and offset.total_seconds() == 0
-
-
-def _parse_manifest(data, part):
-    try:
-        obj = json.loads(data.decode("utf-8"))
-    except (UnicodeDecodeError, ValueError) as exc:
-        raise _ManifestError(f"invalid JSON: {exc}") from None
-    if not isinstance(obj, dict):
-        raise _ManifestError("manifest is not an object")
-    version = obj.get("version")
-    if isinstance(version, bool) or not isinstance(version, int) or version != 1:
-        raise _ManifestError(f"unsupported version {version!r}")
-    if obj.get("part") != part:
-        raise _ManifestError(f"part is {obj.get('part')!r}, expected {part!r}")
-    has_pending = "pending" in obj
-    if "commit" not in obj:
-        raise _ManifestError("commit is required")
-    commit = obj["commit"]
-    if commit is None:
-        if not has_pending:
-            raise _ManifestError("commit may be null only when pending is present")
-    elif not isinstance(commit, str) or not OBJECT_ID_RE.fullmatch(commit):
-        raise _ManifestError(
-            f"commit must be a full lowercase hex object id, got {commit!r}")
-    if not isinstance(obj.get("uncommitted"), bool):
-        raise _ManifestError("uncommitted must be a boolean")
-    if "published_at" not in obj:
-        raise _ManifestError("published_at is required")
-    published_at = obj["published_at"]
-    if published_at is None:
-        if not has_pending:
-            raise _ManifestError(
-                "published_at may be null only when pending is present")
-    elif not _is_utc_iso(published_at):
-        raise _ManifestError(
-            f"published_at must be a UTC ISO timestamp, got {published_at!r}")
-    files_raw = obj.get("files")
-    if not isinstance(files_raw, dict):
-        raise _ManifestError("files must be an object")
-    files = {}
-    for path, entry in files_raw.items():
-        _validate_site_path(path)
-        if not isinstance(entry, dict):
-            raise _ManifestError(f"files[{path!r}] must be an object")
-        if "sha256" not in entry or "type" not in entry:
-            raise _ManifestError(f"files[{path!r}] must have sha256 and type")
-        digest = entry["sha256"]
-        ctype = entry["type"]
-        if digest is not None and (
-                not isinstance(digest, str) or not SHA256_RE.fullmatch(digest)):
-            raise _ManifestError(
-                f"files[{path!r}].sha256 must be null or 64 lowercase hex characters")
-        if ctype is not None and (not isinstance(ctype, str) or not ctype):
-            raise _ManifestError(
-                f"files[{path!r}].type must be null or a non-empty string")
-        files[path] = RemoteFile(digest, ctype)
-    pending_commit = None
-    pending_paths = []
-    if has_pending:
-        pending = obj["pending"]
-        if not isinstance(pending, dict):
-            raise _ManifestError("pending must be an object")
-        if "commit" not in pending:
-            raise _ManifestError("pending.commit is required")
-        pc = pending["commit"]
-        if not isinstance(pc, str) or not OBJECT_ID_RE.fullmatch(pc):
-            raise _ManifestError(
-                f"pending.commit must be a full lowercase hex object id, got {pc!r}")
-        paths = pending.get("paths")
-        if not isinstance(paths, list):
-            raise _ManifestError("pending.paths must be a list of paths")
-        for path in paths:
-            _validate_site_path(path)
-        pending_commit = pc
-        pending_paths = paths
-        for path in paths:
-            existing = files.get(path)
-            files[path] = RemoteFile(
-                None, existing.content_type if existing is not None else None)
-    return commit, pending_commit, pending_paths, files
-
-
 def _plural(count, word):
     return f"{count} {word}" if count == 1 else f"{count} {word}s"
-
-
-def read_remote_state(zone, part):
-    """Return (RemoteState | None, error message | None) for one part."""
-    data = zone.get(MANIFEST_PATH)
-    if data is None:
-        listing = zone.list_files()
-        if not isinstance(listing, dict):
-            return None, f"malformed zone listing for {part}: listing is not an object"
-        files = {}
-        try:
-            for path, digest in listing.items():
-                _validate_site_path(path)
-                files[path] = RemoteFile(digest, None)
-        except _ManifestError as exc:
-            return None, f"malformed zone listing for {part}: {exc}"
-        return RemoteState(part, None, None, files), None
-    try:
-        commit, pending_commit, pending_paths, files = _parse_manifest(data, part)
-    except _ManifestError as exc:
-        return None, f"malformed {MANIFEST_PATH} for {part}: {exc}"
-    notices = []
-    if pending_commit is not None:
-        notices.append(
-            f"pending commit {pending_commit} has "
-            f"{_plural(len(set(pending_paths)), 'path')} with unknown content")
-    return RemoteState(part, commit, pending_commit, files, notices), None
 
 
 def is_index_file(site_path):
@@ -526,7 +344,7 @@ def plan_deployment(
             remote_count=remote_count, notices=list(remote.notices),
             remote_error=None))
     return DeploymentPlan(root=root, parts=part_plans, refusals=refusals,
-                          head=head_sha)
+                          head=head_sha, uncommitted=bool(changed))
 
 
 def selected_parts(choice):
@@ -584,7 +402,7 @@ def format_plan(plan, details=True):
     return "\n".join(lines)
 
 
-def main(argv=None, *, env=None, builder=None, opener=None):
+def main(argv=None, *, env=None, builder=None, opener=None, clock=None):
     ap = argparse.ArgumentParser(description=(__doc__ or "").split("\n")[0])
     ap.add_argument("part", choices=["data", "documents", "all"])
     ap.add_argument("--target", required=True, help="bunny | local:<dir>")
@@ -592,11 +410,28 @@ def main(argv=None, *, env=None, builder=None, opener=None):
     ap.add_argument("--allow-uncommitted", action="store_true")
     ap.add_argument("--allow-older-commit", action="store_true")
     ap.add_argument("--allow-mass-delete", action="store_true")
+    ap.add_argument("--workers", type=int, default=8,
+                    help="upload threads per batch (default: 8)")
     ap.add_argument("--root", default=str(REPO), help="repo root (default: this checkout)")
     args = ap.parse_args(argv)
     env = os.environ if env is None else env
+    purger = None
+    base_url = None
     try:
         parts = selected_parts(args.part)
+        if args.workers < 1:
+            raise DeployError("--workers must be at least 1")
+        if args.target == "bunny":
+            missing = [
+                name for part in parts for name in BUNNY_ENV[part] if not env.get(name)]
+            if not args.dry_run and not env.get("BUNNY_PURGE_KEY"):
+                missing.append("BUNNY_PURGE_KEY")
+            if missing:
+                raise DeployError(
+                    "missing environment variables for bunny target: " + ", ".join(missing))
+            if not args.dry_run:
+                base_url = site_base_url(env)
+                purger = BunnyCdn(env["BUNNY_PURGE_KEY"], opener=opener)
         zones = make_zones(args.target, parts, env, opener)
         plan = plan_deployment(
             Path(args.root), parts, zones,
@@ -605,7 +440,7 @@ def main(argv=None, *, env=None, builder=None, opener=None):
             allow_older_commit=args.allow_older_commit,
             allow_mass_delete=args.allow_mass_delete,
         )
-    except (DeployError, site_files.SiteFilesError, StorageError) as exc:
+    except (DeployError, site_files.SiteFilesError, StorageError, PublishError) as exc:
         print(f"error: {exc}", file=sys.stderr)
         return 1
     if plan.refusals:
@@ -617,8 +452,14 @@ def main(argv=None, *, env=None, builder=None, opener=None):
     if args.dry_run:
         print(format_plan(plan))
         return 0
-    print("error: publishing is not implemented yet", file=sys.stderr)
-    return 1
+    try:
+        publish(
+            plan, zones, purger=purger, clock=clock, workers=args.workers,
+            base_url=base_url, emit=print)
+    except (PublishError, DeployError, StorageError) as exc:
+        print(f"error: {exc}", file=sys.stderr)
+        return 1
+    return 0
 
 
 if __name__ == "__main__":
