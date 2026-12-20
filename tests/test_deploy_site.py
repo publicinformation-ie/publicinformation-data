@@ -32,7 +32,7 @@ def write(root, rel, content):
 
 def make_repo(tmp_path, files=None, ignore=""):
     root = tmp_path / "repo"
-    root.mkdir()
+    root.mkdir(parents=True)
     git(root, "init", "-q")
     git(root, "config", "user.email", "test@example.com")
     git(root, "config", "user.name", "Test")
@@ -377,30 +377,255 @@ def test_remote_path_from_other_part_refused(tmp_path, with_manifest):
     assert zone.puts == [] and zone.deletes == []
 
 
-@pytest.mark.parametrize("bad", [
-    b"not json",
-    manifest_for("documents", "x", version=2),
-    manifest_for("documents", "x", version=1.0),
-    manifest_for("data", "x"),
-    manifest_for("documents", "x", files=[]),
-    manifest_for("documents", "x", files={"documents/a.json": {"sha256": "x"}}),
-    manifest_for("documents", "x", files={"documents/a.json": {"sha256": "x", "type": 3}}),
-    manifest_for("documents", "x", pending={"commit": "x"}),
-    manifest_for("documents", "x", pending={"commit": "x", "paths": [1]}),
-    manifest_for("documents", "x", pending=None, uncommitted="no"),
-    json.dumps({"version": 1}).encode(),
-])
-def test_malformed_manifest_refused_never_treated_as_empty(tmp_path, bad):
+def malformed_manifests(commit):
+    good_sha = sha(b"x")
+    good_type = "application/json; charset=utf-8"
+    return [
+        b"not json",
+        manifest_for("documents", commit, version=2),
+        manifest_for("documents", commit, version=1.0),
+        manifest_for("data", commit),
+        manifest_for("documents", commit, files=[]),
+        manifest_for("documents", commit, files={"documents/a.json": {"sha256": good_sha}}),
+        manifest_for("documents", commit, files={"documents/a.json": {"type": good_type}}),
+        manifest_for("documents", commit, files={
+            "documents/a.json": {"sha256": "x", "type": good_type}}),
+        manifest_for("documents", commit, files={
+            "documents/a.json": {"sha256": "A" * 64, "type": good_type}}),
+        manifest_for("documents", commit, files={
+            "documents/a.json": {"sha256": "a" * 63, "type": good_type}}),
+        manifest_for("documents", commit, files={
+            "documents/a.json": {"sha256": good_sha, "type": 3}}),
+        manifest_for("documents", commit, files={
+            "documents/a.json": {"sha256": good_sha, "type": ""}}),
+        manifest_for("documents", commit, pending={"commit": commit}),
+        manifest_for("documents", commit, pending={"commit": commit, "paths": [1]}),
+        manifest_for("documents", commit, uncommitted="no"),
+        manifest_for("documents", commit, published_at="not-a-date"),
+        manifest_for("documents", commit, published_at="2026-12-20T00:00:00"),
+        manifest_for("documents", commit, published_at=None),
+        manifest_for("documents", None),
+        json.dumps({"version": 1}).encode(),
+    ]
+
+
+def test_malformed_manifest_refused_never_treated_as_empty(tmp_path):
     root = make_repo(tmp_path, {"public/documents/a.json": "a"})
-    zone = FakeZone(manifest=bad, files={"documents/a.json": b"a"},
-                    fail_on_write=True)
     flags = dict(allow_uncommitted=True, allow_older_commit=True,
                  allow_mass_delete=True)
-    plan = plan_for(root, "documents", zone, **flags)
+    for bad in malformed_manifests(head(root)):
+        zone = FakeZone(manifest=bad, files={"documents/a.json": b"a"},
+                        fail_on_write=True)
+        plan = plan_for(root, "documents", zone, **flags)
+        message = "\n".join(plan.refusals)
+        assert ".deploy-manifest.json" in message, bad
+        assert zone.list_calls == 0
+        assert zone.puts == [] and zone.deletes == []
+
+
+@pytest.mark.parametrize("bad", [
+    "HEAD", "@", "main", "HEAD~0", "abc1234", "a" * 39, "a" * 41,
+    "A" * 40, "a" * 63, "a" * 64 + "0",
+])
+def test_manifest_commit_and_pending_commit_must_be_full_lowercase_hex(tmp_path, bad):
+    root = make_repo(tmp_path, {"public/documents/a.json": "a"})
+    manifests = [
+        manifest_for("documents", bad),
+        manifest_for("documents", head(root), pending={"commit": bad, "paths": []}),
+    ]
+    for manifest in manifests:
+        zone = FakeZone(manifest=manifest, fail_on_write=True)
+        plan = plan_for(root, "documents", zone, allow_older_commit=True)
+        message = "\n".join(plan.refusals)
+        assert ".deploy-manifest.json" in message
+        assert "commit" in message
+        assert zone.list_calls == 0
+        assert zone.puts == [] and zone.deletes == []
+
+
+def test_accepts_64_char_lowercase_hex_commit_when_ancestry_not_checked(tmp_path):
+    root = make_repo(tmp_path, {"public/documents/a.json": "a"})
+    manifest = manifest_for("documents", "a" * 64)
+    plan = plan_for(root, "documents", FakeZone(manifest=manifest),
+                    allow_older_commit=True)
+    assert plan.refusals == []
+
+
+BAD_SITE_PATHS = [
+    "",
+    ".",
+    "../evil.json",
+    "documents/../evil.json",
+    "/abs.json",
+    "documents/./x.json",
+    "documents//x.json",
+    "documents/",
+    "documents\\evil.json",
+    ".deploy-manifest.json",
+    "documents/.deploy-manifest.json",
+    "documents/a/.deploy-manifest.json",
+]
+
+
+def test_manifest_file_and_pending_paths_must_be_canonical_site_paths(tmp_path):
+    root = make_repo(tmp_path, {"public/documents/a.json": "a"})
+    entry = {"sha256": sha(b"x"), "type": "application/json; charset=utf-8"}
+    flags = dict(allow_uncommitted=True, allow_older_commit=True,
+                 allow_mass_delete=True)
+    for bad in BAD_SITE_PATHS:
+        manifests = [
+            manifest_for("documents", head(root), files={bad: entry}),
+            manifest_for("documents", head(root),
+                         pending={"commit": head(root), "paths": [bad]}),
+        ]
+        for manifest in manifests:
+            zone = FakeZone(manifest=manifest, fail_on_write=True)
+            plan = plan_for(root, "documents", zone, **flags)
+            message = "\n".join(plan.refusals)
+            assert ".deploy-manifest.json" in message, bad
+            assert repr(bad) in message, bad
+            assert plan.parts[0].deletes == []
+            assert zone.puts == [] and zone.deletes == []
+
+
+def test_zone_listing_bad_path_refused_as_malformed(tmp_path):
+    root = make_repo(tmp_path, {"public/documents/a.json": "a"})
+    flags = dict(allow_uncommitted=True, allow_older_commit=True,
+                 allow_mass_delete=True)
+    for bad in BAD_SITE_PATHS:
+        zone = FakeZone(manifest=None, files={bad: b"x"}, fail_on_write=True)
+        plan = plan_for(root, "documents", zone, **flags)
+        message = "\n".join(plan.refusals)
+        assert "malformed" in message, bad
+        assert repr(bad) in message, bad
+        assert plan.parts[0].deletes == []
+        assert zone.puts == [] and zone.deletes == []
+
+
+def test_empty_local_part_refused_without_flag(tmp_path):
+    repo = make_repo(tmp_path, {})
+    manifest = manifest_for("documents", head(repo))
+    flags = dict(allow_uncommitted=True, allow_older_commit=True,
+                 allow_mass_delete=True)
+    plan = plan_for(repo, "documents", FakeZone(manifest=manifest), **flags)
     message = "\n".join(plan.refusals)
-    assert ".deploy-manifest.json" in message
-    assert zone.list_calls == 0
-    assert zone.puts == [] and zone.deletes == []
+    assert "no local files for part documents" in message
+    assert "does not exist" in message
+    assert str(repo / "public") in message
+
+    root = make_repo(tmp_path / "empty-part", {"public/index.html": "home"})
+    plan = plan_for(root, "documents", FakeZone(
+        manifest=manifest_for("documents", head(root))), **flags)
+    message = "\n".join(plan.refusals)
+    assert "no local files for part documents" in message
+    assert "no files found" in message
+    assert str(root / "public") in message
+
+
+def test_empty_local_part_cli_exits_one(tmp_path, capsys):
+    root = make_repo(tmp_path, {"public/index.html": "home"})
+    target = tmp_path / "target"
+    code, out, err = run_main(
+        capsys, ["documents", "--target", f"local:{target}", "--dry-run",
+                 "--allow-uncommitted", "--allow-older-commit",
+                 "--allow-mass-delete", "--root", str(root)])
+    assert code == 1
+    assert "no local files for part documents" in err
+    assert not target.exists()
+
+
+def test_missing_tracked_file_refused_unless_allow_uncommitted(tmp_path):
+    root = make_repo(tmp_path, {
+        "public/documents/a.json": "a",
+        "public/documents/b.json": "b",
+    })
+    git(root, "update-index", "--skip-worktree", "public/documents/b.json")
+    (root / "public/documents/b.json").unlink()
+    assert git(root, "status", "--porcelain", "--", "public").stdout == ""
+    files = entries_for(root, ["documents/a.json"])
+    files["documents/b.json"] = {
+        "sha256": sha(b"b"), "type": "application/json; charset=utf-8"}
+    zone = FakeZone(manifest=manifest_for("documents", head(root), files),
+                    fail_on_write=True)
+    plan = plan_for(root, "documents", zone, allow_mass_delete=True)
+    message = "\n".join(plan.refusals)
+    assert "missing" in message.lower()
+    assert "public/documents/b.json" in message
+    assert plan.parts[0].deletes == ["documents/b.json"]
+
+    allowed = plan_for(root, "documents", zone, allow_mass_delete=True,
+                       allow_uncommitted=True)
+    assert allowed.refusals == []
+
+
+def test_manifest_null_sha_and_type_mean_unknown_and_rereupload(tmp_path):
+    root = make_repo(tmp_path, {
+        "public/documents/a.json": "a",
+        "public/documents/b.json": "b",
+        "public/documents/c.md": "c",
+        "public/documents/d.json": "d",
+    })
+    files = entries_for(root, [
+        "documents/a.json", "documents/b.json", "documents/c.md", "documents/d.json"])
+    files["documents/a.json"]["sha256"] = None
+    files["documents/b.json"]["type"] = None
+    files["documents/c.md"] = {"sha256": None, "type": None}
+    plan = plan_for(root, "documents", FakeZone(
+        manifest=manifest_for("documents", head(root), files)))
+    assert plan.refusals == []
+    assert [f.path for f in plan.parts[0].uploads] == [
+        "documents/a.json", "documents/b.json", "documents/c.md"]
+
+
+def test_manifest_null_commit_and_published_at_allowed_only_with_pending(tmp_path):
+    root = make_repo(tmp_path, {"public/documents/a.json": "a"})
+    files = entries_for(root, ["documents/a.json"])
+    good = manifest_for("documents", None, files, published_at=None,
+                        pending={"commit": head(root), "paths": []})
+    plan = plan_for(root, "documents", FakeZone(manifest=good))
+    assert plan.refusals == []
+    assert plan.parts[0].uploads == []
+    assert plan.parts[0].remote.commit is None
+
+    for bad in [
+        manifest_for("documents", None, files),
+        manifest_for("documents", head(root), files, published_at=None),
+        manifest_for("documents", head(root), files,
+                     pending={"commit": None, "paths": []}),
+    ]:
+        plan = plan_for(root, "documents", FakeZone(manifest=bad, fail_on_write=True))
+        assert any(".deploy-manifest.json" in r for r in plan.refusals), bad
+
+
+def test_duplicate_pending_paths_counted_once_in_notice(tmp_path):
+    root = make_repo(tmp_path, {"public/documents/a.json": "a"})
+    files = entries_for(root, ["documents/a.json"])
+    manifest = manifest_for(
+        "documents", head(root), files,
+        pending={"commit": head(root),
+                 "paths": ["documents/a.json", "documents/a.json"]})
+    plan = plan_for(root, "documents", FakeZone(manifest=manifest))
+    notice = "\n".join(plan.parts[0].notices)
+    assert "1 path" in notice
+    assert "2 paths" not in notice
+
+
+def test_shallow_clone_missing_parent_commit_refused_with_fetch_hint(tmp_path):
+    origin = make_repo(tmp_path / "origin", {"public/documents/a.json": "a"})
+    older = head(origin)
+    write(origin, "public/documents/a.json", "b")
+    newest = commit_all(origin, "second")
+    clone = tmp_path / "clone"
+    subprocess.run(
+        ["git", "clone", "-q", "--depth", "1", origin.as_uri(), str(clone)],
+        check=True, capture_output=True, text=True)
+    assert head(clone) == newest
+    zone = FakeZone(manifest=manifest_for("documents", older), fail_on_write=True)
+    plan = plan_for(clone, "documents", zone)
+    message = "\n".join(plan.refusals)
+    assert older in message and "fetch full history" in message
+    allowed = plan_for(clone, "documents", zone, allow_older_commit=True)
+    assert allowed.refusals == []
 
 
 def test_several_refusals_reported_together(tmp_path):
@@ -495,6 +720,39 @@ def test_dry_run_refused_prints_plan_and_refusals(tmp_path, capsys):
     assert "content type" in err
 
 
+def test_without_dry_run_refusal_prints_counts_and_no_file_lines(tmp_path, capsys):
+    root = make_repo(tmp_path, {
+        "public/documents/a.json": "a",
+        "public/documents/b.json": "b",
+    })
+    target = tmp_path / "target"
+    missing = "a" * 40
+    write(target, "documents/.deploy-manifest.json",
+          manifest_for("documents", missing))
+    code, out, err = run_main(
+        capsys, ["documents", "--target", f"local:{target}", "--root", str(root)])
+    assert code == 1
+    assert "uploads: 2 files" in out
+    assert "deletes: 0 files" in out
+    assert "documents/a.json" not in out
+    assert "+ " not in out
+    assert missing in err and "fetch full history" in err
+
+
+def test_malformed_manifest_still_prints_excluded_files(tmp_path, capsys):
+    root = make_repo(tmp_path, {"public/documents/a.json": "a"})
+    write(root, "public/documents/.DS_Store", "junk")
+    target = tmp_path / "target"
+    write(target, "documents/.deploy-manifest.json", b"not json")
+    code, out, err = run_main(
+        capsys, ["documents", "--target", f"local:{target}", "--dry-run",
+                 "--root", str(root)])
+    assert code == 1
+    assert "no plan:" in out
+    assert "excluded: 1 file" in out
+    assert "documents/.DS_Store" in out
+
+
 def test_without_dry_run_exits_not_implemented_and_writes_nothing(tmp_path, capsys):
     root = make_repo(tmp_path, {"public/documents/a.json": "a"})
     target = tmp_path / "target"
@@ -570,7 +828,10 @@ def test_missing_credentials_name_variables_and_make_no_request(tmp_path, capsys
 
 
 def test_data_build_runs_before_status_check_and_is_injectable(tmp_path, capsys):
-    root = make_repo(tmp_path, {"public/index.html": "home"}, ignore=BUILT_IGNORE)
+    root = make_repo(tmp_path, {
+        "public/index.html": "home",
+        "public/documents/doc.json": "doc",
+    }, ignore=BUILT_IGNORE)
     target = tmp_path / "target"
     calls = []
 

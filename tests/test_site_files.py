@@ -102,6 +102,7 @@ def test_list_site_files_returns_sorted_tracked_untracked_built_and_excluded(tmp
     _write(repo, "public/index.html", "home")
     _write(repo, "public/documents/a.json", "{}")
     _write(repo, "public/odd\nname.txt", "odd")
+    _write(repo, "public/space name é.txt", "unicode")
     _write(repo, "public/.DS_Store", "x")
     _write(repo, "public/Thumbs.db", "x")
     _write(repo, "public/documents/Thumbs.db", "x")
@@ -114,11 +115,13 @@ def test_list_site_files_returns_sorted_tracked_untracked_built_and_excluded(tmp
     listing = site_files.list_site_files(repo, built_files=("public/built.json",))
 
     assert listing.files == sorted([
-        "index.html", "documents/a.json", "odd\nname.txt", "untracked.json", "built.json",
+        "index.html", "documents/a.json", "odd\nname.txt", "space name é.txt",
+        "untracked.json", "built.json",
     ])
     assert listing.excluded == sorted([
         ".DS_Store", "Thumbs.db", "documents/Thumbs.db", "skip.tmp",
     ])
+    assert listing.missing == []
 
 
 def test_dot_segment_and_thumbs_are_excluded_even_when_tracked(tmp_path):
@@ -133,9 +136,10 @@ def test_dot_segment_and_thumbs_are_excluded_even_when_tracked(tmp_path):
 
     assert listing.files == ["index.html"]
     assert listing.excluded == [".hidden", "documents/Thumbs.db"]
+    assert listing.missing == []
 
 
-def test_tracked_file_missing_from_disk_is_not_listed(tmp_path):
+def test_tracked_file_missing_from_disk_is_listed_as_missing(tmp_path):
     repo = _repo(tmp_path)
     _write(repo, "public/a.txt", "a")
     _write(repo, "public/b.txt", "b")
@@ -143,7 +147,42 @@ def test_tracked_file_missing_from_disk_is_not_listed(tmp_path):
     _git(repo, "commit", "-qm", "init")
     (repo / "public/b.txt").unlink()
 
-    assert site_files.list_site_files(repo, built_files=()).files == ["a.txt"]
+    listing = site_files.list_site_files(repo, built_files=())
+    assert listing.files == ["a.txt"]
+    assert listing.missing == ["b.txt"]
+
+
+def test_skip_worktree_missing_file_is_still_listed_as_missing(tmp_path):
+    repo = _repo(tmp_path)
+    _write(repo, "public/a.txt", "a")
+    _write(repo, "public/b.txt", "b")
+    _git(repo, "add", "-A")
+    _git(repo, "commit", "-qm", "init")
+    _git(repo, "update-index", "--skip-worktree", "public/b.txt")
+    (repo / "public/b.txt").unlink()
+
+    listing = site_files.list_site_files(repo, built_files=())
+    assert listing.files == ["a.txt"]
+    assert listing.missing == ["b.txt"]
+
+
+@pytest.mark.parametrize("bad", [
+    "public/../x",
+    "public/./x",
+    "public//x",
+    "public/x/",
+    "public\\x",
+    "../x",
+    "x/y",
+])
+def test_invalid_built_file_paths_raise(tmp_path, bad):
+    repo = _repo(tmp_path)
+    _write(repo, "public/index.html", "home")
+    _git(repo, "add", "-A")
+    _git(repo, "commit", "-qm", "init")
+
+    with pytest.raises(site_files.SiteFilesError, match="invalid built file path"):
+        site_files.list_site_files(repo, built_files=(bad,))
 
 
 def test_missing_built_file_raises_with_build_command(tmp_path):

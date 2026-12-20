@@ -7,9 +7,11 @@ import argparse
 import hashlib
 import json
 import os
+import re
 import subprocess
 import sys
 from dataclasses import dataclass, field
+from datetime import datetime
 from pathlib import Path, PurePosixPath
 
 REPO = Path(__file__).resolve().parent.parent
@@ -20,6 +22,8 @@ from src.lib import site_files  # noqa: E402
 from src.lib.bunny_storage import BunnyStorage, StorageError  # noqa: E402
 
 MANIFEST_PATH = ".deploy-manifest.json"
+OBJECT_ID_RE = re.compile(r"(?:[0-9a-f]{40}|[0-9a-f]{64})")
+SHA256_RE = re.compile(r"[0-9a-f]{64}")
 ALL_PARTS_ORDER = ("documents", "data")
 BUNNY_ENV = {
     "data": ("BUNNY_DATA_STORAGE_ZONE", "BUNNY_DATA_STORAGE_KEY"),
@@ -231,11 +235,36 @@ def _load_local_files(root, parts, built_files):
         refusals.append("unknown content type: " + ", ".join(sorted(unknown)))
     if lfs:
         refusals.append("Git LFS pointer: " + ", ".join(sorted(lfs)))
-    return local_by_part, excluded_by_part, refusals
+    return local_by_part, excluded_by_part, listing.missing, refusals
 
 
 class _ManifestError(Exception):
     pass
+
+
+def _validate_site_path(path):
+    if not isinstance(path, str) or not path:
+        raise _ManifestError(f"invalid site path {path!r}")
+    if (path.startswith("/") or "\\" in path or "\x00" in path
+            or path.endswith("/")):
+        raise _ManifestError(f"invalid site path {path!r}")
+    segments = path.split("/")
+    if any(seg in {"", ".", ".."} for seg in segments):
+        raise _ManifestError(f"invalid site path {path!r}")
+    if segments[-1] == MANIFEST_PATH:
+        raise _ManifestError(f"invalid site path {path!r}: reserved manifest name")
+    return path
+
+
+def _is_utc_iso(value):
+    if not isinstance(value, str) or not value:
+        return False
+    try:
+        parsed = datetime.fromisoformat(value.replace("Z", "+00:00"))
+    except ValueError:
+        return False
+    offset = parsed.utcoffset()
+    return offset is not None and offset.total_seconds() == 0
 
 
 def _parse_manifest(data, part):
@@ -250,43 +279,65 @@ def _parse_manifest(data, part):
         raise _ManifestError(f"unsupported version {version!r}")
     if obj.get("part") != part:
         raise _ManifestError(f"part is {obj.get('part')!r}, expected {part!r}")
-    commit = obj.get("commit")
-    if not isinstance(commit, str) or not commit:
-        raise _ManifestError("commit must be a non-empty string")
+    has_pending = "pending" in obj
+    if "commit" not in obj:
+        raise _ManifestError("commit is required")
+    commit = obj["commit"]
+    if commit is None:
+        if not has_pending:
+            raise _ManifestError("commit may be null only when pending is present")
+    elif not isinstance(commit, str) or not OBJECT_ID_RE.fullmatch(commit):
+        raise _ManifestError(
+            f"commit must be a full lowercase hex object id, got {commit!r}")
     if not isinstance(obj.get("uncommitted"), bool):
         raise _ManifestError("uncommitted must be a boolean")
-    published_at = obj.get("published_at")
-    if not isinstance(published_at, str) or not published_at:
-        raise _ManifestError("published_at must be a non-empty string")
+    if "published_at" not in obj:
+        raise _ManifestError("published_at is required")
+    published_at = obj["published_at"]
+    if published_at is None:
+        if not has_pending:
+            raise _ManifestError(
+                "published_at may be null only when pending is present")
+    elif not _is_utc_iso(published_at):
+        raise _ManifestError(
+            f"published_at must be a UTC ISO timestamp, got {published_at!r}")
     files_raw = obj.get("files")
     if not isinstance(files_raw, dict):
         raise _ManifestError("files must be an object")
     files = {}
     for path, entry in files_raw.items():
-        if not isinstance(path, str) or not path:
-            raise _ManifestError("file path must be a non-empty string")
+        _validate_site_path(path)
         if not isinstance(entry, dict):
             raise _ManifestError(f"files[{path!r}] must be an object")
-        digest = entry.get("sha256")
-        ctype = entry.get("type")
-        if not isinstance(digest, str) or not digest:
-            raise _ManifestError(f"files[{path!r}].sha256 must be a non-empty string")
-        if not isinstance(ctype, str) or not ctype:
-            raise _ManifestError(f"files[{path!r}].type must be a non-empty string")
+        if "sha256" not in entry or "type" not in entry:
+            raise _ManifestError(f"files[{path!r}] must have sha256 and type")
+        digest = entry["sha256"]
+        ctype = entry["type"]
+        if digest is not None and (
+                not isinstance(digest, str) or not SHA256_RE.fullmatch(digest)):
+            raise _ManifestError(
+                f"files[{path!r}].sha256 must be null or 64 lowercase hex characters")
+        if ctype is not None and (not isinstance(ctype, str) or not ctype):
+            raise _ManifestError(
+                f"files[{path!r}].type must be null or a non-empty string")
         files[path] = RemoteFile(digest, ctype)
     pending_commit = None
     pending_paths = []
-    if "pending" in obj:
+    if has_pending:
         pending = obj["pending"]
         if not isinstance(pending, dict):
             raise _ManifestError("pending must be an object")
-        pc = pending.get("commit")
-        if not isinstance(pc, str) or not pc:
-            raise _ManifestError("pending.commit must be a non-empty string")
+        if "commit" not in pending:
+            raise _ManifestError("pending.commit is required")
+        pc = pending["commit"]
+        if not isinstance(pc, str) or not OBJECT_ID_RE.fullmatch(pc):
+            raise _ManifestError(
+                f"pending.commit must be a full lowercase hex object id, got {pc!r}")
         paths = pending.get("paths")
-        if not isinstance(paths, list) or not all(
-                isinstance(p, str) and p for p in paths):
+        if not isinstance(paths, list):
             raise _ManifestError("pending.paths must be a list of paths")
+        for path in paths:
+            _validate_site_path(path)
         pending_commit = pc
         pending_paths = paths
         for path in paths:
@@ -305,7 +356,15 @@ def read_remote_state(zone, part):
     data = zone.get(MANIFEST_PATH)
     if data is None:
         listing = zone.list_files()
-        files = {path: RemoteFile(digest, None) for path, digest in listing.items()}
+        if not isinstance(listing, dict):
+            return None, f"malformed zone listing for {part}: listing is not an object"
+        files = {}
+        try:
+            for path, digest in listing.items():
+                _validate_site_path(path)
+                files[path] = RemoteFile(digest, None)
+        except _ManifestError as exc:
+            return None, f"malformed zone listing for {part}: {exc}"
         return RemoteState(part, None, None, files), None
     try:
         commit, pending_commit, pending_paths, files = _parse_manifest(data, part)
@@ -315,7 +374,7 @@ def read_remote_state(zone, part):
     if pending_commit is not None:
         notices.append(
             f"pending commit {pending_commit} has "
-            f"{_plural(len(pending_paths), 'path')} with unknown content")
+            f"{_plural(len(set(pending_paths)), 'path')} with unknown content")
     return RemoteState(part, commit, pending_commit, files, notices), None
 
 
@@ -399,8 +458,12 @@ def plan_deployment(
         refusals.append(
             "uncommitted or untracked changes under public/: " + ", ".join(changed))
     head_sha = _head(root)
-    local_by_part, excluded_by_part, local_refusals = _load_local_files(
+    local_by_part, excluded_by_part, missing, local_refusals = _load_local_files(
         root, parts, built_files)
+    if missing and not allow_uncommitted:
+        refusals.append(
+            "tracked files missing from disk under public/: "
+            + ", ".join(f"public/{site}" for site in missing))
     refusals.extend(local_refusals)
 
     part_plans = []
@@ -409,6 +472,14 @@ def plan_deployment(
         remote, remote_error = read_remote_state(zone, part)
         local_files = local_by_part[part]
         excluded = excluded_by_part[part]
+        if not local_files:
+            public_dir = root / "public"
+            if not public_dir.is_dir():
+                refusals.append(
+                    f"no local files for part {part}: {public_dir} does not exist")
+            else:
+                refusals.append(
+                    f"no local files for part {part}: no files found under {public_dir}")
         if remote is None:
             refusals.append(remote_error)
             part_plans.append(PartPlan(
@@ -487,7 +558,7 @@ def make_zones(target, parts, env, opener=None):
     raise DeployError(f"unknown target {target!r} (use bunny or local:<dir>)")
 
 
-def format_plan(plan):
+def format_plan(plan, details=True):
     lines = []
     for part in plan.parts:
         lines.append(f"{part.part}:")
@@ -495,17 +566,21 @@ def format_plan(plan):
             lines.append(f"  notice: {notice}")
         if part.remote_error is not None:
             lines.append(f"  no plan: {part.remote_error}")
-            continue
-        lines.append(
-            f"  uploads: {_plural(len(part.uploads), 'file')}, {part.upload_bytes} bytes")
-        for f in part.uploads:
-            lines.append(f"    + {f.path}")
-        lines.append(f"  deletes: {_plural(len(part.deletes), 'file')}")
-        for path in part.deletes:
-            lines.append(f"    - {path}")
+        else:
+            lines.append(
+                f"  uploads: {_plural(len(part.uploads), 'file')}, "
+                f"{part.upload_bytes} bytes")
+            if details:
+                for f in part.uploads:
+                    lines.append(f"    + {f.path}")
+            lines.append(f"  deletes: {_plural(len(part.deletes), 'file')}")
+            if details:
+                for path in part.deletes:
+                    lines.append(f"    - {path}")
         lines.append(f"  excluded: {_plural(len(part.excluded), 'file')}")
-        for path in part.excluded:
-            lines.append(f"    - {path}")
+        if details:
+            for path in part.excluded:
+                lines.append(f"    - {path}")
     return "\n".join(lines)
 
 
@@ -534,7 +609,7 @@ def main(argv=None, *, env=None, builder=None, opener=None):
         print(f"error: {exc}", file=sys.stderr)
         return 1
     if plan.refusals:
-        print(format_plan(plan))
+        print(format_plan(plan, details=args.dry_run))
         print("error: deployment refused:", file=sys.stderr)
         for message in plan.refusals:
             print(f"  - {message}", file=sys.stderr)
