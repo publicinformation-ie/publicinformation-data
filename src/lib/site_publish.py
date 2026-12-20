@@ -103,7 +103,7 @@ class PublishSummary:
     unchanged: int = 0
 
 
-def _plural(count, word):
+def plural(count, word):
     return f"{count} {word}" if count == 1 else f"{count} {word}s"
 
 
@@ -238,7 +238,7 @@ def read_remote_state(zone, part):
     if parsed.pending_commit is not None:
         notices.append(
             f"pending commit {parsed.pending_commit} has "
-            f"{_plural(len(set(parsed.pending_paths)), 'path')} with unknown content")
+            f"{plural(len(set(parsed.pending_paths)), 'path')} with unknown content")
     return RemoteState(
         part, parsed.commit, parsed.pending_commit, parsed.files, notices,
         pending_paths=parsed.pending_paths, uncommitted=parsed.uncommitted,
@@ -349,36 +349,44 @@ def _upload_batch(zone, root, batch, workers):
             failures.append(error)
 
     def upload_one(f):
-        path = f.path
-        if stop.is_set():
-            return
-        full = Path(root) / "public" / path
         try:
-            data = full.read_bytes()
-        except OSError as exc:
-            error = PublishError(f"read public/{path} failed: {exc}")
-            error.__cause__ = exc
-            fail_upload(error)
-            return
-        if hashlib.sha256(data).hexdigest() != f.sha256:
-            fail_upload(PublishError(f"public/{path} changed after planning"))
-            return
-        if f.content_type is None:
-            fail_upload(PublishError(f"public/{path} has no content type"))
-            return
-        # A worker that passes the gate before a failure is an in-flight upload.
-        with gate:
+            path = f.path
             if stop.is_set():
                 return
-        try:
-            zone.put(path, data, f.content_type)
-        except Exception as exc:
-            error = PublishError(f"upload {path} failed: {exc}")
-            error.__cause__ = exc
-            fail_upload(error)
+            full = Path(root) / "public" / path
+            try:
+                data = full.read_bytes()
+            except OSError as exc:
+                error = PublishError(f"read public/{path} failed: {exc}")
+                error.__cause__ = exc
+                fail_upload(error)
+                return
+            if hashlib.sha256(data).hexdigest() != f.sha256:
+                fail_upload(PublishError(f"public/{path} changed after planning"))
+                return
+            if f.content_type is None:
+                fail_upload(PublishError(f"public/{path} has no content type"))
+                return
+            # A worker that passes the gate before a failure is an in-flight upload.
+            with gate:
+                if stop.is_set():
+                    return
+            try:
+                zone.put(path, data, f.content_type)
+            except Exception as exc:
+                error = PublishError(f"upload {path} failed: {exc}")
+                error.__cause__ = exc
+                fail_upload(error)
+        except BaseException:
+            with gate:
+                stop.set()
+            raise
 
-    with ThreadPoolExecutor(max_workers=workers) as pool:
-        futures = {pool.submit(upload_one, f): f for f in batch.files}
+    pool = ThreadPoolExecutor(max_workers=workers)
+    futures = {}
+    try:
+        for f in batch.files:
+            futures[pool.submit(upload_one, f)] = f
         for future in as_completed(futures):
             f = futures[future]
             try:
@@ -393,6 +401,14 @@ def _upload_batch(zone, root, batch, workers):
                     error.__cause__ = exc
                 with failures_lock:
                     failures.append(error)
+    except BaseException:
+        with gate:
+            stop.set()
+        for future in futures:
+            future.cancel()
+        raise
+    finally:
+        pool.shutdown(wait=True)
     if failures:
         failures.sort(key=str)
         if len(failures) == 1:
