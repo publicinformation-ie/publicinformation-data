@@ -55,7 +55,7 @@ The storage client moves out of `publish_artifacts.py` into `src/lib/bunny_stora
 If a run stops between steps 2 and 3, a reader may briefly get a new bundle with the old index, and its checksum will not match. The next run repairs this. Pages did not have this window because its deploys are atomic.
 
 ### 4. Set types and headers explicitly
-The sync tool sets the content type on upload from one extension table, covering at least every extension now in `public/`. Pull zone rules add the CORS header and the missing-slash redirect. Browser cache time stays at 600 s. `.ndjson` becomes `application/x-ndjson`, the one deliberate header change.
+Content types come from one extension table, `CONTENT_TYPES` in `src/lib/site_files.py`, covering at least every extension now in `public/`. Pull zone rules set them, one per extension. The sync tool also sends the type on upload, but a test on 2026-12-20 showed that Bunny Storage ignores it. Pull zone rules also add the CORS header and the missing-slash redirect. Browser cache time stays at 600 s. `.ndjson` becomes `application/x-ndjson`, the one deliberate header change.
 
 ### 5. Prove parity before cutover
 `scripts/check_site_parity.py` compares two base URLs over the full file list: status, sha256, type, CORS, ranges, directory redirects and 404s. It runs against the pull zone's own hostname before DNS changes, and against the real hostname afterwards.
