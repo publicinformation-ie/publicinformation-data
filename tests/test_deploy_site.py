@@ -923,10 +923,19 @@ class MemoryZone:
         self.events = [] if events is None else events
         self.manifest_writes = []
         self.fail_puts = {}
+        self.put_errors = {}
         self.fail_deletes = {}
+        self.fail_manifest_puts = set()
+        self.manifest_put_attempts = 0
 
     def fail_put(self, path, times=1):
         self.fail_puts[path] = self.fail_puts.get(path, 0) + times
+
+    def fail_put_with(self, path, exc):
+        self.put_errors[path] = exc
+
+    def fail_manifest_put_at(self, attempt):
+        self.fail_manifest_puts.add(attempt)
 
     def fail_delete(self, path, times=1):
         self.fail_deletes[path] = self.fail_deletes.get(path, 0) + times
@@ -947,9 +956,15 @@ class MemoryZone:
 
     def put(self, path, data, content_type="application/octet-stream"):
         self.events.append(("put", path))
+        if path in self.put_errors:
+            raise self.put_errors.pop(path)
         if self._take(self.fail_puts, path):
             raise bunny_storage.StorageError(f"put {path} failed: HTTP 500")
         if path == deploy_site.MANIFEST_PATH:
+            self.manifest_put_attempts += 1
+            if self.manifest_put_attempts in self.fail_manifest_puts:
+                self.fail_manifest_puts.discard(self.manifest_put_attempts)
+                raise bunny_storage.StorageError(f"put {path} failed: HTTP 500")
             site_publish.parse_manifest(data, self.part)
             self.manifest = data
             self.manifest_writes.append(data)
@@ -1170,7 +1185,7 @@ def test_failed_data_upload_keeps_old_index_and_next_run_repairs(tmp_path):
     assert "a.ndjson" in str(exc.value)
     assert zone.files["index.html"] == b"old index"
     put_paths = [p for k, p in zone.events if k == "put" and p !=".deploy-manifest.json"]
-    assert put_paths == [] or "index.html" not in put_paths
+    assert put_paths == ["a.ndjson"]
     assert purger.urls == []
     assert not any(k == "delete" for k, _ in zone.events)
     assert "obsolete.json" in zone.files
@@ -1587,6 +1602,210 @@ def test_publish_failure_cli_exits_one_and_keeps_pending(tmp_path, capsys):
         (target / "documents/.deploy-manifest.json").read_text())
     assert manifest["pending"]["commit"] == head(root)
     assert manifest["pending"]["paths"] == ["documents/a.json"]
+
+
+@pytest.mark.parametrize("workers", [1, 4])
+def test_worker_keyboard_interrupt_stops_queued_uploads_and_next_run_repairs(
+        tmp_path, workers):
+    count = 30
+    root = make_repo(tmp_path, {
+        f"public/documents/f{i:02d}.json": f"v{i}" for i in range(count)})
+    zone = MemoryZone("documents")
+    purger = FakePurger()
+    plan = plan_for(root, "documents", zone)
+    assert plan.refusals == []
+    zone.events.clear()
+    zone.fail_put_with("documents/f00.json", KeyboardInterrupt())
+    with pytest.raises(KeyboardInterrupt):
+        site_publish.publish(
+            plan, {"documents": zone}, purger=purger, clock=fixed_clock,
+            workers=workers, base_url=BASE, emit=lambda m: None,
+            warn=lambda m: None)
+    attempted = [
+        p for k, p in zone.events
+        if k == "put" and p != deploy_site.MANIFEST_PATH]
+    assert attempted[0] == "documents/f00.json"
+    if workers == 1:
+        assert attempted == ["documents/f00.json"]
+    assert len(attempted) <= workers
+    assert len(zone.files) < count
+    pending = manifest_obj(zone)["pending"]
+    assert pending["commit"] == head(root)
+    assert len(pending["paths"]) == count
+    assert purger.urls == []
+
+    plan2 = plan_for(root, "documents", zone)
+    assert plan2.refusals == []
+    zone.events.clear()
+    purger.urls.clear()
+    summary = site_publish.publish(
+        plan2, {"documents": zone}, purger=purger, clock=fixed_clock,
+        workers=workers, base_url=BASE, emit=lambda m: None,
+        warn=lambda m: None)
+    assert len([p for p in zone.files if p.startswith("documents/")]) == count
+    assert "pending" not in manifest_obj(zone)
+    assert summary.uploaded == count
+
+
+class FakeFuture:
+    def __init__(self, path):
+        self.path = path
+        self.cancelled = False
+
+    def cancel(self):
+        self.cancelled = True
+        return True
+
+    def result(self):
+        raise AssertionError("result must not be called")
+
+
+class FakePool:
+    def __init__(self, max_workers):
+        self.max_workers = max_workers
+        self.futures = []
+        self.shutdown_wait = None
+
+    def submit(self, fn, f):
+        future = FakeFuture(f.path)
+        self.futures.append(future)
+        return future
+
+    def shutdown(self, wait=True):
+        self.shutdown_wait = wait
+
+
+def test_waiting_thread_keyboard_interrupt_cancels_queued_futures(
+        tmp_path, monkeypatch):
+    root = make_repo(tmp_path, {
+        f"public/documents/f{i}.json": "x" for i in range(5)})
+    zone = MemoryZone("documents")
+    purger = FakePurger()
+    plan = plan_for(root, "documents", zone)
+    assert plan.refusals == []
+    zone.events.clear()
+    pool = FakePool(2)
+    monkeypatch.setattr(
+        site_publish, "ThreadPoolExecutor", lambda max_workers: pool)
+
+    def raising_as_completed(futures):
+        raise KeyboardInterrupt
+
+    monkeypatch.setattr(site_publish, "as_completed", raising_as_completed)
+    with pytest.raises(KeyboardInterrupt):
+        site_publish.publish(
+            plan, {"documents": zone}, purger=purger, clock=fixed_clock,
+            workers=2, base_url=BASE, emit=lambda m: None, warn=lambda m: None)
+    assert len(pool.futures) == 5
+    assert all(future.cancelled for future in pool.futures)
+    assert pool.shutdown_wait is True
+    pending = manifest_obj(zone)["pending"]
+    assert pending["commit"] == head(root)
+    assert len(pending["paths"]) == 5
+    assert zone.files == {}
+    assert purger.urls == []
+
+
+def test_publish_interrupt_cli_exits_130_keeps_pending_and_repairs(
+        tmp_path, capsys, monkeypatch):
+    root = make_repo(tmp_path, {"public/documents/a.json": "a"})
+    target = tmp_path / "target"
+    original = deploy_site.LocalZone.put
+    state = {"interrupted": False}
+
+    def interrupting_put(self, path, data, content_type="application/octet-stream"):
+        if path == "documents/a.json" and not state["interrupted"]:
+            state["interrupted"] = True
+            raise KeyboardInterrupt
+        return original(self, path, data, content_type)
+
+    monkeypatch.setattr(deploy_site.LocalZone, "put", interrupting_put)
+    code, out, err = run_main(
+        capsys, ["documents", "--target", f"local:{target}", "--root", str(root)],
+        env={})
+    assert code == 130
+    message = out + err
+    assert "interrupted" in message.lower()
+    assert "again" in message.lower()
+    assert "repair" in message.lower()
+    assert len(err.strip().splitlines()) == 1
+    manifest = json.loads(
+        (target / "documents/.deploy-manifest.json").read_text())
+    assert manifest["pending"]["commit"] == head(root)
+    assert not (target / "documents/documents/a.json").exists()
+
+    code, out, err = run_main(
+        capsys, ["documents", "--target", f"local:{target}", "--root", str(root)],
+        env={})
+    assert code == 0, err
+    assert (target / "documents/documents/a.json").read_bytes() == b"a"
+    final = json.loads(
+        (target / "documents/.deploy-manifest.json").read_text())
+    assert "pending" not in final
+    assert final["commit"] == head(root)
+
+
+def test_failed_pending_manifest_write_stops_before_uploads_and_retries(tmp_path):
+    root = make_repo(tmp_path, {"public/documents/a.json": "a"})
+    zone = MemoryZone("documents")
+    purger = FakePurger()
+    plan = plan_for(root, "documents", zone)
+    assert plan.refusals == []
+    zone.events.clear()
+    zone.fail_manifest_put_at(1)
+    with pytest.raises(site_publish.PublishError) as exc:
+        site_publish.publish(
+            plan, {"documents": zone}, purger=purger, clock=fixed_clock,
+            workers=1, base_url=BASE, emit=lambda m: None, warn=lambda m: None)
+    assert deploy_site.MANIFEST_PATH in str(exc.value)
+    assert zone.manifest is None
+    assert zone.files == {}
+    assert [e for e in zone.events if e[0] == "put"] == [
+        ("put", deploy_site.MANIFEST_PATH)]
+    assert purger.urls == []
+
+    plan2 = plan_for(root, "documents", zone)
+    assert plan2.refusals == []
+    zone.events.clear()
+    summary = site_publish.publish(
+        plan2, {"documents": zone}, purger=purger, clock=fixed_clock,
+        workers=1, base_url=BASE, emit=lambda m: None, warn=lambda m: None)
+    assert zone.files["documents/a.json"] == b"a"
+    assert "pending" not in manifest_obj(zone)
+    assert manifest_obj(zone)["commit"] == head(root)
+    assert summary.uploaded == 1
+
+
+def test_failed_final_manifest_write_keeps_pending_and_retries(tmp_path):
+    root = make_repo(tmp_path, {"public/documents/a.json": "a"})
+    zone = MemoryZone("documents")
+    purger = FakePurger()
+    plan = plan_for(root, "documents", zone)
+    assert plan.refusals == []
+    zone.events.clear()
+    zone.fail_manifest_put_at(2)
+    with pytest.raises(site_publish.PublishError) as exc:
+        site_publish.publish(
+            plan, {"documents": zone}, purger=purger, clock=fixed_clock,
+            workers=1, base_url=BASE, emit=lambda m: None, warn=lambda m: None)
+    assert deploy_site.MANIFEST_PATH in str(exc.value)
+    assert zone.files["documents/a.json"] == b"a"
+    pending = manifest_obj(zone)["pending"]
+    assert pending["commit"] == head(root)
+    assert pending["paths"] == ["documents/a.json"]
+    assert purger.urls == [f"{BASE}/documents/a.json"]
+
+    plan2 = plan_for(root, "documents", zone)
+    assert plan2.refusals == []
+    zone.events.clear()
+    purger.urls.clear()
+    summary = site_publish.publish(
+        plan2, {"documents": zone}, purger=purger, clock=fixed_clock,
+        workers=1, base_url=BASE, emit=lambda m: None, warn=lambda m: None)
+    final = manifest_obj(zone)
+    assert "pending" not in final
+    assert final["commit"] == head(root)
+    assert summary.uploaded == 1
 
 
 def test_sources_do_not_mention_github_ci_variables():

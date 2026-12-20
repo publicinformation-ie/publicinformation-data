@@ -23,9 +23,8 @@ from src.lib.site_publish import (  # noqa: E402
     MANIFEST_PATH,
     PartPlan,
     PublishError,
-    RemoteFile,
-    RemoteState,
     UploadBatch,
+    plural,
     publish,
     read_remote_state,
     site_base_url,
@@ -190,10 +189,6 @@ def _load_local_files(root, parts, built_files):
     if lfs:
         refusals.append("Git LFS pointer: " + ", ".join(sorted(lfs)))
     return local_by_part, excluded_by_part, listing.missing, refusals
-
-
-def _plural(count, word):
-    return f"{count} {word}" if count == 1 else f"{count} {word}s"
 
 
 def is_index_file(site_path):
@@ -386,16 +381,16 @@ def format_plan(plan, details=True):
             lines.append(f"  no plan: {part.remote_error}")
         else:
             lines.append(
-                f"  uploads: {_plural(len(part.uploads), 'file')}, "
+                f"  uploads: {plural(len(part.uploads), 'file')}, "
                 f"{part.upload_bytes} bytes")
             if details:
                 for f in part.uploads:
                     lines.append(f"    + {f.path}")
-            lines.append(f"  deletes: {_plural(len(part.deletes), 'file')}")
+            lines.append(f"  deletes: {plural(len(part.deletes), 'file')}")
             if details:
                 for path in part.deletes:
                     lines.append(f"    - {path}")
-        lines.append(f"  excluded: {_plural(len(part.excluded), 'file')}")
+        lines.append(f"  excluded: {plural(len(part.excluded), 'file')}")
         if details:
             for path in part.excluded:
                 lines.append(f"    - {path}")
@@ -440,6 +435,10 @@ def main(argv=None, *, env=None, builder=None, opener=None, clock=None):
             allow_older_commit=args.allow_older_commit,
             allow_mass_delete=args.allow_mass_delete,
         )
+    except KeyboardInterrupt:
+        print("publish interrupted; run the command again to repair the site",
+              file=sys.stderr)
+        return 130
     except (DeployError, site_files.SiteFilesError, StorageError, PublishError) as exc:
         print(f"error: {exc}", file=sys.stderr)
         return 1
@@ -456,6 +455,10 @@ def main(argv=None, *, env=None, builder=None, opener=None, clock=None):
         publish(
             plan, zones, purger=purger, clock=clock, workers=args.workers,
             base_url=base_url, emit=print)
+    except KeyboardInterrupt:
+        print("publish interrupted; run the command again to repair the site",
+              file=sys.stderr)
+        return 130
     except (PublishError, DeployError, StorageError) as exc:
         print(f"error: {exc}", file=sys.stderr)
         return 1
