@@ -20,7 +20,9 @@ CONTENT_TYPES = {
     ".opml": "text/x-opml",
     ".sql": "application/sql",
     ".xlsx": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
-    "license": "application/octet-stream",
+}
+CONTENT_TYPES_BY_NAME = {
+    "LICENSE": "application/octet-stream",
 }
 
 LFS_POINTER_PREFIX = b"version https://git-lfs.github.com/spec/v1"
@@ -41,9 +43,8 @@ def content_type(path: str | Path) -> str:
     ext = p.suffix.lower()
     if ext in CONTENT_TYPES:
         return CONTENT_TYPES[ext]
-    name = p.name.lower()
-    if name in CONTENT_TYPES:
-        return CONTENT_TYPES[name]
+    if p.name in CONTENT_TYPES_BY_NAME:
+        return CONTENT_TYPES_BY_NAME[p.name]
     raise SiteFilesError(f"no content type for {path}")
 
 

@@ -57,3 +57,10 @@ def test_every_published_file_has_a_content_type():
 def test_unknown_extension_raises_with_path():
     with pytest.raises(site_files.SiteFilesError, match="public/file.bin"):
         site_files.content_type("public/file.bin")
+
+
+@pytest.mark.parametrize("path", ["public/.md", "public/json", "public/license"])
+def test_file_names_do_not_match_extension_or_license_table(path):
+    with pytest.raises(site_files.SiteFilesError) as exc:
+        site_files.content_type(path)
+    assert path in str(exc.value)
