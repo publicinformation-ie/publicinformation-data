@@ -9,9 +9,7 @@ changed.
 import csv
 import io
 import json
-import os
 import re
-import tempfile
 import zipfile
 from datetime import date, datetime
 from pathlib import Path
@@ -78,7 +76,7 @@ def write_xlsx(path: Path, fieldnames: list[str], rows: list[dict]) -> None:
     finally:
         archive.close()
 
-    _write_atomic(Path(path), _fixed_zip(raw.getvalue()))
+    Path(path).write_bytes(_fixed_zip(raw.getvalue()))
 
 
 def _fixed_zip(data: bytes) -> bytes:
@@ -93,24 +91,13 @@ def _fixed_zip(data: bytes) -> bytes:
             info = zipfile.ZipInfo(entry.filename, date_time=date_time)
             info.compress_type = zipfile.ZIP_DEFLATED
             info.create_system = 0
-            info.external_attr = 0
+            info.external_attr = 0o644 << 16
             info.internal_attr = 0
             info.flag_bits = 0
             info.create_version = 20
             info.extract_version = 20
             dst.writestr(info, src.read(entry.filename))
     return out.getvalue()
-
-
-def _write_atomic(path: Path, data: bytes) -> None:
-    fd, tmp_name = tempfile.mkstemp(dir=path.parent, prefix=f".{path.name}.", suffix=".tmp")
-    os.close(fd)
-    tmp = Path(tmp_name)
-    try:
-        tmp.write_bytes(data)
-        os.replace(tmp, path)
-    finally:
-        tmp.unlink(missing_ok=True)
 
 
 def _xlsx_cell(value):

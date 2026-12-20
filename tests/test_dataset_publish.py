@@ -1,9 +1,8 @@
 import datetime as dt
+import stat
 import types
 import zipfile
 from pathlib import Path
-
-import pytest
 
 from src.lib import dataset_publish as dp
 from src.lib.dataset_publish import render_jsonld, render_csv, stamp_if_changed
@@ -52,16 +51,15 @@ def test_write_xlsx_is_reproducible_across_clock_changes(tmp_path, monkeypatch):
     with zipfile.ZipFile(first) as zf:
         assert zf.infolist()
         assert all(i.date_time == (1980, 1, 1, 0, 0, 0) for i in zf.infolist())
+        assert all(i.external_attr == 0o644 << 16 for i in zf.infolist())
 
 
-def test_write_xlsx_leaves_no_temp_file_on_failure(tmp_path, monkeypatch):
-    def fail_replace(src, dst):
-        raise OSError("replace failed")
-
-    monkeypatch.setattr(dp.os, "replace", fail_replace)
-    with pytest.raises(OSError, match="replace failed"):
-        dp.write_xlsx(tmp_path / "out.xlsx", ["name"], [{"name": "x"}])
-    assert list(tmp_path.iterdir()) == []
+def test_write_xlsx_has_normal_file_mode(tmp_path):
+    other = tmp_path / "other.txt"
+    other.write_bytes(b"x")
+    path = tmp_path / "out.xlsx"
+    dp.write_xlsx(path, ["name"], [{"name": "x"}])
+    assert stat.S_IMODE(path.stat().st_mode) == stat.S_IMODE(other.stat().st_mode)
 
 
 def test_render_jsonld_produces_utf8_indented_bytes():
