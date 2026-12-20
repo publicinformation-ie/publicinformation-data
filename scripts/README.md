@@ -274,6 +274,21 @@ uv run python scripts/build_semantics.py --allow-unreviewed  # draft run that sk
 
 Run it after any `transform_*` refresh and after any scheme, bindings or metrics edit.
 
+## deploy_site.py
+
+Plans publishing the built `public/` tree as two storage parts: `data` (everything except `documents/`) and `documents` (`documents/`). It reads the tracked, untracked and built site files, reads each part's `.deploy-manifest.json` from its zone (or lists the zone when the manifest is absent), and prints the uploads in ordered batches and the deletions. Nothing is written yet; publishing execution is not implemented.
+
+It refuses uncommitted or missing tracked files, non-descendant or missing commits, deletions over 10% of the zone, LFS pointers, unknown content types, wrong-zone remote paths, malformed manifests or listings, and a selected part with no local files. `--dry-run` prints the full per-file plan; without it, a refusal prints per-part counts and the refusals only. `data` runs `scripts/build_foi_combined.py` first. `local:<dir>` uses `<dir>/data` and `<dir>/documents` as zones; `bunny` reads `BUNNY_DATA_STORAGE_ZONE`/`BUNNY_DATA_STORAGE_KEY` and `BUNNY_DOCUMENTS_STORAGE_ZONE`/`BUNNY_DOCUMENTS_STORAGE_KEY` for the selected parts only.
+
+### Usage
+
+```bash
+uv run python scripts/deploy_site.py all --target local:/tmp/site --dry-run
+uv run python scripts/deploy_site.py documents --target bunny --dry-run
+```
+
+Flags: `--allow-uncommitted`, `--allow-older-commit`, `--allow-mass-delete`, `--root DIR`.
+
 ## legacy_successor_candidates.py
 
 Review aid for the Climate Action Plan legacy action curation. Reads the derived `action-register.json`, `crosswalk.json` and the newer edition's `actions.json`; lists every action with `reconciliation: "open"` and up to three candidate successors from chapters mapped by the crosswalk, ranked by token overlap. An explicit `In addition to <ref>` citation is always included and flagged `complements`. Candidates are never published in any dataset table or bundle, and the script refuses to write its report under `public/`.

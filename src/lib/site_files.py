@@ -13,6 +13,7 @@ class SiteFilesError(Exception):
 class SiteListing:
     files: list[str]
     excluded: list[str]
+    missing: list[str]
 
 
 # Content types measured on the live site; .ndjson is the one deliberate change.
@@ -90,13 +91,17 @@ def list_site_files(root: str | Path, built_files: tuple[str, ...] = BUILT_FILES
     root = Path(root)
     built_sites = []
     for rel in built_files:
-        p = PurePosixPath(rel)
-        if p.parts[:1] != ("public",) or len(p.parts) < 2:
-            raise SiteFilesError(f"built file {rel} is not under public/")
+        segments = rel.split("/")
+        if (not rel.startswith("public/") or "\\" in rel
+                or any(seg in {"", ".", ".."} for seg in segments)):
+            raise SiteFilesError(f"invalid built file path {rel!r}")
+        site = "/".join(segments[1:])
+        if not site:
+            raise SiteFilesError(f"invalid built file path {rel!r}")
         if not (root / rel).is_file():
             raise SiteFilesError(
                 f"{rel} is missing; run `python scripts/build_foi_combined.py` to build it")
-        built_sites.append(str(p.relative_to("public")))
+        built_sites.append(site)
 
     tracked = _git_paths(root, "ls-files", "-z", "--cached", "--", "public")
     untracked = _git_paths(root, "ls-files", "-z", "--others", "--exclude-standard", "--", "public")
@@ -105,6 +110,12 @@ def list_site_files(root: str | Path, built_files: tuple[str, ...] = BUILT_FILES
 
     files: set[str] = set()
     excluded: set[str] = set()
+    missing: set[str] = set()
+    for rel in tracked:
+        if not rel.startswith("public/") or rel == "public/":
+            continue
+        if not (root / rel).is_file():
+            missing.add(rel[len("public/"):])
     for rel in sorted(set(tracked) | set(untracked) | ignored):
         if not (root / rel).is_file():
             continue
@@ -117,4 +128,5 @@ def list_site_files(root: str | Path, built_files: tuple[str, ...] = BUILT_FILES
             files.add(site)
     files.update(built_sites)
     excluded.difference_update(built_sites)
-    return SiteListing(files=sorted(files), excluded=sorted(excluded))
+    return SiteListing(
+        files=sorted(files), excluded=sorted(excluded), missing=sorted(missing))
