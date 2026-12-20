@@ -635,7 +635,16 @@ def main(argv: list[str] | None = None, *, root: str | Path = REPO,
     try:
         root_path = Path(root)
         if files is None:
-            files = site_files.list_site_files(root_path).files
+            listing = site_files.list_site_files(root_path)
+            if listing.missing:
+                shown = ", ".join(f"public/{site}" for site in listing.missing[:5])
+                more = (f" and {len(listing.missing) - 5} more"
+                        if len(listing.missing) > 5 else "")
+                word = "file" if len(listing.missing) == 1 else "files"
+                raise ParityError(
+                    f"{len(listing.missing)} tracked {word} missing from disk "
+                    f"under public/: {shown}{more}")
+            files = listing.files
         report = check(
             args.reference, args.candidate, files, root_path,
             commit=commit, workers=args.workers, only=args.only, sleep=sleep)
