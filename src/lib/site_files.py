@@ -1,9 +1,18 @@
 """Files and pointer checks shared by site size and publish tooling."""
-from pathlib import Path
+import os
+import subprocess
+from dataclasses import dataclass
+from pathlib import Path, PurePosixPath
 
 
 class SiteFilesError(Exception):
     pass
+
+
+@dataclass(frozen=True)
+class SiteListing:
+    files: list[str]
+    excluded: list[str]
 
 
 # Content types measured on the live site; .ndjson is the one deliberate change.
@@ -52,3 +61,60 @@ def is_lfs_pointer(path: str | Path) -> bool:
     """True when the file starts with the Git LFS pointer header."""
     with open(path, "rb") as f:
         return f.read(len(LFS_POINTER_PREFIX)) == LFS_POINTER_PREFIX
+
+
+def part_of(site_path: str) -> str:
+    """Return the storage part a site path belongs to."""
+    return "documents" if site_path.startswith("documents/") else "data"
+
+
+def _git_paths(root: Path, *args: str) -> list[str]:
+    try:
+        proc = subprocess.run(
+            ["git", *args], cwd=root, capture_output=True, check=False)
+    except OSError as exc:
+        raise SiteFilesError(f"git failed: {exc}") from None
+    if proc.returncode != 0:
+        detail = proc.stderr.decode("utf-8", "replace").strip()
+        raise SiteFilesError(f"git {' '.join(args)} failed: {detail}")
+    return [os.fsdecode(raw) for raw in proc.stdout.split(b"\0") if raw]
+
+
+def _excluded_name(site_path: str) -> bool:
+    parts = PurePosixPath(site_path).parts
+    return any(part.startswith(".") for part in parts) or PurePosixPath(site_path).name == "Thumbs.db"
+
+
+def list_site_files(root: str | Path, built_files: tuple[str, ...] = BUILT_FILES) -> SiteListing:
+    """List publishable site paths under root/public and the files found but excluded."""
+    root = Path(root)
+    built_sites = []
+    for rel in built_files:
+        p = PurePosixPath(rel)
+        if p.parts[:1] != ("public",) or len(p.parts) < 2:
+            raise SiteFilesError(f"built file {rel} is not under public/")
+        if not (root / rel).is_file():
+            raise SiteFilesError(
+                f"{rel} is missing; run `python scripts/build_foi_combined.py` to build it")
+        built_sites.append(str(p.relative_to("public")))
+
+    tracked = _git_paths(root, "ls-files", "-z", "--cached", "--", "public")
+    untracked = _git_paths(root, "ls-files", "-z", "--others", "--exclude-standard", "--", "public")
+    ignored = set(_git_paths(root, "ls-files", "-z", "--others", "--ignored", "--exclude-standard", "--", "public"))
+    built_set = set(built_files)
+
+    files: set[str] = set()
+    excluded: set[str] = set()
+    for rel in sorted(set(tracked) | set(untracked) | ignored):
+        if not (root / rel).is_file():
+            continue
+        if not rel.startswith("public/") or rel == "public/":
+            continue
+        site = rel[len("public/"):]
+        if _excluded_name(site) or (rel in ignored and rel not in built_set):
+            excluded.add(site)
+        else:
+            files.add(site)
+    files.update(built_sites)
+    excluded.difference_update(built_sites)
+    return SiteListing(files=sorted(files), excluded=sorted(excluded))

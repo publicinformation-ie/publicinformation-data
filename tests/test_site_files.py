@@ -64,3 +64,96 @@ def test_file_names_do_not_match_extension_or_license_table(path):
     with pytest.raises(site_files.SiteFilesError) as exc:
         site_files.content_type(path)
     assert path in str(exc.value)
+
+
+def _git(repo, *args):
+    return subprocess.run(["git", *args], cwd=repo, capture_output=True, text=True, check=True)
+
+
+def _repo(tmp_path):
+    repo = tmp_path / "repo"
+    repo.mkdir()
+    _git(repo, "init", "-q")
+    _git(repo, "config", "user.email", "test@example.com")
+    _git(repo, "config", "user.name", "Test")
+    _git(repo, "config", "commit.gpgsign", "false")
+    _git(repo, "config", "tag.gpgsign", "false")
+    return repo
+
+
+def _write(repo, rel, content="x"):
+    p = repo / rel
+    p.parent.mkdir(parents=True, exist_ok=True)
+    p.write_text(content, encoding="utf-8")
+    return p
+
+
+def test_part_of_splits_documents_from_data():
+    assert site_files.part_of("documents/index.json") == "documents"
+    assert site_files.part_of("documents/a/b.json") == "documents"
+    assert site_files.part_of("index.html") == "data"
+    assert site_files.part_of("documents") == "data"
+    assert site_files.part_of("catalog/terms.ttl") == "data"
+
+
+def test_list_site_files_returns_sorted_tracked_untracked_built_and_excluded(tmp_path):
+    repo = _repo(tmp_path)
+    _write(repo, ".gitignore", ".DS_Store\nThumbs.db\n*.tmp\npublic/built.json\n")
+    _write(repo, "public/index.html", "home")
+    _write(repo, "public/documents/a.json", "{}")
+    _write(repo, "public/odd\nname.txt", "odd")
+    _write(repo, "public/.DS_Store", "x")
+    _write(repo, "public/Thumbs.db", "x")
+    _write(repo, "public/documents/Thumbs.db", "x")
+    _write(repo, "public/skip.tmp", "tmp")
+    _write(repo, "public/built.json", "{}")
+    _git(repo, "add", "-A")
+    _git(repo, "commit", "-qm", "init")
+    _write(repo, "public/untracked.json", "{}")
+
+    listing = site_files.list_site_files(repo, built_files=("public/built.json",))
+
+    assert listing.files == sorted([
+        "index.html", "documents/a.json", "odd\nname.txt", "untracked.json", "built.json",
+    ])
+    assert listing.excluded == sorted([
+        ".DS_Store", "Thumbs.db", "documents/Thumbs.db", "skip.tmp",
+    ])
+
+
+def test_dot_segment_and_thumbs_are_excluded_even_when_tracked(tmp_path):
+    repo = _repo(tmp_path)
+    _write(repo, "public/index.html", "home")
+    _write(repo, "public/.hidden", "secret")
+    _write(repo, "public/documents/Thumbs.db", "x")
+    _git(repo, "add", "-A")
+    _git(repo, "commit", "-qm", "init")
+
+    listing = site_files.list_site_files(repo, built_files=())
+
+    assert listing.files == ["index.html"]
+    assert listing.excluded == [".hidden", "documents/Thumbs.db"]
+
+
+def test_tracked_file_missing_from_disk_is_not_listed(tmp_path):
+    repo = _repo(tmp_path)
+    _write(repo, "public/a.txt", "a")
+    _write(repo, "public/b.txt", "b")
+    _git(repo, "add", "-A")
+    _git(repo, "commit", "-qm", "init")
+    (repo / "public/b.txt").unlink()
+
+    assert site_files.list_site_files(repo, built_files=()).files == ["a.txt"]
+
+
+def test_missing_built_file_raises_with_build_command(tmp_path):
+    repo = _repo(tmp_path)
+    _write(repo, "public/index.html", "home")
+    _git(repo, "add", "-A")
+    _git(repo, "commit", "-qm", "init")
+
+    with pytest.raises(site_files.SiteFilesError) as exc:
+        site_files.list_site_files(repo)
+    assert "build_foi_combined.py" in str(exc.value)
+    assert "public/foi-disclosures.json" in str(exc.value)
+    assert site_files.list_site_files(repo, built_files=()).files == ["index.html"]
