@@ -297,7 +297,7 @@ A run plans first and writes nothing to a zone until the plan has no refusals. I
 
 Without `--dry-run`, each selected part is published in turn; `all` publishes `documents` before `data`. For each part the script writes a pending manifest, uploads in batches (plain files first, then index and manifest files deepest folder first, `llms.txt` last), purges the uploaded URLs, deletes paths that are no longer in the checkout, purges those URLs, and writes the final manifest.
 
-If a run fails (exit 1) or is interrupted (exit 130), run the same command again: the pending manifest records what was in progress, so the next run finishes only what is still needed. A deletion that fails prints a warning and leaves the file in place; the manifest keeps it, so the next run tries the deletion again (the run still exits 0).
+If a run fails (exit 1) or is interrupted (exit 130), run the same command again: the pending manifest marks its paths as having unknown content, so the next run uploads every path listed as pending again (not only the ones not yet uploaded) and retries pending deletions. A deletion that fails prints a warning and leaves the file in place; the manifest keeps it, so the next run tries the deletion again (the run still exits 0).
 
 It runs on any machine from a git checkout (no CI or GitHub credentials are needed) and needs full git history: a commit recorded in the manifest that is not in the clone is refused.
 
@@ -309,13 +309,13 @@ Refusals and the flag that allows each:
 | tracked files missing from disk under `public/` | `--allow-uncommitted` |
 | a recorded or pending commit is missing from the clone, or `HEAD` does not descend from it | `--allow-older-commit` |
 | deletions would remove more than 10% of the files in the zone | `--allow-mass-delete` |
-| a file under `public/` is a Git LFS pointer | none |
-| a file under `public/` has an unknown content type | none |
+| a file in a selected part under `public/` is a Git LFS pointer | none |
+| a file in a selected part under `public/` has an unknown content type | none |
 | a zone holds a path that belongs to the other part | none |
 | a manifest or zone listing is malformed | none |
 | a selected part has no local files | none |
 
-Missing environment variables, an unknown target, a `local:` target without a directory, and a `SITE_BASE_URL` that is not `https://` stop with an error before planning. `--workers N` sets upload threads per batch (default 8); `--root DIR` selects the checkout (default this one).
+Missing environment variables, an unknown target, and a `local:` target without a directory stop with an error before planning. A `SITE_BASE_URL` that is not `https://` stops a real `--target bunny` publish before planning; dry runs and `local:` targets do not check it. `--workers N` sets upload threads per batch (default 8); `--root DIR` selects the checkout (default this one).
 
 Environment variables for `--target bunny` (only the selected parts' zone and key are required; `BUNNY_PURGE_KEY` is required unless `--dry-run` is set; `SITE_BASE_URL` is optional and defaults to `https://data.publicinformation.ie`):
 
@@ -354,7 +354,7 @@ Transient failures (network errors, 429 and 5xx) are retried, up to 3 attempts i
 
 The output gives counts per difference kind, up to 20 paths per kind, and `Content-Type` differences grouped by file extension; with no differences it prints one line saying so. `--report FILE` also writes the report as JSON (reference, candidate, `commit`, `started_at`, `only`, `files_checked`, differences, counts and `type_counts`). `--only PREFIX` limits the check to site paths starting with `PREFIX`; `--workers N` sets parallel requests (default 8).
 
-Exit codes: 0 no differences; 1 differences found; 2 usage or setup error (bad URL, `--only` matching no files, cannot read `HEAD` or write the report).
+Exit codes: 0 no differences; 1 differences found; 2 usage or setup error (bad URL, `--only` matching no files, tracked files missing from disk under `public/`, cannot read `HEAD` or write the report).
 
 A full run downloads the whole site from both hosts: comparing all 3,159 files takes about 3 minutes with `--workers 12` and downloads about 2 GB. Use `--only` while iterating. Against the live GitHub Pages site, `build` reports a `type` difference for every `.ndjson` file: the local table gives `application/x-ndjson`, and GitHub Pages serves `application/octet-stream`.
 
