@@ -3,6 +3,7 @@ import hashlib
 import json
 import re
 import socket
+import subprocess
 import threading
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
@@ -569,6 +570,54 @@ def test_report_on_equal_hosts_and_type_counts(start, tmp_path):
     assert rc == 0
     clean = json.loads(report_path2.read_text(encoding="utf-8"))
     assert clean["differences"] == [] and clean["counts"] == {}
+
+
+def git(root, *args):
+    return subprocess.run(
+        ["git", *args], cwd=root, capture_output=True, text=True, check=True)
+
+
+def make_missing_files_repo(tmp_path):
+    root = tmp_path / "repo"
+    root.mkdir()
+    git(root, "init", "-q")
+    git(root, "config", "user.email", "test@example.com")
+    git(root, "config", "user.name", "Test")
+    git(root, "config", "commit.gpgsign", "false")
+    for i in range(6):
+        path = root / "public" / f"file{i}.txt"
+        path.parent.mkdir(parents=True, exist_ok=True)
+        path.write_bytes(b"x\n")
+    git(root, "add", "-A")
+    git(root, "commit", "-qm", "init")
+    for rel in site_files.BUILT_FILES:
+        path = root / rel
+        path.parent.mkdir(parents=True, exist_ok=True)
+        path.write_text("{}\n" if rel.endswith(".json") else "x\n", encoding="utf-8")
+    for i in range(6):
+        (root / "public" / f"file{i}.txt").unlink()
+    return root
+
+
+@pytest.mark.parametrize("reference_mode", ["url", "build"])
+@pytest.mark.parametrize("only", [False, True])
+def test_missing_tracked_files_fail_before_requests(
+        start, tmp_path, capsys, reference_mode, only):
+    server = start()
+    root = make_missing_files_repo(tmp_path)
+    reference = server.base if reference_mode == "url" else "build"
+    argv = [reference, server.base]
+    if only:
+        argv += ["--only", "file0.txt"]
+    rc = csp.main(argv, root=root, commit="abc123", sleep=NO_SLEEP)
+    assert rc == 2
+    err = capsys.readouterr().err
+    assert err.startswith("error:")
+    assert "6" in err
+    for i in range(5):
+        assert f"public/file{i}.txt" in err
+    assert "public/file5.txt" not in err
+    assert server.requests == []
 
 
 def test_bad_usage_exits_2_without_requests(start, tmp_path, capsys):
