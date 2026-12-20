@@ -8,7 +8,7 @@ from email.message import Message
 
 import pytest
 
-from src.lib.bunny_storage import BunnyStorage, StorageError
+from src.lib.bunny_storage import BunnyCdn, BunnyStorage, StorageError
 
 
 class Resp(io.BytesIO):
@@ -283,3 +283,73 @@ def test_path_with_space_is_encoded():
     client, calls, _ = make(lambda req: Resp(b"ok"))
     client.get("docs/my file.txt")
     assert calls[0][1] == "https://storage.bunnycdn.com/zone/docs/my%20file.txt"
+
+
+def make_cdn(responses):
+    calls = []
+    sleeps = []
+
+    def opener(req, timeout=None):
+        calls.append((req.get_method(), req.full_url, req.data, dict(req.header_items())))
+        r = responses(req)
+        if isinstance(r, Exception):
+            raise r
+        return r
+
+    client = BunnyCdn("cdn-key", opener=opener, sleep=sleeps.append)
+    return client, calls, sleeps
+
+
+def test_cdn_purge_posts_encoded_url_with_key():
+    client, calls, sleeps = make_cdn(lambda req: Resp(b"", status=200))
+    url = "https://data.publicinformation.ie/documents/my file.json"
+    client.purge(url)
+    assert len(calls) == 1
+    method, full_url, body, headers = calls[0]
+    assert method == "POST"
+    assert full_url == (
+        "https://api.bunny.net/purge?url="
+        "https%3A%2F%2Fdata.publicinformation.ie%2Fdocuments%2Fmy%20file.json"
+        "&async=false")
+    assert headers["Accesskey"] == "cdn-key"
+    assert sleeps == []
+
+
+@pytest.mark.parametrize("status", [200, 201, 204])
+def test_cdn_purge_accepts_any_2xx(status):
+    client, calls, _ = make_cdn(lambda req: Resp(b"", status=status))
+    client.purge("https://example.test/a.json")
+    assert len(calls) == 1
+
+
+def test_cdn_purge_retries_transient_and_uses_storage_error():
+    seq = [http_error("u", 500), Resp(b"", status=200)]
+    client, calls, sleeps = make_cdn(lambda req: seq.pop(0))
+    client.purge("https://example.test/a.json")
+    assert len(calls) == 2
+    assert sleeps == [2]
+
+    failing, calls, sleeps = make_cdn(lambda req: http_error(req.full_url, 500))
+    with pytest.raises(StorageError) as exc:
+        failing.purge("https://example.test/a.json")
+    assert len(calls) == 3
+    assert sleeps == [2, 4]
+    assert "https://example.test/a.json" in str(exc.value)
+    assert "500" in str(exc.value)
+    assert "cdn-key" not in str(exc.value)
+
+
+def test_cdn_purge_401_is_not_retried():
+    client, calls, sleeps = make_cdn(lambda req: http_error(req.full_url, 401))
+    with pytest.raises(StorageError) as exc:
+        client.purge("https://example.test/a.json")
+    assert len(calls) == 1
+    assert sleeps == []
+    assert "401" in str(exc.value)
+
+
+def test_cdn_key_never_appears_and_empty_key_is_rejected():
+    client, _, _ = make_cdn(lambda req: Resp(b"", status=200))
+    assert "cdn-key" not in repr(client)
+    with pytest.raises(StorageError):
+        BunnyCdn("")

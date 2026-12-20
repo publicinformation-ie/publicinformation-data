@@ -8,6 +8,7 @@ import urllib.parse
 import urllib.request
 
 BUNNY_HOST = "https://storage.bunnycdn.com"
+BUNNY_PURGE_HOST = "https://api.bunny.net"
 _RETRY_SLEEPS = (2, 4)
 
 
@@ -15,33 +16,22 @@ class StorageError(Exception):
     pass
 
 
-class BunnyStorage:
-    """Bunny Storage HTTP API. `opener` and `sleep` are injectable for tests."""
+class _BunnyClient:
+    """Shared request, retry and error handling for Bunny APIs."""
     error_class: type[StorageError] = StorageError
 
-    def __init__(self, zone, key, opener=None, sleep=time.sleep):
-        if not zone or not key:
-            raise self.error_class("BUNNY_STORAGE_ZONE and BUNNY_STORAGE_KEY must be set")
-        self.zone = zone
+    def __init__(self, key, opener=None, sleep=time.sleep):
         self._key = key
         self._open = opener or urllib.request.urlopen
         self._sleep = sleep
-
-    def __repr__(self):
-        return f"{type(self).__name__}(zone={self.zone!r})"
-
-    def _url(self, path):
-        zone = urllib.parse.quote(self.zone, safe="")
-        return f"{BUNNY_HOST}/{zone}/{urllib.parse.quote(path, safe='/')}"
 
     @staticmethod
     def _retryable(status):
         return status == 429 or 500 <= status <= 599
 
-    def _request(self, operation, method, path, data=None, headers=None, read_body=False):
+    def _request_url(self, operation, method, url, label, data=None, headers=None,
+                     read_body=False):
         """Return (status, body). Retries transient failures; raises StorageError."""
-        label = path or "/"
-        url = self._url(path)
         last = ""
         for attempt in range(len(_RETRY_SLEEPS) + 1):
             req_headers = {
@@ -73,6 +63,28 @@ class BunnyStorage:
                 self._sleep(_RETRY_SLEEPS[attempt])
         raise self.error_class(
             f"{operation} {label} failed after {len(_RETRY_SLEEPS) + 1} attempts: {last}") from None
+
+
+class BunnyStorage(_BunnyClient):
+    """Bunny Storage HTTP API. `opener` and `sleep` are injectable for tests."""
+
+    def __init__(self, zone, key, opener=None, sleep=time.sleep):
+        if not zone or not key:
+            raise self.error_class("BUNNY_STORAGE_ZONE and BUNNY_STORAGE_KEY must be set")
+        self.zone = zone
+        super().__init__(key, opener=opener, sleep=sleep)
+
+    def __repr__(self):
+        return f"{type(self).__name__}(zone={self.zone!r})"
+
+    def _url(self, path):
+        zone = urllib.parse.quote(self.zone, safe="")
+        return f"{BUNNY_HOST}/{zone}/{urllib.parse.quote(path, safe='/')}"
+
+    def _request(self, operation, method, path, data=None, headers=None, read_body=False):
+        return self._request_url(
+            operation, method, self._url(path), path or "/",
+            data=data, headers=headers, read_body=read_body)
 
     def exists(self, folder):
         path = folder.rstrip("/") + "/"
@@ -151,3 +163,22 @@ class BunnyStorage:
                     raise self.error_class(
                         f"list {label} returned unparseable data") from None
                 out[dir_path + name] = digest
+
+
+class BunnyCdn(_BunnyClient):
+    """Bunny CDN purge API. `opener` and `sleep` are injectable for tests."""
+
+    def __init__(self, key, opener=None, sleep=time.sleep):
+        if not key:
+            raise self.error_class("BUNNY_PURGE_KEY must be set")
+        super().__init__(key, opener=opener, sleep=sleep)
+
+    def __repr__(self):
+        return f"{type(self).__name__}()"
+
+    def purge(self, url):
+        encoded = urllib.parse.quote(url, safe="")
+        request_url = f"{BUNNY_PURGE_HOST}/purge?url={encoded}&async=false"
+        status, _ = self._request_url("purge", "POST", request_url, url)
+        if not 200 <= status < 300:
+            raise self.error_class(f"purge {url} failed: HTTP {status}") from None
