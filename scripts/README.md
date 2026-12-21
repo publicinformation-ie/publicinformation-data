@@ -291,7 +291,7 @@ uv run python scripts/check_site_size.py --root .
 
 Publishes the built `public/` tree to two storage zones, one per part: `data` holds every site path outside `documents/`, and `documents` holds paths under `documents/`.
 
-**The live site is still served by GitHub Pages, and `--target bunny` has no zones to publish to yet.** Use `--target local:<dir>` for a trial: `<dir>/data` and `<dir>/documents` act as the two zones, and no CDN URLs are purged.
+**The live site is served by Bunny.** `--target bunny` publishes to its `data` and `documents` storage zones, which is what `deploy-bunny.yml` runs. Use `--target local:<dir>` for a trial: `<dir>/data` and `<dir>/documents` act as the two zones, and no CDN URLs are purged.
 
 A run plans first and writes nothing to a zone until the plan has no refusals. It lists the local site files (tracked, untracked and built), reads each part's `.deploy-manifest.json` from its zone (or lists the zone when the manifest is absent), and compares hashes and content types to choose uploads and deletions. When `data` is selected it runs `scripts/build_foi_combined.py` first. `--dry-run` prints the plan (every path to upload, delete or exclude, with counts and bytes) and exits 0; it still reads remote state, so a `bunny` dry run still needs the credentials below. A refused plan prints the refusals (with per-part counts) and exits 1 without writing to the zone.
 
@@ -356,7 +356,7 @@ The output gives counts per difference kind, up to 20 paths per kind, and `Conte
 
 Exit codes: 0 no differences; 1 differences found; 2 usage or setup error (bad URL, `--only` matching no files, tracked files missing from disk under `public/`, cannot read `HEAD` or write the report).
 
-A full run downloads the whole site from both hosts: comparing all 3,159 files takes about 3 minutes with `--workers 12` and downloads about 2 GB. Use `--only` while iterating. Against the live GitHub Pages site, `build` reports a `type` difference for every `.ndjson` file: the local table gives `application/x-ndjson`, and GitHub Pages serves `application/octet-stream`.
+A full run downloads the whole site from both hosts: comparing all 3,159 files takes about 3 minutes with `--workers 12` and downloads about 2 GB. Use `--only` while iterating. Against GitHub Pages, `build` reports a `type` difference for every `.ndjson` file: the local table gives `application/x-ndjson`, and GitHub Pages serves `application/octet-stream`.
 
 ### Usage
 

@@ -29,8 +29,8 @@ unpacking is the web repo's business.
 ## 2. Transport
 
 Bundles are published to `data.publicinformation.ie` from `public/` by the
-GitHub Pages workflow (`.github/workflows/deploy-pages.yml`, triggered by changes
-under `public/**`). This is the same channel the CSV datasets already use, so the web repo's seed
+Bunny deploy workflow (`.github/workflows/deploy-bunny.yml`, triggered by changes
+under `public/**` and by manual dispatch). This is the same channel the CSV datasets already use, so the web repo's seed
 pipeline reaches documents exactly the way it reaches `foi-disclosures`.
 
 ```

@@ -2,7 +2,7 @@
 
 ## Context
 
-Stages 1 to 3 of `decouple-documents-and-hosting` are complete. `data.publicinformation.ie` is served by Bunny from two storage zones (`data` and `documents`) and a pull zone with explicit content-type rules; `HOSTING.md` records the setup. GitHub Pages still deploys the same `public/` tree in parallel so it remains a rollback path. The live tree is about 937 MB.
+Stages 1 to 3 of `decouple-documents-and-hosting` are complete. `data.publicinformation.ie` is served by Bunny from two storage zones (`data` and `documents`) and a pull zone with explicit content-type rules; `HOSTING.md` records the setup. Automatic GitHub Pages deploys stopped on 2026-12-21. Pages can be started by hand as a rollback path until it is retired. The live tree is about 937 MB.
 
 Measured facts that shape the remaining work:
 
@@ -64,12 +64,12 @@ The homepage is generated from `public/README.md`, which already lists every dat
 
 - **[A scoped PR breaks the other side]** → Crossings are blocked by the boundary test, shared changes run everything, and `main` always runs everything.
 - **[The state file goes stale]** → Documents publishing regenerates it, and the status build fails if it is missing or incomplete. The entry's data date shows its age.
-- **[Pages retirement removes the instant rollback]** → Wait seven days without a hosting fault, keep the owner approval recorded, and keep the rollback records and process in `HOSTING.md`. Restoring Pages from git works while the site is under 1 GB.
+- **[Pages retirement removes the instant rollback]** → Wait seven days without a hosting fault, keep the owner approval recorded, and keep the rollback records and process in `HOSTING.md`. Restoring Pages from git works while the site is under 1 GB, after a manual Pages deploy refreshes its content.
 - **[A future git host limits LFS]** → Git LFS is a standard format, but the new host must accept about 5.7 GB of history, or it must be trimmed first. Check this when choosing a host.
 
 ## Migration Plan
 
-The stages are separate PRs. Stage 4 cannot start before seven days without a hosting fault after 2026-12-21; stages 5 to 7 can run in parallel with the wait.
+The stages are separate PRs. Task 4.1 cannot start before seven days without a hosting fault after 2026-12-21; stages 5 to 7 can run in parallel with the wait.
 
 1. **Retire Pages** after owner approval: remove the Pages workflow and size guard, publish the homepage.
 2. **Draw the boundary.**
