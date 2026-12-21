@@ -60,7 +60,7 @@ Separate from the curated datasets above, the pipeline also writes unversioned r
 | File | Description |
 |------|-------------|
 | [`public/pipeline-data.json`](public/pipeline-data.json) | Consolidated status of all public bodies |
-| [`public/foi-disclosures.json`](public/foi-disclosures.json) | All extracted FOI request records (pre-Linked-Data raw export). Built from `public/latest/foi-disclosures/bodies/*.ndjson`, not committed: run `python scripts/build_foi_combined.py` (and `python scripts/build_document_bundles.py` for the document archives) |
+| [`public/foi-disclosures.json`](public/foi-disclosures.json) | All extracted FOI request records (pre-Linked-Data raw export). Built from `public/latest/foi-disclosures/bodies/*.ndjson`, not committed: run `python scripts/build_foi_combined.py` |
 | [`public/disclosure-files.json`](public/disclosure-files.json) | All discovered disclosure document URLs |
 | [`public/topics.json`](public/topics.json) | Topic groupings for FOI records |
 

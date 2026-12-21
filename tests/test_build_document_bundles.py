@@ -173,6 +173,44 @@ def test_hidden_files_are_ignored_in_both_folders(tmp_path):
     assert db.build(root) == 1
 
 
+def test_stale_bundle_temporary_is_removed_and_build_succeeds(tmp_path):
+    root, docs = _make_root(tmp_path)
+    stale = docs["doc-a"]["doc_dir"] / "tmp-bundle-abcd1234.tmp"
+    stale.write_bytes(b"partial archive")
+    stale_dir = docs["doc-a"]["doc_dir"] / "tmp-bundle-dir.tmp"
+    stale_dir.mkdir()
+    elsewhere = root / "public/documents/unindexed"
+    elsewhere.mkdir()
+    keep = elsewhere / "tmp-bundle-other.tmp"
+    keep.write_bytes(b"leave")
+
+    assert db.build(root) == 1
+
+    assert not stale.exists()
+    assert stale_dir.is_dir()
+    assert keep.exists()
+    target = root / "public/documents/doc-a/bundle.tar.gz"
+    assert target.is_file()
+
+
+@pytest.mark.parametrize("name", [
+    "tmp-other.tmp", "tmp-bundle-x.tmp.bak", "tmp-bundle-x",
+])
+def test_other_unknown_file_still_fails_unexpected_file_check(tmp_path, name):
+    root, docs = _make_root(tmp_path)
+    unknown = docs["doc-a"]["doc_dir"] / name
+    unknown.write_bytes(b"junk")
+
+    with pytest.raises(db.DocumentBundleError) as exc:
+        db.build(root)
+
+    message = str(exc.value)
+    assert "doc-a" in message
+    assert name in message
+    assert "unexpected file" in message
+    assert unknown.exists()
+
+
 def test_second_run_does_not_rewrite_archive(tmp_path, monkeypatch):
     root, _ = _make_root(tmp_path)
     assert db.build(root) == 1

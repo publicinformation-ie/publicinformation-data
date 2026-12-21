@@ -142,7 +142,7 @@ A refusal by the first run of the check changes neither `public/documents/` nor 
 
 - `--doc SLUG` — scope processing to one document.
 - `--force` — re-publish every document instead of skipping already-processed ones.
-- `--public-root PATH` — override `public/documents/` (defaults to the repo root's, resolved from this file's location). Mainly for local testing; the shared runner never passes it. Requires `--bundle-assets-root`.
-- `--bundle-assets-root PATH` — override `pipelines/document_pipeline/bundle_assets/` (defaults to the repo root's). Required when `--public-root` is given, so experiments cannot write into the real folder.
+- `--public-root PATH` — override `public/documents/` (defaults to the repo root's, resolved from this file's location). Mainly for local testing; the shared runner never passes it. Must be given together with `--bundle-assets-root`.
+- `--bundle-assets-root PATH` — override `pipelines/document_pipeline/bundle_assets/` (defaults to the repo root's). Must be given together with `--public-root` (an error in either direction), so experiments cannot write into the real folder.
 - `--verbose` — print each document's publish outcome.
 - `--allow-slug-changes` — publish documents whose section slug set changed vs the published bundle (echoed as a warning on stderr). Slugs are permanent public identifiers; the slug-set guard refuses such documents otherwise.
