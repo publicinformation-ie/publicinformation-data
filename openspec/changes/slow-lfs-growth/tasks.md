@@ -25,10 +25,10 @@ Run this change the same way as `finish-documents-decoupling`: Opus writes the b
 ## 2. Combined motions files
 
 - [x] 2.1 **(owner)** Accept or reject the one-time change of row order (design decision 5). *Accepted on 2026-12-21.*
-- [ ] 2.2 Write failing tests, then build the combined files from the per-council CSVs. Verify every CSV row and JSON-LD record equals the published one, with an empty cell read as an absent field. If any value cannot be recovered, stop and ask the owner.
-- [ ] 2.3 Make `transform_motions.py` write the per-council files first, then run the build. Stamp `dct:modified` only when a per-council file changes.
-- [ ] 2.4 In one PR, add the four current combined files to the built-files list and gitignore them in both folders. Run the build before publishing, status, semantics checks and tests that read them. Verify a missing file stops the publish, the dry run plans no deletions, a clean checkout passes CI, and the site differs from the baseline only in row order.
-- [ ] 2.5 Document how to commit a version's combined files when a new version replaces it, with a test that a replaced version has them.
+- [x] 2.2 Write failing tests, then build the combined files from the per-council CSVs. Verify every CSV row and JSON-LD record equals the published one, with an empty cell read as an absent field. If any value cannot be recovered, stop and ask the owner.
+- [x] 2.3 Make `transform_motions.py` write the per-council files first, then run the build. Stamp `dct:modified` only when a per-council file changes.
+- [x] 2.4 In one PR, add the four current combined files to the built-files list and gitignore them in both folders. Run the build before publishing, status, semantics checks and tests that read them. Verify a missing file stops the publish, the dry run plans no deletions, a clean checkout passes CI, and the site differs from the baseline only in row order.
+- [x] 2.5 Document how to commit a version's combined files when a new version replaces it, with a test that a replaced version has them.
 - [ ] 2.6 Update the motions README, changelog and setup instructions. After the merge, verify all four live files match the build, and record LFS storage.
 
 ## Workflow follow-up
