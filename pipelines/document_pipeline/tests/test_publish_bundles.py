@@ -2249,7 +2249,10 @@ def test_republish_with_the_same_images_does_not_rewrite_them(
 
 def test_dropped_images_are_removed_and_an_empty_assets_folder_is_removed(
         record, fetch_record, structure_record, assemble_dir, tmp_path):
-    _publish(tmp_path, record, fetch_record, structure_record, assemble_dir)
+    from lib.document_bundles import build
+
+    _step, public_root = _publish(
+        tmp_path, record, fetch_record, structure_record, assemble_dir)
     assets_root = _bundle_assets_root(tmp_path) / DOC
     assert (assets_root / "assets/p004-g01.webp").is_file()
 
@@ -2258,6 +2261,12 @@ def test_dropped_images_are_removed_and_an_empty_assets_folder_is_removed(
     _publish(tmp_path, updated, fetch_record, structure_record, assemble_dir)
     assert not (assets_root / "assets/p004-g01.webp").exists()
     assert (assets_root / "assets/p003-f01.webp").is_file()
+
+    (public_root / DOC / "bundle.tar.gz").unlink()
+    assert build(tmp_path) == 1
+    members = _read_bundle(public_root)
+    assert "assets/p004-g01.webp" not in members
+    assert "assets/p003-f01.webp" in members
 
     updated = json.loads(json.dumps(updated))
     updated["sections"][0]["assets"] = []
@@ -2334,12 +2343,16 @@ def test_asset_write_failure_fails_document_and_removes_its_folders(
     assert not assets_root.exists()
 
 
-def test_main_requires_bundle_assets_root_when_public_root_is_given(
-        tmp_path, monkeypatch, capsys):
+@pytest.mark.parametrize("flag, missing", [
+    ("--public-root", "--bundle-assets-root"),
+    ("--bundle-assets-root", "--public-root"),
+])
+def test_main_requires_public_root_and_bundle_assets_root_as_a_pair(
+        tmp_path, monkeypatch, capsys, flag, missing):
     monkeypatch.setattr(sys, "argv", [
         "process.py", "--input", str(tmp_path / "input.json"),
-        "--public-root", str(tmp_path / "public")])
+        flag, str(tmp_path / "dir")])
     with pytest.raises(SystemExit) as exc:
         publish_module.main()
     assert exc.value.code == 2
-    assert "--bundle-assets-root" in capsys.readouterr().err
+    assert missing in capsys.readouterr().err
