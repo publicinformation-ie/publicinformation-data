@@ -11,12 +11,16 @@ unresolved names are excluded and counted.
 Run: python3 -I scripts/councillor_league_table.py > report.md
 """
 import csv
+import sys
 from collections import Counter, defaultdict
 from pathlib import Path
 
-from src.lib.motions_sources import body_csv_files
-
 ROOT = Path(__file__).resolve().parents[1]
+if str(ROOT) not in sys.path:
+    sys.path.insert(0, str(ROOT))
+
+from src.lib.motions_sources import body_csv_files  # noqa: E402
+
 REF = ROOT / "pipelines/minutes_pipeline/reference"
 POINTS = {"carried": 5, "carried_as_amended": 5, "deferred": 2, "withdrawn": 2,
           "not_carried": 2, "not_recorded": 1}
