@@ -274,6 +274,97 @@ uv run python scripts/build_semantics.py --allow-unreviewed  # draft run that sk
 
 Run it after any `transform_*` refresh and after any scheme, bindings or metrics edit.
 
+## check_site_size.py
+
+Fails before the published site outgrows the GitHub Pages 1 GB limit. It sums the bytes of every file under `public/` and fails if the total is over 1,000,000,000 bytes, if any of the five built FOI files are missing, or if any file is still a Git LFS pointer. A failure prints `error:` with the reason and exits 1; otherwise it prints the total and the percentage of the limit used.
+
+The missing built files are written by `scripts/build_foi_combined.py`; a pointer file is replaced by `git lfs pull`.
+
+### Usage
+
+```bash
+uv run python scripts/check_site_size.py
+uv run python scripts/check_site_size.py --root .
+```
+
+## deploy_site.py
+
+Publishes the built `public/` tree to two storage zones, one per part: `data` holds every site path outside `documents/`, and `documents` holds paths under `documents/`.
+
+**The live site is still served by GitHub Pages, and `--target bunny` has no zones to publish to yet.** Use `--target local:<dir>` for a trial: `<dir>/data` and `<dir>/documents` act as the two zones, and no CDN URLs are purged.
+
+A run plans first and writes nothing to a zone until the plan has no refusals. It lists the local site files (tracked, untracked and built), reads each part's `.deploy-manifest.json` from its zone (or lists the zone when the manifest is absent), and compares hashes and content types to choose uploads and deletions. When `data` is selected it runs `scripts/build_foi_combined.py` first. `--dry-run` prints the plan (every path to upload, delete or exclude, with counts and bytes) and exits 0; it still reads remote state, so a `bunny` dry run still needs the credentials below. A refused plan prints the refusals (with per-part counts) and exits 1 without writing to the zone.
+
+Without `--dry-run`, each selected part is published in turn; `all` publishes `documents` before `data`. For each part the script writes a pending manifest, uploads in batches (plain files first, then index and manifest files deepest folder first, `llms.txt` last), purges the uploaded URLs, deletes paths that are no longer in the checkout, purges those URLs, and writes the final manifest.
+
+If a run fails (exit 1) or is interrupted (exit 130), run the same command again: the pending manifest marks its paths as having unknown content, so the next run uploads every path listed as pending again (not only the ones not yet uploaded) and retries pending deletions. A deletion that fails prints a warning and leaves the file in place; the manifest keeps it, so the next run tries the deletion again (the run still exits 0).
+
+It runs on any machine from a git checkout (no CI or GitHub credentials are needed) and needs full git history: a commit recorded in the manifest that is not in the clone is refused.
+
+Refusals and the flag that allows each:
+
+| Refusal | Flag |
+|---|---|
+| uncommitted or untracked changes under `public/` | `--allow-uncommitted` |
+| tracked files missing from disk under `public/` | `--allow-uncommitted` |
+| a recorded or pending commit is missing from the clone, or `HEAD` does not descend from it | `--allow-older-commit` |
+| deletions would remove more than 10% of the files in the zone | `--allow-mass-delete` |
+| a file in a selected part under `public/` is a Git LFS pointer | none |
+| a file in a selected part under `public/` has an unknown content type | none |
+| a zone holds a path that belongs to the other part | none |
+| a manifest or zone listing is malformed | none |
+| a selected part has no local files | none |
+
+Missing environment variables, an unknown target, and a `local:` target without a directory stop with an error before planning. A `SITE_BASE_URL` that is not `https://` stops a real `--target bunny` publish before planning; dry runs and `local:` targets do not check it. `--workers N` sets upload threads per batch (default 8); `--root DIR` selects the checkout (default this one).
+
+Environment variables for `--target bunny` (only the selected parts' zone and key are required; `BUNNY_PURGE_KEY` is required unless `--dry-run` is set; `SITE_BASE_URL` is optional and defaults to `https://data.publicinformation.ie`):
+
+| Purpose | Variables |
+|---|---|
+| `data` part | `BUNNY_DATA_STORAGE_ZONE`, `BUNNY_DATA_STORAGE_KEY` |
+| `documents` part | `BUNNY_DOCUMENTS_STORAGE_ZONE`, `BUNNY_DOCUMENTS_STORAGE_KEY` |
+| CDN purge | `BUNNY_PURGE_KEY` |
+| purge URL base | `SITE_BASE_URL` |
+
+### Usage
+
+```bash
+uv run python scripts/deploy_site.py all --target "local:$TMPDIR/site-trial" --dry-run
+uv run python scripts/deploy_site.py all --target "local:$TMPDIR/site-trial"
+uv run python scripts/deploy_site.py documents --target bunny --dry-run
+```
+
+## check_site_parity.py
+
+Compares two copies of the public site before a DNS switch and lists every difference.
+
+The reference is a base URL (`https://...`) or `build`, which reads the local `public/` tree (run `scripts/build_foi_combined.py` first if its built files are missing). The candidate must be a base URL.
+
+For each site file it compares:
+
+- HTTP status (both must be 200)
+- SHA-256 of the whole body
+- `Content-Type`, ignoring case and whitespace around parameters (a missing type is a difference)
+- `Access-Control-Allow-Origin` (must be `*` on both)
+- a Range request for bytes 1-100: status 206, matching `Content-Range` and matching bytes
+- for each `index.html`: the directory URL with and without a trailing slash (the slash form serves the file; the no-slash form redirects to it on the same host)
+- three missing paths (`parity-check-missing`, `documents/parity-check-missing/meta.json`, `latest/parity-check-missing/`), which must return 404 on both sides
+
+Transient failures (network errors, 429 and 5xx) are retried, up to 3 attempts in total; a remaining network failure is reported as a difference.
+
+The output gives counts per difference kind, up to 20 paths per kind, and `Content-Type` differences grouped by file extension; with no differences it prints one line saying so. `--report FILE` also writes the report as JSON (reference, candidate, `commit`, `started_at`, `only`, `files_checked`, differences, counts and `type_counts`). `--only PREFIX` limits the check to site paths starting with `PREFIX`; `--workers N` sets parallel requests (default 8).
+
+Exit codes: 0 no differences; 1 differences found; 2 usage or setup error (bad URL, `--only` matching no files, tracked files missing from disk under `public/`, cannot read `HEAD` or write the report).
+
+A full run downloads the whole site from both hosts: comparing all 3,159 files takes about 3 minutes with `--workers 12` and downloads about 2 GB. Use `--only` while iterating. Against the live GitHub Pages site, `build` reports a `type` difference for every `.ndjson` file: the local table gives `application/x-ndjson`, and GitHub Pages serves `application/octet-stream`.
+
+### Usage
+
+```bash
+uv run python scripts/check_site_parity.py https://data.publicinformation.ie https://data.publicinformation.ie --only LICENSE
+uv run python scripts/check_site_parity.py build https://data.publicinformation.ie --only LICENSE --report "$TMPDIR/parity.json"
+```
+
 ## legacy_successor_candidates.py
 
 Review aid for the Climate Action Plan legacy action curation. Reads the derived `action-register.json`, `crosswalk.json` and the newer edition's `actions.json`; lists every action with `reconciliation: "open"` and up to three candidate successors from chapters mapped by the crosswalk, ranked by token overlap. An explicit `In addition to <ref>` citation is always included and flagged `complements`. Candidates are never published in any dataset table or bundle, and the script refuses to write its report under `public/`.

@@ -10,10 +10,14 @@ import csv
 import io
 import json
 import re
-from datetime import date
+import zipfile
+from datetime import date, datetime
 from pathlib import Path
 
 DCT_MODIFIED_RE = re.compile(r'(dct:modified\s+")[^"]*("\^\^xsd:date\s*;)')
+# Zip entries cannot store dates before 1980. A fixed time makes every
+# workbook build byte-identical, whenever and wherever it runs.
+FIXED_WORKBOOK_TIME = datetime(1980, 1, 1, 0, 0, 0)
 
 
 def render_jsonld(data: dict) -> bytes:
@@ -44,6 +48,7 @@ def write_xlsx(path: Path, fieldnames: list[str], rows: list[dict]) -> None:
     Cell values are the same values the CSV carries; None becomes an empty cell."""
     from openpyxl import Workbook
     from openpyxl.cell import WriteOnlyCell
+    from openpyxl.writer.excel import ExcelWriter
 
     wb = Workbook(write_only=True)
     ws = wb.create_sheet("foi-disclosures")
@@ -59,7 +64,40 @@ def write_xlsx(path: Path, fieldnames: list[str], rows: list[dict]) -> None:
     ws.append([cell(f) for f in fieldnames])
     for row in rows:
         ws.append([cell(row.get(f, "")) for f in fieldnames])
-    wb.save(path)
+
+    wb.properties.created = FIXED_WORKBOOK_TIME
+    wb.properties.modified = FIXED_WORKBOOK_TIME
+    raw = io.BytesIO()
+    # wb.save() overwrites `modified` with the current time, so drive the
+    # writer directly and keep the fixed properties.
+    archive = zipfile.ZipFile(raw, "w", zipfile.ZIP_DEFLATED, allowZip64=True)
+    try:
+        ExcelWriter(wb, archive).save()
+    finally:
+        archive.close()
+
+    Path(path).write_bytes(_fixed_zip(raw.getvalue()))
+
+
+def _fixed_zip(data: bytes) -> bytes:
+    """Rewrite zip entries with fixed timestamps and attributes."""
+    date_time = (
+        FIXED_WORKBOOK_TIME.year, FIXED_WORKBOOK_TIME.month, FIXED_WORKBOOK_TIME.day,
+        FIXED_WORKBOOK_TIME.hour, FIXED_WORKBOOK_TIME.minute, FIXED_WORKBOOK_TIME.second,
+    )
+    out = io.BytesIO()
+    with zipfile.ZipFile(io.BytesIO(data)) as src, zipfile.ZipFile(out, "w") as dst:
+        for entry in src.infolist():
+            info = zipfile.ZipInfo(entry.filename, date_time=date_time)
+            info.compress_type = zipfile.ZIP_DEFLATED
+            info.create_system = 0
+            info.external_attr = 0o644 << 16
+            info.internal_attr = 0
+            info.flag_bits = 0
+            info.create_version = 20
+            info.extract_version = 20
+            dst.writestr(info, src.read(entry.filename))
+    return out.getvalue()
 
 
 def _xlsx_cell(value):

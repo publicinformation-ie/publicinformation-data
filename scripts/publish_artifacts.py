@@ -18,18 +18,16 @@ import json
 import os
 import re
 import sys
-import urllib.error
-import urllib.parse
-import urllib.request
 from pathlib import Path
 
 REPO = Path(__file__).resolve().parent.parent
 if str(REPO) not in sys.path:
     sys.path.insert(0, str(REPO))
 
+from src.lib.bunny_storage import BunnyStorage  # noqa: E402
+
 TAG_PREFIX = "foi-disclosures-v"
 TAG_RE = re.compile(r"^foi-disclosures-v(?P<schema>\d+\.\d+\.\d+)\+(?P<build>\d{8}(?:\.\d+)?)$")
-BUNNY_HOST = "https://storage.bunnycdn.com"
 RELEASE_HOST = "https://releases.publicinformation.ie"
 # (name in the release, path under the repo root)
 RELEASE_FILES = [
@@ -72,47 +70,9 @@ class LocalTarget:
         dest.write_bytes(data)
 
 
-class BunnyTarget:
-    """Bunny Storage HTTP API. `opener` is injectable for tests."""
-
-    def __init__(self, zone, key, opener=None):
-        if not zone or not key:
-            raise ReleaseError("BUNNY_STORAGE_ZONE and BUNNY_STORAGE_KEY must be set")
-        self.zone = zone
-        self._key = key
-        self._open = opener or urllib.request.urlopen
-
-    def _url(self, path):
-        return f"{BUNNY_HOST}/{urllib.parse.quote(self.zone)}/{urllib.parse.quote(path)}"
-
-    def _request(self, method, path, data=None):
-        req = urllib.request.Request(self._url(path), data=data, method=method,
-                                     headers={"AccessKey": self._key,
-                                              "Content-Type": "application/octet-stream",
-                                              "Accept": "application/json"})
-        return self._open(req, timeout=300)
-
-    def exists(self, folder):
-        try:
-            with self._request("GET", folder.rstrip("/") + "/") as resp:
-                body = resp.read()
-        except urllib.error.HTTPError as exc:
-            if exc.code == 404:
-                return False
-            raise ReleaseError(f"listing {folder} failed: HTTP {exc.code}") from None
-        try:
-            return bool(json.loads(body or b"[]"))
-        except ValueError:
-            raise ReleaseError(f"listing {folder} returned unparseable data") from None
-
-    def put(self, path, data):
-        try:
-            with self._request("PUT", path, data=data) as resp:
-                status = getattr(resp, "status", 201)
-        except urllib.error.HTTPError as exc:
-            raise ReleaseError(f"upload of {path} failed: HTTP {exc.code}") from None
-        if status not in (200, 201):
-            raise ReleaseError(f"upload of {path} failed: HTTP {status}")
+class BunnyTarget(BunnyStorage):
+    """Bunny release target; failures are ReleaseError."""
+    error_class = ReleaseError
 
 
 def _sha256sums(files):
