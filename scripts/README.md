@@ -176,9 +176,12 @@ uv run python scripts/transform_motions.py
 The combined files of the current motions version are built and gitignored; every older version keeps its final combined files committed in Git LFS. When a new version replaces the current one:
 
 1. Run `uv run python scripts/build_motions_combined.py` one last time on the old current version, so its combined files hold the final data and row order.
-2. Change `OUTPUT_DIR` in `scripts/transform_motions.py`, the four motions paths in `BUILT_FILES` in `src/lib/site_files.py`, and the four explicit motions paths in `.gitignore` to the new version. `LATEST_DIR` stays `public/latest/motions`.
-3. `git add` the old version's two combined files, `public/v<old>/motions/motions.csv` and `public/v<old>/motions/motions.jsonld`. They are no longer ignored, so `.gitattributes` stores them in Git LFS. Commit them once and never change them again.
-4. Run `uv run python scripts/build_motions_combined.py` for the new version and run the tests. `tests/test_motions_built_files.py` checks that every older version's combined files are tracked with `filter: lfs` and not ignored, and that the current version and `latest/` have neither tracked.
+2. Create the new version folder, for example `public/v3.2.0/motions/`, with its own `README.md` and `motions.csv-metadata.json` copied and updated from the old version, before running the build.
+3. Change `OUTPUT_DIR` in `scripts/transform_motions.py`, the four motions paths in `MOTIONS_BUILT_FILES` in `src/lib/site_files.py`, and the four explicit motions paths in `.gitignore` to the new version. `LATEST_DIR` stays `public/latest/motions`.
+4. Update the versioned paths and version in `public/catalog/dataset-motions.ttl` (`downloadURL`, `dct:conformsTo`, `owl:versionInfo`) and add the `public/CHANGELOG.md` entry, as `AGENTS.md` "Dataset Version Bumps" requires.
+5. `git add` the old version's two combined files, `public/v<old>/motions/motions.csv` and `public/v<old>/motions/motions.jsonld`. They are no longer ignored, so `.gitattributes` stores them in Git LFS. Commit them once and never change them again.
+6. Run `uv run python scripts/build_motions_combined.py` for the new version. Mirror the new version's committed `README.md` and `motions.csv-metadata.json` to `public/latest/motions/` with `uv run python -c "from scripts.transform_motions import copy_to_latest; copy_to_latest()"` (a full `uv run python scripts/transform_motions.py` run also calls `copy_to_latest` after building).
+7. Run `uv run pytest tests/test_motions_built_files.py tests/test_transform_motions.py -q`. The test checks that every older version's combined files are tracked with `filter: lfs` and not ignored, that the current version and `latest/` have neither tracked, and that `latest/` mirrors the new README and metadata.
 
 ## absolutize_public_links.py
 

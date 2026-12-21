@@ -14,6 +14,7 @@ from src.lib import metric_eval as me
 from src.lib import semantic_bindings as sb
 from src.lib import vocab_registry as vr
 from src.lib import vocabulary_publish as vp
+from src.lib.motions_sources import body_csv_files
 
 REPO = Path(__file__).resolve().parents[1]
 EXPECTED = {"active-travel.total-allocation-eur", "active-travel.recipient-count", "active-travel.project-count",
@@ -58,7 +59,7 @@ def test_active_travel_total_caveat_mentions_withheld(doc):
 def _primary_rows(dataset: str, data_file: str):
     if dataset == "motions":
         rows = []
-        for path in sorted((REPO / "public/latest/motions/bodies").glob("*.csv")):
+        for path in body_csv_files(REPO / "public/latest/motions"):
             rows.extend(me.read_rows(path))
         return rows
     return me.read_rows(REPO / "public" / data_file)

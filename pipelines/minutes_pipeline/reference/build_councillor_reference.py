@@ -10,12 +10,19 @@ Run: python3 -I build_councillor_reference.py
 """
 import csv
 import re
+import sys
 import unicodedata
 from collections import Counter, defaultdict
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
-MOTIONS = HERE.parents[2] / "public/latest/motions/bodies"
+REPO_ROOT = HERE.parents[2]
+if str(REPO_ROOT) not in sys.path:
+    sys.path.insert(0, str(REPO_ROOT))
+
+from src.lib.motions_sources import body_csv_files  # noqa: E402
+
+MOTIONS = REPO_ROOT / "public/latest/motions"
 
 TITLE = re.compile(r"^(councillors?|cllrs?\.?)\s+", re.I)
 JOINT = re.compile(r"\s(&|and)\s|^councillors\s", re.I)
@@ -62,10 +69,7 @@ def main() -> None:
     raw_counts: Counter = Counter()
     seen: dict[str, list] = defaultdict(lambda: [None, None])
     body_id = None
-    files = sorted(MOTIONS.glob("*.csv"))
-    if not files:
-        raise SystemExit(f"no committed per-council CSV files under {MOTIONS}")
-    for path in files:
+    for path in body_csv_files(MOTIONS):
         with open(path, newline="", encoding="utf-8") as f:
             for r in csv.DictReader(f):
                 body_id = r["public_body_id"]

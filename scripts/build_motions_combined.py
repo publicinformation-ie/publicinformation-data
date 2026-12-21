@@ -31,6 +31,7 @@ if str(REPO) not in sys.path:
 from scripts import transform_motions as tm  # noqa: E402
 from src.lib.body_refs import BASE_URI  # noqa: E402
 from src.lib.dataset_publish import render_csv, render_jsonld  # noqa: E402
+from src.lib.motions_sources import MotionsSourcesError, read_body_manifest  # noqa: E402
 from src.lib.site_files import is_lfs_pointer  # noqa: E402
 
 CSV_NAME = "motions.csv"
@@ -50,57 +51,6 @@ _TEMP_SUFFIX = ".tmp"
 
 class MotionsBuildError(ValueError):
     """The combined motions files cannot be built safely from the current tree."""
-
-
-def _read_manifest(manifest_path):
-    if not manifest_path.is_file():
-        raise MotionsBuildError(f"missing manifest: {manifest_path}")
-    try:
-        if is_lfs_pointer(manifest_path):
-            raise MotionsBuildError(
-                f"Git LFS pointer file: {manifest_path}; run `git lfs pull`")
-        raw = manifest_path.read_bytes()
-    except OSError as exc:
-        raise MotionsBuildError(f"cannot read {manifest_path}: {exc}") from exc
-    try:
-        manifest = json.loads(raw.decode("utf-8"))
-    except (UnicodeDecodeError, json.JSONDecodeError) as exc:
-        raise MotionsBuildError(f"invalid JSON in {manifest_path}: {exc}") from exc
-    if not isinstance(manifest, dict):
-        raise MotionsBuildError(f"{manifest_path}: expected a JSON object")
-    files = manifest.get("files")
-    if not isinstance(files, list):
-        raise MotionsBuildError(f"{manifest_path}: files is missing or not a list")
-    total = manifest.get("total_motions")
-    if not isinstance(total, int) or isinstance(total, bool) or total < 0:
-        raise MotionsBuildError(
-            f"{manifest_path}: total_motions is not a non-negative integer")
-    bodies = {}
-    for entry in files:
-        if not isinstance(entry, dict):
-            raise MotionsBuildError(
-                f"{manifest_path}: files entry is not an object")
-        if entry.get("kind") != "body":
-            continue
-        rel = entry.get("path")
-        if (not isinstance(rel, str) or not rel.startswith("bodies/")
-                or not rel.endswith(".csv")
-                or "/" in rel[len("bodies/"):]):
-            raise MotionsBuildError(
-                f"{manifest_path}: invalid body path {rel!r}")
-        if rel in bodies:
-            raise MotionsBuildError(
-                f"{manifest_path}: duplicate body entry {rel!r}")
-        sha = entry.get("sha256")
-        if not isinstance(sha, str) or not sha:
-            raise MotionsBuildError(f"{manifest_path}: {rel} has no sha256")
-        row_count = entry.get("row_count")
-        if (not isinstance(row_count, int) or isinstance(row_count, bool)
-                or row_count < 0):
-            raise MotionsBuildError(
-                f"{manifest_path}: {rel} has invalid row_count")
-        bodies[rel] = entry
-    return bodies, total
 
 
 def _parse_csv(path, data):
@@ -185,36 +135,15 @@ def _validate_row(path, line_no, row, slug, seen_ids):
 
 def _load_rows(latest):
     manifest_path = latest / MANIFEST_NAME
-    body_entries, total_motions = _read_manifest(manifest_path)
-    bodies_dir = latest / "bodies"
-    if not bodies_dir.is_dir():
-        raise MotionsBuildError(f"missing bodies directory: {bodies_dir}")
     try:
-        actual = set()
-        for path in bodies_dir.rglob("*"):
-            if not path.is_file():
-                continue
-            rel = path.relative_to(bodies_dir)
-            if any(part.startswith(".") for part in rel.parts):
-                continue
-            actual.add(f"bodies/{rel.as_posix()}")
-    except OSError as exc:
-        raise MotionsBuildError(f"cannot list {bodies_dir}: {exc}") from exc
-    expected = set(body_entries)
-    missing = sorted(expected - actual)
-    if missing:
-        raise MotionsBuildError(
-            f"missing per-council file: {latest / missing[0]}")
-    extra = sorted(actual - expected)
-    if extra:
-        raise MotionsBuildError(
-            f"unexpected file in bodies/: {latest / extra[0]}")
+        items, total_motions = read_body_manifest(latest)
+    except MotionsSourcesError as exc:
+        raise MotionsBuildError(str(exc)) from None
 
     rows = []
     seen_ids = {}
-    for rel in sorted(expected):
-        path = latest / rel
-        entry = body_entries[rel]
+    for path, entry in items:
+        rel = entry["path"]
         try:
             if is_lfs_pointer(path):
                 raise MotionsBuildError(
@@ -241,7 +170,7 @@ def _load_rows(latest):
             f"{manifest_path}: total_motions {total_motions} does not match "
             f"{len(rows)} rows in bodies/")
     rows.sort(key=lambda r: (r["public_body"], r["meeting_date"], r["motion_id"]))
-    return rows, len(body_entries)
+    return rows, len(items)
 
 
 def _stage_file(target, data, pending):

@@ -59,10 +59,28 @@ def test_every_older_motions_version_commits_combined_files_in_lfs():
                 assert _git("check-ignore", "--quiet", rel).returncode != 0, rel
                 attr = _git("check-attr", "filter", "--", rel)
                 assert attr.stdout.strip() == f"{rel}: filter: lfs"
+                blob = _git("cat-file", "-p", f"HEAD:{rel}")
+                assert blob.returncode == 0, blob.stderr
+                assert blob.stdout.startswith(
+                    "version https://git-lfs.github.com/spec/v1\n"), rel
     for name in ("motions.csv", "motions.jsonld"):
         rel = f"{LATEST}/{name}"
         assert _git("ls-files", "--error-unmatch", rel).returncode != 0, rel
         assert _git("check-ignore", "--quiet", rel).returncode == 0, rel
+
+
+def test_current_and_latest_have_matching_readme_and_metadata():
+    from src.lib.public_links import absolutize_data_links
+
+    versioned = ROOT / VERSION
+    latest = ROOT / LATEST
+    for name in ("README.md", "motions.csv-metadata.json"):
+        assert (versioned / name).is_file(), name
+        assert (latest / name).is_file(), name
+    assert (versioned / "motions.csv-metadata.json").read_bytes() == (
+        latest / "motions.csv-metadata.json").read_bytes()
+    assert (latest / "README.md").read_text(encoding="utf-8") == absolutize_data_links(
+        (versioned / "README.md").read_text(encoding="utf-8"), "latest/motions")
 
 
 def test_motions_build_imports_only_stdlib_and_repo_code():

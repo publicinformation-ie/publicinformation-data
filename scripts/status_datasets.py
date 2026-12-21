@@ -20,6 +20,7 @@ if str(REPO_ROOT) not in sys.path:
     sys.path.insert(0, str(REPO_ROOT))
 
 from src.lib import site_files  # noqa: E402
+from src.lib.motions_sources import MotionsSourcesError, body_csv_files  # noqa: E402
 
 
 @dataclass(frozen=True)
@@ -141,6 +142,11 @@ def load_specs(path: Path) -> list[DatasetSpec]:
 
 
 def _glob(public_dir: Path, pattern: str) -> list[Path]:
+    if pattern == "latest/motions/bodies/*.csv":
+        try:
+            return body_csv_files(public_dir / "latest/motions")
+        except MotionsSourcesError as exc:
+            raise ValueError(str(exc)) from exc
     return sorted(p for p in public_dir.glob(pattern) if p.is_file() and p.name != ".DS_Store")
 
 

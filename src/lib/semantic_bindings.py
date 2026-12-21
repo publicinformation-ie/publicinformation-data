@@ -17,6 +17,7 @@ from typing import Any, Iterator
 
 import yaml
 
+from src.lib.motions_sources import MotionsSourcesError, body_csv_files
 from src.lib.vocab_registry import Vocab, concept_ref
 from src.lib.vocabulary_publish import SchemeError, fold
 
@@ -163,12 +164,11 @@ def validate_bindings(repo: Path, bindings: list[Binding], vocabs: dict[str, Voc
             raise SchemeError(f"binding {b.name}: {b.match} binding needs evidence (source, code map or reviewed decision)")
 
 
-def _iter_values(path_glob: Path, field: str, *, skip_flagged: bool = False) -> Iterator[str]:
+def _iter_values(paths: Iterable[Path], field: str, *, skip_flagged: bool = False) -> Iterator[str]:
     """Values of `field` in a CSV or NDJSON dataset. With skip_flagged, an NDJSON row that carries a
     known_issues entry for this field is skipped: its text is documented as not mapped."""
     parts = field.replace("[]", "").split(".")
-    for name in sorted(glob.glob(str(path_glob))):
-        path = Path(name)
+    for path in paths:
         if path.suffix == ".csv":
             with path.open(newline="", encoding="utf-8") as fh:
                 for row in csv.DictReader(fh):
@@ -206,16 +206,19 @@ def data_file(repo: Path, b: Binding) -> Path:
     return repo / "public/latest" / b.dataset / rel
 
 
-def data_glob(repo: Path, b: Binding) -> Path:
-    """Committed source files to read values from; motions reads the per-council CSVs."""
+def data_sources(repo: Path, b: Binding) -> list[Path]:
+    """Committed source files to read values from; motions reads the checked per-council CSVs."""
     if b.file is None and b.dataset == "motions":
-        return repo / "public/latest/motions/bodies/*.csv"
-    return data_file(repo, b)
+        try:
+            return body_csv_files(repo / "public/latest/motions")
+        except MotionsSourcesError as exc:
+            raise SchemeError(str(exc)) from exc
+    return sorted(Path(name) for name in glob.glob(str(data_file(repo, b))))
 
 
 def file_columns(repo: Path, b: Binding) -> set[str] | None:
     """Column names of the binding's data file (None when the file is not present)."""
-    matches = sorted(glob.glob(str(data_glob(repo, b))))
+    matches = data_sources(repo, b)
     if not matches:
         return None
     path = Path(matches[0])
@@ -240,7 +243,7 @@ def value_problems(repo: Path, bindings: list[Binding], vocabs: dict[str, Vocab]
         vocab = vocabs[b.target_scheme]
         missing_bound = {x.value for x in bindings if x.dataset == b.dataset and x.field == b.field and x.value is not None
                          and x.target_concept and x.target_concept.startswith("missingness:")}
-        counts = collections.Counter(_iter_values(data_glob(repo, b), b.field, skip_flagged=True))
+        counts = collections.Counter(_iter_values(data_sources(repo, b), b.field, skip_flagged=True))
         bad = {v: n for v, n in counts.items() if vocab.resolve(v) is None and v not in missing_bound}
         for v, n in sorted(bad.items(), key=lambda kv: (-kv[1], kv[0])):
             problems.append(f"{b.name}: value {v!r} ({n} rows) is not a {vocab.id} concept and has no missingness binding")
