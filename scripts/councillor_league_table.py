@@ -14,6 +14,8 @@ import csv
 from collections import Counter, defaultdict
 from pathlib import Path
 
+from src.lib.motions_sources import body_csv_files
+
 ROOT = Path(__file__).resolve().parents[1]
 REF = ROOT / "pipelines/minutes_pipeline/reference"
 POINTS = {"carried": 5, "carried_as_amended": 5, "deferred": 2, "withdrawn": 2,
@@ -23,10 +25,7 @@ TOP_N = 5
 
 
 def iter_motions():
-    files = sorted((ROOT / "public/latest/motions/bodies").glob("*.csv"))
-    if not files:
-        raise SystemExit("no committed per-council CSV files under public/latest/motions/bodies")
-    for path in files:
+    for path in body_csv_files(ROOT / "public/latest/motions"):
         with open(path, newline="", encoding="utf-8") as fh:
             yield from csv.DictReader(fh)
 

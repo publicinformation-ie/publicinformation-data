@@ -8,6 +8,7 @@ from typing import Any
 import yaml
 
 from src.lib import metric_eval as me
+from src.lib.motions_sources import MotionsSourcesError, body_csv_files
 from src.lib.semantic_bindings import PRIMARY_FILE, Binding, dataset_schema, schema_field_names
 from src.lib.vocab_registry import Vocab
 from src.lib.vocabulary_publish import SchemeError
@@ -90,10 +91,10 @@ def compute_example(m: dict[str, Any], rows: list[me.Row], missing: me.Missing, 
 
 def _read_dataset_rows(repo: Path, dataset: str) -> list[me.Row]:
     if dataset == "motions":
-        files = sorted((repo / "public/latest/motions/bodies").glob("*.csv"))
-        if not files:
-            raise SchemeError(
-                "no committed per-council CSV files under public/latest/motions/bodies")
+        try:
+            files = body_csv_files(repo / "public/latest/motions")
+        except MotionsSourcesError as exc:
+            raise SchemeError(str(exc)) from exc
         rows: list[me.Row] = []
         for path in files:
             rows.extend(me.read_rows(path))

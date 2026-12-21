@@ -110,6 +110,28 @@ def test_resolve_files_missing_built_file_names_the_build_command(tmp_path):
     assert "public/latest/motions/motions.jsonld" in message
 
 
+def test_record_stats_and_resolve_files_reject_missing_listed_council_file(tmp_path):
+    latest = tmp_path / "latest/motions"
+    (latest / "bodies").mkdir(parents=True)
+    (latest / "bodies/a-council.csv").write_text("meeting_date\n2026-01-01\n")
+    (latest / "manifest.json").write_text(json.dumps({
+        "total_motions": 2,
+        "files": [
+            {"kind": "body", "path": "bodies/a-council.csv", "row_count": 1,
+             "sha256": "a" * 64},
+            {"kind": "body", "path": "bodies/b-council.csv", "row_count": 1,
+             "sha256": "b" * 64},
+        ],
+    }))
+    spec = spec_for(files=["latest/motions/bodies/*.csv"],
+                    records="latest/motions/bodies/*.csv",
+                    date_field="meeting_date")
+    with pytest.raises(ValueError, match="b-council.csv"):
+        record_stats(tmp_path, spec)
+    with pytest.raises(ValueError, match="b-council.csv"):
+        resolve_files(tmp_path, spec)
+
+
 def test_resolve_files_dedups_and_skips_dirs(tmp_path):
     _files(tmp_path, "latest/x/a.txt", "latest/x/sub/b.txt")
     got = resolve_files(tmp_path, spec_for(files=["latest/x/**/*", "latest/x/a.txt"]))
