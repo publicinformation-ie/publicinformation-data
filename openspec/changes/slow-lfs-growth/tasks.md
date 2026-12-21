@@ -1,25 +1,35 @@
 # Tasks
 
-Run this change the same way as `finish-documents-decoupling`: Opus writes the briefs and checks results, separate subagents implement and review, no credentials go to subagents, and no paid pipeline step runs. Use one branch and PR per stage.
+Run this change the same way as `finish-documents-decoupling`: Opus writes the briefs and checks results, separate subagents implement and review, no credentials go to subagents, and no paid pipeline step runs. Use one branch and PR per stage. Leave PRs for the owner to merge.
+
+**Approved by the owner on 2026-12-21**
+- Stage 1, starting with the test in 1.1.
+- Stage 2, including the one-time change of row order in the combined motions files.
+
+**Before starting**
+- LFS files must be present locally. Do not run a full `git lfs pull` in a new clone: it uses about 820 MB of the monthly allowance. A git worktree of the main checkout shares its LFS files.
+- LFS usage: `gh api "organizations/publicinformation-ie/settings/billing/usage?year=<year>&month=<month>"`. Storage is reported in gigabyte-hours per day.
+- Never merge a PR whose `deploy_site.py all --dry-run` shows an unexplained deletion. A dry run against Bunny needs the owner's credentials. Without them, publish `main` to `--target local:<dir>`, then run the branch as a dry run against the same folder.
 
 ## 1. Document archives
 
-- [ ] 1.1 Rebuild all 49 archives from their extracted contents on macOS and on the Linux runner. Verify every SHA-256 matches `documents/index.json` on both. If any differ, stop and ask the owner.
+- [ ] 1.1 Rebuild all 49 archives from their extracted contents on macOS and on the Linux runner. Verify every SHA-256 matches `documents/index.json` on both. If any differ, stop and ask the owner. The Linux test can run in a temporary workflow on a branch, using the LFS cache steps from `ci.yml`.
 - [ ] 1.2 Save a list of every path and SHA-256 in the built site, as the baseline for both stages.
 - [ ] 1.3 Write failing tests, then build `scripts/build_document_bundles.py`: missing file, unexpected file, LFS pointer, hash mismatch, no network access.
-- [ ] 1.4 Commit the archive-only files to LFS under `bundle_assets/`, make `publish_bundles` maintain them, and gitignore the archives. Verify that rebuilding one document leaves no unexplained diff, and that removing a document removes its files.
-- [ ] 1.5 Run the build in `deploy_site.py`, CI and the manual Pages workflow. Verify the site matches the baseline.
-- [ ] 1.6 Update the setup instructions here and the web repo's steps for the document seed. Verify the seed gives the same result before and after.
-- [ ] 1.7 Record LFS storage before and after the merge.
+- [ ] 1.4 Write failing tests, then extend the built-files list in `src/lib/site_files.py` to cover the archives in the documents part, as in design decision 4. Update `deploy_site.py` and `check_site_size.py`. Verify that a missing archive stops the publish before any write, and that built archives are never planned for deletion.
+- [ ] 1.5 Commit the archive-only files to LFS under `bundle_assets/`, make `publish_bundles` maintain them, and gitignore the archives. Replace `test_bundles_and_index_are_lfs_tracked` with tests for the new rules. Verify that rebuilding one document leaves no unexplained diff, and that removing a document removes its files.
+- [ ] 1.6 Run the build in `deploy_site.py`, CI and the manual Pages workflow. Verify the site matches the baseline and the dry run plans no deletions.
+- [ ] 1.7 Update the setup instructions here and the web repo's steps for the document seed. Verify the seed gives the same result before and after.
+- [ ] 1.8 After the merge, verify on the live site that all 49 archives return their recorded SHA-256. Record LFS storage before and after.
 
 ## 2. Combined motions files
 
-- [ ] 2.1 **(owner)** Accept or reject the one-time change of row order (design decision 4).
-- [ ] 2.2 Write failing tests, then build the combined files from the per-council CSVs. Verify every CSV row and JSON-LD record equals the published one, including null and empty values. If any value cannot be recovered, stop and ask the owner.
+- [x] 2.1 **(owner)** Accept or reject the one-time change of row order (design decision 5). *Accepted on 2026-12-21.*
+- [ ] 2.2 Write failing tests, then build the combined files from the per-council CSVs. Verify every CSV row and JSON-LD record equals the published one, with an empty cell read as an absent field. If any value cannot be recovered, stop and ask the owner.
 - [ ] 2.3 Make `transform_motions.py` write the per-council files first, then run the build. Stamp `dct:modified` only when a per-council file changes.
-- [ ] 2.4 Gitignore the current version's combined files in both folders. Run the build before publishing, status, semantics checks and tests that read them. Verify a clean checkout passes CI and the site differs from the baseline only in row order.
+- [ ] 2.4 In one PR, add the four current combined files to the built-files list and gitignore them in both folders. Run the build before publishing, status, semantics checks and tests that read them. Verify a missing file stops the publish, the dry run plans no deletions, a clean checkout passes CI, and the site differs from the baseline only in row order.
 - [ ] 2.5 Document how to commit a version's combined files when a new version replaces it, with a test that a replaced version has them.
-- [ ] 2.6 Update the motions README, changelog and setup instructions. Record LFS storage after the merge.
+- [ ] 2.6 Update the motions README, changelog and setup instructions. After the merge, verify all four live files match the build, and record LFS storage.
 
 ## Workflow follow-up
 

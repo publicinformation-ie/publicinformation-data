@@ -1,5 +1,16 @@
 # Spec Delta
 
+## MODIFIED Requirements
+
+### Requirement: Versioned and latest distributions
+
+The motions dataset SHALL publish a versioned distribution at `public/v<version>/motions/` for its current version and a mirror at `public/latest/motions/`. Each SHALL contain a JSON-LD file, a CSV file, a CSVW metadata file, and a `README.md`. The `latest/` data files and metadata SHALL always be identical to those of the newest version. The `latest/` README MAY differ only in having absolute data links.
+
+#### Scenario: Both distributions are present and mirrored
+
+- **WHEN** the dataset is published at version 3.1.0
+- **THEN** `public/v3.1.0/motions/` and `public/latest/motions/` each contain `motions.jsonld`, `motions.csv`, `motions.csv-metadata.json`, and `README.md`, and the data and metadata files are identical
+
 ## ADDED Requirements
 
 ### Requirement: Combined files of the current version are built
