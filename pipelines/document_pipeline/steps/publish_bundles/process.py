@@ -1593,8 +1593,8 @@ def main():
                              "restructure)")
     add_doc_arg(parser)
     args = parser.parse_args()
-    if args.public_root is not None and args.bundle_assets_root is None:
-        parser.error("--bundle-assets-root is required when --public-root is given")
+    if (args.public_root is None) != (args.bundle_assets_root is None):
+        parser.error("--public-root and --bundle-assets-root must be given together")
     if args.allow_slug_changes:
         print("WARNING: --allow-slug-changes given: section slug changes vs "
               "the published bundles will be published.", file=sys.stderr)

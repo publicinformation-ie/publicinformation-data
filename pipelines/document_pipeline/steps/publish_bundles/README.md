@@ -66,7 +66,7 @@ The library manifest, contract §3. Rewritten in full on every run from this ste
 
 ### `pipelines/document_pipeline/bundle_assets/<doc_slug>/`
 
-The files published only inside the archive — `style.css`, each section's `.html` file and the referenced `assets/*.webp` — are committed here in Git LFS, one folder per published document. `publish_bundles` writes them whenever it writes the document's archive, rewriting only files whose bytes changed and removing files no longer in the set (including empty folders). When a document stops being published (held, not publishable, or removed from `documents.yml`), both its `public/documents/<doc_slug>/` folder and its `bundle_assets/<doc_slug>/` folder are removed. A document failed as `slug_changed` keeps both folders untouched.
+The files published only inside the archive — `style.css`, each section's `.html` file and the referenced `assets/*.webp` — are committed here in Git LFS, one folder per published document. `publish_bundles` writes them whenever it writes the document's archive, rewriting only files whose bytes changed and removing files no longer in the set (including empty folders). When a document stops being published (held, not publishable, or removed from `documents.yml`), both its `public/documents/<doc_slug>/` folder and its `bundle_assets/<doc_slug>/` folder are removed. A document failed as `slug_changed` keeps its `public/documents/<doc_slug>/` folder and its `bundle_assets/<doc_slug>/` folder untouched.
 
 ### Bundle interior (contract 3.8.0 §4)
 
