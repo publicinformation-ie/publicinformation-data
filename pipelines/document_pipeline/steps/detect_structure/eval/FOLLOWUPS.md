@@ -40,7 +40,7 @@ Lifting a hold is a hand decision. None was lifted.
 
 ## 5. Housekeeping
 - **Open tasks in the change:** 3.3 (the `Enviromental` half of its verify clause — GDA outline merge work, listed with the detector backlog in §3). 9.2 closed 2026-11-22 on `chore/detect-structure-housekeeping` (all four suites green, pyright clean). Archive the change once 3.3 is accepted or explicitly deferred.
-- **Root test failure:** `tests/test_dataset_discovery.py::test_every_latest_dataset_csv_is_linked_from_get_the_data` fails on any fresh checkout, including the commit before this work, because the gitignored combined FOI files are not built. Run `python scripts/build_foi_combined.py` first.
+- **Root test failure:** `tests/test_dataset_discovery.py::test_every_latest_dataset_csv_is_linked_from_get_the_data` fails on any fresh checkout, including the commit before this work, because the gitignored combined FOI files are not built. Run `python scripts/build_foi_combined.py` and `python scripts/build_document_bundles.py` (needs LFS files present; no network) first.
 - **Stale override:** REMOVED 2026-11-22 (`chore/detect-structure-housekeeping`): `road-safety-strategy-phase-2-action-plan-2025-2027` deleted from `override.json` — it targeted a document that is not in `documents.yml` or the 40-document snapshot, so it matched nothing. Re-add an override if the document is ever added back.
 - **`eval/input.json`** is an LFS snapshot of `extract_pages` output. Rebuild with `eval/make_input.py` after any change to extraction, and re-baseline with `score.py --refresh-baseline` only after writing a `RESULTS.md` entry (the protocol is at the top of that file).
 - **Annotation setup** (not committed): `steps/fetch_pdfs/pdfs` and `output.json` in a worktree are symlinks to the main checkout's copies; the gold review page is `eval/review_server.py` (LAN, port 8765).
@@ -59,5 +59,5 @@ Durable notes from the handoff's "Things that cost time":
 - Web CI seeds and builds on separate runners: a local web `npm run build` does not test the hand-off; `scripts/seed/documents/ci-package.test.ts` in the web repo covers the packaging.
 - `route-parity.py` matches on section slug, so some `overview` rows point at unrelated chapters. No redirects were added (decision).
 - There is no 1.x publish path any more; rollback of the 2.0.0 publish was `git revert 44db3450`, then rebuild the web site (see `steps/convert_pdfs/README.md`).
-- A new worktree needs `scripts/build_foi_combined.py` run before the root tests pass.
+- A new worktree needs `scripts/build_foi_combined.py` and `scripts/build_document_bundles.py` (needs LFS files present; no network) run before the root tests pass.
 - Archive the OpenSpec changes `adopt-marker-html-conversion`, `fix-detect-structure-document-quirks` and `write-heading-only-sections` once their tasks are accepted as done. Parked archive work for four changes sits in local tag `parked/stash-0-actions-rss-2026-12-11` (2026-12-11 stash) — review before discarding.

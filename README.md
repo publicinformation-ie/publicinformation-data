@@ -60,9 +60,11 @@ Separate from the curated datasets above, the pipeline also writes unversioned r
 | File | Description |
 |------|-------------|
 | [`public/pipeline-data.json`](public/pipeline-data.json) | Consolidated status of all public bodies |
-| [`public/foi-disclosures.json`](public/foi-disclosures.json) | All extracted FOI request records (pre-Linked-Data raw export). Built from `public/latest/foi-disclosures/bodies/*.ndjson`, not committed: run `python scripts/build_foi_combined.py` |
+| [`public/foi-disclosures.json`](public/foi-disclosures.json) | All extracted FOI request records (pre-Linked-Data raw export). Built from `public/latest/foi-disclosures/bodies/*.ndjson`, not committed: run `python scripts/build_foi_combined.py` (and `python scripts/build_document_bundles.py` for the document archives) |
 | [`public/disclosure-files.json`](public/disclosure-files.json) | All discovered disclosure document URLs |
 | [`public/topics.json`](public/topics.json) | Topic groupings for FOI records |
+
+Document archives (`public/documents/<slug>/bundle.tar.gz`) are built from the loose document files and `pipelines/document_pipeline/bundle_assets/<doc_slug>/`, not committed: run `python scripts/build_document_bundles.py` (needs the Git LFS files present; no network). A fresh checkout has no archives; tests and the size check fail naming the missing archive and this command.
 
 These are regenerated automatically when the pipeline runs and are safe to use directly, but carry no versioning or schema guarantees — prefer the curated datasets above for stable programmatic use.
 
