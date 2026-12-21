@@ -39,6 +39,8 @@ OPTIONAL_LOOSE_FILES = (
 )
 STYLESHEET_NAME = "style.css"
 BUNDLE_NAME = DOCUMENT_BUNDLE_NAME
+_TEMP_PREFIX = "tmp-bundle-"
+_TEMP_SUFFIX = ".tmp"
 _LOOSE_TOP_LEVEL = frozenset((*REQUIRED_LOOSE_FILES, *OPTIONAL_LOOSE_FILES, BUNDLE_NAME))
 
 
@@ -227,6 +229,31 @@ def _prepare_document(public_docs: Path, bundle_assets_root: Path, entry: dict):
     return doc_dir / BUNDLE_NAME, data, hashlib.sha256(data).hexdigest(), len(data)
 
 
+def _remove_stale_temporaries(public_docs: Path, doc_slug: str) -> None:
+    """Remove leftover archive temporaries in one indexed document folder."""
+    doc_dir = public_docs / doc_slug
+    if not doc_dir.is_dir():
+        return
+    try:
+        children = sorted(doc_dir.iterdir())
+    except OSError as exc:
+        raise DocumentBundleError(
+            f"{doc_slug}: cannot list {doc_dir}: {exc}") from exc
+    for child in children:
+        name = child.name
+        if not (name.startswith(_TEMP_PREFIX) and name.endswith(_TEMP_SUFFIX)):
+            continue
+        try:
+            if not stat.S_ISREG(child.lstat().st_mode):
+                continue
+            child.unlink()
+        except FileNotFoundError:
+            continue
+        except OSError as exc:
+            raise DocumentBundleError(
+                f"{doc_slug}: filesystem error for {child}: {exc}") from exc
+
+
 def build(root) -> int:
     """Build every archived document under `root`; return how many were built.
 
@@ -240,6 +267,8 @@ def build(root) -> int:
 
     documents, failed_slugs = _load_index(index_path)
     allowed_slugs = {entry["doc_slug"] for entry in documents} | failed_slugs
+    for entry in documents:
+        _remove_stale_temporaries(public_docs, entry["doc_slug"])
     if bundle_assets_root.is_dir():
         try:
             children = sorted(bundle_assets_root.iterdir())
@@ -279,7 +308,7 @@ def build(root) -> int:
                     continue
 
                 fd, tmp_name = tempfile.mkstemp(
-                    prefix="tmp-bundle-", suffix=".tmp", dir=doc_dir)
+                    prefix=_TEMP_PREFIX, suffix=_TEMP_SUFFIX, dir=doc_dir)
                 tmp_path = Path(tmp_name)
                 pending.append((tmp_path, target))
                 try:
