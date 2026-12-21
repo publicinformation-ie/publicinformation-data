@@ -28,7 +28,10 @@ block, and the authority's active-travel rows still publish.
    and nothing from it is published.
 4. Money left over after every block is accounted for is declared for an
    other-NTA-streams block with no printed rows, which is then withheld on its
-   own (2025 Kerry's €600,000, 2026 Cork County's €2,285,000).
+   own (2025 Kerry's €600,000, 2026 Cork County's €2,285,000), but only when
+   the printed rows themselves add up to less than the section total. If the
+   rows already account for the section total, a short block subtotal is a
+   block-level discrepancy, not an unprinted other-streams block.
 
 A stream with no readable declared figure is withheld too: a control that cannot
 be read has not confirmed anything.

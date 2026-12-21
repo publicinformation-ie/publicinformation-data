@@ -5,7 +5,8 @@ allocation PDFs into a verified, project-level dataset published as
 `public/latest/active-travel-allocations/`.
 
 Every published record is arithmetically confirmed by the document it came from,
-apart from three reviewed €1 exceptions.
+apart from five reviewed exceptions (four €1 source-rounding differences and
+the 2027 Campuses block-subtotal case).
 That is the whole design: the PDFs declare a total for each authority (and, from
 2025, a per-recipient summary in the front matter), so extraction can be checked
 against the source's own sums instead of trusted. **Anything published is
@@ -23,7 +24,7 @@ fails that test is withheld and reported with both sums and the difference.
 | 5 | `segment_funding_streams` | Groups project rows into recipient sections and anchor-bounded blocks, and assigns each block a funding stream |
 | 6 | `resolve_recipients` | Attributes each row from the section heading *and* the project-code prefix; links local authorities to public bodies |
 | 7 | `reconcile_sections` | Publishes a stream only when its rows equal the declared total (and each printed subtotal) |
-| 8 | `reconcile_summary` | Compares the 2025/2026 per-recipient summary with the extracted active-travel totals |
+| 8 | `reconcile_summary` | Compares the 2025-2027 per-recipient summary with the extracted active-travel totals |
 | 9 | `canonicalize_allocations` | Builds the stable `@id`, flags provisional codes, drops exact duplicate rows |
 | 10 | `export_allocations` | Emits the fixed record shape the publisher reads |
 
@@ -87,8 +88,12 @@ which reads `steps/export_allocations/output.json`. Merging the resulting
 
 - **A stream that does not reconcile.** Wicklow 2025's other-NTA-funding-streams
   rows exceed the printed subtotal by €50,000. No tolerance is applied; the only
-  publishable mismatches are the three €1 cases in `reviewed_exceptions.json`
-  (Wexford 2022, Campuses/Others 2024, Waterford 2026 active travel).
+  publishable mismatches are the five entries in `reviewed_exceptions.json`:
+  four €1 source-rounding cases (Wexford 2022, Campuses/Others 2024, Waterford
+  2026, Longford 2027 active travel) and the 2027 Campuses block-subtotal case,
+  where the printed section total equals all 22 rows and the page-2 summary
+  prints the omitted €100,000 AMCIP and €1,500,000 Community Fund lines
+  separately.
 - **Rows marked `N/A*`** (`NotApplicable`). The document footnotes these as
   "Scheme to be designed by NTA consultants under different project code".
 - **Rows whose amount cannot be read.** A project row printed `€ -`, with
