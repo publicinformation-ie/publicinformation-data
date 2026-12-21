@@ -1,0 +1,96 @@
+"""Tests for the GitHub Pages 1 GB site-size guard."""
+from pathlib import Path
+
+import pytest
+
+from scripts import check_site_size as css
+from src.lib import site_files
+
+REPO_ROOT = Path(__file__).resolve().parent.parent
+GITIGNORE = REPO_ROOT / ".gitignore"
+
+
+def make_site(root, extra=None, built=None):
+    """Create the public/ tree with all built forms plus optional extra files."""
+    public = root / "public"
+    public.mkdir(parents=True, exist_ok=True)
+    for rel in site_files.BUILT_FILES:
+        path = root / rel
+        path.parent.mkdir(parents=True, exist_ok=True)
+        path.write_bytes(b"x")
+    for rel, data in (built or {}).items():
+        path = root / rel
+        path.parent.mkdir(parents=True, exist_ok=True)
+        path.write_bytes(data)
+    for rel, data in (extra or {}).items():
+        path = public / rel
+        path.parent.mkdir(parents=True, exist_ok=True)
+        path.write_bytes(data)
+
+
+def test_size_under_limit_passes(tmp_path):
+    make_site(tmp_path)
+    total = css.check(tmp_path, limit=1000)
+    assert total == 5
+
+
+def test_size_exactly_at_limit_passes(tmp_path):
+    make_site(tmp_path)
+    assert css.check(tmp_path, limit=5) == 5
+
+
+def test_size_over_limit_fails_with_both_sizes(tmp_path):
+    make_site(tmp_path, extra={"data.bin": b"12345"})
+    with pytest.raises(css.SiteSizeError) as exc:
+        css.check(tmp_path, limit=9)
+    message = str(exc.value)
+    assert "10" in message and "9" in message
+
+
+def test_missing_built_file_names_the_build_command(tmp_path):
+    make_site(tmp_path)
+    (tmp_path / site_files.BUILT_FILES[0]).unlink()
+    with pytest.raises(css.SiteSizeError) as exc:
+        css.check(tmp_path, limit=1000)
+    message = str(exc.value)
+    assert site_files.BUILT_FILES[0] in message
+    assert "scripts/build_foi_combined.py" in message
+
+
+def test_lfs_pointer_fails_with_pull_hint(tmp_path):
+    pointer = b"version https://git-lfs.github.com/spec/v1\noid sha256:abc\nsize 10\n"
+    make_site(tmp_path, extra={"big.bin": pointer})
+    with pytest.raises(css.SiteSizeError) as exc:
+        css.check(tmp_path, limit=1000)
+    message = str(exc.value)
+    assert "big.bin" in message
+    assert "git lfs pull" in message
+
+
+def test_is_lfs_pointer_reads_only_the_header(tmp_path):
+    pointer = tmp_path / "pointer"
+    pointer.write_bytes(b"version https://git-lfs.github.com/spec/v1\noid sha256:abc\n")
+    real = tmp_path / "real"
+    real.write_bytes(b"\x00" * 100)
+    assert site_files.is_lfs_pointer(pointer) is True
+    assert site_files.is_lfs_pointer(real) is False
+
+
+def test_main_exit_codes_and_output(tmp_path, capsys):
+    make_site(tmp_path, extra={"data.bin": b"12345"})
+    assert css.main(["--root", str(tmp_path)]) == 0
+    out = capsys.readouterr().out
+    assert "10" in out and "1000000000" in out and "%" in out
+
+    failed = tmp_path / "broken"
+    make_site(failed)
+    (failed / site_files.BUILT_FILES[0]).unlink()
+    assert css.main(["--root", str(failed)]) == 1
+    err = capsys.readouterr().err
+    assert err.startswith("error:")
+
+
+def test_built_files_match_gitignore():
+    entries = [line.strip()[1:] for line in GITIGNORE.read_text(encoding="utf-8").splitlines()
+               if line.strip().startswith("/public/")]
+    assert sorted(entries) == sorted(site_files.BUILT_FILES)

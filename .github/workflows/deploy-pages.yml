@@ -32,6 +32,8 @@ jobs:
         run: pip install -r scripts/requirements-build.txt
       - name: Build FOI combined forms from per-body files
         run: python scripts/build_foi_combined.py
+      - name: Check published site size
+        run: python scripts/check_site_size.py
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3
         with:

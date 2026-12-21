@@ -38,3 +38,12 @@ def test_deploy_workflow_triggers_and_lfs():
     assert "lfs: true" in text
     assert "upload-pages-artifact" in text and "deploy-pages" in text
     assert "environment: github-pages" in text
+
+
+def test_workflows_guard_site_size_after_foi_build():
+    ci = CI_YML.read_text(encoding="utf-8")
+    deploy = DEPLOY_YML.read_text(encoding="utf-8")
+    for text in (ci, deploy):
+        assert "scripts/check_site_size.py" in text
+        assert text.index("scripts/build_foi_combined.py") < text.index("scripts/check_site_size.py")
+    assert deploy.index("scripts/check_site_size.py") < deploy.index("upload-pages-artifact")
