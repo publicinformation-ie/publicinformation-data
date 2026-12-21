@@ -1624,10 +1624,14 @@ def test_worker_keyboard_interrupt_stops_queued_uploads_and_next_run_repairs(
     attempted = [
         p for k, p in zone.events
         if k == "put" and p != deploy_site.MANIFEST_PATH]
-    assert attempted[0] == "documents/f00.json"
+    # With 4 workers the interrupt may be seen after other files start
+    # uploading, so only require that f00 was tried and at most `workers`
+    # uploads were attempted. No delete runs before uploads complete.
+    assert "documents/f00.json" in attempted
     if workers == 1:
         assert attempted == ["documents/f00.json"]
     assert len(attempted) <= workers
+    assert [kind for kind, _ in zone.events if kind == "delete"] == []
     assert len(zone.files) < count
     pending = manifest_obj(zone)["pending"]
     assert pending["commit"] == head(root)
