@@ -1,6 +1,6 @@
 # Hosting `data.publicinformation.ie`
 
-**Status (2026-12-20):** GitHub Pages still serves the live site. A complete copy runs on Bunny at `https://data-publicinformation-ie.b-cdn.net`, ready for the switch. The plan is in `openspec/changes/decouple-documents-and-hosting/`.
+**Status (2026-12-21):** `https://data.publicinformation.ie` is served by Bunny (pull zone 7238019). GitHub Pages still deploys in parallel until it is retired in stage 4 of `openspec/changes/decouple-documents-and-hosting/`. The `b-cdn.net` address serves the same content.
 
 ## Bunny resources
 
@@ -43,7 +43,7 @@ After any change here, run `uv run python scripts/check_site_parity.py build htt
 | `BUNNY_DATA_STORAGE_ZONE`, `BUNNY_DATA_STORAGE_KEY` | `data` zone name and password | Storage zone, Access tab |
 | `BUNNY_DOCUMENTS_STORAGE_ZONE`, `BUNNY_DOCUMENTS_STORAGE_KEY` | `documents` zone name and password | Storage zone, Access tab |
 | `BUNNY_PURGE_KEY` | Scoped API key with only `PullZone.Purge`, limited to this pull zone | Account, Scoped API keys. Shown once |
-| `SITE_BASE_URL` | Address to purge. The `b-cdn.net` address until the DNS switch, then `https://data.publicinformation.ie` | Not secret |
+| `SITE_BASE_URL` | Address to purge. Set to `https://data.publicinformation.ie` on 2026-12-21 | Not secret |
 
 They are stored in the GitHub environment `data-site`, which only `main` can use. Keep a copy in a password manager, because GitHub does not show a secret again.
 
@@ -51,7 +51,7 @@ They are stored in the GitHub environment `data-site`, which only `main` can use
 
 ## Automated publish
 
-`.github/workflows/deploy-bunny.yml` publishes `public/` to Bunny. It runs on every merge to `main` that touches `public/`, and can be started by hand with `gh workflow run deploy-bunny.yml --ref main`. It checks out full history and the LFS files, installs the build requirements, then runs `python scripts/deploy_site.py all --target bunny` with the environment's secrets and `SITE_BASE_URL`, which builds the FOI combined files, uploads both parts, purges and deletes. Runs queue and are never cancelled. Until the DNS switch, `SITE_BASE_URL` is the `b-cdn.net` address, so it publishes there while Pages still serves the live site.
+`.github/workflows/deploy-bunny.yml` publishes `public/` to Bunny. It runs on every merge to `main` that touches `public/`, and can be started by hand with `gh workflow run deploy-bunny.yml --ref main`. It checks out full history and the LFS files, installs the build requirements, then runs `python scripts/deploy_site.py all --target bunny` with the environment's secrets and `SITE_BASE_URL`, which builds the FOI combined files, uploads both parts, purges and deletes. Runs queue and are never cancelled. A merge into `main` therefore publishes to the live site within a few minutes.
 
 ## Publish by hand
 1. Check out the commit to publish, with full history and LFS files (`git lfs pull`).
@@ -61,6 +61,12 @@ They are stored in the GitHub environment `data-site`, which only `main` can use
 
 If a run stops part-way, run it again. Details are in `scripts/README.md`.
 
+## DNS
+
+`publicinformation.ie` is served by Bunny DNS (zone 774990). The `data` record is a CNAME to `data-publicinformation-ie.b-cdn.net` with TTL 60 s. The certificate is managed by Bunny and renews over HTTP.
+
+The root domain and `www` still point to the main website's pull zone. The old `_git-pages-repository.data` TXT record is left in place.
+
 ## Roll back
 - **Bad content:** check out the last good commit and publish it with `--allow-older-commit`. A revert on `main` is better when there is time.
-- **Bad hosting after the DNS switch:** point `data.publicinformation.ie` back to GitHub Pages. This works while the Pages deploy still runs. The records are A `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153` and AAAA `2606:50c0:8000::153`, TTL 300.
+- **Bad hosting after the DNS switch:** point `data.publicinformation.ie` back to GitHub Pages. This works while the Pages deploy still runs. Delete the `data` CNAME and restore the five GitHub Pages records: A `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153` and AAAA `2606:50c0:8000::153`, TTL 300. Also set `SITE_BASE_URL` back to `https://data-publicinformation-ie.b-cdn.net`.

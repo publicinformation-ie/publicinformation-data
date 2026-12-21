@@ -1,0 +1,663 @@
+{
+  "reference": "https://data.publicinformation.ie",
+  "candidate": "https://data-publicinformation-ie.b-cdn.net",
+  "commit": "ac8ad61fb41471c9bba543fe7ebc7bac30f753af",
+  "started_at": "2026-12-21T10:58:04Z",
+  "only": null,
+  "files_checked": 3159,
+  "differences": [
+    {
+      "kind": "type",
+      "path": "latest/foi-disclosures/bodies/1010.ndjson",
+      "reference": "application/octet-stream",
+      "candidate": "application/x-ndjson"
+    },
+    {
+      "kind": "type",
+      "path": "latest/foi-disclosures/bodies/1024.ndjson",
+      "reference": "application/octet-stream",
+      "candidate": "application/x-ndjson"
+    },
+    {
+      "kind": "type",
+      "path": "latest/foi-disclosures/bodies/1038.ndjson",
+      "reference": "application/octet-stream",
+      "candidate": "application/x-ndjson"
+    },
+    {
+      "kind": "type",
+      "path": "latest/foi-disclosures/bodies/1052.ndjson",
+      "reference": "application/octet-stream",
+      "candidate": "application/x-ndjson"
+    },
+    {
+      "kind": "type",
+      "path": "latest/foi-disclosures/bodies/1053.ndjson",
+      "reference": "application/octet-stream",
+      "candidate": "application/x-ndjson"
+    },
+    {
+      "kind": "type",
+      "path": "latest/foi-disclosures/bodies/1094.ndjson",
+      "reference": "application/octet-stream",
+      "candidate": "application/x-ndjson"
+    },
+    {
+      "kind": "type",
+      "path": "latest/foi-disclosures/bodies/1104.ndjson",
+      "reference": "application/octet-stream",
+      "candidate": "application/x-ndjson"
+    },
+    {
+      "kind": "type",
+      "path": "latest/foi-disclosures/bodies/1107.ndjson",
+      "reference": "application/octet-stream",
+      "candidate": "application/x-ndjson"
+    },
+    {
+      "kind": "type",
+      "path": "latest/foi-disclosures/bodies/1110.ndjson",
+      "reference": "application/octet-stream",
+      "candidate": "application/x-ndjson"
+    },
+    {
+      "kind": "type",
+      "path": "latest/foi-disclosures/bodies/1112.ndjson",
+      "reference": "application/octet-stream",
+      "candidate": "application/x-ndjson"
+    },
+    {
+      "kind": "type",
+      "path": "latest/foi-disclosures/bodies/1122.ndjson",
+      "reference": "application/octet-stream",
+      "candidate": "application/x-ndjson"
+    },
+    {
+      "kind": "type",
+      "path": "latest/foi-disclosures/bodies/1129.ndjson",
+      "reference": "application/octet-stream",
+      "candidate": "application/x-ndjson"
+    },
+    {
+      "kind": "type",
+      "path": "latest/foi-disclosures/bodies/1151.ndjson",
+      "reference": "application/octet-stream",
+      "candidate": "application/x-ndjson"
+    },
+    {
+      "kind": "type",
+      "path": "latest/foi-disclosures/bodies/1153.ndjson",
+      "reference": "application/octet-stream",
+      "candidate": "application/x-ndjson"
+    },
+    {
+      "kind": "type",
+      "path": "latest/foi-disclosures/bodies/1157.ndjson",
+      "reference": "application/octet-stream",
+      "candidate": "application/x-ndjson"
+    },
+    {
+      "kind": "type",
+      "path": "latest/foi-disclosures/bodies/1162.ndjson",
+      "reference": "application/octet-stream",
+      "candidate": "application/x-ndjson"
+    },
+    {
+      "kind": "type",
+      "path": "latest/foi-disclosures/bodies/1163.ndjson",
+      "reference": "application/octet-stream",
+      "candidate": "application/x-ndjson"
+    },
+    {
+      "kind": "type",
+      "path": "latest/foi-disclosures/bodies/1164.ndjson",
+      "reference": "application/octet-stream",
+      "candidate": "application/x-ndjson"
+    },
+    {
+      "kind": "type",
+      "path": "latest/foi-disclosures/bodies/1169.ndjson",
+      "reference": "application/octet-stream",
+      "candidate": "application/x-ndjson"
+    },
+    {
+      "kind": "type",
+      "path": "latest/foi-disclosures/bodies/1176.ndjson",
+      "reference": "application/octet-stream",
+      "candidate": "application/x-ndjson"
+    },
+    {
+      "kind": "type",
+      "path": "latest/foi-disclosures/bodies/1196.ndjson",
+      "reference": "application/octet-stream",
+      "candidate": "application/x-ndjson"
+    },
+    {
+      "kind": "type",
+      "path": "latest/foi-disclosures/bodies/1198.ndjson",
+      "reference": "application/octet-stream",
+      "candidate": "application/x-ndjson"
+    },
+    {
+      "kind": "type",
+      "path": "latest/foi-disclosures/bodies/1200.ndjson",
+      "reference": "application/octet-stream",
+      "candidate": "application/x-ndjson"
+    },
+    {
+      "kind": "type",
+      "path": "latest/foi-disclosures/bodies/1204.ndjson",
+      "reference": "application/octet-stream",
+      "candidate": "application/x-ndjson"
+    },
+    {
+      "kind": "type",
+      "path": "latest/foi-disclosures/bodies/1205.ndjson",
+      "reference": "application/octet-stream",
+      "candidate": "application/x-ndjson"
+    },
+    {
+      "kind": "type",
+      "path": "latest/foi-disclosures/bodies/1207.ndjson",
+      "reference": "application/octet-stream",
+      "candidate": "application/x-ndjson"
+    },
+    {
+      "kind": "type",
+      "path": "latest/foi-disclosures/bodies/1208.ndjson",
+      "reference": "application/octet-stream",
+      "candidate": "application/x-ndjson"
+    },
+    {
+      "kind": "type",
+      "path": "latest/foi-disclosures/bodies/1210.ndjson",
+      "reference": "application/octet-stream",
+      "candidate": "application/x-ndjson"
+    },
+    {
+      "kind": "type",
+      "path": "latest/foi-disclosures/bodies/1211.ndjson",
+      "reference": "application/octet-stream",
+      "candidate": "application/x-ndjson"
+    },
+    {
+      "kind": "type",
+      "path": "latest/foi-disclosures/bodies/1212.ndjson",
+      "reference": "application/octet-stream",
+      "candidate": "application/x-ndjson"
+    },
+    {
+      "kind": "type",
+      "path": "latest/foi-disclosures/bodies/1213.ndjson",
+      "reference": "application/octet-stream",
+      "candidate": "application/x-ndjson"
+    },
+    {
+      "kind": "type",
+      "path": "latest/foi-disclosures/bodies/1227.ndjson",
+      "reference": "application/octet-stream",
+      "candidate": "application/x-ndjson"
+    },
+    {
+      "kind": "type",
+      "path": "latest/foi-disclosures/bodies/1235.ndjson",
+      "reference": "application/octet-stream",
+      "candidate": "application/x-ndjson"
+    },
+    {
+      "kind": "type",
+      "path": "latest/foi-disclosures/bodies/1244.ndjson",
+      "reference": "application/octet-stream",
+      "candidate": "application/x-ndjson"
+    },
+    {
+      "kind": "type",
+      "path": "latest/foi-disclosures/bodies/1245.ndjson",
+      "reference": "application/octet-stream",
+      "candidate": "application/x-ndjson"
+    },
+    {
+      "kind": "type",
+      "path": "latest/foi-disclosures/bodies/1259.ndjson",
+      "reference": "application/octet-stream",
+      "candidate": "application/x-ndjson"
+    },
+    {
+      "kind": "type",
+      "path": "latest/foi-disclosures/bodies/1262.ndjson",
+      "reference": "application/octet-stream",
+      "candidate": "application/x-ndjson"
+    },
+    {
+      "kind": "type",
+      "path": "latest/foi-disclosures/bodies/1293.ndjson",
+      "reference": "application/octet-stream",
+      "candidate": "application/x-ndjson"
+    },
+    {
+      "kind": "type",
+      "path": "latest/foi-disclosures/bodies/1295.ndjson",
+      "reference": "application/octet-stream",
+      "candidate": "application/x-ndjson"
+    },
+    {
+      "kind": "type",
+      "path": "latest/foi-disclosures/bodies/1335.ndjson",
+      "reference": "application/octet-stream",
+      "candidate": "application/x-ndjson"
+    },
+    {
+      "kind": "type",
+      "path": "latest/foi-disclosures/bodies/1336.ndjson",
+      "reference": "application/octet-stream",
+      "candidate": "application/x-ndjson"
+    },
+    {
+      "kind": "type",
+      "path": "latest/foi-disclosures/bodies/1339.ndjson",
+      "reference": "application/octet-stream",
+      "candidate": "application/x-ndjson"
+    },
+    {
+      "kind": "type",
+      "path": "latest/foi-disclosures/bodies/1340.ndjson",
+      "reference": "application/octet-stream",
+      "candidate": "application/x-ndjson"
+    },
+    {
+      "kind": "type",
+      "path": "latest/foi-disclosures/bodies/1342.ndjson",
+      "reference": "application/octet-stream",
+      "candidate": "application/x-ndjson"
+    },
+    {
+      "kind": "type",
+      "path": "latest/foi-disclosures/bodies/1388.ndjson",
+      "reference": "application/octet-stream",
+      "candidate": "application/x-ndjson"
+    },
+    {
+      "kind": "type",
+      "path": "latest/foi-disclosures/bodies/1389.ndjson",
+      "reference": "application/octet-stream",
+      "candidate": "application/x-ndjson"
+    },
+    {
+      "kind": "type",
+      "path": "latest/foi-disclosures/bodies/1390.ndjson",
+      "reference": "application/octet-stream",
+      "candidate": "application/x-ndjson"
+    },
+    {
+      "kind": "type",
+      "path": "latest/foi-disclosures/bodies/1392.ndjson",
+      "reference": "application/octet-stream",
+      "candidate": "application/x-ndjson"
+    },
+    {
+      "kind": "type",
+      "path": "latest/foi-disclosures/bodies/1400.ndjson",
+      "reference": "application/octet-stream",
+      "candidate": "application/x-ndjson"
+    },
+    {
+      "kind": "type",
+      "path": "latest/foi-disclosures/bodies/1404.ndjson",
+      "reference": "application/octet-stream",
+      "candidate": "application/x-ndjson"
+    },
+    {
+      "kind": "type",
+      "path": "latest/foi-disclosures/bodies/1437.ndjson",
+      "reference": "application/octet-stream",
+      "candidate": "application/x-ndjson"
+    },
+    {
+      "kind": "type",
+      "path": "latest/foi-disclosures/bodies/1438.ndjson",
+      "reference": "application/octet-stream",
+      "candidate": "application/x-ndjson"
+    },
+    {
+      "kind": "type",
+      "path": "latest/foi-disclosures/bodies/1443.ndjson",
+      "reference": "application/octet-stream",
+      "candidate": "application/x-ndjson"
+    },
+    {
+      "kind": "type",
+      "path": "latest/foi-disclosures/bodies/1449.ndjson",
+      "reference": "application/octet-stream",
+      "candidate": "application/x-ndjson"
+    },
+    {
+      "kind": "type",
+      "path": "latest/foi-disclosures/bodies/1455.ndjson",
+      "reference": "application/octet-stream",
+      "candidate": "application/x-ndjson"
+    },
+    {
+      "kind": "type",
+      "path": "latest/foi-disclosures/bodies/1456.ndjson",
+      "reference": "application/octet-stream",
+      "candidate": "application/x-ndjson"
+    },
+    {
+      "kind": "type",
+      "path": "latest/foi-disclosures/bodies/1460.ndjson",
+      "reference": "application/octet-stream",
+      "candidate": "application/x-ndjson"
+    },
+    {
+      "kind": "type",
+      "path": "latest/foi-disclosures/bodies/1470.ndjson",
+      "reference": "application/octet-stream",
+      "candidate": "application/x-ndjson"
+    },
+    {
+      "kind": "type",
+      "path": "latest/foi-disclosures/bodies/1475.ndjson",
+      "reference": "application/octet-stream",
+      "candidate": "application/x-ndjson"
+    },
+    {
+      "kind": "type",
+      "path": "latest/foi-disclosures/bodies/1486.ndjson",
+      "reference": "application/octet-stream",
+      "candidate": "application/x-ndjson"
+    },
+    {
+      "kind": "type",
+      "path": "latest/foi-disclosures/bodies/1497.ndjson",
+      "reference": "application/octet-stream",
+      "candidate": "application/x-ndjson"
+    },
+    {
+      "kind": "type",
+      "path": "latest/foi-disclosures/bodies/1500.ndjson",
+      "reference": "application/octet-stream",
+      "candidate": "application/x-ndjson"
+    },
+    {
+      "kind": "type",
+      "path": "latest/foi-disclosures/bodies/1501.ndjson",
+      "reference": "application/octet-stream",
+      "candidate": "application/x-ndjson"
+    },
+    {
+      "kind": "type",
+      "path": "latest/foi-disclosures/bodies/1505.ndjson",
+      "reference": "application/octet-stream",
+      "candidate": "application/x-ndjson"
+    },
+    {
+      "kind": "type",
+      "path": "latest/foi-disclosures/bodies/1508.ndjson",
+      "reference": "application/octet-stream",
+      "candidate": "application/x-ndjson"
+    },
+    {
+      "kind": "type",
+      "path": "latest/foi-disclosures/bodies/1511.ndjson",
+      "reference": "application/octet-stream",
+      "candidate": "application/x-ndjson"
+    },
+    {
+      "kind": "type",
+      "path": "latest/foi-disclosures/bodies/1525.ndjson",
+      "reference": "application/octet-stream",
+      "candidate": "application/x-ndjson"
+    },
+    {
+      "kind": "type",
+      "path": "latest/foi-disclosures/bodies/1544.ndjson",
+      "reference": "application/octet-stream",
+      "candidate": "application/x-ndjson"
+    },
+    {
+      "kind": "type",
+      "path": "latest/foi-disclosures/bodies/1561.ndjson",
+      "reference": "application/octet-stream",
+      "candidate": "application/x-ndjson"
+    },
+    {
+      "kind": "type",
+      "path": "latest/foi-disclosures/bodies/1562.ndjson",
+      "reference": "application/octet-stream",
+      "candidate": "application/x-ndjson"
+    },
+    {
+      "kind": "type",
+      "path": "latest/foi-disclosures/bodies/1568.ndjson",
+      "reference": "application/octet-stream",
+      "candidate": "application/x-ndjson"
+    },
+    {
+      "kind": "type",
+      "path": "latest/foi-disclosures/bodies/1570.ndjson",
+      "reference": "application/octet-stream",
+      "candidate": "application/x-ndjson"
+    },
+    {
+      "kind": "type",
+      "path": "latest/foi-disclosures/bodies/1571.ndjson",
+      "reference": "application/octet-stream",
+      "candidate": "application/x-ndjson"
+    },
+    {
+      "kind": "type",
+      "path": "latest/foi-disclosures/bodies/1573.ndjson",
+      "reference": "application/octet-stream",
+      "candidate": "application/x-ndjson"
+    },
+    {
+      "kind": "type",
+      "path": "latest/foi-disclosures/bodies/1574.ndjson",
+      "reference": "application/octet-stream",
+      "candidate": "application/x-ndjson"
+    },
+    {
+      "kind": "type",
+      "path": "latest/foi-disclosures/bodies/1587.ndjson",
+      "reference": "application/octet-stream",
+      "candidate": "application/x-ndjson"
+    },
+    {
+      "kind": "type",
+      "path": "latest/foi-disclosures/bodies/1590.ndjson",
+      "reference": "application/octet-stream",
+      "candidate": "application/x-ndjson"
+    },
+    {
+      "kind": "type",
+      "path": "latest/foi-disclosures/bodies/1594.ndjson",
+      "reference": "application/octet-stream",
+      "candidate": "application/x-ndjson"
+    },
+    {
+      "kind": "type",
+      "path": "latest/foi-disclosures/bodies/1597.ndjson",
+      "reference": "application/octet-stream",
+      "candidate": "application/x-ndjson"
+    },
+    {
+      "kind": "type",
+      "path": "latest/foi-disclosures/bodies/1602.ndjson",
+      "reference": "application/octet-stream",
+      "candidate": "application/x-ndjson"
+    },
+    {
+      "kind": "type",
+      "path": "latest/foi-disclosures/bodies/1622.ndjson",
+      "reference": "application/octet-stream",
+      "candidate": "application/x-ndjson"
+    },
+    {
+      "kind": "type",
+      "path": "latest/foi-disclosures/bodies/1629.ndjson",
+      "reference": "application/octet-stream",
+      "candidate": "application/x-ndjson"
+    },
+    {
+      "kind": "type",
+      "path": "latest/foi-disclosures/bodies/1647.ndjson",
+      "reference": "application/octet-stream",
+      "candidate": "application/x-ndjson"
+    },
+    {
+      "kind": "type",
+      "path": "latest/foi-disclosures/bodies/1653.ndjson",
+      "reference": "application/octet-stream",
+      "candidate": "application/x-ndjson"
+    },
+    {
+      "kind": "type",
+      "path": "latest/foi-disclosures/bodies/1655.ndjson",
+      "reference": "application/octet-stream",
+      "candidate": "application/x-ndjson"
+    },
+    {
+      "kind": "type",
+      "path": "latest/foi-disclosures/bodies/1658.ndjson",
+      "reference": "application/octet-stream",
+      "candidate": "application/x-ndjson"
+    },
+    {
+      "kind": "type",
+      "path": "latest/foi-disclosures/bodies/1679.ndjson",
+      "reference": "application/octet-stream",
+      "candidate": "application/x-ndjson"
+    },
+    {
+      "kind": "type",
+      "path": "latest/foi-disclosures/bodies/1711.ndjson",
+      "reference": "application/octet-stream",
+      "candidate": "application/x-ndjson"
+    },
+    {
+      "kind": "type",
+      "path": "latest/foi-disclosures/bodies/1732.ndjson",
+      "reference": "application/octet-stream",
+      "candidate": "application/x-ndjson"
+    },
+    {
+      "kind": "type",
+      "path": "latest/foi-disclosures/bodies/1741.ndjson",
+      "reference": "application/octet-stream",
+      "candidate": "application/x-ndjson"
+    },
+    {
+      "kind": "type",
+      "path": "latest/foi-disclosures/bodies/1753.ndjson",
+      "reference": "application/octet-stream",
+      "candidate": "application/x-ndjson"
+    },
+    {
+      "kind": "type",
+      "path": "latest/foi-disclosures/bodies/1771.ndjson",
+      "reference": "application/octet-stream",
+      "candidate": "application/x-ndjson"
+    },
+    {
+      "kind": "type",
+      "path": "latest/foi-disclosures/bodies/1773.ndjson",
+      "reference": "application/octet-stream",
+      "candidate": "application/x-ndjson"
+    },
+    {
+      "kind": "type",
+      "path": "latest/foi-disclosures/bodies/1774.ndjson",
+      "reference": "application/octet-stream",
+      "candidate": "application/x-ndjson"
+    },
+    {
+      "kind": "type",
+      "path": "latest/foi-disclosures/bodies/1775.ndjson",
+      "reference": "application/octet-stream",
+      "candidate": "application/x-ndjson"
+    },
+    {
+      "kind": "type",
+      "path": "latest/foi-disclosures/bodies/1786.ndjson",
+      "reference": "application/octet-stream",
+      "candidate": "application/x-ndjson"
+    },
+    {
+      "kind": "type",
+      "path": "latest/foi-disclosures/bodies/1817.ndjson",
+      "reference": "application/octet-stream",
+      "candidate": "application/x-ndjson"
+    },
+    {
+      "kind": "type",
+      "path": "latest/foi-disclosures/bodies/1827.ndjson",
+      "reference": "application/octet-stream",
+      "candidate": "application/x-ndjson"
+    },
+    {
+      "kind": "type",
+      "path": "latest/foi-disclosures/bodies/1834.ndjson",
+      "reference": "application/octet-stream",
+      "candidate": "application/x-ndjson"
+    },
+    {
+      "kind": "type",
+      "path": "latest/foi-disclosures/bodies/1844.ndjson",
+      "reference": "application/octet-stream",
+      "candidate": "application/x-ndjson"
+    },
+    {
+      "kind": "type",
+      "path": "latest/foi-disclosures/bodies/1864.ndjson",
+      "reference": "application/octet-stream",
+      "candidate": "application/x-ndjson"
+    },
+    {
+      "kind": "type",
+      "path": "latest/foi-disclosures/bodies/1867.ndjson",
+      "reference": "application/octet-stream",
+      "candidate": "application/x-ndjson"
+    },
+    {
+      "kind": "type",
+      "path": "latest/foi-disclosures/bodies/1868.ndjson",
+      "reference": "application/octet-stream",
+      "candidate": "application/x-ndjson"
+    },
+    {
+      "kind": "type",
+      "path": "latest/foi-disclosures/bodies/1870.ndjson",
+      "reference": "application/octet-stream",
+      "candidate": "application/x-ndjson"
+    },
+    {
+      "kind": "type",
+      "path": "latest/foi-disclosures/bodies/1873.ndjson",
+      "reference": "application/octet-stream",
+      "candidate": "application/x-ndjson"
+    },
+    {
+      "kind": "type",
+      "path": "latest/foi-disclosures/bodies/1876.ndjson",
+      "reference": "application/octet-stream",
+      "candidate": "application/x-ndjson"
+    },
+    {
+      "kind": "type",
+      "path": "latest/foi-disclosures/bodies/1882.ndjson",
+      "reference": "application/octet-stream",
+      "candidate": "application/x-ndjson"
+    }
+  ],
+  "counts": {
+    "type": 107
+  },
+  "type_counts": [
+    {
+      "extension": ".ndjson",
+      "reference": "application/octet-stream",
+      "candidate": "application/x-ndjson",
+      "count": 107
+    }
+  ]
+}
