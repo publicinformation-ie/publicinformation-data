@@ -14,6 +14,7 @@ how a table that runs over a page break stays whole.
 """
 import argparse
 import sys
+from collections import Counter
 from pathlib import Path
 
 import pdfplumber
@@ -82,24 +83,115 @@ def page_part(raw_rows: list[list]) -> str | None:
     return None
 
 
-def read_page_tables(page) -> tuple[list[list], list[dict]]:
-    """Every table on the page, top to bottom, as one list of rows.
+def _word_in_boxes(word: dict, boxes: list[tuple]) -> bool:
+    return any(
+        x0 - 1 <= word["x0"] and word["x1"] <= x1 + 1
+        and top - 1 <= word["top"] and word["bottom"] <= bottom + 1
+        for x0, top, x1, bottom in boxes
+    )
+
+
+def _column_bounds(tables) -> list[tuple[float, float]] | None:
+    """The page's modal three-column cell bounds, ignoring merged title rows."""
+    seen: Counter = Counter()
+    for table in tables:
+        for row in table.rows:
+            boxes = list(row.cells)
+            if len(boxes) == 3 and all(box is not None for box in boxes):
+                seen[tuple((round(b[0], 1), round(b[2], 1)) for b in boxes)] += 1
+    if not seen:
+        return None
+    return list(seen.most_common(1)[0][0])
+
+
+def _lines(words: list[dict]) -> list[dict]:
+    """Group words printed on the same visual line, preserving x order."""
+    lines: list[dict] = []
+    for word in sorted(words, key=lambda w: (w["top"], w["x0"])):
+        for line in lines:
+            if abs(line["top"] - word["top"]) <= 3:
+                line["words"].append(word)
+                break
+        else:
+            lines.append({"top": word["top"], "words": [word]})
+    return lines
+
+
+def recover_orphan_rows(page, tables) -> list[dict]:
+    """Read printed table rows that sit outside every detected table's borders.
+
+    Some 2027 rows are printed in the same three-column geometry but with no
+    cell borders at all, so `find_tables()` leaves them in the whitespace
+    between tables (a project row, a section total). They are recovered only
+    when every word is printed outside all table boxes, a euro amount is on the
+    line, the words fall into the page's modal three-column bounds, and the
+    resulting cells classify as a project or an anchor with an amount cell.
+    Nothing is inferred from neighbouring rows.
+    """
+    if not tables or not hasattr(page, "extract_words"):
+        return []
+    bounds = _column_bounds(tables)
+    if bounds is None:
+        return []
+    table_boxes = [tuple(t.bbox) for t in tables]
+    outside = [word for word in page.extract_words()
+               if not _word_in_boxes(word, table_boxes)]
+    orphan_rows: list[dict] = []
+    for line in sorted(_lines(outside), key=lambda line: line["top"]):
+        words = sorted(line["words"], key=lambda w: w["x0"])
+        if "€" not in " ".join(word["text"] for word in words):
+            continue
+        cells = ["", "", ""]
+        for word in words:
+            centre = (word["x0"] + word["x1"]) / 2
+            column = next((i for i, (x0, x1) in enumerate(bounds)
+                           if x0 - 1 <= centre <= x1 + 1), None)
+            if column is None:
+                continue
+            cells[column] = f"{cells[column]} {word['text']}".strip()
+        cells = [normalise(cell) for cell in cells]
+        kind, detail = classify_row(cells)
+        if kind == "project":
+            pass
+        elif kind == "anchor" and detail.get("amount_cell"):
+            pass
+        else:
+            continue
+        orphan_rows.append({"top": line["top"], "cells": cells})
+    return orphan_rows
+
+
+def read_page_tables(page) -> tuple[list[list], list[dict], list[dict]]:
+    """Every table and unframed row on the page, top to bottom, as one list.
 
     A page can hold more than one table: the other-funding-streams block and the
     section total are often drawn separately from the project table above them.
     """
+    tables = sorted(page.find_tables(), key=lambda t: (t.bbox[1], t.bbox[0]))
+    orphans = recover_orphan_rows(page, tables)
+    pieces = [("table", t.bbox[1], index, t) for index, t in enumerate(tables)]
+    pieces += [("orphan", row["top"], index, row)
+               for index, row in enumerate(orphans)]
+    pieces.sort(key=lambda piece: (piece[1], piece[0] != "table", piece[2]))
+
     rows: list[list] = []
     recovered: list[dict] = []
-    for table in sorted(page.find_tables(), key=lambda t: (t.bbox[1], t.bbox[0])):
+    recovered_rows: list[dict] = []
+    for kind, _, _, item in pieces:
+        if kind == "orphan":
+            recovered_rows.append({"row_index": len(rows), "cells": item["cells"]})
+            rows.append(item["cells"])
+            continue
         table_rows, table_recovered = recover_dropped_cells(
-            table.extract(),
-            [list(row.cells) for row in table.rows],
+            item.extract(),
+            [list(row.cells) for row in item.rows],
             lambda box: page.within_bbox(box).extract_text(),
         )
-        recovered.extend({**r, "row_index": r["row_index"] + len(rows)}
+        offset = len(rows)
+        recovered.extend({**r, "row_index": r["row_index"] + offset}
                          for r in table_recovered)
         rows.extend(table_rows)
-    return rows, recovered
+    return rows, recovered, recovered_rows
 
 
 def extract_document(entry: dict) -> tuple[list[dict], list[dict], list[dict]]:
@@ -121,7 +213,7 @@ def extract_document(entry: dict) -> tuple[list[dict], list[dict], list[dict]]:
                 })
                 continue
 
-            raw_rows, recovered = read_page_tables(page)
+            raw_rows, recovered, recovered_rows = read_page_tables(page)
             gate = gate_page(raw_rows)
             declared_part = page_part(raw_rows)
             if declared_part is not None:
@@ -134,6 +226,7 @@ def extract_document(entry: dict) -> tuple[list[dict], list[dict], list[dict]]:
                 "failed_checks": gate["failed_checks"],
                 **gate["checks"],
                 "recovered_cells": recovered,
+                "recovered_rows": recovered_rows,
             })
             if not gate["accepted"]:
                 continue
@@ -201,6 +294,7 @@ def run(input_data: dict, document: str | None = None) -> tuple[dict, list[dict]
             "rows": len(rows),
             "summary_rows": len(summary_rows),
             "recovered_cells": sum(len(p.get("recovered_cells", [])) for p in pages),
+            "recovered_rows": sum(len(p.get("recovered_rows", [])) for p in pages),
         },
         **carried(input_data),
         "documents": input_data.get("documents", []),

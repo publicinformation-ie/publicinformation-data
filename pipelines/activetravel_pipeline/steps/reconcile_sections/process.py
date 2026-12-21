@@ -97,18 +97,23 @@ def split_streams(section: dict, rows: list[dict]) -> dict:
                     f"document declares {section_total:,} for the section"
                 )
             elif declared_sum < section_total:
-                # Money declared for a stream with no printed project rows: the
-                # remainder belongs to the other-NTA-streams block and is
-                # withheld on its own rather than taking the section with it.
-                blocks.append({
-                    "block_index": len(blocks),
-                    "funding_stream": "other_nta_streams",
-                    "row_count": 0,
-                    "extracted_eur": 0,
-                    "declared_eur": section_total - declared_sum,
-                    "declared_page": (section.get("section_total") or {}).get("page"),
-                    "derived": True,
-                })
+                extracted_total = sum(b["extracted_eur"] for b in blocks)
+                if extracted_total < section_total:
+                    # Money declared for a stream with no printed project rows:
+                    # the remainder belongs to the other-NTA-streams block and
+                    # is withheld on its own rather than taking the section with
+                    # it. Rows already present in the section account for the
+                    # difference when extracted_total equals the total; then a
+                    # block subtotal is short, not a missing block.
+                    blocks.append({
+                        "block_index": len(blocks),
+                        "funding_stream": "other_nta_streams",
+                        "row_count": 0,
+                        "extracted_eur": 0,
+                        "declared_eur": section_total - declared_sum,
+                        "declared_page": (section.get("section_total") or {}).get("page"),
+                        "derived": True,
+                    })
 
     streams: dict[str, dict] = {}
     for block in blocks:

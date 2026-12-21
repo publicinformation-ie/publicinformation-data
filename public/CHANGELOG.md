@@ -12,6 +12,19 @@ Content change to the combined files only. `owl:versionInfo` stays 3.1.0: no sch
 - The combined `motions.csv` and `motions.jsonld` are built from the committed per-council CSVs (`public/latest/motions/bodies/`) and are not committed while 3.1.0 is the current version. `public/v3.1.0/motions/` and `public/latest/motions/` serve identical rebuilt files.
 - Rows of the combined files are ordered by council (`public_body`), meeting date, then `motion_id`. This one-time row-order change on 2026-12-21 leaves the 53,519 motions across 27 councils unchanged.
 
+## [active-travel-allocations 1.0.0 content refresh] - 2026-12-21
+
+Content refresh only: no field, vocabulary or `owl:versionInfo` change.
+
+### Added
+- 1,065 records for the 2027 edition (now 6,125, was 5,060; €474,109,751 for 2027, €2,214,652,503 total). No existing record was removed or altered.
+- 2027 source: [Active Travel Investment Grants 2027 Allocations](https://www.nationaltransport.ie/publications/active-travel-investment-grants-2027-allocations/), [PDF](https://www.nationaltransport.ie/wp-content/uploads/2026/12/2027_Allocations_For-Website.pdf), SHA-256 `cb05d42d4c4c48024a3de4978ccd75ec8a886e4d728ff15c92241df1ce9035eb`.
+- Extraction recovery for the 2027 layout: a dropped project-code cell read from the printed code column (Fingal other-streams row), and rows printed outside the detected table borders read from the three-column word geometry (Dublin City's St Patrick's BNS €65,000 row and Louth's €6,600,000 total).
+- Two reviewed 2027 exceptions pinned to both figures: Campuses/Hospitals/Others active travel (rows €17,630,000; block subtotals €16,030,000, with the omitted AMCIP €100,000 and Community Fund €1,500,000 printed separately in the page-2 summary) and Longford active travel (rows €3,500,001 against the €3,500,000 printed total and summary).
+
+### Not published
+- No 2027 rows withheld. The previously reported 2024 Galway County / Sligo and 2025 Wicklow / `N/A*` exclusions are unchanged.
+
 ## [public-body-actions 3.5.0] - 2026-12-19 (content refresh: delayed quarter timelines)
 
 Content refresh. `owl:versionInfo` stays 3.5.0: existing vocabulary only, no schema change. The release has 1,169 actions, 1,191 status observations, 203 relationships and 214 milestones.
