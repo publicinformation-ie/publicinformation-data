@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Check extracted totals against the document's own per-recipient summary.
 
-The 2025 and 2026 editions open with a table listing one total per recipient.
+The 2025, 2026 and 2027 editions open with a table listing one total per recipient.
 Each of those totals is compared with the active-travel total the project tables
 yielded for the same recipient; a recipient that disagrees has its active-travel
 records withheld and is reported. The 2022 Annex 1 is a *programme* budget view

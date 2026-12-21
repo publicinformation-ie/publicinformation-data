@@ -100,6 +100,20 @@ def test_a_missing_declared_total_withholds_everything():
     assert "no declared total" in errors[0]["error_message"]
 
 
+def test_a_short_block_subtotal_does_not_invent_an_unprinted_stream():
+    "Rows that already account for the section total expose a short subtotal, not a missing stream."
+    rows = [_project("AAAA/25/0001", "Scheme A", 1000, row_index=0),
+            _project("AAAA/25/0002", "Scheme B", 1000, row_index=1)]
+    section = _section(total=2000, rows=rows, block_declared=1000)
+    output, errors = reconcile_run({"rows": rows, "sections": [section]},
+                                   repairs=[], exceptions=[])
+    streams = output["sections"][0]["streams"]
+    assert [stream["funding_stream"] for stream in streams] == ["active_travel"]
+    assert (streams[0]["extracted_eur"], streams[0]["declared_eur"]) == (2000, 1000)
+    assert [error["context"].get("funding_stream") for error in errors] == ["active_travel"]
+    assert output["rows"] == []
+
+
 def test_money_declared_for_an_unprinted_block_withholds_only_that_stream(real_pages):
     "2025 Kerry declares €3,350,000 but prints €2,750,000 of active-travel rows and nothing else."
     rows = [_project("KY/21/0010", "Rock Road", 2750000, row_index=0)]
@@ -278,7 +292,16 @@ def test_the_summary_check_honours_an_exception_only_for_the_approved_total(summ
     assert len(errors) == 1 - published
 
 
-def test_the_committed_exceptions_are_the_three_reviewed_one_euro_sections():
+def test_the_committed_exceptions_are_reviewed_and_pinned():
     entries = load_reviewed_exceptions()
-    assert len(entries) == 3
-    assert all(abs(e["extracted_eur"] - e["declared_eur"]) == 1 for e in entries)
+    assert len(entries) == 5
+    by_key = {(e["document_id"], e["recipient"]): e for e in entries}
+    longford = by_key[("nta-active-travel-2027", "Longford County Council")]
+    assert (longford["extracted_eur"], longford["declared_eur"]) == (3500001, 3500000)
+    campuses = by_key[(
+        "nta-active-travel-2027",
+        "Campuses, Hospitals, Educational Institutions and Others",
+    )]
+    assert (campuses["extracted_eur"], campuses["declared_eur"]) == (17630000, 16030000)
+    one_euro = [e for e in entries if e is not campuses]
+    assert all(abs(e["extracted_eur"] - e["declared_eur"]) == 1 for e in one_euro)

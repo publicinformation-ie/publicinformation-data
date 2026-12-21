@@ -6,9 +6,13 @@ and the section total are often a second table, so reading only the largest one
 loses them.
 
 A cell the table finder drops is re-read from the words printed in it, for two
-shapes only: a project row missing one cell, and a total row with no amount
-(taken only if it parses as money). Each is listed in the page's
-`recovered_cells`.
+shapes only: a project row missing one cell (including a dropped first cell,
+taken only when the printed text in that column is a project code), and a total
+row with no amount (taken only if it parses as money). A printed row that sits
+outside every detected table's borders is read from its words when it falls in
+the page's three-column bounds, contains a euro amount, and classifies as a
+project or an anchor with an amount cell. Recovered cells and rows are listed in
+each page's `recovered_cells` and `recovered_rows`.
 
 ## The gate
 
