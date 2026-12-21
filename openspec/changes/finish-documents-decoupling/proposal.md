@@ -4,7 +4,7 @@
 
 The hosting work is done: `data.publicinformation.ie` has been served by Bunny since 2026-12-21. Two things remain from the original plan (`decouple-documents-and-hosting`, archived):
 
-- GitHub Pages is still deployed in parallel, its 1 GB limit still guards CI, and the root URL still redirects to a README on github.com.
+- GitHub Pages is a manual rollback only (automatic deploys stopped on 2026-12-21), its 1 GB limit still guards CI, and the root URL still redirects to a README on github.com.
 - The document and actions pipelines are still tangled into the rest of the repo. Every PR runs every test suite, and a later move of the documents side to its own repo would be risky.
 
 ## What Changes
