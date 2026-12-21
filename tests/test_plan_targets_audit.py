@@ -3,6 +3,8 @@
 import sys
 from pathlib import Path
 
+import pytest
+
 REPO_ROOT = Path(__file__).resolve().parent.parent
 sys.path[:0] = [str(REPO_ROOT / "scripts")]
 
@@ -48,3 +50,11 @@ def test_every_scanned_table_is_classified_candidate_or_skipped_with_reason():
     candidates = [t["caption"] for t in cap24 if t["classification"] == "candidate"]
     for caption in ("Table 14.5", "Table 14.6", "Table 15.5"):
         assert any(c.startswith(caption) for c in candidates)
+
+
+def test_missing_archive_names_the_build_script(tmp_path):
+    with pytest.raises(FileNotFoundError) as exc:
+        audit._bundle_section_html("missing-doc", "sections/ch/s.html", tmp_path)
+    message = str(exc.value)
+    assert "missing-doc" in message
+    assert "scripts/build_document_bundles.py" in message

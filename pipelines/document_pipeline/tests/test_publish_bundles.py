@@ -10,6 +10,7 @@ import gzip
 import hashlib
 import io
 import json
+import os
 import re
 from pathlib import Path
 import sys
@@ -136,15 +137,18 @@ def assemble_dir(tmp_path, record):
 
 
 def run_process(tmp_path, records, fetched_by_doc, structures_by_doc, assemble_dir,
-                force=True, doc_slug=None, public_root=None, allow_slug_changes=False):
+                force=True, doc_slug=None, public_root=None, allow_slug_changes=False,
+                bundle_assets_root=None):
     step_dir = tmp_path / "publish_bundles"
     step_dir.mkdir(parents=True, exist_ok=True)
     public_root = public_root or (tmp_path / "public" / "documents")
+    bundle_assets_root = bundle_assets_root or _bundle_assets_root(tmp_path)
     writer = IncrementalWriter(step_dir / "output.json", "publish_bundles",
                                key_field="doc_slug", force=force)
     process(records, fetched_by_doc, structures_by_doc, assemble_dir,
             step_dir, public_root, writer, doc_slug=doc_slug,
-            allow_slug_changes=allow_slug_changes)
+            allow_slug_changes=allow_slug_changes,
+            bundle_assets_root=bundle_assets_root)
     writer.finalize()
     return step_dir, public_root
 
@@ -158,6 +162,10 @@ def _read_bundle(public_root, doc_slug=DOC):
     data = (public_root / doc_slug / "bundle.tar.gz").read_bytes()
     with tarfile.open(fileobj=io.BytesIO(data), mode="r:gz") as tar:
         return {m.name: tar.extractfile(m).read() for m in tar.getmembers()}  # type: ignore[union-attr]
+
+
+def _bundle_assets_root(tmp_path):
+    return tmp_path / "pipelines" / "document_pipeline" / "bundle_assets"
 
 
 # --- index.json ---------------------------------------------------------
@@ -756,7 +764,9 @@ def _main_fixture(tmp_path, monkeypatch, record, structure_record, fetch_record=
     out = tmp_path / "out.json"
     monkeypatch.setattr(sys, "argv", [
         "process.py", "--input", str(assemble / "output.json"),
-        "--public-root", str(public_root), "--output", str(out), "--force"])
+        "--public-root", str(public_root),
+        "--bundle-assets-root", str(_bundle_assets_root(tmp_path)),
+        "--output", str(out), "--force"])
     return step_dir, public_root, out
 
 
@@ -876,7 +886,9 @@ def test_resume_into_a_different_public_root_stops_before_writing_the_index(reco
     assert not other_root.exists()
     logged = json.loads((tmp_path / "publish_bundles" / "errors.json").read_text())
     assert [(e["error_type"], e["error_message"], e["context"]) for e in logged] == [
-        ("PublishBundlesIndexMismatch", "bundle not found under public_root; rerun with --force and without --doc",
+        ("PublishBundlesIndexMismatch",
+         "bundle not found under public_root; build archives with "
+         "`python scripts/build_document_bundles.py`, then rerun with --force and without --doc",
          {"doc_slug": DOC})]
 
 
@@ -946,7 +958,8 @@ def test_refusal_happens_before_anything_is_written(
 
     with pytest.raises(PublishGuardError) as e:
         process(records, fetched, structures, assemble_dir, step_dir, public_root,
-                writer, doc_slug=DOC)
+                writer, doc_slug=DOC,
+                bundle_assets_root=_bundle_assets_root(tmp_path))
 
     assert [(x["error_type"], x["context"]["doc_slug"]) for x in e.value.errors] == [
         (error_type, "b")]
@@ -996,7 +1009,8 @@ def test_doc_run_with_nothing_stale_is_not_refused(
     writer = IncrementalWriter(step_dir / "output.json", "publish_bundles",
                                key_field="doc_slug", force=True, target_key=DOC)
     process(records, fetched, structures, assemble_dir, step_dir, public_root,
-            writer, doc_slug=DOC)
+            writer, doc_slug=DOC,
+            bundle_assets_root=_bundle_assets_root(tmp_path))
     index = json.loads((public_root / "index.json").read_text())
     assert [d["doc_slug"] for d in index["documents"]] == ["b", DOC]
     assert json.loads((step_dir / "errors.json").read_text()) == []
@@ -1024,6 +1038,9 @@ def test_slug_change_blocked_and_published_dir_preserved(
                                   assemble_dir)
     before = {name: (public_root / DOC / name).read_bytes()
               for name in ("meta.json", "bundle.tar.gz", "full.html")}
+    assets_root = _bundle_assets_root(tmp_path) / DOC
+    before_assets = {p.relative_to(assets_root).as_posix(): p.read_bytes()
+                     for p in assets_root.rglob("*") if p.is_file()}
     renamed, new_dir = _renamed_record(record, assemble_dir, tmp_path)
     other = {**record, "doc_slug": "other"}
     step_dir, public_root = run_process(
@@ -1040,9 +1057,12 @@ def test_slug_change_blocked_and_published_dir_preserved(
     assert len(slug_errors) == 1
     assert slug_errors[0]["context"]["added"] == ["1-first-chapter/1-1-renamed"]
     assert slug_errors[0]["context"]["removed"] == ["1-first-chapter/1-1-introduction"]
-    # The existing published directory is byte-identical.
+    # The existing published directory and its archive-only files are byte-identical.
     for name, data in before.items():
         assert (public_root / DOC / name).read_bytes() == data
+    after_assets = {p.relative_to(assets_root).as_posix(): p.read_bytes()
+                    for p in assets_root.rglob("*") if p.is_file()}
+    assert after_assets == before_assets
 
 
 def test_slug_change_published_with_opt_in(
@@ -1095,7 +1115,8 @@ def _run_c(tmp_path, record, fetch_record, structure_record, assemble_dir, *,
             step_dir, public_root, writer,
             companions_by_doc={DOC: companions} if companions is not None else {},
             checks_by_doc=checks or {},
-            actions_by_doc={DOC: actions} if actions is not None else {})
+            actions_by_doc={DOC: actions} if actions is not None else {},
+            bundle_assets_root=_bundle_assets_root(tmp_path))
     writer.finalize()
     index = json.loads((public_root / "index.json").read_text())
     meta = json.loads((public_root / DOC / "meta.json").read_text()) \
@@ -1718,7 +1739,8 @@ def _publish_with_actions(tmp_path, record, fetch_record, structure_record, asse
     bytes_by_doc = {DOC: actions_bytes} if actions_bytes else {}
     process([record], {DOC: fetch_record}, {DOC: structure_record}, assemble_dir, step_dir,
             public_root, writer, actions_by_doc=actions_by_doc,
-            actions_bytes_by_doc=bytes_by_doc, **kw)
+            actions_bytes_by_doc=bytes_by_doc,
+            bundle_assets_root=_bundle_assets_root(tmp_path), **kw)
     writer.finalize()
     return step_dir, public_root
 
@@ -1829,7 +1851,8 @@ def _publish_with_optional(tmp_path, record, fetch_record, structure_record, ass
             targets_bytes_by_doc={DOC: targets_bytes} if targets_bytes else {},
             glossary_bytes_by_doc={DOC: glossary_bytes} if glossary_bytes else {},
             term_aliases_bytes_by_doc=({DOC: term_aliases_bytes}
-                                       if term_aliases_bytes else {}))
+                                       if term_aliases_bytes else {}),
+            bundle_assets_root=_bundle_assets_root(tmp_path))
     writer.finalize()
     return step_dir, public_root
 
@@ -1923,7 +1946,8 @@ def _publish_with_coverage(tmp_path, record, fetch_record, structure_record, ass
     process([record], {DOC: fetch_record}, {DOC: structure_record}, assemble_dir,
             step_dir, public_root, writer,
             coverage_bytes_by_doc=({DOC: coverage_bytes} if coverage_bytes else {}),
-            coverage_by_doc=coverage_by_doc)
+            coverage_by_doc=coverage_by_doc,
+            bundle_assets_root=_bundle_assets_root(tmp_path))
     writer.finalize()
     return step_dir, public_root
 
@@ -1979,7 +2003,8 @@ def test_index_entries_carry_coverage_flags_and_failed_entries_get_empty(
             {DOC: fetch_record, "broken-doc": broken_fetch},
             {DOC: structure_record}, assemble_dir, step_dir, public_root, writer,
             coverage_bytes_by_doc={DOC: COVERAGE_BYTES},
-            coverage_by_doc={DOC: ["pages_gap", "actions_missing"]})
+            coverage_by_doc={DOC: ["pages_gap", "actions_missing"]},
+            bundle_assets_root=_bundle_assets_root(tmp_path))
     writer.finalize()
     index = json.loads((public_root / "index.json").read_text())
     assert index["documents"][0]["coverage_flags"] == ["actions_missing", "pages_gap"]
@@ -2055,7 +2080,8 @@ def test_process_uses_curated_document_entry_for_index_fields(
     process([record], {DOC: fetch_record}, {DOC: structure_record}, assemble_dir,
             step_dir, public_root, writer,
             documents_by_doc={DOC: {"role": "report", "reports_on": ["plan-a"],
-                                    "status_annex": {"url": "https://example.org/a.xlsx"}}})
+                                    "status_annex": {"url": "https://example.org/a.xlsx"}}},
+            bundle_assets_root=_bundle_assets_root(tmp_path))
     writer.finalize()
     index = json.loads((public_root / "index.json").read_text())
     entry = index["documents"][0]
@@ -2096,7 +2122,8 @@ def _publish_with_series(tmp_path, record, fetch_record, structure_record, assem
             crosswalk_bytes_by_doc=({DOC: crosswalk_bytes} if crosswalk_bytes else {}),
             changelog_bytes_by_doc=({DOC: changelog_bytes} if changelog_bytes else {}),
             action_register_bytes_by_doc=(
-                {DOC: action_register_bytes} if action_register_bytes else {}))
+                {DOC: action_register_bytes} if action_register_bytes else {}),
+            bundle_assets_root=_bundle_assets_root(tmp_path))
     writer.finalize()
     return step_dir, public_root
 
@@ -2166,3 +2193,153 @@ def test_series_files_give_identical_tar_bytes(
         tmp_path / "two", record, fetch_record, structure_record, assemble_dir)
     assert ((first / DOC / "bundle.tar.gz").read_bytes()
             == (second / DOC / "bundle.tar.gz").read_bytes())
+
+
+# --- bundle_assets maintenance ------------------------------------------------
+
+def test_publish_writes_archive_only_files_matching_the_bundle(
+        record, fetch_record, structure_record, assemble_dir, tmp_path):
+    _s, public_root = _publish(tmp_path, record, fetch_record, structure_record,
+                               assemble_dir)
+    assets_root = _bundle_assets_root(tmp_path) / DOC
+    members = _read_bundle(public_root)
+    files = sorted(p.relative_to(assets_root).as_posix()
+                   for p in assets_root.rglob("*") if p.is_file())
+    assert files == [
+        "assets/p003-f01.webp",
+        "assets/p004-g01.webp",
+        "sections/1-first-chapter/1-1-introduction.html",
+        "sections/2-second-chapter/2-1-tables.html",
+        "style.css",
+    ]
+    for rel in files:
+        assert (assets_root / rel).read_bytes() == members[rel]
+
+
+def test_rebuild_from_published_bundle_assets_matches_the_archive(
+        record, fetch_record, structure_record, assemble_dir, tmp_path):
+    from lib.document_bundles import build
+
+    _s, public_root = _publish(tmp_path, record, fetch_record, structure_record,
+                               assemble_dir)
+    bundle = public_root / DOC / "bundle.tar.gz"
+    original = bundle.read_bytes()
+    bundle.unlink()
+    assert build(tmp_path) == 1
+    assert bundle.read_bytes() == original
+
+
+def test_republish_with_the_same_images_does_not_rewrite_them(
+        record, fetch_record, structure_record, assemble_dir, tmp_path):
+    _publish(tmp_path, record, fetch_record, structure_record, assemble_dir)
+    assets_root = _bundle_assets_root(tmp_path) / DOC
+    image = assets_root / "assets/p003-f01.webp"
+    os.utime(image, (1_700_000_000, 1_700_000_000))
+    before = image.stat()
+    section = (assemble_dir / "bundles" / DOC
+               / "sections/1-first-chapter/1-1-introduction.html")
+    section.write_text(S11.replace("Walking is available.", "Walking is now improved."),
+                       encoding="utf-8")
+    _publish(tmp_path, record, fetch_record, structure_record, assemble_dir)
+    after = image.stat()
+    assert (after.st_ino, after.st_mtime_ns) == (before.st_ino, before.st_mtime_ns)
+    html = assets_root / "sections/1-first-chapter/1-1-introduction.html"
+    assert "improved" in html.read_text(encoding="utf-8")
+
+
+def test_dropped_images_are_removed_and_an_empty_assets_folder_is_removed(
+        record, fetch_record, structure_record, assemble_dir, tmp_path):
+    _publish(tmp_path, record, fetch_record, structure_record, assemble_dir)
+    assets_root = _bundle_assets_root(tmp_path) / DOC
+    assert (assets_root / "assets/p004-g01.webp").is_file()
+
+    updated = json.loads(json.dumps(record))
+    updated["sections"][1]["assets"] = []
+    _publish(tmp_path, updated, fetch_record, structure_record, assemble_dir)
+    assert not (assets_root / "assets/p004-g01.webp").exists()
+    assert (assets_root / "assets/p003-f01.webp").is_file()
+
+    updated = json.loads(json.dumps(updated))
+    updated["sections"][0]["assets"] = []
+    _publish(tmp_path, updated, fetch_record, structure_record, assemble_dir)
+    assert not (assets_root / "assets").exists()
+
+
+def test_removed_document_removes_its_bundle_and_assets_folders(
+        record, fetch_record, structure_record, assemble_dir, tmp_path):
+    _s, public_root = _publish(tmp_path, record, fetch_record, structure_record,
+                               assemble_dir)
+    assets_root = _bundle_assets_root(tmp_path) / DOC
+    assert assets_root.is_dir()
+    run_process(tmp_path, [], {}, {}, assemble_dir)
+    assert not (public_root / DOC).exists()
+    assert not assets_root.exists()
+
+
+def test_held_document_removes_its_bundle_and_assets_folders(
+        record, fetch_record, structure_record, assemble_dir, tmp_path):
+    _s, public_root = _publish(tmp_path, record, fetch_record, structure_record,
+                               assemble_dir)
+    assets_root = _bundle_assets_root(tmp_path) / DOC
+    assert assets_root.is_dir()
+    _publish(tmp_path, record, {**fetch_record, "hold": "Withheld on purpose."},
+             structure_record, assemble_dir)
+    assert not (public_root / DOC).exists()
+    assert not assets_root.exists()
+
+
+def test_not_publishable_document_removes_its_bundle_and_assets_folders(
+        record, fetch_record, structure_record, assemble_dir, tmp_path):
+    _s, public_root = _publish(tmp_path, record, fetch_record, structure_record,
+                               assemble_dir)
+    assets_root = _bundle_assets_root(tmp_path) / DOC
+    assert assets_root.is_dir()
+    broken = json.loads(json.dumps(record))
+    broken["publishable"] = False
+    broken["blocking_errors"] = [{"error_type": "CoverageGap", "page": 3}]
+    _publish(tmp_path, broken, fetch_record, structure_record, assemble_dir)
+    assert not (public_root / DOC).exists()
+    assert not assets_root.exists()
+
+
+def test_orphan_bundle_assets_folder_without_a_public_document_is_removed(
+        record, fetch_record, structure_record, assemble_dir, tmp_path):
+    assets_root = _bundle_assets_root(tmp_path)
+    orphan = assets_root / "ghost-doc"
+    orphan.mkdir(parents=True)
+    (orphan / "style.css").write_text("old", encoding="utf-8")
+    _publish(tmp_path, record, fetch_record, structure_record, assemble_dir)
+    assert (_bundle_assets_root(tmp_path) / DOC).is_dir()
+    assert not orphan.exists()
+
+
+def test_asset_write_failure_fails_document_and_removes_its_folders(
+        record, fetch_record, structure_record, assemble_dir, tmp_path, monkeypatch):
+    _s, public_root = _publish(tmp_path, record, fetch_record, structure_record,
+                               assemble_dir)
+    assets_root = _bundle_assets_root(tmp_path) / DOC
+
+    def boom(*args, **kwargs):
+        raise OSError("disk full")
+
+    monkeypatch.setattr(publish_module, "_write_bundle_assets", boom)
+    step_dir, public_root = _publish(tmp_path, record, fetch_record, structure_record,
+                                     assemble_dir)
+    index = json.loads((public_root / "index.json").read_text())
+    assert index["documents"] == []
+    errors = json.loads((step_dir / "errors.json").read_text())
+    assert errors[0]["error_type"] == "PublishBundlesFailed"
+    assert "disk full" in errors[0]["error_message"]
+    assert not (public_root / DOC).exists()
+    assert not assets_root.exists()
+
+
+def test_main_requires_bundle_assets_root_when_public_root_is_given(
+        tmp_path, monkeypatch, capsys):
+    monkeypatch.setattr(sys, "argv", [
+        "process.py", "--input", str(tmp_path / "input.json"),
+        "--public-root", str(tmp_path / "public")])
+    with pytest.raises(SystemExit) as exc:
+        publish_module.main()
+    assert exc.value.code == 2
+    assert "--bundle-assets-root" in capsys.readouterr().err
