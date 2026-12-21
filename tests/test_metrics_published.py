@@ -14,6 +14,7 @@ from src.lib import metric_eval as me
 from src.lib import semantic_bindings as sb
 from src.lib import vocab_registry as vr
 from src.lib import vocabulary_publish as vp
+from src.lib.motions_sources import body_csv_files
 
 REPO = Path(__file__).resolve().parents[1]
 EXPECTED = {"active-travel.total-allocation-eur", "active-travel.recipient-count", "active-travel.project-count",
@@ -55,11 +56,20 @@ def test_active_travel_total_caveat_mentions_withheld(doc):
     assert "withheld" in m["caveat"]
 
 
+def _primary_rows(dataset: str, data_file: str):
+    if dataset == "motions":
+        rows = []
+        for path in body_csv_files(REPO / "public/latest/motions"):
+            rows.extend(me.read_rows(path))
+        return rows
+    return me.read_rows(REPO / "public" / data_file)
+
+
 def test_examples_recompute_exactly_and_carry_the_current_hash(doc, ctx):
     vocabs, bindings = ctx
     sources = {m["id"]: m for s in md.load_sources(REPO) for m in s["metrics"]}
     for m in doc["metrics"]:
-        rows = me.read_rows(REPO / "public" / m["examples"][0]["data_file"])
+        rows = _primary_rows(m["dataset"], m["examples"][0]["data_file"])
         missing = md.missing_values(bindings, m["dataset"])
         sha = md.status_entry(REPO, m["dataset"])["content_sha256"]
         for ex, src_ex in zip(m["examples"], sources[m["id"]]["examples"]):

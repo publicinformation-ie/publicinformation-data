@@ -39,16 +39,41 @@ CONTENT_TYPES_BY_NAME = {
 LFS_POINTER_PREFIX = b"version https://git-lfs.github.com/spec/v1"
 
 # Repo-relative paths written by scripts/build_foi_combined.py (gitignored).
-BUILT_FILES = (
+FOI_BUILT_FILES = (
     "public/foi-disclosures.json",
     "public/latest/foi-disclosures/foi-disclosures.csv",
     "public/latest/foi-disclosures/foi-disclosures.jsonld",
     "public/latest/foi-disclosures/foi-disclosures.xlsx",
     "public/latest/foi-disclosures/bodies/manifest.json",
 )
+# Repo-relative paths written by scripts/build_motions_combined.py (gitignored).
+MOTIONS_BUILT_FILES = (
+    "public/v3.1.0/motions/motions.csv",
+    "public/v3.1.0/motions/motions.jsonld",
+    "public/latest/motions/motions.csv",
+    "public/latest/motions/motions.jsonld",
+)
+BUILT_FILES = FOI_BUILT_FILES + MOTIONS_BUILT_FILES
 
 DOCUMENT_INDEX_PATH = "public/documents/index.json"
 DOCUMENT_BUNDLE_NAME = "bundle.tar.gz"
+
+
+def build_command_for(rel: str) -> str:
+    """Return the script that writes repo-relative built file `rel`."""
+    if rel in FOI_BUILT_FILES:
+        return "scripts/build_foi_combined.py"
+    if rel in MOTIONS_BUILT_FILES:
+        return "scripts/build_motions_combined.py"
+    if (rel.startswith("public/documents/")
+            and rel.endswith(f"/{DOCUMENT_BUNDLE_NAME}")):
+        return "scripts/build_document_bundles.py"
+    raise SiteFilesError(f"no build command known for built file {rel!r}")
+
+
+def missing_built_file_hint(rel: str) -> str:
+    """A missing-file message naming `rel` and the command that builds it."""
+    return f"{rel} (run `python {build_command_for(rel)}`)"
 
 
 def content_type(path: str | Path) -> str:
@@ -170,10 +195,7 @@ def list_site_files(
         if not site:
             raise SiteFilesError(f"invalid built file path {rel!r}")
         if not (root / rel).is_file():
-            command = ("scripts/build_document_bundles.py"
-                       if part_of(site) == "documents"
-                       else "scripts/build_foi_combined.py")
-            missing_built.append(f"{rel} (run `python {command}`)")
+            missing_built.append(missing_built_file_hint(rel))
         else:
             built_sites.append(site)
     if missing_built:

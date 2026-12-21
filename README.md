@@ -66,6 +66,8 @@ Separate from the curated datasets above, the pipeline also writes unversioned r
 
 Document archives (`public/documents/<slug>/bundle.tar.gz`) are built from the loose document files and `pipelines/document_pipeline/bundle_assets/<doc_slug>/`, not committed: run `python scripts/build_document_bundles.py` (needs the Git LFS files present; no network). A fresh checkout has no archives; tests and the size check fail naming the missing archive and this command.
 
+The combined motions files (`public/v3.1.0/motions/motions.csv` and `motions.jsonld`, mirrored in `public/latest/motions/`) are built from the committed per-council CSVs, not committed: run `python scripts/build_motions_combined.py` (no network). A fresh checkout has no combined motions files; tests, the size check and the publish fail naming the missing file and this command.
+
 These are regenerated automatically when the pipeline runs and are safe to use directly, but carry no versioning or schema guarantees — prefer the curated datasets above for stable programmatic use.
 
 ### Run the Pipeline Locally

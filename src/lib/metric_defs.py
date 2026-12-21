@@ -8,6 +8,7 @@ from typing import Any
 import yaml
 
 from src.lib import metric_eval as me
+from src.lib.motions_sources import MotionsSourcesError, body_csv_files
 from src.lib.semantic_bindings import PRIMARY_FILE, Binding, dataset_schema, schema_field_names
 from src.lib.vocab_registry import Vocab
 from src.lib.vocabulary_publish import SchemeError
@@ -88,12 +89,25 @@ def compute_example(m: dict[str, Any], rows: list[me.Row], missing: me.Missing, 
     return {"params": {k: example[k] for k in ("group_by", "select") if k in example}, "value": result}
 
 
+def _read_dataset_rows(repo: Path, dataset: str) -> list[me.Row]:
+    if dataset == "motions":
+        try:
+            files = body_csv_files(repo / "public/latest/motions")
+        except MotionsSourcesError as exc:
+            raise SchemeError(str(exc)) from exc
+        rows: list[me.Row] = []
+        for path in files:
+            rows.extend(me.read_rows(path))
+        return rows
+    return me.read_rows(repo / "public/latest" / dataset / PRIMARY_FILE[dataset])
+
+
 def build_metrics_doc(repo: Path, bindings: list[Binding], vocabs: dict[str, Vocab], *, reviewed_by: str | None) -> dict[str, Any]:
     out = []
     for src in load_sources(repo):
         dataset = src["dataset"]
         data_rel = f"latest/{dataset}/{PRIMARY_FILE[dataset]}"
-        rows = me.read_rows(repo / "public" / data_rel)
+        rows = _read_dataset_rows(repo, dataset)
         sha = status_entry(repo, dataset)["content_sha256"]
         missing = missing_values(bindings, dataset)
         for m in src["metrics"]:

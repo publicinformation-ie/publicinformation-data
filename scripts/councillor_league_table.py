@@ -11,15 +11,27 @@ unresolved names are excluded and counted.
 Run: python3 -I scripts/councillor_league_table.py > report.md
 """
 import csv
+import sys
 from collections import Counter, defaultdict
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
+if str(ROOT) not in sys.path:
+    sys.path.insert(0, str(ROOT))
+
+from src.lib.motions_sources import body_csv_files  # noqa: E402
+
 REF = ROOT / "pipelines/minutes_pipeline/reference"
 POINTS = {"carried": 5, "carried_as_amended": 5, "deferred": 2, "withdrawn": 2,
           "not_carried": 2, "not_recorded": 1}
 SECONDER_SHARE = 0.5
 TOP_N = 5
+
+
+def iter_motions():
+    for path in body_csv_files(ROOT / "public/latest/motions"):
+        with open(path, newline="", encoding="utf-8") as fh:
+            yield from csv.DictReader(fh)
 
 
 def fmt(x: float) -> str:
@@ -35,7 +47,7 @@ def main() -> None:
     # (year or "all") -> councillor_id -> Counter
     tables: dict = defaultdict(lambda: defaultdict(lambda: defaultdict(float)))
     skipped = Counter()
-    for r in csv.DictReader(open(ROOT / "public/latest/motions/motions.csv", encoding="utf-8")):
+    for r in iter_motions():
         pts = POINTS[r["status"]]
         year = r["meeting_date"][:4]
         for role, share in (("proposer", 1.0), ("seconder", SECONDER_SHARE)):
