@@ -6,6 +6,7 @@ from pathlib import Path
 REPO_ROOT = Path(__file__).resolve().parent.parent
 CI_YML = REPO_ROOT / ".github" / "workflows" / "ci.yml"
 DEPLOY_YML = REPO_ROOT / ".github" / "workflows" / "deploy-pages.yml"
+BUNNY_YML = REPO_ROOT / ".github" / "workflows" / "deploy-bunny.yml"
 
 
 def test_ci_workflow_has_lfs_checkout_and_check_sequence():
@@ -47,3 +48,62 @@ def test_workflows_guard_site_size_after_foi_build():
         assert "scripts/check_site_size.py" in text
         assert text.index("scripts/build_foi_combined.py") < text.index("scripts/check_site_size.py")
     assert deploy.index("scripts/check_site_size.py") < deploy.index("upload-pages-artifact")
+
+
+def test_deploy_bunny_workflow_triggers_permissions_and_environment():
+    text = BUNNY_YML.read_text(encoding="utf-8")
+    assert "push:\n    branches: [main]\n    paths: [\"public/**\"]" in text
+    assert "workflow_dispatch:" in text
+    # Only the environment data-site can use the publish secrets, and it is
+    # limited to main.
+    assert "permissions:\n  contents: read\n" in text
+    # Publishes must queue, never cancel an in-progress upload.
+    assert "concurrency:" in text and "cancel-in-progress: false" in text
+    assert "environment: data-site" in text
+    assert "runs-on: ubuntu-latest" in text
+
+
+def test_deploy_bunny_workflow_checks_out_history_lfs_and_python():
+    text = BUNNY_YML.read_text(encoding="utf-8")
+    # Full history lets deploy_site.py refuse a commit missing from the clone.
+    assert "fetch-depth: 0" in text
+    # The LFS cache avoids downloading ~800 MB of unchanged objects again.
+    assert "git lfs ls-files --long" in text
+    assert "actions/cache@" in text and "path: .git/lfs/objects" in text
+    assert "git lfs pull" in text
+    assert 'python-version: "3.14"' in text
+    assert "pip install -r scripts/requirements-build.txt" in text
+
+
+def test_deploy_bunny_workflow_runs_deploy_site_with_environment_values():
+    text = BUNNY_YML.read_text(encoding="utf-8")
+    for name in (
+        "BUNNY_DATA_STORAGE_ZONE",
+        "BUNNY_DATA_STORAGE_KEY",
+        "BUNNY_DOCUMENTS_STORAGE_ZONE",
+        "BUNNY_DOCUMENTS_STORAGE_KEY",
+        "BUNNY_PURGE_KEY",
+    ):
+        assert f"{name}: ${{{{ secrets.{name} }}}}" in text
+    assert "SITE_BASE_URL: ${{ vars.SITE_BASE_URL }}" in text
+    run_lines = [
+        line.strip()
+        for line in text.splitlines()
+        if line.strip().startswith("run:")
+    ]
+    allowed = (
+        "git lfs ls-files",
+        "git lfs pull",
+        "pip install -r scripts/requirements-build.txt",
+        "python scripts/deploy_site.py all --target bunny",
+    )
+    assert len(run_lines) == len(allowed)
+    for line, fragment in zip(run_lines, allowed):
+        assert line.startswith("run: ") and fragment in line
+
+
+def test_pages_deploy_keeps_running_until_stage_4():
+    text = DEPLOY_YML.read_text(encoding="utf-8")
+    assert "push:" in text and "branches: [main]" in text
+    assert 'paths: ["public/**"]' in text
+    assert "workflow_dispatch:" in text

@@ -1,0 +1,66 @@
+# Hosting `data.publicinformation.ie`
+
+**Status (2026-12-20):** GitHub Pages still serves the live site. A complete copy runs on Bunny at `https://data-publicinformation-ie.b-cdn.net`, ready for the switch. The plan is in `openspec/changes/decouple-documents-and-hosting/`.
+
+## Bunny resources
+
+| Resource | Name | ID | Notes |
+|---|---|---|---|
+| Storage zone | `data-publicinformation-ie` | 2148156 | Everything except `/documents/`. Region DE, no replicas |
+| Storage zone | `documents-publicinformation-ie` | 2148157 | Only `/documents/`. Region DE, no replicas |
+| Pull zone | `data-publicinformation-ie` | 7238019 | Origin is the `data` zone. EU edge servers only, like the main site |
+
+There are no replicas on purpose. Straight after a purge, a replica that lags behind could hand the CDN an old file.
+
+## Pull zone settings
+- Cache: 600 s on the edge and 600 s in browsers. Query strings are ignored.
+- TLS 1.2 or later. HTTP redirects to HTTPS. IP addresses in logs are anonymised.
+- Hostnames: the `b-cdn.net` one and `data.publicinformation.ie`. The Let's Encrypt certificate for the second was issued through DNS before the switch. Bunny renews it once DNS points to Bunny.
+- Bunny's own CORS option is off, because it covers only some file types. Rule 5 replaces it.
+
+## Edge rules
+
+| Order | What it does | Action | Trigger |
+|---|---|---|---|
+| 1 | Block `.deploy-manifest.json` in any letter case | Block request | URL pattern |
+| 2 | Serve `/documents/*` from the documents zone | Origin storage: zone ID, then zone name | `pattern:^https?://[^/]+/documents/.*$` |
+| 3 | `/documents` to `/documents/` | Redirect 301 | `pattern:^https?://[^/]+/documents$` |
+| 4 | `/ns/<name>` to `/ns/<name>/` | Redirect 301 to `https://%{Url.Hostname}%{Url.Directory}%{Url.Filename}/` | `pattern:^https?://[^/]+/ns/[^/%.]+$` |
+| 5 | `Access-Control-Allow-Origin: *` | Set response header | `*` |
+| 10 to 20 | `Content-Type`, one rule per file extension | Set response header | `*.<ext>` (and `*/` for `.html`), status is not 404 |
+
+**Content types come from these rules, not from the upload.** Bunny Storage ignores the type sent with a file and serves `.md`, `.csv`, `.ttl` and others as plain binary. The values match `CONTENT_TYPES` in `src/lib/site_files.py`. `.xlsx` and `LICENSE` need no rule.
+
+- **New file extension:** add it to `CONTENT_TYPES` and add a rule.
+- **New folder with an `index.html` outside `/ns/`:** add a redirect rule like rule 3.
+
+After any change here, run `uv run python scripts/check_site_parity.py build https://data-publicinformation-ie.b-cdn.net`. It must report no differences.
+
+## Credentials
+
+| Name | What it is | Where it comes from |
+|---|---|---|
+| `BUNNY_DATA_STORAGE_ZONE`, `BUNNY_DATA_STORAGE_KEY` | `data` zone name and password | Storage zone, Access tab |
+| `BUNNY_DOCUMENTS_STORAGE_ZONE`, `BUNNY_DOCUMENTS_STORAGE_KEY` | `documents` zone name and password | Storage zone, Access tab |
+| `BUNNY_PURGE_KEY` | Scoped API key with only `PullZone.Purge`, limited to this pull zone | Account, Scoped API keys. Shown once |
+| `SITE_BASE_URL` | Address to purge. The `b-cdn.net` address until the DNS switch, then `https://data.publicinformation.ie` | Not secret |
+
+They are stored in the GitHub environment `data-site`, which only `main` can use. Keep a copy in a password manager, because GitHub does not show a secret again.
+
+**To replace one:** reset the zone password, or create a new scoped key and delete the old one. Then update the GitHub environment and the password manager. Scoped keys expire, so note the date.
+
+## Automated publish
+
+`.github/workflows/deploy-bunny.yml` publishes `public/` to Bunny. It runs on every merge to `main` that touches `public/`, and can be started by hand with `gh workflow run deploy-bunny.yml --ref main`. It checks out full history and the LFS files, installs the build requirements, then runs `python scripts/deploy_site.py all --target bunny` with the environment's secrets and `SITE_BASE_URL`, which builds the FOI combined files, uploads both parts, purges and deletes. Runs queue and are never cancelled. Until the DNS switch, `SITE_BASE_URL` is the `b-cdn.net` address, so it publishes there while Pages still serves the live site.
+
+## Publish by hand
+1. Check out the commit to publish, with full history and LFS files (`git lfs pull`).
+2. An automated publish runs on every merge that touches `public/`, so pause overlapping manual runs.
+3. Set the variables above in your shell.
+4. Run `uv run python scripts/deploy_site.py all --target bunny --dry-run`, then the same command without `--dry-run`.
+
+If a run stops part-way, run it again. Details are in `scripts/README.md`.
+
+## Roll back
+- **Bad content:** check out the last good commit and publish it with `--allow-older-commit`. A revert on `main` is better when there is time.
+- **Bad hosting after the DNS switch:** point `data.publicinformation.ie` back to GitHub Pages. This works while the Pages deploy still runs. The records are A `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153` and AAAA `2606:50c0:8000::153`, TTL 300.
