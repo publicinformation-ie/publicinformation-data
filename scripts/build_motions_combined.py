@@ -108,22 +108,39 @@ def _parse_csv(path, data):
         text = data.decode("utf-8")
     except UnicodeDecodeError as exc:
         raise MotionsBuildError(f"{path}: not valid UTF-8: {exc}") from exc
-    reader = csv.reader(io.StringIO(text, newline=""))
+    old_limit = csv.field_size_limit()
     try:
-        header = next(reader)
-    except StopIteration as exc:
-        raise MotionsBuildError(f"{path}: empty CSV file") from exc
-    if header != tm.CSV_FIELDNAMES:
-        raise MotionsBuildError(
-            f"{path}: CSV header {header!r} does not match CSV_FIELDNAMES")
-    rows = []
-    for line_no, fields in enumerate(reader, 2):
-        if len(fields) != len(header):
+        csv.field_size_limit(max(old_limit, len(text) + 1))
+        reader = csv.reader(io.StringIO(text, newline=""), strict=True)
+        try:
+            header = next(reader)
+        except StopIteration as exc:
+            raise MotionsBuildError(f"{path}: empty CSV file") from exc
+        except csv.Error as exc:
             raise MotionsBuildError(
-                f"{path}:{line_no}: expected {len(header)} fields, "
-                f"found {len(fields)}")
-        rows.append((line_no, dict(zip(header, fields))))
-    return rows
+                f"{path}:1: CSV error: {exc}") from exc
+        if header != tm.CSV_FIELDNAMES:
+            raise MotionsBuildError(
+                f"{path}: CSV header {header!r} does not match CSV_FIELDNAMES")
+        rows = []
+        line_no = 1
+        while True:
+            line_no += 1
+            try:
+                fields = next(reader)
+            except StopIteration:
+                break
+            except csv.Error as exc:
+                raise MotionsBuildError(
+                    f"{path}:{line_no}: CSV error: {exc}") from exc
+            if len(fields) != len(header):
+                raise MotionsBuildError(
+                    f"{path}:{line_no}: expected {len(header)} fields, "
+                    f"found {len(fields)}")
+            rows.append((line_no, dict(zip(header, fields))))
+        return rows
+    finally:
+        csv.field_size_limit(old_limit)
 
 
 def _validate_row(path, line_no, row, slug, seen_ids):
@@ -173,10 +190,14 @@ def _load_rows(latest):
     if not bodies_dir.is_dir():
         raise MotionsBuildError(f"missing bodies directory: {bodies_dir}")
     try:
-        actual = {
-            path.relative_to(latest).as_posix()
-            for path in bodies_dir.rglob("*") if path.is_file()
-        }
+        actual = set()
+        for path in bodies_dir.rglob("*"):
+            if not path.is_file():
+                continue
+            rel = path.relative_to(bodies_dir)
+            if any(part.startswith(".") for part in rel.parts):
+                continue
+            actual.add(f"bodies/{rel.as_posix()}")
     except OSError as exc:
         raise MotionsBuildError(f"cannot list {bodies_dir}: {exc}") from exc
     expected = set(body_entries)

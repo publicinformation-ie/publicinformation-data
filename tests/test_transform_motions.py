@@ -604,3 +604,67 @@ def test_failed_build_after_new_splits_is_repaired_on_next_run(tmp_path, monkeyp
         "a-council/2026-01-01/m001", "a-council/2026-02-01/m001"]
     assert (fixture["versioned"] / "motions.csv").read_bytes() == (
         fixture["latest"] / "motions.csv").read_bytes()
+
+
+def test_main_round_trips_field_over_default_csv_limit(tmp_path, monkeypatch):
+    long_text = "x" * 131072 + "end"
+    fixture = _setup_main_fixture(tmp_path, monkeypatch, [
+        _main_motion("a-council/2026-01-01/m001", motion_text=long_text),
+    ])
+    original_limit = csv.field_size_limit()
+    try:
+        csv.field_size_limit(131072)
+        transform.main()
+        assert csv.field_size_limit() == 131072
+    finally:
+        csv.field_size_limit(original_limit)
+
+    doc = json.loads((fixture["versioned"] / "motions.jsonld").read_bytes().decode("utf-8"))
+    assert doc["@graph"][0]["motion_text"] == long_text
+    old_limit = csv.field_size_limit()
+    try:
+        csv.field_size_limit(max(old_limit, len(long_text) + 1_000))
+        rows = list(csv.DictReader(io.StringIO(
+            (fixture["versioned"] / "motions.csv").read_bytes().decode("utf-8"),
+            newline="")))
+    finally:
+        csv.field_size_limit(old_limit)
+    assert rows[0]["motion_text"] == long_text
+
+
+def test_rerun_after_failed_build_keeps_first_run_modified_date(tmp_path, monkeypatch):
+    from datetime import date as real_date
+
+    import scripts.build_motions_combined as bmc
+    import src.lib.dataset_publish as dataset_publish
+
+    class FakeDate(real_date):
+        current = real_date(2026, 3, 1)
+
+        @classmethod
+        def today(cls):
+            return cls.current
+
+    monkeypatch.setattr(dataset_publish, "date", FakeDate)
+    fixture = _setup_main_fixture(tmp_path, monkeypatch, [
+        _main_motion("a-council/2026-01-01/m001"),
+    ])
+    original_build = bmc.build
+
+    def fail(*args, **kwargs):
+        raise RuntimeError("disk full")
+
+    monkeypatch.setattr(bmc, "build", fail)
+    with pytest.raises(RuntimeError, match="disk full"):
+        transform.main()
+    assert '"2026-03-01"' in fixture["ttl"].read_text()
+    assert not (fixture["versioned"] / "motions.csv").exists()
+
+    FakeDate.current = real_date(2026, 3, 2)
+    monkeypatch.setattr(bmc, "build", original_build)
+    transform.main()
+
+    ttl_text = fixture["ttl"].read_text()
+    assert '"2026-03-01"' in ttl_text
+    assert '"2026-03-02"' not in ttl_text
+    assert (fixture["versioned"] / "motions.csv").is_file()

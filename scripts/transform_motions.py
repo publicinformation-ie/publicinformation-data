@@ -40,8 +40,6 @@ SLUG_SEED_PATH = "pipelines/foi_pipeline/steps/db_upload/slug_seed.json"
 PUBLIC_DIR = REPO_ROOT / "public"
 OUTPUT_DIR = "public/v3.1.0/motions"
 LATEST_DIR = "public/latest/motions"
-JSONLD_OUTPUT_PATH = f"{OUTPUT_DIR}/motions.jsonld"
-CSV_OUTPUT_PATH = f"{OUTPUT_DIR}/motions.csv"
 TTL_PATH = "public/catalog/dataset-motions.ttl"
 # Per-body and per-municipal-district CSV splits. Committed as ordinary git
 # (see .gitattributes), written to latest/ only, like the FOI per-body files.

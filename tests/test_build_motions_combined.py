@@ -86,7 +86,12 @@ def _make_root(tmp_path):
 def _body_rows(root, rel):
     path = root / "public/latest/motions" / rel
     text = path.read_bytes().decode("utf-8")
-    return list(csv.DictReader(io.StringIO(text, newline="")))
+    old_limit = csv.field_size_limit()
+    csv.field_size_limit(max(old_limit, len(text) + 1))
+    try:
+        return list(csv.DictReader(io.StringIO(text, newline="")))
+    finally:
+        csv.field_size_limit(old_limit)
 
 
 def _write_body_rows(root, rel, rows):
@@ -104,7 +109,13 @@ def _sync_manifest(root):
             continue
         path = latest / entry["path"]
         data = path.read_bytes()
-        rows = list(csv.reader(io.StringIO(data.decode("utf-8"), newline="")))
+        text = data.decode("utf-8")
+        old_limit = csv.field_size_limit()
+        csv.field_size_limit(max(old_limit, len(text) + 1))
+        try:
+            rows = list(csv.reader(io.StringIO(text, newline="")))
+        finally:
+            csv.field_size_limit(old_limit)
         entry["row_count"] = max(len(rows) - 1, 0)
         entry["sha256"] = hashlib.sha256(data).hexdigest()
         total += entry["row_count"]
@@ -130,9 +141,23 @@ def _combined_paths(root):
     ]
 
 
+EXPECTED_MOTION_IDS = [
+    "a-council/2026-01-01/m001",
+    "a-council/2026-02-01/m001",
+    "a-council/2026-02-01/m002",
+    "b-council/2026-01-01/m001",
+    "b-council/2026-01-05/m001",
+]
+
+
 def _csv_rows(path):
     text = path.read_bytes().decode("utf-8")
-    return list(csv.DictReader(io.StringIO(text, newline="")))
+    old_limit = csv.field_size_limit()
+    csv.field_size_limit(max(old_limit, len(text) + 1))
+    try:
+        return list(csv.DictReader(io.StringIO(text, newline="")))
+    finally:
+        csv.field_size_limit(old_limit)
 
 
 def _ttl_snapshot(root):
@@ -158,13 +183,7 @@ def test_build_writes_sorted_csv_and_jsonld_to_both_folders(tmp_path):
     assert _ttl_snapshot(root) == ttl_before
 
     rows = _csv_rows(csv_paths[0])
-    assert [row["motion_id"] for row in rows] == [
-        "a-council/2026-01-01/m001",
-        "a-council/2026-02-01/m001",
-        "a-council/2026-02-01/m002",
-        "b-council/2026-01-01/m001",
-        "b-council/2026-01-05/m001",
-    ]
+    assert [row["motion_id"] for row in rows] == EXPECTED_MOTION_IDS
     keys = [(r["public_body"], r["meeting_date"], r["motion_id"]) for r in rows]
     assert keys == sorted(keys)
     assert list(rows[0]) == tm.CSV_FIELDNAMES
@@ -257,12 +276,35 @@ def test_build_ignores_district_files_when_checking_bodies(tmp_path):
     bmc.build(root)
 
 
+def test_build_ignores_hidden_files_in_bodies(tmp_path):
+    root = _make_root(tmp_path)
+    bodies = root / "public/latest/motions/bodies"
+    (bodies / ".DS_Store").write_bytes(b"junk")
+    hidden_dir = bodies / ".cache"
+    hidden_dir.mkdir()
+    (hidden_dir / "stray.csv").write_bytes(b"junk")
+
+    summary = bmc.build(root)
+
+    assert summary["total_motions"] == 5
+    assert summary["written"] == 4
+
+
 def test_build_rejects_extra_body_file(tmp_path):
     root = _make_root(tmp_path)
     extra = root / "public/latest/motions/bodies/extra-council.csv"
     extra.write_bytes(b"id\n")
     with pytest.raises(bmc.MotionsBuildError, match="extra-council.csv"):
         bmc.build(root)
+
+
+def test_build_rejects_manifest_as_lfs_pointer(tmp_path):
+    root = _make_root(tmp_path)
+    manifest = root / "public/latest/motions/manifest.json"
+    manifest.write_bytes(LFS_POINTER)
+    with pytest.raises(bmc.MotionsBuildError, match="manifest.json") as exc:
+        bmc.build(root)
+    assert "LFS pointer" in str(exc.value)
 
 
 def test_build_rejects_missing_body_file(tmp_path):
@@ -344,6 +386,32 @@ def test_build_rejects_malformed_row_length(tmp_path):
         bmc.build(root)
 
 
+def test_build_reports_csv_error_with_path_and_line(tmp_path, capsys):
+    root = _make_root(tmp_path)
+    rows = _body_rows(root, "bodies/a-council.csv")
+    simple = [r for r in rows
+              if r["motion_id"] == "a-council/2026-01-01/m001"][0]
+    fields = [simple[field] for field in tm.CSV_FIELDNAMES]
+    fields[-1] = '"unterminated'
+    path = root / "public/latest/motions/bodies/a-council.csv"
+    path.write_bytes((
+        ",".join(tm.CSV_FIELDNAMES) + "\r\n" + ",".join(fields) + "\r\n"
+    ).encode("utf-8"))
+    _sync_manifest(root)
+
+    with pytest.raises(bmc.MotionsBuildError, match="a-council.csv") as exc:
+        bmc.build(root)
+
+    message = str(exc.value)
+    assert ":2:" in message
+    assert "CSV error" in message
+    assert bmc.main(["--root", str(root)]) == 1
+    captured = capsys.readouterr()
+    assert captured.err.startswith("error: ")
+    assert "a-council.csv" in captured.err
+    assert "Traceback" not in captured.err
+
+
 def test_build_rejects_public_body_slug_mismatch(tmp_path):
     root = _make_root(tmp_path)
     rows = _body_rows(root, "bodies/a-council.csv")
@@ -407,6 +475,50 @@ def test_build_rejects_duplicate_id(tmp_path):
     assert rows[0]["id"] in str(exc.value)
 
 
+def test_build_rejects_duplicate_id_across_council_files(tmp_path):
+    root = _make_root(tmp_path)
+    a_rows = _body_rows(root, "bodies/a-council.csv")
+    duplicate_id = a_rows[0]["id"]
+    duplicate_motion_id = a_rows[0]["motion_id"]
+    b_rows = _body_rows(root, "bodies/b-council.csv")
+    duplicate = dict(b_rows[0])
+    duplicate["id"] = duplicate_id
+    duplicate["motion_id"] = duplicate_motion_id
+    b_rows.append(duplicate)
+    _write_body_rows(root, "bodies/b-council.csv", b_rows)
+    _sync_manifest(root)
+
+    with pytest.raises(bmc.MotionsBuildError, match="duplicate id") as exc:
+        bmc.build(root)
+
+    message = str(exc.value)
+    assert duplicate_id in message
+    assert "a-council.csv" in message
+    assert "b-council.csv" in message
+
+
+def test_build_sorts_rows_from_an_unsorted_body_csv(tmp_path):
+    root = _make_root(tmp_path)
+    rows = _body_rows(root, "bodies/a-council.csv")
+    unsorted = sorted(rows, key=lambda r: r["motion_id"], reverse=True)
+    assert unsorted != rows
+    _write_body_rows(root, "bodies/a-council.csv", unsorted)
+    _sync_manifest(root)
+    source_order = [r["motion_id"] for r in _body_rows(root, "bodies/a-council.csv")]
+    assert source_order != [
+        "a-council/2026-01-01/m001",
+        "a-council/2026-02-01/m001",
+        "a-council/2026-02-01/m002",
+    ]
+
+    bmc.build(root)
+
+    assert [r["motion_id"] for r in _csv_rows(_combined_paths(root)[0])] == (
+        EXPECTED_MOTION_IDS)
+    doc = json.loads(_combined_paths(root)[1].read_bytes().decode("utf-8"))
+    assert [r["motion_id"] for r in doc["@graph"]] == EXPECTED_MOTION_IDS
+
+
 @pytest.mark.parametrize(
     "field",
     [
@@ -452,11 +564,40 @@ def test_build_creates_combined_files_without_touching_ttls(tmp_path):
     assert _ttl_snapshot(root) == ttl_before
 
 
+def test_build_round_trips_field_over_default_csv_limit_and_restores_limit(tmp_path):
+    root = _make_root(tmp_path)
+    long_text = "x" * 131072 + "end"
+    rows = _body_rows(root, "bodies/a-council.csv")
+    target = [r for r in rows
+              if r["motion_id"] == "a-council/2026-01-01/m001"][0]
+    target["motion_text"] = long_text
+    _write_body_rows(root, "bodies/a-council.csv", rows)
+    _sync_manifest(root)
+    original_limit = csv.field_size_limit()
+    try:
+        csv.field_size_limit(100_000)
+        summary = bmc.build(root)
+        assert csv.field_size_limit() == 100_000
+    finally:
+        csv.field_size_limit(original_limit)
+
+    assert summary["total_motions"] == 5
+    record = [
+        r for r in json.loads(_combined_paths(root)[1].read_bytes().decode("utf-8"))["@graph"]
+        if r["motion_id"] == "a-council/2026-01-01/m001"
+    ][0]
+    assert record["motion_text"] == long_text
+    csv_record = [
+        r for r in _csv_rows(_combined_paths(root)[0])
+        if r["motion_id"] == "a-council/2026-01-01/m001"
+    ][0]
+    assert csv_record["motion_text"] == long_text
+
+
 def test_main_reports_success_summary(tmp_path, capsys):
     root = _make_root(tmp_path)
     assert bmc.main(["--root", str(root)]) == 0
-    out = capsys.readouterr().out
-    assert "5" in out and "2" in out
+    assert capsys.readouterr().out == "Built 5 motions from 2 bodies\n"
 
 
 def test_main_prints_error_and_returns_1(tmp_path, capsys):
