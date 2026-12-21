@@ -1,5 +1,6 @@
-"""Guard the GitHub Actions workflows: CI runs the full check suite and the
-Pages deploy publishes ``public/`` with LFS-materialized bytes."""
+"""Guard the GitHub Actions workflows: CI runs the full check suite, deploy
+workflows pull LFS objects through a cache, Bunny publishes ``public/`` and
+GitHub Pages is a manual rollback only."""
 
 from pathlib import Path
 
@@ -7,6 +8,7 @@ REPO_ROOT = Path(__file__).resolve().parent.parent
 CI_YML = REPO_ROOT / ".github" / "workflows" / "ci.yml"
 DEPLOY_YML = REPO_ROOT / ".github" / "workflows" / "deploy-pages.yml"
 BUNNY_YML = REPO_ROOT / ".github" / "workflows" / "deploy-bunny.yml"
+RELEASE_YML = REPO_ROOT / ".github" / "workflows" / "release.yml"
 
 
 def test_ci_workflow_has_lfs_checkout_and_check_sequence():
@@ -35,8 +37,15 @@ def test_ci_workflow_runs_once_per_change_and_cancels_superseded_runs():
 
 def test_deploy_workflow_triggers_and_lfs():
     text = DEPLOY_YML.read_text(encoding="utf-8")
-    assert "public/**" in text and "workflow_dispatch" in text
-    assert "lfs: true" in text
+    # Automatic Pages deploys stopped on 2026-12-21; only manual dispatch runs.
+    assert "push:" not in text
+    assert "workflow_dispatch:" in text
+    # LFS objects come from the same cache as deploy-bunny.yml, so a rollback
+    # downloads only changed objects.
+    assert "lfs: true" not in text
+    assert "git lfs ls-files --long" in text
+    assert "actions/cache@" in text and "path: .git/lfs/objects" in text
+    assert "git lfs pull" in text
     assert "upload-pages-artifact" in text and "deploy-pages" in text
     assert "environment: github-pages" in text
 
@@ -102,8 +111,29 @@ def test_deploy_bunny_workflow_runs_deploy_site_with_environment_values():
         assert line.startswith("run: ") and fragment in line
 
 
-def test_pages_deploy_keeps_running_until_stage_4():
+def test_release_workflow_pulls_lfs_from_cache():
+    text = RELEASE_YML.read_text(encoding="utf-8")
+    # publish_artifacts.py builds from public/pipeline-data.json, an LFS file,
+    # so the release uses the cached pull instead of lfs: true.
+    assert "lfs: true" not in text
+    assert "git lfs ls-files --long" in text
+    assert "actions/cache@" in text and "path: .git/lfs/objects" in text
+    assert "git lfs pull" in text
+    assert text.index("git lfs pull") < text.index("run: python scripts/publish_artifacts.py")
+    assert 'python scripts/publish_artifacts.py "$GITHUB_REF_NAME" --target bunny' in text
+
+
+def test_pages_deploy_pulls_lfs_before_building():
     text = DEPLOY_YML.read_text(encoding="utf-8")
-    assert "push:" in text and "branches: [main]" in text
-    assert 'paths: ["public/**"]' in text
-    assert "workflow_dispatch:" in text
+    order = [
+        "git lfs ls-files --long",
+        "actions/cache@",
+        "git lfs pull",
+        "pip install -r scripts/requirements-build.txt",
+        "python scripts/build_foi_combined.py",
+        "python scripts/check_site_size.py",
+        "actions/upload-pages-artifact@v3",
+        "actions/deploy-pages@v4",
+    ]
+    positions = [text.index(fragment) for fragment in order]
+    assert positions == sorted(positions)
