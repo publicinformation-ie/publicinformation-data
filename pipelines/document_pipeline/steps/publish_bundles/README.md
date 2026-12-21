@@ -50,6 +50,8 @@ The library manifest, contract §3. Rewritten in full on every run from this ste
 
 ### `public/documents/<doc_slug>/`
 
+`bundle.tar.gz` is gitignored: rebuild it with `uv run python scripts/build_document_bundles.py` from the committed loose files and `pipelines/document_pipeline/bundle_assets/<doc_slug>/` (a fresh checkout has no archives).
+
 | File | Also inside the bundle? |
 |---|---|
 | `bundle.tar.gz` | — |
@@ -61,6 +63,10 @@ The library manifest, contract §3. Rewritten in full on every run from this ste
 | `full.html` | yes |
 | `full.md` | yes |
 | `sections/<chapter-slug>/<section-slug>.md` | no (loose only; stale `.md` files removed) |
+
+### `pipelines/document_pipeline/bundle_assets/<doc_slug>/`
+
+The files published only inside the archive — `style.css`, each section's `.html` file and the referenced `assets/*.webp` — are committed here in Git LFS, one folder per published document. `publish_bundles` writes them whenever it writes the document's archive, rewriting only files whose bytes changed and removing files no longer in the set (including empty folders). When a document stops being published (held, not publishable, or removed from `documents.yml`), both its `public/documents/<doc_slug>/` folder and its `bundle_assets/<doc_slug>/` folder are removed. A document failed as `slug_changed` keeps both folders untouched.
 
 ### Bundle interior (contract 3.8.0 §4)
 
@@ -129,12 +135,14 @@ A refusal by the first run of the check changes neither `public/documents/` nor 
   | `ConflictingTitleOverride` | document | Both `section_titles` and `override.json` set a title for the same slug; `section_titles` wins, logged |
   | `DominantUnstructuredNode` | document | Informational: a chapter/section holds 90% or more of the document's words without structure; reports its word share and numbered-heading re-split candidates; boundaries are unchanged |
 
-- `public/documents/` — generated bundle, meta, `toc.json` and loose section Markdown output published by Pages from `public/`; review the diff before merging to `main`.
+- `public/documents/` — generated bundle (gitignored, rebuilt by `scripts/build_document_bundles.py`), meta, `toc.json` and loose section Markdown output published by Pages from `public/`; review the diff before merging to `main`.
+- `pipelines/document_pipeline/bundle_assets/` — archive-only files in Git LFS, maintained by `publish_bundles`; review their diff before merging to `main`.
 
 ## Flags
 
 - `--doc SLUG` — scope processing to one document.
 - `--force` — re-publish every document instead of skipping already-processed ones.
-- `--public-root PATH` — override `public/documents/` (defaults to the repo root's, resolved from this file's location). Mainly for local testing; the shared runner never passes it.
+- `--public-root PATH` — override `public/documents/` (defaults to the repo root's, resolved from this file's location). Mainly for local testing; the shared runner never passes it. Requires `--bundle-assets-root`.
+- `--bundle-assets-root PATH` — override `pipelines/document_pipeline/bundle_assets/` (defaults to the repo root's). Required when `--public-root` is given, so experiments cannot write into the real folder.
 - `--verbose` — print each document's publish outcome.
 - `--allow-slug-changes` — publish documents whose section slug set changed vs the published bundle (echoed as a warning on stderr). Slugs are permanent public identifiers; the slug-set guard refuses such documents otherwise.

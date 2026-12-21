@@ -138,4 +138,5 @@ def test_main_exit_codes_and_output(tmp_path, capsys):
 def test_built_files_match_gitignore():
     entries = [line.strip()[1:] for line in GITIGNORE.read_text(encoding="utf-8").splitlines()
                if line.strip().startswith("/public/")]
-    assert sorted(entries) == sorted(site_files.BUILT_FILES)
+    expected = [*site_files.BUILT_FILES, "public/documents/*/bundle.tar.gz"]
+    assert sorted(entries) == sorted(expected)
