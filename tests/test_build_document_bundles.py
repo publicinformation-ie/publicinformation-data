@@ -1,10 +1,13 @@
 """Tests for building document archives from committed files."""
 import ast
+import errno
 import gzip
 import hashlib
 import io
 import json
+import os
 import socket
+import stat
 import subprocess
 import sys
 import tarfile
@@ -189,6 +192,31 @@ def test_second_run_does_not_rewrite_archive(tmp_path, monkeypatch):
     assert (after.st_ino, after.st_mtime_ns) == (before.st_ino, before.st_mtime_ns)
 
 
+def test_new_archive_is_written_mode_0644_despite_umask(tmp_path):
+    root, _ = _make_root(tmp_path)
+    old_umask = os.umask(0o077)
+    try:
+        assert db.build(root) == 1
+    finally:
+        os.umask(old_umask)
+    target = root / "public/documents/doc-a/bundle.tar.gz"
+    assert stat.S_IMODE(target.stat().st_mode) == 0o644
+
+
+def test_existing_archive_mode_is_fixed_without_rewriting(tmp_path):
+    root, _ = _make_root(tmp_path)
+    assert db.build(root) == 1
+    target = root / "public/documents/doc-a/bundle.tar.gz"
+    target.chmod(0o600)
+    before = target.stat()
+    data = target.read_bytes()
+    assert db.build(root) == 1
+    after = target.stat()
+    assert stat.S_IMODE(after.st_mode) == 0o644
+    assert target.read_bytes() == data
+    assert (after.st_ino, after.st_mtime_ns) == (before.st_ino, before.st_mtime_ns)
+
+
 def test_failure_in_second_document_keeps_first_archive_and_no_temporaries(tmp_path):
     root, docs = _make_root(tmp_path, slugs=("doc-a", "doc-b"))
     first_target = root / "public/documents/doc-a/bundle.tar.gz"
@@ -324,7 +352,7 @@ def test_unsafe_slug_fails(tmp_path, slug):
     with pytest.raises(db.DocumentBundleError) as exc:
         db.build(root)
     message = str(exc.value)
-    assert slug in message or repr(slug) in message
+    assert repr(slug) in message
     assert "index.json" in message
 
 
@@ -388,6 +416,131 @@ def test_no_network(tmp_path, monkeypatch):
     assert db.build(root) == 1
 
 
+def test_oserror_from_is_lfs_pointer_is_wrapped(tmp_path, monkeypatch):
+    root, docs = _make_root(tmp_path)
+    path = docs["doc-a"]["doc_dir"] / "full.md"
+    original = db.is_lfs_pointer
+
+    def fail(path_arg):
+        if Path(path_arg) == path:
+            raise OSError(errno.EACCES, "Permission denied", str(path_arg))
+        return original(path_arg)
+
+    monkeypatch.setattr(db, "is_lfs_pointer", fail)
+    with pytest.raises(db.DocumentBundleError) as exc:
+        db.build(root)
+    message = str(exc.value)
+    assert "doc-a" in message
+    assert str(path) in message
+
+
+def test_oserror_from_iterdir_is_wrapped(tmp_path, monkeypatch):
+    root, docs = _make_root(tmp_path)
+    doc_dir = docs["doc-a"]["doc_dir"]
+    original = Path.iterdir
+
+    def fail_iterdir(self):
+        if self == doc_dir:
+            raise OSError(errno.EACCES, "Permission denied", str(self))
+        return original(self)
+
+    monkeypatch.setattr(Path, "iterdir", fail_iterdir)
+    with pytest.raises(db.DocumentBundleError) as exc:
+        db.build(root)
+    message = str(exc.value)
+    assert "doc-a" in message
+    assert str(doc_dir) in message
+
+
+def test_oserror_from_rglob_is_wrapped(tmp_path, monkeypatch):
+    root, docs = _make_root(tmp_path)
+    assets_dir = docs["doc-a"]["assets_dir"]
+
+    def fail_rglob(self, pattern):
+        raise OSError(errno.EIO, "I/O error", str(self))
+
+    monkeypatch.setattr(Path, "rglob", fail_rglob)
+    with pytest.raises(db.DocumentBundleError) as exc:
+        db.build(root)
+    message = str(exc.value)
+    assert "doc-a" in message
+    assert str(assets_dir) in message
+
+
+def test_oserror_from_stat_is_wrapped(tmp_path, monkeypatch):
+    root, _ = _make_root(tmp_path)
+    target = root / "public/documents/doc-a/bundle.tar.gz"
+    target.write_bytes(b"old")
+    original = Path.stat
+
+    def fail_stat(self, *args, **kwargs):
+        if self == target:
+            raise OSError(errno.EIO, "I/O error", str(self))
+        return original(self, *args, **kwargs)
+
+    monkeypatch.setattr(Path, "stat", fail_stat)
+    with pytest.raises(db.DocumentBundleError) as exc:
+        db.build(root)
+    message = str(exc.value)
+    assert "doc-a" in message
+    assert str(target) in message
+
+
+def test_oserror_from_sha256_file_is_wrapped(tmp_path, monkeypatch):
+    root, _ = _make_root(tmp_path)
+    assert db.build(root) == 1
+    target = root / "public/documents/doc-a/bundle.tar.gz"
+
+    def fail_hash(path_arg):
+        raise OSError(errno.EIO, "I/O error", str(path_arg))
+
+    monkeypatch.setattr(db, "_sha256_file", fail_hash)
+    with pytest.raises(db.DocumentBundleError) as exc:
+        db.build(root)
+    message = str(exc.value)
+    assert "doc-a" in message
+    assert str(target) in message
+
+
+def test_oserror_from_chmod_is_wrapped(tmp_path, monkeypatch):
+    root, _ = _make_root(tmp_path)
+    assert db.build(root) == 1
+    target = root / "public/documents/doc-a/bundle.tar.gz"
+    target.chmod(0o600)
+
+    def fail_chmod(path_arg, mode, *args, **kwargs):
+        raise OSError(errno.EACCES, "Permission denied", str(path_arg))
+
+    monkeypatch.setattr(db.os, "chmod", fail_chmod)
+    with pytest.raises(db.DocumentBundleError) as exc:
+        db.build(root)
+    message = str(exc.value)
+    assert "doc-a" in message
+    assert str(target) in message
+
+
+def test_fd_is_closed_when_fdopen_fails(tmp_path, monkeypatch):
+    root, _ = _make_root(tmp_path)
+    target = root / "public/documents/doc-a/bundle.tar.gz"
+    seen = []
+
+    def fail_fdopen(fd, *args, **kwargs):
+        seen.append(fd)
+        raise OSError(errno.EIO, "I/O error", str(target))
+
+    monkeypatch.setattr(db.os, "fdopen", fail_fdopen)
+    with pytest.raises(db.DocumentBundleError):
+        db.build(root)
+    assert len(seen) == 1
+    try:
+        os.fstat(seen[0])
+    except OSError:
+        pass
+    else:
+        os.close(seen[0])
+        pytest.fail("file descriptor was not closed")
+
+
 def test_modules_import_only_stdlib_and_repo_lib():
     stdlib = set(sys.stdlib_module_names)
     for path in (ROOT / "src/lib/document_bundles.py",
@@ -423,9 +576,27 @@ def test_main_reports_error_and_returns_1(tmp_path, capsys):
     assert "index.json" in captured.err
 
 
+def test_main_prints_error_for_wrapped_filesystem_error(tmp_path, capsys, monkeypatch):
+    root, docs = _make_root(tmp_path)
+    path = docs["doc-a"]["doc_dir"] / "full.md"
+    original = db.is_lfs_pointer
+
+    def fail(path_arg):
+        if Path(path_arg) == path:
+            raise OSError(errno.EACCES, "Permission denied", str(path_arg))
+        return original(path_arg)
+
+    monkeypatch.setattr(db, "is_lfs_pointer", fail)
+    assert bdb.main(["--root", str(root)]) == 1
+    captured = capsys.readouterr()
+    assert captured.err.startswith("error: ")
+    assert "doc-a" in captured.err
+    assert str(path) in captured.err
+
+
 def test_main_builds_and_returns_0(tmp_path, capsys):
     root, _ = _make_root(tmp_path)
     assert bdb.main(["--root", str(root)]) == 0
     captured = capsys.readouterr()
-    assert "1" in captured.out
+    assert captured.out == "Document archives ready: 1\n"
     assert (root / "public/documents/doc-a/bundle.tar.gz").is_file()

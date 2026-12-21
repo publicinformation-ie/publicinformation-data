@@ -17,6 +17,7 @@ import tarfile
 
 import pytest
 
+from lib.document_bundles import OPTIONAL_LOOSE_FILES, REQUIRED_LOOSE_FILES
 from lib.file_utils import IncrementalWriter
 from steps.publish_bundles import process as publish_module
 from steps.publish_bundles.process import (
@@ -604,6 +605,16 @@ def test_bundle_entries_are_sorted_by_path(record, fetch_record, structure_recor
     names = [n for n, _ in entries]
     assert names == sorted(names)
     assert {"full.html", "full.md", "llms.txt", "meta.json"} <= set(names)
+
+
+def test_bundle_entries_optional_argument_names_match_loose_constants():
+    entries = bundle_entries(
+        {}, {}, {}, "l", "h", "m", toc={},
+        actions_bytes=b"{}", coverage_bytes=b"{}", targets_bytes=b"{}",
+        glossary_bytes=b"{}", term_aliases_bytes=b"{}", crosswalk_bytes=b"{}",
+        changelog_bytes=b"{}", action_register_bytes=b"{}")
+    names = [name for name, _ in entries]
+    assert names == sorted({*REQUIRED_LOOSE_FILES, *OPTIONAL_LOOSE_FILES, "style.css"})
 
 
 def test_build_bundle_bytes_rejects_unsafe_arcnames():

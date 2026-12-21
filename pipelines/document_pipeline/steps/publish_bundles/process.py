@@ -54,11 +54,7 @@ from markdownify import MarkdownConverter
 
 from documents import load_curated_roles, load_documents
 from lib.cli_utils import add_doc_arg
-from lib.document_bundles import (
-    _UNSAFE_ARCNAME,
-    _assert_safe_arcname,
-    build_bundle_bytes,
-)
+from lib.document_bundles import _assert_safe_arcname, build_bundle_bytes
 from lib.file_utils import (IncrementalWriter, append_error, append_errors, read_json,
                             retained_errors, write_json, write_status)
 from steps.assemble_html.cut import html_text, html_word_counts
@@ -833,6 +829,7 @@ def bundle_entries(meta: dict, section_bodies: dict[str, str], asset_bytes: dict
         "full.md": full_md.encode("utf-8"),
         "style.css": STYLESHEET.encode("utf-8"),
     }
+    # Same names as OPTIONAL_LOOSE_FILES in src/lib/document_bundles.py.
     for name, data in (("actions.json", actions_bytes),
                        ("coverage.json", coverage_bytes),
                        ("targets.json", targets_bytes),

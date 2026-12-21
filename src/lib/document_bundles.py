@@ -7,6 +7,7 @@ import io
 import json
 import os
 import re
+import stat
 import tarfile
 import tempfile
 from pathlib import Path
@@ -115,10 +116,7 @@ def _read_bytes(path: Path, doc_slug: str | None = None) -> bytes:
     if is_lfs_pointer(path):
         raise DocumentBundleError(
             f"{prefix}Git LFS pointer file: {path}; run `git lfs pull`")
-    try:
-        return path.read_bytes()
-    except OSError as exc:
-        raise DocumentBundleError(f"{prefix}cannot read {path}: {exc}") from exc
+    return path.read_bytes()
 
 
 def _sha256_file(path: Path) -> str:
@@ -132,12 +130,16 @@ def _sha256_file(path: Path) -> str:
 def _load_index(index_path: Path) -> tuple[list[dict], set[str]]:
     if not index_path.is_file():
         raise DocumentBundleError(f"missing file: {index_path}")
-    if is_lfs_pointer(index_path):
-        raise DocumentBundleError(
-            f"Git LFS pointer file: {index_path}; run `git lfs pull`")
     try:
-        index = json.loads(index_path.read_text(encoding="utf-8"))
-    except (OSError, UnicodeDecodeError, json.JSONDecodeError) as exc:
+        if is_lfs_pointer(index_path):
+            raise DocumentBundleError(
+                f"Git LFS pointer file: {index_path}; run `git lfs pull`")
+        raw = index_path.read_text(encoding="utf-8")
+    except OSError as exc:
+        raise DocumentBundleError(f"cannot read {index_path}: {exc}") from exc
+    try:
+        index = json.loads(raw)
+    except (UnicodeDecodeError, json.JSONDecodeError) as exc:
         raise DocumentBundleError(f"cannot read {index_path}: {exc}") from exc
     if not isinstance(index, dict):
         raise DocumentBundleError(f"{index_path}: expected a JSON object")
@@ -183,6 +185,71 @@ def _load_index(index_path: Path) -> tuple[list[dict], set[str]]:
     return entries, failed_slugs
 
 
+def _prepare_document(public_docs: Path, bundle_assets_root: Path, entry: dict):
+    """Validate one document's inputs and build its archive bytes in memory."""
+    doc_slug = entry["doc_slug"]
+    doc_dir = public_docs / doc_slug
+    if not doc_dir.is_dir():
+        raise DocumentBundleError(
+            f"{doc_slug}: document directory missing: {doc_dir}")
+    for child in sorted(doc_dir.iterdir()):
+        if child.name.startswith("."):
+            continue
+        if child.is_file() and child.name not in _LOOSE_TOP_LEVEL:
+            raise DocumentBundleError(
+                f"{doc_slug}: unexpected file: {child}")
+
+    loose_entries: dict[str, bytes] = {}
+    for name in REQUIRED_LOOSE_FILES:
+        loose_entries[name] = _read_bytes(doc_dir / name, doc_slug)
+    for name in OPTIONAL_LOOSE_FILES:
+        path = doc_dir / name
+        if path.is_file():
+            loose_entries[name] = _read_bytes(path, doc_slug)
+
+    meta_path = doc_dir / "meta.json"
+    try:
+        meta = json.loads(loose_entries["meta.json"].decode("utf-8"))
+    except (UnicodeDecodeError, json.JSONDecodeError) as exc:
+        raise DocumentBundleError(
+            f"{doc_slug}: invalid JSON in {meta_path}: {exc}") from exc
+    try:
+        expected_archive = archive_only_paths(meta)
+    except (TypeError, ValueError) as exc:
+        raise DocumentBundleError(
+            f"{doc_slug}: invalid {meta_path}: {exc}") from exc
+
+    assets_dir = bundle_assets_root / doc_slug
+    expected_set = set(expected_archive)
+    if assets_dir.is_dir():
+        for path in sorted(assets_dir.rglob("*")):
+            if not path.is_file():
+                continue
+            rel_parts = path.relative_to(assets_dir).parts
+            if any(part.startswith(".") for part in rel_parts):
+                continue
+            rel = path.relative_to(assets_dir).as_posix()
+            if rel not in expected_set:
+                raise DocumentBundleError(
+                    f"{doc_slug}: unexpected file in bundle_assets: {path}")
+    archive_entries = {
+        rel: _read_bytes(assets_dir / rel, doc_slug)
+        for rel in expected_archive
+    }
+
+    overlap = sorted(set(loose_entries) & set(archive_entries))
+    if overlap:
+        raise DocumentBundleError(
+            f"{doc_slug}: archive-only path clashes with loose file: {overlap[0]}")
+
+    entries = {**loose_entries, **archive_entries}
+    try:
+        data = build_bundle_bytes(sorted(entries.items()))
+    except ValueError as exc:
+        raise DocumentBundleError(f"{doc_slug}: {exc}") from exc
+    return doc_dir / BUNDLE_NAME, data, hashlib.sha256(data).hexdigest(), len(data)
+
+
 def build(root) -> int:
     """Build every archived document under `root`; return how many were built.
 
@@ -197,7 +264,12 @@ def build(root) -> int:
     documents, failed_slugs = _load_index(index_path)
     allowed_slugs = {entry["doc_slug"] for entry in documents} | failed_slugs
     if bundle_assets_root.is_dir():
-        for child in sorted(bundle_assets_root.iterdir()):
+        try:
+            children = sorted(bundle_assets_root.iterdir())
+        except OSError as exc:
+            raise DocumentBundleError(
+                f"cannot list {bundle_assets_root}: {exc}") from exc
+        for child in children:
             if child.is_dir() and child.name not in allowed_slugs:
                 raise DocumentBundleError(
                     f"unexpected folder in {bundle_assets_root}: {child}")
@@ -208,98 +280,43 @@ def build(root) -> int:
         for entry in documents:
             doc_slug = entry["doc_slug"]
             doc_dir = public_docs / doc_slug
-            if not doc_dir.is_dir():
-                raise DocumentBundleError(
-                    f"{doc_slug}: document directory missing: {doc_dir}")
-            for child in sorted(doc_dir.iterdir()):
-                if child.name.startswith("."):
-                    continue
-                if child.is_file() and child.name not in _LOOSE_TOP_LEVEL:
+            try:
+                target, data, built_sha, built_size = _prepare_document(
+                    public_docs, bundle_assets_root, entry)
+                built_count += 1
+                if (built_sha != entry["bundle_sha256"]
+                        or built_size != entry["bundle_bytes"]):
                     raise DocumentBundleError(
-                        f"{doc_slug}: unexpected file: {child}")
+                        f"{doc_slug}: built archive {target} does not match index: "
+                        f"sha256 {built_sha} (index {entry['bundle_sha256']}), "
+                        f"size {built_size} (index {entry['bundle_bytes']})")
+                try:
+                    existing = target.stat()
+                except FileNotFoundError:
+                    existing = None
+                if (existing is not None and stat.S_ISREG(existing.st_mode)
+                        and existing.st_size == built_size
+                        and _sha256_file(target) == built_sha):
+                    if stat.S_IMODE(existing.st_mode) != 0o644:
+                        os.chmod(target, 0o644)
+                    continue
 
-            loose_entries: dict[str, bytes] = {}
-            for name in REQUIRED_LOOSE_FILES:
-                loose_entries[name] = _read_bytes(doc_dir / name, doc_slug)
-            for name in OPTIONAL_LOOSE_FILES:
-                path = doc_dir / name
-                if path.is_file():
-                    loose_entries[name] = _read_bytes(path, doc_slug)
-
-            meta_path = doc_dir / "meta.json"
-            try:
-                meta = json.loads(loose_entries["meta.json"].decode("utf-8"))
-            except (UnicodeDecodeError, json.JSONDecodeError) as exc:
-                raise DocumentBundleError(
-                    f"{doc_slug}: invalid JSON in {meta_path}: {exc}") from exc
-            try:
-                expected_archive = archive_only_paths(meta)
-            except (TypeError, ValueError) as exc:
-                raise DocumentBundleError(
-                    f"{doc_slug}: invalid {meta_path}: {exc}") from exc
-
-            assets_dir = bundle_assets_root / doc_slug
-            expected_set = set(expected_archive)
-            if assets_dir.is_dir():
-                for path in sorted(assets_dir.rglob("*")):
-                    if not path.is_file():
-                        continue
-                    rel_parts = path.relative_to(assets_dir).parts
-                    if any(part.startswith(".") for part in rel_parts):
-                        continue
-                    rel = path.relative_to(assets_dir).as_posix()
-                    if rel not in expected_set:
-                        raise DocumentBundleError(
-                            f"{doc_slug}: unexpected file in bundle_assets: {path}")
-            archive_entries = {
-                rel: _read_bytes(assets_dir / rel, doc_slug)
-                for rel in expected_archive
-            }
-
-            overlap = sorted(set(loose_entries) & set(archive_entries))
-            if overlap:
-                raise DocumentBundleError(
-                    f"{doc_slug}: archive-only path clashes with loose file: {overlap[0]}")
-
-            entries = {**loose_entries, **archive_entries}
-            try:
-                data = build_bundle_bytes(sorted(entries.items()))
-            except ValueError as exc:
-                raise DocumentBundleError(f"{doc_slug}: {exc}") from exc
-            built_sha = hashlib.sha256(data).hexdigest()
-            built_size = len(data)
-            target = doc_dir / BUNDLE_NAME
-            if (built_sha != entry["bundle_sha256"]
-                    or built_size != entry["bundle_bytes"]):
-                raise DocumentBundleError(
-                    f"{doc_slug}: built archive {target} does not match index: "
-                    f"sha256 {built_sha} (index {entry['bundle_sha256']}), "
-                    f"size {built_size} (index {entry['bundle_bytes']})")
-            built_count += 1
-            if (target.is_file() and target.stat().st_size == built_size
-                    and _sha256_file(target) == built_sha):
-                continue
-
-            try:
                 fd, tmp_name = tempfile.mkstemp(
                     prefix="tmp-bundle-", suffix=".tmp", dir=doc_dir)
-            except OSError as exc:
-                raise DocumentBundleError(
-                    f"{doc_slug}: cannot create temporary archive beside {target}: {exc}"
-                ) from exc
-            tmp_path = Path(tmp_name)
-            try:
-                with os.fdopen(fd, "wb") as handle:
+                tmp_path = Path(tmp_name)
+                pending.append((tmp_path, target))
+                try:
+                    handle = os.fdopen(fd, "wb")
+                except BaseException:
+                    os.close(fd)
+                    raise
+                with handle:
                     handle.write(data)
+                os.chmod(tmp_path, 0o644)
             except OSError as exc:
-                tmp_path.unlink(missing_ok=True)
+                path = exc.filename or doc_dir
                 raise DocumentBundleError(
-                    f"{doc_slug}: cannot write temporary archive {tmp_path}: {exc}"
-                ) from exc
-            except BaseException:
-                tmp_path.unlink(missing_ok=True)
-                raise
-            pending.append((tmp_path, target))
+                    f"{doc_slug}: filesystem error for {path}: {exc}") from exc
 
         for tmp_path, target in pending:
             try:
@@ -309,6 +326,9 @@ def build(root) -> int:
                     f"cannot replace {target} with {tmp_path}: {exc}") from exc
     except BaseException:
         for tmp_path, _target in pending:
-            tmp_path.unlink(missing_ok=True)
+            try:
+                tmp_path.unlink(missing_ok=True)
+            except OSError:
+                pass
         raise
     return built_count

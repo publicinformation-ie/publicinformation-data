@@ -25,7 +25,7 @@ def main(argv=None) -> int:
     except DocumentBundleError as exc:
         print(f"error: {exc}", file=sys.stderr)
         return 1
-    print(f"Built {count} document archives")
+    print(f"Document archives ready: {count}")
     return 0
 
 
