@@ -13,8 +13,8 @@ Run this change the same way as `finish-documents-decoupling`: Opus writes the b
 
 ## 1. Document archives
 
-- [ ] 1.1 Rebuild all 49 archives from their extracted contents on macOS and on the Linux runner. Verify every SHA-256 matches `documents/index.json` on both. If any differ, stop and ask the owner. The Linux test can run in a temporary workflow on a branch, using the LFS cache steps from `ci.yml`.
-- [ ] 1.2 Save a list of every path and SHA-256 in the built site, as the baseline for both stages.
+- [x] 1.1 Rebuild all 49 archives from their extracted contents on macOS and on the Linux runner. Verify every SHA-256 matches `documents/index.json` on both. If any differ, stop and ask the owner. The Linux test can run in a temporary workflow on a branch, using the LFS cache steps from `ci.yml`. *Passed on 2026-12-21: 49 of 49 match on macOS (zlib 1.2.12) and Linux (zlib 1.3.1).*
+- [x] 1.2 Save a list of every path and SHA-256 in the built site, as the baseline for both stages.
 - [ ] 1.3 Write failing tests, then build `scripts/build_document_bundles.py`: missing file, unexpected file, LFS pointer, hash mismatch, no network access.
 - [ ] 1.4 Write failing tests, then extend the built-files list in `src/lib/site_files.py` to cover the archives in the documents part, as in design decision 4. Update `deploy_site.py` and `check_site_size.py`. Verify that a missing archive stops the publish before any write, and that built archives are never planned for deletion.
 - [ ] 1.5 Commit the archive-only files to LFS under `bundle_assets/`, make `publish_bundles` maintain them, and gitignore the archives. Replace `test_bundles_and_index_are_lfs_tracked` with tests for the new rules. Verify that rebuilding one document leaves no unexplained diff, and that removing a document removes its files.
