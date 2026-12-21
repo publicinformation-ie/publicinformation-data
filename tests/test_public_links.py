@@ -108,6 +108,8 @@ def test_copy_to_latest_absolutizes_the_copied_readme(tmp_path, monkeypatch):
         "# Motions\n\n- [csv](../public-bodies/public-bodies.csv)\n- [readme](../README.md)\n",
         encoding="utf-8",
     )
+    (versioned / "motions.csv-metadata.json").write_text(
+        '{"url": "motions.csv"}\n', encoding="utf-8")
     (versioned / "motions.csv").write_text("id\n1\n", encoding="utf-8")
 
     monkeypatch.setattr(transform, "OUTPUT_DIR", str(versioned))
@@ -122,7 +124,10 @@ def test_copy_to_latest_absolutizes_the_copied_readme(tmp_path, monkeypatch):
         in copied
     )
     assert "[readme](../README.md)" in copied  # non-data links stay relative
-    assert (latest / "motions.csv").read_text(encoding="utf-8") == "id\n1\n"
+    assert (latest / "motions.csv-metadata.json").read_text(encoding="utf-8") == (
+        '{"url": "motions.csv"}\n')
+    # The combined data files are written by scripts/build_motions_combined.py.
+    assert not (latest / "motions.csv").exists()
 
 
 class TestAbsoluteTarget:

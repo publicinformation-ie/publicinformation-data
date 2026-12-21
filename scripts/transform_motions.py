@@ -3,11 +3,13 @@
 
 Reads pipelines/minutes_pipeline/steps/export_motions/output.json (the flat,
 deterministic source of every canonical motion record) and the authoritative
-Public Bodies data, then writes JSON-LD + CSV to public/v3.1.0/motions/ (with
-the committed CSVW metadata and README alongside), and mirrors the directory
-to public/latest/motions/ only when the payload content actually changes. The
-per-authority public/motions/<slug>.json files are rewritten from the same
-records on every run.
+Public Bodies data, then writes the per-body and per-municipal-district CSV
+splits and manifest under public/latest/motions/. The combined CSV and JSON-LD
+are built from those committed split files by scripts/build_motions_combined.py.
+The committed CSVW metadata and README are mirrored to public/latest/motions/
+with absolute data links in the copied README. The per-authority
+public/motions/<slug>.json files are rewritten from the same records on every
+run.
 
 The public_body URI on every record is resolved through the same permanent
 slug machinery as the public-bodies dataset (body_refs.build_body_slug_lookup
@@ -29,7 +31,7 @@ if str(REPO_ROOT) not in sys.path:
     sys.path.insert(0, str(REPO_ROOT))
 
 from src.lib.body_refs import BASE_URI, build_body_slug_lookup, body_uri, slugify
-from src.lib.dataset_publish import render_csv, render_jsonld, stamp_if_changed, stamp_modified
+from src.lib.dataset_publish import render_csv, stamp_if_changed, stamp_modified
 from src.lib.public_links import absolutize_readme
 
 EXPORT_MOTIONS_PATH = "pipelines/minutes_pipeline/steps/export_motions/output.json"
@@ -102,6 +104,37 @@ def check_unique_ids(records):
             f"{len(repeated)} motion @id(s) used more than once, e.g. {repeated[0]}")
 
 
+def check_no_empty_strings(records):
+    """Abort if a motion field is an empty string: the CSV cannot tell it
+    apart from an absent field."""
+    for record in records:
+        for field, value in record.items():
+            if value == "":
+                label = record.get("motion_id") or record.get("@id") or "unknown"
+                raise ValueError(
+                    f"Motion {label} has an empty string for {field!r}; "
+                    "the CSV cannot tell it from an absent field")
+
+
+def record_from_csv_row(row):
+    """Rebuild one JSON-LD record from a combined CSV row.
+
+    Keys are added in the same order as build_record; an empty cell means the
+    field is absent and public_body_id is an integer.
+    """
+    record = {
+        "@id": row["id"],
+        "@type": "mot:Motion",
+        "public_body": row["public_body"],
+    }
+    for field in MOTION_FIELDS:
+        value = row[field]
+        if value == "":
+            continue
+        record[field] = int(value) if field == "public_body_id" else value
+    return record
+
+
 def transform_to_jsonld(records):
     """Wrap records in a single top-level @context + @graph document."""
     return {
@@ -150,12 +183,12 @@ def build_split_payloads(motions):
     }
 
 
-def write_split_files(motions, out_dir=SPLIT_DIR):
+def write_split_files(motions, out_dir=None):
     """Rewrite public/motions/<slug>.json for every authority in `motions`.
 
     Authorities absent from `motions` and index.json are left untouched.
     """
-    out = Path(out_dir)
+    out = Path(SPLIT_DIR if out_dir is None else out_dir)
     out.mkdir(parents=True, exist_ok=True)
     for slug, payload in build_split_payloads(motions).items():
         (out / f"{slug}.json").write_text(
@@ -234,37 +267,38 @@ def stale_split_files(generated, root=SPLIT_ROOT):
 
 
 def copy_to_latest():
-    """Copy the versioned output directory to latest/ as a build-time snapshot.
+    """Copy the committed metadata and README into latest/.
 
-    Not a symlink: Static hosts and various git checkout paths don't
-    reliably serve/preserve symlinks. This also sweeps the committed
-    csv-metadata.json and README.md into latest/ alongside the payloads.
-    Data links in the copied README are made absolute so they resolve on
-    GitHub, where the data files are LFS pointers.
+    The combined data files are written by scripts/build_motions_combined.py,
+    not copied here. Data links in the copied README are made absolute so they
+    resolve on GitHub.
     """
-    shutil.copytree(OUTPUT_DIR, LATEST_DIR, dirs_exist_ok=True)
-    absolutize_readme(Path(LATEST_DIR) / "README.md", PUBLIC_DIR)
+    out = Path(OUTPUT_DIR)
+    latest = Path(LATEST_DIR)
+    latest.mkdir(parents=True, exist_ok=True)
+    for name in ("motions.csv-metadata.json", "README.md"):
+        source = out / name
+        if not source.is_file():
+            raise FileNotFoundError(f"missing file to mirror: {source}")
+        shutil.copy2(source, latest / name)
+    absolutize_readme(latest / "README.md", PUBLIC_DIR)
 
 
-def publish(
-    jsonld_data, fieldnames, rows,
-    jsonld_path=Path(JSONLD_OUTPUT_PATH), csv_path=Path(CSV_OUTPUT_PATH),
-    ttl_path=Path(TTL_PATH), split_root=None,
+def publish_splits(
+    fieldnames, rows, ttl_path=Path(TTL_PATH), split_root=SPLIT_ROOT,
 ):
-    """Write jsonld/csv (and the per-body/per-district splits when `split_root`
-    is given) and stamp dct:modified only if content changed. Returns True if written."""
-    generated = {
-        jsonld_path: render_jsonld(jsonld_data),
-        csv_path: render_csv(fieldnames, rows),
-    }
-    stale = []
-    if split_root is not None:
-        splits = build_split_files(rows, fieldnames, split_root)
-        generated.update(splits)
-        stale = stale_split_files(splits, split_root)
-        for path in splits:
-            path.parent.mkdir(parents=True, exist_ok=True)
-    changed = stamp_if_changed(ttl_path, list(generated), generated)
+    """Write the per-body/per-district CSVs and manifest, and stamp
+    dct:modified only when one of those files changes or a stale one is
+    removed. Returns True if anything changed.
+
+    The combined CSV and JSON-LD are not written here: they are built only by
+    scripts/build_motions_combined.py from these committed split files.
+    """
+    splits = build_split_files(rows, fieldnames, split_root)
+    stale = stale_split_files(splits, split_root)
+    for path in splits:
+        path.parent.mkdir(parents=True, exist_ok=True)
+    changed = stamp_if_changed(ttl_path, list(splits), splits)
     if stale:
         for path in stale:
             path.unlink()
@@ -288,16 +322,19 @@ def main():
 
     records = [build_record(m, body_slug_lookup) for m in motions]
     check_unique_ids(records)
+    check_no_empty_strings(records)
 
-    jsonld_data = transform_to_jsonld(records)
     fieldnames, rows = transform_to_csv_rows(records)
-    changed = publish(jsonld_data, fieldnames, rows, split_root=SPLIT_ROOT)
+    changed = publish_splits(
+        fieldnames, rows, ttl_path=Path(TTL_PATH), split_root=Path(SPLIT_ROOT))
+    from scripts.build_motions_combined import build
+    build(REPO_ROOT, output_dir=OUTPUT_DIR, latest_dir=LATEST_DIR)
     write_split_files(motions)  # same release, same records as the combined files
+    copy_to_latest()
     if changed:
-        copy_to_latest()
-        print(f"Transformed {len(records)} motions to JSON-LD and CSV (content changed, dct:modified updated)")
+        print(f"Transformed {len(records)} motions to CSV splits (content changed, dct:modified updated)")
     else:
-        print(f"Transformed {len(records)} motions to JSON-LD and CSV (no content change, dct:modified untouched)")
+        print(f"Transformed {len(records)} motions to CSV splits (no content change, dct:modified untouched)")
 
 
 if __name__ == "__main__":
