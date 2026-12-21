@@ -75,9 +75,9 @@ The 31 transport policies, strategies and codes of practice that define the tran
 
 ## [Active Travel allocations](https://data.publicinformation.ie/latest/active-travel-allocations/active-travel-allocations.csv)
 
-Every project the National Transport Authority gave Active Travel Investment Grant money to between 2022 and 2026: which local authority received it, the project's code and name, how much was allocated, and which page of which PDF it came from. Amounts are in euro.
+Every project the National Transport Authority gave Active Travel Investment Grant money to between 2022 and 2027: which local authority received it, the project's code and name, how much was allocated, and which page of which PDF it came from. Amounts are in euro.
 
-Each row is one grant allocation for one project in one year, so the same project appears once for every year it was funded — filter the `project_code` column to follow one scheme across the five years. Rows marked `project_code_provisional` (`True`) carry a placeholder code that the NTA had not yet assigned, so use the project name for those. The `funding_stream` column separates the authority's Active Travel grant (`active_travel`) from money allocated through other NTA funding streams such as bus priority (`other_nta_streams`).
+Each row is one grant allocation for one project in one year, so the same project appears once for every year it was funded — filter the `project_code` column to follow one scheme across the six years. Rows marked `project_code_provisional` (`True`) carry a placeholder code that the NTA had not yet assigned, so use the project name for those. The `funding_stream` column separates the authority's Active Travel grant (`active_travel`) from money allocated through other NTA funding streams such as bus priority (`other_nta_streams`).
 
 ## [Transport RACI](https://data.publicinformation.ie/latest/transport-raci/assignments.csv)
 
@@ -96,7 +96,7 @@ Each row is one activity × lifecycle stage. The main tables are:
 
 The [README](latest/transport-raci/README.md) explains how to read a RACI line, what the evidence levels mean and which roles are still awaiting review. The activity, stage, party and evidence-level terms are published as [vocabularies](vocabularies/transport-activity.md), and the full nested data is in [transport-raci.json](https://data.publicinformation.ie/latest/transport-raci/transport-raci.json). The level 4 groupings are also published as a [COFOG 1999 level 4 extension](vocabularies/cofog-1999-x-transport.md), so the classification the RACI hangs from can be traversed from the official COFOG class down.
 
-**Smaller files for Google Sheets.** Rather than the whole 5,060-row file, pull in just the part you need:
+**Smaller files for Google Sheets.** Rather than the whole 6,125-row file, pull in just the part you need:
 
 - One file per recipient, all years: [by-recipient/index.csv](https://data.publicinformation.ie/latest/active-travel-allocations/by-recipient/index.csv) lists every recipient and its file, e.g. `latest/active-travel-allocations/by-recipient/carlow-county-council.csv`.
 - One file per year, in the order the NTA's own table prints it: [by-year/index.csv](https://data.publicinformation.ie/latest/active-travel-allocations/by-year/index.csv), e.g. `latest/active-travel-allocations/by-year/2025.csv`.

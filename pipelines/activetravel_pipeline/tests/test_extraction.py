@@ -365,13 +365,30 @@ def test_a_merged_row_with_several_dropped_cells_is_left_alone():
     assert recovered == []
 
 
-def test_a_row_whose_first_cell_is_dropped_is_left_alone():
+def test_a_dropped_first_cell_is_left_alone_when_its_column_does_not_print_a_code():
     boxes = _boxes([[0, 1, 2], [None, 1, 2]])
     raw = [["AAA/24/0001", "Scheme", "€ 100"], [None, "Total:", "€ 100"]]
-    rows, recovered = recover_dropped_cells(
-        raw, boxes, lambda box: pytest.fail("the code cell must be present"))
+    rows, recovered = recover_dropped_cells(raw, boxes, lambda box: "Total:")
     assert rows == raw
     assert recovered == []
+
+
+def test_recovers_a_dropped_project_code_from_the_words_in_the_first_column():
+    # Real 2027 page 15 case: the code cell of an other-streams row has no box.
+    boxes = _boxes([[0, 1, 2], [None, 1, 2]])
+    raw = [["AAA/24/0001", "Scheme", "€ 100"],
+           [None, "Bus Corridor Efficiency Improvements", "€ 5,000,000"]]
+    asked = []
+
+    def extract_text(box):
+        asked.append(box)
+        return "FCC/27/TBC"
+
+    rows, recovered = recover_dropped_cells(raw, boxes, extract_text)
+    assert rows[1] == [
+        "FCC/27/TBC", "Bus Corridor Efficiency Improvements", "€ 5,000,000"]
+    assert asked == [(43.4, 128.0, 156.0, 156.0)]
+    assert recovered == [{"row_index": 1, "column": 0, "text": "FCC/27/TBC"}]
 
 
 def test_a_row_with_no_text_in_its_first_cell_is_left_alone():
@@ -479,6 +496,74 @@ def test_every_table_on_a_page_is_read_top_to_bottom(monkeypatch):
         "Project Code", "KY/21/0010", "Total:",
         "Allocations Through Other NTA Funding Streams", "KY/23/0011"]
     assert [row["row_index"] for row in output["rows"]] == [0, 1, 2, 3, 4]
+
+
+class _GeoRow:
+    def __init__(self, cells):
+        self.cells = cells
+
+
+class _GeoTable:
+    def __init__(self, bbox, rows, extracted):
+        self.bbox = bbox
+        self.rows = [_GeoRow(boxes) for boxes in rows]
+        self._extracted = extracted
+
+    def extract(self):
+        return self._extracted
+
+
+class _WordPage(_FakePage):
+    def __init__(self, table, words):
+        super().__init__("some text", [])
+        self._table = table
+        self._words = words
+
+    def find_tables(self):
+        return [self._table]
+
+    def extract_words(self):
+        return self._words
+
+    def within_bbox(self, box):
+        return self
+
+
+def _word(text, x0, top):
+    return {"text": text, "x0": x0, "x1": x0 + len(text) * 5,
+            "top": top, "bottom": top + 8}
+
+
+def test_orphan_rows_outside_table_borders_are_read_from_the_printed_words():
+    from steps.extract_grant_tables.process import recover_orphan_rows
+
+    boxes = [(40.0, 10.0, 150.0, 30.0), (150.0, 10.0, 450.0, 30.0),
+             (450.0, 10.0, 550.0, 30.0)]
+    table = _GeoTable((40.0, 0.0, 550.0, 100.0), [boxes], [])
+    words = [
+        _word("FCC/27/XXXX", 45.0, 120.0),
+        _word("SRTS", 160.0, 120.0),
+        _word("€", 455.0, 120.5),
+        _word("65,000", 505.0, 120.5),
+        _word("Fingal", 460.0, 800.0),  # footer, no amount
+    ]
+    rows = recover_orphan_rows(_WordPage(table, words), [table])
+    assert [row["cells"] for row in rows] == [
+        ["FCC/27/XXXX", "SRTS", "€ 65,000"]]
+
+
+def test_an_orphan_total_row_is_read_from_the_printed_words():
+    from steps.extract_grant_tables.process import recover_orphan_rows
+
+    boxes = [(40.0, 10.0, 150.0, 30.0), (150.0, 10.0, 450.0, 30.0),
+             (450.0, 10.0, 550.0, 30.0)]
+    table = _GeoTable((40.0, 0.0, 550.0, 100.0), [boxes], [])
+    words = [
+        _word("Total:", 60.0, 120.0),
+        _word("€6,600,000", 490.0, 120.5),
+    ]
+    rows = recover_orphan_rows(_WordPage(table, words), [table])
+    assert [row["cells"] for row in rows] == [["Total:", "", "€6,600,000"]]
 
 
 def test_not_applicable_is_withheld_and_recorded_but_is_not_an_error():

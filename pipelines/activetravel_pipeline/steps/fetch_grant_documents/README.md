@@ -50,7 +50,7 @@ One entry per year, each with its publication page and one or more documents:
 ```
 
 - `kinds` is a list because one PDF can carry both the project tables and the
-  per-recipient summary in its front matter (2025 and 2026 do).
+  per-recipient summary in its front matter (2025-2027 do).
 - `programme_summary` marks the 2022 Annex 1, which is cached but never
   extracted as project rows.
 - Adding a year is an edit here, with no code change. The allocation year always

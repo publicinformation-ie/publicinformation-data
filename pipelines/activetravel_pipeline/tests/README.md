@@ -3,9 +3,10 @@
 Tests for `activetravel_pipeline`.
 
 Most of them run from `fixtures/real_pages.json`, which holds verbatim
-`pdfplumber` rows for a few pages of each of the five documents. That keeps the
+`pdfplumber` rows for a few pages of the 2022–2026 editions. That keeps the
 suite deterministic and independent of the downloaded cache, which is
-git-ignored.
+git-ignored; the cached-document end-to-end test covers every declared edition,
+including 2027.
 
 ## Fixtures
 

@@ -17,9 +17,9 @@ from allocations import (  # noqa: E402
 PUBLIC_BODIES_CSV = REPO_ROOT / "public/latest/public-bodies/public-bodies.csv"
 
 
-def test_five_years_2022_to_2026():
+def test_six_years_2022_to_2027():
     publications = load_publications()
-    assert [p["year"] for p in publications] == [2022, 2023, 2024, 2025, 2026]
+    assert [p["year"] for p in publications] == [2022, 2023, 2024, 2025, 2026, 2027]
 
 
 def test_every_document_url_is_unique():
@@ -45,8 +45,8 @@ def test_the_2022_annex_is_a_programme_summary_and_nothing_else():
     assert annex[0]["kinds"] == ["programme_summary"]
 
 
-def test_2025_and_2026_carry_a_recipient_summary():
-    for year in (2025, 2026):
+def test_2025_2026_and_2027_carry_a_recipient_summary():
+    for year in (2025, 2026, 2027):
         document = next(d for d in flatten_documents(load_publications()) if d["year"] == year)
         assert "recipient_summary" in document["kinds"]
 
@@ -66,7 +66,7 @@ def test_every_local_authority_alias_maps_to_a_published_public_body():
     aliases = load_recipient_aliases()
     register = _public_bodies_register()
     authorities = {r["canonical"] for r in aliases.values() if r["kind"] == "local_authority"}
-    assert len(authorities) == 31, "the five documents cover 31 local authorities"
+    assert len(authorities) == 31, "the committed editions cover 31 local authorities"
     for recipient in aliases.values():
         if recipient["kind"] != "local_authority":
             continue

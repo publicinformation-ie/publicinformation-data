@@ -1,4 +1,4 @@
-"""The whole chain over the five committed documents.
+"""The whole chain over the six committed documents.
 
 These documents are cached, not committed (`pipelines/activetravel_pipeline/cache/`
 is git-ignored), so this test runs only where they have been fetched once — the
@@ -23,7 +23,7 @@ from steps.segment_funding_streams.process import run as segment_run
 PIPELINE_DIR = Path(__file__).resolve().parent.parent
 PUBLIC_BODIES = PIPELINE_DIR.parent.parent / "pipelines/foi_pipeline/steps/find_public_bodies/output.json"
 
-# Established by the first clean run over the five editions (2026-11-15). The
+# Established by the first clean run over the original five editions (2026-11-15). The
 # bound is deliberately loose: a reissued PDF may move a few rows either way,
 # and this test is about the chain holding together, not pinning the publisher.
 # 2022 and 2024 were raised (990 -> 1021, 833 -> 873) when `recover_dropped_cells`
@@ -31,8 +31,9 @@ PUBLIC_BODIES = PIPELINE_DIR.parent.parent / "pipelines/foi_pipeline/steps/find_
 # amounts); South Dublin 2022 and Fingal 2024 then reconcile and publish.
 # 2025 and 2026 were raised (913 -> 927, 983 -> 1014) when every table on a page
 # started being read, not only the largest.
-# The three reviewed one-euro exceptions are included.
-BASELINE = {2022: 1044, 2023: 1156, 2024: 898, 2025: 927, 2026: 1035}
+# 2027 was added at 1,065 after recovering one dropped project code cell and
+# two printed rows outside the detected table borders.
+BASELINE = {2022: 1044, 2023: 1156, 2024: 898, 2025: 927, 2026: 1035, 2027: 1065}
 TOLERANCE = 0.02
 
 CACHE_READY = all(cache_path(document["url"]).exists()
@@ -120,14 +121,17 @@ def test_an_undeclared_document_is_refused():
 
 
 def test_the_summary_check_confirms_every_published_summary_recipient(chain):
-    "Each 2025/2026 per-recipient summary total equals the rows that were published."
+    "Each 2025-2027 per-recipient summary total equals the rows that were published."
     summarized = chain["summarized"]
-    assert summarized["summary_comparisons"], "the 2025 and 2026 editions carry a summary"
+    assert summarized["summary_comparisons"], "the 2025-2027 editions carry a summary"
     differing = [(c["recipient"], c["declared_eur"] - c["extracted_eur"])
                  for c in summarized["summary_comparisons"]
                  if c["declared_eur"] != c["extracted_eur"]]
-    # The one reviewed exception (reconcile_sections/reviewed_exceptions.json).
-    assert differing == [("Waterford City and County Council", 1)]
+    # The reviewed exceptions (reconcile_sections/reviewed_exceptions.json).
+    assert differing == [
+        ("Waterford City and County Council", 1),
+        ("Longford County Council", -1),
+    ]
     assert chain["summary_errors"] == []
 
 
