@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "note": "The only ingestion source. Adding a year is an edit here, never a code change. 'kinds' is a list because one PDF can carry both the project tables and the per-recipient summary (2025 and 2026 front matter); a 'programme_summary' document (the 2022 Annex 1) is cached but never extracted as project rows.",
+  "note": "The only ingestion source. Adding a year is an edit here, never a code change. 'kinds' is a list because one PDF can carry both the project tables and the per-recipient summary (2025-2027 front matter); a 'programme_summary' document (the 2022 Annex 1) is cached but never extracted as project rows.",
   "publications": [
     {
       "year": 2022,
@@ -64,6 +64,18 @@
           "document_id": "nta-active-travel-2026",
           "title": "Active Travel Investment Grants: 2026 Allocations",
           "url": "https://www.nationaltransport.ie/wp-content/uploads/2026/01/Active-Travel-Investment-Grants-2026-Allocations.pdf",
+          "kinds": ["project_table", "recipient_summary"]
+        }
+      ]
+    },
+    {
+      "year": 2027,
+      "publication_page": "https://www.nationaltransport.ie/publications/active-travel-investment-grants-2027-allocations/",
+      "documents": [
+        {
+          "document_id": "nta-active-travel-2027",
+          "title": "Active Travel Investment Grants: 2027 Allocations",
+          "url": "https://www.nationaltransport.ie/wp-content/uploads/2026/12/2027_Allocations_For-Website.pdf",
           "kinds": ["project_table", "recipient_summary"]
         }
       ]

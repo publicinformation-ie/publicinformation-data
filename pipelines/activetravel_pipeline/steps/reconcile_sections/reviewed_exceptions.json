@@ -28,5 +28,25 @@
     "reason": "Reviewed 2026-12-07: all 21 printed rows read correctly and add to EUR 1 less than the printed total (pages 38-39), which the 2026 summary also prints. Three rows of EUR 13,333 appear to be EUR 40,000 split three ways. Rows published as printed.",
     "source_method": "manual",
     "overridden": true
+  },
+  {
+    "document_id": "nta-active-travel-2027",
+    "recipient": "Campuses, Hospitals, Educational Institutions and Others",
+    "funding_stream": "active_travel",
+    "extracted_eur": 17630000,
+    "declared_eur": 16030000,
+    "reason": "Reviewed 2026-12-21: all 22 printed rows read correctly and add to EUR 17,630,000, the Table A total, which the page 2 summary also prints as Others Sub-Total. The EUR 6,130,000 subtotal covers only the Campuses rows and omits the NTA/27/#### AMCIP (EUR 100,000) and Community Fund (EUR 1,500,000) lines printed above it; the page 2 summary confirms both amounts separately. Rows published as printed.",
+    "source_method": "manual",
+    "overridden": true
+  },
+  {
+    "document_id": "nta-active-travel-2027",
+    "recipient": "Longford County Council",
+    "funding_stream": "active_travel",
+    "extracted_eur": 3500001,
+    "declared_eur": 3500000,
+    "reason": "Reviewed 2026-12-21: all 21 printed rows read correctly and add to EUR 1 more than the printed total (pages 59-60), which the page 2 summary also prints. Presumed rounding in the source; no second figure confirms it. Rows published as printed.",
+    "source_method": "manual",
+    "overridden": true
   }
 ]
