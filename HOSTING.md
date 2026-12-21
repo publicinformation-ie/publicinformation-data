@@ -1,6 +1,6 @@
 # Hosting `data.publicinformation.ie`
 
-**Status (2026-12-21):** `https://data.publicinformation.ie` is served by Bunny (pull zone 7238019). GitHub Pages still deploys in parallel until it is retired in stage 4 of `openspec/changes/decouple-documents-and-hosting/`. The `b-cdn.net` address serves the same content.
+**Status (2026-12-21):** `https://data.publicinformation.ie` is served by Bunny (pull zone 7238019). GitHub Pages no longer deploys automatically; it is a manual rollback only (`gh workflow run deploy-pages.yml --ref main`) until it is retired in stage 4 of `openspec/changes/finish-documents-decoupling/`. The `b-cdn.net` address serves the same Bunny content.
 
 ## Bunny resources
 
@@ -69,4 +69,4 @@ The root domain and `www` still point to the main website's pull zone. The old `
 
 ## Roll back
 - **Bad content:** check out the last good commit and publish it with `--allow-older-commit`. A revert on `main` is better when there is time.
-- **Bad hosting after the DNS switch:** point `data.publicinformation.ie` back to GitHub Pages. This works while the Pages deploy still runs. Delete the `data` CNAME and restore the five GitHub Pages records: A `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153` and AAAA `2606:50c0:8000::153`, TTL 300. Also set `SITE_BASE_URL` back to `https://data-publicinformation-ie.b-cdn.net`.
+- **Bad hosting after the DNS switch:** point `data.publicinformation.ie` back to GitHub Pages. Pages content is no longer kept current, so first run `gh workflow run deploy-pages.yml --ref main` and wait for it to succeed. Then delete the `data` CNAME and restore the five GitHub Pages records: A `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153` and AAAA `2606:50c0:8000::153`, TTL 300. Also set `SITE_BASE_URL` back to `https://data-publicinformation-ie.b-cdn.net`.

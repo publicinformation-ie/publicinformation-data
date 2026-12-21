@@ -332,7 +332,7 @@ reports/               # Deep-research reports (agent-written syntheses). Inputs
 research_notes/        # Per-topic notes behind each report, one folder per report. Same status as reports/
 src/lib/               # Shared library: pipeline_runner.py, dataset_publish.py, apify_search.py, ...
 tests/                 # Root tests for scripts/ transform_*.py
-public/                # Published output, deployed to GitHub Pages from `public/` by `deploy-pages.yml`
+public/                # Published output, served by Bunny (deploy-bunny.yml); GitHub Pages is a manual rollback only
 ```
 
 Each step lives in `<pipeline>/steps/<step>/` with `README.md` and `process.py`; generated outputs such as `output.json`, `errors.json`, and status files are usually gitignored. Some steps define `output_schema.json`; where present, it is the validation contract. Outputs are human-readable JSON and should be reviewed rather than hand-edited.
@@ -344,8 +344,8 @@ A step's `override.json` holds manually-curated records marked `"source_method":
 ## Hosting & service providers
 
 > **Project principle: prefer EU-based service providers.** GitHub (US-based) is a
-> deliberate, temporary interim host for source control, CI and Pages while an
-> acceptable EU alternative is evaluated. Any replacement must keep
+> deliberate, temporary interim host for source control, CI and a manual Pages
+> rollback while an acceptable EU alternative is evaluated. Any replacement must keep
 > `https://data.publicinformation.ie` as the canonical base URI, so published dataset
 > identifiers do not change again.
 
@@ -353,13 +353,13 @@ UptimeRobot monitors the domain (an HTTP(s) keyword monitor on a real dataset ar
 
 ## Data site hosting
 
-`data.publicinformation.ie` is served by Bunny, from the `public/` tree published by `.github/workflows/deploy-bunny.yml` on pushes to `main` touching `public/**` and by manual dispatch. Settings, credentials and rollback are in [HOSTING.md](HOSTING.md). GitHub Pages still deploys the same `public/` tree in parallel via `.github/workflows/deploy-pages.yml` until it is retired; Repo Settings → Pages must use source "GitHub Actions" with custom domain `data.publicinformation.ie`, which requires the repository to be public.
+`data.publicinformation.ie` is served by Bunny, from the `public/` tree published by `.github/workflows/deploy-bunny.yml` on pushes to `main` touching `public/**` and by manual dispatch. Settings, credentials and rollback are in [HOSTING.md](HOSTING.md). GitHub Pages no longer deploys automatically; `.github/workflows/deploy-pages.yml` runs only on manual dispatch as a rollback until it is retired in stage 4 of `openspec/changes/finish-documents-decoupling/`. Repo Settings → Pages must use source "GitHub Actions" with custom domain `data.publicinformation.ie`, which requires the repository to be public.
 
-Large data files are stored with Git LFS: run `git lfs install` once per clone (`GIT_LFS_SKIP_SMUDGE=1` for code-only clones), and `git lfs pull` before running tests that read `pipelines/**/eval/input.json` (those tests fail with a JSON decode error on a pointer file). CI and deploy checkouts use `lfs: true` so the Pages artifact contains materialized bytes, not pointers.
+Large data files are stored with Git LFS: run `git lfs install` once per clone (`GIT_LFS_SKIP_SMUDGE=1` for code-only clones), and `git lfs pull` before running tests that read `pipelines/**/eval/input.json` (those tests fail with a JSON decode error on a pointer file). CI, release and deploy workflows restore a cache of `.git/lfs/objects` keyed on the LFS file list, then run `git lfs pull`, so they download only changed objects.
 
-GitHub Pages caps a published site at 1 GB. `scripts/check_site_size.py` fails CI and the deploy before the limit is reached, and also fails when a combined FOI form is missing or a file is still a Git LFS pointer. Locally, run `uv run python scripts/build_foi_combined.py && uv run python scripts/check_site_size.py` after building. The guard goes away when GitHub Pages is retired.
+GitHub Pages caps a published site at 1 GB. `scripts/check_site_size.py` fails CI and the manual Pages deploy before the limit is reached, and also fails when a combined FOI form is missing or a file is still a Git LFS pointer. Locally, run `uv run python scripts/build_foi_combined.py && uv run python scripts/check_site_size.py` after building. The guard goes away when GitHub Pages is retired.
 
-FOI disclosure data is ordinary git, not LFS: the per-body files `public/latest/foi-disclosures/bodies/<public_body_id>.ndjson`, `public/disclosure-files.json` and the `transform_disclosure_files` output (see `.gitattributes`; a test fails if a committed FOI file passes 45 MB). The combined JSON/CSV/JSON-LD/XLSX and `bodies/manifest.json` are gitignored and built from the per-body files by `scripts/build_foi_combined.py`, which `export_status`, `deploy-pages.yml` and CI run. Climate Action Plan annexes are a gitignored cache verified against the `sha256` in `documents.yml`.
+FOI disclosure data is ordinary git, not LFS: the per-body files `public/latest/foi-disclosures/bodies/<public_body_id>.ndjson`, `public/disclosure-files.json` and the `transform_disclosure_files` output (see `.gitattributes`; a test fails if a committed FOI file passes 45 MB). The combined JSON/CSV/JSON-LD/XLSX and `bodies/manifest.json` are gitignored and built from the per-body files by `scripts/build_foi_combined.py`, which `export_status`, the deploy workflows and CI run. Climate Action Plan annexes are a gitignored cache verified against the `sha256` in `documents.yml`.
 
 ## FOI disclosures dataset
 
@@ -383,7 +383,8 @@ Bump `owl:versionInfo` by hand only for a breaking (MAJOR) or additive (MINOR) c
 | FOI pipeline tests | `cd pipelines/foi_pipeline && uv run pytest tests/ -q` |
 | Document pipeline tests | `uv run pytest pipelines/document_pipeline/tests -q` |
 | Root (transform) tests | `uv run pytest tests/ -q` |
-| Trigger Pages deploy (workflow_dispatch) | `gh workflow run deploy-pages.yml` (or the Actions tab → Deploy Pages → Run workflow) |
+| Publish site to Bunny (normal manual publish) | `gh workflow run deploy-bunny.yml --ref main` |
+| Manual Pages rollback deploy (workflow_dispatch) | `gh workflow run deploy-pages.yml --ref main` (or the Actions tab → Deploy Pages → Run workflow) |
 | One-time LFS setup | `git lfs install` |
 | Run activetravel_pipeline | `uv run python pipelines/activetravel_pipeline/process.py pipelines/activetravel_pipeline --force --stop-on-error` |
 | Triage activetravel_pipeline | `uv run python pipelines/activetravel_pipeline/status.py --all` |
@@ -403,7 +404,7 @@ Bump `owl:versionInfo` by hand only for a breaking (MAJOR) or additive (MINOR) c
 | FOI database upload | `.env.admin` for remote libSQL; otherwise local `local.db` fallback |
 | FOI evaluation | Optional provider credentials and model settings; may incur LLM cost |
 | Document discovery/fetch | Network access to download PDFs listed in `documents.yml`; cached PDFs are reused where possible |
-| Publishing and hosting | Bunny serves `data.publicinformation.ie`; merge to `main` only after reviewing `public/` changes. Pages still deploys in parallel until retired. See [HOSTING.md](HOSTING.md) |
+| Publishing and hosting | Bunny serves `data.publicinformation.ie`; merge to `main` only after reviewing `public/` changes. Pages deploys only by manual dispatch as a rollback until retired. See [HOSTING.md](HOSTING.md) |
 
 ## Data Quality and Artifacts
 
