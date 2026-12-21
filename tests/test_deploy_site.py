@@ -147,6 +147,7 @@ class Resp(io.BytesIO):
 
 def plan_for(root, part, zone, **kw):
     kw.setdefault("built_files", ())
+    kw.setdefault("documents_builder", lambda r: None)
     return deploy_site.plan_deployment(root, [part], {part: zone}, **kw)
 
 
@@ -692,7 +693,8 @@ def test_dry_run_local_prints_plan_and_writes_nothing(tmp_path, capsys):
     write(root, "public/documents/.DS_Store", "junk")
     target = tmp_path / "target"
     code, out, err = run_main(
-        capsys, ["documents", "--target", f"local:{target}", "--dry-run", "--root", str(root)])
+        capsys, ["documents", "--target", f"local:{target}", "--dry-run", "--root", str(root)],
+        documents_builder=lambda r: None)
     assert code == 0, err
     assert not target.exists()
     assert "documents:" in out
@@ -718,7 +720,8 @@ def test_dry_run_local_target_reads_documents_subzone_and_prints_pending_notice(
     write(target, "documents/.deploy-manifest.json", manifest)
     write(target, "data/.deploy-manifest.json", b"not json")
     code, out, err = run_main(
-        capsys, ["documents", "--target", f"local:{target}", "--dry-run", "--root", str(root)])
+        capsys, ["documents", "--target", f"local:{target}", "--dry-run", "--root", str(root)],
+        documents_builder=lambda r: None)
     assert code == 0, err
     assert head(root) in out and "1 path" in out
     assert "+ documents/a.json" in out
@@ -735,7 +738,8 @@ def test_dry_run_refused_prints_plan_and_refusals(tmp_path, capsys):
     write(root, "public/documents/a.json", "changed")
     target = tmp_path / "target"
     code, out, err = run_main(
-        capsys, ["documents", "--target", f"local:{target}", "--dry-run", "--root", str(root)])
+        capsys, ["documents", "--target", f"local:{target}", "--dry-run", "--root", str(root)],
+        documents_builder=lambda r: None)
     assert code == 1
     assert not target.exists()
     assert "+ documents/a.json" in out
@@ -756,7 +760,8 @@ def test_without_dry_run_refusal_prints_counts_and_no_file_lines(tmp_path, capsy
     write(target, "documents/.deploy-manifest.json",
           manifest_for("documents", missing))
     code, out, err = run_main(
-        capsys, ["documents", "--target", f"local:{target}", "--root", str(root)])
+        capsys, ["documents", "--target", f"local:{target}", "--root", str(root)],
+        documents_builder=lambda r: None)
     assert code == 1
     assert "uploads: 4 files" in out
     assert "deletes: 0 files" in out
@@ -774,7 +779,8 @@ def test_malformed_manifest_still_prints_excluded_files(tmp_path, capsys):
     write(target, "documents/.deploy-manifest.json", b"not json")
     code, out, err = run_main(
         capsys, ["documents", "--target", f"local:{target}", "--dry-run",
-                 "--root", str(root)])
+                 "--root", str(root)],
+        documents_builder=lambda r: None)
     assert code == 1
     assert "no plan:" in out
     assert "excluded: 1 file" in out
@@ -800,7 +806,7 @@ def test_documents_only_needs_no_built_files_and_no_data_credentials(tmp_path, c
     target = tmp_path / "target"
     code, out, err = run_main(
         capsys, ["documents", "--target", f"local:{target}", "--dry-run", "--root", str(root)],
-        env={})
+        env={}, documents_builder=lambda r: None)
     assert code == 0, err
     assert "+ documents/a.json" in out
 
@@ -812,7 +818,7 @@ def test_documents_only_needs_no_built_files_and_no_data_credentials(tmp_path, c
     }
     code, out, err = run_main(
         capsys, ["documents", "--target", "bunny", "--dry-run", "--root", str(root)],
-        env=env, opener=opener)
+        env=env, opener=opener, documents_builder=lambda r: None)
     assert code == 0, err
     assert calls and all("/docs-zone/" in url for _, url in calls)
 
@@ -828,7 +834,8 @@ def test_missing_credentials_name_variables_and_make_no_request(tmp_path, capsys
 
     code, out, err = run_main(
         capsys, ["all", "--target", "bunny", "--dry-run", "--root", str(root)],
-        env={}, opener=opener, builder=builder)
+        env={}, opener=opener, builder=builder,
+        documents_builder=builder)
     assert code == 1
     for name in ["BUNNY_DATA_STORAGE_ZONE", "BUNNY_DATA_STORAGE_KEY",
                  "BUNNY_DOCUMENTS_STORAGE_ZONE", "BUNNY_DOCUMENTS_STORAGE_KEY"]:
@@ -891,7 +898,7 @@ def test_data_build_runs_before_status_check_and_is_injectable(tmp_path, capsys)
     doc_target = tmp_path / "doc-target"
     code, out, err = run_main(
         capsys, ["documents", "--target", f"local:{doc_target}", "--dry-run", "--root", str(root)],
-        builder=no_build)
+        builder=no_build, documents_builder=lambda r: None)
     assert code == 0, err
 
 
@@ -926,7 +933,9 @@ def test_gitignored_archive_is_listed_and_not_deleted_when_zone_has_it(tmp_path)
     }
     zone = MemoryZone(
         "documents", manifest=manifest_for("documents", head(root), files))
-    plan = deploy_site.plan_deployment(root, ["documents"], {"documents": zone})
+    plan = deploy_site.plan_deployment(
+        root, ["documents"], {"documents": zone},
+        documents_builder=lambda r: None)
 
     assert plan.refusals == []
     part = plan.parts[0]
@@ -952,7 +961,8 @@ def test_missing_archive_stops_before_any_write(tmp_path, part):
 
     with pytest.raises(site_files.SiteFilesError) as exc:
         deploy_site.plan_deployment(
-            root, parts, zones, builder=write_built)
+            root, parts, zones, builder=write_built,
+            documents_builder=lambda r: None)
 
     message = str(exc.value)
     assert "public/documents/doc-a/bundle.tar.gz" in message
@@ -967,7 +977,9 @@ def test_documents_plan_does_not_require_data_built_files(tmp_path):
     root = make_repo(tmp_path, documents_fixture())
     assert not (root / site_files.BUILT_FILES[0]).exists()
     zone = MemoryZone("documents")
-    plan = deploy_site.plan_deployment(root, ["documents"], {"documents": zone})
+    plan = deploy_site.plan_deployment(
+        root, ["documents"], {"documents": zone},
+        documents_builder=lambda r: None)
 
     assert plan.refusals == []
     part = plan.parts[0]
@@ -1005,7 +1017,7 @@ def test_all_orders_documents_before_data(tmp_path, capsys):
     target = tmp_path / "target"
     code, out, err = run_main(
         capsys, ["all", "--target", f"local:{target}", "--dry-run", "--root", str(root)],
-        builder=write_built)
+        builder=write_built, documents_builder=lambda r: None)
     assert code == 0, err
     assert out.index("documents:") < out.index("data:")
 
@@ -1022,7 +1034,8 @@ def test_bunny_key_absent_from_output(tmp_path, capsys):
     }
     code, out, err = run_main(
         capsys, ["documents", "--target", "bunny", "--dry-run", "--root", str(root)],
-        env=env, opener=opener_manifest_absent(calls))
+        env=env, opener=opener_manifest_absent(calls),
+        documents_builder=lambda r: None)
     assert code == 0, err
     assert key not in out + err
 
@@ -1030,7 +1043,8 @@ def test_bunny_key_absent_from_output(tmp_path, capsys):
     calls = []
     code, out, err = run_main(
         capsys, ["documents", "--target", "bunny", "--dry-run", "--root", str(root)],
-        env=env, opener=opener_manifest_absent(calls))
+        env=env, opener=opener_manifest_absent(calls),
+        documents_builder=lambda r: None)
     assert code == 1
     assert key not in out + err
 
@@ -1132,6 +1146,7 @@ def fixed_clock():
 def publish_plan(root, parts, zones, *, purger=None, clock=fixed_clock,
                  workers=1, lines=None, warnings=None, **plan_kw):
     plan_kw.setdefault("built_files", ())
+    plan_kw.setdefault("documents_builder", lambda r: None)
     plan = deploy_site.plan_deployment(root, parts, zones, **plan_kw)
     assert plan.refusals == []
     out = [] if lines is None else lines
@@ -1522,14 +1537,14 @@ def test_allow_older_commit_publishes_the_older_commit_files(tmp_path, capsys):
 
     code, out, err = run_main(
         capsys, ["documents", "--target", f"local:{target}", "--root", str(root)],
-        env={})
+        env={}, documents_builder=lambda r: None)
     assert code == 1
     assert (target / "documents/documents/a.json").read_bytes() == b"B"
 
     code, out, err = run_main(
         capsys, ["documents", "--target", f"local:{target}",
                  "--allow-older-commit", "--root", str(root)],
-        env={})
+        env={}, documents_builder=lambda r: None)
     assert code == 0, err
     assert (target / "documents/documents/a.json").read_bytes() == b"A"
     manifest = json.loads(
@@ -1548,7 +1563,7 @@ def test_documents_publish_never_touches_data_zone(tmp_path):
     purger = FakePurger()
     plan = deploy_site.plan_deployment(
         root, ["documents"], {"documents": docs, "data": data},
-        built_files=())
+        built_files=(), documents_builder=lambda r: None)
     assert plan.refusals == []
     data_before = data.manifest
     data_files_before = dict(data.files)
@@ -1574,7 +1589,7 @@ def test_all_refusal_in_either_part_writes_to_neither(tmp_path, capsys, bad_part
     target = tmp_path / "target"
     code, out, err = run_main(
         capsys, ["all", "--target", f"local:{target}", "--root", str(root)],
-        env={}, builder=write_built)
+        env={}, builder=write_built, documents_builder=lambda r: None)
     assert code == 1
     assert "content type" in err
     assert not target.exists()
@@ -1678,7 +1693,8 @@ def test_bunny_publish_requires_purge_key_and_valid_base_before_any_request(
     code, out, err = run_main(
         capsys, ["documents", "--target", "bunny", "--dry-run",
                  "--root", str(root)],
-        env=storage_env, opener=opener_manifest_absent(plan_calls))
+        env=storage_env, opener=opener_manifest_absent(plan_calls),
+        documents_builder=lambda r: None)
     assert code == 0, err
 
 
@@ -1698,7 +1714,7 @@ def test_full_local_publish_through_main_without_github_env(
     code, out, err = run_main(
         capsys, ["all", "--target", f"local:{target}", "--root", str(root),
                  "--workers", "2"],
-        env=env, builder=write_built)
+        env=env, builder=write_built, documents_builder=lambda r: None)
     assert code == 0, err
     assert (target / "documents/documents/a.json").read_bytes() == b"a"
     assert (target / "data/index.html").read_bytes() == b"home"
@@ -1714,7 +1730,7 @@ def test_full_local_publish_through_main_without_github_env(
 
     code, out, err = run_main(
         capsys, ["all", "--target", f"local:{target}", "--root", str(root)],
-        env=env, builder=write_built)
+        env=env, builder=write_built, documents_builder=lambda r: None)
     assert code == 0, err
     assert "nothing to do" in out
     assert "uploaded 0" in out
@@ -1730,7 +1746,7 @@ def test_publish_failure_cli_exits_one_and_keeps_pending(tmp_path, capsys):
     (target / "documents/documents/a.json").mkdir(parents=True)
     code, out, err = run_main(
         capsys, ["documents", "--target", f"local:{target}", "--root", str(root)],
-        env={})
+        env={}, documents_builder=lambda r: None)
     assert code == 1
     assert "documents/a.json" in err
     manifest = json.loads(
@@ -1865,7 +1881,7 @@ def test_publish_interrupt_cli_exits_130_keeps_pending_and_repairs(
     monkeypatch.setattr(deploy_site.LocalZone, "put", interrupting_put)
     code, out, err = run_main(
         capsys, ["documents", "--target", f"local:{target}", "--root", str(root)],
-        env={})
+        env={}, documents_builder=lambda r: None)
     assert code == 130
     message = out + err
     assert "interrupted" in message.lower()
@@ -1879,7 +1895,7 @@ def test_publish_interrupt_cli_exits_130_keeps_pending_and_repairs(
 
     code, out, err = run_main(
         capsys, ["documents", "--target", f"local:{target}", "--root", str(root)],
-        env={})
+        env={}, documents_builder=lambda r: None)
     assert code == 0, err
     assert (target / "documents/documents/a.json").read_bytes() == b"a"
     final = json.loads(
@@ -1960,3 +1976,158 @@ def test_sources_do_not_mention_github_ci_variables():
         "src/lib/bunny_storage.py",
     ]:
         assert "GITHUB_" not in (root / rel).read_text(encoding="utf-8"), rel
+
+
+@pytest.mark.parametrize("part, expected", [
+    ("data", ["data"]),
+    ("documents", ["documents"]),
+    ("all", ["documents", "data"]),
+])
+def test_each_selected_part_runs_its_own_builder(tmp_path, part, expected):
+    root = make_repo(tmp_path, {
+        "public/index.html": "home",
+        "public/documents/a.json": "a",
+    })
+    parts = deploy_site.selected_parts(part)
+    calls = []
+
+    def data_builder(r):
+        calls.append(("data", r))
+
+    def documents_builder(r):
+        calls.append(("documents", r))
+
+    zones = {p: FakeZone(fail_on_write=True) for p in parts}
+    plan = deploy_site.plan_deployment(
+        root, parts, zones,
+        builder=data_builder,
+        documents_builder=documents_builder,
+        built_files=(),
+    )
+    assert [name for name, _ in calls] == expected
+    assert all(r == root for _, r in calls)
+    assert plan.refusals == []
+
+
+@pytest.mark.parametrize("failing", ["data", "documents"])
+def test_either_builder_failure_exits_one_without_writing_any_zone(
+        tmp_path, capsys, failing):
+    from src.lib.document_bundles import DocumentBundleError
+
+    files = documents_fixture()
+    files.update({
+        "public/documents/a.json": "a",
+        "public/index.html": "home",
+    })
+    root = make_repo(tmp_path, files, ignore=BUILT_IGNORE)
+    target = tmp_path / "target"
+    calls = []
+
+    def data_builder(r):
+        calls.append("data")
+        if failing == "data":
+            raise ValueError("FOI rows disagree")
+
+    def documents_builder(r):
+        calls.append("documents")
+        if failing == "documents":
+            raise DocumentBundleError("doc-a: built archive does not match index")
+
+    code, out, err = run_main(
+        capsys, ["all", "--target", f"local:{target}", "--root", str(root)],
+        env={}, builder=data_builder, documents_builder=documents_builder)
+    assert code == 1
+    assert calls
+    assert err.startswith("error: ")
+    assert "Traceback" not in err
+    assert not target.exists()
+    if failing == "data":
+        assert "FOI rows disagree" in err
+    else:
+        assert "doc-a: built archive does not match index" in err
+
+
+def test_broken_documents_index_reported_before_documents_builder_runs(
+        tmp_path, capsys):
+    root = make_repo(tmp_path, {"public/documents/index.json": "{not json"})
+    target = tmp_path / "target"
+    calls = []
+
+    def documents_builder(r):
+        calls.append(r)
+        raise AssertionError("builder must not run for a broken index")
+
+    code, out, err = run_main(
+        capsys, ["documents", "--target", f"local:{target}", "--root", str(root)],
+        env={}, documents_builder=documents_builder)
+    assert code == 1
+    assert calls == []
+    assert "public/documents/index.json" in err
+    assert "Traceback" not in err
+    assert not target.exists()
+
+
+def test_real_document_builder_publishes_archive_and_second_dry_run_is_clean(
+        tmp_path, capsys):
+    from src.lib import document_bundles as db
+
+    slug = "doc-a"
+    meta = {
+        "doc_slug": slug,
+        "title": "Fixture document",
+        "chapters": [{
+            "slug": "ch1",
+            "sections": [{
+                "slug": "s1",
+                "file": "sections/ch1/s1.html",
+                "assets": ["p001-f01.webp"],
+            }],
+        }],
+    }
+    loose = {
+        "meta.json": (json.dumps(meta, indent=2) + "\n").encode(),
+        "toc.json": b'{"toc":true}\n',
+        "llms.txt": b"# Fixture document\n",
+        "full.html": b"<!DOCTYPE html><html><body>full</body></html>\n",
+        "full.md": b"# Fixture document\n\nFull text.\n",
+    }
+    archive_only = {
+        "style.css": b"h1 { color: red; }\n",
+        "sections/ch1/s1.html": b"<p>one</p>\n",
+        "assets/p001-f01.webp": b"RIFFwebp\n",
+    }
+    bundle = db.build_bundle_bytes(sorted({**loose, **archive_only}.items()))
+    index = {
+        "documents": [{
+            "doc_slug": slug,
+            "bundle": f"{slug}/bundle.tar.gz",
+            "bundle_sha256": sha(bundle),
+            "bundle_bytes": len(bundle),
+        }],
+        "failed": [],
+    }
+    files = {"public/documents/index.json": json.dumps(index) + "\n"}
+    for rel, data in loose.items():
+        files[f"public/documents/{slug}/{rel}"] = data
+    for rel, data in archive_only.items():
+        files[f"pipelines/document_pipeline/bundle_assets/{slug}/{rel}"] = data
+    root = make_repo(
+        tmp_path, files, ignore=f"public/documents/{slug}/bundle.tar.gz\n")
+    archive_in_repo = root / "public/documents" / slug / "bundle.tar.gz"
+    assert not archive_in_repo.exists()
+    target = tmp_path / "target"
+
+    code, out, err = run_main(
+        capsys, ["documents", "--target", f"local:{target}", "--root", str(root)],
+        env={})
+    assert code == 0, err
+    assert archive_in_repo.read_bytes() == bundle
+    published = target / "documents" / "documents" / slug / "bundle.tar.gz"
+    assert published.read_bytes() == bundle
+
+    code, out, err = run_main(
+        capsys, ["documents", "--target", f"local:{target}", "--dry-run",
+                 "--root", str(root)], env={})
+    assert code == 0, err
+    assert "uploads: 0 files" in out
+    assert "deletes: 0 files" in out
