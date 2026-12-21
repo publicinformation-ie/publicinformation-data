@@ -21,6 +21,17 @@ Document archives SHALL NOT be committed. One documented command SHALL build all
 - **WHEN** a file needed for an archive is a Git LFS pointer
 - **THEN** the build fails and names the file
 
+### Requirement: Publishing includes every built file
+The publish SHALL treat every built file as part of the site, although git ignores it. It SHALL stop before its first write when a built file is missing.
+
+#### Scenario: Built file is missing
+- **WHEN** a publish starts and a document archive or combined motions file has not been built
+- **THEN** the publish fails, names the file, and neither uploads nor deletes anything
+
+#### Scenario: First publish after the change
+- **WHEN** the site is published for the first time after a file stops being committed
+- **THEN** that file is still served at its URL
+
 ### Requirement: Archive-only files are stored separately in LFS
 Files that are published only inside a document archive SHALL be committed as separate files in Git LFS, outside `public/`.
 

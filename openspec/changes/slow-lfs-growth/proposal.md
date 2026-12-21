@@ -19,7 +19,7 @@ LFS itself stays. The project adopted it to keep large generated files from bloa
 - Stop committing document archives. Commit the files that exist only inside them, mostly images, to LFS as separate files, and build the archives when publishing.
 - Stop committing the combined motions files for the current version, in both its version folder and `latest/`. Build them from the per-council CSVs, which are already in ordinary git.
 - Commit the combined motions files of a version once, when a newer version replaces it.
-- **One-time published change:** the rows in the combined motions files change order. No row or value changes.
+- **One-time published change:** the rows in the combined motions files change order. No row or value changes. The owner accepted this on 2026-12-21.
 
 **Not in this change:** removing LFS, moving other files out of LFS, rewriting history, or choosing a git host.
 
@@ -36,5 +36,5 @@ LFS itself stays. The project adopted it to keep large generated files from bloa
 - **LFS growth:** at December's pace, about 0.7 GB a month instead of 3.8 GB. The limit is then about seven months away. New documents and motions releases shorten this.
 - **Git size:** almost unchanged.
 - **Published URLs:** unchanged.
-- **Code:** `.gitattributes`, `.gitignore`, `publish_bundles`, `transform_motions.py`, `build_status.py`, `deploy_site.py`, the workflows, and a build script for each kind of file.
+- **Code:** `.gitattributes`, `.gitignore`, `publish_bundles`, `transform_motions.py`, `build_status.py`, `deploy_site.py`, `site_files.py`, `check_site_size.py`, the workflows, and a build script for each kind of file.
 - **Local use:** a fresh checkout must run the builds before anything reads these files. The web repo's document seed is one such reader.

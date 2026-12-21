@@ -13,7 +13,8 @@ Measured on 2026-12-21:
 - 555 committed archive versions total 2.6 GB. They contain 354 MB of distinct images and about 90 MB of distinct HTML, because most rebuilds repeat the images.
 - At HEAD, 252 MB of images and 11.5 MB of section HTML exist only inside archives. The other members are already committed beside them.
 - `public/latest/motions/` and `public/v3.1.0/motions/` hold identical combined files. LFS stores identical files once, so building only `latest/` would save nothing.
-- The per-council CSVs contain exactly the same 53,519 rows as the combined CSV, in a different order.
+- The per-council CSVs contain exactly the same 53,519 rows as the combined CSV, in a different order. Every JSON-LD record was rebuilt from them with no mismatch: an empty cell always means the field is absent, `public_body_id` is an integer, and `@type` is always `mot:Motion`. Council, meeting date and motion id together are unique.
+- `list_site_files` in `src/lib/site_files.py` skips gitignored files unless they are in `BUILT_FILES`. `scripts/build_foi_combined.py` is the only build that `deploy_site.py`, CI and the Pages workflow run today.
 
 ## Goals / Non-Goals
 
@@ -38,8 +39,13 @@ The per-council CSVs become the source for the combined files, as the per-body f
 
 A combined motions version is about 77 MB. It was rewritten many times in December, so this removes almost all of its growth.
 
-### 4. Fixed row order
-The build sorts by council, meeting date, then motion id, the order the per-council files already use. The current order cannot be recovered from those files. Keeping it would need an extra committed order file that changes with every update.
+### 4. Built files must be registered before they are gitignored
+A gitignored file that is not registered as built disappears from the publish list, so the next publish would delete it from the live site. The 10% deletion guard would not stop this: 49 archives are about 2% of the documents zone.
+
+`BUILT_FILES` is a fixed list for the `data` part only. It needs to cover both parts, take the archive paths from `documents/index.json`, and include the four current motions files. A registered file that is missing must stop the publish, as it does for FOI today. Registration ships in the same PR as the gitignore rule.
+
+### 5. Fixed row order
+The build sorts by council, meeting date, then motion id, the order the per-council files already use. The current order cannot be recovered from those files. Keeping it would need an extra committed order file that changes with every update. The owner accepted the one-time change on 2026-12-21.
 
 ### Alternatives rejected
 - **Remove LFS:** brings back the large diffs and history growth that LFS was adopted to prevent. Hiding diffs with git attributes does not stop the history growth.
@@ -48,8 +54,9 @@ The build sorts by council, meeting date, then motion id, the order the per-coun
 
 ## Risks / Trade-offs
 
+- **[A publish deletes archives or motions files]** → Decision 4, with a test for each, and a dry run showing no deletions before each merge.
 - **[A reader finds a file missing locally]** → Setup instructions and error messages name the build commands. Tests and `build_status.py` run after the builds in CI.
-- **[Null and empty values differ between CSV and JSON-LD]** → Compare every record before switching. If a value cannot be recovered from the CSV, stop.
+- **[Null and empty values differ between CSV and JSON-LD]** → None do today. The build test compares every record, and `transform_motions.py` fails if a motion has an empty string that the CSV cannot represent.
 - **[`dct:modified` changes on every build]** → Update it only when a per-council file changes, as FOI does.
 - **[LFS storage still grows]** → Record it after each stage. Review at 8 GB.
 - **[A future git host]** → It must support LFS, with room for about 6 GB if the full history moves.
@@ -60,4 +67,4 @@ Two PRs that do not depend on each other: archives first, then motions. Each mus
 
 ## Open Questions
 
-- Does the owner accept the one-time change of row order in the combined motions files? Stage 2 waits for this. Stage 1 does not.
+None. The owner approved both stages on 2026-12-21. Task 1.1 can still send the archive design back to the owner.
