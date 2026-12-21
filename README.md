@@ -340,7 +340,7 @@ The canonical schema is defined in [`public/schema.sql`](public/schema.sql).
 
 ## Publishing
 
-`data.publicinformation.ie` is served by GitHub Pages from the `public/` directory, deployed by the `deploy-pages.yml` workflow: every push to `main` that touches `public/**` uploads `public/` as a Pages artifact and deploys it (a manual `workflow_dispatch` run deploys on demand). The custom domain is set in the repo's Settings → Pages (source "GitHub Actions"), which requires the repository to be public. Review the generated public-data diff before merging to `main`, since merging is what publishes. See [`AGENTS.md`](AGENTS.md#pages-publishing) for details.
+`data.publicinformation.ie` is served by Bunny. Every push to `main` that touches `public/**`, or a manual `workflow_dispatch`, runs `deploy-bunny.yml`, which publishes `public/` to Bunny storage and purges the changed URLs. Settings, credentials and rollback are in [`HOSTING.md`](HOSTING.md). GitHub Pages still deploys the same tree in parallel via `deploy-pages.yml` until it is retired. Review the generated public-data diff before merging to `main`, since merging is what publishes. See [`AGENTS.md`](AGENTS.md#data-site-hosting) for details.
 
 Hosting policy: this project prefers EU-based service providers — GitHub is a deliberate, temporary interim host. See [`AGENTS.md`](AGENTS.md#hosting--service-providers) for the full policy.
 

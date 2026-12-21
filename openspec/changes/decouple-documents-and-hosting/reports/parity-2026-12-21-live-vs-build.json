@@ -1,0 +1,11 @@
+{
+  "reference": "build",
+  "candidate": "https://data.publicinformation.ie",
+  "commit": "ac8ad61fb41471c9bba543fe7ebc7bac30f753af",
+  "started_at": "2026-12-21T12:10:15Z",
+  "only": null,
+  "files_checked": 3159,
+  "differences": [],
+  "counts": {},
+  "type_counts": []
+}

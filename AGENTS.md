@@ -303,7 +303,7 @@ Before running a live pipeline:
 4. Prefer a scoped run and include `--stop-on-error`.
 5. Review generated diffs and error counts before committing or publishing.
 
-Full pipeline runs can modify many generated artifacts. They may also consume API quota and update the local or remote database. Do not merge a `public/` change to `main` until the generated public-data diff has been reviewed — merging is what publishes (see `## Pages publishing` below).
+Full pipeline runs can modify many generated artifacts. They may also consume API quota and update the local or remote database. Do not merge a `public/` change to `main` until the generated public-data diff has been reviewed — merging is what publishes (see `## Data site hosting` below).
 
 ## Subagent Dispatch (cost control)
 
@@ -351,9 +351,9 @@ A step's `override.json` holds manually-curated records marked `"source_method":
 
 UptimeRobot monitors the domain (an HTTP(s) keyword monitor on a real dataset artifact plus an SSL monitor) — see the spec's monitoring section; the hosting itself stays temporary pending an EU alternative.
 
-## Pages publishing
+## Data site hosting
 
-`data.publicinformation.ie` is served by GitHub Pages from a `public/` artifact published by `.github/workflows/deploy-pages.yml`: pushes to `main` touching `public/**` deploy automatically, and `workflow_dispatch` deploys on demand. Repo Settings → Pages must use source "GitHub Actions" with custom domain `data.publicinformation.ie`, which requires the repository to be public.
+`data.publicinformation.ie` is served by Bunny, from the `public/` tree published by `.github/workflows/deploy-bunny.yml` on pushes to `main` touching `public/**` and by manual dispatch. Settings, credentials and rollback are in [HOSTING.md](HOSTING.md). GitHub Pages still deploys the same `public/` tree in parallel via `.github/workflows/deploy-pages.yml` until it is retired; Repo Settings → Pages must use source "GitHub Actions" with custom domain `data.publicinformation.ie`, which requires the repository to be public.
 
 Large data files are stored with Git LFS: run `git lfs install` once per clone (`GIT_LFS_SKIP_SMUDGE=1` for code-only clones), and `git lfs pull` before running tests that read `pipelines/**/eval/input.json` (those tests fail with a JSON decode error on a pointer file). CI and deploy checkouts use `lfs: true` so the Pages artifact contains materialized bytes, not pointers.
 
@@ -403,7 +403,7 @@ Bump `owl:versionInfo` by hand only for a breaking (MAJOR) or additive (MINOR) c
 | FOI database upload | `.env.admin` for remote libSQL; otherwise local `local.db` fallback |
 | FOI evaluation | Optional provider credentials and model settings; may incur LLM cost |
 | Document discovery/fetch | Network access to download PDFs listed in `documents.yml`; cached PDFs are reused where possible |
-| Pages publishing | Publishes a `public/` artifact via the deploy workflow; merge to `main` only after reviewing `public/` changes |
+| Publishing and hosting | Bunny serves `data.publicinformation.ie`; merge to `main` only after reviewing `public/` changes. Pages still deploys in parallel until retired. See [HOSTING.md](HOSTING.md) |
 
 ## Data Quality and Artifacts
 
