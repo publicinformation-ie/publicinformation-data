@@ -49,9 +49,13 @@ They are stored in the GitHub environment `data-site`, which only `main` can use
 
 **To replace one:** reset the zone password, or create a new scoped key and delete the old one. Then update the GitHub environment and the password manager. Scoped keys expire, so note the date.
 
+## Automated publish
+
+`.github/workflows/deploy-bunny.yml` publishes `public/` to Bunny. It runs on every merge to `main` that touches `public/`, and can be started by hand with `gh workflow run deploy-bunny.yml --ref main`. It checks out full history and the LFS files, installs the build requirements, then runs `python scripts/deploy_site.py all --target bunny` with the environment's secrets and `SITE_BASE_URL`, which builds the FOI combined files, uploads both parts, purges and deletes. Runs queue and are never cancelled. Until the DNS switch, `SITE_BASE_URL` is the `b-cdn.net` address, so it publishes there while Pages still serves the live site.
+
 ## Publish by hand
 1. Check out the commit to publish, with full history and LFS files (`git lfs pull`).
-2. If an automated publish exists, pause it, so two runs do not overlap.
+2. An automated publish runs on every merge that touches `public/`, so pause overlapping manual runs.
 3. Set the variables above in your shell.
 4. Run `uv run python scripts/deploy_site.py all --target bunny --dry-run`, then the same command without `--dry-run`.
 
