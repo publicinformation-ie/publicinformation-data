@@ -242,10 +242,12 @@ _NOT_IN_COMBINED = {"kildare"}
 
 def test_committed_split_files_match_the_combined_dataset():
     import json
-    combined = json.loads(Path("public/latest/motions/motions.jsonld").read_text())["@graph"]
     by_body = {}
-    for r in combined:
-        by_body.setdefault(r["public_body_id"], []).append(r)
+    for source in sorted(Path("public/latest/motions/bodies").glob("*.csv")):
+        with source.open(newline="", encoding="utf-8") as fh:
+            for row in csv.DictReader(fh):
+                record = record_from_csv_row(row)
+                by_body.setdefault(record["public_body_id"], []).append(record)
     checked = 0
     for path in sorted(Path("public/motions").glob("*.json")):
         if path.stem in {"index"} | _NOT_IN_COMBINED:
@@ -255,7 +257,8 @@ def test_committed_split_files_match_the_combined_dataset():
                            and k not in ("public_body_slug", "public_body_name")}
         want = [{k: v for k, v in r.items() if k not in ("@id", "@type", "public_body")}
                 for r in by_body[split["public_body_id"]]]
-        assert [strip(m) for m in split["motions"]] == want, path.name
+        assert (sorted((strip(m) for m in split["motions"]), key=lambda m: m["motion_id"])
+                == sorted(want, key=lambda m: m["motion_id"])), path.name
         checked += 1
     assert checked >= 1
 

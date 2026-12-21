@@ -94,8 +94,9 @@ def test_every_missingness_enum_value_has_a_binding(committed):
 def test_value_check_catches_a_value_outside_the_scheme(vocabs, tmp_path):
     # a scheme binding on a field whose data holds a value the scheme lacks must be reported
     repo = tmp_path
-    (repo / "public/latest/motions").mkdir(parents=True)
-    (repo / "public/latest/motions/motions.csv").write_text("status\ncarried\nbogus\n", encoding="utf-8")
+    bodies = repo / "public/latest/motions/bodies"
+    bodies.mkdir(parents=True)
+    (bodies / "a-council.csv").write_text("status\ncarried\nbogus\n", encoding="utf-8")
     problems = sb.value_problems(repo, one(), vocabs)
     assert len(problems) == 1 and "'bogus'" in problems[0]
 

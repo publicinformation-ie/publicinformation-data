@@ -212,7 +212,11 @@ def covered_repo(tmp_path, *, held=True):
     make_ran(tmp_path, "x_pipeline")
     add_file(tmp_path, "latest/ds/ds.csv", "id,d\n1,2026-11-07\n")
     add_file(tmp_path, "latest/public-bodies/public-bodies.csv", BODIES)
-    add_file(tmp_path, "latest/motions/motions.csv", "public_body\nu/1\nu/1\nu/4\n")
+    add_file(tmp_path, "latest/motions/manifest.json", json.dumps({"files": [
+        {"kind": "body", "public_body": "u/1", "row_count": 2},
+        {"kind": "municipal_district", "public_body": "u/1", "row_count": 1},
+        {"kind": "body", "public_body": "u/4", "row_count": 1},
+    ]}))
     if held:
         hb = tmp_path / bs.HELD_BACK
         hb.parent.mkdir(parents=True, exist_ok=True)
@@ -230,6 +234,15 @@ def test_motions_style_coverage_values(tmp_path):
     assert cov["held"] == 3 and cov["held_basis"] == "held bodies and files"  # 1 body + 2 files
     assert cov["withheld"] == 0 and cov["withheld_basis"] == "no withheld stage"
     assert cov["null_reason"] is None and cov["held_null_reason"] is None
+
+
+def test_motions_coverage_reads_manifest_not_combined_csv(tmp_path):
+    repo = covered_repo(tmp_path)
+    assert not (repo / "public/latest/motions/motions.csv").exists()
+    assert bs.counter_motions_authorities(repo) == (1, None)
+    (repo / "public/latest/motions/manifest.json").unlink()
+    value, reason = bs.counter_motions_authorities(repo)
+    assert value is None and "manifest.json" in reason
 
 
 def test_missing_hold_list_gives_null_with_reason_not_zero(tmp_path):
@@ -448,7 +461,9 @@ def test_verify_flags_changed_coverage_and_dead_limitation_url(tmp_path):
     repo = covered_repo(tmp_path)
     bs.write_status(repo, NOW)
     assert bs.verify_status(repo) == []
-    add_file(repo, "latest/motions/motions.csv", "public_body\nu/1\nu/3\n")
+    add_file(repo, "latest/motions/manifest.json", json.dumps({"files": [
+        {"kind": "body", "public_body": "u/4", "row_count": 1},
+    ]}))
     assert any("coverage differs" in p for p in bs.verify_status(repo))
     write_spec(repo, SINGLE.split("    coverage:")[0] + COVERED.replace("known_limitations: []", 'known_limitations: [{title: t, url: "https://data.publicinformation.ie/nope.md"}]'))
     assert any("has no file in public/" in p for p in bs.verify_status(repo))

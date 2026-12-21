@@ -100,6 +100,16 @@ def test_resolve_files_unmatched_glob_raises(tmp_path):
         resolve_files(tmp_path, spec_for(files=["latest/missing/*.csv"]))
 
 
+def test_resolve_files_missing_built_file_names_the_build_command(tmp_path):
+    _files(tmp_path, "latest/motions/README.md")
+    with pytest.raises(ValueError) as exc:
+        resolve_files(tmp_path, spec_for(files=["latest/motions/*"]))
+    message = str(exc.value)
+    assert "public/latest/motions/motions.csv" in message
+    assert "scripts/build_motions_combined.py" in message
+    assert "public/latest/motions/motions.jsonld" in message
+
+
 def test_resolve_files_dedups_and_skips_dirs(tmp_path):
     _files(tmp_path, "latest/x/a.txt", "latest/x/sub/b.txt")
     got = resolve_files(tmp_path, spec_for(files=["latest/x/**/*", "latest/x/a.txt"]))

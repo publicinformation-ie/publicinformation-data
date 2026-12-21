@@ -228,6 +228,13 @@ def test_built_files_for_data_returns_the_fixed_list(tmp_path):
     repo = _repo(tmp_path)
     assert site_files.built_files_for(repo, ["data"]) == site_files.BUILT_FILES
     assert site_files.built_files_for(repo, []) == ()
+    motions = {
+        "public/v3.1.0/motions/motions.csv",
+        "public/v3.1.0/motions/motions.jsonld",
+        "public/latest/motions/motions.csv",
+        "public/latest/motions/motions.jsonld",
+    }
+    assert motions <= set(site_files.BUILT_FILES)
 
 
 def test_built_files_for_documents_reads_archives_from_index(tmp_path):
@@ -348,3 +355,48 @@ def test_gitignored_document_archive_is_listed_only_when_indexed(tmp_path):
     assert "documents/ghost/bundle.tar.gz" not in listing.files
     assert "documents/ghost/bundle.tar.gz" in listing.excluded
     assert "documents/doc-a/bundle.tar.gz" not in listing.excluded
+
+
+@pytest.mark.parametrize("rel, command", [
+    ("public/foi-disclosures.json", "scripts/build_foi_combined.py"),
+    ("public/latest/foi-disclosures/foi-disclosures.xlsx",
+     "scripts/build_foi_combined.py"),
+    ("public/v3.1.0/motions/motions.csv", "scripts/build_motions_combined.py"),
+    ("public/v3.1.0/motions/motions.jsonld", "scripts/build_motions_combined.py"),
+    ("public/latest/motions/motions.csv", "scripts/build_motions_combined.py"),
+    ("public/latest/motions/motions.jsonld", "scripts/build_motions_combined.py"),
+    ("public/documents/doc-a/bundle.tar.gz",
+     "scripts/build_document_bundles.py"),
+])
+def test_missing_built_file_names_its_build_command(tmp_path, rel, command):
+    repo = _repo(tmp_path)
+    _write(repo, "public/index.html", "home")
+    _commit_all(repo)
+
+    with pytest.raises(site_files.SiteFilesError) as exc:
+        site_files.list_site_files(repo, built_files=(rel,))
+
+    message = str(exc.value)
+    assert rel in message
+    assert command in message
+
+
+def test_ignored_motions_files_are_listed_as_built(tmp_path):
+    repo = _repo(tmp_path)
+    _write(repo, ".gitignore",
+           "\n".join(site_files.BUILT_FILES) +
+           "\npublic/documents/doc-a/bundle.tar.gz\n")
+    _write(repo, "public/index.html", "home")
+    _add_documents(repo, ("doc-a",))
+    _commit_all(repo)
+    for rel in site_files.BUILT_FILES:
+        _write(repo, rel, "x\n")
+    motions = [rel for rel in site_files.BUILT_FILES if "/motions/" in rel]
+    assert len(motions) == 4
+
+    listing = site_files.list_site_files(repo)
+
+    for rel in motions:
+        site = rel[len("public/"):]
+        assert site in listing.files
+        assert site not in listing.excluded

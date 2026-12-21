@@ -40,6 +40,13 @@ def _csv_records(slug: str, basename: str) -> int:
     if slug == "foi-disclosures":
         # The CSV is a built (uncommitted) form; count the committed per-body rows.
         return len(load_parts(REPO_ROOT / "public" / "latest" / slug / "bodies"))
+    if slug == "motions":
+        # The CSV is a built (uncommitted) form; count the committed per-council rows.
+        total = 0
+        for path in sorted((REPO_ROOT / "public/latest/motions/bodies").glob("*.csv")):
+            with path.open(newline="", encoding="utf-8") as fh:
+                total += sum(1 for _ in csv.DictReader(fh))
+        return total
     path = REPO_ROOT / "public" / "latest" / slug / basename
     with path.open(newline="", encoding="utf-8") as fh:
         return sum(1 for _ in csv.DictReader(fh))

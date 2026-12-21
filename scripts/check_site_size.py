@@ -26,14 +26,10 @@ def check(root, limit=DEFAULT_LIMIT):
         raise SiteSizeError(str(exc)) from None
     missing = [rel for rel in built_files if not (root / rel).is_file()]
     if missing:
-        details = []
-        for rel in missing:
-            command = ("scripts/build_document_bundles.py"
-                       if site_files.part_of(rel[len("public/"):]) == "documents"
-                       else "scripts/build_foi_combined.py")
-            details.append(f"{rel} (run `python {command}`)")
         raise SiteSizeError(
-            "missing built file(s): " + "; ".join(details))
+            "missing built file(s): "
+            + "; ".join(site_files.missing_built_file_hint(rel)
+                        for rel in missing))
 
     public = root / "public"
     total = 0

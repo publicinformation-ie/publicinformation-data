@@ -16,11 +16,27 @@ HUB = PUBLIC_DIR / "README.md"
 
 
 def _dataset_slugs() -> list[str]:
-    return sorted(p.name for p in LATEST_DIR.iterdir() if p.is_dir())
+    from src.lib.site_files import BUILT_FILES
+
+    disk = {p.name for p in LATEST_DIR.iterdir() if p.is_dir()}
+    built = {
+        rel[len("public/latest/"):].split("/", 1)[0]
+        for rel in BUILT_FILES if rel.startswith("public/latest/")
+    }
+    return sorted(disk | built)
 
 
 def _csv_basenames(slug: str) -> list[str]:
-    return sorted(p.name for p in (LATEST_DIR / slug).glob("*.csv"))
+    from src.lib.site_files import BUILT_FILES
+
+    names = {p.name for p in (LATEST_DIR / slug).glob("*.csv")}
+    prefix = f"public/latest/{slug}/"
+    for rel in BUILT_FILES:
+        if rel.startswith(prefix):
+            rest = rel[len(prefix):]
+            if "/" not in rest and rest.endswith(".csv"):
+                names.add(rest)
+    return sorted(names)
 
 
 def test_every_latest_dataset_csv_is_linked_from_get_the_data():
