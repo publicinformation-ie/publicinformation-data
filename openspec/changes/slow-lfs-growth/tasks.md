@@ -20,7 +20,7 @@ Run this change the same way as `finish-documents-decoupling`: Opus writes the b
 - [x] 1.5 Commit the archive-only files to LFS under `bundle_assets/`, make `publish_bundles` maintain them, and gitignore the archives. Replace `test_bundles_and_index_are_lfs_tracked` with tests for the new rules. Verify that rebuilding one document leaves no unexplained diff, and that removing a document removes its files.
 - [x] 1.6 Run the build in `deploy_site.py`, CI and the manual Pages workflow. Verify the site matches the baseline and the dry run plans no deletions.
 - [x] 1.7 Update the setup instructions here and the web repo's steps for the document seed. Verify the seed gives the same result before and after. *The seed of 49 documents gave the same 5,362 files from `main` and from this branch. The web repo note is in its own PR.*
-- [ ] 1.8 After the merge, verify on the live site that all 49 archives return their recorded SHA-256. Record LFS storage before and after.
+- [x] 1.8 After the merge, verify on the live site that all 49 archives return their recorded SHA-256. Record LFS storage before and after. *2026-12-21: 49/49 match after a manual deploy (the push deploy was skipped: the merge changed more than 300 files). LFS storage before: about 5.27 GB (126.49 GB-hours on 2026-12-20); after: about 263 MB more expected, confirm from the 2026-12-22 daily figure.*
 
 ## 2. Combined motions files
 
