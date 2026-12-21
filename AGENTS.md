@@ -357,6 +357,8 @@ UptimeRobot monitors the domain (an HTTP(s) keyword monitor on a real dataset ar
 
 Large data files are stored with Git LFS: run `git lfs install` once per clone (`GIT_LFS_SKIP_SMUDGE=1` for code-only clones), and `git lfs pull` before running tests that read `pipelines/**/eval/input.json` (those tests fail with a JSON decode error on a pointer file). CI and deploy checkouts use `lfs: true` so the Pages artifact contains materialized bytes, not pointers.
 
+GitHub Pages caps a published site at 1 GB. `scripts/check_site_size.py` fails CI and the deploy before the limit is reached, and also fails when a combined FOI form is missing or a file is still a Git LFS pointer. Locally, run `uv run python scripts/build_foi_combined.py && uv run python scripts/check_site_size.py` after building. The guard goes away when GitHub Pages is retired.
+
 FOI disclosure data is ordinary git, not LFS: the per-body files `public/latest/foi-disclosures/bodies/<public_body_id>.ndjson`, `public/disclosure-files.json` and the `transform_disclosure_files` output (see `.gitattributes`; a test fails if a committed FOI file passes 45 MB). The combined JSON/CSV/JSON-LD/XLSX and `bodies/manifest.json` are gitignored and built from the per-body files by `scripts/build_foi_combined.py`, which `export_status`, `deploy-pages.yml` and CI run. Climate Action Plan annexes are a gitignored cache verified against the `sha256` in `documents.yml`.
 
 ## FOI disclosures dataset
