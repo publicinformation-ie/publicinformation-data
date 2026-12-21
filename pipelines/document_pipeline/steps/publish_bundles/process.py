@@ -40,15 +40,12 @@ document whose companions differ from its cached entry.
 from __future__ import annotations
 
 import argparse
-import gzip
 import hashlib
-import io
 from html import escape
 import json
 import re
 import shutil
 import sys
-import tarfile
 from datetime import datetime, timezone
 from pathlib import Path
 from typing import NoReturn
@@ -57,6 +54,11 @@ from markdownify import MarkdownConverter
 
 from documents import load_curated_roles, load_documents
 from lib.cli_utils import add_doc_arg
+from lib.document_bundles import (
+    _UNSAFE_ARCNAME,
+    _assert_safe_arcname,
+    build_bundle_bytes,
+)
 from lib.file_utils import (IncrementalWriter, append_error, append_errors, read_json,
                             retained_errors, write_json, write_status)
 from steps.assemble_html.cut import html_text, html_word_counts
@@ -152,7 +154,6 @@ a:hover { text-decoration: underline; }
 code { background: #f2f2f2; padding: 0.1em 0.35em; border-radius: 3px; }
 """
 
-_UNSAFE_ARCNAME = re.compile(r"(^/|(^|/)\.\.(/|$))")
 _FIGURE_ASSET_RE = re.compile(r"^p\d{3,4}-f\d{2}\.webp$")
 _HEADING_RE = re.compile(r"<(/?)h([1-6])(?=[\s>])")
 _CONVERTER_NAMES = {"marker": "Marker", "docling": "Docling"}
@@ -847,36 +848,6 @@ def bundle_entries(meta: dict, section_bodies: dict[str, str], asset_bytes: dict
     for name, data in asset_bytes.items():
         entries[f"assets/{name}"] = data
     return sorted(entries.items())
-
-
-def _assert_safe_arcname(name: str) -> None:
-    if _UNSAFE_ARCNAME.search(name):
-        raise ValueError(f"unsafe archive path (escapes the bundle): {name!r}")
-
-
-def build_bundle_bytes(entries: list[tuple[str, bytes]]) -> bytes:
-    """Deterministic `.tar.gz` bytes: every mutable TarInfo field pinned, and
-    a `mtime=0` gzip wrapper built by hand — `tarfile.open(mode="w:gz")`
-    embeds the current time in the gzip header, which would defeat the
-    reproducibility guarantee on every single run."""
-    tar_buffer = io.BytesIO()
-    with tarfile.open(fileobj=tar_buffer, mode="w", format=tarfile.GNU_FORMAT) as tar:
-        for name, data in entries:
-            _assert_safe_arcname(name)
-            info = tarfile.TarInfo(name=name)
-            info.size = len(data)
-            info.mtime = 0
-            info.uid = 0
-            info.gid = 0
-            info.uname = ""
-            info.gname = ""
-            info.mode = 0o644
-            tar.addfile(info, io.BytesIO(data))
-
-    gz_buffer = io.BytesIO()
-    with gzip.GzipFile(fileobj=gz_buffer, mode="wb", mtime=0, filename="") as gz:
-        gz.write(tar_buffer.getvalue())
-    return gz_buffer.getvalue()
 
 
 # --------------------------------------------------------------------------
