@@ -64,6 +64,8 @@ Separate from the curated datasets above, the pipeline also writes unversioned r
 | [`public/disclosure-files.json`](public/disclosure-files.json) | All discovered disclosure document URLs |
 | [`public/topics.json`](public/topics.json) | Topic groupings for FOI records |
 
+Document archives (`public/documents/<slug>/bundle.tar.gz`) are built from the loose document files and `pipelines/document_pipeline/bundle_assets/<doc_slug>/`, not committed: run `python scripts/build_document_bundles.py` (needs the Git LFS files present; no network). A fresh checkout has no archives; tests and the size check fail naming the missing archive and this command.
+
 These are regenerated automatically when the pipeline runs and are safe to use directly, but carry no versioning or schema guarantees — prefer the curated datasets above for stable programmatic use.
 
 ### Run the Pipeline Locally

@@ -355,11 +355,13 @@ UptimeRobot monitors the domain (an HTTP(s) keyword monitor on a real dataset ar
 
 `data.publicinformation.ie` is served by Bunny, from the `public/` tree published by `.github/workflows/deploy-bunny.yml` on pushes to `main` touching `public/**` and by manual dispatch. Settings, credentials and rollback are in [HOSTING.md](HOSTING.md). GitHub Pages no longer deploys automatically; `.github/workflows/deploy-pages.yml` runs only on manual dispatch as a rollback until it is retired in stage 4 of `openspec/changes/finish-documents-decoupling/`. Repo Settings → Pages must use source "GitHub Actions" with custom domain `data.publicinformation.ie`, which requires the repository to be public.
 
-Large data files are stored with Git LFS: run `git lfs install` once per clone (`GIT_LFS_SKIP_SMUDGE=1` for code-only clones), and `git lfs pull` before running tests that read `pipelines/**/eval/input.json` (those tests fail with a JSON decode error on a pointer file). CI, release and deploy workflows restore a cache of `.git/lfs/objects` keyed on the LFS file list, then run `git lfs pull`, so they download only changed objects.
+Large data files are stored with Git LFS: run `git lfs install` once per clone (`GIT_LFS_SKIP_SMUDGE=1` for code-only clones), and `git lfs pull` before running tests that read `pipelines/**/eval/input.json` (those tests fail with a JSON decode error on a pointer file). The document archive build (`scripts/build_document_bundles.py`) also needs the LFS files present and no network. CI, release and deploy workflows restore a cache of `.git/lfs/objects` keyed on the LFS file list, then run `git lfs pull`, so they download only changed objects.
 
-GitHub Pages caps a published site at 1 GB. `scripts/check_site_size.py` fails CI and the manual Pages deploy before the limit is reached, and also fails when a combined FOI form is missing or a file is still a Git LFS pointer. Locally, run `uv run python scripts/build_foi_combined.py && uv run python scripts/check_site_size.py` after building. The guard goes away when GitHub Pages is retired.
+GitHub Pages caps a published site at 1 GB. `scripts/check_site_size.py` fails CI and the manual Pages deploy before the limit is reached, and also fails when a combined FOI form or document archive is missing or a file is still a Git LFS pointer. Locally, run `uv run python scripts/build_foi_combined.py && uv run python scripts/build_document_bundles.py && uv run python scripts/check_site_size.py` after building. The guard goes away when GitHub Pages is retired.
 
 FOI disclosure data is ordinary git, not LFS: the per-body files `public/latest/foi-disclosures/bodies/<public_body_id>.ndjson`, `public/disclosure-files.json` and the `transform_disclosure_files` output (see `.gitattributes`; a test fails if a committed FOI file passes 45 MB). The combined JSON/CSV/JSON-LD/XLSX and `bodies/manifest.json` are gitignored and built from the per-body files by `scripts/build_foi_combined.py`, which `export_status`, the deploy workflows and CI run. Climate Action Plan annexes are a gitignored cache verified against the `sha256` in `documents.yml`.
+
+Document archives `public/documents/<doc_slug>/bundle.tar.gz` are also gitignored and built by `scripts/build_document_bundles.py` from the committed loose files and `pipelines/document_pipeline/bundle_assets/<doc_slug>/` (LFS); it needs the LFS files present and no network. A fresh checkout has no archives: tests, the size check and the publish fail naming the missing `bundle.tar.gz` and this command.
 
 ## FOI disclosures dataset
 
@@ -386,6 +388,7 @@ Bump `owl:versionInfo` by hand only for a breaking (MAJOR) or additive (MINOR) c
 | Publish site to Bunny (normal manual publish) | `gh workflow run deploy-bunny.yml --ref main` |
 | Manual Pages rollback deploy (workflow_dispatch) | `gh workflow run deploy-pages.yml --ref main` (or the Actions tab → Deploy Pages → Run workflow) |
 | One-time LFS setup | `git lfs install` |
+| Build document archives (needs LFS files; no network) | `uv run python scripts/build_document_bundles.py` |
 | Run activetravel_pipeline | `uv run python pipelines/activetravel_pipeline/process.py pipelines/activetravel_pipeline --force --stop-on-error` |
 | Triage activetravel_pipeline | `uv run python pipelines/activetravel_pipeline/status.py --all` |
 | Inspect consolidated output | `python3 -c "import json; d=json.load(open('pipelines/foi_pipeline/steps/export_status/output.json')); print(f'Bodies: {len(d[\"public_bodies\"])}')"` |

@@ -235,9 +235,23 @@ def _mass_delete_refusal(part, delete_count, remote_count):
     return None
 
 
-def _default_builder(root):
+def _default_data_builder(root):
     from scripts import build_foi_combined
     return build_foi_combined.build(root)
+
+
+def _default_documents_builder(root):
+    from src.lib import document_bundles
+    return document_bundles.build(root)
+
+
+def _run_builder(part, builder, root):
+    try:
+        builder(root)
+    except (DeployError, site_files.SiteFilesError):
+        raise
+    except Exception as exc:
+        raise DeployError(f"{part} build failed: {exc}") from None
 
 
 def plan_deployment(
@@ -246,6 +260,7 @@ def plan_deployment(
     zones,
     *,
     builder=None,
+    documents_builder=None,
     built_files=None,
     allow_uncommitted=False,
     allow_older_commit=False,
@@ -260,10 +275,16 @@ def plan_deployment(
         if part not in zones:
             raise DeployError(f"no zone for part {part}")
     if built_files is None:
-        built_files = site_files.BUILT_FILES if "data" in parts else ()
+        built_files = site_files.built_files_for(root, parts)
 
+    if "documents" in parts:
+        _run_builder(
+            "documents",
+            documents_builder or _default_documents_builder,
+            root,
+        )
     if "data" in parts:
-        (builder or _default_builder)(root)
+        _run_builder("data", builder or _default_data_builder, root)
 
     refusals = []
     changed = _changed_public_paths(root)
@@ -397,7 +418,8 @@ def format_plan(plan, details=True):
     return "\n".join(lines)
 
 
-def main(argv=None, *, env=None, builder=None, opener=None, clock=None):
+def main(argv=None, *, env=None, builder=None, documents_builder=None,
+         opener=None, clock=None):
     ap = argparse.ArgumentParser(description=(__doc__ or "").split("\n")[0])
     ap.add_argument("part", choices=["data", "documents", "all"])
     ap.add_argument("--target", required=True, help="bunny | local:<dir>")
@@ -431,6 +453,7 @@ def main(argv=None, *, env=None, builder=None, opener=None, clock=None):
         plan = plan_deployment(
             Path(args.root), parts, zones,
             builder=builder,
+            documents_builder=documents_builder,
             allow_uncommitted=args.allow_uncommitted,
             allow_older_commit=args.allow_older_commit,
             allow_mass_delete=args.allow_mass_delete,

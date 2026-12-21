@@ -11,6 +11,14 @@ sys.path[:0] = [str(REPO_ROOT / "pipelines" / "document_pipeline"), str(REPO_ROO
 
 INDEX = REPO_ROOT / "public" / "documents" / "index.json"
 TTL = REPO_ROOT / "public" / "catalog" / "dataset-documents.ttl"
+BUILD_DOCUMENT_BUNDLES = "uv run python scripts/build_document_bundles.py"
+
+
+def _archive(docs: Path, slug: str) -> Path:
+    path = docs / slug / "bundle.tar.gz"
+    assert path.is_file(), (
+        f"missing document archive {path}; run `{BUILD_DOCUMENT_BUNDLES}`")
+    return path
 
 
 def test_documents_directory_is_not_gitignored():
@@ -19,12 +27,50 @@ def test_documents_directory_is_not_gitignored():
     assert result.returncode == 1                      # 1 = not ignored
 
 
-def test_bundles_and_index_are_lfs_tracked():
+def test_index_json_is_lfs_tracked():
     out = subprocess.run(["git", "check-attr", "filter", "--",
-                          "public/documents/index.json",
-                          "public/documents/x/bundle.tar.gz"],
+                          "public/documents/index.json"],
                          cwd=REPO_ROOT, capture_output=True, text=True, check=True).stdout
-    assert out.count("filter: lfs") == 2
+    assert "filter: lfs" in out
+
+
+def test_archives_are_ignored_and_none_is_tracked():
+    ignored = subprocess.run(["git", "check-ignore", "-q",
+                              "public/documents/x/bundle.tar.gz"],
+                             cwd=REPO_ROOT).returncode
+    assert ignored == 0
+    out = subprocess.run(["git", "ls-files", "--", "public/documents"],
+                         cwd=REPO_ROOT, capture_output=True, text=True, check=True).stdout
+    assert [p for p in out.splitlines() if p.endswith("bundle.tar.gz")] == []
+
+
+def test_every_tracked_bundle_assets_file_is_lfs():
+    out = subprocess.run(
+        ["git", "ls-files", "-z", "--", "pipelines/document_pipeline/bundle_assets"],
+        cwd=REPO_ROOT, capture_output=True, check=True).stdout
+    files = [p for p in out.decode("utf-8").split("\0") if p]
+    assert files
+    attrs = subprocess.run(
+        ["git", "check-attr", "--stdin", "filter"],
+        input="\n".join(files) + "\n", cwd=REPO_ROOT, capture_output=True,
+        text=True, check=True).stdout
+    lines = attrs.splitlines()
+    assert len(lines) == len(files)
+    assert all(line.endswith(": filter: lfs") for line in lines)
+
+
+def test_bundle_assets_folders_match_the_index_documents_and_failed_slugs():
+    index = json.loads(INDEX.read_text(encoding="utf-8"))
+    documents = {d["doc_slug"] for d in index["documents"]}
+    failed = {d["doc_slug"] for d in index.get("failed", [])}
+    root = REPO_ROOT / "pipelines" / "document_pipeline" / "bundle_assets"
+    folders = {p.name for p in root.iterdir() if p.is_dir()}
+    assert folders - failed == documents
+
+
+def test_archive_helper_names_the_build_script_when_missing(tmp_path):
+    with pytest.raises(AssertionError, match="scripts/build_document_bundles.py"):
+        _archive(tmp_path, "missing-doc")
 
 
 def test_catalog_entry_exists_with_a_stampable_modified_line():
@@ -53,7 +99,7 @@ def test_every_published_bundle_matches_its_index_checksum_and_size():
     index = json.loads(INDEX.read_text(encoding="utf-8"))
     mismatched = []
     for entry in index["documents"]:
-        data = (INDEX.parent / entry["bundle"]).read_bytes()
+        data = _archive(INDEX.parent, entry["doc_slug"]).read_bytes()
         if (hashlib.sha256(data).hexdigest() != entry["bundle_sha256"]
                 or len(data) != entry["bundle_bytes"]):
             mismatched.append(entry["doc_slug"])
@@ -101,7 +147,7 @@ def test_published_plan_targets_and_glossary_files_match_bundle_and_rules():
     assert {slug: names for slug, names in found.items() if names} == expected
 
     for slug, names in expected.items():
-        with tarfile.open(docs / slug / "bundle.tar.gz") as tar:
+        with tarfile.open(_archive(docs, slug)) as tar:
             members = {m.name: tar.extractfile(m).read()
                        for m in tar.getmembers() if m.isfile()}
         for name in names:
@@ -143,7 +189,7 @@ def test_published_coverage_manifests_match_bundles_and_index_flags():
     for entry in index["documents"]:
         slug = entry["doc_slug"]
         loose = (docs / slug / "coverage.json").read_bytes()
-        with tarfile.open(docs / slug / "bundle.tar.gz") as tar:
+        with tarfile.open(_archive(docs, slug)) as tar:
             members = {m.name: tar.extractfile(m).read()
                        for m in tar.getmembers() if m.isfile()}
         assert members["coverage.json"] == loose, slug
@@ -179,7 +225,7 @@ def test_published_series_files_and_index_fields_match_contract():
     docs = INDEX.parent
     index = json.loads(INDEX.read_text(encoding="utf-8"))
     slug = "climate-action-plan-2026-2027"
-    with tarfile.open(docs / slug / "bundle.tar.gz") as tar:
+    with tarfile.open(_archive(docs, slug)) as tar:
         members = {m.name: tar.extractfile(m).read()
                    for m in tar.getmembers() if m.isfile()}
     for name in ("crosswalk.json", "changelog.json", "action-register.json"):

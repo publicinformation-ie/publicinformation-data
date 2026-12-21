@@ -185,7 +185,9 @@ def _bundle_section_html(doc_slug: str, file_name: str,
     """Read one section HTML from the published bundle archive."""
     bundle = public_documents / doc_slug / "bundle.tar.gz"
     if not bundle.is_file():
-        return ""
+        raise FileNotFoundError(
+            f"missing document archive: {bundle}; build it with "
+            "`uv run python scripts/build_document_bundles.py`")
     with tarfile.open(bundle, mode="r:gz") as tar:
         try:
             member = tar.getmember(file_name)
