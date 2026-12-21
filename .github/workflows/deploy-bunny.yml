@@ -1,0 +1,55 @@
+name: Deploy Bunny
+
+on:
+  push:
+    branches: [main]
+    paths: ["public/**"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+# Publishes queue; cancelling one mid-upload would leave a pending manifest.
+concurrency:
+  group: deploy-bunny
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    # The data-site environment holds the publish secrets and only main can use it.
+    environment: data-site
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+        with:
+          # Full history lets deploy_site.py refuse a commit missing from the clone.
+          fetch-depth: 0
+      # LFS objects (about 800 MB) come from a cache keyed on the LFS file
+      # list, so a run downloads only the objects that changed.
+      - name: Hash LFS file list
+        id: lfs-id
+        run: echo "hash=$(git lfs ls-files --long | cut -d ' ' -f1 | sort | sha256sum | cut -c1-64)" >> "$GITHUB_OUTPUT"
+      - name: Restore LFS cache
+        uses: actions/cache@v4
+        with:
+          path: .git/lfs/objects
+          key: lfs-${{ steps.lfs-id.outputs.hash }}
+          restore-keys: lfs-
+      - name: Pull LFS files
+        run: git lfs pull
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.14"
+      - name: Install build requirements
+        run: pip install -r scripts/requirements-build.txt
+      - name: Publish site to Bunny
+        env:
+          BUNNY_DATA_STORAGE_ZONE: ${{ secrets.BUNNY_DATA_STORAGE_ZONE }}
+          BUNNY_DATA_STORAGE_KEY: ${{ secrets.BUNNY_DATA_STORAGE_KEY }}
+          BUNNY_DOCUMENTS_STORAGE_ZONE: ${{ secrets.BUNNY_DOCUMENTS_STORAGE_ZONE }}
+          BUNNY_DOCUMENTS_STORAGE_KEY: ${{ secrets.BUNNY_DOCUMENTS_STORAGE_KEY }}
+          BUNNY_PURGE_KEY: ${{ secrets.BUNNY_PURGE_KEY }}
+          SITE_BASE_URL: ${{ vars.SITE_BASE_URL }}
+        run: python scripts/deploy_site.py all --target bunny
