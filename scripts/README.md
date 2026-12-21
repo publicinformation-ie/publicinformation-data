@@ -161,15 +161,27 @@ uv run python scripts/migrate_transport_raci_handoff.py \
 
 ## transform_motions.py
 
-Publishes the Motions dataset from the minutes pipeline's canonical output.
+Publishes the per-council and per-district CSV splits and manifest of the Motions dataset from the minutes pipeline's canonical output.
 
-Reads `pipelines/minutes_pipeline/steps/export_motions/output.json` and the authoritative Public Bodies data, then writes `motions.jsonld` + `motions.csv` (with the committed CSVW metadata and README) to `public/v2.0.0/motions/` and mirrors the directory to `public/latest/motions/` only when the payload content changes. Each motion's `public_body` URI is resolved through the same permanent slug machinery as the public-bodies dataset (`src/lib/body_refs.build_body_slug_lookup` + `slug_seed.json`) — never the motion's own `public_body_slug` — and an unresolvable `public_body_id` or a repeated `@id` aborts publication. It also rewrites the per-authority `public/motions/<slug>.json` files from the same records, so they never lag the combined files.
+Reads `pipelines/minutes_pipeline/steps/export_motions/output.json` and the authoritative Public Bodies data, then writes the per-body and per-district CSVs and `manifest.json` under `public/latest/motions/` and stamps `dct:modified` only when those committed split files change. It then runs the combined build (`scripts/build_motions_combined.py`) for `public/v3.1.0/motions/` and `public/latest/motions/`, rewrites the per-authority `public/motions/<slug>.json` files, and mirrors the committed CSVW metadata and README (with absolute data links) to `public/latest/motions/`. Each motion's `public_body` URI is resolved through the same permanent slug machinery as the public-bodies dataset (`src/lib/body_refs.build_body_slug_lookup` + `slug_seed.json`) — never the motion's own `public_body_slug` — and an unresolvable `public_body_id` or a repeated `@id` aborts publication.
 
 ### Usage
 
 ```bash
 uv run python scripts/transform_motions.py
 ```
+
+### Replacing the current motions version
+
+The combined files of the current motions version are built and gitignored; every older version keeps its final combined files committed in Git LFS. When a new version replaces the current one:
+
+1. Run `uv run python scripts/build_motions_combined.py` one last time on the old current version, so its combined files hold the final data and row order.
+2. Create the new version folder, for example `public/v3.2.0/motions/`, with its own `README.md` and `motions.csv-metadata.json` copied and updated from the old version, before running the build.
+3. Change `OUTPUT_DIR` in `scripts/transform_motions.py`, the four motions paths in `MOTIONS_BUILT_FILES` in `src/lib/site_files.py`, and the four explicit motions paths in `.gitignore` to the new version. `LATEST_DIR` stays `public/latest/motions`.
+4. Update the versioned paths and version in `public/catalog/dataset-motions.ttl` (`downloadURL`, `dct:conformsTo`, `owl:versionInfo`) and add the `public/CHANGELOG.md` entry, as `AGENTS.md` "Dataset Version Bumps" requires.
+5. `git add` the old version's two combined files, `public/v<old>/motions/motions.csv` and `public/v<old>/motions/motions.jsonld`. They are no longer ignored, so `.gitattributes` stores them in Git LFS. Commit them once and never change them again.
+6. Run `uv run python scripts/build_motions_combined.py` for the new version. Mirror the new version's committed `README.md` and `motions.csv-metadata.json` to `public/latest/motions/` with `uv run python -c "from scripts.transform_motions import copy_to_latest; copy_to_latest()"` (a full `uv run python scripts/transform_motions.py` run also calls `copy_to_latest` after building).
+7. Run `uv run pytest tests/test_motions_built_files.py tests/test_transform_motions.py -q`. The test checks that every older version's combined files are tracked with `filter: lfs` and not ignored, that the current version and `latest/` have neither tracked, and that `latest/` mirrors the new README and metadata.
 
 ## absolutize_public_links.py
 
@@ -276,9 +288,9 @@ Run it after any `transform_*` refresh and after any scheme, bindings or metrics
 
 ## check_site_size.py
 
-Fails before the published site outgrows the GitHub Pages 1 GB limit. It sums the bytes of every file under `public/` and fails if the total is over 1,000,000,000 bytes, if any built FOI file or document archive is missing, or if any file is still a Git LFS pointer. A failure prints `error:` with the reason and exits 1; otherwise it prints the total and the percentage of the limit used.
+Fails before the published site outgrows the GitHub Pages 1 GB limit. It sums the bytes of every file under `public/` and fails if the total is over 1,000,000,000 bytes, if any built FOI file, document archive or combined motions file is missing, or if any file is still a Git LFS pointer. A failure prints `error:` with the reason and exits 1; otherwise it prints the total and the percentage of the limit used.
 
-The missing built files are written by `scripts/build_foi_combined.py` (combined FOI forms) and `scripts/build_document_bundles.py` (document archives; it needs the LFS files present and no network); a pointer file is replaced by `git lfs pull`.
+The missing built files are written by `scripts/build_foi_combined.py` (combined FOI forms), `scripts/build_document_bundles.py` (document archives; it needs the LFS files present and no network) and `scripts/build_motions_combined.py` (combined motions files; no network); a pointer file is replaced by `git lfs pull`.
 
 ### Usage
 
@@ -293,7 +305,7 @@ Publishes the built `public/` tree to two storage zones, one per part: `data` ho
 
 **The live site is served by Bunny.** `--target bunny` publishes to its `data` and `documents` storage zones, which is what `deploy-bunny.yml` runs. Use `--target local:<dir>` for a trial: `<dir>/data` and `<dir>/documents` act as the two zones, and no CDN URLs are purged.
 
-A run plans first and writes nothing to a zone until the plan has no refusals. Before planning it builds the selected parts' generated files: `scripts/build_foi_combined.py` for `data` and `scripts/build_document_bundles.py` for `documents` (the document build needs the LFS files present and no network). A build error prints `error: ...` and exits 1 without writing to a zone. It lists the local site files (tracked, untracked and built), reads each part's `.deploy-manifest.json` from its zone (or lists the zone when the manifest is absent), and compares hashes and content types to choose uploads and deletions. `--dry-run` prints the plan (every path to upload, delete or exclude, with counts and bytes) and exits 0; it still reads remote state, so a `bunny` dry run still needs the credentials below. A refused plan prints the refusals (with per-part counts) and exits 1 without writing to the zone.
+A run plans first and writes nothing to a zone until the plan has no refusals. Before planning it builds the selected parts' generated files: `scripts/build_foi_combined.py` and `scripts/build_motions_combined.py` for `data`, and `scripts/build_document_bundles.py` for `documents` (the document build needs the LFS files present and no network). A build error prints `error: ...` and exits 1 without writing to a zone. It lists the local site files (tracked, untracked and built), reads each part's `.deploy-manifest.json` from its zone (or lists the zone when the manifest is absent), and compares hashes and content types to choose uploads and deletions. `--dry-run` prints the plan (every path to upload, delete or exclude, with counts and bytes) and exits 0; it still reads remote state, so a `bunny` dry run still needs the credentials below. A refused plan prints the refusals (with per-part counts) and exits 1 without writing to the zone.
 
 Without `--dry-run`, each selected part is published in turn; `all` publishes `documents` before `data`. For each part the script writes a pending manifest, uploads in batches (plain files first, then index and manifest files deepest folder first, `llms.txt` last), purges the uploaded URLs, deletes paths that are no longer in the checkout, purges those URLs, and writes the final manifest.
 
@@ -338,7 +350,7 @@ uv run python scripts/deploy_site.py documents --target bunny --dry-run
 
 Compares two copies of the public site before a DNS switch and lists every difference.
 
-The reference is a base URL (`https://...`) or `build`, which reads the local `public/` tree (run `scripts/build_foi_combined.py` and `scripts/build_document_bundles.py` first if its built files are missing). The candidate must be a base URL.
+The reference is a base URL (`https://...`) or `build`, which reads the local `public/` tree (run `scripts/build_foi_combined.py`, `scripts/build_document_bundles.py` and `scripts/build_motions_combined.py` first if its built files are missing). The candidate must be a base URL.
 
 For each site file it compares:
 

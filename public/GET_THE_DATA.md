@@ -18,7 +18,7 @@ Every public body in Ireland: its name, whether it handles Freedom of Informatio
 
 Records of information already released under FOI: what was asked, who asked (e.g. journalist, member of the public), when, and the outcome.
 
-For one public body at a time, use the per-body files listed in the [manifest](https://data.publicinformation.ie/latest/foi-disclosures/bodies/manifest.json). Cloning the repository? The combined files are built, not committed: run `python scripts/build_foi_combined.py` first. Dated, immutable copies with checksums: `https://releases.publicinformation.ie/foi-disclosures/`.
+For one public body at a time, use the per-body files listed in the [manifest](https://data.publicinformation.ie/latest/foi-disclosures/bodies/manifest.json). Cloning the repository? Some files are built, not committed: run `python scripts/build_foi_combined.py` for the combined FOI files, `python scripts/build_motions_combined.py` for the combined motions files, and `python scripts/build_document_bundles.py` for the document archives (that archive build needs the Git LFS files present). Dated, immutable copies with checksums: `https://releases.publicinformation.ie/foi-disclosures/`.
 
 ## [FOI request files](https://data.publicinformation.ie/latest/foi-request-files/foi-request-files.csv)
 

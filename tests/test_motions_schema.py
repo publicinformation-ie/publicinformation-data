@@ -1,14 +1,34 @@
 import csv
 import json
 import re
+import shutil
+from pathlib import Path
 
 import jsonschema
 from jsonschema.validators import validator_for
 
 SCHEMA_PATH = "public/schemas/motions.schema.json"
-JSONLD_PATH = "public/v3.1.0/motions/motions.jsonld"
+REPO_ROOT = Path(__file__).resolve().parent.parent
+JSONLD_NAME = "motions.jsonld"
 CSVW_PATH = "public/v3.1.0/motions/motions.csv-metadata.json"
 VOCABULARY_PATH = "public/vocabularies/motion-status.csv"
+
+
+def _built_graph(tmp_path):
+    """Build the combined JSON-LD in a temporary folder from the committed per-council CSVs."""
+    from scripts import build_motions_combined as bmc
+
+    root = tmp_path / "repo"
+    latest = root / "public/latest/motions"
+    latest.mkdir(parents=True)
+    (latest / "bodies").symlink_to(
+        REPO_ROOT / "public/latest/motions/bodies", target_is_directory=True)
+    shutil.copy2(REPO_ROOT / "public/latest/motions/manifest.json",
+                 latest / "manifest.json")
+    bmc.build(root, output_dir="public/v3.1.0/motions",
+              latest_dir="public/latest/motions")
+    return json.loads(
+        (root / "public/v3.1.0/motions" / JSONLD_NAME).read_text())["@graph"]
 
 REQUIRED = {
     "@id", "@type", "public_body", "public_body_id", "motion_id",
@@ -40,13 +60,12 @@ def test_schema_enums_are_closed():
     }
 
 
-def test_every_published_record_validates_against_schema():
+def test_every_published_record_validates_against_schema(tmp_path):
+    graph = _built_graph(tmp_path)
     schema = _schema()
-    with open(JSONLD_PATH) as f:
-        records = json.load(f)["@graph"]
-    assert len(records) == 53519
+    assert len(graph) == 53519
     validator = validator_for(schema)(schema)
-    for record in records:
+    for record in graph:
         validator.validate(record)
 
 
@@ -65,10 +84,8 @@ def test_schema_declares_optional_councillor_id_fields():
         assert field not in schema["required"]
 
 
-def test_published_councillor_ids_have_authority_slug_shape():
-    with open(JSONLD_PATH) as f:
-        records = json.load(f)["@graph"]
-    for record in records:
+def test_published_councillor_ids_have_authority_slug_shape(tmp_path):
+    for record in _built_graph(tmp_path):
         for field in ("proposer_councillor_id", "seconder_councillor_id"):
             if field in record:
                 assert re.fullmatch(r"[^/]+/[^/]+", record[field]), record[field]

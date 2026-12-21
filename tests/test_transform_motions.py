@@ -1,13 +1,17 @@
+import csv
+import io
+import json
 from pathlib import Path
 
 import pytest
 
+from scripts import transform_motions as transform
 from scripts.transform_motions import (
-    build_record, check_unique_ids, publish, transform_to_csv_rows,
-    transform_to_jsonld,
+    build_record, check_no_empty_strings, check_unique_ids, publish_splits,
+    record_from_csv_row, transform_to_csv_rows, transform_to_jsonld,
 )
 from src.lib.body_refs import BASE_URI
-from src.lib.dataset_publish import render_csv, render_jsonld
+from src.lib.dataset_publish import render_csv
 
 
 def _motion():
@@ -127,42 +131,80 @@ def _ttl_text(modified_date):
     )
 
 
-def test_publish_writes_files_and_stamps_ttl_when_content_changed(tmp_path):
-    jsonld_path = tmp_path / "motions.jsonld"
-    csv_path = tmp_path / "motions.csv"
+def test_publish_splits_writes_files_and_stamps_ttl_when_content_changed(tmp_path):
     ttl_path = tmp_path / "dataset-motions.ttl"
     ttl_path.write_text(_ttl_text("2020-01-01"))
-    jsonld_data = {"@graph": [{"motion_id": "old"}]}
-    fieldnames, rows = ["id", "motion_id"], [{"id": "1", "motion_id": "old"}]
 
-    changed = publish(
-        jsonld_data, fieldnames, rows,
-        jsonld_path=jsonld_path, csv_path=csv_path, ttl_path=ttl_path,
+    changed = publish_splits(
+        transform.CSV_FIELDNAMES, _split_rows(), ttl_path=ttl_path, split_root=tmp_path,
     )
 
     assert changed is True
-    assert jsonld_path.read_bytes() == render_jsonld(jsonld_data)
-    assert csv_path.read_bytes() == render_csv(fieldnames, rows)
+    assert (tmp_path / "bodies/a-council.csv").is_file()
+    assert (tmp_path / "districts/a-council/navan.csv").is_file()
+    assert (tmp_path / "manifest.json").is_file()
+    assert not (tmp_path / "motions.csv").exists()
+    assert not (tmp_path / "motions.jsonld").exists()
     assert '"2020-01-01"' not in ttl_path.read_text()
 
 
-def test_publish_is_noop_when_content_identical(tmp_path):
-    jsonld_path = tmp_path / "motions.jsonld"
-    csv_path = tmp_path / "motions.csv"
+def test_publish_splits_is_noop_when_content_identical(tmp_path):
     ttl_path = tmp_path / "dataset-motions.ttl"
     ttl_path.write_text(_ttl_text("2020-01-01"))
-    jsonld_data = {"@graph": [{"motion_id": "same"}]}
-    fieldnames, rows = ["id", "motion_id"], [{"id": "1", "motion_id": "same"}]
-    jsonld_path.write_bytes(render_jsonld(jsonld_data))
-    csv_path.write_bytes(render_csv(fieldnames, rows))
+    rows = _split_rows()
+    assert publish_splits(
+        transform.CSV_FIELDNAMES, rows, ttl_path=ttl_path, split_root=tmp_path,
+    ) is True
+    ttl_path.write_text(_ttl_text("2020-01-01"))
+    before = {p: p.read_bytes() for p in tmp_path.rglob("*") if p.is_file() and p != ttl_path}
 
-    changed = publish(
-        jsonld_data, fieldnames, rows,
-        jsonld_path=jsonld_path, csv_path=csv_path, ttl_path=ttl_path,
+    changed = publish_splits(
+        transform.CSV_FIELDNAMES, rows, ttl_path=ttl_path, split_root=tmp_path,
     )
 
     assert changed is False
     assert '"2020-01-01"' in ttl_path.read_text()
+    assert {
+        p: p.read_bytes() for p in tmp_path.rglob("*")
+        if p.is_file() and p != ttl_path
+    } == before
+
+
+def test_publish_splits_stamps_ttl_when_only_a_stale_file_is_removed(tmp_path):
+    ttl_path = tmp_path / "dataset-motions.ttl"
+    ttl_path.write_text(_ttl_text("2020-01-01"))
+    rows = _split_rows()
+    publish_splits(transform.CSV_FIELDNAMES, rows, ttl_path=ttl_path, split_root=tmp_path)
+    ttl_path.write_text(_ttl_text("2020-01-01"))
+    stale = tmp_path / "districts/gone-council/old.csv"
+    stale.parent.mkdir(parents=True)
+    stale.write_bytes(b"x")
+
+    changed = publish_splits(
+        transform.CSV_FIELDNAMES, rows, ttl_path=ttl_path, split_root=tmp_path,
+    )
+
+    assert changed is True
+    assert not stale.exists()
+    assert '"2020-01-01"' not in ttl_path.read_text()
+
+
+def test_publish_splits_does_not_touch_combined_files_or_stamp_for_them(tmp_path):
+    ttl_path = tmp_path / "dataset-motions.ttl"
+    ttl_path.write_text(_ttl_text("2020-01-01"))
+    rows = _split_rows()
+    publish_splits(transform.CSV_FIELDNAMES, rows, ttl_path=ttl_path, split_root=tmp_path)
+    ttl_path.write_text(_ttl_text("2020-01-01"))
+    combined = tmp_path / "motions.csv"
+    combined.write_bytes(b"old combined bytes")
+
+    changed = publish_splits(
+        transform.CSV_FIELDNAMES, rows, ttl_path=ttl_path, split_root=tmp_path,
+    )
+
+    assert changed is False
+    assert '"2020-01-01"' in ttl_path.read_text()
+    assert combined.read_bytes() == b"old combined bytes"
 
 def test_duplicate_ids_abort_publication():
     records = [{"@id": "u/1"}, {"@id": "u/2"}, {"@id": "u/1"}]
@@ -200,10 +242,12 @@ _NOT_IN_COMBINED = {"kildare"}
 
 def test_committed_split_files_match_the_combined_dataset():
     import json
-    combined = json.loads(Path("public/latest/motions/motions.jsonld").read_text())["@graph"]
     by_body = {}
-    for r in combined:
-        by_body.setdefault(r["public_body_id"], []).append(r)
+    for source in sorted(Path("public/latest/motions/bodies").glob("*.csv")):
+        with source.open(newline="", encoding="utf-8") as fh:
+            for row in csv.DictReader(fh):
+                record = record_from_csv_row(row)
+                by_body.setdefault(record["public_body_id"], []).append(record)
     checked = 0
     for path in sorted(Path("public/motions").glob("*.json")):
         if path.stem in {"index"} | _NOT_IN_COMBINED:
@@ -213,7 +257,8 @@ def test_committed_split_files_match_the_combined_dataset():
                            and k not in ("public_body_slug", "public_body_name")}
         want = [{k: v for k, v in r.items() if k not in ("@id", "@type", "public_body")}
                 for r in by_body[split["public_body_id"]]]
-        assert [strip(m) for m in split["motions"]] == want, path.name
+        assert (sorted((strip(m) for m in split["motions"]), key=lambda m: m["motion_id"])
+                == sorted(want, key=lambda m: m["motion_id"])), path.name
         checked += 1
     assert checked >= 1
 
@@ -268,8 +313,7 @@ def test_build_split_files_rejects_district_slug_collision(tmp_path):
         build_split_files(rows, root=tmp_path)
 
 
-def test_publish_writes_splits_and_removes_stale_files(tmp_path):
-    jsonld_path, csv_path = tmp_path / "motions.jsonld", tmp_path / "motions.csv"
+def test_publish_splits_writes_splits_and_removes_stale_files(tmp_path):
     ttl_path = tmp_path / "dataset-motions.ttl"
     ttl_path.write_text(_ttl_text("2020-01-01"))
     stale = tmp_path / "districts/gone-council/old.csv"
@@ -278,10 +322,352 @@ def test_publish_writes_splits_and_removes_stale_files(tmp_path):
     fieldnames = ["id", "public_body", "motion_id", "municipal_district", "meeting_date"]
     rows = [{"id": "1", "public_body": "https://data.publicinformation.ie/body/a-council",
              "motion_id": "a/1", "municipal_district": "Navan", "meeting_date": "2026-01-01"}]
-    kwargs = dict(jsonld_path=jsonld_path, csv_path=csv_path, ttl_path=ttl_path, split_root=tmp_path)
+    kwargs = dict(ttl_path=ttl_path, split_root=tmp_path)
 
-    assert publish({"@graph": []}, fieldnames, rows, **kwargs) is True
+    assert publish_splits(fieldnames, rows, **kwargs) is True
     assert not stale.exists()
     assert (tmp_path / "bodies/a-council.csv").exists()
     assert (tmp_path / "districts/a-council/navan.csv").exists()
-    assert publish({"@graph": []}, fieldnames, rows, **kwargs) is False
+    assert publish_splits(fieldnames, rows, **kwargs) is False
+
+
+# --- combined files are built from the committed split files ---------------
+
+def test_check_no_empty_strings_names_the_motion():
+    record = {
+        "@id": f"{BASE_URI}/motion/a/2026-01-01/m001",
+        "motion_id": "a/2026-01-01/m001",
+        "motion_text": "",
+    }
+    with pytest.raises(ValueError, match="a/2026-01-01/m001"):
+        check_no_empty_strings([record])
+
+
+def test_record_from_csv_row_matches_build_record_key_order():
+    record = build_record(_motion(), {1511: "meath-county-council"})
+    fieldnames, rows = transform_to_csv_rows([record])
+    data = render_csv(fieldnames, rows)
+    parsed = list(csv.DictReader(io.StringIO(data.decode("utf-8"), newline="")))
+    rebuilt = record_from_csv_row(parsed[0])
+    assert rebuilt == record
+    assert list(rebuilt) == list(record)
+
+
+@pytest.mark.parametrize(
+    "value",
+    [
+        "line one\nline two",
+        "line one\r\nline two",
+        'He said "yes", then left',
+        "comma, separated, value",
+        "  padded value  ",
+        "Café — ‘quoted’ 日本語",
+    ],
+)
+def test_csv_round_trip_preserves_special_text_values(value):
+    motion = _motion()
+    motion["motion_text"] = value
+    record = build_record(motion, {1511: "meath-county-council"})
+    fieldnames, rows = transform_to_csv_rows([record])
+    data = render_csv(fieldnames, rows)
+    parsed = list(csv.DictReader(io.StringIO(data.decode("utf-8"), newline="")))
+    assert parsed[0]["motion_text"] == value
+    assert record_from_csv_row(parsed[0]) == record
+    assert list(record_from_csv_row(parsed[0])) == list(record)
+
+
+def test_csv_round_trip_preserves_special_values_in_every_text_field():
+    motion = _motion()
+    motion.update({
+        "municipal_district": "  Navan  ",
+        "committee": 'Planning "A", B\nC',
+        "source_file_url": "https://example.ie/a,b.pdf",
+        "motion_text": "line one\nline two\r\nline three",
+        "proposer": "Café 日本語",
+        "seconder": ' O\'Brien, "Pat" ',
+        "status": "carried",
+    })
+    record = build_record(motion, {1511: "meath-county-council"})
+    fieldnames, rows = transform_to_csv_rows([record])
+    data = render_csv(fieldnames, rows)
+    parsed = list(csv.DictReader(io.StringIO(data.decode("utf-8"), newline="")))
+    assert record_from_csv_row(parsed[0]) == record
+
+
+def test_copy_to_latest_copies_only_metadata_and_readme(tmp_path, monkeypatch):
+    public = tmp_path / "public"
+    versioned = public / "v9.0.0/motions"
+    latest = public / "latest/motions"
+    versioned.mkdir(parents=True)
+    (versioned / "README.md").write_text(
+        "# Motions\n\n- [csv](motions.csv)\n", encoding="utf-8")
+    (versioned / "motions.csv-metadata.json").write_text(
+        '{"url": "motions.csv"}\n', encoding="utf-8")
+    (versioned / "motions.csv").write_text("id\n1\n", encoding="utf-8")
+    (versioned / "motions.jsonld").write_text('{"@graph": []}\n', encoding="utf-8")
+    monkeypatch.setattr(transform, "OUTPUT_DIR", str(versioned))
+    monkeypatch.setattr(transform, "LATEST_DIR", str(latest))
+    monkeypatch.setattr(transform, "PUBLIC_DIR", public)
+
+    transform.copy_to_latest()
+
+    assert (latest / "README.md").is_file()
+    assert "https://data.publicinformation.ie/latest/motions/motions.csv" in (
+        latest / "README.md").read_text(encoding="utf-8")
+    assert (latest / "motions.csv-metadata.json").read_bytes() == (
+        versioned / "motions.csv-metadata.json").read_bytes()
+    assert not (latest / "motions.csv").exists()
+    assert not (latest / "motions.jsonld").exists()
+
+
+def _main_motion(motion_id, body_id=1, **kw):
+    motion = {
+        "motion_id": motion_id,
+        "public_body_id": body_id,
+        "public_body_slug": "a-council",
+        "public_body_name": "Council A",
+        "municipal_district": None,
+        "committee": None,
+        "meeting_date": "2026-01-01",
+        "meeting_type": "council",
+        "source_file_url": "https://example.ie/minutes.pdf",
+        "motion_text": "Text",
+        "proposer": None,
+        "proposer_councillor_id": None,
+        "seconder": None,
+        "seconder_councillor_id": None,
+        "status": "carried",
+    }
+    motion.update(kw)
+    return motion
+
+
+def _setup_main_fixture(tmp_path, monkeypatch, motions):
+    public = tmp_path / "public"
+    versioned = public / "v3.1.0/motions"
+    latest = public / "latest/motions"
+    versioned.mkdir(parents=True)
+    latest.mkdir(parents=True)
+    (versioned / "README.md").write_text(
+        "# Motions\n\n- [csv](motions.csv)\n", encoding="utf-8")
+    (versioned / "motions.csv-metadata.json").write_text(
+        '{"url": "motions.csv"}\n', encoding="utf-8")
+    ttl = public / "catalog/dataset-motions.ttl"
+    ttl.parent.mkdir(parents=True)
+    ttl.write_text(_ttl_text("2020-01-01"))
+    export = tmp_path / "pipelines/minutes_pipeline/steps/export_motions/output.json"
+    export.parent.mkdir(parents=True)
+    _write_export(export, motions)
+    bodies = tmp_path / "pipelines/foi_pipeline/steps/find_public_bodies/output.json"
+    bodies.parent.mkdir(parents=True)
+    bodies.write_text(json.dumps({"public_bodies": [
+        {"public_body_id": 1, "name": "Council A"}]}))
+    seed = tmp_path / "pipelines/foi_pipeline/steps/db_upload/slug_seed.json"
+    seed.parent.mkdir(parents=True)
+    seed.write_text(json.dumps({"1": "a-council"}))
+    for attr, value in {
+        "PUBLIC_DIR": public,
+        "OUTPUT_DIR": str(versioned),
+        "LATEST_DIR": str(latest),
+        "TTL_PATH": str(ttl),
+        "SPLIT_ROOT": latest,
+        "SPLIT_DIR": str(public / "motions"),
+        "EXPORT_MOTIONS_PATH": str(export),
+        "FIND_PUBLIC_BODIES_PATH": str(bodies),
+        "SLUG_SEED_PATH": str(seed),
+        "REPO_ROOT": tmp_path,
+    }.items():
+        monkeypatch.setattr(transform, attr, value)
+    return {
+        "root": tmp_path, "public": public, "versioned": versioned,
+        "latest": latest, "ttl": ttl, "export": export,
+    }
+
+
+def _write_export(path, motions):
+    path.write_text(json.dumps({"results": motions}))
+
+
+def _csv_motion_ids(path):
+    text = path.read_bytes().decode("utf-8")
+    return [r["motion_id"] for r in csv.DictReader(io.StringIO(text, newline=""))]
+
+
+def _jsonld_motion_ids(path):
+    doc = json.loads(path.read_bytes().decode("utf-8"))
+    return [r["motion_id"] for r in doc["@graph"]]
+
+
+def test_main_builds_combined_from_splits_and_stamps_only_for_split_changes(
+        tmp_path, monkeypatch):
+    fixture = _setup_main_fixture(tmp_path, monkeypatch, [
+        _main_motion("a-council/2026-02-01/m002", municipal_district="Navan",
+                     meeting_type="municipal_district", meeting_date="2026-02-01"),
+        _main_motion("a-council/2026-01-01/m001"),
+    ])
+
+    transform.main()
+
+    versioned, latest, ttl = fixture["versioned"], fixture["latest"], fixture["ttl"]
+    assert '"2020-01-01"' not in ttl.read_text()
+    assert (versioned / "motions.csv").read_bytes() == (
+        latest / "motions.csv").read_bytes()
+    assert (versioned / "motions.jsonld").read_bytes() == (
+        latest / "motions.jsonld").read_bytes()
+    assert _csv_motion_ids(versioned / "motions.csv") == [
+        "a-council/2026-01-01/m001", "a-council/2026-02-01/m002"]
+    assert _jsonld_motion_ids(versioned / "motions.jsonld") == [
+        "a-council/2026-01-01/m001", "a-council/2026-02-01/m002"]
+    manifest = json.loads((latest / "manifest.json").read_text(encoding="utf-8"))
+    assert manifest["total_motions"] == 2
+    assert (latest / "bodies/a-council.csv").is_file()
+    assert (latest / "districts/a-council/navan.csv").is_file()
+    assert "https://data.publicinformation.ie/latest/motions/motions.csv" in (
+        latest / "README.md").read_text(encoding="utf-8")
+    assert (latest / "motions.csv-metadata.json").read_bytes() == (
+        versioned / "motions.csv-metadata.json").read_bytes()
+    split_json = json.loads((fixture["public"] / "motions/a-council.json").read_text())
+    assert [m["motion_id"] for m in split_json["motions"]] == [
+        "a-council/2026-02-01/m002", "a-council/2026-01-01/m001"]
+
+    old_csv = (versioned / "motions.csv").read_bytes()
+    old_jsonld = (versioned / "motions.jsonld").read_bytes()
+    ttl.write_text(_ttl_text("2020-01-01"))
+    (versioned / "motions.jsonld").unlink()
+    (latest / "motions.csv").write_bytes(b"stale combined")
+    (versioned / "README.md").write_text(
+        "# Motions\n\nUpdated\n\n- [csv](motions.csv)\n", encoding="utf-8")
+
+    transform.main()
+
+    assert '"2020-01-01"' in ttl.read_text()
+    assert (versioned / "motions.csv").read_bytes() == old_csv
+    assert (versioned / "motions.jsonld").read_bytes() == old_jsonld
+    assert (latest / "motions.csv").read_bytes() == old_csv
+    assert "Updated" in (latest / "README.md").read_text(encoding="utf-8")
+
+    _write_export(fixture["export"], [
+        _main_motion("a-council/2026-01-01/m001"),
+        _main_motion("a-council/2026-02-01/m002", municipal_district="Navan",
+                     meeting_type="municipal_district", meeting_date="2026-02-01"),
+        _main_motion("a-council/2026-03-01/m001", meeting_date="2026-03-01"),
+    ])
+
+    transform.main()
+
+    assert '"2020-01-01"' not in ttl.read_text()
+    assert _csv_motion_ids(versioned / "motions.csv") == [
+        "a-council/2026-01-01/m001", "a-council/2026-02-01/m002",
+        "a-council/2026-03-01/m001",
+    ]
+    assert (versioned / "motions.csv").read_bytes() == (
+        latest / "motions.csv").read_bytes()
+
+
+def test_main_raises_for_empty_string_motion_field_before_writing(tmp_path, monkeypatch):
+    fixture = _setup_main_fixture(tmp_path, monkeypatch, [
+        _main_motion("a-council/2026-01-01/m001", motion_text=""),
+    ])
+    with pytest.raises(ValueError, match="a-council/2026-01-01/m001"):
+        transform.main()
+    assert '"2020-01-01"' in fixture["ttl"].read_text()
+    assert not (fixture["versioned"] / "motions.csv").exists()
+    assert not (fixture["latest"] / "bodies/a-council.csv").exists()
+
+
+def test_failed_build_after_new_splits_is_repaired_on_next_run(tmp_path, monkeypatch):
+    import scripts.build_motions_combined as bmc
+
+    fixture = _setup_main_fixture(tmp_path, monkeypatch, [
+        _main_motion("a-council/2026-01-01/m001"),
+    ])
+    transform.main()
+    old_csv = (fixture["versioned"] / "motions.csv").read_bytes()
+
+    _write_export(fixture["export"], [
+        _main_motion("a-council/2026-01-01/m001"),
+        _main_motion("a-council/2026-02-01/m001", meeting_date="2026-02-01"),
+    ])
+    original_build = bmc.build
+
+    def fail(*args, **kwargs):
+        raise RuntimeError("disk full")
+
+    monkeypatch.setattr(bmc, "build", fail)
+    with pytest.raises(RuntimeError, match="disk full"):
+        transform.main()
+
+    assert _csv_motion_ids(fixture["latest"] / "bodies/a-council.csv") == [
+        "a-council/2026-01-01/m001", "a-council/2026-02-01/m001"]
+    assert (fixture["versioned"] / "motions.csv").read_bytes() == old_csv
+
+    monkeypatch.setattr(bmc, "build", original_build)
+    assert bmc.build(fixture["root"])["total_motions"] == 2
+    assert _jsonld_motion_ids(fixture["versioned"] / "motions.jsonld") == [
+        "a-council/2026-01-01/m001", "a-council/2026-02-01/m001"]
+    assert (fixture["versioned"] / "motions.csv").read_bytes() == (
+        fixture["latest"] / "motions.csv").read_bytes()
+
+
+def test_main_round_trips_field_over_default_csv_limit(tmp_path, monkeypatch):
+    long_text = "x" * 131072 + "end"
+    fixture = _setup_main_fixture(tmp_path, monkeypatch, [
+        _main_motion("a-council/2026-01-01/m001", motion_text=long_text),
+    ])
+    original_limit = csv.field_size_limit()
+    try:
+        csv.field_size_limit(131072)
+        transform.main()
+        assert csv.field_size_limit() == 131072
+    finally:
+        csv.field_size_limit(original_limit)
+
+    doc = json.loads((fixture["versioned"] / "motions.jsonld").read_bytes().decode("utf-8"))
+    assert doc["@graph"][0]["motion_text"] == long_text
+    old_limit = csv.field_size_limit()
+    try:
+        csv.field_size_limit(max(old_limit, len(long_text) + 1_000))
+        rows = list(csv.DictReader(io.StringIO(
+            (fixture["versioned"] / "motions.csv").read_bytes().decode("utf-8"),
+            newline="")))
+    finally:
+        csv.field_size_limit(old_limit)
+    assert rows[0]["motion_text"] == long_text
+
+
+def test_rerun_after_failed_build_keeps_first_run_modified_date(tmp_path, monkeypatch):
+    from datetime import date as real_date
+
+    import scripts.build_motions_combined as bmc
+    import src.lib.dataset_publish as dataset_publish
+
+    class FakeDate(real_date):
+        current = real_date(2026, 3, 1)
+
+        @classmethod
+        def today(cls):
+            return cls.current
+
+    monkeypatch.setattr(dataset_publish, "date", FakeDate)
+    fixture = _setup_main_fixture(tmp_path, monkeypatch, [
+        _main_motion("a-council/2026-01-01/m001"),
+    ])
+    original_build = bmc.build
+
+    def fail(*args, **kwargs):
+        raise RuntimeError("disk full")
+
+    monkeypatch.setattr(bmc, "build", fail)
+    with pytest.raises(RuntimeError, match="disk full"):
+        transform.main()
+    assert '"2026-03-01"' in fixture["ttl"].read_text()
+    assert not (fixture["versioned"] / "motions.csv").exists()
+
+    FakeDate.current = real_date(2026, 3, 2)
+    monkeypatch.setattr(bmc, "build", original_build)
+    transform.main()
+
+    ttl_text = fixture["ttl"].read_text()
+    assert '"2026-03-01"' in ttl_text
+    assert '"2026-03-02"' not in ttl_text
+    assert (fixture["versioned"] / "motions.csv").is_file()

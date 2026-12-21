@@ -8,7 +8,7 @@ Motions moved at meetings of Irish local authorities, extracted from the authori
 
 ## Versioning
 
-This directory (`v3.1.0/`) is an immutable, versioned release. `../../latest/motions/` always mirrors the newest version. Releases are also tagged in git (`motions-v3.1.0`). This dataset versions independently of the Public Bodies dataset. `dct:modified` in the catalogue metadata is updated automatically only when the published payload content actually changes; `owl:versionInfo` is bumped by hand only for breaking or additive schema changes.
+This directory (`v3.1.0/`) is the current versioned release. Its combined `motions.csv` and `motions.jsonld` are built from the committed per-council CSVs in `../../latest/motions/bodies/` and change on a content refresh; when a newer version replaces it, its final combined files are committed once and do not change afterwards. `../../latest/motions/` always mirrors the newest version. Releases are also tagged in git (`motions-v3.1.0`). This dataset versions independently of the Public Bodies dataset. `dct:modified` in the catalogue metadata is updated automatically only when the published payload content actually changes; `owl:versionInfo` is bumped by hand only for breaking or additive schema changes.
 
 **3.1.0** adds two optional fields, `proposer_councillor_id` and `seconder_councillor_id` (and the matching CSV columns). They identify the proposer or seconder as a current-term councillor where the occurrence is dated on/after 2024-06-07 and the person is linked in the reviewed person registry. `proposer_councillor_id` and `seconder_councillor_id` are derived from councillor names matched to contactyourtd.ie, an unofficial, independently maintained aggregator; treat as leads to confirm, not proof. The schema, identifiers and counts are unchanged; a 2026-12-15 content refresh populated the ID fields for linked current-term occurrences and refreshed proposer/seconder display forms from the reviewed registry.
 
@@ -57,6 +57,8 @@ Each motion record contains:
 - **[../../schemas/motions.schema.json](https://data.publicinformation.ie/schemas/motions.schema.json)** — JSON Schema
 - **[../../vocabularies/motion-status.csv](https://data.publicinformation.ie/vocabularies/motion-status.csv)** — the closed `status` vocabulary
 - **[../../catalog/dataset-motions.ttl](../../catalog/dataset-motions.ttl)** — DCAT-AP 3.0 dataset metadata (RDF/Turtle), related to the Public Bodies dataset via `dct:relation`
+
+Rows in the combined `motions.csv` and records in `motions.jsonld` are ordered by council (`public_body`), then meeting date, then `motion_id`.
 
 ## Relationship to Public Bodies
 

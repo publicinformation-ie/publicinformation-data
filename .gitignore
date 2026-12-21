@@ -85,6 +85,11 @@ pipelines/foi_pipeline/steps/verify_disclosure_files/cache/
 /public/latest/foi-disclosures/bodies/manifest.json
 # Document archives: built from committed files (see scripts/build_document_bundles.py)
 /public/documents/*/bundle.tar.gz
+# Combined motions files of the current version: built from committed per-council CSVs
+/public/v3.1.0/motions/motions.csv
+/public/v3.1.0/motions/motions.jsonld
+/public/latest/motions/motions.csv
+/public/latest/motions/motions.jsonld
 # Climate Action Plan status annexes: downloaded cache, verified by sha256 in documents.yml
 /pipelines/document_pipeline/steps/fetch_status_annexes/annexes/
 errors.json.lock

@@ -235,14 +235,26 @@ def _mass_delete_refusal(part, delete_count, remote_count):
     return None
 
 
-def _default_data_builder(root):
+def _default_foi_builder(root):
     from scripts import build_foi_combined
     return build_foi_combined.build(root)
+
+
+def _default_motions_builder(root):
+    from scripts import build_motions_combined
+    return build_motions_combined.build(root)
 
 
 def _default_documents_builder(root):
     from src.lib import document_bundles
     return document_bundles.build(root)
+
+
+# One mapping from site part to every builder that must run for it.
+DEFAULT_BUILDERS = {
+    "documents": (_default_documents_builder,),
+    "data": (_default_foi_builder, _default_motions_builder),
+}
 
 
 def _run_builder(part, builder, root):
@@ -259,8 +271,7 @@ def plan_deployment(
     parts,
     zones,
     *,
-    builder=None,
-    documents_builder=None,
+    builders=None,
     built_files=None,
     allow_uncommitted=False,
     allow_older_commit=False,
@@ -277,14 +288,12 @@ def plan_deployment(
     if built_files is None:
         built_files = site_files.built_files_for(root, parts)
 
-    if "documents" in parts:
-        _run_builder(
-            "documents",
-            documents_builder or _default_documents_builder,
-            root,
-        )
-    if "data" in parts:
-        _run_builder("data", builder or _default_data_builder, root)
+    builders = DEFAULT_BUILDERS if builders is None else builders
+    for part in ALL_PARTS_ORDER:
+        if part not in parts:
+            continue
+        for builder in builders.get(part, ()):
+            _run_builder(part, builder, root)
 
     refusals = []
     changed = _changed_public_paths(root)
@@ -418,7 +427,7 @@ def format_plan(plan, details=True):
     return "\n".join(lines)
 
 
-def main(argv=None, *, env=None, builder=None, documents_builder=None,
+def main(argv=None, *, env=None, builders=None,
          opener=None, clock=None):
     ap = argparse.ArgumentParser(description=(__doc__ or "").split("\n")[0])
     ap.add_argument("part", choices=["data", "documents", "all"])
@@ -452,8 +461,7 @@ def main(argv=None, *, env=None, builder=None, documents_builder=None,
         zones = make_zones(args.target, parts, env, opener)
         plan = plan_deployment(
             Path(args.root), parts, zones,
-            builder=builder,
-            documents_builder=documents_builder,
+            builders=builders,
             allow_uncommitted=args.allow_uncommitted,
             allow_older_commit=args.allow_older_commit,
             allow_mass_delete=args.allow_mass_delete,

@@ -1,4 +1,4 @@
-"""Build councillor reference tables from the published motions CSV.
+"""Build councillor reference tables from the committed per-council motions CSVs.
 
 Proposer/seconder are free text in the minutes. This resolves each raw string
 to a stable councillor_id and writes:
@@ -10,12 +10,19 @@ Run: python3 -I build_councillor_reference.py
 """
 import csv
 import re
+import sys
 import unicodedata
 from collections import Counter, defaultdict
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
-MOTIONS = HERE.parents[2] / "public/latest/motions/motions.csv"
+REPO_ROOT = HERE.parents[2]
+if str(REPO_ROOT) not in sys.path:
+    sys.path.insert(0, str(REPO_ROOT))
+
+from src.lib.motions_sources import body_csv_files  # noqa: E402
+
+MOTIONS = REPO_ROOT / "public/latest/motions"
 
 TITLE = re.compile(r"^(councillors?|cllrs?\.?)\s+", re.I)
 JOINT = re.compile(r"\s(&|and)\s|^councillors\s", re.I)
@@ -62,17 +69,18 @@ def main() -> None:
     raw_counts: Counter = Counter()
     seen: dict[str, list] = defaultdict(lambda: [None, None])
     body_id = None
-    with open(MOTIONS, newline="", encoding="utf-8") as f:
-        for r in csv.DictReader(f):
-            body_id = r["public_body_id"]
-            for col in ("proposer", "seconder"):
-                n = r[col].strip()
-                if not n:
-                    continue
-                raw_counts[n] += 1
-                lo, hi = seen[n]
-                d = r["meeting_date"]
-                seen[n] = [min(lo or d, d), max(hi or d, d)]
+    for path in body_csv_files(MOTIONS):
+        with open(path, newline="", encoding="utf-8") as f:
+            for r in csv.DictReader(f):
+                body_id = r["public_body_id"]
+                for col in ("proposer", "seconder"):
+                    n = r[col].strip()
+                    if not n:
+                        continue
+                    raw_counts[n] += 1
+                    lo, hi = seen[n]
+                    d = r["meeting_date"]
+                    seen[n] = [min(lo or d, d), max(hi or d, d)]
 
     # Pass 1: full names (>=2 tokens, not initials) define the councillors.
     people: dict = defaultdict(Counter)

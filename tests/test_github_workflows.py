@@ -70,6 +70,20 @@ def test_workflows_build_document_archives_before_checks():
     assert deploy.index("scripts/check_site_size.py") < deploy.index("upload-pages-artifact")
 
 
+def test_workflows_build_motions_before_checks():
+    ci = CI_YML.read_text(encoding="utf-8")
+    deploy = DEPLOY_YML.read_text(encoding="utf-8")
+    for text in (ci, deploy):
+        assert text.index("scripts/build_motions_combined.py") < text.index(
+            "scripts/check_site_size.py")
+    assert ci.index("scripts/build_motions_combined.py") < ci.index(
+        "Built forms must be ignored by git")
+    assert ci.index("scripts/build_motions_combined.py") < ci.index(
+        "uv run pytest tests -q")
+    assert deploy.index("scripts/build_motions_combined.py") < deploy.index(
+        "upload-pages-artifact")
+
+
 def test_deploy_bunny_workflow_triggers_permissions_and_environment():
     text = BUNNY_YML.read_text(encoding="utf-8")
     assert "push:\n    branches: [main]\n    paths: [\"public/**\"]" in text
@@ -143,6 +157,7 @@ def test_pages_deploy_pulls_lfs_before_building():
         "pip install -r scripts/requirements-build.txt",
         "python scripts/build_foi_combined.py",
         "python scripts/build_document_bundles.py",
+        "python scripts/build_motions_combined.py",
         "python scripts/check_site_size.py",
         "actions/upload-pages-artifact@v3",
         "actions/deploy-pages@v4",

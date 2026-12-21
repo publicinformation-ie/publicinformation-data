@@ -4,6 +4,14 @@ All notable changes to the Public Bodies dataset will be documented in this file
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
+## [motions 3.1.0] - 2026-12-21 (built combined files, row order)
+
+Content change to the combined files only. `owl:versionInfo` stays 3.1.0: no schema change, and no row, field value, identifier or count changed.
+
+### Changed
+- The combined `motions.csv` and `motions.jsonld` are built from the committed per-council CSVs (`public/latest/motions/bodies/`) and are not committed while 3.1.0 is the current version. `public/v3.1.0/motions/` and `public/latest/motions/` serve identical rebuilt files.
+- Rows of the combined files are ordered by council (`public_body`), meeting date, then `motion_id`. This one-time row-order change on 2026-12-21 leaves the 53,519 motions across 27 councils unchanged.
+
 ## [active-travel-allocations 1.0.0 content refresh] - 2026-12-21
 
 Content refresh only: no field, vocabulary or `owl:versionInfo` change.
