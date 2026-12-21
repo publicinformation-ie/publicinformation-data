@@ -12,6 +12,7 @@ from __future__ import annotations
 
 import json
 import re
+from collections import Counter
 from pathlib import Path
 
 from lib.body_refs import slugify as _body_slugify
@@ -109,12 +110,14 @@ def recover_dropped_cells(raw_rows: list[list], cell_boxes: list[list],
     page's other rows, its row band is the row's own, and the text is whatever
     `extract_text(bbox)` reads inside that box.
 
-    Only a row whose first cell is a project code (`PREFIX/YY/NUMBER`, a
-    placeholder such as `XXXX/25/XXXX` included) with exactly one dropped cell
-    is touched. Title, heading and total rows leave cells empty by design, and a
-    total's label is printed once across the first two columns, so reading the
-    "empty" column would copy it. A dropped code cell cannot be told from such a
-    row. All of these are left as extracted. An empty box recovers nothing.
+    A row whose first cell is a project code (`PREFIX/YY/NUMBER`, a placeholder
+    such as `XXXX/25/XXXX` included) with exactly one dropped cell is touched.
+    A row whose first cell was dropped is probed in the first column and filled
+    only when the printed text there matches a project code, so a heading or
+    total row cannot be mistaken for one. Title, heading and total rows leave
+    cells empty by design, and a total's label is printed once across the first
+    two columns, so reading the "empty" column would copy it. All of these are
+    left as extracted. An empty box recovers nothing.
 
     One other shape is read: a total/subtotal row with no amount cell at all
     (`['Total:', None, None]`). Only the last column is probed, and its text is
@@ -128,11 +131,15 @@ def recover_dropped_cells(raw_rows: list[list], cell_boxes: list[list],
     if len(cell_boxes) != len(rows):
         return rows, recovered
 
-    column_bounds: dict[int, tuple[float, float]] = {}
+    bounds_by_column: dict[int, Counter] = {}
     for boxes in cell_boxes:
         for column, box in enumerate(boxes):
             if box is not None:
-                column_bounds.setdefault(column, (box[0], box[2]))
+                bounds_by_column.setdefault(column, Counter())[(box[0], box[2])] += 1
+    column_bounds: dict[int, tuple[float, float]] = {
+        column: counts.most_common(1)[0][0]
+        for column, counts in bounds_by_column.items()
+    }
 
     for row_index, (row, boxes) in enumerate(zip(rows, cell_boxes)):
         dropped = [column for column, box in enumerate(boxes) if box is None]
@@ -145,15 +152,20 @@ def recover_dropped_cells(raw_rows: list[list], cell_boxes: list[list],
             column = dropped[-1]
         elif len(dropped) == 1 and _PROJECT_CODE_RE.match(first):
             column = dropped[0]
+        elif (dropped == [0] and not first and len(row) >= 3
+              and normalise(row[1]) and normalise(row[2])):
+            column = 0
         else:
             continue
-        if column == 0 or column >= len(row) or column not in column_bounds:
+        if column >= len(row) or column not in column_bounds:
             continue
         present = [box for box in boxes if box is not None]
         x0, x1 = column_bounds[column]
         text = normalise(extract_text(
             (x0, min(b[1] for b in present), x1, max(b[3] for b in present))))
         if not text or (is_total and parse_amount(text)["error"] is not None):
+            continue
+        if column == 0 and not _PROJECT_CODE_RE.match(text):
             continue
         row[column] = text
         recovered.append({"row_index": row_index, "column": column, "text": text})

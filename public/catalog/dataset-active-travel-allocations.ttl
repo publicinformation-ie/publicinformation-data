@@ -9,11 +9,11 @@
 <https://data.publicinformation.ie/dataset/active-travel-allocations>
     a dcat:Dataset ;
     dct:title "Active Travel Investment Grant Allocations"@en ;
-    dct:description "Project-level allocations from the National Transport Authority's annual Active Travel Investment Grant programme, 2022 to 2026. Each record is one project's allocation in one funding stream in one authority's table, read from the published PDF and published only where the document's own declared totals confirm the figures."@en ;
+    dct:description "Project-level allocations from the National Transport Authority's annual Active Travel Investment Grant programme, 2022 to 2027. Each record is one project's allocation in one funding stream in one authority's table, read from the published PDF and published only where the document's own declared totals confirm the figures."@en ;
     dct:publisher <https://www.publicinformation.ie/> ;
     dct:creator <https://www.publicinformation.ie/> ;
     dct:issued "2026-11-15"^^xsd:date ;
-    dct:modified "2026-12-07"^^xsd:date ;
+    dct:modified "2026-12-21"^^xsd:date ;
     owl:versionInfo "1.0.0" ;
     dct:language <http://publications.europa.eu/resource/authority/language/ENG> ;
     dct:license <https://creativecommons.org/licenses/by/4.0/> ;
