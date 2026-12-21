@@ -165,7 +165,9 @@ def fixture_run(tmp_path_factory):
         if step == "fetch_pdfs":
             cmd += ["--local-pdf", f"{DOC_SLUG}={FIXTURE_PDF}"]
         if step == "publish_bundles":
-            cmd += ["--public-root", str(public_root)]
+            cmd += ["--public-root", str(public_root),
+                    "--bundle-assets-root",
+                    str(tmp_root / "pipelines" / "document_pipeline" / "bundle_assets")]
 
         result = subprocess.run(cmd, env=env, capture_output=True, text=True)
         assert result.returncode == 0, (
@@ -304,7 +306,9 @@ def test_same_inputs_give_the_same_bundle_sha256_twice_with_repairs_on(fixture_r
                "--input", str(steps_dir / input_step / "output.json"),
                "--output", str(step_dir / "output.json"), "--force"]
         if step == "publish_bundles":
-            cmd += ["--public-root", str(public_root)]
+            cmd += ["--public-root", str(public_root),
+                    "--bundle-assets-root",
+                    str(tmp_root / "pipelines" / "document_pipeline" / "bundle_assets")]
         result = subprocess.run(cmd, env=env, capture_output=True, text=True)
         assert result.returncode == 0, result.stdout + result.stderr
     after = {d["doc_slug"]: d["bundle_sha256"]

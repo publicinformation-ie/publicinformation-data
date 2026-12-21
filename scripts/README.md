@@ -276,9 +276,9 @@ Run it after any `transform_*` refresh and after any scheme, bindings or metrics
 
 ## check_site_size.py
 
-Fails before the published site outgrows the GitHub Pages 1 GB limit. It sums the bytes of every file under `public/` and fails if the total is over 1,000,000,000 bytes, if any of the five built FOI files are missing, or if any file is still a Git LFS pointer. A failure prints `error:` with the reason and exits 1; otherwise it prints the total and the percentage of the limit used.
+Fails before the published site outgrows the GitHub Pages 1 GB limit. It sums the bytes of every file under `public/` and fails if the total is over 1,000,000,000 bytes, if any built FOI file or document archive is missing, or if any file is still a Git LFS pointer. A failure prints `error:` with the reason and exits 1; otherwise it prints the total and the percentage of the limit used.
 
-The missing built files are written by `scripts/build_foi_combined.py`; a pointer file is replaced by `git lfs pull`.
+The missing built files are written by `scripts/build_foi_combined.py` (combined FOI forms) and `scripts/build_document_bundles.py` (document archives; it needs the LFS files present and no network); a pointer file is replaced by `git lfs pull`.
 
 ### Usage
 
@@ -293,7 +293,7 @@ Publishes the built `public/` tree to two storage zones, one per part: `data` ho
 
 **The live site is served by Bunny.** `--target bunny` publishes to its `data` and `documents` storage zones, which is what `deploy-bunny.yml` runs. Use `--target local:<dir>` for a trial: `<dir>/data` and `<dir>/documents` act as the two zones, and no CDN URLs are purged.
 
-A run plans first and writes nothing to a zone until the plan has no refusals. It lists the local site files (tracked, untracked and built), reads each part's `.deploy-manifest.json` from its zone (or lists the zone when the manifest is absent), and compares hashes and content types to choose uploads and deletions. When `data` is selected it runs `scripts/build_foi_combined.py` first. `--dry-run` prints the plan (every path to upload, delete or exclude, with counts and bytes) and exits 0; it still reads remote state, so a `bunny` dry run still needs the credentials below. A refused plan prints the refusals (with per-part counts) and exits 1 without writing to the zone.
+A run plans first and writes nothing to a zone until the plan has no refusals. Before planning it builds the selected parts' generated files: `scripts/build_foi_combined.py` for `data` and `scripts/build_document_bundles.py` for `documents` (the document build needs the LFS files present and no network). A build error prints `error: ...` and exits 1 without writing to a zone. It lists the local site files (tracked, untracked and built), reads each part's `.deploy-manifest.json` from its zone (or lists the zone when the manifest is absent), and compares hashes and content types to choose uploads and deletions. `--dry-run` prints the plan (every path to upload, delete or exclude, with counts and bytes) and exits 0; it still reads remote state, so a `bunny` dry run still needs the credentials below. A refused plan prints the refusals (with per-part counts) and exits 1 without writing to the zone.
 
 Without `--dry-run`, each selected part is published in turn; `all` publishes `documents` before `data`. For each part the script writes a pending manifest, uploads in batches (plain files first, then index and manifest files deepest folder first, `llms.txt` last), purges the uploaded URLs, deletes paths that are no longer in the checkout, purges those URLs, and writes the final manifest.
 
@@ -338,7 +338,7 @@ uv run python scripts/deploy_site.py documents --target bunny --dry-run
 
 Compares two copies of the public site before a DNS switch and lists every difference.
 
-The reference is a base URL (`https://...`) or `build`, which reads the local `public/` tree (run `scripts/build_foi_combined.py` first if its built files are missing). The candidate must be a base URL.
+The reference is a base URL (`https://...`) or `build`, which reads the local `public/` tree (run `scripts/build_foi_combined.py` and `scripts/build_document_bundles.py` first if its built files are missing). The candidate must be a base URL.
 
 For each site file it compares:
 

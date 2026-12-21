@@ -40,15 +40,12 @@ document whose companions differ from its cached entry.
 from __future__ import annotations
 
 import argparse
-import gzip
 import hashlib
-import io
 from html import escape
 import json
 import re
 import shutil
 import sys
-import tarfile
 from datetime import datetime, timezone
 from pathlib import Path
 from typing import NoReturn
@@ -57,6 +54,7 @@ from markdownify import MarkdownConverter
 
 from documents import load_curated_roles, load_documents
 from lib.cli_utils import add_doc_arg
+from lib.document_bundles import _assert_safe_arcname, archive_only_paths, build_bundle_bytes
 from lib.file_utils import (IncrementalWriter, append_error, append_errors, read_json,
                             retained_errors, write_json, write_status)
 from steps.assemble_html.cut import html_text, html_word_counts
@@ -152,7 +150,6 @@ a:hover { text-decoration: underline; }
 code { background: #f2f2f2; padding: 0.1em 0.35em; border-radius: 3px; }
 """
 
-_UNSAFE_ARCNAME = re.compile(r"(^/|(^|/)\.\.(/|$))")
 _FIGURE_ASSET_RE = re.compile(r"^p\d{3,4}-f\d{2}\.webp$")
 _HEADING_RE = re.compile(r"<(/?)h([1-6])(?=[\s>])")
 _CONVERTER_NAMES = {"marker": "Marker", "docling": "Docling"}
@@ -832,6 +829,7 @@ def bundle_entries(meta: dict, section_bodies: dict[str, str], asset_bytes: dict
         "full.md": full_md.encode("utf-8"),
         "style.css": STYLESHEET.encode("utf-8"),
     }
+    # Same names as OPTIONAL_LOOSE_FILES in src/lib/document_bundles.py.
     for name, data in (("actions.json", actions_bytes),
                        ("coverage.json", coverage_bytes),
                        ("targets.json", targets_bytes),
@@ -847,36 +845,6 @@ def bundle_entries(meta: dict, section_bodies: dict[str, str], asset_bytes: dict
     for name, data in asset_bytes.items():
         entries[f"assets/{name}"] = data
     return sorted(entries.items())
-
-
-def _assert_safe_arcname(name: str) -> None:
-    if _UNSAFE_ARCNAME.search(name):
-        raise ValueError(f"unsafe archive path (escapes the bundle): {name!r}")
-
-
-def build_bundle_bytes(entries: list[tuple[str, bytes]]) -> bytes:
-    """Deterministic `.tar.gz` bytes: every mutable TarInfo field pinned, and
-    a `mtime=0` gzip wrapper built by hand — `tarfile.open(mode="w:gz")`
-    embeds the current time in the gzip header, which would defeat the
-    reproducibility guarantee on every single run."""
-    tar_buffer = io.BytesIO()
-    with tarfile.open(fileobj=tar_buffer, mode="w", format=tarfile.GNU_FORMAT) as tar:
-        for name, data in entries:
-            _assert_safe_arcname(name)
-            info = tarfile.TarInfo(name=name)
-            info.size = len(data)
-            info.mtime = 0
-            info.uid = 0
-            info.gid = 0
-            info.uname = ""
-            info.gname = ""
-            info.mode = 0o644
-            tar.addfile(info, io.BytesIO(data))
-
-    gz_buffer = io.BytesIO()
-    with gzip.GzipFile(fileobj=gz_buffer, mode="wb", mtime=0, filename="") as gz:
-        gz.write(tar_buffer.getvalue())
-    return gz_buffer.getvalue()
 
 
 # --------------------------------------------------------------------------
@@ -1054,7 +1022,9 @@ def index_errors(results: list[dict], record_slugs: set[str], public_root: Path)
         if not bundle.is_file():
             errors.append(_error_dict(
                 "PublishBundlesIndexMismatch",
-                "bundle not found under public_root; rerun with --force and without --doc", context))
+                "bundle not found under public_root; build archives with "
+                "`python scripts/build_document_bundles.py`, then rerun with "
+                "--force and without --doc", context))
             continue
         data = bundle.read_bytes()
         if len(data) != size or hashlib.sha256(data).hexdigest() != sha256:
@@ -1121,10 +1091,35 @@ def _write_section_markdowns(doc_root: Path, meta: dict,
                 pass
 
 
+def _write_bundle_assets(bundle_assets_root: Path, doc_slug: str,
+                         entries: dict[str, bytes]) -> None:
+    """Write one document's archive-only files, removing stale files and empty
+    folders. Files whose bytes are unchanged are left untouched."""
+    doc_root = _safe_doc_root(bundle_assets_root, doc_slug)
+    doc_root.mkdir(parents=True, exist_ok=True)
+    expected = set(entries)
+    for rel, data in sorted(entries.items()):
+        path = doc_root / rel
+        if path.is_file() and path.read_bytes() == data:
+            continue
+        path.parent.mkdir(parents=True, exist_ok=True)
+        path.write_bytes(data)
+    for path in sorted(doc_root.rglob("*"), key=lambda p: len(p.parts), reverse=True):
+        if path.is_file() or path.is_symlink():
+            if path.relative_to(doc_root).as_posix() not in expected:
+                path.unlink()
+        elif path.is_dir():
+            try:
+                path.rmdir()
+            except OSError:
+                pass
+
+
 def _write_document(record: dict, fetch_record: dict, structure_record: dict | None,
                     assemble_dir: Path, public_root: Path,
                     allow_slug_changes: bool = False,
                     companions: list | None = None, *,
+                    bundle_assets_root: Path,
                     section_titles: dict | None = None,
                     actions_doc: dict | None = None,
                     actions_bytes: bytes | None = None,
@@ -1194,6 +1189,21 @@ def _write_document(record: dict, fetch_record: dict, structure_record: dict | N
     bundle = build_bundle_bytes(entries)
     bundle_sha256 = hashlib.sha256(bundle).hexdigest()
 
+    archive_only = {"style.css": STYLESHEET.encode("utf-8")}
+    for chapter in meta["chapters"]:
+        for section in chapter["sections"]:
+            archive_only[section["file"]] = section_bodies[section["file"]].encode("utf-8")
+    for name, data in asset_bytes.items():
+        archive_only[f"assets/{name}"] = data
+    expected_archive_only = set(archive_only_paths(meta))
+    if set(archive_only) != expected_archive_only:
+        missing = sorted(expected_archive_only - set(archive_only))
+        extra = sorted(set(archive_only) - expected_archive_only)
+        raise ValueError(
+            f"{doc_slug}: archive-only files do not match meta.json "
+            f"(missing {missing}, extra {extra})")
+    _write_bundle_assets(bundle_assets_root, doc_slug, archive_only)
+
     doc_root = public_root / doc_slug
     if doc_root.resolve().parent != public_root.resolve():
         raise ValueError(f"computed document path escapes public_root: {doc_root}")
@@ -1248,35 +1258,53 @@ def _safe_doc_root(public_root: Path, doc_slug: str) -> Path:
     return doc_root
 
 
-def _remove_stale_doc_dir(public_root: Path, doc_slug: str) -> None:
-    """Remove a document's published directory, if any. Called whenever a
-    doc_slug is no longer among the current run's successfully-published or
-    -failed set, so `bundle.tar.gz`/`meta.json`/`full.md`/`llms.txt` from a
-    stale prior run never outlive their `index.json` entry (contract §3: "a
-    document that disappears from index.json should disappear from the
-    site")."""
-    doc_root = _safe_doc_root(public_root, doc_slug)
-    if doc_root.is_dir():
-        shutil.rmtree(doc_root)
+def _remove_stale_doc_dir(public_root: Path, bundle_assets_root: Path,
+                          doc_slug: str) -> None:
+    """Remove a document's published directory and its archive-only files, if
+    any. Called whenever a doc_slug is no longer among the current run's
+    successfully-published or -failed set, so `bundle.tar.gz`/`meta.json`/
+    `full.md`/`llms.txt` from a stale prior run never outlive their
+    `index.json` entry (contract §3: "a document that disappears from
+    index.json should disappear from the site")."""
+    public_doc_root = _safe_doc_root(public_root, doc_slug)
+    assets_doc_root = _safe_doc_root(bundle_assets_root, doc_slug)
+    if public_doc_root.is_dir():
+        shutil.rmtree(public_doc_root)
+    if assets_doc_root.is_dir():
+        shutil.rmtree(assets_doc_root)
 
 
-def _prune_orphaned_doc_dirs(public_root: Path, valid_slugs: set, step_dir: Path) -> None:
+def _prune_orphaned_doc_dirs(public_root: Path, bundle_assets_root: Path,
+                             valid_slugs: set, step_dir: Path) -> None:
     """Remove any `public_root` subdirectory whose name isn't a slug present
-    in this run's `index.json` (`documents[]` or `failed[]`). Covers a
-    doc_slug being deleted from `documents.yml` entirely or renamed — not
-    just the not-publishable regression handled inline in `process()` —
+    in this run's `index.json` (`documents[]` or `failed[]`), and any
+    `bundle_assets_root` subdirectory without a matching published directory.
+    Covers a doc_slug being deleted from `documents.yml` entirely or renamed —
+    not just the not-publishable regression handled inline in `process()` —
     without ever half-publishing (per-directory failures are logged and
     skipped, not fatal to the batch)."""
-    if not public_root.is_dir():
-        return
-    for child in sorted(public_root.iterdir()):
-        if not child.is_dir() or child.name in valid_slugs:
-            continue
-        try:
-            _remove_stale_doc_dir(public_root, child.name)
-        except Exception as e:
-            append_error(step_dir, _error_dict(
-                "PublishBundlesStaleDirRemovalFailed", str(e), {"doc_slug": child.name}))
+    if public_root.is_dir():
+        for child in sorted(public_root.iterdir()):
+            if not child.is_dir() or child.name in valid_slugs:
+                continue
+            try:
+                _remove_stale_doc_dir(public_root, bundle_assets_root, child.name)
+            except Exception as e:
+                append_error(step_dir, _error_dict(
+                    "PublishBundlesStaleDirRemovalFailed", str(e),
+                    {"doc_slug": child.name}))
+    if bundle_assets_root.is_dir():
+        for child in sorted(bundle_assets_root.iterdir()):
+            if not child.is_dir():
+                continue
+            if child.name in valid_slugs and (public_root / child.name).is_dir():
+                continue
+            try:
+                _remove_stale_doc_dir(public_root, bundle_assets_root, child.name)
+            except Exception as e:
+                append_error(step_dir, _error_dict(
+                    "PublishBundlesStaleDirRemovalFailed", str(e),
+                    {"doc_slug": child.name}))
 
 
 def _blocking_message(record: dict) -> str:
@@ -1298,7 +1326,8 @@ def process(records, fetched_by_doc, structures_by_doc, assemble_dir,
            coverage_by_doc=None, targets_bytes_by_doc=None,
            glossary_bytes_by_doc=None, term_aliases_bytes_by_doc=None,
            crosswalk_bytes_by_doc=None, changelog_bytes_by_doc=None,
-           action_register_bytes_by_doc=None, documents_by_doc=None):
+           action_register_bytes_by_doc=None, documents_by_doc=None, *,
+           bundle_assets_root):
     """Pack every publishable document into a bundle and (re)write
     `public/documents/index.json` from the full accumulated result set.
 
@@ -1309,6 +1338,7 @@ def process(records, fetched_by_doc, structures_by_doc, assemble_dir,
     step_dir = Path(step_dir)
     assemble_dir = Path(assemble_dir)
     public_root = Path(public_root)
+    bundle_assets_root = Path(bundle_assets_root)
     errors_path = step_dir / "errors.json"
     previous_errors = read_json(errors_path) if errors_path.exists() else []
     input_keys = {r["doc_slug"] for r in records}
@@ -1396,7 +1426,7 @@ def process(records, fetched_by_doc, structures_by_doc, assemble_dir,
                 "message": hold,
             }])
             try:
-                _remove_stale_doc_dir(public_root, slug)
+                _remove_stale_doc_dir(public_root, bundle_assets_root, slug)
             except Exception as e:
                 append_error(step_dir, _error_dict(
                     "PublishBundlesStaleDirRemovalFailed", str(e), {"doc_slug": slug}))
@@ -1413,7 +1443,7 @@ def process(records, fetched_by_doc, structures_by_doc, assemble_dir,
             # regresses to not-publishable must not leave its old bundle
             # live at its old URL — see contract §3.
             try:
-                _remove_stale_doc_dir(public_root, slug)
+                _remove_stale_doc_dir(public_root, bundle_assets_root, slug)
             except Exception as e:
                 append_error(step_dir, _error_dict(
                     "PublishBundlesStaleDirRemovalFailed", str(e), {"doc_slug": slug}))
@@ -1437,6 +1467,7 @@ def process(records, fetched_by_doc, structures_by_doc, assemble_dir,
                 assemble_dir, public_root,
                 allow_slug_changes=allow_slug_changes,
                 companions=wanted[slug],
+                bundle_assets_root=bundle_assets_root,
                 section_titles=(section_titles_by_doc or {}).get(slug),
                 actions_doc=actions_by_doc.get(slug),
                 actions_bytes=actions_bytes_by_doc.get(slug),
@@ -1490,7 +1521,7 @@ def process(records, fetched_by_doc, structures_by_doc, assemble_dir,
     # public_root subdirectory that isn't a slug in the index we just wrote.
     valid_slugs = {r["doc_slug"] for r in writer.results
                   if r.get("status") in ("published", "failed")}
-    _prune_orphaned_doc_dirs(public_root, valid_slugs, step_dir)
+    _prune_orphaned_doc_dirs(public_root, bundle_assets_root, valid_slugs, step_dir)
 
 
 def _coverage_flags(value) -> list:
@@ -1552,6 +1583,9 @@ def main():
     parser.add_argument("--verbose", action="store_true", help="Print progress")
     parser.add_argument("--public-root", type=Path, default=None,
                         help="Override public/documents/ (defaults to the repo root's)")
+    parser.add_argument("--bundle-assets-root", type=Path, default=None,
+                        help="Override pipelines/document_pipeline/bundle_assets/ "
+                             "(defaults to the repo root's; required with --public-root)")
     parser.add_argument("--allow-slug-changes", action="store_true",
                         help="Publish documents whose section slug set changed "
                              "vs the published bundle (slugs are permanent "
@@ -1559,6 +1593,8 @@ def main():
                              "restructure)")
     add_doc_arg(parser)
     args = parser.parse_args()
+    if (args.public_root is None) != (args.bundle_assets_root is None):
+        parser.error("--public-root and --bundle-assets-root must be given together")
     if args.allow_slug_changes:
         print("WARNING: --allow-slug-changes given: section slug changes vs "
               "the published bundles will be published.", file=sys.stderr)
@@ -1600,6 +1636,9 @@ def main():
         steps_dir, slugs, "action-register.json")
 
     public_root = args.public_root or (step_dir.parents[3] / "public" / "documents")
+    bundle_assets_root = (args.bundle_assets_root
+                          or step_dir.parents[3] / "pipelines" / "document_pipeline"
+                          / "bundle_assets")
 
     # Refuse before anything is written: with an input missing, process() would
     # empty index.json and prune every published document.
@@ -1637,7 +1676,8 @@ def main():
                 changelog_bytes_by_doc=changelog_bytes_by_doc,
                 action_register_bytes_by_doc=action_register_bytes_by_doc,
                 section_titles_by_doc=section_titles_by_doc,
-                documents_by_doc=documents_by_doc)
+                documents_by_doc=documents_by_doc,
+                bundle_assets_root=bundle_assets_root)
     except PublishGuardError as e:
         # process() has already appended these to errors.json.
         _exit_refused(e.errors)
