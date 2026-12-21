@@ -577,6 +577,25 @@ def git(root, *args):
         ["git", *args], cwd=root, capture_output=True, text=True, check=True)
 
 
+def write_documents_archive(root, slug="doc-a", *, archive=True):
+    index = {"documents": [{
+        "doc_slug": slug, "bundle": f"{slug}/bundle.tar.gz"}]}
+    docs = root / "public/documents"
+    docs.mkdir(parents=True, exist_ok=True)
+    (docs / "index.json").write_text(json.dumps(index) + "\n", encoding="utf-8")
+    if archive:
+        bundle = docs / slug / "bundle.tar.gz"
+        bundle.parent.mkdir(parents=True, exist_ok=True)
+        bundle.write_bytes(b"archive")
+
+
+def write_data_built_files(root):
+    for rel in site_files.BUILT_FILES:
+        path = root / rel
+        path.parent.mkdir(parents=True, exist_ok=True)
+        path.write_text("{}\n" if rel.endswith(".json") else "x\n", encoding="utf-8")
+
+
 def make_missing_files_repo(tmp_path):
     root = tmp_path / "repo"
     root.mkdir()
@@ -590,10 +609,8 @@ def make_missing_files_repo(tmp_path):
         path.write_bytes(b"x\n")
     git(root, "add", "-A")
     git(root, "commit", "-qm", "init")
-    for rel in site_files.BUILT_FILES:
-        path = root / rel
-        path.parent.mkdir(parents=True, exist_ok=True)
-        path.write_text("{}\n" if rel.endswith(".json") else "x\n", encoding="utf-8")
+    write_data_built_files(root)
+    write_documents_archive(root)
     for i in range(6):
         (root / "public" / f"file{i}.txt").unlink()
     return root
@@ -618,6 +635,55 @@ def test_missing_tracked_files_fail_before_requests(
         assert f"public/file{i}.txt" in err
     assert "public/file5.txt" not in err
     assert server.requests == []
+
+
+def test_missing_document_archive_fails_before_requests(start, tmp_path, capsys):
+    server = start()
+    root = tmp_path / "repo"
+    root.mkdir()
+    git(root, "init", "-q")
+    git(root, "config", "user.email", "test@example.com")
+    git(root, "config", "user.name", "Test")
+    git(root, "config", "commit.gpgsign", "false")
+    (root / "public").mkdir()
+    (root / "public/index.html").write_bytes(b"home")
+    git(root, "add", "-A")
+    git(root, "commit", "-qm", "init")
+    write_data_built_files(root)
+    write_documents_archive(root, archive=False)
+
+    rc = csp.main([server.base, server.base], root=root, commit="abc123",
+                  sleep=NO_SLEEP)
+    assert rc == 2
+    err = capsys.readouterr().err
+    assert err.startswith("error:")
+    assert "public/documents/doc-a/bundle.tar.gz" in err
+    assert "scripts/build_document_bundles.py" in err
+    assert server.requests == []
+
+
+def test_present_document_archive_is_checked(start, tmp_path, capsys):
+    server = start()
+    root = tmp_path / "repo"
+    root.mkdir()
+    git(root, "init", "-q")
+    (root / "public").mkdir()
+    (root / "public/index.html").write_bytes(b"home")
+    (root / ".gitignore").write_text(
+        "public/documents/doc-a/bundle.tar.gz\n", encoding="utf-8")
+    git(root, "add", "-A")
+    git(root, "config", "user.email", "test@example.com")
+    git(root, "config", "user.name", "Test")
+    git(root, "commit", "-qm", "init")
+    write_data_built_files(root)
+    write_documents_archive(root)
+
+    rc = csp.main(
+        [server.base, server.base, "--only", "documents/doc-a/bundle.tar.gz"],
+        root=root, commit="abc123", sleep=NO_SLEEP)
+    assert rc == 1
+    out = capsys.readouterr().out
+    assert "documents/doc-a/bundle.tar.gz" in out
 
 
 def test_bad_usage_exits_2_without_requests(start, tmp_path, capsys):

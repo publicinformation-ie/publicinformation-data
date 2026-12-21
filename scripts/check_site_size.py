@@ -8,7 +8,7 @@ REPO = Path(__file__).resolve().parent.parent
 if str(REPO) not in sys.path:
     sys.path.insert(0, str(REPO))
 
-from src.lib.site_files import BUILT_FILES, is_lfs_pointer  # noqa: E402
+from src.lib import site_files  # noqa: E402
 
 DEFAULT_LIMIT = 1_000_000_000
 
@@ -20,11 +20,20 @@ class SiteSizeError(Exception):
 def check(root, limit=DEFAULT_LIMIT):
     """Return total bytes under `<root>/public`, raising on bad state or over limit."""
     root = Path(root)
-    missing = [rel for rel in BUILT_FILES if not (root / rel).is_file()]
+    try:
+        built_files = site_files.built_files_for(root, ("data", "documents"))
+    except site_files.SiteFilesError as exc:
+        raise SiteSizeError(str(exc)) from None
+    missing = [rel for rel in built_files if not (root / rel).is_file()]
     if missing:
+        details = []
+        for rel in missing:
+            command = ("scripts/build_document_bundles.py"
+                       if site_files.part_of(rel[len("public/"):]) == "documents"
+                       else "scripts/build_foi_combined.py")
+            details.append(f"{rel} (run `python {command}`)")
         raise SiteSizeError(
-            f"missing built file(s): {', '.join(missing)}; "
-            "run scripts/build_foi_combined.py first")
+            "missing built file(s): " + "; ".join(details))
 
     public = root / "public"
     total = 0
@@ -33,7 +42,7 @@ def check(root, limit=DEFAULT_LIMIT):
         if not path.is_file():
             continue
         total += path.stat().st_size
-        if is_lfs_pointer(path):
+        if site_files.is_lfs_pointer(path):
             pointers.append(str(path.relative_to(root)))
     if pointers:
         shown = ", ".join(pointers[:5])

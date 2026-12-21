@@ -260,7 +260,7 @@ def plan_deployment(
         if part not in zones:
             raise DeployError(f"no zone for part {part}")
     if built_files is None:
-        built_files = site_files.BUILT_FILES if "data" in parts else ()
+        built_files = site_files.built_files_for(root, parts)
 
     if "data" in parts:
         (builder or _default_builder)(root)

@@ -12,7 +12,13 @@ import tarfile
 import tempfile
 from pathlib import Path
 
-from .site_files import is_lfs_pointer
+from .site_files import (
+    DOCUMENT_BUNDLE_NAME,
+    SiteFilesError,
+    is_lfs_pointer,
+    load_document_index,
+    safe_document_slug,
+)
 
 REQUIRED_LOOSE_FILES = (
     "meta.json",
@@ -32,7 +38,7 @@ OPTIONAL_LOOSE_FILES = (
     "action-register.json",
 )
 STYLESHEET_NAME = "style.css"
-BUNDLE_NAME = "bundle.tar.gz"
+BUNDLE_NAME = DOCUMENT_BUNDLE_NAME
 _LOOSE_TOP_LEVEL = frozenset((*REQUIRED_LOOSE_FILES, *OPTIONAL_LOOSE_FILES, BUNDLE_NAME))
 
 
@@ -102,13 +108,6 @@ def archive_only_paths(meta: dict) -> list[str]:
     return sorted(paths)
 
 
-def _safe_slug(slug: object, index_path: Path) -> str:
-    if (not isinstance(slug, str) or not slug or slug in (".", "..")
-            or "/" in slug or "\\" in slug or "\0" in slug):
-        raise DocumentBundleError(f"unsafe doc_slug {slug!r} in {index_path}")
-    return slug
-
-
 def _read_bytes(path: Path, doc_slug: str | None = None) -> bytes:
     prefix = f"{doc_slug}: " if doc_slug else ""
     if not path.is_file():
@@ -128,24 +127,11 @@ def _sha256_file(path: Path) -> str:
 
 
 def _load_index(index_path: Path) -> tuple[list[dict], set[str]]:
-    if not index_path.is_file():
-        raise DocumentBundleError(f"missing file: {index_path}")
     try:
-        if is_lfs_pointer(index_path):
-            raise DocumentBundleError(
-                f"Git LFS pointer file: {index_path}; run `git lfs pull`")
-        raw = index_path.read_text(encoding="utf-8")
-    except OSError as exc:
-        raise DocumentBundleError(f"cannot read {index_path}: {exc}") from exc
-    try:
-        index = json.loads(raw)
-    except (UnicodeDecodeError, json.JSONDecodeError) as exc:
-        raise DocumentBundleError(f"cannot read {index_path}: {exc}") from exc
-    if not isinstance(index, dict):
-        raise DocumentBundleError(f"{index_path}: expected a JSON object")
-    documents = index.get("documents")
-    if not isinstance(documents, list) or not documents:
-        raise DocumentBundleError(f"{index_path}: documents is missing or empty")
+        index = load_document_index(index_path)
+    except SiteFilesError as exc:
+        raise DocumentBundleError(str(exc)) from exc
+    documents = index["documents"]
     failed = index.get("failed", [])
     if not isinstance(failed, list):
         raise DocumentBundleError(f"{index_path}: failed is not a list")
@@ -153,23 +139,14 @@ def _load_index(index_path: Path) -> tuple[list[dict], set[str]]:
     for item in failed:
         if not isinstance(item, dict):
             raise DocumentBundleError(f"{index_path}: failed entry is not an object")
-        failed_slugs.add(_safe_slug(item.get("doc_slug"), index_path))
+        try:
+            failed_slugs.add(safe_document_slug(item.get("doc_slug"), index_path))
+        except SiteFilesError as exc:
+            raise DocumentBundleError(str(exc)) from exc
 
     entries = []
-    seen = set()
     for entry in documents:
-        if not isinstance(entry, dict):
-            raise DocumentBundleError(f"{index_path}: documents entry is not an object")
-        slug = _safe_slug(entry.get("doc_slug"), index_path)
-        if slug in seen:
-            raise DocumentBundleError(f"{index_path}: duplicate doc_slug {slug!r}")
-        seen.add(slug)
-        expected_bundle = f"{slug}/{BUNDLE_NAME}"
-        bundle = entry.get("bundle")
-        if bundle != expected_bundle:
-            raise DocumentBundleError(
-                f"{slug}: index bundle {bundle!r} in {index_path} is not "
-                f"{expected_bundle!r}")
+        slug = entry["doc_slug"]
         sha = entry.get("bundle_sha256")
         size = entry.get("bundle_bytes")
         if (not isinstance(sha, str)
