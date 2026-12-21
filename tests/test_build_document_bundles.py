@@ -325,6 +325,16 @@ def test_lfs_pointer_index_fails_with_pull_hint(tmp_path):
     assert "git lfs pull" in message
 
 
+def test_invalid_utf8_index_fails_with_document_bundle_error(tmp_path):
+    root, _ = _make_root(tmp_path)
+    (root / "public/documents/index.json").write_bytes(b"\xff\xfe{\x00")
+    with pytest.raises(db.DocumentBundleError) as exc:
+        db.build(root)
+    message = str(exc.value)
+    assert "index.json" in message
+    assert "cannot read" in message
+
+
 @pytest.mark.parametrize("field, value", [
     ("bundle_sha256", "0" * 64),
     ("bundle_bytes", 1),

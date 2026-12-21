@@ -1,9 +1,12 @@
+import json
 import subprocess
 from pathlib import Path
 
 import pytest
 
 from src.lib import site_files
+
+LFS_POINTER = b"version https://git-lfs.github.com/spec/v1\noid sha256:abc\nsize 3\n"
 
 ROOT = Path(__file__).resolve().parent.parent
 
@@ -86,6 +89,28 @@ def _write(repo, rel, content="x"):
     p.parent.mkdir(parents=True, exist_ok=True)
     p.write_text(content, encoding="utf-8")
     return p
+
+
+def _write_bytes(repo, rel, content):
+    p = repo / rel
+    p.parent.mkdir(parents=True, exist_ok=True)
+    p.write_bytes(content)
+    return p
+
+
+def _add_documents(repo, slugs=("doc-a",), *, write_bundles=True):
+    entries = []
+    for slug in slugs:
+        entries.append({"doc_slug": slug, "bundle": f"{slug}/bundle.tar.gz"})
+        if write_bundles:
+            _write_bytes(repo, f"public/documents/{slug}/bundle.tar.gz", b"archive")
+    _write(repo, "public/documents/index.json",
+           json.dumps({"documents": entries}) + "\n")
+
+
+def _commit_all(repo):
+    _git(repo, "add", "-A")
+    _git(repo, "commit", "-qm", "init")
 
 
 def test_part_of_splits_documents_from_data():
@@ -188,11 +213,138 @@ def test_invalid_built_file_paths_raise(tmp_path, bad):
 def test_missing_built_file_raises_with_build_command(tmp_path):
     repo = _repo(tmp_path)
     _write(repo, "public/index.html", "home")
-    _git(repo, "add", "-A")
-    _git(repo, "commit", "-qm", "init")
+    _write(repo, ".gitignore", "public/documents/\n")
+    _commit_all(repo)
+    _add_documents(repo)
 
     with pytest.raises(site_files.SiteFilesError) as exc:
         site_files.list_site_files(repo)
     assert "build_foi_combined.py" in str(exc.value)
     assert "public/foi-disclosures.json" in str(exc.value)
     assert site_files.list_site_files(repo, built_files=()).files == ["index.html"]
+
+
+def test_built_files_for_data_returns_the_fixed_list(tmp_path):
+    repo = _repo(tmp_path)
+    assert site_files.built_files_for(repo, ["data"]) == site_files.BUILT_FILES
+    assert site_files.built_files_for(repo, []) == ()
+
+
+def test_built_files_for_documents_reads_archives_from_index(tmp_path):
+    repo = _repo(tmp_path)
+    _add_documents(repo, ("doc-a", "doc-b"))
+    assert site_files.built_files_for(repo, ["documents"]) == (
+        "public/documents/doc-a/bundle.tar.gz",
+        "public/documents/doc-b/bundle.tar.gz",
+    )
+    assert site_files.built_files_for(repo, ["data", "documents"]) == (
+        *site_files.BUILT_FILES,
+        "public/documents/doc-a/bundle.tar.gz",
+        "public/documents/doc-b/bundle.tar.gz",
+    )
+
+
+@pytest.mark.parametrize("name, content", [
+    ("missing", None),
+    ("pointer", LFS_POINTER),
+    ("invalid json", b"{not json"),
+    ("invalid utf8", b"\xff\xfe{}"),
+    ("not an object", b"[]"),
+    ("missing documents", b"{}"),
+    ("empty documents", b'{"documents": []}'),
+    ("documents not a list", b'{"documents": {}}'),
+    ("entry not an object", b'{"documents": ["doc-a"]}'),
+])
+def test_built_files_for_rejects_bad_document_index(tmp_path, name, content):
+    repo = tmp_path
+    if content is not None:
+        _write_bytes(repo, "public/documents/index.json", content)
+    with pytest.raises(site_files.SiteFilesError) as exc:
+        site_files.built_files_for(repo, ["documents"])
+    message = str(exc.value)
+    assert "index.json" in message
+    if name == "pointer":
+        assert "git lfs pull" in message
+
+
+@pytest.mark.parametrize("slug", ["", ".", "..", "../evil", "a/b", "a\\b", "a\0b"])
+def test_built_files_for_rejects_unsafe_document_slug(tmp_path, slug):
+    _write(tmp_path, "public/documents/index.json", json.dumps({
+        "documents": [{"doc_slug": slug, "bundle": f"{slug}/bundle.tar.gz"}],
+    }))
+    with pytest.raises(site_files.SiteFilesError) as exc:
+        site_files.built_files_for(tmp_path, ["documents"])
+    message = str(exc.value)
+    assert "index.json" in message
+    assert repr(slug) in message
+
+
+@pytest.mark.parametrize("bundle", [
+    "doc-a/other.tar.gz",
+    "doc-a/bundle.tar.gz.extra",
+    "../doc-a/bundle.tar.gz",
+    None,
+])
+def test_built_files_for_requires_exact_bundle_path(tmp_path, bundle):
+    _write(tmp_path, "public/documents/index.json", json.dumps({
+        "documents": [{"doc_slug": "doc-a", "bundle": bundle}],
+    }))
+    with pytest.raises(site_files.SiteFilesError) as exc:
+        site_files.built_files_for(tmp_path, ["documents"])
+    message = str(exc.value)
+    assert "doc-a" in message
+    assert "bundle" in message
+    assert "index.json" in message
+
+
+def test_built_files_for_rejects_duplicate_doc_slug(tmp_path):
+    _write(tmp_path, "public/documents/index.json", json.dumps({
+        "documents": [
+            {"doc_slug": "doc-a", "bundle": "doc-a/bundle.tar.gz"},
+            {"doc_slug": "doc-a", "bundle": "doc-a/bundle.tar.gz"},
+        ],
+    }))
+    with pytest.raises(site_files.SiteFilesError) as exc:
+        site_files.built_files_for(tmp_path, ["documents"])
+    message = str(exc.value)
+    assert "index.json" in message
+    assert "duplicate" in message
+    assert "doc-a" in message
+
+
+def test_list_site_files_default_requires_both_parts_and_reports_every_missing_file(tmp_path):
+    repo = _repo(tmp_path)
+    _write(repo, "public/index.html", "home")
+    _commit_all(repo)
+    _add_documents(repo, ("doc-a", "doc-b"), write_bundles=False)
+
+    with pytest.raises(site_files.SiteFilesError) as exc:
+        site_files.list_site_files(repo)
+
+    message = str(exc.value)
+    for rel in site_files.BUILT_FILES:
+        assert rel in message
+    assert "public/documents/doc-a/bundle.tar.gz" in message
+    assert "public/documents/doc-b/bundle.tar.gz" in message
+    assert "scripts/build_foi_combined.py" in message
+    assert "scripts/build_document_bundles.py" in message
+
+
+def test_gitignored_document_archive_is_listed_only_when_indexed(tmp_path):
+    repo = _repo(tmp_path)
+    _write(repo, ".gitignore",
+           "public/documents/doc-a/bundle.tar.gz\n"
+           "public/documents/ghost/bundle.tar.gz\n")
+    _write_bytes(repo, "public/documents/doc-a/bundle.tar.gz", b"doc-a")
+    _write_bytes(repo, "public/documents/ghost/bundle.tar.gz", b"ghost")
+    _add_documents(repo, ("doc-a",), write_bundles=False)
+    _commit_all(repo)
+
+    built = site_files.built_files_for(repo, ["documents"])
+    assert built == ("public/documents/doc-a/bundle.tar.gz",)
+    listing = site_files.list_site_files(repo, built_files=built)
+
+    assert "documents/doc-a/bundle.tar.gz" in listing.files
+    assert "documents/ghost/bundle.tar.gz" not in listing.files
+    assert "documents/ghost/bundle.tar.gz" in listing.excluded
+    assert "documents/doc-a/bundle.tar.gz" not in listing.excluded

@@ -1,4 +1,5 @@
 """Files and pointer checks shared by site size and publish tooling."""
+import json
 import os
 import subprocess
 from dataclasses import dataclass
@@ -46,6 +47,9 @@ BUILT_FILES = (
     "public/latest/foi-disclosures/bodies/manifest.json",
 )
 
+DOCUMENT_INDEX_PATH = "public/documents/index.json"
+DOCUMENT_BUNDLE_NAME = "bundle.tar.gz"
+
 
 def content_type(path: str | Path) -> str:
     """Return the content type for a published path; raise if unknown."""
@@ -69,6 +73,69 @@ def part_of(site_path: str) -> str:
     return "documents" if site_path.startswith("documents/") else "data"
 
 
+def safe_document_slug(slug: object, index_path: str | Path) -> str:
+    """Return a safe doc_slug or raise SiteFilesError naming the index."""
+    if (not isinstance(slug, str) or not slug or slug in (".", "..")
+            or "/" in slug or "\\" in slug or "\0" in slug):
+        raise SiteFilesError(f"unsafe doc_slug {slug!r} in {index_path}")
+    return slug
+
+
+def load_document_index(index_path: str | Path) -> dict:
+    """Read and check a documents index, raising SiteFilesError if invalid."""
+    index_path = Path(index_path)
+    if not index_path.is_file():
+        raise SiteFilesError(f"missing file: {index_path}")
+    try:
+        if is_lfs_pointer(index_path):
+            raise SiteFilesError(
+                f"Git LFS pointer file: {index_path}; run `git lfs pull`")
+        raw = index_path.read_text(encoding="utf-8")
+    except (OSError, UnicodeDecodeError) as exc:
+        raise SiteFilesError(f"cannot read {index_path}: {exc}") from exc
+    try:
+        index = json.loads(raw)
+    except json.JSONDecodeError as exc:
+        raise SiteFilesError(f"cannot read {index_path}: {exc}") from exc
+    if not isinstance(index, dict):
+        raise SiteFilesError(f"{index_path}: expected a JSON object")
+    documents = index.get("documents")
+    if not isinstance(documents, list) or not documents:
+        raise SiteFilesError(f"{index_path}: documents is missing or empty")
+    seen = set()
+    for entry in documents:
+        if not isinstance(entry, dict):
+            raise SiteFilesError(f"{index_path}: documents entry is not an object")
+        slug = safe_document_slug(entry.get("doc_slug"), index_path)
+        if slug in seen:
+            raise SiteFilesError(f"{index_path}: duplicate doc_slug {slug!r}")
+        seen.add(slug)
+        expected_bundle = f"{slug}/{DOCUMENT_BUNDLE_NAME}"
+        bundle = entry.get("bundle")
+        if bundle != expected_bundle:
+            raise SiteFilesError(
+                f"{slug}: index bundle {bundle!r} in {index_path} is not "
+                f"{expected_bundle!r}")
+    return index
+
+
+def built_files_for(root: str | Path, parts) -> tuple[str, ...]:
+    """Return repo-relative built files required by the selected site parts."""
+    root = Path(root)
+    files: list[str] = []
+    for part in parts:
+        if part == "data":
+            files.extend(BUILT_FILES)
+        elif part == "documents":
+            index = load_document_index(root / DOCUMENT_INDEX_PATH)
+            for entry in index["documents"]:
+                files.append(
+                    f"public/documents/{entry['doc_slug']}/{DOCUMENT_BUNDLE_NAME}")
+        else:
+            raise SiteFilesError(f"unknown site part {part!r}")
+    return tuple(files)
+
+
 def _git_paths(root: Path, *args: str) -> list[str]:
     try:
         proc = subprocess.run(
@@ -86,10 +153,14 @@ def _excluded_name(site_path: str) -> bool:
     return any(part.startswith(".") for part in parts) or PurePosixPath(site_path).name == "Thumbs.db"
 
 
-def list_site_files(root: str | Path, built_files: tuple[str, ...] = BUILT_FILES) -> SiteListing:
+def list_site_files(
+        root: str | Path, built_files: tuple[str, ...] | None = None) -> SiteListing:
     """List publishable site paths under root/public and the files found but excluded."""
     root = Path(root)
+    if built_files is None:
+        built_files = built_files_for(root, ("data", "documents"))
     built_sites = []
+    missing_built = []
     for rel in built_files:
         segments = rel.split("/")
         if (not rel.startswith("public/") or "\\" in rel
@@ -99,9 +170,15 @@ def list_site_files(root: str | Path, built_files: tuple[str, ...] = BUILT_FILES
         if not site:
             raise SiteFilesError(f"invalid built file path {rel!r}")
         if not (root / rel).is_file():
-            raise SiteFilesError(
-                f"{rel} is missing; run `python scripts/build_foi_combined.py` to build it")
-        built_sites.append(site)
+            command = ("scripts/build_document_bundles.py"
+                       if part_of(site) == "documents"
+                       else "scripts/build_foi_combined.py")
+            missing_built.append(f"{rel} (run `python {command}`)")
+        else:
+            built_sites.append(site)
+    if missing_built:
+        raise SiteFilesError(
+            "missing built file(s): " + "; ".join(missing_built))
 
     tracked = _git_paths(root, "ls-files", "-z", "--cached", "--", "public")
     untracked = _git_paths(root, "ls-files", "-z", "--others", "--exclude-standard", "--", "public")
