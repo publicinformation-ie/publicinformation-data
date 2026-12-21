@@ -52,6 +52,8 @@ jobs:
         run: uv run python scripts/build_foi_combined.py
       - name: Build document archives
         run: uv run python scripts/build_document_bundles.py
+      - name: Build combined motions files
+        run: uv run python scripts/build_motions_combined.py
       - name: Built forms must be ignored by git
         run: |
           status="$(git status --porcelain)"

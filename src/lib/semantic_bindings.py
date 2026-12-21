@@ -206,9 +206,16 @@ def data_file(repo: Path, b: Binding) -> Path:
     return repo / "public/latest" / b.dataset / rel
 
 
+def data_glob(repo: Path, b: Binding) -> Path:
+    """Committed source files to read values from; motions reads the per-council CSVs."""
+    if b.file is None and b.dataset == "motions":
+        return repo / "public/latest/motions/bodies/*.csv"
+    return data_file(repo, b)
+
+
 def file_columns(repo: Path, b: Binding) -> set[str] | None:
     """Column names of the binding's data file (None when the file is not present)."""
-    matches = sorted(glob.glob(str(data_file(repo, b))))
+    matches = sorted(glob.glob(str(data_glob(repo, b))))
     if not matches:
         return None
     path = Path(matches[0])
@@ -233,7 +240,7 @@ def value_problems(repo: Path, bindings: list[Binding], vocabs: dict[str, Vocab]
         vocab = vocabs[b.target_scheme]
         missing_bound = {x.value for x in bindings if x.dataset == b.dataset and x.field == b.field and x.value is not None
                          and x.target_concept and x.target_concept.startswith("missingness:")}
-        counts = collections.Counter(_iter_values(data_file(repo, b), b.field, skip_flagged=True))
+        counts = collections.Counter(_iter_values(data_glob(repo, b), b.field, skip_flagged=True))
         bad = {v: n for v, n in counts.items() if vocab.resolve(v) is None and v not in missing_bound}
         for v, n in sorted(bad.items(), key=lambda kv: (-kv[1], kv[0])):
             problems.append(f"{b.name}: value {v!r} ({n} rows) is not a {vocab.id} concept and has no missingness binding")

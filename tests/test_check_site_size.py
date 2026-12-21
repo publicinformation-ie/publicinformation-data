@@ -80,6 +80,22 @@ def test_missing_archive_names_the_build_command(tmp_path):
     assert "scripts/build_document_bundles.py" in message
 
 
+@pytest.mark.parametrize("rel", [
+    "public/v3.1.0/motions/motions.csv",
+    "public/v3.1.0/motions/motions.jsonld",
+    "public/latest/motions/motions.csv",
+    "public/latest/motions/motions.jsonld",
+])
+def test_missing_motions_file_names_the_build_command(tmp_path, rel):
+    make_site(tmp_path)
+    (tmp_path / rel).unlink()
+    with pytest.raises(css.SiteSizeError) as exc:
+        css.check(tmp_path, limit=1000)
+    message = str(exc.value)
+    assert rel in message
+    assert "scripts/build_motions_combined.py" in message
+
+
 def test_missing_data_and_archive_built_files_are_all_reported(tmp_path):
     make_site(tmp_path)
     (tmp_path / site_files.BUILT_FILES[0]).unlink()

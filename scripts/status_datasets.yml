@@ -1,6 +1,7 @@
 # Published datasets described by public/status.json (see scripts/build_status.py).
 # files/records are globs relative to public/. pipelines: [] marks a curated dataset.
 # FOI lists only tracked per-body files: the combined forms are built at deploy time.
+# Motions lists the committed per-council files for records; its combined files are built.
 datasets:
   - id: foi-disclosures
     as_of_step: export_status
@@ -46,7 +47,7 @@ datasets:
     pipelines: ["minutes_pipeline"]
     files:
       - "latest/motions/*"
-    records: "latest/motions/motions.csv"
+    records: "latest/motions/bodies/*.csv"
     date_field: meeting_date
     body_field: public_body_id
     coverage:

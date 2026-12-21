@@ -22,6 +22,15 @@ SECONDER_SHARE = 0.5
 TOP_N = 5
 
 
+def iter_motions():
+    files = sorted((ROOT / "public/latest/motions/bodies").glob("*.csv"))
+    if not files:
+        raise SystemExit("no committed per-council CSV files under public/latest/motions/bodies")
+    for path in files:
+        with open(path, newline="", encoding="utf-8") as fh:
+            yield from csv.DictReader(fh)
+
+
 def fmt(x: float) -> str:
     return f"{x:g}"
 
@@ -35,7 +44,7 @@ def main() -> None:
     # (year or "all") -> councillor_id -> Counter
     tables: dict = defaultdict(lambda: defaultdict(lambda: defaultdict(float)))
     skipped = Counter()
-    for r in csv.DictReader(open(ROOT / "public/latest/motions/motions.csv", encoding="utf-8")):
+    for r in iter_motions():
         pts = POINTS[r["status"]]
         year = r["meeting_date"][:4]
         for role, share in (("proposer", 1.0), ("seconder", SECONDER_SHARE)):

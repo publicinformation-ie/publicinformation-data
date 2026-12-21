@@ -8,11 +8,18 @@ from __future__ import annotations
 import csv
 import hashlib
 import json
+import sys
 from dataclasses import dataclass
 from datetime import date
-from pathlib import Path
+from pathlib import Path, PurePosixPath
 
 import yaml
+
+REPO_ROOT = Path(__file__).resolve().parents[1]
+if str(REPO_ROOT) not in sys.path:
+    sys.path.insert(0, str(REPO_ROOT))
+
+from src.lib import site_files  # noqa: E402
 
 
 @dataclass(frozen=True)
@@ -137,7 +144,24 @@ def _glob(public_dir: Path, pattern: str) -> list[Path]:
     return sorted(p for p in public_dir.glob(pattern) if p.is_file() and p.name != ".DS_Store")
 
 
+def _missing_built_files(public_dir: Path, spec: DatasetSpec) -> list[str]:
+    missing = []
+    for rel in site_files.BUILT_FILES:
+        if not rel.startswith("public/"):
+            continue
+        site = rel[len("public/"):]
+        if (not (public_dir / site).is_file()
+                and any(PurePosixPath(site).match(pattern)
+                        for pattern in spec.files)):
+            missing.append(site_files.missing_built_file_hint(rel))
+    return missing
+
+
 def resolve_files(public_dir: Path, spec: DatasetSpec) -> list[Path]:
+    missing = _missing_built_files(public_dir, spec)
+    if missing:
+        raise ValueError(
+            f"dataset '{spec.id}': missing built file(s): " + "; ".join(missing))
     found: set[Path] = set()
     for pattern in spec.files:
         matches = _glob(public_dir, pattern)

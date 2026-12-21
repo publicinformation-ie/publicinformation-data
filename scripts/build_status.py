@@ -88,11 +88,35 @@ def counter_foi_in_scope_bodies(repo_root: Path) -> Counter:
 def counter_motions_authorities(repo_root: Path) -> Counter:
     """Local authorities with at least one published motion."""
     rows, why = _bodies(repo_root)
-    motions = _read_csv(repo_root / "public/latest/motions/motions.csv")
-    if rows is None or motions is None:
-        return None, why or "public/latest/motions/motions.csv is not available"
+    manifest_path = repo_root / "public/latest/motions/manifest.json"
+    if not manifest_path.is_file():
+        return None, why or "public/latest/motions/manifest.json is not available"
+    try:
+        manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
+        files = manifest["files"]
+        if not isinstance(files, list):
+            raise TypeError("files is not a list")
+        motion_bodies = set()
+        for entry in files:
+            if not isinstance(entry, dict):
+                raise TypeError("files entry is not an object")
+            if entry.get("kind") != "body":
+                continue
+            body = entry["public_body"]
+            row_count = entry["row_count"]
+            if (not isinstance(body, str)
+                    or not isinstance(row_count, int)
+                    or isinstance(row_count, bool)
+                    or row_count < 0):
+                raise TypeError("invalid body entry")
+            if row_count:
+                motion_bodies.add(body)
+    except (OSError, ValueError, KeyError, TypeError):
+        return None, "public/latest/motions/manifest.json cannot be read"
+    if rows is None:
+        return None, why
     authorities = {r["id"] for r in rows if r["type"] == "local_authority"}
-    return len({m["public_body"] for m in motions} & authorities), None
+    return len(motion_bodies & authorities), None
 
 
 def counter_foi_bodies_with_disclosures(repo_root: Path) -> Counter:
@@ -241,7 +265,10 @@ def _pipeline_entries(repo_root: Path, spec: DatasetSpec) -> list[tuple[Pipeline
 def _dataset_entry(repo_root: Path, spec: DatasetSpec, now: datetime, pipelines_root: Path | None = None) -> tuple[dict, list[dict]]:
     """The status entry and its sanitised error summary (empty when the dataset has no errors)."""
     public = repo_root / "public"
-    files = resolve_files(public, spec)
+    try:
+        files = resolve_files(public, spec)
+    except ValueError as exc:
+        raise StatusError(str(exc)) from None
     reports = _pipeline_entries(pipelines_root or repo_root, spec)
     data_as_of = min((a for _, _, a in reports), key=datetime.fromisoformat, default=None)
     # Records cannot postdate the export that produced them: later dates are scraped typos.
@@ -348,7 +375,11 @@ def verify_status(repo_root: Path) -> list[str]:
         if entry is None:
             problems.append(f"{spec.id}: missing from status.json")
             continue
-        files = resolve_files(public, spec)
+        try:
+            files = resolve_files(public, spec)
+        except ValueError as exc:
+            problems.append(str(exc))
+            continue
         if entry["file_count"] != len(files):
             problems.append(f"{spec.id}: file_count {entry['file_count']} != {len(files)} on disk")
         elif entry["content_sha256"] != content_sha256(public, files):

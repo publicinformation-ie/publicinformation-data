@@ -1,4 +1,4 @@
-"""Build councillor reference tables from the published motions CSV.
+"""Build councillor reference tables from the committed per-council motions CSVs.
 
 Proposer/seconder are free text in the minutes. This resolves each raw string
 to a stable councillor_id and writes:
@@ -15,7 +15,7 @@ from collections import Counter, defaultdict
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
-MOTIONS = HERE.parents[2] / "public/latest/motions/motions.csv"
+MOTIONS = HERE.parents[2] / "public/latest/motions/bodies"
 
 TITLE = re.compile(r"^(councillors?|cllrs?\.?)\s+", re.I)
 JOINT = re.compile(r"\s(&|and)\s|^councillors\s", re.I)
@@ -62,17 +62,21 @@ def main() -> None:
     raw_counts: Counter = Counter()
     seen: dict[str, list] = defaultdict(lambda: [None, None])
     body_id = None
-    with open(MOTIONS, newline="", encoding="utf-8") as f:
-        for r in csv.DictReader(f):
-            body_id = r["public_body_id"]
-            for col in ("proposer", "seconder"):
-                n = r[col].strip()
-                if not n:
-                    continue
-                raw_counts[n] += 1
-                lo, hi = seen[n]
-                d = r["meeting_date"]
-                seen[n] = [min(lo or d, d), max(hi or d, d)]
+    files = sorted(MOTIONS.glob("*.csv"))
+    if not files:
+        raise SystemExit(f"no committed per-council CSV files under {MOTIONS}")
+    for path in files:
+        with open(path, newline="", encoding="utf-8") as f:
+            for r in csv.DictReader(f):
+                body_id = r["public_body_id"]
+                for col in ("proposer", "seconder"):
+                    n = r[col].strip()
+                    if not n:
+                        continue
+                    raw_counts[n] += 1
+                    lo, hi = seen[n]
+                    d = r["meeting_date"]
+                    seen[n] = [min(lo or d, d), max(hi or d, d)]
 
     # Pass 1: full names (>=2 tokens, not initials) define the councillors.
     people: dict = defaultdict(Counter)

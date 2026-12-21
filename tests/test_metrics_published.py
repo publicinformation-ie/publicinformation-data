@@ -55,11 +55,20 @@ def test_active_travel_total_caveat_mentions_withheld(doc):
     assert "withheld" in m["caveat"]
 
 
+def _primary_rows(dataset: str, data_file: str):
+    if dataset == "motions":
+        rows = []
+        for path in sorted((REPO / "public/latest/motions/bodies").glob("*.csv")):
+            rows.extend(me.read_rows(path))
+        return rows
+    return me.read_rows(REPO / "public" / data_file)
+
+
 def test_examples_recompute_exactly_and_carry_the_current_hash(doc, ctx):
     vocabs, bindings = ctx
     sources = {m["id"]: m for s in md.load_sources(REPO) for m in s["metrics"]}
     for m in doc["metrics"]:
-        rows = me.read_rows(REPO / "public" / m["examples"][0]["data_file"])
+        rows = _primary_rows(m["dataset"], m["examples"][0]["data_file"])
         missing = md.missing_values(bindings, m["dataset"])
         sha = md.status_entry(REPO, m["dataset"])["content_sha256"]
         for ex, src_ex in zip(m["examples"], sources[m["id"]]["examples"]):

@@ -88,12 +88,25 @@ def compute_example(m: dict[str, Any], rows: list[me.Row], missing: me.Missing, 
     return {"params": {k: example[k] for k in ("group_by", "select") if k in example}, "value": result}
 
 
+def _read_dataset_rows(repo: Path, dataset: str) -> list[me.Row]:
+    if dataset == "motions":
+        files = sorted((repo / "public/latest/motions/bodies").glob("*.csv"))
+        if not files:
+            raise SchemeError(
+                "no committed per-council CSV files under public/latest/motions/bodies")
+        rows: list[me.Row] = []
+        for path in files:
+            rows.extend(me.read_rows(path))
+        return rows
+    return me.read_rows(repo / "public/latest" / dataset / PRIMARY_FILE[dataset])
+
+
 def build_metrics_doc(repo: Path, bindings: list[Binding], vocabs: dict[str, Vocab], *, reviewed_by: str | None) -> dict[str, Any]:
     out = []
     for src in load_sources(repo):
         dataset = src["dataset"]
         data_rel = f"latest/{dataset}/{PRIMARY_FILE[dataset]}"
-        rows = me.read_rows(repo / "public" / data_rel)
+        rows = _read_dataset_rows(repo, dataset)
         sha = status_entry(repo, dataset)["content_sha256"]
         missing = missing_values(bindings, dataset)
         for m in src["metrics"]:
