@@ -4,7 +4,7 @@
 
 The repo depends on Git LFS, and GitHub's free plan allows 10 GiB of LFS storage and 10 GiB of downloads a month. November's downloads stopped at that limit. LFS storage grew from about 1.7 GB to 5.3 GB between 1 and 21 December 2026. The owner has decided not to pay for more.
 
-LFS also limits where the repo can move, because each host sets its own LFS quota. Codeberg is ruled out for a separate reason: the owner reports that it does not allow AI contributions.
+LFS also limits where the repo can move, because each host sets its own LFS quota.
 
 LFS is a poor fit for these files. It stores a full copy of every version, while ordinary git stores differences and stores an unchanged file once.
 
