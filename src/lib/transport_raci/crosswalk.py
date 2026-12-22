@@ -9,12 +9,15 @@ from __future__ import annotations
 
 import csv
 from dataclasses import dataclass, field, fields
+from datetime import date
 from pathlib import Path
 
 from .model import LEAK_REF, MASTER_DIR
 from .validate import ValidationError
 
 PLACEMENT_STATUSES = ("confirmed", "candidate", "none")
+# Their term against ours.
+COMPARISONS = ("same", "wider", "narrower", "overlaps", "none")
 
 
 @dataclass(frozen=True)
@@ -35,12 +38,54 @@ class StageFunction:
 
 
 @dataclass(frozen=True)
+class Framework:
+    framework_id: str
+    name: str
+    edition: str
+    publisher: str
+    url: str
+    scope_note: str
+    checked_on: str
+
+
+@dataclass(frozen=True)
+class ExternalTerm:
+    framework_id: str
+    term_id: str
+    label: str
+    kind: str
+    source_ref: str
+    sort_order: int
+
+
+@dataclass(frozen=True)
+class CrosswalkLink:
+    framework_id: str
+    term_id: str
+    stage_id: str
+    comparison: str
+    note: str
+
+
+@dataclass(frozen=True)
 class Crosswalk:
     functions: list[ManagementFunction] = field(default_factory=list)
     placements: list[StageFunction] = field(default_factory=list)
+    frameworks: list[Framework] = field(default_factory=list)
+    terms: list[ExternalTerm] = field(default_factory=list)
+    links: list[CrosswalkLink] = field(default_factory=list)
 
     def placement_by_stage(self) -> dict[str, StageFunction]:
         return {placement.stage_id: placement for placement in self.placements}
+
+    def terms_for(self, framework_id: str) -> list[ExternalTerm]:
+        return sorted(
+            (term for term in self.terms if term.framework_id == framework_id),
+            key=lambda term: term.sort_order)
+
+    def links_for(self, framework_id: str, term_id: str) -> list[CrosswalkLink]:
+        return [link for link in self.links
+                if (link.framework_id, link.term_id) == (framework_id, term_id)]
 
 
 def _read(root: Path, name: str, record: type) -> list[dict[str, str]]:
@@ -85,7 +130,24 @@ def load_crosswalk(directory: Path | str | None = None) -> Crosswalk:
         StageFunction(**row)
         for row in _read(root, "stage_functions", StageFunction)
     ]
-    return Crosswalk(functions=functions, placements=placements)
+    frameworks = [
+        Framework(**row)
+        for row in _read(root, "crosswalk_frameworks", Framework)
+    ]
+    terms = [
+        ExternalTerm(
+            row["framework_id"], row["term_id"], row["label"], row["kind"],
+            row["source_ref"],
+            _integer(row["sort_order"], table="crosswalk_terms",
+                     key=f"{row['framework_id']}|{row['term_id']}"))
+        for row in _read(root, "crosswalk_terms", ExternalTerm)
+    ]
+    links = [
+        CrosswalkLink(**row)
+        for row in _read(root, "crosswalk_links", CrosswalkLink)
+    ]
+    return Crosswalk(functions=functions, placements=placements,
+                     frameworks=frameworks, terms=terms, links=links)
 
 
 def validate_crosswalk(
@@ -140,4 +202,67 @@ def validate_crosswalk(
         public("stage_functions", key, "reason", placement.reason)
     for stage_id in sorted(stage_ids - placed):
         add("stage_functions", stage_id, "stage has no placement")
+
+    framework_ids: set[str] = set()
+    for framework in crosswalk.frameworks:
+        key = framework.framework_id
+        table = "crosswalk_frameworks"
+        if not key or key in framework_ids:
+            add(table, key, "framework_id is blank or duplicate")
+        framework_ids.add(key)
+        for name in ("name", "edition", "publisher", "scope_note"):
+            if not getattr(framework, name):
+                add(table, key, f"{name} is required")
+        for name in ("name", "edition", "scope_note"):
+            public(table, key, name, getattr(framework, name))
+        if not framework.url.startswith("https://"):
+            add(table, key, "url must start with https://")
+        try:
+            date.fromisoformat(framework.checked_on)
+        except ValueError:
+            add(table, key, "checked_on must be a YYYY-MM-DD date")
+
+    term_keys: set[tuple[str, str]] = set()
+    for term in crosswalk.terms:
+        key = f"{term.framework_id}|{term.term_id}"
+        table = "crosswalk_terms"
+        if term.framework_id not in framework_ids:
+            add(table, key, "unknown framework")
+        if not term.term_id or (term.framework_id, term.term_id) in term_keys:
+            add(table, key, "term_id is blank or duplicate")
+        term_keys.add((term.framework_id, term.term_id))
+        for name in ("label", "kind", "source_ref"):
+            if not getattr(term, name):
+                add(table, key, f"{name} is required")
+        public(table, key, "label", term.label)
+
+    link_keys: set[tuple[str, str, str]] = set()
+    for link in crosswalk.links:
+        key = f"{link.framework_id}|{link.term_id}|{link.stage_id}"
+        table = "crosswalk_links"
+        if (link.framework_id, link.term_id) not in term_keys:
+            add(table, key, "unknown term")
+        if (link.framework_id, link.term_id, link.stage_id) in link_keys:
+            add(table, key, "duplicate link")
+        link_keys.add((link.framework_id, link.term_id, link.stage_id))
+        if link.comparison not in COMPARISONS:
+            add(table, key, f"unknown comparison {link.comparison!r}")
+        if link.comparison == "none":
+            if link.stage_id:
+                add(table, key, "a none line takes no stage")
+            if not link.note:
+                add(table, key, "a none line needs a note")
+        elif link.stage_id not in stage_ids:
+            add(table, key, "unknown stage")
+        public(table, key, "note", link.note)
+
+    for framework_id, term_id in sorted(term_keys):
+        key = f"{framework_id}|{term_id}"
+        comparisons = [
+            link.comparison
+            for link in crosswalk.links_for(framework_id, term_id)]
+        if not comparisons:
+            add("crosswalk_terms", key, "term has no crosswalk line")
+        elif "none" in comparisons and len(comparisons) > 1:
+            add("crosswalk_terms", key, "none sits alongside another line")
     return errors

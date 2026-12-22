@@ -70,3 +70,42 @@ def test_seven_functions_and_twenty_placements():
 def test_a_bad_placement_is_named(tmp_path, change, expected):
     errors = mutated(tmp_path, "stage_functions.csv", change)
     assert any(expected in error for error in errors), errors
+
+
+def test_every_external_term_is_covered():
+    crosswalk = load_crosswalk()
+    assert Counter(t.framework_id for t in crosswalk.terms) == {
+        "taf": 10, "nta-pag": 18, "oc4ids": 8, "lga-sch15": 8}
+    assert len(crosswalk.links) == 71
+    assert sum(link.comparison == "none" for link in crosswalk.links) == 5
+    assert all(crosswalk.links_for(t.framework_id, t.term_id)
+               for t in crosswalk.terms)
+
+
+def test_stages_with_no_outside_term_are_known():
+    linked = {link.stage_id for link in load_crosswalk().links if link.stage_id}
+    assert STAGE_IDS - linked == {"S1", "S13a"}
+
+
+@pytest.mark.parametrize("table, change, expected", [
+    ("crosswalk_links.csv", lambda r: r + [dict(r[0])], "duplicate"),
+    ("crosswalk_links.csv", edit("stage_id", "S7D", stage_id="S7d"), "unknown stage"),
+    ("crosswalk_links.csv", edit("term_id", "ag1", term_id="ag9"), "unknown term"),
+    ("crosswalk_links.csv", edit("term_id", "ag1", comparison="equal"), "unknown comparison"),
+    ("crosswalk_links.csv", edit("term_id", "ag1", stage_id=""), "taf|ag1"),
+    ("crosswalk_links.csv", edit("term_id", "item-5", stage_id="S9"), "lga-sch15|item-5"),
+    ("crosswalk_links.csv", edit("term_id", "item-5", note=""), "note"),
+    ("crosswalk_links.csv",
+     lambda r: [x for x in r if x["term_id"] != "ag1"], "no crosswalk line"),
+    ("crosswalk_links.csv",
+     lambda r: r + [{"framework_id": "taf", "term_id": "ag1", "stage_id": "",
+                     "comparison": "none", "note": "x"}], "alongside"),
+    ("crosswalk_terms.csv", edit("term_id", "ag1", framework_id="tfa"), "unknown framework"),
+    ("crosswalk_terms.csv", lambda r: r + [dict(r[0])], "duplicate"),
+    ("crosswalk_frameworks.csv", edit("framework_id", "taf", edition=""), "edition"),
+    ("crosswalk_frameworks.csv", edit("framework_id", "taf", url=""), "url"),
+    ("crosswalk_frameworks.csv", edit("framework_id", "taf", checked_on="soon"), "checked_on"),
+])
+def test_a_bad_crosswalk_line_is_named(tmp_path, table, change, expected):
+    errors = mutated(tmp_path, table, change)
+    assert any(expected in error for error in errors), errors
