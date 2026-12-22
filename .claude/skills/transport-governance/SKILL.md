@@ -24,6 +24,9 @@ Read the dataset, not a copy of it:
   for walking a whole activity.
 - `public/vocabularies/transport-activity.md`, `transport-stage.md`,
   `transport-raci-party.md` and `raci-evidence-level.md` — the terms.
+- `public/latest/transport-raci/stage-crosswalk.md` — terms from other frameworks (Transport
+  Appraisal Framework, NTA Project Approval Guidelines, OC4IDS, Local Government Act 2001
+  Schedule 15) matched to our stages.
 - `vocabulary.md` (this directory) — only the question vocabulary the dataset does not
   publish: the words a question arrives in and the words an answer must avoid.
 - `checks.md` (this directory) — the validation question set. Read it only to validate or
@@ -33,6 +36,11 @@ Never copy an assignment into this skill or into a second table. A change to the
 must change the answer without editing the skill.
 
 ## Route the question
+
+A term from an outside framework ("Approval Gate 2", "Gateway 5B", "preliminary business
+case", a Schedule 15 item) goes through `stage-crosswalk.md` to a stage first. Where the term
+matches several stages, keep them all. Where it says there is no equivalent, say so. A
+crosswalk match is never evidence of who is Accountable: only the matrix line answers that.
 
 1. Name the **activity** from the transport-activity vocabulary. `vocabulary.md` maps the
    words a lay question uses ("bus lane", "Part 8", "taking in charge") to an activity or a

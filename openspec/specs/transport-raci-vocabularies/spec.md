@@ -5,14 +5,14 @@ Publishes the axes of the transport RACI as stable, machine-readable vocabularie
 
 ## Requirements
 
-### Requirement: Four vocabularies are published from the master
+### Requirement: Five vocabularies are published from the master
 
-The generator SHALL publish `transport-stage`, `transport-activity`, `transport-raci-party` and `raci-evidence-level` under `public/vocabularies/`, each built only from the master tables.
+The generator SHALL publish `transport-stage`, `transport-activity`, `transport-raci-party`, `raci-evidence-level` and `management-function` under `public/vocabularies/`, each built only from the master tables.
 
 #### Scenario: Vocabularies exist
 
 - **WHEN** the generator runs on a valid master
-- **THEN** each of the four vocabularies is written
+- **THEN** each of the five vocabularies is written
 
 #### Scenario: Stage count
 
@@ -133,3 +133,17 @@ The vocabularies SHALL be written only by the transport RACI generator, through 
 
 - **WHEN** `transport-stage.csv` is edited by hand
 - **THEN** the check mode exits non-zero and names that file
+
+### Requirement: A stage links to its function by placement status
+
+A `confirmed` placement SHALL publish `skos:broader` to the function, a `candidate` placement SHALL publish `skos:related` only, and a `none` placement SHALL publish no link. The stage pages SHALL show the status and the reason. The function vocabulary SHALL say that it comes from a published framework, not an official standard.
+
+#### Scenario: A candidate placement
+
+- **WHEN** the Turtle for stage S14 is read
+- **THEN** it is related to `regulation` and not narrower than it
+
+#### Scenario: No placement
+
+- **WHEN** the Turtle for stage S5G is read
+- **THEN** it has no link to a management function

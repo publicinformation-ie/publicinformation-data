@@ -93,3 +93,10 @@ def test_the_skill_states_its_coverage_and_gap_rules():
     vocabulary = (SKILL / "vocabulary.md").read_text(encoding="utf-8").lower()
     assert "banned terms" in vocabulary
     assert "school transport" in vocabulary
+
+
+def test_the_skill_routes_outside_terms_to_the_crosswalk():
+    skill = (SKILL / "SKILL.md").read_text(encoding="utf-8")
+    words = (SKILL / "vocabulary.md").read_text(encoding="utf-8")
+    assert "public/latest/transport-raci/stage-crosswalk.md" in skill
+    assert "Approval Gate" in words and "Gateway 5B" in words

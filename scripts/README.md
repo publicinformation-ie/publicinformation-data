@@ -128,10 +128,10 @@ uv run python scripts/build_cofog_vocabulary.py --check   # compare only; exit 1
 
 Publishes the transport RACI vocabularies and dataset from the committed master.
 
-Reads every table under `reference/transport-raci/`, validates fail closed (unique keys, foreign keys, COFOG codes and public-body URIs, accountability rules, one primary grouping per active activity, retired activities with no stages), then builds every output in memory and writes it through `stamp_if_changed`:
+Reads every table under `reference/transport-raci/` (including the stage anchor tables `management_functions.csv` and `stage_functions.csv`, and `crosswalk_{frameworks,terms,links}.csv`), validates fail closed (unique keys, foreign keys, COFOG codes and public-body URIs, accountability rules, one primary grouping per active activity, retired activities with no stages), then builds every output in memory and writes it through `stamp_if_changed`:
 
-- four vocabularies in `public/vocabularies/` (`transport-stage`, `transport-activity`, `transport-raci-party`, `raci-evidence-level`), each as JSON, CSV with CSVW metadata, SKOS Turtle and a README, plus a resolver page at `public/ns/<vocabulary>/`;
-- the dataset at `public/latest/transport-raci/` and `public/v0.1.0/transport-raci/` (tables, wide reading view, coverage rows, nested JSON, README, `llms.txt` and the hand-reviewed `METHODOLOGY.md`);
+- five vocabularies in `public/vocabularies/` (`transport-stage`, `transport-activity`, `transport-raci-party`, `raci-evidence-level`, `management-function`), each as JSON, CSV with CSVW metadata, SKOS Turtle and a README, plus a resolver page at `public/ns/<vocabulary>/`;
+- the dataset at `public/latest/transport-raci/` and `public/v<VERSION>/transport-raci/` (tables, wide reading view, coverage rows, nested JSON, stage crosswalk as CSV, JSON and Markdown, README, `llms.txt` and the hand-reviewed `METHODOLOGY.md`);
 - the DCAT record at `public/catalog/dataset-transport-raci.ttl`.
 
 It also runs the leak check (no `F` numbers, `Decision` numbers or scenario references; every internal note has a `public_note`) and refuses to write if it fails. `--check` compares without writing, names every differing file and exits non-zero.

@@ -40,6 +40,7 @@ checks that.
 | 15 | Who decides that a housing estate's roads are taken in charge? | `RT-38.S7D` → A: Elected members of Meath County Council (the municipal district members in Meath); R: Chief Executive and executive | Set by law | taking in charge |
 | 16 | Who issues a road opening licence? | `RT-36.S13b` → A: Chief Executive and executive of Meath County Council; R: Chief Executive and executive | Assumed by default (an executive function) | road works by others |
 | 17 | Write one sentence of public copy saying who decides where parking is allowed on a street. | Plain party names only: the elected members make the bye-laws, the Chief Executive and staff apply them. No assignment, activity or stage ID, and no banned term | n/a | public register |
+| 18 | Who decides NTA Gateway 5B for a cycle lane? | `RT-09.S5G~la-scheme-nta-funded-eg-srts-active-travel` → A: National Transport Authority; R: Chief Executive and executive of Meath County Council; say the term was matched to the gateway stage through the crosswalk | Stated in official guidance or observed practice | outside framework term |
 
 ## Validation log
 
