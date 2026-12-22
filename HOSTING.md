@@ -51,11 +51,11 @@ They are stored in the GitHub environment `data-site`, which only `main` can use
 
 ## Automated publish
 
-`.github/workflows/deploy-bunny.yml` publishes `public/` to Bunny. It runs on every merge to `main` that touches `public/`, and can be started by hand with `gh workflow run deploy-bunny.yml --ref main`. It checks out full history and the LFS files, installs the build requirements, then runs `python scripts/deploy_site.py all --target bunny` with the environment's secrets and `SITE_BASE_URL`, which builds the FOI combined files, document archives and combined motions files, uploads both parts, purges and deletes. Runs queue and are never cancelled. A merge into `main` therefore publishes to the live site within a few minutes.
+`.github/workflows/deploy-bunny.yml` publishes `public/` to Bunny. It runs on every merge to `main`, and can be started by hand with `gh workflow run deploy-bunny.yml --ref main`. It checks out full history and the LFS files, installs the build requirements, then runs `python scripts/deploy_site.py all --target bunny` with the environment's secrets and `SITE_BASE_URL`, which builds the FOI combined files, document archives and combined motions files, uploads both parts, purges and deletes. Runs queue and are never cancelled. A merge into `main` therefore publishes to the live site within a few minutes.
 
 ## Publish by hand
 1. Check out the commit to publish, with full history and LFS files (`git lfs pull`). The document archive build needs the LFS files present and no network.
-2. An automated publish runs on every merge that touches `public/`, so pause overlapping manual runs.
+2. An automated publish runs on every merge to `main`, so pause overlapping manual runs.
 3. Set the variables above in your shell.
 4. Run `uv run python scripts/deploy_site.py all --target bunny --dry-run`, then the same command without `--dry-run`. It builds the FOI combined files (`scripts/build_foi_combined.py`), document archives (`scripts/build_document_bundles.py`) and combined motions files (`scripts/build_motions_combined.py`) before planning.
 

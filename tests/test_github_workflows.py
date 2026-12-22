@@ -86,7 +86,9 @@ def test_workflows_build_motions_before_checks():
 
 def test_deploy_bunny_workflow_triggers_permissions_and_environment():
     text = BUNNY_YML.read_text(encoding="utf-8")
-    assert "push:\n    branches: [main]\n    paths: [\"public/**\"]" in text
+    # No paths filter: GitHub only matches it against the first 300 changed
+    # files, so a large merge would silently skip the publish.
+    assert "push:\n    branches: [main]\n  workflow_dispatch:" in text
     assert "workflow_dispatch:" in text
     # Only the environment data-site can use the publish secrets, and it is
     # limited to main.
