@@ -81,6 +81,26 @@ An activity has only the stages that apply to it. The full row register is
 generated from those links, never stored by hand. Retired and placeholder
 activities are kept in the vocabulary for traceability but produce no rows.
 
+### Management functions
+
+Each stage is also placed under one of seven management functions: policy,
+planning, budget and funding, regulation, implementation, operation and
+maintenance, and monitoring and evaluation. The seven come from a published
+framework, not an official standard: Ferrazzi and Rohdewohld, *Emerging
+Practices in Intergovernmental Functional Assignment* (2017), Table 4.1. The
+definitions are our own.
+
+Each placement has a status:
+
+- `confirmed` — the stage sits within the function. The stage vocabulary links
+  it as a narrower term.
+- `candidate` — the function is the nearest fit but the placement is not
+  settled. It is linked as related only, with the reason.
+- `none` — no single function fits, and no link is published.
+
+The placements are analysis by PublicInformation.ie. To find our stage for a
+term from another framework, use the [stage crosswalk](stage-crosswalk.md).
+
 ## RACI
 
 Each assessed row carries one role line per party:
