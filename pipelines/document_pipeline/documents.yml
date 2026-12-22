@@ -269,6 +269,15 @@ documents:
     public_body_id: 1570
     published_date: "2026-12-11"
 
+  - doc_slug: capital-project-and-grant-application-approval-procedures-2026
+    title: "Capital Project and Grant Application & Approval Procedures"
+    url: "https://www.nationaltransport.ie/wp-content/uploads/2026/04/Capital_Project_and_Grant_Application_Approval_Procedures_-_January_2026.pdf"
+    policy_id: capital-project-and-grant-application-approval-procedures
+    policy_role: primary
+    publisher: "National Transport Authority"
+    public_body_id: 1570
+    published_date: "2026-01-19"
+
   - doc_slug: national-safety-camera-strategy-2026
     title: "National Safety Camera Strategy"
     url: "https://assets.gov.ie/static/documents/e7c1c875/National_Safety_Camera_Strategy_for_publication.pdf"

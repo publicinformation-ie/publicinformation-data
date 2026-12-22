@@ -27,6 +27,16 @@ def is_heading(block: dict) -> bool:
         t.replace("_", "") for t in HEADING_TYPES}
 
 
+# "</" not followed by a tag name is literal text (e.g. "</= €100,000"), but an
+# HTML parser reads it as a bogus comment and drops everything up to the next ">".
+_BOGUS_END_TAG_RE = re.compile(r"</(?=[^a-zA-Z>])")
+
+
+def escape_bogus_end_tags(html: str) -> str:
+    """Escape converter text that would otherwise be parsed as a bogus comment."""
+    return _BOGUS_END_TAG_RE.sub("&lt;/", html)
+
+
 class _Text(HTMLParser):
     def __init__(self, separate_tags: bool = False):
         super().__init__(convert_charrefs=True)
@@ -66,7 +76,7 @@ def html_text(html: str) -> str:
     """Plain text for heading matching / alt text. Tags are removed without
     inserting spaces (an inline tag can split an entity or a word)."""
     parser = _Text()
-    parser.feed(html or "")
+    parser.feed(escape_bogus_end_tags(html or ""))
     parser.close()
     return " ".join("".join(parser.parts).split())
 

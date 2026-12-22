@@ -110,3 +110,8 @@ def test_a_printed_column_pipe_matches_the_toc_title():
 
     assert r.errors == []
     assert ids(r, "1-1-introduction/overview") == ["b"]
+
+
+def test_html_text_keeps_literal_less_than_slash():
+    from steps.assemble_html.cut import html_text
+    assert html_text("<p>cost </= €100,000.</p>") == "cost </= €100,000."
