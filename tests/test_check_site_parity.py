@@ -727,3 +727,50 @@ def test_format_report_groups_kinds_type_pairs_and_limits_20():
         "candidate": "text/html",
         "count": 2,
     }]
+
+
+def test_sample_keeps_entry_points_and_is_repeatable_per_commit():
+    files = sorted([*csp.ENTRY_POINTS, *(f"latest/f{i:03d}.csv" for i in range(200))])
+    first = csp.sample_files(files, 10, "commit-a")
+    assert set(csp.ENTRY_POINTS) <= set(first)
+    assert len(first) == len(csp.ENTRY_POINTS) + 10
+    assert first == sorted(first) and set(first) <= set(files)
+    assert first == csp.sample_files(files, 10, "commit-a")
+    assert first != csp.sample_files(files, 10, "commit-b")
+    assert csp.sample_files(files, 1000, "commit-a") == files
+
+
+def test_sample_fails_when_an_entry_point_is_not_a_site_file():
+    with pytest.raises(csp.ParityError, match="documents/index.json"):
+        csp.sample_files(["index.html"], 1, "commit-a")
+
+
+def test_entry_points_exist_in_the_repo():
+    public = Path(__file__).resolve().parent.parent / "public"
+    assert not [path for path in csp.ENTRY_POINTS if not (public / path).is_file()]
+
+
+def test_sample_run_finds_a_bad_entry_point(start, tmp_path, capsys):
+    tree = {**{path: b"entry\n" for path in csp.ENTRY_POINTS},
+            **{f"docs/f{i}.txt": b"text\n" for i in range(20)}}
+    server = start(tree=tree)
+    root = make_build(tmp_path, tree)
+    (root / "public" / "documents/index.json").write_bytes(b"newer\n")
+    report_path = tmp_path / "report.json"
+    rc = csp.main(["build", server.base, "--sample", "3", "--report", str(report_path)],
+                  root=root, files=sorted(tree), commit="abc123", sleep=NO_SLEEP)
+    assert rc == 1
+    data = json.loads(report_path.read_text(encoding="utf-8"))
+    assert data["files_checked"] == len(csp.ENTRY_POINTS) + 3
+    assert "documents/index.json" in {
+        d["path"] for d in data["differences"] if d["kind"] == "sha256"}
+    assert "documents/index.json" in capsys.readouterr().out
+
+
+def test_sample_usage_errors(start, tmp_path, capsys):
+    server = start()
+    for extra in (["--sample", "0"], ["--sample", "3", "--only", "docs/"]):
+        assert csp.main([server.base, server.base, *extra], root=tmp_path,
+                        files=FILES, commit="abc123", sleep=NO_SLEEP) == 2
+        assert capsys.readouterr().err.startswith("error:")
+    assert server.requests == []

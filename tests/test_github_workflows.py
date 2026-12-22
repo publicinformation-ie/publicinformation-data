@@ -96,6 +96,7 @@ def test_deploy_bunny_workflow_runs_deploy_site_with_environment_values():
         "git lfs pull",
         "pip install -r scripts/requirements-build.txt",
         "python scripts/deploy_site.py all --target bunny",
+        'python scripts/check_site_parity.py build "$SITE_BASE_URL" --sample',
     )
     assert len(run_lines) == len(allowed)
     for line, fragment in zip(run_lines, allowed):
