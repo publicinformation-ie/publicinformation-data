@@ -64,7 +64,7 @@ def test_a_new_framework_needs_rows_not_code():
         links=[*base.links, CrosswalkLink("demo", "t1", "S10", "wider", "")])
     text = crosswalk_markdown(extra, STAGES)
     assert r"Build \| run" in section(text, "If you use the Demo Method")
-    assert len(crosswalk_rows(extra, STAGES)) == 72
+    assert len(crosswalk_rows(extra, STAGES)) == 74
 
 
 def test_published_forms_agree():
@@ -72,7 +72,7 @@ def test_published_forms_agree():
         reader = csv.DictReader(handle)
         rows = list(reader)
     assert reader.fieldnames == CROSSWALK_FIELDS
-    assert len(rows) == 71 and len({r["crosswalk_id"] for r in rows}) == 71
+    assert len(rows) == 73 and len({r["crosswalk_id"] for r in rows}) == 73
     gap = next(r for r in rows if r["term_id"] == "decommissioning")
     assert gap["crosswalk_id"] == "oc4ids.decommissioning~none"
     assert gap["comparison"] == "none" and gap["stage_id"] == "" and gap["note"]

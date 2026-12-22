@@ -53,12 +53,14 @@ Covers projects funded by the National Transport Authority. Gateways are the Aut
 | Phase 1: Scope and Purpose | S2 Network and investment planning | overlaps |  |
 | Phase 1: Scope and Purpose | S4 Sponsorship and funding application | overlaps |  |
 | Phase 2: Concept Development and Option Selection | S5 Appraisal and design | narrower |  |
-| Phase 3: Preliminary Design | S5 Appraisal and design | narrower |  |
+| Phase 3: Preliminary Design | S4 Sponsorship and funding application | overlaps |  |
+| Phase 3: Preliminary Design | S5 Appraisal and design | overlaps |  |
 | Phase 4: Statutory Processes | S6 Environmental assessment, screening and exemption check | overlaps |  |
 | Phase 4: Statutory Processes | S7a Statutory consent: LA development | wider |  |
 | Phase 4: Statutory Processes | S7b Statutory consent: road traffic works | wider |  |
 | Phase 4: Statutory Processes | S7c Statutory consent: application or appeal to ACP | wider |  |
 | Phase 4: Statutory Processes | S8 Land and rights acquisition | overlaps |  |
+| Phase 5: Detailed Design and Procurement | S4 Sponsorship and funding application | overlaps |  |
 | Phase 5: Detailed Design and Procurement | S5 Appraisal and design | overlaps |  |
 | Phase 5: Detailed Design and Procurement | S9 Procurement and contract award | overlaps |  |
 | Phase 6: Construction and Implementation | S9 Procurement and contract award | overlaps |  |
@@ -88,10 +90,10 @@ Covers the state of an infrastructure project. Two of its terms describe a proje
 | Preparation | S3 Allocation to project | overlaps |  |
 | Preparation | S5 Appraisal and design | overlaps |  |
 | Preparation | S6 Environmental assessment, screening and exemption check | overlaps |  |
-| Preparation | S7a Statutory consent: LA development | overlaps |  |
-| Preparation | S7b Statutory consent: road traffic works | overlaps |  |
-| Preparation | S7c Statutory consent: application or appeal to ACP | overlaps |  |
-| Preparation | S8 Land and rights acquisition | overlaps |  |
+| Preparation | S7a Statutory consent: LA development | overlaps | The source names only preliminary statutory requirements on environmental and land impacts. This link is our reading. |
+| Preparation | S7b Statutory consent: road traffic works | overlaps | The source names only preliminary statutory requirements on environmental and land impacts. This link is our reading. |
+| Preparation | S7c Statutory consent: application or appeal to ACP | overlaps | The source names only preliminary statutory requirements on environmental and land impacts. This link is our reading. |
+| Preparation | S8 Land and rights acquisition | overlaps | The source names only preliminary statutory requirements on environmental and land impacts. This link is our reading. |
 | Preparation | S9 Procurement and contract award | overlaps |  |
 | Implementation | S5 Appraisal and design | overlaps |  |
 | Implementation | S9 Procurement and contract award | wider |  |
@@ -132,7 +134,7 @@ Each of our stages, with the terms that match it in each framework. The tables a
 | S1 Policy and strategy | no equivalent | no equivalent | no equivalent | no equivalent |
 | S2 Network and investment planning | Stage 1 Proposal Initiation | Phase 1: Scope and Purpose | Identification | no equivalent |
 | S3 Allocation to project | no equivalent | no equivalent | Preparation | Award of grants, loans or other financial assistance |
-| S4 Sponsorship and funding application | Stage 1 Proposal Initiation; Stage 2 Strategic Assessment and Preliminary Business Case; Stage 3 Detailed Business Case; Stage 4 Final Business Case | Phase 1: Scope and Purpose | no equivalent | no equivalent |
+| S4 Sponsorship and funding application | Stage 1 Proposal Initiation; Stage 2 Strategic Assessment and Preliminary Business Case; Stage 3 Detailed Business Case; Stage 4 Final Business Case | Phase 1: Scope and Purpose; Phase 3: Preliminary Design; Phase 5: Detailed Design and Procurement | no equivalent | no equivalent |
 | S5 Appraisal and design | Stage 2 Strategic Assessment and Preliminary Business Case; Stage 3 Detailed Business Case; Stage 4 Final Business Case | Phase 2: Concept Development and Option Selection; Phase 3: Preliminary Design; Phase 5: Detailed Design and Procurement | Preparation; Implementation | no equivalent |
 | S5G Gateway and acceptance decision | Approval Gate 1: Approval in Principle; Approval Gate 2: Pre-Tender Approval; Approval Gate 3: Approval to Proceed | Gateway 1; Gateway 2; Gateway 3; Gateway 4; Gateway 5; Gateway 5A; Gateway 5B; Gateway 6 | no equivalent | Decision on an application for a permission, approval, permit, consent, certificate, licence or other form of statutory authorisation |
 | S6 Environmental assessment, screening and exemption check | no equivalent | Phase 4: Statutory Processes | Preparation | no equivalent |
