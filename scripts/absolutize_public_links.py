@@ -10,7 +10,7 @@ the linking file's own directory below ``public/``.
 Without arguments it covers the mutable documentation only:
 
 * ``public/*.md`` (the hub and the guides)
-* ``public/*.html`` (their HTML twins, and the index redirect)
+* ``public/*.html`` (their HTML twins, and the generated homepage)
 * ``public/latest/*/README.md`` (one per dataset)
 
 Versioned snapshots (``public/v*/``) are never touched by default: they are

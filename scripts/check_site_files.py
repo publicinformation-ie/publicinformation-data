@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Fail before the published site outgrows the GitHub Pages 1 GB limit."""
+"""Fail when a built file is missing or public/ holds a Git LFS pointer."""
 import argparse
 import sys
 from pathlib import Path
@@ -10,23 +10,21 @@ if str(REPO) not in sys.path:
 
 from src.lib import site_files  # noqa: E402
 
-DEFAULT_LIMIT = 1_000_000_000
 
-
-class SiteSizeError(Exception):
+class SiteCheckError(Exception):
     pass
 
 
-def check(root, limit=DEFAULT_LIMIT):
-    """Return total bytes under `<root>/public`, raising on bad state or over limit."""
+def check(root):
+    """Return total bytes under `<root>/public`, raising on bad state."""
     root = Path(root)
     try:
         built_files = site_files.built_files_for(root, ("data", "documents"))
     except site_files.SiteFilesError as exc:
-        raise SiteSizeError(str(exc)) from None
+        raise SiteCheckError(str(exc)) from None
     missing = [rel for rel in built_files if not (root / rel).is_file()]
     if missing:
-        raise SiteSizeError(
+        raise SiteCheckError(
             "missing built file(s): "
             + "; ".join(site_files.missing_built_file_hint(rel)
                         for rel in missing))
@@ -43,12 +41,8 @@ def check(root, limit=DEFAULT_LIMIT):
     if pointers:
         shown = ", ".join(pointers[:5])
         more = f" and {len(pointers) - 5} more" if len(pointers) > 5 else ""
-        raise SiteSizeError(
+        raise SiteCheckError(
             f"Git LFS pointer file(s) in public/: {shown}{more}; run git lfs pull")
-
-    if total > limit:
-        raise SiteSizeError(
-            f"public/ is {total} bytes, over the limit of {limit} bytes")
     return total
 
 
@@ -58,11 +52,10 @@ def main(argv=None):
     args = ap.parse_args(argv)
     try:
         total = check(args.root)
-    except SiteSizeError as exc:
+    except SiteCheckError as exc:
         print(f"error: {exc}", file=sys.stderr)
         return 1
-    pct = 100 * total / DEFAULT_LIMIT
-    print(f"public/ is {total} bytes of the {DEFAULT_LIMIT} byte limit ({pct:.1f}% used)")
+    print(f"public/ is complete: {total} bytes")
     return 0
 
 

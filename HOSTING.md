@@ -1,6 +1,6 @@
 # Hosting `data.publicinformation.ie`
 
-**Status (2026-12-21):** `https://data.publicinformation.ie` is served by Bunny (pull zone 7238019). GitHub Pages no longer deploys automatically; it is a manual rollback only (`gh workflow run deploy-pages.yml --ref main`) until it is retired in stage 4 of `openspec/changes/finish-documents-decoupling/`. The `b-cdn.net` address serves the same Bunny content.
+**Status (2026-12-22):** `https://data.publicinformation.ie` is served by Bunny (pull zone 7238019). There is no standby host: GitHub Pages was retired on 2026-12-22. The `b-cdn.net` address serves the same Bunny content.
 
 ## Bunny resources
 
@@ -69,4 +69,14 @@ The root domain and `www` still point to the main website's pull zone. The old `
 
 ## Roll back
 - **Bad content:** check out the last good commit and publish it with `--allow-older-commit`. A revert on `main` is better when there is time.
-- **Bad hosting after the DNS switch:** point `data.publicinformation.ie` back to GitHub Pages. Pages content is no longer kept current, so first run `gh workflow run deploy-pages.yml --ref main` and wait for it to succeed. Then delete the `data` CNAME and restore the five GitHub Pages records: A `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153` and AAAA `2606:50c0:8000::153`, TTL 300. Also set `SITE_BASE_URL` back to `https://data-publicinformation-ie.b-cdn.net`.
+- **Bunny outage:** there is no standby host. Wait for Bunny, or restore GitHub Pages as below.
+
+### Restoring GitHub Pages
+
+This works only while the built `public/` tree is under the 1 GB limit of GitHub Pages. `uv run python scripts/check_site_files.py` prints the size. Nothing in CI enforces the limit, so check it first.
+
+1. Recover `.github/workflows/deploy-pages.yml` from git history: `git log --diff-filter=D -- .github/workflows/deploy-pages.yml` names the commit that deleted it, and `git checkout <that commit>^ -- .github/workflows/deploy-pages.yml` restores the file. Its size check step runs `scripts/check_site_size.py`, which no longer exists, so change that step to `scripts/check_site_files.py`. Merge it to `main`.
+2. In the repository settings, enable Pages with source "GitHub Actions" and custom domain `data.publicinformation.ie`. The repository must be public.
+3. Run the workflow (`gh workflow run deploy-pages.yml --ref main`) and wait for it to succeed.
+4. In Bunny DNS, delete the `data` CNAME and add the five GitHub Pages records: A `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153` and AAAA `2606:50c0:8000::153`, TTL 300.
+5. Set `SITE_BASE_URL` to `https://data-publicinformation-ie.b-cdn.net`.

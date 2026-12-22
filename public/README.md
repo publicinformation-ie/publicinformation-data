@@ -4,8 +4,8 @@ Open data on Irish public bodies and how they handle Freedom of Information
 requests, extracted from thousands of public bodies' own published records.
 
 The same files are served programmatically at
-`https://data.publicinformation.ie/…` — every relative link below resolves
-there exactly as it does when browsed here on GitHub.
+`https://data.publicinformation.ie/…` — every relative link below works both
+there and in the GitHub repository.
 
 ## Datasets
 
@@ -46,9 +46,9 @@ provenance rather than everyday use:
 
 ## Technical reference
 
-- [catalog/](catalog/) — DCAT dataset descriptions.
-- [schemas/](schemas/) — JSON schemas for the datasets.
-- [vocabularies/](vocabularies/) — controlled vocabularies and term URIs:
+- [catalog/](https://github.com/publicinformation-ie/publicinformation-data/tree/main/public/catalog) — DCAT dataset descriptions.
+- [schemas/](https://github.com/publicinformation-ie/publicinformation-data/tree/main/public/schemas) — JSON schemas for the datasets.
+- [vocabularies/](https://data.publicinformation.ie/vocabularies/registry.json) — controlled vocabularies and term URIs:
   - [COFOG 1999](vocabularies/cofog-1999.md) — the UN's Classification of the Functions of Government (1999 edition), used for SPC agenda-item topics. Published as JSON, CSV and SKOS Turtle, with terms resolvable under `https://data.publicinformation.ie/ns/cofog#<code>`.
   - [COFOG 1999 level 4 extension: transport](vocabularies/cofog-1999-x-transport.md) — project-defined terms beneath COFOG classes, carrying the transport RACI's level 4 groupings. Not official COFOG; the official vocabulary above is unchanged.
 - [CHANGELOG.md](CHANGELOG.md) — release history.
