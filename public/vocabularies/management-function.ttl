@@ -1,0 +1,61 @@
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+<https://data.publicinformation.ie/ns/management-function>
+    a skos:ConceptScheme ;
+    dct:title "Management functions"@en ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionInfo "0.17.0" ;
+    skos:note "These seven functions come from a published framework, not an official standard: Ferrazzi and Rohdewohld, Emerging Practices in Intergovernmental Functional Assignment (2017), Table 4.1, adapted there from GTZ (2009), https://doi.org/10.4324/9781315620947. The definitions are written by PublicInformation.ie."@en ;
+    dct:source <https://doi.org/10.4324/9781315620947> ;
+    skos:hasTopConcept <https://data.publicinformation.ie/ns/management-function#policy>, <https://data.publicinformation.ie/ns/management-function#planning>, <https://data.publicinformation.ie/ns/management-function#funding>, <https://data.publicinformation.ie/ns/management-function#regulation>, <https://data.publicinformation.ie/ns/management-function#implementation>, <https://data.publicinformation.ie/ns/management-function#operation-maintenance>, <https://data.publicinformation.ie/ns/management-function#monitoring-evaluation> .
+
+<https://data.publicinformation.ie/ns/management-function#policy>
+    a skos:Concept ;
+    skos:notation "policy" ;
+    skos:prefLabel "Policy"@en ;
+    skos:definition "Setting goals, objectives and targets for a subject, nationally or locally."@en ;
+    skos:inScheme <https://data.publicinformation.ie/ns/management-function> .
+
+<https://data.publicinformation.ie/ns/management-function#planning>
+    a skos:Concept ;
+    skos:notation "planning" ;
+    skos:prefLabel "Planning"@en ;
+    skos:definition "Turning policy into plans and programmes: identifying needs and setting priorities and timetables."@en ;
+    skos:inScheme <https://data.publicinformation.ie/ns/management-function> .
+
+<https://data.publicinformation.ie/ns/management-function#funding>
+    a skos:Concept ;
+    skos:notation "funding" ;
+    skos:prefLabel "Budget and funding"@en ;
+    skos:definition "Providing, allocating or securing the money for an activity."@en ;
+    skos:inScheme <https://data.publicinformation.ie/ns/management-function> .
+
+<https://data.publicinformation.ie/ns/management-function#regulation>
+    a skos:Concept ;
+    skos:notation "regulation" ;
+    skos:prefLabel "Regulation"@en ;
+    skos:definition "Making rules and standards, and deciding permissions, consents and licences under them."@en ;
+    skos:inScheme <https://data.publicinformation.ie/ns/management-function> .
+
+<https://data.publicinformation.ie/ns/management-function#implementation>
+    a skos:Concept ;
+    skos:notation "implementation" ;
+    skos:prefLabel "Implementation"@en ;
+    skos:definition "Doing the work: designing, procuring and delivering works or services."@en ;
+    skos:inScheme <https://data.publicinformation.ie/ns/management-function> .
+
+<https://data.publicinformation.ie/ns/management-function#operation-maintenance>
+    a skos:Concept ;
+    skos:notation "operation-maintenance" ;
+    skos:prefLabel "Operation and maintenance"@en ;
+    skos:definition "Running an asset or service day to day and keeping it in working order."@en ;
+    skos:inScheme <https://data.publicinformation.ie/ns/management-function> .
+
+<https://data.publicinformation.ie/ns/management-function#monitoring-evaluation>
+    a skos:Concept ;
+    skos:notation "monitoring-evaluation" ;
+    skos:prefLabel "Monitoring and evaluation"@en ;
+    skos:definition "Checking progress, results and compliance, and reporting on them."@en ;
+    skos:inScheme <https://data.publicinformation.ie/ns/management-function> .

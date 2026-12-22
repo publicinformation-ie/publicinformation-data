@@ -19,6 +19,7 @@ vocabularies:
   cofog-1999: {scheme_uri: "https://data.publicinformation.ie/ns/cofog", title: "Classification of the Functions of Government (COFOG) 1999", license: *by, steward: *steward, status: active}
   cofog-1999-x-transport: {scheme_uri: "https://data.publicinformation.ie/ns/cofog-1999-x-transport", title: "COFOG 1999 level 4 extension: transport", license: *by, steward: *steward, status: active}
   foi-scope: {scheme_uri: "https://data.publicinformation.ie/ns/foi", title: "FOI scope", license: *by, steward: *steward, status: active, version_from: {dataset: public-bodies}}
+  management-function: {scheme_uri: "https://data.publicinformation.ie/ns/management-function", title: "Management functions", license: *by, steward: *steward, status: active}
   motion-status: {scheme_uri: "https://data.publicinformation.ie/ns/motions", title: "Motion status", license: *by, steward: *steward, status: active, version_from: {dataset: motions}}
   raci-evidence-level: {scheme_uri: "https://data.publicinformation.ie/ns/raci-evidence-level", title: "RACI evidence levels", license: *by, steward: *steward, status: active}
   spc-attendance-mode: {scheme_uri: "https://data.publicinformation.ie/ns/spc", title: "SPC attendance mode", license: *by, steward: *steward, status: active, version_from: {dataset: spc-meetings}}

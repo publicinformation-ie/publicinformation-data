@@ -12,12 +12,13 @@ import pytest
 from scripts import build_transport_raci as generator
 from src.lib.public_links import absolutize_data_links
 from src.lib.transport_raci import load_master
+from src.lib.transport_raci.crosswalk import load_crosswalk
 from src.lib.transport_raci.model import INTERNAL_REF, LEAK_REF
 
 REPO = Path(__file__).resolve().parent.parent
 PUBLIC = REPO / "public"
 LATEST = PUBLIC / "latest" / "transport-raci"
-VERSIONED = PUBLIC / "v0.16.0" / "transport-raci"
+VERSIONED = PUBLIC / "v0.17.0" / "transport-raci"
 SCOPE = (
     "The assignments have been analysed for Meath County Council only. They "
     "may differ for other councils. Meath is in the Greater Dublin Area.")
@@ -295,7 +296,7 @@ def test_catalogue_download_urls_are_versioned() -> None:
     assert len(downloads) == 9
     for url in downloads:
         assert url.startswith(
-            "https://data.publicinformation.ie/v0.16.0/transport-raci/"), url
+            "https://data.publicinformation.ie/v0.17.0/transport-raci/"), url
         relative = url.removeprefix("https://data.publicinformation.ie/")
         assert (PUBLIC / relative).exists(), url
     for url in access:
@@ -351,12 +352,12 @@ def test_methodology_is_hand_written_and_leak_safe() -> None:
 
 def test_leak_check_passes_on_real_output() -> None:
     master = load_master()
-    assert generator.check(master, generator.build_all(master)) == []
+    assert generator.check(master, generator.build_all(master, load_crosswalk())) == []
 
 
 def test_leak_check_fails_on_an_internal_reference() -> None:
     master = load_master()
-    outputs = generator.build_all(master)
+    outputs = generator.build_all(master, load_crosswalk())
     outputs[LATEST / "bad.md"] = b"See F9 and Decision 4."
     with pytest.raises(SystemExit):
         generator.check(master, outputs)
@@ -368,7 +369,7 @@ def test_leak_check_fails_on_an_internal_reference() -> None:
 ])
 def test_leak_check_fails_on_a_version_marker(text: str) -> None:
     master = load_master()
-    outputs = generator.build_all(master)
+    outputs = generator.build_all(master, load_crosswalk())
     outputs[LATEST / "bad.md"] = text.encode("utf-8")
     with pytest.raises(SystemExit):
         generator.check(master, outputs)
@@ -385,7 +386,7 @@ def test_version_pattern_spares_dataset_urls() -> None:
 
 def test_published_files_carry_no_version_marker() -> None:
     master = load_master()
-    for path, data in generator.build_all(master).items():
+    for path, data in generator.build_all(master, load_crosswalk()).items():
         if path.suffix in {".csv", ".json", ".ttl", ".md", ".html", ".txt"}:
             assert not LEAK_REF.search(data.decode("utf-8")), path
 
@@ -395,7 +396,7 @@ def test_missing_public_note_blocks_the_build() -> None:
     assignment = master.assignments[0]
     leaked = replace(assignment, note="See F9.", public_note="")
     broken = replace(master, assignments=[leaked, *master.assignments[1:]])
-    outputs = generator.build_all(master)
+    outputs = generator.build_all(master, load_crosswalk())
     with pytest.raises(SystemExit):
         generator.check(broken, outputs)
 
@@ -415,7 +416,7 @@ def test_catalogue_parses_with_provenance() -> None:
     assert list(graph.objects(dataset, DCTERMS.license)) == [
         rdflib.URIRef("https://creativecommons.org/licenses/by/4.0/")]
     assert [str(value) for value in graph.objects(dataset, OWL.versionInfo)] == [
-        "0.16.0"]
+        "0.17.0"]
     assert list(graph.objects(
         dataset, rdflib.URIRef("http://www.w3.org/ns/adms#status")))
     derived = {str(value) for value in graph.objects(
@@ -693,3 +694,12 @@ def test_readme_and_llms_link_the_schema() -> None:
     assert (LATEST / "../../schemas/transport-raci.schema.json").resolve(
         ).exists()
     assert f"({SCHEMA_URL})" in llms
+
+
+@pytest.mark.parametrize("name", [
+    "rows.csv", "assignments.csv", "assignment-roles.csv",
+    "assignment-sources.csv", "raci-wide.csv", "variants.csv",
+    "sources.csv", "boundary-rules.csv"])
+def test_0_17_changes_no_row_or_assignment(name: str) -> None:
+    previous = PUBLIC / "v0.16.0" / "transport-raci" / name
+    assert (PUBLIC / "v0.17.0" / "transport-raci" / name).read_bytes() == previous.read_bytes()

@@ -13,7 +13,8 @@ One generator writes every published output from the committed master under
     public/vocabularies/transport-raci-party.{json,csv,csv-metadata.json,ttl,md}
     public/vocabularies/raci-evidence-level.{json,csv,csv-metadata.json,ttl,md}
     public/ns/<vocabulary>/index.html
-    public/latest/transport-raci/ and public/v0.10.0/transport-raci/
+    public/vocabularies/management-function.{json,csv,csv-metadata.json,ttl,md}
+    public/latest/transport-raci/ and public/v<VERSION>/transport-raci/
     public/catalog/dataset-transport-raci.ttl
 
 Validation is fail closed: the generator validates the master, checks the leak
@@ -47,6 +48,11 @@ from src.lib.transport_raci import (  # noqa: E402
     load_master,
     validate,
 )
+from src.lib.transport_raci.crosswalk import (  # noqa: E402
+    Crosswalk,
+    load_crosswalk,
+    validate_crosswalk,
+)
 from src.lib.transport_raci.validate import (  # noqa: E402
     ACTIVITY_STATUSES,
     COFOG_PATH,
@@ -63,7 +69,7 @@ from src.lib.transport_raci.model import (  # noqa: E402
     Party,
 )
 
-VERSION = "0.16.0"
+VERSION = "0.17.0"
 BASE = "https://data.publicinformation.ie"
 NS = f"{BASE}/ns"
 LICENSE = "https://creativecommons.org/licenses/by/4.0/"
@@ -114,6 +120,20 @@ VOCABULARIES = {
     "transport-activity": "Transport activities and L4 groupings",
     "transport-raci-party": "Transport RACI parties",
     "raci-evidence-level": "RACI evidence levels",
+    "management-function": "Management functions",
+}
+
+FUNCTION_SOURCE = "https://doi.org/10.4324/9781315620947"
+SCHEME_NOTES = {
+    "transport-stage": (
+        "Not every term is a step in a sequence. Some are project steps. "
+        "Others, such as enforcement, are continuing functions."),
+    "management-function": (
+        "These seven functions come from a published framework, not an "
+        "official standard: Ferrazzi and Rohdewohld, Emerging Practices in "
+        "Intergovernmental Functional Assignment (2017), Table 4.1, adapted "
+        f"there from GTZ (2009), {FUNCTION_SOURCE}. The definitions are "
+        "written by PublicInformation.ie."),
 }
 
 TABLE_DOCS = {
@@ -378,8 +398,9 @@ def turtle_string(value: str) -> str:
             .replace("\r", " ").replace("\n", " "))
 
 
-def terms_for(master: Master) -> dict[str, list[dict[str, Any]]]:
-    """The four vocabularies as concept dicts."""
+def terms_for(
+        master: Master, crosswalk: Crosswalk) -> dict[str, list[dict[str, Any]]]:
+    """The five vocabularies as concept dicts."""
     groupings = master.groupings
     grouping_links: dict[str, list] = {}
     for link in master.activity_groupings:
@@ -388,15 +409,36 @@ def terms_for(master: Master) -> dict[str, list[dict[str, Any]]]:
     for row in master.activity_cofog:
         cofog_rows.setdefault(row.activity_id, []).append(row)
 
-    stage_terms = [
-        {
+    placements = crosswalk.placement_by_stage()
+    function_names = {item.function_id: item.name
+                      for item in crosswalk.functions}
+    stage_terms = []
+    for stage in master.stages:
+        placement = placements[stage.stage_id]
+        function = placement.function_id or None
+        stage_terms.append({
             "uri": f"{NS}/transport-stage#{stage.stage_id}",
             "notation": stage.stage_id,
             "name": stage.public_name,
             "description": stage.public_definition,
             "sort_order": stage.sort_order,
+            "function": function,
+            "function_name": function_names.get(placement.function_id),
+            "function_uri": (
+                f"{NS}/management-function#{function}" if function else None),
+            "function_status": placement.status,
+            "function_reason": placement.reason,
+        })
+
+    function_terms = [
+        {
+            "uri": f"{NS}/management-function#{item.function_id}",
+            "notation": item.function_id,
+            "name": item.name,
+            "description": item.definition,
+            "sort_order": item.sort_order,
         }
-        for stage in master.stages
+        for item in sorted(crosswalk.functions, key=lambda f: f.sort_order)
     ]
 
     grouping_terms = [
@@ -488,6 +530,7 @@ def terms_for(master: Master) -> dict[str, list[dict[str, Any]]]:
         "transport-activity": grouping_terms + activity_terms,
         "transport-raci-party": party_terms,
         "raci-evidence-level": evidence_terms,
+        "management-function": function_terms,
     }
 
 
@@ -495,9 +538,10 @@ def terms_for(master: Master) -> dict[str, list[dict[str, Any]]]:
 # Vocabularies
 
 
-def build_vocabularies(master: Master) -> dict[Path, bytes]:
+def build_vocabularies(
+        master: Master, crosswalk: Crosswalk) -> dict[Path, bytes]:
     outputs: dict[Path, bytes] = {}
-    terms = terms_for(master)
+    terms = terms_for(master, crosswalk)
     for name, concepts in terms.items():
         title = VOCABULARIES[name]
         namespace = f"{NS}/{name}"
@@ -542,6 +586,10 @@ def build_turtle(name: str, title: str, concepts: list[dict[str, Any]]) -> str:
         f'    dct:title "{turtle_string(title)}"@en ;',
         f"    dct:license <{LICENSE}> ;",
         f'    owl:versionInfo "{VERSION}" ;',
+        *([f'    skos:note "{turtle_string(SCHEME_NOTES[name])}"@en ;']
+          if name in SCHEME_NOTES else []),
+        *([f"    dct:source <{FUNCTION_SOURCE}> ;"]
+          if name == "management-function" else []),
         "    skos:hasTopConcept "
         + ", ".join(f"<{concept['uri']}>" for concept in top) + " .",
         "",
@@ -552,7 +600,17 @@ def build_turtle(name: str, title: str, concepts: list[dict[str, Any]]) -> str:
             f'    skos:prefLabel "{turtle_string(concept["name"])}"@en',
             f'    skos:definition "{turtle_string(concept["description"])}"@en',
         ]
-        if name == "transport-activity":
+        if name == "transport-stage":
+            status = concept["function_status"]
+            if concept["function_uri"]:
+                predicate = ("skos:broader" if status == "confirmed"
+                             else "skos:related")
+                predicates.append(
+                    f'    {predicate} <{concept["function_uri"]}>')
+            scope = f"Function placement: {status}. {concept['function_reason']}"
+            predicates.append(
+                f'    skos:scopeNote "{turtle_string(scope.rstrip())}"@en')
+        elif name == "transport-activity":
             kind = concept["kind"]
             if kind == "grouping":
                 code = concept.get("cofog_class")
@@ -611,6 +669,20 @@ def build_turtle(name: str, title: str, concepts: list[dict[str, Any]]) -> str:
     return "\n".join(lines)
 
 
+def table_header(name: str) -> list[str]:
+    extra = (["Function", "Placement", "Reason"]
+             if name == "transport-stage" else [])
+    return ["Notation", "Name", *extra]
+
+
+def placement_cells(name: str, concept: dict[str, Any]) -> list[str]:
+    """The function cells of one stage row; empty for other vocabularies."""
+    if name != "transport-stage":
+        return []
+    return [concept["function_name"] or "none",
+            concept["function_status"], concept["function_reason"]]
+
+
 def vocabulary_readme(name: str, title: str, namespace: str,
                       concepts: list[dict[str, Any]]) -> str:
     return "\n".join([
@@ -630,9 +702,12 @@ def vocabulary_readme(name: str, title: str, namespace: str,
         f"`{namespace}#<notation>`, for example "
         f"`{concepts[0]['uri']}`.",
         "",
-        "| Notation | Name |",
-        "|---|---|",
-        *[f"| `{concept['notation']}` | {concept['name']} |"
+        *([SCHEME_NOTES[name], ""] if name in SCHEME_NOTES else []),
+        "| " + " | ".join(table_header(name)) + " |",
+        "|" + "---|" * len(table_header(name)),
+        *["| " + " | ".join(
+            [f"`{concept['notation']}`", concept["name"],
+             *placement_cells(name, concept)]) + " |"
           for concept in concepts],
         "",
     ])
@@ -643,8 +718,13 @@ def resolver_page(name: str, title: str, namespace: str,
     rows = "\n".join(
         f'  <tr><td><a href="{concept["uri"]}">'
         f'{concept["notation"]}</a></td><td>{html_escape(concept["name"])}</td>'
-        f"</tr>"
+        + "".join(f"<td>{html_escape(cell)}</td>"
+                  for cell in placement_cells(name, concept))
+        + "</tr>"
         for concept in concepts)
+    header = "".join(f"<th>{title_}</th>" for title_ in table_header(name))
+    note = (f"<p>{html_escape(SCHEME_NOTES[name])}</p>\n"
+            if name in SCHEME_NOTES else "")
     return f"""<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -687,8 +767,8 @@ This page is a resolver: every term has the URI
 </table>
 
 <h2>Terms</h2>
-<table>
-  <tr><th>Notation</th><th>Name</th></tr>
+{note}<table>
+  <tr>{header}</tr>
 {rows}
 </table>
 </body>
@@ -1640,8 +1720,8 @@ def build_catalogue(master: Master, modified: str) -> str:
 # Build, check and write
 
 
-def build_all(master: Master) -> dict[Path, bytes]:
-    outputs = build_vocabularies(master)
+def build_all(master: Master, crosswalk: Crosswalk) -> dict[Path, bytes]:
+    outputs = build_vocabularies(master, crosswalk)
     tables = build_dataset_tables(master)
     readme_text = build_readme(master, tables)
     versioned_readme = readme_text.encode("utf-8")
@@ -1701,12 +1781,14 @@ def main(argv: list[str] | None = None) -> int:
     args = parser.parse_args(argv)
 
     master = load_master()
-    errors = validate(master)
+    crosswalk = load_crosswalk()
+    errors = validate(master) + validate_crosswalk(
+        crosswalk, {stage.stage_id for stage in master.stages})
     if errors:
         for error in errors:
             print(f"validation: {error}", file=sys.stderr)
         return 1
-    outputs = build_all(master)
+    outputs = build_all(master, crosswalk)
 
     if args.check:
         differing = check(master, outputs)
