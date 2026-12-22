@@ -18,7 +18,10 @@ Tasks marked **(owner)** need an account, a credential or an approval that only 
 Stages 1 to 3 are done and the change is archived; `data.publicinformation.ie` has been served by Bunny since 2026-12-21.
 
 - [x] 4.0 Stop automatic Pages deploys on 2026-12-21 (owner decision). Each run downloaded about 819 MB of LFS files uncached and would pass the 10 GiB monthly free allowance, which the owner will not pay to exceed. `deploy-pages.yml` now runs only on `workflow_dispatch` and pulls LFS from a cache, so Pages is a manual rollback only.
-- [ ] 4.1 **(owner)** After seven days without a hosting fault (earliest 2026-12-28, since the switch on 2026-12-21), approve the retirement. Record the date and the monitor history in this change. The UptimeRobot monitors were confirmed green on 2026-12-21.
+- [x] 4.1 **(owner)** Approve the retirement and record it here.
+  - Approved by the owner on 2026-12-22. The owner waived the planned seven-day wait, judging the risk low.
+  - Parity evidence on 2026-12-22: `scripts/check_site_parity.py build https://data.publicinformation.ie` at commit 272646b2 found no differences across 3194 files.
+  - Monitors: the UptimeRobot monitors were confirmed green on 2026-12-21.
 - [ ] 4.2 Remove `deploy-pages.yml` and the size guard, and disable Pages in the repo settings. Update `README.md`, `AGENTS.md`, `document-bundle-contract.md` section 2, `HOSTING.md` and `public/CHANGELOG.md`. Verify no current document says the site is served by GitHub Pages, and that the next merge publishes correctly.
 - [ ] 4.3 Write failing tests, then generate `public/index.html` from `public/README.md` in place of the redirect, with a check that it is current. Update `tests/test_public_navigation.py`. Verify the root URL returns 200 with every dataset, the documents index and the guides, every link on it resolves, and nothing redirects to github.com.
 - [ ] 4.4 **(owner)** Publish once from a local machine by following `HOSTING.md`. Verify it makes no writes when the commit is already live.

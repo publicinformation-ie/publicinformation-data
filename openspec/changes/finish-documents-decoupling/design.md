@@ -64,12 +64,12 @@ The homepage is generated from `public/README.md`, which already lists every dat
 
 - **[A scoped PR breaks the other side]** → Crossings are blocked by the boundary test, shared changes run everything, and `main` always runs everything.
 - **[The state file goes stale]** → Documents publishing regenerates it, and the status build fails if it is missing or incomplete. The entry's data date shows its age.
-- **[Pages retirement removes the instant rollback]** → Wait seven days without a hosting fault, keep the owner approval recorded, and keep the rollback records and process in `HOSTING.md`. Restoring Pages from git works while the site is under 1 GB, after a manual Pages deploy refreshes its content.
+- **[Pages retirement removes the instant rollback]** → The owner approved retirement on 2026-12-22 and waived the planned seven-day wait as low risk. `HOSTING.md` keeps the DNS record values and the steps to restore Pages. Restoring works only while the site is under 1 GB.
 - **[A future git host limits LFS]** → Git LFS is a standard format, but the new host must accept about 5.7 GB of history, or it must be trimmed first. Check this when choosing a host.
 
 ## Migration Plan
 
-The stages are separate PRs. Task 4.1 cannot start before seven days without a hosting fault after 2026-12-21; stages 5 to 7 can run in parallel with the wait.
+The stages are separate PRs. Task 4.1 was approved on 2026-12-22, without the planned seven-day wait.
 
 1. **Retire Pages** after owner approval: remove the Pages workflow and size guard, publish the homepage.
 2. **Draw the boundary.**
