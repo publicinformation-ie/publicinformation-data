@@ -37,6 +37,7 @@ The assignments have been analysed for Meath County Council only. They may diffe
 - [Wide reading view](https://data.publicinformation.ie/latest/transport-raci/raci-wide.csv)
 - [Coverage rows](https://data.publicinformation.ie/latest/transport-raci/rows.csv)
 - [Assignments](https://data.publicinformation.ie/latest/transport-raci/assignments.csv)
+- [Version 0.17.0](https://data.publicinformation.ie/v0.17.0/transport-raci/README.md)
 - [Version 0.16.0](https://data.publicinformation.ie/v0.16.0/transport-raci/README.md)
 - [Version 0.15.0](https://data.publicinformation.ie/v0.15.0/transport-raci/README.md)
 - [Version 0.14.0](https://data.publicinformation.ie/v0.14.0/transport-raci/README.md)
