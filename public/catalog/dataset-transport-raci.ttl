@@ -463,12 +463,34 @@
     ] ;
     dcat:distribution [
         a dcat:Distribution ;
+        dct:title "stage-crosswalk.csv"@en ;
+        dct:description "One line per link between a term in an outside framework and a lifecycle stage, including terms with no equivalent."@en ;
+        dct:format <http://publications.europa.eu/resource/authority/file-type/CSV> ;
+        dcat:accessURL <https://data.publicinformation.ie/latest/transport-raci/stage-crosswalk.csv> ;
+        dcat:downloadURL <https://data.publicinformation.ie/v0.17.0/transport-raci/stage-crosswalk.csv> ;
+        dct:conformsTo <http://www.w3.org/ns/csvw> ;
+        dct:conformsTo <https://data.publicinformation.ie/v0.17.0/transport-raci/stage-crosswalk.csv-metadata.json> ;
+        dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+        dcat:mediaType "text/csv" ;
+    ] ;
+    dcat:distribution [
+        a dcat:Distribution ;
         dct:title "transport-raci.json"@en ;
         dct:description "The same data nested by activity, stage and assignment, for programs and LLMs."@en ;
         dct:format <http://publications.europa.eu/resource/authority/file-type/JSON> ;
         dcat:accessURL <https://data.publicinformation.ie/latest/transport-raci/transport-raci.json> ;
         dcat:downloadURL <https://data.publicinformation.ie/v0.17.0/transport-raci/transport-raci.json> ;
         dct:conformsTo <https://data.publicinformation.ie/schemas/transport-raci.schema.json> ;
+        dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+        dcat:mediaType "application/json" ;
+    ] ;
+    dcat:distribution [
+        a dcat:Distribution ;
+        dct:title "stage-crosswalk.json"@en ;
+        dct:description "The stage crosswalk nested by framework and term."@en ;
+        dct:format <http://publications.europa.eu/resource/authority/file-type/JSON> ;
+        dcat:accessURL <https://data.publicinformation.ie/latest/transport-raci/stage-crosswalk.json> ;
+        dcat:downloadURL <https://data.publicinformation.ie/v0.17.0/transport-raci/stage-crosswalk.json> ;
         dct:license <https://creativecommons.org/licenses/by/4.0/> ;
         dcat:mediaType "application/json" ;
     ] .
