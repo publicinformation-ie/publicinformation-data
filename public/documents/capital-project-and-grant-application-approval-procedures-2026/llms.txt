@@ -1,0 +1,40 @@
+# Capital Project and Grant Application & Approval Procedures
+
+> National Transport Authority — 11 chapters, 20 sections, 27 source pages.
+> Source: https://www.nationaltransport.ie/wp-content/uploads/2026/04/Capital_Project_and_Grant_Application_Approval_Procedures_-_January_2026.pdf
+> Full text: full.md (derived from full.html)
+> Converted with Marker 1.10.2. Keep this credit if you republish the text.
+
+## Chapters
+
+- [Front Matter](sections/front-matter/) — pages 1–1
+  - [Front Matter](sections/front-matter/front-matter.html) — pages 1–1
+- [Capital Project and Grant Application & Approval Procedures](sections/capital-project-and-grant-application-approval-procedures/) — pages 1–4
+  - [Capital Project and Grant Application & Approval Procedures](sections/capital-project-and-grant-application-approval-procedures/overview.html) — pages 1–4
+- [Summary of Procedural Changes](sections/1-summary-of-procedural-changes/) — pages 4–5
+  - [Summary of Procedural Changes](sections/1-summary-of-procedural-changes/overview.html) — pages 4–5
+- [Introduction](sections/2-introduction/) — pages 5–5
+  - [Introduction](sections/2-introduction/overview.html) — pages 5–5
+- [Scope](sections/3-scope/) — pages 5–6
+  - [Scope](sections/3-scope/overview.html) — pages 5–6
+- [Abbreviations & Definitions](sections/4-abbreviations-definitions/) — pages 6–7
+  - [Abbreviations & Definitions](sections/4-abbreviations-definitions/overview.html) — pages 6–7
+- [Key Personnel](sections/5-key-personnel/) — pages 7–12
+  - [Key Personnel](sections/5-key-personnel/overview.html) — pages 7–12
+- [NTA Approval Thresholds](sections/6-nta-approval-thresholds/) — pages 12–13
+  - [NTA Approval Thresholds](sections/6-nta-approval-thresholds/overview.html) — pages 12–13
+- [Procedure Detail](sections/7-procedure-detail/) — pages 13–20
+  - [Procedure Detail](sections/7-procedure-detail/overview.html) — pages 13–14
+  - [Initial Project Proposal](sections/7-procedure-detail/initial-project-proposal.html) — pages 14–16
+  - [Project Approval](sections/7-procedure-detail/project-approval.html) — pages 16–16
+  - [Claim Submissions](sections/7-procedure-detail/claim-submissions.html) — pages 16–17
+  - [Allocation Changes](sections/7-procedure-detail/allocation-changes.html) — pages 17–18
+  - [Process for New PRS User Requests](sections/7-procedure-detail/process-for-new-prs-user-requests.html) — pages 18–20
+  - [Process for Changing User Role on PRS](sections/7-procedure-detail/process-for-changing-user-role-on-prs.html) — pages 20–20
+  - [Related Policies & Procedures](sections/7-procedure-detail/related-policies-procedures.html) — pages 20–20
+- [Contact](sections/8-contact/) — pages 20–21
+  - [Contact](sections/8-contact/overview.html) — pages 20–21
+- [Appendices](sections/9-appendices/) — pages 21–27
+  - [A. Project Approval Letter](sections/9-appendices/a-project-approval-letter.html) — pages 21–24
+  - [Appendices](sections/9-appendices/overview.html) — pages 21–21
+  - [B. Frequently Asked Questions](sections/9-appendices/b-frequently-asked-questions.html) — pages 24–27
