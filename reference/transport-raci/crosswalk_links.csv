@@ -60,13 +60,13 @@ oc4ids,maintenance,S12,overlaps,
 oc4ids,decommissioning,,none,Our stages have no term for closing or disposing of an asset.
 oc4ids,decommissioned,,none,"This is a project's status, not a type of work."
 oc4ids,cancelled,,none,"This is a project's status, not a type of work."
-lga-sch15,item-1,S5G,overlaps,
-lga-sch15,item-1,S7D,overlaps,
-lga-sch15,item-1,S13b,overlaps,
-lga-sch15,item-2,S14,narrower,
-lga-sch15,item-3,S14,overlaps,
-lga-sch15,item-4,S8,overlaps,Our stage covers acquiring land. It has no term for disposing of it.
+lga-sch15,item-1,S5G,overlaps,A match does not make the Chief Executive Accountable; the matrix answers that.
+lga-sch15,item-1,S7D,overlaps,A match does not make the Chief Executive Accountable; the matrix answers that.
+lga-sch15,item-1,S13b,overlaps,A match does not make the Chief Executive Accountable; the matrix answers that.
+lga-sch15,item-2,S14,narrower,A match does not make the Chief Executive Accountable; the matrix answers that.
+lga-sch15,item-3,S14,overlaps,A match does not make the Chief Executive Accountable; the matrix answers that.
+lga-sch15,item-4,S8,overlaps,Our stage covers acquiring land. It has no term for disposing of it. A match does not make the Chief Executive Accountable; the matrix answers that.
 lga-sch15,item-5,,none,This is outside the scope of local transport.
-lga-sch15,item-6,S9,narrower,
-lga-sch15,item-7,S3,overlaps,
+lga-sch15,item-6,S9,narrower,A match does not make the Chief Executive Accountable; the matrix answers that.
+lga-sch15,item-7,S3,overlaps,A match does not make the Chief Executive Accountable; the matrix answers that.
 lga-sch15,item-8,,none,This is outside the scope of local transport.

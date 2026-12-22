@@ -326,7 +326,9 @@ COLUMN_DOCS: dict[str, dict[str, dict[str, Any]]] = {
         "edition": _doc("Edition of the framework that was checked.",
                         required=True),
         "term_id": _doc("ID of the term within its framework.", required=True),
-        "term": _doc("The term, in the framework's wording.", required=True),
+        "term": _doc(
+            "The term, following the framework's wording. Some are shortened; "
+            "source_ref gives the full text.", required=True),
         "term_kind": _doc(
             "What sort of term it is in its framework, for example stage, "
             "gateway or status.", required=True),
@@ -450,8 +452,6 @@ def terms_for(
         cofog_rows.setdefault(row.activity_id, []).append(row)
 
     placements = crosswalk.placement_by_stage()
-    function_names = {item.function_id: item.name
-                      for item in crosswalk.functions}
     stage_terms = []
     for stage in master.stages:
         placement = placements[stage.stage_id]
@@ -463,7 +463,6 @@ def terms_for(
             "description": stage.public_definition,
             "sort_order": stage.sort_order,
             "function": function,
-            "function_name": function_names.get(placement.function_id),
             "function_uri": (
                 f"{NS}/management-function#{function}" if function else None),
             "function_status": placement.status,
@@ -582,6 +581,8 @@ def build_vocabularies(
         master: Master, crosswalk: Crosswalk) -> dict[Path, bytes]:
     outputs: dict[Path, bytes] = {}
     terms = terms_for(master, crosswalk)
+    function_names = {item.function_id: item.name
+                      for item in crosswalk.functions}
     for name, concepts in terms.items():
         title = VOCABULARIES[name]
         namespace = f"{NS}/{name}"
@@ -606,9 +607,9 @@ def build_vocabularies(
         outputs[VOCAB_DIR / f"{name}.ttl"] = build_turtle(
             name, title, concepts).encode("utf-8")
         outputs[VOCAB_DIR / f"{name}.md"] = vocabulary_readme(
-            name, title, namespace, concepts).encode("utf-8")
+            name, title, namespace, concepts, function_names).encode("utf-8")
         outputs[NS_DIR / name / "index.html"] = resolver_page(
-            name, title, namespace, concepts).encode("utf-8")
+            name, title, namespace, concepts, function_names).encode("utf-8")
     return outputs
 
 
@@ -715,16 +716,19 @@ def table_header(name: str) -> list[str]:
     return ["Notation", "Name", *extra]
 
 
-def placement_cells(name: str, concept: dict[str, Any]) -> list[str]:
+def placement_cells(name: str, concept: dict[str, Any],
+                    function_names: dict[str, str]) -> list[str]:
     """The function cells of one stage row; empty for other vocabularies."""
     if name != "transport-stage":
         return []
-    return [concept["function_name"] or "none",
+    function = concept["function"]
+    return [function_names[function] if function else "none",
             concept["function_status"], concept["function_reason"]]
 
 
 def vocabulary_readme(name: str, title: str, namespace: str,
-                      concepts: list[dict[str, Any]]) -> str:
+                      concepts: list[dict[str, Any]],
+                      function_names: dict[str, str]) -> str:
     return "\n".join([
         f"# {title}",
         "",
@@ -750,19 +754,20 @@ def vocabulary_readme(name: str, title: str, namespace: str,
         "|" + "---|" * len(table_header(name)),
         *["| " + " | ".join(
             [f"`{concept['notation']}`", concept["name"],
-             *placement_cells(name, concept)]) + " |"
+             *placement_cells(name, concept, function_names)]) + " |"
           for concept in concepts],
         "",
     ])
 
 
 def resolver_page(name: str, title: str, namespace: str,
-                  concepts: list[dict[str, Any]]) -> str:
+                  concepts: list[dict[str, Any]],
+                  function_names: dict[str, str]) -> str:
     rows = "\n".join(
         f'  <tr><td><a href="{concept["uri"]}">'
         f'{concept["notation"]}</a></td><td>{html_escape(concept["name"])}</td>'
         + "".join(f"<td>{html_escape(cell)}</td>"
-                  for cell in placement_cells(name, concept))
+                  for cell in placement_cells(name, concept, function_names))
         + "</tr>"
         for concept in concepts)
     header = "".join(f"<th>{title_}</th>" for title_ in table_header(name))

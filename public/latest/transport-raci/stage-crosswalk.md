@@ -112,15 +112,15 @@ Lists acts a council's Chief Executive must do by signed order. It covers counci
 
 | Your term | Our stage | How they compare | Note |
 |---|---|---|---|
-| Decision on an application for a permission, approval, permit, consent, certificate or licence | S5G Gateway and acceptance decision | overlaps |  |
-| Decision on an application for a permission, approval, permit, consent, certificate or licence | S7D Statutory determination | overlaps |  |
-| Decision on an application for a permission, approval, permit, consent, certificate or licence | S13b Licences, permits and orders | overlaps |  |
-| Statutory notice requiring compliance with an enactment | S14 Enforcement | narrower |  |
-| Decision to take legal proceedings | S14 Enforcement | overlaps |  |
-| Acquisition or disposal of land, or an agreement on its use | S8 Land and rights acquisition | overlaps | Our stage covers acquiring land. It has no term for disposing of it. |
+| Decision on an application for a permission, approval, permit, consent, certificate, licence or other form of statutory authorisation | S5G Gateway and acceptance decision | overlaps | A match does not make the Chief Executive Accountable; the matrix answers that. |
+| Decision on an application for a permission, approval, permit, consent, certificate, licence or other form of statutory authorisation | S7D Statutory determination | overlaps | A match does not make the Chief Executive Accountable; the matrix answers that. |
+| Decision on an application for a permission, approval, permit, consent, certificate, licence or other form of statutory authorisation | S13b Licences, permits and orders | overlaps | A match does not make the Chief Executive Accountable; the matrix answers that. |
+| Statutory notice requiring compliance with an enactment | S14 Enforcement | narrower | A match does not make the Chief Executive Accountable; the matrix answers that. |
+| Decision to take legal proceedings | S14 Enforcement | overlaps | A match does not make the Chief Executive Accountable; the matrix answers that. |
+| Acquisition or disposal of land, or an agreement on its use | S8 Land and rights acquisition | overlaps | Our stage covers acquiring land. It has no term for disposing of it. A match does not make the Chief Executive Accountable; the matrix answers that. |
 | Letting of a dwelling | no equivalent | none | This is outside the scope of local transport. |
-| Acceptance of a tender | S9 Procurement and contract award | narrower |  |
-| Award of grants, loans or other financial assistance | S3 Allocation to project | overlaps |  |
+| Acceptance of a tender | S9 Procurement and contract award | narrower | A match does not make the Chief Executive Accountable; the matrix answers that. |
+| Award of grants, loans or other financial assistance | S3 Allocation to project | overlaps | A match does not make the Chief Executive Accountable; the matrix answers that. |
 | Appointment of staff | no equivalent | none | This is outside the scope of local transport. |
 
 ## From our stages to theirs
@@ -134,18 +134,18 @@ Each of our stages, with the terms that match it in each framework. The tables a
 | S3 Allocation to project | no equivalent | no equivalent | Preparation | Award of grants, loans or other financial assistance |
 | S4 Sponsorship and funding application | Stage 1 Proposal Initiation; Stage 2 Strategic Assessment and Preliminary Business Case; Stage 3 Detailed Business Case; Stage 4 Final Business Case | Phase 1: Scope and Purpose | no equivalent | no equivalent |
 | S5 Appraisal and design | Stage 2 Strategic Assessment and Preliminary Business Case; Stage 3 Detailed Business Case; Stage 4 Final Business Case | Phase 2: Concept Development and Option Selection; Phase 3: Preliminary Design; Phase 5: Detailed Design and Procurement | Preparation; Implementation | no equivalent |
-| S5G Gateway and acceptance decision | Approval Gate 1: Approval in Principle; Approval Gate 2: Pre-Tender Approval; Approval Gate 3: Approval to Proceed | Gateway 1; Gateway 2; Gateway 3; Gateway 4; Gateway 5; Gateway 5A; Gateway 5B; Gateway 6 | no equivalent | Decision on an application for a permission, approval, permit, consent, certificate or licence |
+| S5G Gateway and acceptance decision | Approval Gate 1: Approval in Principle; Approval Gate 2: Pre-Tender Approval; Approval Gate 3: Approval to Proceed | Gateway 1; Gateway 2; Gateway 3; Gateway 4; Gateway 5; Gateway 5A; Gateway 5B; Gateway 6 | no equivalent | Decision on an application for a permission, approval, permit, consent, certificate, licence or other form of statutory authorisation |
 | S6 Environmental assessment, screening and exemption check | no equivalent | Phase 4: Statutory Processes | Preparation | no equivalent |
 | S7a Statutory consent: LA development | no equivalent | Phase 4: Statutory Processes | Preparation | no equivalent |
 | S7b Statutory consent: road traffic works | no equivalent | Phase 4: Statutory Processes | Preparation | no equivalent |
 | S7c Statutory consent: application or appeal to ACP | no equivalent | Phase 4: Statutory Processes | Preparation | no equivalent |
-| S7D Statutory determination | no equivalent | no equivalent | no equivalent | Decision on an application for a permission, approval, permit, consent, certificate or licence |
+| S7D Statutory determination | no equivalent | no equivalent | no equivalent | Decision on an application for a permission, approval, permit, consent, certificate, licence or other form of statutory authorisation |
 | S8 Land and rights acquisition | no equivalent | Phase 4: Statutory Processes | Preparation | Acquisition or disposal of land, or an agreement on its use |
 | S9 Procurement and contract award | Stage 3 Detailed Business Case; Stage 4 Final Business Case; Stage 5 Implementation | Phase 5: Detailed Design and Procurement; Phase 6: Construction and Implementation | Preparation; Implementation | Acceptance of a tender |
 | S10 Construction and implementation | Stage 5 Implementation | Phase 6: Construction and Implementation | Implementation; Completion | no equivalent |
 | S11 Operation and service management | no equivalent | no equivalent | Maintenance | no equivalent |
 | S12 Maintenance and renewal | no equivalent | no equivalent | Maintenance | no equivalent |
 | S13a Rules and bye-laws | no equivalent | no equivalent | no equivalent | no equivalent |
-| S13b Licences, permits and orders | no equivalent | no equivalent | no equivalent | Decision on an application for a permission, approval, permit, consent, certificate or licence |
+| S13b Licences, permits and orders | no equivalent | no equivalent | no equivalent | Decision on an application for a permission, approval, permit, consent, certificate, licence or other form of statutory authorisation |
 | S14 Enforcement | no equivalent | no equivalent | no equivalent | Statutory notice requiring compliance with an enactment; Decision to take legal proceedings |
 | S15 Monitoring, close-out and reporting | Stage 6 Post Completion Review; Stage 7 Ex-post Evaluation | Phase 7: Close-out and Review; Gateway 7; Gateway 7A; Gateway 7B | Completion | no equivalent |

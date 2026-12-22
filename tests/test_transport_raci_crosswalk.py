@@ -109,3 +109,19 @@ def test_stages_with_no_outside_term_are_known():
 def test_a_bad_crosswalk_line_is_named(tmp_path, table, change, expected):
     errors = mutated(tmp_path, table, change)
     assert any(expected in error for error in errors), errors
+
+
+def test_every_schedule_15_match_says_it_is_not_accountability():
+    matched = [link for link in load_crosswalk().links
+               if link.framework_id == "lga-sch15" and link.stage_id]
+    assert len(matched) == 8
+    for link in matched:
+        assert "does not make the Chief Executive Accountable" in link.note, link
+
+
+def test_a_framework_with_no_terms_is_named(tmp_path):
+    errors = mutated(
+        tmp_path, "crosswalk_frameworks.csv",
+        lambda rows: rows + [dict(rows[0], framework_id="empty")])
+    assert any("crosswalk_frameworks[empty]: framework has no terms" in e
+               for e in errors), errors

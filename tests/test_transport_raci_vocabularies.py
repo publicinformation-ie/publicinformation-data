@@ -303,3 +303,10 @@ def test_function_pages_deny_official_standing() -> None:
         text = path.read_text(encoding="utf-8")
         assert "a published framework, not an official standard" in text
         assert "10.4324/9781315620947" in text
+
+
+def test_stage_json_adds_only_the_four_placement_fields() -> None:
+    payload = json.loads((VOCAB / "transport-stage.json").read_text(encoding="utf-8"))
+    assert set(payload["concepts"][0]) == {
+        "uri", "notation", "name", "description", "sort_order", "function",
+        "function_uri", "function_status", "function_reason"}

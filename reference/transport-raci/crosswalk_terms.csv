@@ -35,7 +35,7 @@ oc4ids,maintenance,Maintenance,status,ProjectStatus codelist,5
 oc4ids,decommissioning,Decommissioning,status,ProjectStatus codelist,6
 oc4ids,decommissioned,Decommissioned,status,ProjectStatus codelist,7
 oc4ids,cancelled,Cancelled,status,ProjectStatus codelist,8
-lga-sch15,item-1,"Decision on an application for a permission, approval, permit, consent, certificate or licence",item,"Schedule 15, item 1",1
+lga-sch15,item-1,"Decision on an application for a permission, approval, permit, consent, certificate, licence or other form of statutory authorisation",item,"Schedule 15, item 1",1
 lga-sch15,item-2,Statutory notice requiring compliance with an enactment,item,"Schedule 15, item 2",2
 lga-sch15,item-3,Decision to take legal proceedings,item,"Schedule 15, item 3",3
 lga-sch15,item-4,"Acquisition or disposal of land, or an agreement on its use",item,"Schedule 15, item 4",4
