@@ -1,4 +1,4 @@
-"""Files and pointer checks shared by site size and publish tooling."""
+"""Files and pointer checks shared by the site files check and publish tooling."""
 import json
 import os
 import subprocess

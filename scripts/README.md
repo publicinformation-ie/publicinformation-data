@@ -286,17 +286,17 @@ uv run python scripts/build_semantics.py --allow-unreviewed  # draft run that sk
 
 Run it after any `transform_*` refresh and after any scheme, bindings or metrics edit.
 
-## check_site_size.py
+## check_site_files.py
 
-Fails before the published site outgrows the GitHub Pages 1 GB limit. It sums the bytes of every file under `public/` and fails if the total is over 1,000,000,000 bytes, if any built FOI file, document archive or combined motions file is missing, or if any file is still a Git LFS pointer. A failure prints `error:` with the reason and exits 1; otherwise it prints the total and the percentage of the limit used.
+Fails when the built `public/` tree is not fit to publish: a built FOI file, document archive or combined motions file is missing, or a file is still a Git LFS pointer. A failure prints `error:` with the reason and exits 1; otherwise it prints the total size of `public/`, for information. PR CI runs it.
 
 The missing built files are written by `scripts/build_foi_combined.py` (combined FOI forms), `scripts/build_document_bundles.py` (document archives; it needs the LFS files present and no network) and `scripts/build_motions_combined.py` (combined motions files; no network); a pointer file is replaced by `git lfs pull`.
 
 ### Usage
 
 ```bash
-uv run python scripts/check_site_size.py
-uv run python scripts/check_site_size.py --root .
+uv run python scripts/check_site_files.py
+uv run python scripts/check_site_files.py --root .
 ```
 
 ## deploy_site.py
@@ -368,7 +368,7 @@ The output gives counts per difference kind, up to 20 paths per kind, and `Conte
 
 Exit codes: 0 no differences; 1 differences found; 2 usage or setup error (bad URL, `--only` matching no files, tracked files missing from disk under `public/`, cannot read `HEAD` or write the report).
 
-A full run downloads the whole site from both hosts: comparing all 3,159 files takes about 3 minutes with `--workers 12` and downloads about 2 GB. Use `--only` while iterating. Against GitHub Pages, `build` reports a `type` difference for every `.ndjson` file: the local table gives `application/x-ndjson`, and GitHub Pages serves `application/octet-stream`.
+A full run downloads the whole site from both hosts: comparing all 3,159 files takes about 3 minutes with `--workers 12` and downloads about 2 GB. Use `--only` while iterating.
 
 ### Usage
 

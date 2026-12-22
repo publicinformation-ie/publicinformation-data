@@ -37,7 +37,7 @@ The hosting work is done: `data.publicinformation.ie` has been served by Bunny s
 - `public-bodies-dataset`: the stable numeric body id in the published Public Bodies dataset.
 
 ### Modified Capabilities
-- `data-site-hosting`: the root URL serves a homepage instead of redirecting to another host.
+- `data-site-hosting`: the root URL serves a homepage instead of redirecting to another host; the host size limit is removed, and CI still refuses an incomplete site tree.
 - `dataset-status-report`: a dataset's pipeline state may come from a published state file instead of local pipeline outputs.
 
 ## Impact

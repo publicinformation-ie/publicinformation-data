@@ -4,6 +4,13 @@ All notable changes to the Public Bodies dataset will be documented in this file
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
+## [data site] - 2026-12-22 (GitHub Pages retired)
+
+No dataset, file or URL changed.
+
+### Removed
+- The GitHub Pages deploy, which was only a manual rollback since 2026-12-21. `data.publicinformation.ie` is served by Bunny, and the 1 GB limit of GitHub Pages no longer applies to the published tree.
+
 ## [transport-raci 0.17.0] - 2026-12-22
 
 Additive change. No row, assignment, role, source or stage definition changed, and existing CSV columns are unchanged.

@@ -1,12 +1,10 @@
-"""Guard the GitHub Actions workflows: CI runs the full check suite, deploy
-workflows pull LFS objects through a cache, Bunny publishes ``public/`` and
-GitHub Pages is a manual rollback only."""
+"""Guard the GitHub Actions workflows: CI runs the full check suite, workflows
+pull LFS objects through a cache and Bunny publishes ``public/``."""
 
 from pathlib import Path
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
 CI_YML = REPO_ROOT / ".github" / "workflows" / "ci.yml"
-DEPLOY_YML = REPO_ROOT / ".github" / "workflows" / "deploy-pages.yml"
 BUNNY_YML = REPO_ROOT / ".github" / "workflows" / "deploy-bunny.yml"
 RELEASE_YML = REPO_ROOT / ".github" / "workflows" / "release.yml"
 
@@ -35,53 +33,18 @@ def test_ci_workflow_runs_once_per_change_and_cancels_superseded_runs():
     assert "\n  verify:\n" in text  # branch protection requires this check name
 
 
-def test_deploy_workflow_triggers_and_lfs():
-    text = DEPLOY_YML.read_text(encoding="utf-8")
-    # Automatic Pages deploys stopped on 2026-12-21; only manual dispatch runs.
-    assert "push:" not in text
-    assert "workflow_dispatch:" in text
-    # LFS objects come from the same cache as deploy-bunny.yml, so a rollback
-    # downloads only changed objects.
-    assert "lfs: true" not in text
-    assert "git lfs ls-files --long" in text
-    assert "actions/cache@" in text and "path: .git/lfs/objects" in text
-    assert "git lfs pull" in text
-    assert "upload-pages-artifact" in text and "deploy-pages" in text
-    assert "environment: github-pages" in text
-
-
-def test_workflows_guard_site_size_after_foi_build():
+def test_workflows_check_site_files_after_the_builds():
     ci = CI_YML.read_text(encoding="utf-8")
-    deploy = DEPLOY_YML.read_text(encoding="utf-8")
-    for text in (ci, deploy):
-        assert "scripts/check_site_size.py" in text
-        assert text.index("scripts/build_foi_combined.py") < text.index("scripts/check_site_size.py")
-    assert deploy.index("scripts/check_site_size.py") < deploy.index("upload-pages-artifact")
-
-
-def test_workflows_build_document_archives_before_checks():
-    ci = CI_YML.read_text(encoding="utf-8")
-    deploy = DEPLOY_YML.read_text(encoding="utf-8")
-    for text in (ci, deploy):
-        assert text.index("scripts/build_foi_combined.py") < text.index(
-            "scripts/build_document_bundles.py") < text.index("scripts/check_site_size.py")
+    check = ci.index("run: uv run python scripts/check_site_files.py")
+    assert ci.index("scripts/build_foi_combined.py") < ci.index(
+        "scripts/build_document_bundles.py") < check
+    assert ci.index("scripts/build_motions_combined.py") < check
     assert ci.index("scripts/build_document_bundles.py") < ci.index(
         "Built forms must be ignored by git")
-    assert deploy.index("scripts/check_site_size.py") < deploy.index("upload-pages-artifact")
-
-
-def test_workflows_build_motions_before_checks():
-    ci = CI_YML.read_text(encoding="utf-8")
-    deploy = DEPLOY_YML.read_text(encoding="utf-8")
-    for text in (ci, deploy):
-        assert text.index("scripts/build_motions_combined.py") < text.index(
-            "scripts/check_site_size.py")
     assert ci.index("scripts/build_motions_combined.py") < ci.index(
         "Built forms must be ignored by git")
     assert ci.index("scripts/build_motions_combined.py") < ci.index(
         "uv run pytest tests -q")
-    assert deploy.index("scripts/build_motions_combined.py") < deploy.index(
-        "upload-pages-artifact")
 
 
 def test_deploy_bunny_workflow_triggers_permissions_and_environment():
@@ -149,20 +112,3 @@ def test_release_workflow_pulls_lfs_from_cache():
     assert text.index("git lfs pull") < text.index("run: python scripts/publish_artifacts.py")
     assert 'python scripts/publish_artifacts.py "$GITHUB_REF_NAME" --target bunny' in text
 
-
-def test_pages_deploy_pulls_lfs_before_building():
-    text = DEPLOY_YML.read_text(encoding="utf-8")
-    order = [
-        "git lfs ls-files --long",
-        "actions/cache@",
-        "git lfs pull",
-        "pip install -r scripts/requirements-build.txt",
-        "python scripts/build_foi_combined.py",
-        "python scripts/build_document_bundles.py",
-        "python scripts/build_motions_combined.py",
-        "python scripts/check_site_size.py",
-        "actions/upload-pages-artifact@v3",
-        "actions/deploy-pages@v4",
-    ]
-    positions = [text.index(fragment) for fragment in order]
-    assert positions == sorted(positions)

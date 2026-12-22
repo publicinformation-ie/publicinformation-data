@@ -4,7 +4,7 @@ The committed dataset is one canonical NDJSON file per public body
 (`<public_body_id>.ndjson`, one compact JSON row per line). Every other form
 (combined JSON, CSV, JSON-LD, XLSX, manifest) is built from these files and is
 never committed. The serialisation rules live here so the export step, the
-build script, the tests and the size guard all agree on them.
+build script, the tests and the site files check all agree on them.
 """
 import hashlib
 import json
