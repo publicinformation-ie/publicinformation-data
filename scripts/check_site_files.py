@@ -10,6 +10,7 @@ if str(REPO) not in sys.path:
 
 from src.lib import site_files  # noqa: E402
 
+
 class SiteCheckError(Exception):
     pass
 
