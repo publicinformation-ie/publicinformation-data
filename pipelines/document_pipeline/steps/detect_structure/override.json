@@ -96,4 +96,26 @@
   {"slug": "services-for-wexford", "drop": true},
   {"slug": "five-new-or-enhanced-bus-6", "level": 2, "parent": "growing-the-tfi-network", "title": "Five new or enhanced bus services for Wicklow"},
   {"slug": "services-for-wicklow", "drop": true}
+],
+"capital-project-and-grant-application-approval-procedures-2026": [
+  {"slug": "for-agencies-bodies-external-to-the-national-transport-authority", "drop": true},
+  {"slug": "dear-xxx", "drop": true},
+  {"slug": "1-project-approval-guidelines", "drop": true},
+  {"slug": "2-approvals-related-to-planning-process-and-construction-implementation", "drop": true},
+  {"slug": "3-exchequer-funding-requirement", "drop": true},
+  {"slug": "4-eligibility-guidelines", "drop": true},
+  {"slug": "5-accessibility", "drop": true},
+  {"slug": "6-project-reporting-and-expenditure-management", "drop": true},
+  {"slug": "7-drawdown-of-allocation", "drop": true},
+  {"slug": "8-regular-meeting", "drop": true},
+  {"slug": "9-publicity-and-dissemination", "drop": true},
+  {"slug": "10-audit-requirements", "drop": true},
+  {"slug": "11-contacts", "drop": true},
+  {"slug": "initial-project-proposal-2", "drop": true},
+  {"slug": "application-approval-and-allocation", "drop": true},
+  {"slug": "6-what-is-the-timeframe-in-which-i-can-expect-a-response-to-my-submitted-form", "drop": true},
+  {"slug": "claims-submissions", "drop": true},
+  {"slug": "11-can-i-both-submit-and-approve-the-claims-to-be-processed-in-prs", "drop": true},
+  {"slug": "allocation-changes-2", "drop": true},
+  {"slug": "13-my-project-requires-an-uplift-to-its-current-year-allocation-is-there-any-action-i-need-to-take", "drop": true}
 ]}
