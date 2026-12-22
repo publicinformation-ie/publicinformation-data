@@ -1,0 +1,72 @@
+"""Tests for the stage anchor and crosswalk tables."""
+import csv
+import shutil
+from collections import Counter
+from pathlib import Path
+
+import pytest
+
+from src.lib.transport_raci import load_master
+from src.lib.transport_raci.crosswalk import load_crosswalk, validate_crosswalk
+from src.lib.transport_raci.model import MASTER_DIR
+
+STAGE_IDS = {stage.stage_id for stage in load_master().stages}
+
+
+def mutated(tmp_path: Path, table: str, change) -> list[str]:
+    """Copy the master, rewrite one table through change(rows), return messages."""
+    root = tmp_path / "master"
+    shutil.copytree(MASTER_DIR, root)
+    path = root / table
+    with path.open(encoding="utf-8", newline="") as handle:
+        reader = csv.DictReader(handle)
+        header, rows = list(reader.fieldnames or []), list(reader)
+    rows = change(rows)
+    with path.open("w", encoding="utf-8", newline="") as handle:
+        writer = csv.DictWriter(handle, header, lineterminator="\n")
+        writer.writeheader()
+        writer.writerows(rows)
+    return [str(e) for e in validate_crosswalk(load_crosswalk(root), STAGE_IDS)]
+
+
+def edit(key: str, value: str, /, **cells):
+    """Return a change that updates every row whose key column equals value."""
+    def change(rows):
+        hits = [row for row in rows if row[key] == value]
+        assert hits
+        for row in hits:
+            row.update(cells)
+        return rows
+    return change
+
+
+def test_committed_tables_are_valid():
+    assert validate_crosswalk(load_crosswalk(), STAGE_IDS) == []
+
+
+def test_seven_functions_and_twenty_placements():
+    crosswalk = load_crosswalk()
+    assert [f.function_id for f in crosswalk.functions] == [
+        "policy", "planning", "funding", "regulation", "implementation",
+        "operation-maintenance", "monitoring-evaluation"]
+    assert set(crosswalk.placement_by_stage()) == STAGE_IDS
+    assert Counter(p.status for p in crosswalk.placements) == {
+        "confirmed": 9, "candidate": 10, "none": 1}
+    assert crosswalk.placement_by_stage()["S5G"].function_id == ""
+
+
+@pytest.mark.parametrize("change, expected", [
+    (lambda rows: rows[1:], "stage_functions[S1]"),
+    (lambda rows: rows + [dict(rows[0])], "stage_functions[S1]"),
+    (edit("stage_id", "S7D", stage_id="S7d"), "stage_functions[S7d]"),
+    (edit("stage_id", "S1", function_id="strategy"), "unknown function"),
+    (edit("stage_id", "S1", status="settled"), "unknown status"),
+    (edit("stage_id", "S4", reason=""), "reason"),
+    (edit("stage_id", "S5G", reason=""), "reason"),
+    (edit("stage_id", "S5G", function_id="policy"), "stage_functions[S5G]"),
+    (edit("stage_id", "S1", source_ref=""), "source_ref"),
+    (edit("stage_id", "S4", reason="See Decision 3."), "internal reference"),
+])
+def test_a_bad_placement_is_named(tmp_path, change, expected):
+    errors = mutated(tmp_path, "stage_functions.csv", change)
+    assert any(expected in error for error in errors), errors
