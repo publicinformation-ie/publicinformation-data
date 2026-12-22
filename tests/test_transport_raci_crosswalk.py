@@ -76,7 +76,7 @@ def test_every_external_term_is_covered():
     crosswalk = load_crosswalk()
     assert Counter(t.framework_id for t in crosswalk.terms) == {
         "taf": 10, "nta-pag": 18, "oc4ids": 8, "lga-sch15": 8}
-    assert len(crosswalk.links) == 71
+    assert len(crosswalk.links) == 73
     assert sum(link.comparison == "none" for link in crosswalk.links) == 5
     assert all(crosswalk.links_for(t.framework_id, t.term_id)
                for t in crosswalk.terms)
@@ -125,3 +125,18 @@ def test_a_framework_with_no_terms_is_named(tmp_path):
         lambda rows: rows + [dict(rows[0], framework_id="empty")])
     assert any("crosswalk_frameworks[empty]: framework has no terms" in e
                for e in errors), errors
+
+
+def test_oc4ids_preparation_readings_are_labelled_as_ours():
+    notes = {link.stage_id: link.note
+             for link in load_crosswalk().links_for("oc4ids", "preparation")}
+    for stage_id in ("S7a", "S7b", "S7c", "S8"):
+        assert "This link is our reading." in notes[stage_id], stage_id
+    assert not any(notes[stage_id] for stage_id in ("S3", "S5", "S6", "S9"))
+
+
+@pytest.mark.parametrize("phase", ["phase-3", "phase-5"])
+def test_nta_business_case_phases_link_to_the_funding_application(phase):
+    links = {link.stage_id: link.comparison
+             for link in load_crosswalk().links_for("nta-pag", phase)}
+    assert links["S4"] == "overlaps" and links["S5"] == "overlaps"
