@@ -71,7 +71,7 @@ Strategic Policy Committee meetings of three county councils, February 2025 to M
 
 ## [Transport policies](https://data.publicinformation.ie/latest/transport-policies/transport-policies.csv)
 
-The 31 transport policies, strategies and codes of practice that define the transport document corpus: who issued each, the period it covers, its scope, and links to its official pages and its curated PDFs (curated in the documents pipeline; see [documents/index.json](https://data.publicinformation.ie/documents/index.json) for whether each is published or listed under `failed`).
+The 32 transport policies, strategies and codes of practice that define the transport document corpus: who issued each, the period it covers, its scope, and links to its official pages and its curated PDFs (curated in the documents pipeline; see [documents/index.json](https://data.publicinformation.ie/documents/index.json) for whether each is published or listed under `failed`).
 
 ## [Active Travel allocations](https://data.publicinformation.ie/latest/active-travel-allocations/active-travel-allocations.csv)
 

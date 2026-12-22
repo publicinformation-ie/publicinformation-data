@@ -35,6 +35,7 @@ The following table synthesises the authoritative landscape of active transport 
 | **National Policy Framework for Unmanned Aircraft Systems: Implementation Action Plan 2026** | Department of Transport (DoT) | 2026 | UAS Airspace, Compliance & Innovation | National Policy Framework for Unmanned Aircraft Systems 2025 |
 | **Road Safety Strategy 2021-2030** | Department of Transport (DoT) | 2021–2030 | Vision Zero Road Safety Action Planning | National Safety Camera Strategy, NSMP |
 | **Growing the TFI Network: Expanding Services in 2027** | National Transport Authority (NTA) | 2027 | Nationwide PSO Service Expansion & TFI Network Growth | Connecting Ireland Rural Mobility Plan, BusConnects Programme Strategies, NSMP |
+| **Capital Project and Grant Application & Approval Procedures** | National Transport Authority (NTA) | 2026 (Version 2.1) | Capital Grant Application, Approval & Claims for External Agencies | Infrastructure Guidelines, Circular 13/2014 (Exchequer Grants), NTA Project Approval Guidelines, NTA Cost Management Guidelines, NTA Capital Grant Eligibility Guidelines |
 
 ## National policies and strategies
 
@@ -126,6 +127,12 @@ Gov.ie
 | #  | Policy / strategy                                          | Official URL                                                                                                             |
 | -- | ---------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------ |
 | 31 | Growing the TFI Network: Expanding Services in 2027         | [NTA Growing the TFI Network (PDF)](https://www.nationaltransport.ie/wp-content/uploads/2026/12/Growing-the-TFI-Network-Expanding-Services-in-2027.pdf) |
+
+## Capital funding procedures
+
+| #  | Policy / strategy                                          | Official URL                                                                                                             |
+| -- | ---------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------ |
+| 32 | Capital Project and Grant Application & Approval Procedures | [NTA Guidance for Capital funded Projects](https://www.nationaltransport.ie/planning-and-investment/capital-programme/nta-guidance-for-capital-funded-projects/) |
 
 ## Items requiring further verification
 
