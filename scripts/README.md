@@ -286,6 +286,19 @@ uv run python scripts/build_semantics.py --allow-unreviewed  # draft run that sk
 
 Run it after any `transform_*` refresh and after any scheme, bindings or metrics edit.
 
+## build_homepage.py
+
+Writes `public/index.html`, the homepage at `https://data.publicinformation.ie/`, from `public/README.md`. The page is committed, so run it after every README edit and commit both files. PR CI runs `--check`, which exits 1 when the page is stale.
+
+It renders only the Markdown the README uses (headings to level 3, paragraphs, pipe tables, `-` lists with one level of nesting, links and code spans) and stops with an error on anything else, so content is never silently dropped. A relative link must point to a file under `public/`, because the site serves no directory listings; `tests/test_public_navigation.py` checks this.
+
+### Usage
+
+```bash
+uv run python scripts/build_homepage.py
+uv run python scripts/build_homepage.py --check
+```
+
 ## check_site_files.py
 
 Fails when the built `public/` tree is not fit to publish: a built FOI file, document archive or combined motions file is missing, or a file is still a Git LFS pointer. A failure prints `error:` with the reason and exits 1; otherwise it prints the total size of `public/`, for information. PR CI runs it.

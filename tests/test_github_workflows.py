@@ -21,6 +21,7 @@ def test_ci_workflow_has_lfs_checkout_and_check_sequence():
     assert "uv run pytest tests -q" in text
     assert "uv run pyright" in text
     assert "generate_pipeline_docs.py --check" in text
+    assert "build_homepage.py --check" in text
 
 
 def test_ci_workflow_runs_once_per_change_and_cancels_superseded_runs():
