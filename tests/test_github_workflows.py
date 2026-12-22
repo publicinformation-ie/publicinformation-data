@@ -112,4 +112,3 @@ def test_release_workflow_pulls_lfs_from_cache():
     assert "git lfs pull" in text
     assert text.index("git lfs pull") < text.index("run: python scripts/publish_artifacts.py")
     assert 'python scripts/publish_artifacts.py "$GITHUB_REF_NAME" --target bunny' in text
-
