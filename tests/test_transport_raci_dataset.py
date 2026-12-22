@@ -293,7 +293,7 @@ def test_catalogue_download_urls_are_versioned() -> None:
     dcat = rdflib.Namespace("http://www.w3.org/ns/dcat#")
     downloads = [str(value) for value in graph.objects(None, dcat.downloadURL)]
     access = [str(value) for value in graph.objects(None, dcat.accessURL)]
-    assert len(downloads) == 9
+    assert len(downloads) == 11
     for url in downloads:
         assert url.startswith(
             "https://data.publicinformation.ie/v0.17.0/transport-raci/"), url
@@ -679,7 +679,9 @@ def test_catalogue_json_distribution_conforms_to_schema() -> None:
     json_dists = [
         dist for dist in graph.subjects(rdflib.RDF.type, DCAT.Distribution)
         if str(next(graph.objects(dist, DCAT.mediaType), "")) ==
-        "application/json"]
+        "application/json"
+        and str(next(graph.objects(dist, DCTERMS.title), "")) ==
+        "transport-raci.json"]
     assert len(json_dists) == 1
     assert rdflib.URIRef(SCHEMA_URL) in set(
         graph.objects(json_dists[0], DCTERMS.conformsTo))

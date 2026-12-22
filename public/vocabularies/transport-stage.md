@@ -12,6 +12,8 @@ A term URI has the form `https://data.publicinformation.ie/ns/transport-stage#<n
 
 Not every term is a step in a sequence. Some are project steps. Others, such as enforcement, are continuing functions.
 
+Know these steps by other names? See the [stage crosswalk](../latest/transport-raci/stage-crosswalk.md).
+
 | Notation | Name | Function | Placement | Reason |
 |---|---|---|---|---|
 | `S1` | Policy and strategy | Policy | confirmed |  |
