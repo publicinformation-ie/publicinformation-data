@@ -3,6 +3,7 @@ import io
 import json
 import os
 import subprocess
+import threading
 import urllib.error
 from datetime import datetime, timezone
 from email.message import Message
@@ -1813,7 +1814,7 @@ def test_publish_failure_cli_exits_one_and_keeps_pending(tmp_path, capsys):
 
 @pytest.mark.parametrize("workers", [1, 4])
 def test_worker_keyboard_interrupt_stops_queued_uploads_and_next_run_repairs(
-        tmp_path, workers):
+        tmp_path, workers, monkeypatch):
     count = 30
     root = make_repo(tmp_path, {
         f"public/documents/f{i:02d}.json": f"v{i}" for i in range(count)})
@@ -1823,6 +1824,25 @@ def test_worker_keyboard_interrupt_stops_queued_uploads_and_next_run_repairs(
     assert plan.refusals == []
     zone.events.clear()
     zone.fail_put_with("documents/f00.json", KeyboardInterrupt())
+    # Real uploads are slow network calls. Hold the other uploads until the
+    # publisher has seen the interrupt and begun shutting its pool down, or
+    # they can all finish before the interrupted thread sets the stop flag.
+    shutting_down = threading.Event()
+
+    class SignallingPool(site_publish.ThreadPoolExecutor):
+        def shutdown(self, *args, **kwargs):
+            shutting_down.set()
+            super().shutdown(*args, **kwargs)
+
+    put = zone.put
+
+    def held_put(path, *args):
+        if path not in ("documents/f00.json", deploy_site.MANIFEST_PATH):
+            assert shutting_down.wait(timeout=10)
+        put(path, *args)
+
+    monkeypatch.setattr(site_publish, "ThreadPoolExecutor", SignallingPool)
+    monkeypatch.setattr(zone, "put", held_put)
     with pytest.raises(KeyboardInterrupt):
         site_publish.publish(
             plan, {"documents": zone}, purger=purger, clock=fixed_clock,
@@ -1831,9 +1851,8 @@ def test_worker_keyboard_interrupt_stops_queued_uploads_and_next_run_repairs(
     attempted = [
         p for k, p in zone.events
         if k == "put" and p != deploy_site.MANIFEST_PATH]
-    # With 4 workers the interrupt may be seen after other files start
-    # uploading, so only require that f00 was tried and at most `workers`
-    # uploads were attempted. No delete runs before uploads complete.
+    # With 4 workers other uploads may already be in flight, so only require
+    # that f00 was tried and at most `workers` uploads were attempted. No delete runs before uploads complete.
     assert "documents/f00.json" in attempted
     if workers == 1:
         assert attempted == ["documents/f00.json"]
