@@ -29,7 +29,7 @@ Run this change the same way as `finish-documents-decoupling`: Opus writes the b
 - [x] 2.3 Make `transform_motions.py` write the per-council files first, then run the build. Stamp `dct:modified` only when a per-council file changes.
 - [x] 2.4 In one PR, add the four current combined files to the built-files list and gitignore them in both folders. Run the build before publishing, status, semantics checks and tests that read them. Verify a missing file stops the publish, the dry run plans no deletions, a clean checkout passes CI, and the site differs from the baseline only in row order.
 - [x] 2.5 Document how to commit a version's combined files when a new version replaces it, with a test that a replaced version has them.
-- [ ] 2.6 Update the motions README, changelog and setup instructions. After the merge, verify all four live files match the build, and record LFS storage.
+- [x] 2.6 Update the motions README, changelog and setup instructions. After the merge, verify all four live files match the build, and record LFS storage. *2026-12-21: all four live files match the build (53,519 rows). LFS storage: 127.43 GB-hours on 2026-12-21 (about 5.31 GB averaged over the day), against 126.49 on 2026-12-20. The first full day after both merges is 2026-12-22, not yet complete when recorded.*
 
 ## Workflow follow-up
 
