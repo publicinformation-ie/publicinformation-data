@@ -361,7 +361,7 @@ uv run python scripts/deploy_site.py documents --target bunny --dry-run
 
 ## check_site_parity.py
 
-Compares two copies of the public site before a DNS switch and lists every difference.
+Compares two copies of the public site, or the live site with this checkout, and lists every difference. `deploy-bunny.yml` runs it with `--sample 100` after each publish.
 
 The reference is a base URL (`https://...`) or `build`, which reads the local `public/` tree (run `scripts/build_foi_combined.py`, `scripts/build_document_bundles.py` and `scripts/build_motions_combined.py` first if its built files are missing). The candidate must be a base URL.
 
@@ -377,7 +377,7 @@ For each site file it compares:
 
 Transient failures (network errors, 429 and 5xx) are retried, up to 3 attempts in total; a remaining network failure is reported as a difference.
 
-The output gives counts per difference kind, up to 20 paths per kind, and `Content-Type` differences grouped by file extension; with no differences it prints one line saying so. `--report FILE` also writes the report as JSON (reference, candidate, `commit`, `started_at`, `only`, `files_checked`, differences, counts and `type_counts`). `--only PREFIX` limits the check to site paths starting with `PREFIX`; `--workers N` sets parallel requests (default 8).
+The output gives counts per difference kind, up to 20 paths per kind, and `Content-Type` differences grouped by file extension; with no differences it prints one line saying so. `--report FILE` also writes the report as JSON (reference, candidate, `commit`, `started_at`, `only`, `files_checked`, differences, counts and `type_counts`). `--only PREFIX` limits the check to site paths starting with `PREFIX`; `--sample N` checks the entry points (homepage, main indexes, status) and `N` other files chosen by commit, and cannot be combined with `--only`; `--workers N` sets parallel requests (default 8).
 
 Exit codes: 0 no differences; 1 differences found; 2 usage or setup error (bad URL, `--only` matching no files, tracked files missing from disk under `public/`, cannot read `HEAD` or write the report).
 

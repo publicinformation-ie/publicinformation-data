@@ -52,3 +52,9 @@ jobs:
           BUNNY_PURGE_KEY: ${{ secrets.BUNNY_PURGE_KEY }}
           SITE_BASE_URL: ${{ vars.SITE_BASE_URL }}
         run: python scripts/deploy_site.py all --target bunny
+      # Files are already live here, so a failure is an alert, not a block. The
+      # second try allows for a purge that has not reached every edge server.
+      - name: Check a sample of the live site
+        env:
+          SITE_BASE_URL: ${{ vars.SITE_BASE_URL }}
+        run: python scripts/check_site_parity.py build "$SITE_BASE_URL" --sample 100 || { sleep 60; python scripts/check_site_parity.py build "$SITE_BASE_URL" --sample 100; }
