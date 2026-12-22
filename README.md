@@ -344,7 +344,7 @@ The canonical schema is defined in [`public/schema.sql`](public/schema.sql).
 
 ## Publishing
 
-`data.publicinformation.ie` is served by Bunny. Every push to `main`, or a manual `workflow_dispatch`, runs `deploy-bunny.yml`, which publishes `public/` to Bunny storage and purges the changed URLs. Settings, credentials and rollback are in [`HOSTING.md`](HOSTING.md). GitHub Pages no longer deploys automatically; `deploy-pages.yml` runs only on manual dispatch as a rollback until it is retired. Review the generated public-data diff before merging to `main`, since merging is what publishes. See [`AGENTS.md`](AGENTS.md#data-site-hosting) for details.
+`data.publicinformation.ie` is served by Bunny. Every push to `main`, or a manual `workflow_dispatch`, runs `deploy-bunny.yml`, which publishes `public/` to Bunny storage and purges the changed URLs. Settings, credentials and rollback are in [`HOSTING.md`](HOSTING.md). Review the generated public-data diff before merging to `main`, since merging is what publishes. See [`AGENTS.md`](AGENTS.md#data-site-hosting) for details.
 
 Hosting policy: this project prefers EU-based service providers — GitHub is a deliberate, temporary interim host. See [`AGENTS.md`](AGENTS.md#hosting--service-providers) for the full policy.
 

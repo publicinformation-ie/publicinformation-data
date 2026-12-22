@@ -55,7 +55,7 @@ https://data.publicinformation.ie/documents/<doc-slug>/sections/<chapter-slug>/<
 `bundle.tar.gz` is a gzipped tar carrying all of a document's HTML sections and
 images. One archive per document, rather than thousands of loose files, because:
 
-- Static Pages hosting serves no LFS content, and committing a 400-page
+- Static hosting serves no LFS content, and committing a 400-page
   document as ~1,100 individual objects under `public/` is hostile to both
   the repository and the build. (Originally decided for the previous host;
   the reasoning still holds.)

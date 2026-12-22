@@ -332,7 +332,7 @@ reports/               # Deep-research reports (agent-written syntheses). Inputs
 research_notes/        # Per-topic notes behind each report, one folder per report. Same status as reports/
 src/lib/               # Shared library: pipeline_runner.py, dataset_publish.py, apify_search.py, ...
 tests/                 # Root tests for scripts/ transform_*.py
-public/                # Published output, served by Bunny (deploy-bunny.yml); GitHub Pages is a manual rollback only
+public/                # Published output, served by Bunny (deploy-bunny.yml)
 ```
 
 Each step lives in `<pipeline>/steps/<step>/` with `README.md` and `process.py`; generated outputs such as `output.json`, `errors.json`, and status files are usually gitignored. Some steps define `output_schema.json`; where present, it is the validation contract. Outputs are human-readable JSON and should be reviewed rather than hand-edited.
@@ -344,8 +344,8 @@ A step's `override.json` holds manually-curated records marked `"source_method":
 ## Hosting & service providers
 
 > **Project principle: prefer EU-based service providers.** GitHub (US-based) is a
-> deliberate, temporary interim host for source control, CI and a manual Pages
-> rollback while an acceptable EU alternative is evaluated. Any replacement must keep
+> deliberate, temporary interim host for source control and CI
+> while an acceptable EU alternative is evaluated. Any replacement must keep
 > `https://data.publicinformation.ie` as the canonical base URI, so published dataset
 > identifiers do not change again.
 
@@ -353,17 +353,17 @@ UptimeRobot monitors the domain (an HTTP(s) keyword monitor on a real dataset ar
 
 ## Data site hosting
 
-`data.publicinformation.ie` is served by Bunny, from the `public/` tree published by `.github/workflows/deploy-bunny.yml` on every push to `main` and by manual dispatch. Settings, credentials and rollback are in [HOSTING.md](HOSTING.md). GitHub Pages no longer deploys automatically; `.github/workflows/deploy-pages.yml` runs only on manual dispatch as a rollback until it is retired in stage 4 of `openspec/changes/finish-documents-decoupling/`. Repo Settings → Pages must use source "GitHub Actions" with custom domain `data.publicinformation.ie`, which requires the repository to be public.
+`data.publicinformation.ie` is served by Bunny, from the `public/` tree published by `.github/workflows/deploy-bunny.yml` on every push to `main` and by manual dispatch. Settings, credentials and rollback are in [HOSTING.md](HOSTING.md).
 
 Large data files are stored with Git LFS: run `git lfs install` once per clone (`GIT_LFS_SKIP_SMUDGE=1` for code-only clones), and `git lfs pull` before running tests that read `pipelines/**/eval/input.json` (those tests fail with a JSON decode error on a pointer file). The document archive build (`scripts/build_document_bundles.py`) also needs the LFS files present and no network. CI, release and deploy workflows restore a cache of `.git/lfs/objects` keyed on the LFS file list, then run `git lfs pull`, so they download only changed objects.
 
-GitHub Pages caps a published site at 1 GB. `scripts/check_site_size.py` fails CI and the manual Pages deploy before the limit is reached, and also fails when a combined FOI form, document archive or combined motions file is missing or a file is still a Git LFS pointer. Locally, run `uv run python scripts/build_foi_combined.py && uv run python scripts/build_document_bundles.py && uv run python scripts/build_motions_combined.py && uv run python scripts/check_site_size.py` after building. The guard goes away when GitHub Pages is retired.
+`scripts/check_site_files.py` fails CI when a combined FOI form, document archive or combined motions file is missing or a file under `public/` is still a Git LFS pointer. Locally, run `uv run python scripts/build_foi_combined.py && uv run python scripts/build_document_bundles.py && uv run python scripts/build_motions_combined.py && uv run python scripts/check_site_files.py`.
 
 FOI disclosure data is ordinary git, not LFS: the per-body files `public/latest/foi-disclosures/bodies/<public_body_id>.ndjson`, `public/disclosure-files.json` and the `transform_disclosure_files` output (see `.gitattributes`; a test fails if a committed FOI file passes 45 MB). The combined JSON/CSV/JSON-LD/XLSX and `bodies/manifest.json` are gitignored and built from the per-body files by `scripts/build_foi_combined.py`, which `export_status`, the deploy workflows and CI run. Climate Action Plan annexes are a gitignored cache verified against the `sha256` in `documents.yml`.
 
-Document archives `public/documents/<doc_slug>/bundle.tar.gz` are also gitignored and built by `scripts/build_document_bundles.py` from the committed loose files and `pipelines/document_pipeline/bundle_assets/<doc_slug>/` (LFS); it needs the LFS files present and no network. A fresh checkout has no archives: tests, the size check and the publish fail naming the missing `bundle.tar.gz` and this command.
+Document archives `public/documents/<doc_slug>/bundle.tar.gz` are also gitignored and built by `scripts/build_document_bundles.py` from the committed loose files and `pipelines/document_pipeline/bundle_assets/<doc_slug>/` (LFS); it needs the LFS files present and no network. A fresh checkout has no archives: tests, the site files check and the publish fail naming the missing `bundle.tar.gz` and this command.
 
-The combined motions files `public/v3.1.0/motions/motions.csv` and `motions.jsonld` (and their `public/latest/motions/` mirrors) are gitignored for the current version and built by `scripts/build_motions_combined.py` from the committed per-council CSVs under `public/latest/motions/bodies/` (no network). A fresh checkout has none: tests, the size check and the status check fail naming the missing file and this command. A replaced version keeps its final combined files committed in LFS; the exact version-replacement steps are under "Replacing the current motions version" in [scripts/README.md](scripts/README.md#replacing-the-current-motions-version).
+The combined motions files `public/v3.1.0/motions/motions.csv` and `motions.jsonld` (and their `public/latest/motions/` mirrors) are gitignored for the current version and built by `scripts/build_motions_combined.py` from the committed per-council CSVs under `public/latest/motions/bodies/` (no network). A fresh checkout has none: tests, the site files check and the status check fail naming the missing file and this command. A replaced version keeps its final combined files committed in LFS; the exact version-replacement steps are under "Replacing the current motions version" in [scripts/README.md](scripts/README.md#replacing-the-current-motions-version).
 
 ## FOI disclosures dataset
 
@@ -390,7 +390,6 @@ For `motions`, the current version's combined `motions.csv` and `motions.jsonld`
 | Document pipeline tests | `uv run pytest pipelines/document_pipeline/tests -q` |
 | Root (transform) tests | `uv run pytest tests/ -q` |
 | Publish site to Bunny (normal manual publish) | `gh workflow run deploy-bunny.yml --ref main` |
-| Manual Pages rollback deploy (workflow_dispatch) | `gh workflow run deploy-pages.yml --ref main` (or the Actions tab → Deploy Pages → Run workflow) |
 | One-time LFS setup | `git lfs install` |
 | Build document archives (needs LFS files; no network) | `uv run python scripts/build_document_bundles.py` |
 | Build combined motions files (no network) | `uv run python scripts/build_motions_combined.py` |
