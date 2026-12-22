@@ -505,3 +505,12 @@ def test_numbering_event_counted():
     render_section([_h(1, "4.1 A", 6), _h(2, "4.1.1 B", 6)], asset_src=stub,
                    on_cleanup=lambda k, p, c: seen.append(k))
     assert "heading_renumbered" in seen
+
+
+def test_literal_less_than_or_equal_slash_text_is_kept():
+    # Marker emits "</=" unescaped; an HTML parser reads "</" + non-letter as a
+    # bogus comment and silently swallows everything up to the next ">".
+    out = sanitise_fragment(
+        "<table><tbody><tr><td>total cost </= €4,999,999.</td><td>b</td></tr></tbody></table>")
+    assert "<td>total cost &lt;/= €4,999,999.</td><td>b</td>" in out
+    assert sanitise_fragment(out) == out
