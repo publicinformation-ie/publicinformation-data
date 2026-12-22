@@ -26,7 +26,8 @@ Stages 1 to 3 are done and the change is archived; `data.publicinformation.ie` h
   - Repo side done on 2026-12-22: the workflow and the 1 GB limit are removed (the missing-file and LFS pointer checks stay, as `scripts/check_site_files.py`) and the documents are updated. Still to do: disable Pages in the repo settings, and verify the next live publish.
 - [x] 4.3 Write failing tests, then generate `public/index.html` from `public/README.md` in place of the redirect, with a check that it is current. Update `tests/test_public_navigation.py`. Verify the root URL returns 200 with every dataset, the documents index and the guides, every link on it resolves, and nothing redirects to github.com.
   - Done locally on 2026-12-22 (`scripts/build_homepage.py`; links checked against `public/`). The live check of the root URL happens after merge.
-- [ ] 4.4 **(owner)** Publish once from a local machine by following `HOSTING.md`. Verify it makes no writes when the commit is already live.
+- [x] 4.4 **(owner)** Publish once from a local machine by following `HOSTING.md`. Verify it makes no writes when the commit is already live.
+  - Done by the owner on 2026-12-22 at commit e5aefd6c, already live: 3221 files unchanged, 0 uploaded, 0 deleted. A run with no changes does not use the purge key, so the key was not tested by hand.
 
 ## 5. Draw the boundary
 
