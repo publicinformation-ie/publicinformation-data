@@ -1,0 +1,45 @@
+framework_id,term_id,label,kind,source_ref,sort_order
+taf,stage-1,Stage 1 Proposal Initiation,stage,Section 2.3.2,1
+taf,stage-2,Stage 2 Strategic Assessment and Preliminary Business Case,stage,Section 2.3.2,2
+taf,stage-3,Stage 3 Detailed Business Case,stage,Section 2.3.2,3
+taf,stage-4,Stage 4 Final Business Case,stage,Section 2.3.2,4
+taf,stage-5,Stage 5 Implementation,stage,Section 2.3.2,5
+taf,stage-6,Stage 6 Post Completion Review,stage,Section 2.3.2,6
+taf,stage-7,Stage 7 Ex-post Evaluation,stage,Section 2.3.2,7
+taf,ag1,Approval Gate 1: Approval in Principle,approval gate,Section 2.1.3,8
+taf,ag2,Approval Gate 2: Pre-Tender Approval,approval gate,Section 2.1.3,9
+taf,ag3,Approval Gate 3: Approval to Proceed,approval gate,Section 2.1.3,10
+nta-pag,phase-1,Phase 1: Scope and Purpose,phase,Section 5,1
+nta-pag,phase-2,Phase 2: Concept Development and Option Selection,phase,Section 6,2
+nta-pag,phase-3,Phase 3: Preliminary Design,phase,Section 7,3
+nta-pag,phase-4,Phase 4: Statutory Processes,phase,Section 8,4
+nta-pag,phase-5,Phase 5: Detailed Design and Procurement,phase,Section 9,5
+nta-pag,phase-6,Phase 6: Construction and Implementation,phase,Section 10,6
+nta-pag,phase-7,Phase 7: Close-out and Review,phase,Section 11,7
+nta-pag,gateway-1,Gateway 1,gateway,Section 12,8
+nta-pag,gateway-2,Gateway 2,gateway,Section 12,9
+nta-pag,gateway-3,Gateway 3,gateway,Section 12,10
+nta-pag,gateway-4,Gateway 4,gateway,Section 12,11
+nta-pag,gateway-5,Gateway 5,gateway,Section 12,12
+nta-pag,gateway-5a,Gateway 5A,gateway,Section 12,13
+nta-pag,gateway-5b,Gateway 5B,gateway,Section 12,14
+nta-pag,gateway-6,Gateway 6,gateway,Section 12,15
+nta-pag,gateway-7,Gateway 7,gateway,Section 12,16
+nta-pag,gateway-7a,Gateway 7A,gateway,Section 12,17
+nta-pag,gateway-7b,Gateway 7B,gateway,Section 12,18
+oc4ids,identification,Identification,status,ProjectStatus codelist,1
+oc4ids,preparation,Preparation,status,ProjectStatus codelist,2
+oc4ids,implementation,Implementation,status,ProjectStatus codelist,3
+oc4ids,completion,Completion,status,ProjectStatus codelist,4
+oc4ids,maintenance,Maintenance,status,ProjectStatus codelist,5
+oc4ids,decommissioning,Decommissioning,status,ProjectStatus codelist,6
+oc4ids,decommissioned,Decommissioned,status,ProjectStatus codelist,7
+oc4ids,cancelled,Cancelled,status,ProjectStatus codelist,8
+lga-sch15,item-1,"Decision on an application for a permission, approval, permit, consent, certificate, licence or other form of statutory authorisation",item,"Schedule 15, item 1",1
+lga-sch15,item-2,Statutory notice requiring compliance with an enactment,item,"Schedule 15, item 2",2
+lga-sch15,item-3,Decision to take legal proceedings,item,"Schedule 15, item 3",3
+lga-sch15,item-4,"Acquisition or disposal of land, or an agreement on its use",item,"Schedule 15, item 4",4
+lga-sch15,item-5,Letting of a dwelling,item,"Schedule 15, item 5",5
+lga-sch15,item-6,Acceptance of a tender,item,"Schedule 15, item 6",6
+lga-sch15,item-7,"Award of grants, loans or other financial assistance",item,"Schedule 15, item 7",7
+lga-sch15,item-8,Appointment of staff,item,"Schedule 15, item 8",8

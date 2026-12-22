@@ -1,0 +1,8 @@
+function_id,name,definition,sort_order
+policy,Policy,"Setting goals, objectives and targets for a subject, nationally or locally.",1
+planning,Planning,Turning policy into plans and programmes: identifying needs and setting priorities and timetables.,2
+funding,Budget and funding,"Providing, allocating or securing the money for an activity.",3
+regulation,Regulation,"Making rules and standards, and deciding permissions, consents and licences under them.",4
+implementation,Implementation,"Doing the work: designing, procuring and delivering works or services.",5
+operation-maintenance,Operation and maintenance,Running an asset or service day to day and keeping it in working order.,6
+monitoring-evaluation,Monitoring and evaluation,"Checking progress, results and compliance, and reporting on them.",7
