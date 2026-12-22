@@ -355,6 +355,8 @@ UptimeRobot monitors the domain (an HTTP(s) keyword monitor on a real dataset ar
 
 `data.publicinformation.ie` is served by Bunny, from the `public/` tree published by `.github/workflows/deploy-bunny.yml` on every push to `main` and by manual dispatch. Settings, credentials and rollback are in [HOSTING.md](HOSTING.md).
 
+The homepage `public/index.html` is generated from `public/README.md` and committed. After any edit to that README, run `uv run python scripts/build_homepage.py` and commit both files; CI fails when the page is stale.
+
 Large data files are stored with Git LFS: run `git lfs install` once per clone (`GIT_LFS_SKIP_SMUDGE=1` for code-only clones), and `git lfs pull` before running tests that read `pipelines/**/eval/input.json` (those tests fail with a JSON decode error on a pointer file). The document archive build (`scripts/build_document_bundles.py`) also needs the LFS files present and no network. CI, release and deploy workflows restore a cache of `.git/lfs/objects` keyed on the LFS file list, then run `git lfs pull`, so they download only changed objects.
 
 `scripts/check_site_files.py` fails CI when a combined FOI form, document archive or combined motions file is missing or a file under `public/` is still a Git LFS pointer. Locally, run `uv run python scripts/build_foi_combined.py && uv run python scripts/build_document_bundles.py && uv run python scripts/build_motions_combined.py && uv run python scripts/check_site_files.py`.

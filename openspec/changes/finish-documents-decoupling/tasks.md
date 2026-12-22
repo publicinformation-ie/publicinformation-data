@@ -23,7 +23,9 @@ Stages 1 to 3 are done and the change is archived; `data.publicinformation.ie` h
   - Parity evidence on 2026-12-22: `scripts/check_site_parity.py build https://data.publicinformation.ie` at commit 272646b2 found no differences across 3194 files.
   - Monitors: the UptimeRobot monitors were confirmed green on 2026-12-21.
 - [ ] 4.2 Remove `deploy-pages.yml` and the size guard, and disable Pages in the repo settings. Update `README.md`, `AGENTS.md`, `document-bundle-contract.md` section 2, `HOSTING.md` and `public/CHANGELOG.md`. Verify no current document says the site is served by GitHub Pages, and that the next merge publishes correctly.
-- [ ] 4.3 Write failing tests, then generate `public/index.html` from `public/README.md` in place of the redirect, with a check that it is current. Update `tests/test_public_navigation.py`. Verify the root URL returns 200 with every dataset, the documents index and the guides, every link on it resolves, and nothing redirects to github.com.
+  - Repo side done on 2026-12-22: the workflow and the 1 GB limit are removed (the missing-file and LFS pointer checks stay, as `scripts/check_site_files.py`) and the documents are updated. Still to do: disable Pages in the repo settings, and verify the next live publish.
+- [x] 4.3 Write failing tests, then generate `public/index.html` from `public/README.md` in place of the redirect, with a check that it is current. Update `tests/test_public_navigation.py`. Verify the root URL returns 200 with every dataset, the documents index and the guides, every link on it resolves, and nothing redirects to github.com.
+  - Done locally on 2026-12-22 (`scripts/build_homepage.py`; links checked against `public/`). The live check of the root URL happens after merge.
 - [ ] 4.4 **(owner)** Publish once from a local machine by following `HOSTING.md`. Verify it makes no writes when the commit is already live.
 
 ## 5. Draw the boundary

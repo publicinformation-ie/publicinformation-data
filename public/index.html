@@ -2,11 +2,84 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="refresh" content="0; url=https://github.com/publicinformation-ie/publicinformation-data/blob/main/public/README.md">
-<link rel="canonical" href="https://github.com/publicinformation-ie/publicinformation-data/blob/main/public/README.md">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>PublicInformation.ie Open Data</title>
+<link rel="canonical" href="https://data.publicinformation.ie/">
+<style>
+:root { color-scheme: light dark; }
+body { margin: 0; font-family: system-ui, sans-serif; line-height: 1.5; }
+main { max-width: 52rem; margin: 0 auto; padding: 1rem; overflow-wrap: break-word; }
+code { overflow-wrap: anywhere; }
+table { border-collapse: collapse; width: 100%; }
+th, td { border: 1px solid GrayText; padding: 0.4rem 0.6rem; text-align: left; vertical-align: top; }
+</style>
 </head>
 <body>
-<p>Redirecting to the <a href="https://github.com/publicinformation-ie/publicinformation-data/blob/main/public/README.md">PublicInformation.ie data hub</a>.</p>
+<!-- Generated from README.md by scripts/build_homepage.py. Do not edit. -->
+<main>
+<h1>PublicInformation.ie Open Data</h1>
+<p>Open data on Irish public bodies and how they handle Freedom of Information
+requests, extracted from thousands of public bodies&#x27; own published records.</p>
+<p>The same files are served programmatically at
+<code>https://data.publicinformation.ie/…</code> — every relative link below works both
+there and in the GitHub repository.</p>
+<h2>Datasets</h2>
+<table>
+<thead>
+<tr><th scope="col">Dataset</th><th scope="col">Contents</th></tr>
+</thead>
+<tbody>
+<tr><td><a href="latest/public-bodies/README.md">Public Bodies</a></td><td>Every public body in Ireland: its name, whether it handles FOI requests, and its FOI contact email.</td></tr>
+<tr><td><a href="latest/foi-disclosures/README.md">FOI Disclosures</a></td><td>Records of information already released under FOI: what was asked, who asked, when, and the outcome.</td></tr>
+<tr><td><a href="latest/foi-request-files/README.md">FOI Request Files</a></td><td>The original source documents each disclosure record came from.</td></tr>
+<tr><td><a href="latest/who-does-what/README.md">Who Does What</a></td><td>Links from each public body to its page on the Government&#x27;s &quot;Who Does What&quot; directory.</td></tr>
+<tr><td><a href="latest/data-gov-ie-links/README.md">data.gov.ie Links</a></td><td>Links from each public body to its organisation page on data.gov.ie, Ireland&#x27;s open data portal.</td></tr>
+<tr><td><a href="latest/datacatalogue-gov-ie-links/README.md">datacatalogue.gov.ie Links</a></td><td>Links from each public body to its organisation page on datacatalogue.gov.ie, the Public Service Data Catalogue of the data public sector bodies hold.</td></tr>
+<tr><td><a href="latest/lobbying-ie-links/README.md">lobbying.ie Links</a></td><td>Links from each public body to its page on lobbying.ie, Ireland&#x27;s Register of Lobbying.</td></tr>
+<tr><td><a href="latest/consultation-feeds/README.md">Consultation Feeds</a></td><td>Links from each local authority to its RSS feed of open and upcoming public consultations, where it publishes one.</td></tr>
+<tr><td><a href="latest/staff-numbers/README.md">Staff Numbers</a></td><td>Full-time-equivalent staff numbers for public bodies in the latest reported quarter, from the Department of Public Expenditure&#x27;s public service numbers file.</td></tr>
+<tr><td><a href="latest/public-body-actions/README.md">Public Body Actions</a></td><td>The published commitments (&quot;actions&quot;) of public bodies, taken from their strategy and action-plan documents, with status updates from later progress reports.</td></tr>
+<tr><td><a href="latest/motions/README.md">Motions</a></td><td>Motions moved at meetings of Irish local authorities, from the authorities&#x27; published meeting minutes.</td></tr>
+<tr><td><a href="latest/spc-meetings/README.md">SPC Meetings</a></td><td>Strategic Policy Committee meetings of three county councils, February 2025 to May 2026: Meath County Council (Transportation and Urban Regeneration), Kildare County Council (Transport, Mobility and Open Spaces) and Westmeath County Council (Planning, Regeneration &amp; Transportation): attendance, agenda items with COFOG 1999 topics, official decisions as verbatim quotes, and the minutes rendered verbatim as Markdown.</td></tr>
+<tr><td><a href="latest/transport-policies/README.md">Transport Policies</a></td><td>The 31 transport policies, strategies and codes of practice that define the transport document corpus, with links to their curated PDFs (see the Documents dataset&#x27;s <code>index.json</code> for which are published).</td></tr>
+<tr><td><a href="latest/transport-raci/README.md">Transport RACI</a></td><td>Who is Responsible, Accountable, Consulted and Informed for local transport activities and lifecycle stages, analysed for Meath County Council. Includes the <a href="vocabularies/transport-stage.md">transport stage</a>, <a href="vocabularies/transport-activity.md">transport activity</a>, <a href="vocabularies/transport-raci-party.md">party</a> and <a href="vocabularies/raci-evidence-level.md">evidence level</a> vocabularies, the <a href="vocabularies/management-function.md">management function</a> vocabulary that places each stage, and a <a href="latest/transport-raci/stage-crosswalk.md">stage crosswalk</a> from other frameworks&#x27; terms.</td></tr>
+<tr><td><a href="latest/active-travel-allocations/README.md">Active Travel Allocations</a></td><td>Every project the National Transport Authority allocated Active Travel Investment Grant money to between 2022 and 2026: the recipient, the project&#x27;s code and name, and the amount in euro.</td></tr>
+<tr><td><a href="https://data.publicinformation.ie/documents/index.json">Documents</a></td><td>HTML bundles for the curated policy PDFs that convert fully; documents that do not, or are held back, are listed under <code>failed</code> in <code>index.json</code>. Each document is linked to its policy by <code>policy_id</code> and <code>policy_role</code>.</td></tr>
+</tbody>
+</table>
+<h2>Guides</h2>
+<ul>
+<li><a href="GET_THE_DATA.md">Get the Data</a> — spreadsheet-ready downloads, no technical background needed.</li>
+<li><a href="QUICKSTART.md">Developer Quickstart</a> — a runnable code example to fetch and use the data programmatically.</li>
+<li><a href="DATA_QUALITY.md">Data Quality</a> — how extraction quality is tracked, and how to report or fix an issue.</li>
+</ul>
+<h2>Raw pipeline outputs</h2>
+<p>Machine-readable dumps of the pipeline&#x27;s working state, for debugging and
+provenance rather than everyday use:</p>
+<ul>
+<li><a href="https://data.publicinformation.ie/pipeline-data.json">pipeline-data.json</a> — per-body processing status.</li>
+<li><a href="https://data.publicinformation.ie/foi-disclosures.json">foi-disclosures.json</a> — disclosure records (built from the per-body files under <code>latest/foi-disclosures/bodies/</code>, not committed; see the <a href="latest/foi-disclosures/README.md">dataset README</a>).</li>
+<li><a href="https://data.publicinformation.ie/disclosure-files.json">disclosure-files.json</a> — source documents discovered and processed.</li>
+<li><a href="https://data.publicinformation.ie/topics.json">topics.json</a> — generated disclosure topics.</li>
+</ul>
+<h2>Technical reference</h2>
+<ul>
+<li><a href="https://github.com/publicinformation-ie/publicinformation-data/tree/main/public/catalog">catalog/</a> — DCAT dataset descriptions.</li>
+<li><a href="https://github.com/publicinformation-ie/publicinformation-data/tree/main/public/schemas">schemas/</a> — JSON schemas for the datasets.</li>
+<li><a href="https://data.publicinformation.ie/vocabularies/registry.json">vocabularies/</a> — controlled vocabularies and term URIs:
+<ul>
+<li><a href="vocabularies/cofog-1999.md">COFOG 1999</a> — the UN&#x27;s Classification of the Functions of Government (1999 edition), used for SPC agenda-item topics. Published as JSON, CSV and SKOS Turtle, with terms resolvable under <code>https://data.publicinformation.ie/ns/cofog#&lt;code&gt;</code>.</li>
+<li><a href="vocabularies/cofog-1999-x-transport.md">COFOG 1999 level 4 extension: transport</a> — project-defined terms beneath COFOG classes, carrying the transport RACI&#x27;s level 4 groupings. Not official COFOG; the official vocabulary above is unchanged.</li>
+</ul>
+</li>
+<li><a href="CHANGELOG.md">CHANGELOG.md</a> — release history.</li>
+<li><a href="LICENSE">LICENSE</a> — licence terms.</li>
+</ul>
+<h2><code>latest/</code> vs versioned snapshots</h2>
+<p><code>latest/&lt;dataset&gt;/</code> always points at the newest release — use it for a stable
+URL that never breaks. A versioned path like <code>v2.0.0/public-bodies/</code> is a
+pinned reference — use it when you need to guarantee you&#x27;re always reading
+exactly the same bytes, regardless of future releases.</p>
+</main>
 </body>
 </html>
