@@ -3,7 +3,6 @@ name: Deploy Bunny
 on:
   push:
     branches: [main]
-    paths: ["public/**"]
   workflow_dispatch:
 
 permissions:
