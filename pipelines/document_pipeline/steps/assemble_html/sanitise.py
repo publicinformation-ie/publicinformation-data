@@ -16,7 +16,7 @@ from html.parser import HTMLParser
 import nh3
 
 from steps.assemble_html import repair as _repair
-from steps.assemble_html.cut import html_text, is_heading
+from steps.assemble_html.cut import escape_bogus_end_tags, html_text, is_heading
 
 ALLOWED_TAGS = frozenset({
     "h2", "h3", "h4", "p", "ul", "ol", "li", "table", "caption", "thead", "tbody",
@@ -159,7 +159,7 @@ def _parse(html: str) -> Node:
 
 def _nh3(html: str) -> str:
     return nh3.clean(
-        html or "",
+        escape_bogus_end_tags(html or ""),
         tags=set(_PRE_TAGS),
         attributes={k: set(v) for k, v in _NH3_ATTRIBUTES.items()},
         attribute_filter=_attribute_filter,
