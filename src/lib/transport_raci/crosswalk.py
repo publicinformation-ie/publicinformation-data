@@ -210,6 +210,8 @@ def validate_crosswalk(
         if not key or key in framework_ids:
             add(table, key, "framework_id is blank or duplicate")
         framework_ids.add(key)
+        if not crosswalk.terms_for(key):
+            add(table, key, "framework has no terms")
         for name in ("name", "edition", "publisher", "scope_note"):
             if not getattr(framework, name):
                 add(table, key, f"{name} is required")
