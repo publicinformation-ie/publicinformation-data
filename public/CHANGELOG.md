@@ -4,6 +4,15 @@ All notable changes to the Public Bodies dataset will be documented in this file
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
+## [transport-raci 0.17.0] - 2026-12-22
+
+Additive change. No row, assignment, role, source or stage definition changed, and existing CSV columns are unchanged.
+
+### Added
+- The `management-function` vocabulary: seven functions, with its resolver page.
+- A function placement on each of the 20 stages: `function`, `function_uri`, `function_status` and `function_reason` in the stage JSON, `skos:broader` or `skos:related` links and a scope note in the Turtle, and columns on the stage pages.
+- The stage crosswalk from four outside frameworks: `stage-crosswalk.csv`, `stage-crosswalk.csv-metadata.json`, `stage-crosswalk.json` and `stage-crosswalk.md`.
+
 ## [motions 3.1.0] - 2026-12-21 (built combined files, row order)
 
 Content change to the combined files only. `owl:versionInfo` stays 3.1.0: no schema change, and no row, field value, identifier or count changed.

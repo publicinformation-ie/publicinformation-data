@@ -361,6 +361,18 @@ Scheme `foi-scope`, [https://data.publicinformation.ie/ns/foi](https://data.publ
 - **Full FOI Applicability** (`FullScope`): Body is subject to the FOI Act 2014 <https://data.publicinformation.ie/ns/foi#FullScope>
 - **No FOI Applicability** (`NoScope`): Body is not subject to the FOI Act <https://data.publicinformation.ie/ns/foi#NoScope>
 
+### Management functions
+
+Scheme `management-function`, [https://data.publicinformation.ie/ns/management-function](https://data.publicinformation.ie/ns/management-function), status active.
+
+- **Policy** (`policy`): Setting goals, objectives and targets for a subject, nationally or locally. <https://data.publicinformation.ie/ns/management-function#policy>
+- **Planning** (`planning`): Turning policy into plans and programmes: identifying needs and setting priorities and timetables. <https://data.publicinformation.ie/ns/management-function#planning>
+- **Budget and funding** (`funding`): Providing, allocating or securing the money for an activity. <https://data.publicinformation.ie/ns/management-function#funding>
+- **Regulation** (`regulation`): Making rules and standards, and deciding permissions, consents and licences under them. <https://data.publicinformation.ie/ns/management-function#regulation>
+- **Implementation** (`implementation`): Doing the work: designing, procuring and delivering works or services. <https://data.publicinformation.ie/ns/management-function#implementation>
+- **Operation and maintenance** (`operation-maintenance`): Running an asset or service day to day and keeping it in working order. <https://data.publicinformation.ie/ns/management-function#operation-maintenance>
+- **Monitoring and evaluation** (`monitoring-evaluation`): Checking progress, results and compliance, and reporting on them. <https://data.publicinformation.ie/ns/management-function#monitoring-evaluation>
+
 ### Missingness and coverage states
 
 Scheme `missingness`, [https://data.publicinformation.ie/ns/missingness](https://data.publicinformation.ie/ns/missingness), status active.

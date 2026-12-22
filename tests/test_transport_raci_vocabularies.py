@@ -19,6 +19,7 @@ VOCABULARIES = [
     "transport-activity",
     "transport-raci-party",
     "raci-evidence-level",
+    "management-function",
 ]
 STAGES = [
     "S1", "S2", "S3", "S4", "S5", "S5G", "S6", "S7a", "S7b", "S7c",
@@ -191,8 +192,8 @@ def test_check_detects_a_hand_edit(tmp_path: Path, monkeypatch) -> None:
     shutil.copytree(REPO / "public" / "ns", tmp_path / "ns")
     shutil.copytree(REPO / "public" / "latest" / "transport-raci",
                     tmp_path / "latest" / "transport-raci")
-    shutil.copytree(REPO / "public" / "v0.16.0" / "transport-raci",
-                    tmp_path / "v0.16.0" / "transport-raci")
+    shutil.copytree(REPO / "public" / "v0.17.0" / "transport-raci",
+                    tmp_path / "v0.17.0" / "transport-raci")
     shutil.copytree(REPO / "public" / "catalog", tmp_path / "catalog")
     shutil.copytree(REPO / "public" / "schemas", tmp_path / "schemas")
     versions = generator.released_versions()
@@ -202,7 +203,7 @@ def test_check_detects_a_hand_edit(tmp_path: Path, monkeypatch) -> None:
         "VOCAB_DIR": tmp_path / "vocabularies",
         "NS_DIR": tmp_path / "ns",
         "LATEST_DIR": tmp_path / "latest" / "transport-raci",
-        "VERSION_DIR": tmp_path / "v0.16.0" / "transport-raci",
+        "VERSION_DIR": tmp_path / "v0.17.0" / "transport-raci",
         "CATALOG": tmp_path / "catalog" / "dataset-transport-raci.ttl",
         "SCHEMA_PATH": tmp_path / "schemas" / "transport-raci.schema.json",
     }.items():
@@ -254,3 +255,58 @@ def test_validation_failure_writes_nothing(monkeypatch) -> None:
                         lambda *args: calls.append("build") or {})
     assert generator.main([]) == 1
     assert calls == []
+
+
+FUNCTION = f"{BASE}/management-function"
+
+
+def stage_graph():
+    rdflib = pytest.importorskip("rdflib")
+    return rdflib, rdflib.Graph().parse(VOCAB / "transport-stage.ttl", format="turtle")
+
+
+@pytest.mark.parametrize("stage, broader, related", [
+    ("S1", {f"{FUNCTION}#policy"}, set()),
+    ("S14", set(), {f"{FUNCTION}#regulation"}),
+    ("S5G", set(), set()),
+])
+def test_stage_placement_follows_its_status(stage, broader, related) -> None:
+    rdflib, graph = stage_graph()
+    from rdflib.namespace import SKOS
+    subject = rdflib.URIRef(f"{BASE}/transport-stage#{stage}")
+    assert {str(o) for o in graph.objects(subject, SKOS.broader)} == broader
+    assert {str(o) for o in graph.objects(subject, SKOS.related)} == related
+
+
+def test_stage_json_carries_the_placement() -> None:
+    payload = json.loads((VOCAB / "transport-stage.json").read_text(encoding="utf-8"))
+    stages = {c["notation"]: c for c in payload["concepts"]}
+    assert stages["S14"]["function"] == "regulation"
+    assert stages["S14"]["function_uri"] == f"{FUNCTION}#regulation"
+    assert stages["S14"]["function_status"] == "candidate"
+    assert stages["S14"]["function_reason"]
+    assert stages["S5G"]["function"] is None and stages["S5G"]["function_uri"] is None
+
+
+def test_stage_pages_show_status_and_reason() -> None:
+    for text in ((VOCAB / "transport-stage.md").read_text(encoding="utf-8"),
+                 (NS / "transport-stage" / "index.html").read_text(encoding="utf-8")):
+        row = next(line for line in text.splitlines()
+                   if "S14" in line and "Enforcement" in line)
+        assert "Regulation" in row and "candidate" in row and "monitoring" in row
+        assert "not every term is a step in a sequence" in text.lower()
+
+
+def test_function_pages_deny_official_standing() -> None:
+    for path in (VOCAB / "management-function.md",
+                 NS / "management-function" / "index.html"):
+        text = path.read_text(encoding="utf-8")
+        assert "a published framework, not an official standard" in text
+        assert "10.4324/9781315620947" in text
+
+
+def test_stage_json_adds_only_the_four_placement_fields() -> None:
+    payload = json.loads((VOCAB / "transport-stage.json").read_text(encoding="utf-8"))
+    assert set(payload["concepts"][0]) == {
+        "uri", "notation", "name", "description", "sort_order", "function",
+        "function_uri", "function_status", "function_reason"}

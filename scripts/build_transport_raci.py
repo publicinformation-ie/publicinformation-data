@@ -13,7 +13,9 @@ One generator writes every published output from the committed master under
     public/vocabularies/transport-raci-party.{json,csv,csv-metadata.json,ttl,md}
     public/vocabularies/raci-evidence-level.{json,csv,csv-metadata.json,ttl,md}
     public/ns/<vocabulary>/index.html
-    public/latest/transport-raci/ and public/v0.10.0/transport-raci/
+    public/vocabularies/management-function.{json,csv,csv-metadata.json,ttl,md}
+    public/latest/transport-raci/ and public/v<VERSION>/transport-raci/,
+        including stage-crosswalk.{csv,csv-metadata.json,json,md}
     public/catalog/dataset-transport-raci.ttl
 
 Validation is fail closed: the generator validates the master, checks the leak
@@ -47,6 +49,17 @@ from src.lib.transport_raci import (  # noqa: E402
     load_master,
     validate,
 )
+from src.lib.transport_raci.crosswalk import (  # noqa: E402
+    Crosswalk,
+    load_crosswalk,
+    validate_crosswalk,
+)
+from src.lib.transport_raci.crosswalk_publish import (  # noqa: E402
+    CROSSWALK_FIELDS,
+    crosswalk_json,
+    crosswalk_markdown,
+    crosswalk_rows,
+)
 from src.lib.transport_raci.validate import (  # noqa: E402
     ACTIVITY_STATUSES,
     COFOG_PATH,
@@ -63,7 +76,7 @@ from src.lib.transport_raci.model import (  # noqa: E402
     Party,
 )
 
-VERSION = "0.16.0"
+VERSION = "0.17.0"
 BASE = "https://data.publicinformation.ie"
 NS = f"{BASE}/ns"
 LICENSE = "https://creativecommons.org/licenses/by/4.0/"
@@ -114,6 +127,20 @@ VOCABULARIES = {
     "transport-activity": "Transport activities and L4 groupings",
     "transport-raci-party": "Transport RACI parties",
     "raci-evidence-level": "RACI evidence levels",
+    "management-function": "Management functions",
+}
+
+FUNCTION_SOURCE = "https://doi.org/10.4324/9781315620947"
+SCHEME_NOTES = {
+    "transport-stage": (
+        "Not every term is a step in a sequence. Some are project steps. "
+        "Others, such as enforcement, are continuing functions."),
+    "management-function": (
+        "These seven functions come from a published framework, not an "
+        "official standard: Ferrazzi and Rohdewohld, Emerging Practices in "
+        "Intergovernmental Functional Assignment (2017), Table 4.1, adapted "
+        f"there from GTZ (2009), {FUNCTION_SOURCE}. The definitions are "
+        "written by PublicInformation.ie."),
 }
 
 TABLE_DOCS = {
@@ -125,6 +152,9 @@ TABLE_DOCS = {
     "boundary-rules": "The boundary rules used to allocate decisions to stages.",
     "rows": "Every activity × stage row with its coverage state.",
     "raci-wide": "A generated reading view, one line per assignment.",
+    "stage-crosswalk": (
+        "One line per link between a term in an outside framework and a "
+        "lifecycle stage, including terms with no equivalent."),
 }
 
 NO_LOCAL_AUTHORITY_ROLE_DOC = (
@@ -286,6 +316,38 @@ COLUMN_DOCS: dict[str, dict[str, dict[str, Any]]] = {
         "no_local_authority_role": _doc(
             NO_LOCAL_AUTHORITY_ROLE_DOC, "boolean", null="unknown"),
     },
+    "stage-crosswalk": {
+        "crosswalk_id": _doc(
+            "Identifier of the line: the framework ID and term ID joined by a "
+            "full stop, then a tilde and the stage ID, or none.",
+            required=True),
+        "framework_id": _doc("ID of the outside framework.", required=True),
+        "framework": _doc("Name of the outside framework.", required=True),
+        "edition": _doc("Edition of the framework that was checked.",
+                        required=True),
+        "term_id": _doc("ID of the term within its framework.", required=True),
+        "term": _doc(
+            "The term, following the framework's wording. Some are shortened; "
+            "source_ref gives the full text.", required=True),
+        "term_kind": _doc(
+            "What sort of term it is in its framework, for example stage, "
+            "gateway or status.", required=True),
+        "comparison": _doc(
+            "Their term against ours: same, wider, narrower, overlaps or "
+            "none.", required=True),
+        "stage_id": _doc(
+            "ID of the matching lifecycle stage. Empty when there is no "
+            "equivalent."),
+        "stage": _doc(
+            "Plain name of the matching stage. Empty when there is no "
+            "equivalent."),
+        "stage_uri": _doc(
+            "URI of the matching stage in the transport-stage vocabulary. "
+            "Empty when there is no equivalent.", "uri"),
+        "source_ref": _doc("Where the term appears in the framework.",
+                           required=True),
+        "note": _doc("Note on the link. Empty when there is none."),
+    },
 }
 
 FOREIGN_KEYS = {
@@ -301,7 +363,7 @@ FOREIGN_KEYS = {
 
 DATASET_TABLES = [
     "assignments", "assignment-roles", "assignment-sources", "variants",
-    "sources", "boundary-rules", "rows", "raci-wide",
+    "sources", "boundary-rules", "rows", "raci-wide", "stage-crosswalk",
 ]
 
 
@@ -378,8 +440,9 @@ def turtle_string(value: str) -> str:
             .replace("\r", " ").replace("\n", " "))
 
 
-def terms_for(master: Master) -> dict[str, list[dict[str, Any]]]:
-    """The four vocabularies as concept dicts."""
+def terms_for(
+        master: Master, crosswalk: Crosswalk) -> dict[str, list[dict[str, Any]]]:
+    """The five vocabularies as concept dicts."""
     groupings = master.groupings
     grouping_links: dict[str, list] = {}
     for link in master.activity_groupings:
@@ -388,15 +451,33 @@ def terms_for(master: Master) -> dict[str, list[dict[str, Any]]]:
     for row in master.activity_cofog:
         cofog_rows.setdefault(row.activity_id, []).append(row)
 
-    stage_terms = [
-        {
+    placements = crosswalk.placement_by_stage()
+    stage_terms = []
+    for stage in master.stages:
+        placement = placements[stage.stage_id]
+        function = placement.function_id or None
+        stage_terms.append({
             "uri": f"{NS}/transport-stage#{stage.stage_id}",
             "notation": stage.stage_id,
             "name": stage.public_name,
             "description": stage.public_definition,
             "sort_order": stage.sort_order,
+            "function": function,
+            "function_uri": (
+                f"{NS}/management-function#{function}" if function else None),
+            "function_status": placement.status,
+            "function_reason": placement.reason,
+        })
+
+    function_terms = [
+        {
+            "uri": f"{NS}/management-function#{item.function_id}",
+            "notation": item.function_id,
+            "name": item.name,
+            "description": item.definition,
+            "sort_order": item.sort_order,
         }
-        for stage in master.stages
+        for item in sorted(crosswalk.functions, key=lambda f: f.sort_order)
     ]
 
     grouping_terms = [
@@ -488,6 +569,7 @@ def terms_for(master: Master) -> dict[str, list[dict[str, Any]]]:
         "transport-activity": grouping_terms + activity_terms,
         "transport-raci-party": party_terms,
         "raci-evidence-level": evidence_terms,
+        "management-function": function_terms,
     }
 
 
@@ -495,9 +577,12 @@ def terms_for(master: Master) -> dict[str, list[dict[str, Any]]]:
 # Vocabularies
 
 
-def build_vocabularies(master: Master) -> dict[Path, bytes]:
+def build_vocabularies(
+        master: Master, crosswalk: Crosswalk) -> dict[Path, bytes]:
     outputs: dict[Path, bytes] = {}
-    terms = terms_for(master)
+    terms = terms_for(master, crosswalk)
+    function_names = {item.function_id: item.name
+                      for item in crosswalk.functions}
     for name, concepts in terms.items():
         title = VOCABULARIES[name]
         namespace = f"{NS}/{name}"
@@ -522,9 +607,9 @@ def build_vocabularies(master: Master) -> dict[Path, bytes]:
         outputs[VOCAB_DIR / f"{name}.ttl"] = build_turtle(
             name, title, concepts).encode("utf-8")
         outputs[VOCAB_DIR / f"{name}.md"] = vocabulary_readme(
-            name, title, namespace, concepts).encode("utf-8")
+            name, title, namespace, concepts, function_names).encode("utf-8")
         outputs[NS_DIR / name / "index.html"] = resolver_page(
-            name, title, namespace, concepts).encode("utf-8")
+            name, title, namespace, concepts, function_names).encode("utf-8")
     return outputs
 
 
@@ -542,6 +627,10 @@ def build_turtle(name: str, title: str, concepts: list[dict[str, Any]]) -> str:
         f'    dct:title "{turtle_string(title)}"@en ;',
         f"    dct:license <{LICENSE}> ;",
         f'    owl:versionInfo "{VERSION}" ;',
+        *([f'    skos:note "{turtle_string(SCHEME_NOTES[name])}"@en ;']
+          if name in SCHEME_NOTES else []),
+        *([f"    dct:source <{FUNCTION_SOURCE}> ;"]
+          if name == "management-function" else []),
         "    skos:hasTopConcept "
         + ", ".join(f"<{concept['uri']}>" for concept in top) + " .",
         "",
@@ -552,7 +641,17 @@ def build_turtle(name: str, title: str, concepts: list[dict[str, Any]]) -> str:
             f'    skos:prefLabel "{turtle_string(concept["name"])}"@en',
             f'    skos:definition "{turtle_string(concept["description"])}"@en',
         ]
-        if name == "transport-activity":
+        if name == "transport-stage":
+            status = concept["function_status"]
+            if concept["function_uri"]:
+                predicate = ("skos:broader" if status == "confirmed"
+                             else "skos:related")
+                predicates.append(
+                    f'    {predicate} <{concept["function_uri"]}>')
+            scope = f"Function placement: {status}. {concept['function_reason']}"
+            predicates.append(
+                f'    skos:scopeNote "{turtle_string(scope.rstrip())}"@en')
+        elif name == "transport-activity":
             kind = concept["kind"]
             if kind == "grouping":
                 code = concept.get("cofog_class")
@@ -611,8 +710,25 @@ def build_turtle(name: str, title: str, concepts: list[dict[str, Any]]) -> str:
     return "\n".join(lines)
 
 
+def table_header(name: str) -> list[str]:
+    extra = (["Function", "Placement", "Reason"]
+             if name == "transport-stage" else [])
+    return ["Notation", "Name", *extra]
+
+
+def placement_cells(name: str, concept: dict[str, Any],
+                    function_names: dict[str, str]) -> list[str]:
+    """The function cells of one stage row; empty for other vocabularies."""
+    if name != "transport-stage":
+        return []
+    function = concept["function"]
+    return [function_names[function] if function else "none",
+            concept["function_status"], concept["function_reason"]]
+
+
 def vocabulary_readme(name: str, title: str, namespace: str,
-                      concepts: list[dict[str, Any]]) -> str:
+                      concepts: list[dict[str, Any]],
+                      function_names: dict[str, str]) -> str:
     return "\n".join([
         f"# {title}",
         "",
@@ -630,21 +746,37 @@ def vocabulary_readme(name: str, title: str, namespace: str,
         f"`{namespace}#<notation>`, for example "
         f"`{concepts[0]['uri']}`.",
         "",
-        "| Notation | Name |",
-        "|---|---|",
-        *[f"| `{concept['notation']}` | {concept['name']} |"
+        *([SCHEME_NOTES[name], ""] if name in SCHEME_NOTES else []),
+        *(["Know these steps by other names? See the "
+           "[stage crosswalk](../latest/transport-raci/stage-crosswalk.md).", ""]
+          if name == "transport-stage" else []),
+        "| " + " | ".join(table_header(name)) + " |",
+        "|" + "---|" * len(table_header(name)),
+        *["| " + " | ".join(
+            [f"`{concept['notation']}`", concept["name"],
+             *placement_cells(name, concept, function_names)]) + " |"
           for concept in concepts],
         "",
     ])
 
 
 def resolver_page(name: str, title: str, namespace: str,
-                  concepts: list[dict[str, Any]]) -> str:
+                  concepts: list[dict[str, Any]],
+                  function_names: dict[str, str]) -> str:
     rows = "\n".join(
         f'  <tr><td><a href="{concept["uri"]}">'
         f'{concept["notation"]}</a></td><td>{html_escape(concept["name"])}</td>'
-        f"</tr>"
+        + "".join(f"<td>{html_escape(cell)}</td>"
+                  for cell in placement_cells(name, concept, function_names))
+        + "</tr>"
         for concept in concepts)
+    header = "".join(f"<th>{title_}</th>" for title_ in table_header(name))
+    note = (f"<p>{html_escape(SCHEME_NOTES[name])}</p>\n"
+            if name in SCHEME_NOTES else "")
+    if name == "transport-stage":
+        note += ('<p>Know these steps by other names? See the <a href='
+                 '"../../latest/transport-raci/stage-crosswalk.md">stage '
+                 "crosswalk</a>.</p>\n")
     return f"""<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -687,8 +819,8 @@ This page is a resolver: every term has the URI
 </table>
 
 <h2>Terms</h2>
-<table>
-  <tr><th>Notation</th><th>Name</th></tr>
+{note}<table>
+  <tr>{header}</tr>
 {rows}
 </table>
 </body>
@@ -762,7 +894,9 @@ def load_cofog_labels(path: Path = COFOG_PATH) -> dict[str, str]:
     return {concept["code"]: concept["label"] for concept in payload["concepts"]}
 
 
-def dataset_tables(master: Master) -> dict[str, tuple[list[str], list[list[object]]]]:
+def dataset_tables(
+        master: Master, crosswalk: Crosswalk
+) -> dict[str, tuple[list[str], list[list[object]]]]:
     groupings = {grouping.grouping_id: grouping
                  for grouping in master.groupings}
     variants = {variant.variant_id: variant for variant in master.variants}
@@ -900,12 +1034,16 @@ def dataset_tables(master: Master) -> dict[str, tuple[list[str], list[list[objec
          "sources", "public_note", "no_local_authority_role"],
         wide_rows,
     )
+    tables["stage-crosswalk"] = (
+        CROSSWALK_FIELDS, crosswalk_rows(crosswalk, master.stages))
+
     return tables
 
 
-def build_dataset_tables(master: Master) -> dict[str, bytes]:
+def build_dataset_tables(
+        master: Master, crosswalk: Crosswalk) -> dict[str, bytes]:
     outputs: dict[str, bytes] = {}
-    for name, (fields, rows) in dataset_tables(master).items():
+    for name, (fields, rows) in dataset_tables(master, crosswalk).items():
         outputs[f"{name}.csv"] = csv_bytes(fields, rows)
         key = {
             "assignment-roles": ["assignment_id", "role", "party"],
@@ -914,6 +1052,10 @@ def build_dataset_tables(master: Master) -> dict[str, bytes]:
         outputs[f"{name}.csv-metadata.json"] = metadata_bytes(
             f"{name}.csv", fields, key, set(), table=name)
     outputs["transport-raci.json"] = json_bytes(nested_json(master))
+    outputs["stage-crosswalk.json"] = json_bytes(
+        crosswalk_json(crosswalk, master.stages, VERSION))
+    outputs["stage-crosswalk.md"] = crosswalk_markdown(
+        crosswalk, master.stages).encode("utf-8")
     return outputs
 
 
@@ -1391,6 +1533,12 @@ metadata declares the column as boolean with `unknown` as its null value.
 "The council" in a party label means the council named in the line's
 `jurisdiction` column; for this version that is Meath County Council.
 
+## Coming from another framework?
+
+If you know a term such as "Approval Gate 2" or "Gateway 5B", the
+[stage crosswalk](stage-crosswalk.md) gives our word for it, or says that we
+have none. It compares types of work and does not say who is Accountable.
+
 ## Evidence levels
 
 | Evidence | Plain meaning |
@@ -1451,6 +1599,10 @@ COFOG. The official class above them is unchanged.
 - [transport-raci.schema.json](../../schemas/transport-raci.schema.json) — the
   JSON Schema for `transport-raci.json`.
 - [METHODOLOGY.md](METHODOLOGY.md) — how the model was built and what it means.
+- [stage-crosswalk.md](stage-crosswalk.md), with
+  [stage-crosswalk.csv](stage-crosswalk.csv) and
+  [stage-crosswalk.json](stage-crosswalk.json) — terms from other frameworks
+  matched to our lifecycle stages.
 
 ## Roles awaiting review
 
@@ -1511,20 +1663,25 @@ def build_llms(master: Master) -> str:
 
 ## How to answer a question
 
-1. Read the activity from the JSON (nested activity → stage → assignment) or
+1. If the question uses a term from another framework (for example "Approval
+   Gate 2", "Gateway 5B" or a Schedule 15 item), translate it to a stage first
+   with the [stage crosswalk]({BASE}/latest/transport-raci/stage-crosswalk.md),
+   then look up the row. Keep every stage it lists. A match does not show who
+   is Accountable.
+2. Read the activity from the JSON (nested activity → stage → assignment) or
    filter `raci-wide.csv` by activity and stage.
-2. Check the row's `coverage`. `Not assessed` in `rows.csv` (`not assessed`
+3. Check the row's `coverage`. `Not assessed` in `rows.csv` (`not assessed`
    in the JSON) means the model has not assessed it; say so and do not invent
    a role.
-3. Read the roles from `A`, `R`, `C` and `I`. A is the Accountable party.
-4. State the evidence in plain words from the `evidence` column.
-5. Read `no_local_authority_role` (`true` / `false` / `null` in the JSON;
+4. Read the roles from `A`, `R`, `C` and `I`. A is the Accountable party.
+5. State the evidence in plain words from the `evidence` column.
+6. Read `no_local_authority_role` (`true` / `false` / `null` in the JSON;
    `true` / `false` / `unknown` in the CSV): `true` means no council organ
    holds a role on the assessed line; `false` means one does; unknown means it
    is not established who is Accountable — not that the council has no role.
    Do not say the council has no role.
-6. Cite the row ID (for example `RT-09.S12`) and the dataset version.
-7. When you need the classification, the rows and the wide view carry it three
+7. Cite the row ID (for example `RT-09.S12`) and the dataset version.
+8. When you need the classification, the rows and the wide view carry it three
    ways: `grouping_id` (for example `RT1`), the official COFOG class
    (`cofog_code`, `cofog_label`, for example `04.5.1`) and the project-defined
    level 4 term (`l4_code`, `l4_label`, for example `04.5.1.1`). `x-none` means
@@ -1535,6 +1692,7 @@ def build_llms(master: Master) -> str:
 
 - [README]({BASE}/latest/transport-raci/README.md)
 - [Methodology]({BASE}/latest/transport-raci/METHODOLOGY.md)
+- [Stage crosswalk]({BASE}/latest/transport-raci/stage-crosswalk.md)
 - [Nested JSON]({BASE}/latest/transport-raci/transport-raci.json)
 - [JSON Schema]({SCHEMA_ID})
 - [Wide reading view]({BASE}/latest/transport-raci/raci-wide.csv)
@@ -1577,6 +1735,16 @@ def build_catalogue(master: Master, modified: str) -> str:
         dcat:accessURL <{BASE}/latest/transport-raci/transport-raci.json> ;
         dcat:downloadURL <{BASE}/v{VERSION}/transport-raci/transport-raci.json> ;
         dct:conformsTo <{SCHEMA_ID}> ;
+        dct:license <{LICENSE}> ;
+        dcat:mediaType "application/json" ;
+    ]""")
+    distributions.append(f"""    dcat:distribution [
+        a dcat:Distribution ;
+        dct:title "stage-crosswalk.json"@en ;
+        dct:description "The stage crosswalk nested by framework and term."@en ;
+        dct:format <http://publications.europa.eu/resource/authority/file-type/JSON> ;
+        dcat:accessURL <{BASE}/latest/transport-raci/stage-crosswalk.json> ;
+        dcat:downloadURL <{BASE}/v{VERSION}/transport-raci/stage-crosswalk.json> ;
         dct:license <{LICENSE}> ;
         dcat:mediaType "application/json" ;
     ]""")
@@ -1640,9 +1808,9 @@ def build_catalogue(master: Master, modified: str) -> str:
 # Build, check and write
 
 
-def build_all(master: Master) -> dict[Path, bytes]:
-    outputs = build_vocabularies(master)
-    tables = build_dataset_tables(master)
+def build_all(master: Master, crosswalk: Crosswalk) -> dict[Path, bytes]:
+    outputs = build_vocabularies(master, crosswalk)
+    tables = build_dataset_tables(master, crosswalk)
     readme_text = build_readme(master, tables)
     versioned_readme = readme_text.encode("utf-8")
     latest_readme = absolutize_data_links(
@@ -1701,12 +1869,14 @@ def main(argv: list[str] | None = None) -> int:
     args = parser.parse_args(argv)
 
     master = load_master()
-    errors = validate(master)
+    crosswalk = load_crosswalk()
+    errors = validate(master) + validate_crosswalk(
+        crosswalk, {stage.stage_id for stage in master.stages})
     if errors:
         for error in errors:
             print(f"validation: {error}", file=sys.stderr)
         return 1
-    outputs = build_all(master)
+    outputs = build_all(master, crosswalk)
 
     if args.check:
         differing = check(master, outputs)

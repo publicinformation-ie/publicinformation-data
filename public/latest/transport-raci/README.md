@@ -42,6 +42,12 @@ metadata declares the column as boolean with `unknown` as its null value.
 "The council" in a party label means the council named in the line's
 `jurisdiction` column; for this version that is Meath County Council.
 
+## Coming from another framework?
+
+If you know a term such as "Approval Gate 2" or "Gateway 5B", the
+[stage crosswalk](stage-crosswalk.md) gives our word for it, or says that we
+have none. It compares types of work and does not say who is Accountable.
+
 ## Evidence levels
 
 | Evidence | Plain meaning |
@@ -105,6 +111,10 @@ COFOG. The official class above them is unchanged.
 - [transport-raci.schema.json](https://data.publicinformation.ie/schemas/transport-raci.schema.json) — the
   JSON Schema for `transport-raci.json`.
 - [METHODOLOGY.md](METHODOLOGY.md) — how the model was built and what it means.
+- [stage-crosswalk.md](stage-crosswalk.md), with
+  [stage-crosswalk.csv](https://data.publicinformation.ie/latest/transport-raci/stage-crosswalk.csv) and
+  [stage-crosswalk.json](https://data.publicinformation.ie/latest/transport-raci/stage-crosswalk.json) — terms from other frameworks
+  matched to our lifecycle stages.
 
 ## Roles awaiting review
 

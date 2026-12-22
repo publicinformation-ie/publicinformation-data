@@ -41,6 +41,7 @@ in an answer.
 | port, harbour, pier | `WT-01`, `WT-02` |
 | airport, airfield | `AT-01` |
 | railway, rail line, station | `RL-01` |
+| Approval Gate 2, Gateway 5B, preliminary business case, Schedule 15 | the stage or stages given in [`stage-crosswalk.md`](../../../public/latest/transport-raci/stage-crosswalk.md) |
 | part 8 | stage `S7a`, variant `Part 8 route` |
 | s.38, section 38 | stage `S7b`, variant `s.38 route` |
 | planning permission, An Coimisiún Pleanála, planning appeal | stage `S7c` |
