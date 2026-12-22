@@ -18,9 +18,10 @@ def test_councillor_league_table_runs_isolated_from_another_directory(tmp_path):
 
 
 @pytest.mark.parametrize("rel", [
+    "scripts/build_homepage.py",
     "scripts/build_motions_combined.py",
     "scripts/build_status.py",
-    "scripts/check_site_size.py",
+    "scripts/check_site_files.py",
     "scripts/deploy_site.py",
     "scripts/transform_motions.py",
     "pipelines/minutes_pipeline/reference/build_councillor_reference.py",

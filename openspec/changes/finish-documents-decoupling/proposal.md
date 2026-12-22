@@ -10,7 +10,7 @@ The hosting work is done: `data.publicinformation.ie` has been served by Bunny s
 ## What Changes
 
 **Retire Pages**
-- After seven days without a hosting fault and the owner's approval, remove the Pages workflow and the size guard, and disable Pages in the repository settings.
+- With the owner's approval (given on 2026-12-22, waiving a planned seven-day wait), remove the Pages workflow and the size guard, and disable Pages in the repository settings.
 - Give `data.publicinformation.ie/` its own homepage, generated from `public/README.md`, in place of the redirect to github.com.
 - Verify that publishing by hand from any machine works as documented.
 
@@ -37,7 +37,7 @@ The hosting work is done: `data.publicinformation.ie` has been served by Bunny s
 - `public-bodies-dataset`: the stable numeric body id in the published Public Bodies dataset.
 
 ### Modified Capabilities
-- `data-site-hosting`: the root URL serves a homepage instead of redirecting to another host.
+- `data-site-hosting`: the root URL serves a homepage instead of redirecting to another host; the host size limit is removed, and CI still refuses an incomplete site tree.
 - `dataset-status-report`: a dataset's pipeline state may come from a published state file instead of local pipeline outputs.
 
 ## Impact
@@ -47,4 +47,4 @@ The hosting work is done: `data.publicinformation.ie` has been served by Bunny s
 - **Tests:** document and action tests in `tests/` move to `tests/documents/`.
 - **Homepage:** `public/index.html` becomes a real page, and `tests/test_public_navigation.py` changes with it.
 - **Public data:** one added column in `public-bodies`, one added file at `/documents/pipeline-state.json`. No URL is removed.
-- **Owner actions:** approve the retirement of Pages after seven days on Bunny, and keep a copy of the Bunny credentials in a password manager.
+- **Owner actions:** approve the retirement of Pages (done on 2026-12-22), and keep a copy of the Bunny credentials in a password manager.
