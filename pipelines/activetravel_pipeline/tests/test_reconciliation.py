@@ -276,7 +276,12 @@ def test_an_exception_for_another_document_is_not_reported_as_unused():
     assert errors == []
 
 
-@pytest.mark.parametrize("summary,published", [("1,000", 1), ("1,001", 0)])
+# The reissued 2027 summary prints Longford as 3,500,000.01: cents are read only
+# to confirm a total a reviewer already accepted.
+@pytest.mark.parametrize("summary,published", [
+    ("1,000", 1), ("1,001", 0), ("1,000.01", 1), ("999.99", 1),
+    ("1,000.50", 0), ("1,001.01", 0), ("10,00.01", 0),
+])
 def test_the_summary_check_honours_an_exception_only_for_the_approved_total(summary, published):
     reconciled, _ = _off_by_one([_exception()])
     aliases = {alias_key("Test County Council"): {
@@ -290,6 +295,22 @@ def test_the_summary_check_honours_an_exception_only_for_the_approved_total(summ
     }, aliases=aliases)
     assert len(output["rows"]) == published
     assert len(errors) == 1 - published
+
+
+def test_a_summary_with_cents_is_not_rounded_without_a_reviewed_exception():
+    reconciled, _ = _off_by_one([_exception()])
+    reconciled["sections"][0]["streams"][0].pop("accepted_exception")
+    aliases = {alias_key("Test County Council"): {
+        "canonical": "Test County Council", "kind": "local_authority"}}
+    output, errors = summary_run({
+        **reconciled,
+        "documents": [{"document_id": "doc", "year": 2025,
+                       "kinds": ["project_table", "recipient_summary"]}],
+        "summary_rows": [{"document_id": "doc", "page": 1,
+                          "cells": ["Test County Council", "999.01", ""]}],
+    }, aliases=aliases)
+    assert output["rows"] == []
+    assert [e["error_type"] for e in errors] == ["SummaryMismatch"]
 
 
 def test_the_committed_exceptions_are_reviewed_and_pinned():
