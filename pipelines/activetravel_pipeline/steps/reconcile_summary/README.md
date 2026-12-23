@@ -11,6 +11,10 @@ compared with the active-travel total the project tables yielded for the same
 recipient — the first block's rows.
 
 - **Match** — the section stands.
+- **Summary printed with cents** — such a figure is unreadable and counts as a
+  mismatch, with one exception: where the stream has a reviewed exception and the
+  figure rounds to the approved section total, the rows stand. The comparison
+  records the printed figure in `summary_printed`.
 - **Mismatch** — the recipient's `active_travel` rows are withheld and a
   `SummaryMismatch` error names the recipient, the declared total and the
   extracted total. A different stream's rows are unaffected.

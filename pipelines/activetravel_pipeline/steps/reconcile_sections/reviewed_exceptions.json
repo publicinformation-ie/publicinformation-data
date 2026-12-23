@@ -35,7 +35,7 @@
     "funding_stream": "active_travel",
     "extracted_eur": 17630000,
     "declared_eur": 16030000,
-    "reason": "Reviewed 2026-12-21: all 22 printed rows read correctly and add to EUR 17,630,000, the Table A total, which the page 2 summary also prints as Others Sub-Total. The EUR 6,130,000 subtotal covers only the Campuses rows and omits the NTA/27/#### AMCIP (EUR 100,000) and Community Fund (EUR 1,500,000) lines printed above it; the page 2 summary confirms both amounts separately. Rows published as printed.",
+    "reason": "Reviewed 2026-12-23 against the reissued 2027 document: all 22 printed rows read correctly and add to EUR 17,630,000, the printed section total (page 4), which the page 2 summary also prints as Others Sub-Total. The EUR 6,130,000 subtotal covers only the Campuses rows and omits the NTA/27/#### AMCIP (EUR 100,000) and Community Fund (EUR 1,500,000) lines printed above it; the page 2 summary confirms both amounts separately. Rows published as printed.",
     "source_method": "manual",
     "overridden": true
   },
@@ -45,7 +45,7 @@
     "funding_stream": "active_travel",
     "extracted_eur": 3500001,
     "declared_eur": 3500000,
-    "reason": "Reviewed 2026-12-21: all 21 printed rows read correctly and add to EUR 1 more than the printed total (pages 59-60), which the page 2 summary also prints. Presumed rounding in the source; no second figure confirms it. Rows published as printed.",
+    "reason": "Reviewed 2026-12-23 against the reissued 2027 document: all 21 printed rows read correctly and add to EUR 1 more than the printed section total (pages 60-61). The page 2 summary prints EUR 3,500,000.01, so the source holds fractions of a euro. Rows published as printed.",
     "source_method": "manual",
     "overridden": true
   }

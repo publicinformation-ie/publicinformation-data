@@ -69,7 +69,7 @@ Each disclosure log remains the property of the publishing body. Where a body's 
 - 2024 — [Active Travel Investment Grants: 2024 Allocations](https://www.nationaltransport.ie/news/active-travel-investment-grants-2024-allocations/): [allocations](https://www.nationaltransport.ie/wp-content/uploads/2024/02/2024-Active-Travel-Allocations.pdf)
 - 2025 — [Active Travel Investment Grants: 2025 Allocations](https://www.nationaltransport.ie/news/active-travel-investment-grants-2025-allocations/): [full allocations table](https://www.nationaltransport.ie/wp-content/uploads/2025/01/Full-Allocations-Table-130125.pdf)
 - 2026 — [Active Travel Investment Grants 2026 Allocations](https://www.nationaltransport.ie/news/active-travel-investment-grants-2026-allocations/): [allocations](https://www.nationaltransport.ie/wp-content/uploads/2026/01/Active-Travel-Investment-Grants-2026-Allocations.pdf)
-- 2027 — [Active Travel Investment Grants 2027 Allocations](https://www.nationaltransport.ie/publications/active-travel-investment-grants-2027-allocations/): [allocations](https://www.nationaltransport.ie/wp-content/uploads/2026/12/2027_Allocations_For-Website.pdf)
+- 2027 — [Active Travel Investment Grants 2027 Allocations](https://www.nationaltransport.ie/publications/active-travel-investment-grants-2027-allocations/): [allocations](https://www.nationaltransport.ie/wp-content/uploads/2026/12/Active-Travel-Investment-Grants-2027-Allocations.pdf)
 
 The NTA allocates this funding to local authorities, public transport bodies and other agencies for walking and cycling infrastructure. We publish each printed project allocation with its source document and page, and reproduce the figures only where the document's own declared totals confirm them.
 
