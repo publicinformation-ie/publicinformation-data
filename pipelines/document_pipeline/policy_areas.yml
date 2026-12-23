@@ -1,0 +1,32 @@
+# The one policy area of each policy that has a curated document (held ones included).
+# Areas are the notations of reference/semantics/schemes/policy-area.yml.
+all-island-strategic-rail-review-aisrr: public-transport
+capital-project-and-grant-application-approval-procedures: transport-strategy-and-funding
+climate-action-plan: climate-action
+code-of-practice-for-safe-operation-of-recreational-craft: ports-boats-and-aviation
+code-of-practice-for-small-fishing-vessels-15m: ports-boats-and-aviation
+connecting-ireland-rural-mobility-plan: public-transport
+cycle-design-manual: walking-and-cycling
+cycleconnects-plan: walking-and-cycling
+electric-vehicle-charging-infrastructure-strategy: roads-safety-and-freight
+gda-cycle-network-plan: walking-and-cycling
+greater-dublin-area-transport-strategy: transport-strategy-and-funding
+growing-the-tfi-network-expanding-services-in-2027: public-transport
+guidance-on-bus-stop-locations-in-rural-areas: public-transport
+irelands-road-haulage-strategy-20222031: roads-safety-and-freight
+national-cycle-network-ncn-plan: walking-and-cycling
+national-demand-management-strategy-moving-together: transport-strategy-and-funding
+national-investment-framework-for-transport-in-ireland-nifti: transport-strategy-and-funding
+national-policy-framework-for-unmanned-aircraft-systems-implementation-action-plan-2026: ports-boats-and-aviation
+national-ports-policy: ports-boats-and-aviation
+national-roads-2040-nr2040: roads-safety-and-freight
+national-safety-camera-strategy: roads-safety-and-freight
+national-sustainable-mobility-policy-nsmp: transport-strategy-and-funding
+ndp-sectoral-investment-plan-for-transport: transport-strategy-and-funding
+nta-statement-of-strategy: transport-strategy-and-funding
+permeability-best-practice-guide: walking-and-cycling
+rapid-build-active-travel-facilities: walking-and-cycling
+regional-spatial-economic-strategies-rses: planning-and-regional-development
+road-safety-strategy-2021-2030: roads-safety-and-freight
+rural-cycleway-design-offline-greenway: walking-and-cycling
+tii-sustainability-implementation-plan-sip: transport-strategy-and-funding

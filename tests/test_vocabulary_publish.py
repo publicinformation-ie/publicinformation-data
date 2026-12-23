@@ -254,3 +254,69 @@ def test_unreviewed_scheme_blocks_write_and_check(tmp_path):
         bs.write(repo)
     assert bs.check(repo) and not (repo / "public/vocabularies/demo.ttl").exists()
     assert bs.write(repo, require_review=False) == ["demo"]
+
+
+# --- COFOG mappings and several successors (classify-documents) ----------------
+
+COFOG = {"04.5.2", "04.5.4", "05.6"}
+
+
+def mapped_source():
+    s = src()
+    s["scheme"]["cofog_mapping"] = "required"
+    s["concepts"][0]["cofog"] = ["04.5.2", "04.5.4"]
+    s["concepts"][1]["cofog"] = ["05.6"]
+    return s
+
+
+def test_valid_cofog_codes_are_published_in_every_distribution():
+    scheme = vp.parse_scheme(mapped_source(), cofog_codes=COFOG)
+    files = {k: v.decode() for k, v in vp.render_scheme(scheme).items()}
+    ttl = files["vocabularies/demo.ttl"]
+    assert "skos:relatedMatch <https://data.publicinformation.ie/ns/cofog#04.5.2> ;" in ttl
+    assert "04.5.4" in files["vocabularies/demo.csv"].splitlines()[1]
+    concept = json.loads(files["vocabularies/demo.json"])["concepts"][0]
+    assert concept["cofog"] == [f"https://data.publicinformation.ie/ns/cofog#{c}" for c in ("04.5.2", "04.5.4")]
+    assert "04.5.4" in files["vocabularies/demo.md"] and "cofog#04.5.4" in files["ns/demo/index.html"]
+
+
+def test_unknown_cofog_code_names_concept_and_code():
+    s = mapped_source()
+    s["concepts"][1]["cofog"] = ["99.9"]
+    with pytest.raises(vp.SchemeError, match=r"'beta'.*'99\.9'"):
+        vp.parse_scheme(s, cofog_codes=COFOG)
+
+
+def test_active_concept_without_cofog_code_fails():
+    s = mapped_source()
+    del s["concepts"][1]["cofog"]
+    with pytest.raises(vp.SchemeError, match=r"'beta'.*COFOG"):
+        vp.parse_scheme(s, cofog_codes=COFOG)
+
+
+def test_scheme_without_cofog_mapping_is_unchanged():
+    files = vp.render_scheme(vp.parse_scheme(src()))
+    assert b"cofog" not in b"".join(files.values()).lower()
+
+
+def test_split_concept_names_both_successors():
+    s = src()
+    s["concepts"].append({"notation": "gamma", "label": "Gamma", "definition": "The third.", "status": "active"})
+    s["concepts"].insert(0, {"notation": "old", "label": "Old", "definition": "Split.", "status": "deprecated",
+                             "replaced_by": ["alpha", "gamma"]})
+    files = {k: v.decode() for k, v in vp.render_scheme(vp.parse_scheme(s)).items()}
+    ttl = files["vocabularies/demo.ttl"]
+    assert ttl.count("dct:isReplacedBy") == 2
+    old = json.loads(files["vocabularies/demo.json"])["concepts"][0]
+    assert [u.rsplit("#")[1] for u in old["replaced_by"]] == ["alpha", "gamma"]
+    s["concepts"][0]["replaced_by"] = ["alpha", "nope"]
+    with pytest.raises(vp.SchemeError, match="unknown concept 'nope'"):
+        vp.parse_scheme(s)
+
+
+def test_cofog_codes_are_read_from_the_published_vocabulary(tmp_path):
+    repo = write_repo(tmp_path, mapped_source())
+    (repo / "public/vocabularies").mkdir(parents=True)
+    (repo / "public/vocabularies/cofog-1999.csv").write_text("uri,notation,name,description\nu,05.6,Env,x\n")
+    with pytest.raises(vp.SchemeError, match=r"'04\.5\.2'"):
+        bs.load_schemes(repo)

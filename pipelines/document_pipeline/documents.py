@@ -13,6 +13,7 @@ from pathlib import Path
 import yaml
 
 from policies import load_policies
+from policy_areas import load_policy_areas
 
 DOCUMENTS_PATH = Path(__file__).parent / "documents.yml"
 CONVERTERS_PATH = Path(__file__).parent / "converters"
@@ -20,14 +21,15 @@ CONVERTERS_PATH = Path(__file__).parent / "converters"
 SLUG_RE = re.compile(r"^[a-z0-9]+(-[a-z0-9]+)*$")
 DATE_RE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 
-_REQUIRED = ("doc_slug", "title", "url", "policy_id", "policy_role")
+_REQUIRED = ("doc_slug", "title", "url", "policy_id", "policy_role", "doc_type")
 _OPTIONAL = ("publisher", "public_body_id", "published_date", "role",
              "reports_on", "expected_action_count", "expected_status_counts",
              "status_source", "hold", "ocr_pages", "action_table_layout",
              "reference_corrections", "status_annex", "graphic_pages",
              "converter_options", "table_format", "companions", "section_titles",
              "text_alternatives", "status_glyphs", "infographic_subset",
-             "action_anchor", "annex_marker_font", "expected_parts")
+             "action_anchor", "annex_marker_font", "expected_parts",
+             "period", "reported_parts")
 _ENTRY_KEYS = set(_REQUIRED) | set(_OPTIONAL) | {"converter"}
 _FILE_KEYS = {"converter_default", "documents"}
 
@@ -52,6 +54,10 @@ VALID_CONVERTERS = ("marker", "docling")
 # Converter options the pipeline sets itself; a document may not override them.
 MANAGED_CONVERTER_OPTIONS = ("output_format", "page_range")
 VALID_POLICY_ROLES = ("primary", "action-plan", "progress-report")
+# What the document is, for readers. A closed list: adding a type is a minor
+# bundle contract version.
+VALID_DOC_TYPES = ("strategy", "plan", "progress-report", "guide")
+VALID_REPORTED_UNITS = ("quarter", "year")
 # Companion documents: documents a source document refers to, which the
 # publisher may not have released yet (see README "companions").
 VALID_COMPANION_KINDS = ("annex-of-actions", "appendix", "other")
@@ -104,6 +110,41 @@ def reports_on_slugs(reports_on) -> list:
     if isinstance(reports_on, str):
         return [reports_on]
     return list(reports_on)
+
+
+def _is_year(value) -> bool:
+    return isinstance(value, int) and not isinstance(value, bool) and 1900 <= value <= 2100
+
+
+def _validate_period(value, name: str) -> dict:
+    """{start_year, end_year}; start_year is null when only an end is stated."""
+    if (not isinstance(value, dict) or "end_year" not in value
+            or set(value) - {"start_year", "end_year"}):
+        raise ValueError(f"{name} has period {value!r}; must be a mapping with end_year "
+                         f"and optionally start_year")
+    start, end = value.get("start_year"), value["end_year"]
+    if not _is_year(end) or not (start is None or _is_year(start)):
+        raise ValueError(f"{name} has period {value!r}; years must be four-digit integers")
+    if start is not None and end < start:
+        raise ValueError(f"{name} has a period that ends before it starts: {value!r}")
+    return {"start_year": start, "end_year": end}
+
+
+def _validate_reported_parts(value, name: str) -> dict:
+    """{unit, covered, total}: which quarters or years of a plan a report covers."""
+    if not isinstance(value, dict) or set(value) != {"unit", "covered", "total"}:
+        raise ValueError(f"{name} has reported_parts {value!r}; must have exactly "
+                         f"unit, covered and total")
+    unit, covered, total = value["unit"], value["covered"], value["total"]
+    if unit not in VALID_REPORTED_UNITS:
+        raise ValueError(f"{name} has reported_parts unit {unit!r}; must be one of "
+                         f"{', '.join(VALID_REPORTED_UNITS)}")
+    if (not _is_page(total) or not isinstance(covered, list) or not covered
+            or any(not _is_page(part) or part > total for part in covered)
+            or covered != sorted(set(covered))):
+        raise ValueError(f"{name} has reported_parts {value!r}; covered must be a non-empty "
+                         f"ascending list of unique part numbers from 1 to total")
+    return {"unit": unit, "covered": list(covered), "total": total}
 
 
 def load_curated_roles(path=DOCUMENTS_PATH) -> dict:
@@ -368,11 +409,15 @@ def _validate_section_titles(section_titles, name: str) -> dict:
     return dict(section_titles)
 
 
-def load_documents(path=DOCUMENTS_PATH, policy_ids=None) -> list:
-    """Parse and validate documents.yml. Raises ValueError on any violation."""
+def load_documents(path=DOCUMENTS_PATH, policy_ids=None, policy_areas=None) -> list:
+    """Parse and validate documents.yml. Raises ValueError on any violation.
+
+    Each record also carries `policy_area`, taken from policy_areas.yml."""
     path = Path(path)
     if policy_ids is None:
         policy_ids = {p["policy_id"] for p in load_policies()}
+    if policy_areas is None:
+        policy_areas = load_policy_areas()
     try:
         raw = yaml.safe_load(path.read_text(encoding="utf-8")) or {}
     except yaml.YAMLError as e:
@@ -407,7 +452,8 @@ def load_documents(path=DOCUMENTS_PATH, policy_ids=None) -> list:
 
         for field in _REQUIRED:
             if not entry.get(field):
-                raise ValueError(f"{where} is missing required field '{field}'")
+                raise ValueError(f"{where} ({entry.get('doc_slug')}) is missing "
+                                 f"required field '{field}'")
 
         slug = entry["doc_slug"]
         if not isinstance(slug, str) or not SLUG_RE.match(slug):
@@ -443,6 +489,26 @@ def load_documents(path=DOCUMENTS_PATH, policy_ids=None) -> list:
         if policy_role not in VALID_POLICY_ROLES:
             raise ValueError(
                 f"{where} has policy_role {policy_role!r}; must be one of {VALID_POLICY_ROLES}")
+        named = f"{where} ({slug})"
+        if policy_id not in policy_areas:
+            raise ValueError(
+                f"{named}: policy {policy_id!r} has no policy area; add it to policy_areas.yml")
+        doc_type = entry["doc_type"]
+        if doc_type not in VALID_DOC_TYPES:
+            raise ValueError(
+                f"{named} has doc_type {doc_type!r}; must be one of {VALID_DOC_TYPES}")
+        if (doc_type == "progress-report") != (policy_role == "progress-report"):
+            raise ValueError(
+                f"{named} has doc_type {doc_type!r} and policy_role {policy_role!r}; a "
+                f"progress report is exactly a progress-report in both")
+        period = entry.get("period")
+        if period is not None:
+            period = _validate_period(period, named)
+        parts = entry.get("reported_parts")
+        if parts is not None:
+            if doc_type != "progress-report":
+                raise ValueError(f"{named} has reported_parts but is not a progress report")
+            parts = _validate_reported_parts(parts, named)
         if (role == "report") != (policy_role == "progress-report"):
             raise InvalidDocumentRole(
                 f"{where} has role {role!r} but policy_role {policy_role!r}; "
@@ -699,6 +765,9 @@ def load_documents(path=DOCUMENTS_PATH, policy_ids=None) -> list:
         record = {field: entry[field] for field in _REQUIRED}
         record.update({field: entry.get(field) for field in _OPTIONAL})
         record["published_date"] = None if published is None else str(published)
+        record["period"] = period
+        record["reported_parts"] = parts
+        record["policy_area"] = policy_areas[entry["policy_id"]]
         record["role"] = role
         # Effective converter: the document's own, else the file's default.
         record["converter"] = entry.get("converter") or converter_default

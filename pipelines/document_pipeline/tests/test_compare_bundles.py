@@ -29,7 +29,7 @@ def tree(tmp_path):
     entries = []
     for slug, extra in (("doc-held", '    hold: "waiting on structure"\n'), ("doc-failed", ""), ("doc-ok", "")):
         entries.append(f'  - doc_slug: {slug}\n    title: "{slug}"\n    url: "https://example.org/{slug}.pdf"\n'
-                       f'    policy_id: {POLICY}\n    policy_role: primary\n    publisher: "P"\n{extra}')
+                       f'    policy_id: {POLICY}\n    policy_role: primary\n    doc_type: plan\n    publisher: "P"\n{extra}')
     yml.write_text("converter_default: marker\ndocuments:\n" + "".join(entries))
     pub, cand = tmp_path / "pub", tmp_path / "cand"
     _w(pub / "index.json", {"version": "1.2.0", "documents": [{"doc_slug": "doc-failed"}, {"doc_slug": "doc-ok"}],

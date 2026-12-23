@@ -1,0 +1,53 @@
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix vcard: <http://www.w3.org/2006/vcard/ns#> .
+
+<https://data.publicinformation.ie/dataset/policy-area>
+    a dcat:Dataset ;
+    dct:title "Policy area"@en ;
+    dct:description "Plain-language areas used to group Irish public policies and their documents. Each area is linked to one or more COFOG 1999 codes. A link means the subjects are related, not that they are the same: several areas share a code, and an area may cover only part of one. The list grows as documents on new subjects are added."@en ;
+    dct:publisher <https://www.publicinformation.ie/> ;
+    dct:creator <https://www.publicinformation.ie/> ;
+    dct:issued "2026-12-23"^^xsd:date ;
+    dct:modified "2026-12-23"^^xsd:date ;
+    owl:versionInfo "1.0.0" ;
+    dct:language <http://publications.europa.eu/resource/authority/language/ENG> ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dct:conformsTo <http://www.w3.org/2004/02/skos/core#> ;
+    dcat:keyword "vocabulary", "SKOS", "open data"@en ;
+    dcat:theme <http://data.europa.eu/m8g/GOVERNMENT> ;
+    dcat:contactPoint [
+        a vcard:Organization ;
+        vcard:fn "PublicInformation.ie" ;
+        vcard:hasEmail <mailto:dave@publicinformation.ie> ;
+    ] ;
+    dcat:distribution [
+        a dcat:Distribution ;
+        dct:title "Policy area (JSON)"@en ;
+        dct:format <http://publications.europa.eu/resource/authority/file-type/JSON> ;
+        dcat:accessURL <https://data.publicinformation.ie/vocabularies/policy-area.json> ;
+        dcat:downloadURL <https://data.publicinformation.ie/vocabularies/policy-area.json> ;
+        dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+        dcat:mediaType "application/json" ;
+    ] , [
+        a dcat:Distribution ;
+        dct:title "Policy area (CSV)"@en ;
+        dct:format <http://publications.europa.eu/resource/authority/file-type/CSV> ;
+        dcat:accessURL <https://data.publicinformation.ie/vocabularies/policy-area.csv> ;
+        dcat:downloadURL <https://data.publicinformation.ie/vocabularies/policy-area.csv> ;
+        dct:conformsTo <http://www.w3.org/ns/csvw> ;
+        dct:conformsTo <https://data.publicinformation.ie/vocabularies/policy-area.csv-metadata.json> ;
+        dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+        dcat:mediaType "text/csv" ;
+    ] , [
+        a dcat:Distribution ;
+        dct:title "Policy area (Turtle)"@en ;
+        dct:format <http://publications.europa.eu/resource/authority/file-type/TTL> ;
+        dcat:accessURL <https://data.publicinformation.ie/vocabularies/policy-area.ttl> ;
+        dcat:downloadURL <https://data.publicinformation.ie/vocabularies/policy-area.ttl> ;
+        dct:conformsTo <http://www.w3.org/2004/02/skos/core#> ;
+        dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+        dcat:mediaType "text/turtle" ;
+    ] .

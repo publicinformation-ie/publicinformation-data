@@ -59,6 +59,7 @@ documents:
     url: "https://example.org/fixture.pdf"
     policy_id: greater-dublin-area-transport-strategy
     policy_role: primary
+    doc_type: plan
     publisher: "Test Authority"
     public_body_id: 1570
     published_date: "2023-01-19"
@@ -207,7 +208,10 @@ def test_all_chain_steps_exit_zero(fixture_run):
 def test_index_json_lists_the_fixture_document_with_its_page_count(fixture_run):
     public_root = _public_root(fixture_run)
     index = json.loads((public_root / "index.json").read_text(encoding="utf-8"))
-    assert index["version"] == "3.8.0"
+    assert index["version"] == "3.9.0"
+    entry = index["documents"][0]
+    assert (entry["policy_area"], entry["doc_type"]) == ("transport-strategy-and-funding", "plan")
+    assert [a["notation"] for a in index["policy_areas"]] == ["transport-strategy-and-funding"]
     assert index["failed"] == []
     (entry,) = [d for d in index["documents"] if d["doc_slug"] == DOC_SLUG]
     assert entry["page_count"] == 4

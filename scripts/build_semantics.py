@@ -19,6 +19,7 @@ given for a draft preview.
 from __future__ import annotations
 
 import argparse
+import csv
 import json
 import sys
 from pathlib import Path
@@ -97,8 +98,19 @@ def metrics_reviewer(repo: Path, *, require_review: bool) -> str | None:
     return sorted(n for n in names if n)[0] if any(names) else None
 
 
+def cofog_codes(repo: Path) -> set[str]:
+    """Notations of the published COFOG 1999 vocabulary."""
+    path = repo / "public/vocabularies/cofog-1999.csv"
+    if not path.exists():
+        return set()
+    with path.open(encoding="utf-8", newline="") as handle:
+        return {row["notation"] for row in csv.DictReader(handle) if row.get("notation")}
+
+
 def load_schemes(repo: Path, *, require_review: bool = True) -> list[vp.Scheme]:
-    schemes = [vp.load_scheme(p, hidden_labels=hidden_label_sources(p.stem), require_review=require_review)
+    codes = cofog_codes(repo)
+    schemes = [vp.load_scheme(p, hidden_labels=hidden_label_sources(p.stem), require_review=require_review,
+                              cofog_codes=codes)
                for p in scheme_paths(repo)]
     for path, scheme in zip(scheme_paths(repo), schemes):
         if scheme.id != path.stem:
