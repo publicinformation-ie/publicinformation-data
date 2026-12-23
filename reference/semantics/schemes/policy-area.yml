@@ -1,0 +1,64 @@
+# Reader-facing areas that group policies and their documents on the website.
+# Notations are permanent. Labels and definitions may be reworded at any time.
+# A dropped area is deprecated with `replaced_by` (one notation, or a list when split), never deleted.
+review:
+  reviewed_by: "PublicInformation.ie maintainer"
+  reviewed_on: "2026-12-23"
+scheme:
+  id: policy-area
+  title: "Policy area"
+  scope_note: >-
+    Plain-language areas used to group Irish public policies and their documents. Each area is linked
+    to one or more COFOG 1999 codes. A link means the subjects are related, not that they are the same:
+    several areas share a code, and an area may cover only part of one. The list grows as documents on
+    new subjects are added.
+  cofog_mapping: required
+  license: "https://creativecommons.org/licenses/by/4.0/"
+  steward: "PublicInformation.ie"
+  version: "1.0.0"
+  issued: "2026-12-23"
+  status: active
+  changelog:
+    - version: "1.0.0"
+      date: "2026-12-23"
+      note: "First release: seven areas covering the policies that have a published or held document."
+concepts:
+  - notation: climate-action
+    label: "Climate action"
+    status: active
+    definition: "Reducing greenhouse gas emissions and adapting to climate change: climate plans, their actions and the reports on their delivery."
+    scope_note: "COFOG 1999 has no climate group. The nearest code is 05.6, Environmental protection n.e.c."
+    cofog: ["05.6"]
+  - notation: planning-and-regional-development
+    label: "Planning and regional development"
+    status: active
+    definition: "Where and how places grow: spatial and economic strategies for regions and local areas."
+    cofog: ["06.2"]
+    scope_note: "COFOG 1999 has no spatial planning group. The nearest code is 06.2, Community development."
+  - notation: ports-boats-and-aviation
+    label: "Ports, boats and aviation"
+    status: active
+    definition: "Ports, the safety of boats and vessels, and air transport including drones."
+    cofog: ["04.5.2", "04.5.4"]
+  - notation: public-transport
+    label: "Public transport"
+    status: active
+    definition: "Scheduled bus and rail services for passengers, their networks and their stops."
+    cofog: ["04.5.1", "04.5.3"]
+    scope_note: "COFOG 1999 has no public transport class. Bus falls under road transport and rail under railway transport."
+  - notation: roads-safety-and-freight
+    label: "Roads, safety and freight"
+    status: active
+    definition: "The national road network, road safety, road haulage and charging for electric vehicles."
+    cofog: ["04.5.1"]
+  - notation: transport-strategy-and-funding
+    label: "Transport strategy and funding"
+    status: active
+    definition: "Policy and investment that cover several kinds of transport at once, and the rules for funding them."
+    cofog: ["04.5"]
+  - notation: walking-and-cycling
+    label: "Walking and cycling"
+    status: active
+    definition: "Walking, cycling and other active travel: networks, routes and design guidance."
+    cofog: ["04.5.1"]
+    scope_note: "COFOG 1999 has no class for walking or cycling. The nearest code is 04.5.1, Road transport."
