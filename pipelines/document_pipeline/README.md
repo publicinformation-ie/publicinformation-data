@@ -59,6 +59,10 @@ documents:
   - doc_slug: gda-transport-strategy-2022-2042   # permanent — never change once published, see below
     title: "Greater Dublin Area Transport Strategy 2022–2042"
     url: "https://www.nationaltransport.ie/wp-content/uploads/2022/01/GDA-Transport-Strategy-2022-2042.pdf"
+    policy_id: greater-dublin-area-transport-strategy   # a policy in an input_plans_<domain>.md
+    policy_role: primary                          # primary, action-plan or progress-report
+    doc_type: strategy                            # strategy, plan, progress-report or guide
+    period: {start_year: 2022, end_year: 2042}    # optional — only what the document states
     publisher: "National Transport Authority"     # optional
     public_body_id: 1570                          # optional — verify by lookup, never type from memory
     published_date: "2023-01-19"                  # optional, YYYY-MM-DD
@@ -75,6 +79,7 @@ documents:
     url: "https://example.org/example-plan-2026.pdf"
     policy_id: greater-dublin-area-transport-strategy
     policy_role: primary
+    doc_type: plan
     converter: docling                            # optional — overrides converter_default for this document
     graphic_pages: [12, 31]                       # optional — 1-based pages to rasterise as images
 ```
@@ -91,6 +96,33 @@ unusable, where the only recoverable text is OCR of the page image:
 ```
 
 `converter_default` is required (`marker` in the committed file); a document may override it with `converter: marker` or `converter: docling`. Any other value, or a missing default, is process-fatal. `converter_options` sets individual options from that converter's `config.json` for one document only — for example `force_ocr: true` on a PDF whose text layer is obfuscated or whose text extraction scrambles the columns. An unknown option, or one the pipeline manages (`output_format`, `page_range`), is process-fatal. The merged configuration is part of the cache key, but only for the document that sets it: every other document keeps its existing conversion. A document that declares `force_ocr` is treated as fully OCR'd — every page is recorded as an OCR page and exempt from the per-page `ocr_pages` declaration and the text-recall guard. There is no automatic failover: if the chosen converter fails on a document, that document fails. `graphic_pages` is opt-in: a non-empty list of unique positive page numbers, and only pages listed there are rasterised. The classifier's candidate list is a prompt for review, so confirm each page against the candidates before listing it. A page number beyond the PDF's page count is a runtime error in the rasterise step, not a validation error.
+
+### What the document is (`doc_type`, `period`, `reported_parts`)
+
+These are published in `index.json`, and `doc_type` sets the colour of the document on the website, so read the document before you choose.
+
+`doc_type` (required):
+
+- `strategy`: says what outcome is wanted and why. Any actions are few, undated, or recommendations for others.
+- `plan`: sets out what will be delivered: actions, projects, networks, services or funding.
+- `progress-report`: reports delivery of an earlier plan. Use it exactly when `policy_role` is `progress-report`.
+- `guide`: tells practitioners how to carry out a task, whether or not it is binding.
+
+For a mixed document, use its own statement of purpose. If progress reports report on its actions, it is a plan.
+
+`period` is `{start_year, end_year}`: the years the document says it covers, including its printed title. Give only `end_year` when it states only an end. Leave it out when it states none; do not take it from a publication or edition year. A progress report's period is the span it reports on, not the span of its plan.
+
+`reported_parts` (progress reports only) is `{unit, covered, total}`: which quarters or years of the plan the report covers, for example `{unit: quarter, covered: [2, 3], total: 4}`.
+
+### Policy area
+
+A document takes its area from its policy. When you add the first document of a policy, add one line to [`policy_areas.yml`](policy_areas.yml): `<policy_id>: <area>`. The areas are the concepts of [`reference/semantics/schemes/policy-area.yml`](../../reference/semantics/schemes/policy-area.yml); add or reword one there and run `scripts/build_semantics.py`. A policy without an area stops the run.
+
+After changing only an area, `doc_type`, `period`, `reported_parts` or a label, refresh the index without rebuilding any bundle:
+
+```bash
+cd pipelines/document_pipeline && PYTHONPATH=".:../../src" uv run python steps/publish_bundles/process.py --index-only
+```
 
 `doc_slug` must match `^[a-z0-9]+(-[a-z0-9]+)*$` and is a permanent public identifier — once a document is published, the web repo's URLs and any external links are built from it, so it is never changed. `documents.yml` is the pipeline's only hand-authored input and is validated strictly: a malformed entry is the one condition in this pipeline that is process-fatal (see `documents.py`), because every downstream step is keyed on `doc_slug`.
 

@@ -36,6 +36,12 @@ watcher fields, so a check never changes `bundle_sha256`. `index.json` adds
 `last_checked_at` and `check_outcome` from `check_companions/output.json` at
 write time, on published and failed entries alike. A resumed run rebuilds a
 document whose companions differ from its cached entry.
+
+**Classification.** `index.json` entries also carry `policy_area`, `doc_type`,
+`period` and `reported_parts` from documents.yml and policy_areas.yml, and the
+index lists the areas in use. They are added at write time and never reach
+`meta.json`, so reclassifying changes no `bundle_sha256`; `--index-only`
+rewrites them in the published index without building anything.
 """
 from __future__ import annotations
 
@@ -53,6 +59,7 @@ from typing import NoReturn
 from markdownify import MarkdownConverter
 
 from documents import load_curated_roles, load_documents
+from policy_areas import load_vocabulary
 from lib.cli_utils import add_doc_arg
 from lib.document_bundles import _assert_safe_arcname, archive_only_paths, build_bundle_bytes
 from lib.file_utils import (IncrementalWriter, append_error, append_errors, read_json,
@@ -102,7 +109,11 @@ STEP_DIR = Path(__file__).parent
 # Plan edition gains `crosswalk.json`, `changelog.json` and
 # `action-register.json`; `index.json` documents gain `role`, `reports_on` and
 # `status_annex_url`.
-CONTRACT_VERSION = "3.8.0"
+# 3.9.0 (classify-documents): `index.json` documents gain `policy_area`,
+# `doc_type`, `period` and `reported_parts`, and the index gains `policy_areas`.
+CONTRACT_VERSION = "3.9.0"
+
+CLASSIFICATION_FIELDS = ("policy_area", "doc_type", "period", "reported_parts")
 
 # The bundle stylesheet (contract §4): written byte-identically as the
 # bundle's `style.css` and embedded in `full.html`. Sections-only since
@@ -1327,14 +1338,15 @@ def process(records, fetched_by_doc, structures_by_doc, assemble_dir,
            glossary_bytes_by_doc=None, term_aliases_bytes_by_doc=None,
            crosswalk_bytes_by_doc=None, changelog_bytes_by_doc=None,
            action_register_bytes_by_doc=None, documents_by_doc=None, *,
-           bundle_assets_root):
+           areas=None, bundle_assets_root):
     """Pack every publishable document into a bundle and (re)write
     `public/documents/index.json` from the full accumulated result set.
 
     `companions_by_doc` is each document's curated `companions` from
     documents.yml, `section_titles_by_doc` its curated `section_titles`,
     `checks_by_doc` the check_companions records and `actions_by_doc` each
-    document's parsed `actions.json` (absent: none)."""
+    document's parsed `actions.json` (absent: none). `areas` is the
+    policy-area vocabulary; with it, index.json is classified."""
     step_dir = Path(step_dir)
     assemble_dir = Path(assemble_dir)
     public_root = Path(public_root)
@@ -1515,7 +1527,8 @@ def process(records, fetched_by_doc, structures_by_doc, assemble_dir,
         raise PublishGuardError(backstop)
 
     _write_index_json(writer.results, public_root, wanted, checks_by_doc or {},
-                      coverage_by_doc)
+                      coverage_by_doc,
+                      documents_by_doc=documents_by_doc, areas=areas)
 
     # General orphan-prune (contract §3, "never half-published"): remove any
     # public_root subdirectory that isn't a slug in the index we just wrote.
@@ -1532,9 +1545,39 @@ def _coverage_flags(value) -> list:
     return sorted({str(flag) for flag in value if flag})
 
 
+def classify_index(index: dict, documents_by_doc: dict, areas: dict) -> dict:
+    """Add each published entry's classification and the `policy_areas` list
+    (contract §3). `areas` is the policy-area vocabulary by notation. A
+    published document with no curated classification is an error."""
+    used = set()
+    for entry in index["documents"]:
+        curated = documents_by_doc.get(entry["doc_slug"])
+        if curated is None or "policy_area" not in curated:
+            raise ValueError(f"{entry['doc_slug']}: published but not classified in documents.yml")
+        entry.update({field: curated[field] for field in CLASSIFICATION_FIELDS})
+        used.add(curated["policy_area"])
+    index["policy_areas"] = [
+        {key: areas[notation][key] for key in ("notation", "label", "uri", "cofog")}
+        for notation in sorted(used)]
+    return index
+
+
+def reindex(public_root: Path, documents_by_doc: dict, areas: dict) -> dict:
+    """Refresh the classification in the published index.json. Every other
+    field of every entry is left as it is, so no bundle is read or built."""
+    path = Path(public_root) / "index.json"
+    index = classify_index(read_json(path), documents_by_doc, areas)
+    index["version"] = CONTRACT_VERSION
+    index["generated_at"] = datetime.now(timezone.utc).isoformat()
+    write_json(path, index)
+    return index
+
+
 def _write_index_json(results: list, public_root: Path, companions_by_doc: dict | None = None,
                       checks_by_doc: dict | None = None,
-                      coverage_by_doc: dict | None = None) -> None:
+                      coverage_by_doc: dict | None = None,
+                      documents_by_doc: dict | None = None,
+                      areas: dict | None = None) -> None:
     """Write index.json and index.html. Every entry's `companions` is
     overlaid here, not cached, so the latest check shows even when no bundle
     was rebuilt (design D3). A published entry keeps the companions its
@@ -1567,6 +1610,8 @@ def _write_index_json(results: list, public_root: Path, companions_by_doc: dict 
         "documents": [entry(r) for r in published],
         "failed": [entry(r) for r in failed],
     }
+    if areas is not None:  # None only in tests of the other index fields
+        classify_index(index, documents_by_doc or {}, areas)
     public_root.mkdir(parents=True, exist_ok=True)
     write_json(public_root / "index.json", index)
     (public_root / "index.html").write_text(
@@ -1577,7 +1622,9 @@ def main():
     parser = argparse.ArgumentParser(
         description="Pack each publishable document into a reproducible bundle "
                     "and write public/documents/index.json")
-    parser.add_argument("--input", required=True, help="Path to assemble_html/output.json")
+    parser.add_argument("--input", default=None, help="Path to assemble_html/output.json")
+    parser.add_argument("--index-only", action="store_true",
+                        help="Only refresh the classification in the published index.json")
     parser.add_argument("--output", default=None, help="Path to write output.json")
     parser.add_argument("--force", action="store_true", help="Re-publish every document")
     parser.add_argument("--verbose", action="store_true", help="Print progress")
@@ -1593,6 +1640,14 @@ def main():
                              "restructure)")
     add_doc_arg(parser)
     args = parser.parse_args()
+    if args.input is None and not args.index_only:
+        parser.error("--input is required")
+    if args.index_only:
+        public_root = args.public_root or (STEP_DIR.parents[3] / "public" / "documents")
+        index = reindex(public_root, {d["doc_slug"]: d for d in load_documents()},
+                        load_vocabulary())
+        print(f"Reclassified {len(index['documents'])} document(s) in {public_root / 'index.json'}")
+        return
     if (args.public_root is None) != (args.bundle_assets_root is None):
         parser.error("--public-root and --bundle-assets-root must be given together")
     if args.allow_slug_changes:
@@ -1677,6 +1732,7 @@ def main():
                 action_register_bytes_by_doc=action_register_bytes_by_doc,
                 section_titles_by_doc=section_titles_by_doc,
                 documents_by_doc=documents_by_doc,
+                areas=load_vocabulary(),
                 bundle_assets_root=bundle_assets_root)
     except PublishGuardError as e:
         # process() has already appended these to errors.json.

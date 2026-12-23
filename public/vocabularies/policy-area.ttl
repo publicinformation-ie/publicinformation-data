@@ -1,0 +1,85 @@
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix pi: <https://data.publicinformation.ie/ns/terms#> .
+
+<https://data.publicinformation.ie/ns/policy-area>
+    a skos:ConceptScheme ;
+    dct:title "Policy area"@en ;
+    skos:scopeNote "Plain-language areas used to group Irish public policies and their documents. Each area is linked to one or more COFOG 1999 codes. A link means the subjects are related, not that they are the same: several areas share a code, and an area may cover only part of one. The list grows as documents on new subjects are added."@en ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dct:creator "PublicInformation.ie" ;
+    dct:issued "2026-12-23"^^xsd:date ;
+    owl:versionInfo "1.0.0" ;
+    pi:status "active" ;
+    skos:hasTopConcept <https://data.publicinformation.ie/ns/policy-area#climate-action>, <https://data.publicinformation.ie/ns/policy-area#planning-and-regional-development>, <https://data.publicinformation.ie/ns/policy-area#ports-boats-and-aviation>, <https://data.publicinformation.ie/ns/policy-area#public-transport>, <https://data.publicinformation.ie/ns/policy-area#roads-safety-and-freight>, <https://data.publicinformation.ie/ns/policy-area#transport-strategy-and-funding>, <https://data.publicinformation.ie/ns/policy-area#walking-and-cycling> .
+
+<https://data.publicinformation.ie/ns/policy-area#climate-action>
+    a skos:Concept ;
+    skos:notation "climate-action" ;
+    skos:prefLabel "Climate action"@en ;
+    skos:definition "Reducing greenhouse gas emissions and adapting to climate change: climate plans, their actions and the reports on their delivery."@en ;
+    skos:scopeNote "COFOG 1999 has no climate group. The nearest code is 05.6, Environmental protection n.e.c."@en ;
+    skos:relatedMatch <https://data.publicinformation.ie/ns/cofog#05.6> ;
+    pi:status "active" ;
+    skos:inScheme <https://data.publicinformation.ie/ns/policy-area> .
+
+<https://data.publicinformation.ie/ns/policy-area#planning-and-regional-development>
+    a skos:Concept ;
+    skos:notation "planning-and-regional-development" ;
+    skos:prefLabel "Planning and regional development"@en ;
+    skos:definition "Where and how places grow: spatial and economic strategies for regions and local areas."@en ;
+    skos:scopeNote "COFOG 1999 has no spatial planning group. The nearest code is 06.2, Community development."@en ;
+    skos:relatedMatch <https://data.publicinformation.ie/ns/cofog#06.2> ;
+    pi:status "active" ;
+    skos:inScheme <https://data.publicinformation.ie/ns/policy-area> .
+
+<https://data.publicinformation.ie/ns/policy-area#ports-boats-and-aviation>
+    a skos:Concept ;
+    skos:notation "ports-boats-and-aviation" ;
+    skos:prefLabel "Ports, boats and aviation"@en ;
+    skos:definition "Ports, the safety of boats and vessels, and air transport including drones."@en ;
+    skos:relatedMatch <https://data.publicinformation.ie/ns/cofog#04.5.2> ;
+    skos:relatedMatch <https://data.publicinformation.ie/ns/cofog#04.5.4> ;
+    pi:status "active" ;
+    skos:inScheme <https://data.publicinformation.ie/ns/policy-area> .
+
+<https://data.publicinformation.ie/ns/policy-area#public-transport>
+    a skos:Concept ;
+    skos:notation "public-transport" ;
+    skos:prefLabel "Public transport"@en ;
+    skos:definition "Scheduled bus and rail services for passengers, their networks and their stops."@en ;
+    skos:scopeNote "COFOG 1999 has no public transport class. Bus falls under road transport and rail under railway transport."@en ;
+    skos:relatedMatch <https://data.publicinformation.ie/ns/cofog#04.5.1> ;
+    skos:relatedMatch <https://data.publicinformation.ie/ns/cofog#04.5.3> ;
+    pi:status "active" ;
+    skos:inScheme <https://data.publicinformation.ie/ns/policy-area> .
+
+<https://data.publicinformation.ie/ns/policy-area#roads-safety-and-freight>
+    a skos:Concept ;
+    skos:notation "roads-safety-and-freight" ;
+    skos:prefLabel "Roads, safety and freight"@en ;
+    skos:definition "The national road network, road safety, road haulage and charging for electric vehicles."@en ;
+    skos:relatedMatch <https://data.publicinformation.ie/ns/cofog#04.5.1> ;
+    pi:status "active" ;
+    skos:inScheme <https://data.publicinformation.ie/ns/policy-area> .
+
+<https://data.publicinformation.ie/ns/policy-area#transport-strategy-and-funding>
+    a skos:Concept ;
+    skos:notation "transport-strategy-and-funding" ;
+    skos:prefLabel "Transport strategy and funding"@en ;
+    skos:definition "Policy and investment that cover several kinds of transport at once, and the rules for funding them."@en ;
+    skos:relatedMatch <https://data.publicinformation.ie/ns/cofog#04.5> ;
+    pi:status "active" ;
+    skos:inScheme <https://data.publicinformation.ie/ns/policy-area> .
+
+<https://data.publicinformation.ie/ns/policy-area#walking-and-cycling>
+    a skos:Concept ;
+    skos:notation "walking-and-cycling" ;
+    skos:prefLabel "Walking and cycling"@en ;
+    skos:definition "Walking, cycling and other active travel: networks, routes and design guidance."@en ;
+    skos:scopeNote "COFOG 1999 has no class for walking or cycling. The nearest code is 04.5.1, Road transport."@en ;
+    skos:relatedMatch <https://data.publicinformation.ie/ns/cofog#04.5.1> ;
+    pi:status "active" ;
+    skos:inScheme <https://data.publicinformation.ie/ns/policy-area> .

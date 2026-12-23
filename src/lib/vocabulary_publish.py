@@ -58,7 +58,8 @@ class Concept:
     label_ga: str | None = None
     label_ga_verified_by: str | None = None
     related: list[str] = field(default_factory=list)
-    replaced_by: str | None = None
+    replaced_by: list[str] = field(default_factory=list)
+    cofog: list[str] = field(default_factory=list)
     absence_verified: bool | None = None
 
 
@@ -86,6 +87,10 @@ class Scheme:
         return f"{self.uri}#{notation}"
 
     @property
+    def has_cofog(self) -> bool:
+        return any(c.cofog for c in self.concepts)
+
+    @property
     def has_absence_flag(self) -> bool:
         return any(c.absence_verified is not None for c in self.concepts)
 
@@ -99,10 +104,22 @@ def _text(value: Any) -> str:
     return value.strip() if isinstance(value, str) else ""
 
 
+def cofog_uri(code: str) -> str:
+    return f"{NS_BASE}/cofog#{code}"
+
+
+def _successors(value: Any) -> list[str]:
+    """`replaced_by` is one notation, or a list when a concept is split."""
+    items = value if isinstance(value, list) else [value]
+    return [_text(x) for x in items if _text(x)]
+
+
 def parse_scheme(raw: Any, *, source: str = "<scheme>", hidden_labels: dict[str, list[str]] | None = None,
-                 require_review: bool = True) -> Scheme:
+                 require_review: bool = True, cofog_codes: set[str] | None = None) -> Scheme:
     """Validate a loaded YAML mapping and return a Scheme. `hidden_labels` adds
-    code-derived aliases per notation (they take part in the uniqueness check)."""
+    code-derived aliases per notation (they take part in the uniqueness check).
+    `cofog_codes` is the published COFOG 1999 notations a concept may map to;
+    `cofog_mapping: required` on the scheme demands one on every active concept."""
     if not isinstance(raw, dict):
         raise SchemeError(f"{source}: scheme source must be a mapping")
     scheme_raw = raw.get("scheme")
@@ -153,9 +170,16 @@ def parse_scheme(raw: Any, *, source: str = "<scheme>", hidden_labels: dict[str,
             alt_labels=[_text(x) for x in c.get("alt_labels") or []],
             hidden_labels=[_text(x) for x in c.get("hidden_labels") or []] + list(extra_hidden.get(name, [])),
             label_ga=_text(c.get("label_ga")) or None, label_ga_verified_by=_text(c.get("label_ga_verified_by")) or None,
-            related=list(c.get("related") or []), replaced_by=_text(c.get("replaced_by")) or None,
+            related=list(c.get("related") or []), replaced_by=_successors(c.get("replaced_by")),
+            cofog=[_text(x) or str(x) for x in c.get("cofog") or []],
             absence_verified=c.get("absence_verified"),
         )
+        for code in concept.cofog:
+            if code not in (cofog_codes or set()):
+                raise SchemeError(f"scheme '{sid}': concept '{name}' maps to '{code}', "
+                                  "which is not in the published COFOG 1999 vocabulary")
+        if scheme_raw.get("cofog_mapping") == "required" and concept.status == "active" and not concept.cofog:
+            raise SchemeError(f"scheme '{sid}': concept '{name}' is active but has no COFOG code")
         if concept.absence_verified is not None and not isinstance(concept.absence_verified, bool):
             raise SchemeError(f"scheme '{sid}': concept '{name}' absence_verified must be true or false")
         for text in (concept.label, concept.definition, concept.scope_note, *concept.alt_labels, *concept.hidden_labels):
@@ -176,7 +200,7 @@ def parse_scheme(raw: Any, *, source: str = "<scheme>", hidden_labels: dict[str,
         concept.hidden_labels = _dedupe_hidden(concept)
         concepts.append(concept)
     for concept in concepts:
-        for ref in concept.related + ([concept.replaced_by] if concept.replaced_by else []):
+        for ref in concept.related + concept.replaced_by:
             if ref not in notations:
                 raise SchemeError(f"scheme '{sid}': concept '{concept.notation}' links to unknown concept '{ref}'")
     return Scheme(
@@ -202,12 +226,14 @@ def _dedupe_hidden(concept: Concept) -> list[str]:
     return sorted(out, key=lambda s: (fold(s), s))
 
 
-def load_scheme(path: Path, *, hidden_labels: dict[str, list[str]] | None = None, require_review: bool = True) -> Scheme:
+def load_scheme(path: Path, *, hidden_labels: dict[str, list[str]] | None = None, require_review: bool = True,
+                cofog_codes: set[str] | None = None) -> Scheme:
     try:
         raw = yaml.safe_load(path.read_text(encoding="utf-8"))
     except yaml.YAMLError as exc:
         raise SchemeError(f"{path.name}: invalid YAML: {exc}") from exc
-    return parse_scheme(raw, source=path.name, hidden_labels=hidden_labels, require_review=require_review)
+    return parse_scheme(raw, source=path.name, hidden_labels=hidden_labels, require_review=require_review,
+                        cofog_codes=cofog_codes)
 
 
 # --- deprecate, never delete -------------------------------------------------
@@ -268,8 +294,8 @@ def render_ttl(scheme: Scheme) -> str:
         lines += [f"    skos:altLabel {_lit(a)} ;" for a in c.alt_labels]
         lines += [f"    skos:hiddenLabel {_lit(h, None)} ;" for h in c.hidden_labels]
         lines += [f"    skos:related <{scheme.concept_uri(r)}> ;" for r in c.related]
-        if c.replaced_by:
-            lines.append(f"    dct:isReplacedBy <{scheme.concept_uri(c.replaced_by)}> ;")
+        lines += [f"    skos:relatedMatch <{cofog_uri(code)}> ;" for code in c.cofog]
+        lines += [f"    dct:isReplacedBy <{scheme.concept_uri(r)}> ;" for r in c.replaced_by]
         if c.status == "deprecated":
             lines.append("    owl:deprecated true ;")
         if c.absence_verified is not None:
@@ -281,7 +307,8 @@ def render_ttl(scheme: Scheme) -> str:
 
 
 def csv_columns(scheme: Scheme) -> list[str]:
-    return ["uri", "notation", "name", "description"] + (["absence_verified"] if scheme.has_absence_flag else [])
+    return (["uri", "notation", "name", "description"] + (["absence_verified"] if scheme.has_absence_flag else [])
+            + (["cofog"] if scheme.has_cofog else []))
 
 
 def render_csv(scheme: Scheme) -> str:
@@ -292,6 +319,8 @@ def render_csv(scheme: Scheme) -> str:
         row = [scheme.concept_uri(c.notation), c.notation, c.label, c.definition]
         if scheme.has_absence_flag:
             row.append("" if c.absence_verified is None else str(c.absence_verified).lower())
+        if scheme.has_cofog:
+            row.append(" ".join(c.cofog))
         w.writerow(row)
     return buf.getvalue()
 
@@ -306,6 +335,9 @@ def render_csvw(scheme: Scheme) -> str:
     if scheme.has_absence_flag:
         cols.append({"name": "absence_verified", "titles": "Absence verified", "datatype": "boolean",
                      "description": "True when the source was checked and the value is truly absent or not applicable"})
+    if scheme.has_cofog:
+        cols.append({"name": "cofog", "titles": "COFOG 1999", "datatype": "string", "separator": " ",
+                     "description": "Related COFOG 1999 codes"})
     doc = {"@context": "http://www.w3.org/ns/csvw", "url": f"{scheme.id}.csv",
            "tableSchema": {"columns": cols, "primaryKey": "uri", "aboutUrl": "{uri}"}}
     return json.dumps(doc, indent=2) + "\n"
@@ -323,7 +355,10 @@ def render_json(scheme: Scheme) -> str:
         if c.related:
             d["related"] = [scheme.concept_uri(r) for r in c.related]
         if c.replaced_by:
-            d["replaced_by"] = scheme.concept_uri(c.replaced_by)
+            successors = [scheme.concept_uri(r) for r in c.replaced_by]
+            d["replaced_by"] = successors[0] if len(successors) == 1 else successors
+        if c.cofog:
+            d["cofog"] = [cofog_uri(code) for code in c.cofog]
         if c.absence_verified is not None:
             d["absence_verified"] = c.absence_verified
         concepts.append(d)
@@ -362,6 +397,10 @@ def render_md(scheme: Scheme) -> str:
         lines += [f"## `{c.notation}`: {c.label}", "", c.definition, ""]
         if c.scope_note:
             lines += [f"Scope: {c.scope_note}", ""]
+        if c.cofog:
+            lines += ["COFOG 1999: " + ", ".join(f"[{code}]({cofog_uri(code)})" for code in c.cofog), ""]
+        if c.replaced_by:
+            lines += ["Replaced by: " + ", ".join(f"`{r}`" for r in c.replaced_by), ""]
         if c.absence_verified is not None:
             lines += [f"Absence verified: {'yes' if c.absence_verified else 'no'}", ""]
         if c.status != "active":
@@ -403,6 +442,12 @@ def render_html(scheme: Scheme) -> str:
                   f"<p>{e(c.definition)}</p>"]
         if c.scope_note:
             parts.append(f"<p><strong>Scope:</strong> {e(c.scope_note)}</p>")
+        if c.cofog:
+            parts.append("<p><strong>COFOG 1999:</strong> " + ", ".join(
+                f'<a href="{e(cofog_uri(code))}">{e(code)}</a>' for code in c.cofog) + "</p>")
+        if c.replaced_by:
+            parts.append("<p><strong>Replaced by:</strong> " + ", ".join(
+                f'<a href="#{e(r)}">{e(r)}</a>' for r in c.replaced_by) + "</p>")
         if c.absence_verified is not None:
             parts.append(f"<p><strong>Absence verified:</strong> {'yes' if c.absence_verified else 'no'}</p>")
         parts.append(f"<p><strong>Status:</strong> {e(c.status)}</p>")

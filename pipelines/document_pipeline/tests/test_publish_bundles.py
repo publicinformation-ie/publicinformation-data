@@ -23,6 +23,8 @@ from lib.file_utils import IncrementalWriter
 from steps.publish_bundles import process as publish_module
 from steps.publish_bundles.process import (
     CONTRACT_VERSION,
+    classify_index,
+    reindex,
     FULL_PAGE_CSS,
     INDEX_CSS,
     STYLESHEET,
@@ -175,7 +177,7 @@ def test_index_json_matches_contract_shape_and_lists_one_document(
     _s, public_root = _publish(tmp_path, record, fetch_record, structure_record, assemble_dir)
 
     index = json.loads((public_root / "index.json").read_text())
-    assert index["version"] == CONTRACT_VERSION == "3.8.0"
+    assert index["version"] == CONTRACT_VERSION == "3.9.0"
     assert "generated_at" in index
     assert [d["doc_slug"] for d in index["documents"]] == [DOC]
     assert index["failed"] == []
@@ -761,6 +763,9 @@ def _main_fixture(tmp_path, monkeypatch, record, structure_record, fetch_record=
     step_dir = tmp_path / "step"
     step_dir.mkdir()
     monkeypatch.setattr(publish_module, "STEP_DIR", step_dir)
+    monkeypatch.setattr(publish_module, "load_documents", lambda: [{
+        "doc_slug": DOC, "companions": [], "section_titles": {},
+        **_curated("walking-and-cycling")}])
     out = tmp_path / "out.json"
     monkeypatch.setattr(sys, "argv", [
         "process.py", "--input", str(assemble / "output.json"),
@@ -2356,3 +2361,74 @@ def test_main_requires_public_root_and_bundle_assets_root_as_a_pair(
         publish_module.main()
     assert exc.value.code == 2
     assert missing in capsys.readouterr().err
+
+
+# --- classification and policy_areas in index.json (contract 3.9.0) -----------
+
+def _area(notation, label, *codes):
+    return {"notation": notation, "label": label, "uri": f"https://example.org/area#{notation}",
+            "status": "active", "replaced_by": [],
+            "cofog": [{"notation": c, "label": f"Title {c}", "uri": f"https://example.org/cofog#{c}"}
+                      for c in codes]}
+
+
+AREAS = {a["notation"]: a for a in (
+    _area("walking-and-cycling", "Walking and cycling", "04.5.1"),
+    _area("climate-action", "Climate action", "05.6"),
+    _area("unused", "Unused", "04.5"))}
+
+
+def _curated(area, doc_type="guide", period=None, parts=None):
+    return {"policy_area": area, "doc_type": doc_type, "period": period, "reported_parts": parts}
+
+
+def _index_of(*slugs):
+    return {"version": "3.8.0", "generated_at": "x", "failed": [{"doc_slug": "held"}],
+            "documents": [{"doc_slug": s, "title": s, "bundle_sha256": "abc"} for s in slugs]}
+
+
+def test_classify_index_adds_the_four_fields_and_the_areas_in_use():
+    parts = {"unit": "quarter", "covered": [2, 3], "total": 4}
+    year = {"start_year": 2025, "end_year": 2025}
+    index = classify_index(_index_of("a", "b", "c"), {
+        "a": _curated("walking-and-cycling"),
+        "b": _curated("climate-action", "progress-report", year, parts),
+        "c": _curated("walking-and-cycling", "strategy", {"start_year": None, "end_year": 2050}),
+    }, AREAS)
+    a, b, c = index["documents"]
+    assert (a["policy_area"], a["doc_type"], a["period"], a["reported_parts"]) == (
+        "walking-and-cycling", "guide", None, None)
+    assert (b["period"], b["reported_parts"]) == (year, parts)
+    assert c["period"] == {"start_year": None, "end_year": 2050}
+    assert a["bundle_sha256"] == "abc" and a["title"] == "a"
+    assert index["failed"] == [{"doc_slug": "held"}]
+    assert [x["notation"] for x in index["policy_areas"]] == ["climate-action", "walking-and-cycling"]
+    assert index["policy_areas"][0] == {
+        "notation": "climate-action", "label": "Climate action",
+        "uri": "https://example.org/area#climate-action",
+        "cofog": AREAS["climate-action"]["cofog"]}
+
+
+def test_classify_index_names_a_published_document_it_cannot_classify():
+    with pytest.raises(ValueError, match="gone"):
+        classify_index(_index_of("gone"), {}, AREAS)
+
+
+def test_reindex_changes_only_classification_and_version(tmp_path):
+    before = _index_of("a")
+    before["documents"][0]["companions"] = [{"last_checked_at": "2026-12-17", "kind": "other"}]
+    (tmp_path / "index.json").write_text(json.dumps(before), encoding="utf-8")
+    reindex(tmp_path, {"a": _curated("climate-action")}, AREAS)
+    after = json.loads((tmp_path / "index.json").read_text())
+    assert after["version"] == CONTRACT_VERSION
+    entry = after["documents"][0]
+    assert {k: entry[k] for k in before["documents"][0]} == before["documents"][0]
+    assert entry["policy_area"] == "climate-action"
+    assert after["failed"] == before["failed"]
+
+
+def test_published_index_classification_stays_out_of_meta(
+        record, fetch_record, structure_record, assemble_dir, tmp_path):
+    index, meta, _public = _run_c(tmp_path, record, fetch_record, structure_record,
+                                  assemble_dir)
+    assert not {"policy_area", "doc_type", "period", "reported_parts"} & set(meta)
