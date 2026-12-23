@@ -31,6 +31,13 @@ SKIP_ANCHOR_KINDS = ("blank", "column_header", "anchor")
 COMPARED_STREAM = "active_travel"
 
 
+def _nearest_euro(raw: str) -> int | None:
+    """Round a printed amount with cents, or None if its euro part is unreadable."""
+    whole, _, cents = raw.rpartition(".")
+    value = parse_amount(whole)["value"]
+    return None if value is None else value + (int(cents) >= 50)
+
+
 def parse_summary(summary_rows: list[dict], aliases: dict) -> tuple[dict, list[dict]]:
     """Return (declared per recipient, excluded lines) for one document."""
     declared: dict[str, dict] = {}
@@ -60,6 +67,9 @@ def parse_summary(summary_rows: list[dict], aliases: dict) -> tuple[dict, list[d
         declared[recipient["canonical"]] = {
             "amount_eur": parsed["value"],
             "error": parsed["error"],
+            "nearest_eur": (_nearest_euro(parsed["raw"])
+                            if parsed["error"] == "sub_euro_amount" else None),
+            "raw": parsed["raw"],
             "label": label,
             "page": row["page"],
         }
@@ -115,6 +125,17 @@ def run(input_data: dict, document: str | None = None,
                 continue  # already reported by reconcile_sections
 
             extracted = active["extracted_eur"]
+            # A summary with cents confirms only a total a reviewer already
+            # accepted; it is never rounded to make any other stream agree.
+            if (item["nearest_eur"] is not None
+                    and active.get("accepted_exception")
+                    and active["declared_eur"] == item["nearest_eur"]):
+                comparisons.append({
+                    "document_id": document_id, "recipient": recipient_name,
+                    "declared_eur": item["nearest_eur"], "extracted_eur": extracted,
+                    "summary_printed": item["raw"],
+                })
+                continue
             if item["error"] is not None:
                 reasons = [f"summary amount for {recipient_name} could not be read"]
             else:

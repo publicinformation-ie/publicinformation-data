@@ -98,7 +98,7 @@ The dataset is still smaller than the PDFs in places, on purpose:
 | 2024 | 898 | 351,755,483 | Galway County (the table prints no total); one Sligo row printed `€ -` |
 | 2025 | 927 | 342,420,134 | Wicklow other-NTA-streams block (rows €50,000 over the printed subtotal); 31 rows printed `N/A*` |
 | 2026 | 1,035 | 326,380,999 | — |
-| 2027 | 1,065 | 474,109,751 | — |
+| 2027 | 1,062 | 474,644,951 | — |
 
 Project rows printed with `N/A*` (2025) are not published: the document states the scheme will be designed under a different project code and prints no allocation. Amounts are published as whole euro; a printed figure with non-zero cents would not be.
 

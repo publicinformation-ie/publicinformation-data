@@ -31,9 +31,8 @@ PUBLIC_BODIES = PIPELINE_DIR.parent.parent / "pipelines/foi_pipeline/steps/find_
 # amounts); South Dublin 2022 and Fingal 2024 then reconcile and publish.
 # 2025 and 2026 were raised (913 -> 927, 983 -> 1014) when every table on a page
 # started being read, not only the largest.
-# 2027 was added at 1,065 after recovering one dropped project code cell and
-# two printed rows outside the detected table borders.
-BASELINE = {2022: 1044, 2023: 1156, 2024: 898, 2025: 927, 2026: 1035, 2027: 1065}
+# 2027 is 1,062 as of the NTA's reissued document (2026-12-23).
+BASELINE = {2022: 1044, 2023: 1156, 2024: 898, 2025: 927, 2026: 1035, 2027: 1062}
 TOLERANCE = 0.02
 
 CACHE_READY = all(cache_path(document["url"]).exists()
