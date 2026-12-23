@@ -4,6 +4,15 @@ All notable changes to the Public Bodies dataset will be documented in this file
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
+## [active-travel-allocations 1.0.0] - 2026-12-23 (NTA reissued the 2027 allocations)
+
+Content change. `owl:versionInfo` stays 1.0.0: no schema change.
+
+### Changed
+- The 2027 records now come from the NTA's reissued [2027 allocations PDF](https://www.nationaltransport.ie/wp-content/uploads/2026/12/Active-Travel-Investment-Grants-2027-Allocations.pdf), which replaces the file published earlier. 1,062 records, €474,644,951 (was 1,065 and €474,109,751); 6,122 records and €2,215,187,703 in total.
+- Project rows changed for Fingal (65 to 59 rows, same total), Meath (same row count and total) and Kilkenny (35 to 38 rows, €4,000,000 to €4,535,200). Records from the earlier 2027 file that are not in the new one are gone, so some identifiers no longer resolve.
+- The 2027 source URL and SHA-256 changed on every 2027 record. 2022–2026 are unchanged.
+
 ## [data site] - 2026-12-22 (GitHub Pages retired)
 
 No dataset or URL changed.
