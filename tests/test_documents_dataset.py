@@ -185,7 +185,7 @@ def test_published_coverage_manifests_match_bundles_and_index_flags():
 
     docs = INDEX.parent
     index = json.loads(INDEX.read_text(encoding="utf-8"))
-    assert index["version"] == "3.8.0"
+    assert index["version"] == "3.9.0"
     for entry in index["documents"]:
         slug = entry["doc_slug"]
         loose = (docs / slug / "coverage.json").read_bytes()

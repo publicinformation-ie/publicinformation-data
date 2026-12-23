@@ -1,3 +1,5 @@
+import re
+
 import pytest
 
 from documents import InvalidDocumentRole, load_documents
@@ -23,7 +25,14 @@ documents:
 
 
 def _with_default(text):
-    # converter_default is required; fixtures that do not exercise it get one.
+    # converter_default and doc_type are required; fixtures that do not exercise
+    # them get one, the type following the policy_role.
+    if "doc_type" not in text:
+        text = re.sub(
+            r"^( +)policy_role: (\S+)(.*)$",
+            lambda m: (f"{m[0]}\n{m[1]}doc_type: "
+                       f"{'progress-report' if m[2] == 'progress-report' else 'plan'}"),
+            text, flags=re.M)
     return text if "converter_default" in text else "converter_default: marker\n" + text
 
 
@@ -38,6 +47,10 @@ def test_load_documents_returns_one_normalised_record(tmp_path):
     assert records == [{
         "policy_id": "greater-dublin-area-transport-strategy",
         "policy_role": "primary",
+        "doc_type": "plan",
+        "policy_area": "transport-strategy-and-funding",
+        "period": None,
+        "reported_parts": None,
         "doc_slug": "gda-transport-strategy-2022-2042",
         "title": "GDA Transport Strategy",
         "url": "https://example.org/strategy.pdf",

@@ -4,6 +4,15 @@ All notable changes to the Public Bodies dataset will be documented in this file
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
+## [documents 3.9.0] - 2026-12-23
+
+Additive (MINOR) bundle-contract change: `index.json` `version` 3.8.0 -> 3.9.0. No bundle, `bundle_sha256`, slug or existing field changes.
+
+### Added
+- `index.json` `documents[]` entries gain `policy_area`, `doc_type` (`strategy`, `plan`, `progress-report` or `guide`), `period` and `reported_parts`; `period` and `reported_parts` are null when the document states none.
+- `index.json` gains `policy_areas`: the label, URI and COFOG 1999 codes of each area in use.
+- A `policy-area` vocabulary under `vocabularies/` and `ns/`, with seven areas linked to COFOG 1999, and its DCAT record in `catalog/`.
+
 ## [active-travel-allocations 1.0.0] - 2026-12-23 (NTA reissued the 2027 allocations)
 
 Content change. `owl:versionInfo` stays 1.0.0: no schema change.

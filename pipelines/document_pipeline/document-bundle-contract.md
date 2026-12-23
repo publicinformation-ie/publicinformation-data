@@ -2,7 +2,7 @@
 
 **Date:** 2026-08-10
 **Status:** Authoritative. Both repos plan against this file. Current contract
-version: **3.8.0** (2026-12-18). Earlier versions are in section 8.
+version: **3.9.0** (2026-12-23). Earlier versions are in section 8.
 **Producer:** `publicinformation-data`, `pipelines/document_pipeline/steps/publish_bundles/`
 **Consumer:** `publicinformation-web`, a new `scripts/seed/documents.ts` stage
 
@@ -83,7 +83,7 @@ fail to build.
 
 ```json
 {
-  "version": "3.8.0",
+  "version": "3.9.0",
   "generated_at": "2026-08-10T09:14:22Z",
   "documents": [
     {
@@ -108,6 +108,10 @@ fail to build.
       "role": null,
       "reports_on": null,
       "status_annex_url": null,
+      "policy_area": "transport-strategy-and-funding",
+      "doc_type": "strategy",
+      "period": { "start_year": 2022, "end_year": 2042 },
+      "reported_parts": null,
       "coverage_flags": [],
       "companions": [
         {
@@ -134,6 +138,16 @@ fail to build.
       "coverage_flags": [],
       "companions": []
     }
+  ],
+  "policy_areas": [
+    {
+      "notation": "transport-strategy-and-funding",
+      "label": "Transport strategy and funding",
+      "uri": "https://data.publicinformation.ie/ns/policy-area#transport-strategy-and-funding",
+      "cofog": [
+        { "notation": "04.5", "label": "Transport", "uri": "https://data.publicinformation.ie/ns/cofog#04.5" }
+      ]
+    }
   ]
 }
 ```
@@ -154,6 +168,11 @@ fail to build.
 | `role` | (3.8.0) Nullable. The curated series role, `plan` or `report`; null when the curated entry states no role. Copied from `documents.yml`; never inferred. |
 | `reports_on` | (3.8.0) Nullable. On a report, a list of doc slugs of the Plans/annexes it reports on in curated order; a single curated slug is published as a one-item list. Null on a plan or when not declared. A listed held plan is still named here and is found in `failed[]`. |
 | `status_annex_url` | (3.8.0) Nullable. The declared `status_annex` URL (the companion XLSX) of a progress report, or null when it has none. |
+| `policy_area` | (3.9.0) On `documents[]` only. Notation of the area of the document's policy; join it to `policy_areas`. Never infer it from the label. |
+| `doc_type` | (3.9.0) On `documents[]` only. One of `strategy` (says what outcome is wanted and why), `plan` (sets out what will be delivered), `progress-report` (reports delivery of an earlier plan; exactly the documents with `policy_role` `progress-report`) or `guide` (tells practitioners how to carry out a task). Unlike `policy_role` and `role`, it says what the document is. A new type is a minor version. |
+| `period` | (3.9.0) On `documents[]` only. Nullable `{start_year, end_year}`: the years the document itself says it covers. `start_year` is null when only an end is stated. Never taken from a publication or edition year. A progress report's period is the span it reports on, not the span of its plan. |
+| `reported_parts` | (3.9.0) On `documents[]` only. Nullable `{unit, covered, total}`: which quarters or years of its plan a progress report covers. `unit` is `quarter` or `year`, `covered` is an ascending list of part numbers from 1 to `total`. A part may be incomplete: year 4 of the Sustainable Mobility Policy action plan is nine months. |
+| `policy_areas` | (3.9.0) Top level. One entry for each area used by a published document, ordered by `notation`: `notation`, `label`, `uri` and `cofog`, each COFOG 1999 code with its `notation`, official `label` and `uri`. The classification fields are in `index.json` only, never in `meta.json`, so changing them changes no `bundle_sha256`. Labels may be reworded at any time; the notation never changes. |
 | `coverage_flags` | (3.7.0) Present on every `documents[]` and `failed[]` entry, sorted, possibly empty. Short codes derived from `coverage.json`: `actions_missing`, `image_placeholders`, `pages_gap`, `part_absent_in_source`, `part_missing`, `part_unverified`, `sections_missing` (§4 `coverage.json`). A failed entry or a document with no coverage result has `[]`. The index is overlaid from the latest coverage result even when the bundle was not rebuilt. |
 | `companions` | (3.2.0) Present on every `documents[]` and `failed[]` entry, possibly empty. Documents that this document refers to but that are separate documents, such as an Annex of Actions its publisher has not released yet. Each object has the `meta.json` companion fields (§4) plus `last_checked_at` and `check_outcome`. A held document still lists its companions in `failed[]`. |
 | companion `last_checked_at` | (3.2.0) Nullable ISO-8601 timestamp of the data side's latest automated check of `landing_url`, successful or not. Null when the companion was never checked or is `published`. Changes on most runs; it is **only** in `index.json`, never in `meta.json`, so it never changes `bundle_sha256`. |
@@ -1049,6 +1068,11 @@ OCR models are in scope: they are pinned and recorded in `meta.json` (section 4)
 
 Version history:
 
+- 3.9.0 (2026-12-23) — **non-breaking.** `index.json` `documents[]` entries gain
+  `policy_area`, `doc_type`, `period` and `reported_parts`, and the index gains
+  a top-level `policy_areas` list. `index.json` `version` is `"3.9.0"`. No
+  bundle, loose file, `bundle_sha256`, existing field or slug changes; bundle
+  files keep the `contract_version` they were built with.
 - 3.8.0 (2026-12-18) — **non-breaking.** A crosswalk's newer Plan edition gains optional `crosswalk.json` and `changelog.json`, and the newest Plan edition gains `action-register.json`, each in the bundle and loose with identical bytes. `index.json` `documents[]` entries gain `role`, `reports_on` and `status_annex_url`. Layout, section format and slugs are otherwise unchanged. `index.json` `version` is `"3.8.0"`; bundles that gain a series file get a new `bundle_sha256`, and every `index.json` entry carries the three new fields. The `legacy-register.json` name is not published.
 - 3.7.0 (2026-12-18) — **non-breaking.** Every published document gains
   `coverage.json` at the bundle root and loose at
@@ -1194,6 +1218,13 @@ publish commit.
 - In loose/bundled `full.html` the embedded CSS is now `style.css` plus one
   trailing page-frame `body` rule; treat the first rules as the bundle
   stylesheet.
+
+**Migration notes for consumers (3.8.0 to 3.9.0)**
+
+- Accept `version` `"3.9.0"` (any 3.x check already passes). Nothing was removed or retyped; ignore fields you do not use.
+- Group documents by `policy_area` and take the label from `policy_areas`; do not hard-code the list of areas or their labels, because both change without a contract version.
+- Expect a new `doc_type` value only with a minor version, and show an unknown one without a type.
+- `period` and `reported_parts` are often null. Do not fill them from `published_date` or the slug.
 
 **Migration notes for consumers (3.7.0 to 3.8.0)**
 
