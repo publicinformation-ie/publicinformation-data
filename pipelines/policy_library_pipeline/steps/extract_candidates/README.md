@@ -15,9 +15,11 @@ filter and pagination links are ignored.
 
 Title is the link text as listed (whitespace collapsed, never
 filename-derived). When the link text is generic (`Download PDF`,
-`Download 97 KB`, `PDF`, `Read more`) or image-alt cover text, the title
-is taken from the nearest local card/item heading (or a preceding section
-heading for heading-less download buttons); an unlabelled generic link is
+`Download 97 KB`, `PDF`, `Read more`), empty or image-alt cover text, the
+title comes from the link's own card (`article`, `li`, `tr`, or a
+card/item/publication class): first heading, then the text of another link
+to the same URL, then image alt text. Only a link outside any card may take a
+preceding section heading. An unlabelled generic link with no such title is
 skipped rather than queued. A date is recorded only when the listing
 card's subheading literally starts with a date (`date_evidence:
 "listing"`); otherwise `published_date: null`, `date_evidence:

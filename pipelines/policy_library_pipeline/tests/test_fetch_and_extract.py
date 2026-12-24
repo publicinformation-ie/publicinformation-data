@@ -265,3 +265,85 @@ def test_extract_candidates_carries_seed_candidates_forward(tmp_path):
     assert errors == []
     assert len(candidates) == 2
     assert any(c["source_kind"] == "research_seed" for c in candidates)
+
+
+_HERITAGE_FILES = "https://www.heritagecouncil.ie/content/files/"
+
+
+def test_heritage_council_real_page_titles_each_url_from_its_own_card():
+    html = (FIXTURES / "heritage_council_publications.html").read_text()
+    source = _source(source_id="heritage", public_body_name="Heritage Council",
+                     listing_url="https://www.heritagecouncil.ie/publications")
+    candidates = extract_from_html(html, source, accessed_on="2026-12-14")
+    expected = {
+        "HC-Climate-Action-Roadmap-2025_Final.pdf": "Climate Action Roadmap 2025",
+        "Sustainability-Strategy.pdf": "Sustainability Strategy 2026-2030",
+        "Archival-Collections-Guide-FINAL.pdf":
+            "Guide to Caring for Family and Estate Archival Collections in "
+            "Irish Historic Houses",
+        "Heritage-AR-25-design-Draft-Eng-and-Irish-NEW2.pdf":
+            "2025 Annual Report of The Heritage Council",
+        "DEI.pdf": "Diversity, Equity and Inclusion (DEI) Policy",
+        "County-Biodiversity-Areas-FAQ_2026-07-17-145521_dlnz.pdf":
+            "County Biodiversity Areas FAQs",
+        "Heritage-Council-2024-Annual-Report.pdf":
+            "2024 Annual Report of The Heritage Council",
+        "Best-Practice-in-Community-Management-of-Heritage-Rich-Landscapes.pdf":
+            "Best Practice in Community Management of Heritage-Rich Landscapes",
+        "TY-Adopt-a-Monument-Guide_2026-03-27-091246_bhmd.pdf":
+            "TY Adopt a Monument",
+        "Havens-for-Nature_Supporting-Biodiversity-in-Faith-Grounds.pdf":
+            "Havens for Nature: Supporting Biodiversity in Faith Grounds",
+    }
+    assert {c["url"]: c["title_as_listed"] for c in candidates} == {
+        _HERITAGE_FILES + name: title for name, title in expected.items()
+    }
+
+
+def test_image_link_takes_title_from_same_url_text_link_in_its_own_card():
+    titles = {
+        "national-farm-survey-sustainability-report-2025":
+            "National Farm Survey – Sustainability Report 2025",
+        "outlook-2027": "Outlook 2027",
+        "water-quality-conference-2026": "Water Quality Conference 2026",
+    }
+    cards = "".join(
+        f"<article class='publication'>"
+        f"<a class='article-image' href='/publications/{slug}/'>"
+        f"<img src='cover.jpg' alt='Cover image'></a>"
+        # relative and absolute forms of one URL must be treated as the same
+        f"<a href='https://teagasc.ie/publications/{slug}'>{title}</a>"
+        f"</article>"
+        for slug, title in titles.items()
+    )
+    html = (
+        "<html><body><main><div class='content-primary'>"
+        "<h2>TResearch Autumn/Winter 2026</h2><h2>Publications</h2>"
+        f"{cards}</div></main></body></html>"
+    )
+    source = _source(listing_url="https://teagasc.ie/publications/")
+    candidates = extract_from_html(html, source, accessed_on="2026-12-14")
+    assert [(c["url"], c["title_as_listed"]) for c in candidates] == [
+        (f"https://teagasc.ie/publications/{slug}/", title)
+        for slug, title in titles.items()
+    ]
+
+
+def test_link_in_card_without_title_does_not_take_previous_heading():
+    html = (
+        "<html><body><main>"
+        "<article><h2>First Report</h2>"
+        "<a href='https://example.ie/first.pdf'>Download PDF</a></article>"
+        "<article><a href='https://example.ie/untitled.pdf'></a></article>"
+        "<article><a href='https://example.ie/alt.pdf'></a>"
+        "<img alt='Card Image Title'></article>"
+        "<article><a href='https://example.ie/own-alt.pdf'>"
+        "<img alt='Anchor Image Title'></a><img alt='Other Image'></article>"
+        "</main></body></html>"
+    )
+    candidates = extract_from_html(html, _source(), accessed_on="2026-12-14")
+    assert {c["url"]: c["title_as_listed"] for c in candidates} == {
+        "https://example.ie/first.pdf": "First Report",
+        "https://example.ie/alt.pdf": "Card Image Title",
+        "https://example.ie/own-alt.pdf": "Anchor Image Title",
+    }
