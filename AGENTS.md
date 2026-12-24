@@ -260,7 +260,7 @@ Paid steps: `extract_spc_items` (llm).
 
 ## Tests
 
-Five separate suites, all via `uv run pytest`:
+Separate suites, all via `uv run pytest`:
 
 | Suite | Command |
 |---|---|
@@ -268,10 +268,11 @@ Five separate suites, all via `uv run pytest`:
 | Document pipeline | `uv run pytest pipelines/document_pipeline/tests -q` |
 | SPC pipeline steps | `uv run pytest pipelines/spc_pipeline/tests -q` |
 | Councillors pipeline | `uv run pytest pipelines/councillors_pipeline/tests -q` |
+| Policy library pipeline | `uv run pytest pipelines/policy_library_pipeline/tests -q` |
 | Scripts / transforms (repo root) | `uv run pytest tests/ -q` |
 | Type checking | `uv run pyright` (shared `src/` library) |
 
-CI currently enforces the five test suites, `pyright`, and generated-document consistency. No formatter or linter is enforced.
+CI currently enforces these test suites, `pyright`, and generated-document consistency. No formatter or linter is enforced.
 
 ## Pipeline Status
 
