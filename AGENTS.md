@@ -307,9 +307,13 @@ Full pipeline runs can modify many generated artifacts. They may also consume AP
 
 ## Subagent Dispatch (cost control)
 
-Dispatch the cheapest agent tier that can do the job and escalate deliberately — a rule that is cheap for one call gets expensive across an N-way fan-out. As a default: search/locate/triage → `explorer` (haiku/low); implementation and per-round review → `general` (sonnet/medium); one final review per branch → top tier.
+Dispatch the cheapest agent tier that can do the job and escalate deliberately — a rule that is cheap for one call gets expensive across an N-way fan-out. As a default: search/locate/triage → haiku; implementation and research → sonnet/medium; one final review per branch → top tier. The agent names depend on the harness:
 
-Claude Code sessions additionally have named agents in `.claude/agents/` (`explorer`, `implementer`, `reviewer`, `final-reviewer`) and a `PreToolUse` hook that auto-downgrades non-compliant `model: opus` dispatches — keep passing explicit `model` + `subagent_type` when dispatching from Claude Code.
+- **OpenCode, Claude models:** `claude-explorer` (haiku), `claude-implementer` (sonnet) and `claude-reviewer` (opus, once per branch rather than after every task). Do not use `general` or `explore`: they inherit the session's model, so an Opus session gets Opus subagents. These agents live in the user's global OpenCode config (`~/.config/opencode/agents/`), not in this repository; if they are missing, say so rather than silently falling back.
+- **OpenCode, other providers:** `general` and `explore`, which stay on the session's own model.
+- **Claude Code:** the named agents below.
+
+Claude Code sessions have named agents in `.claude/agents/` (`explorer`, `implementer`, `reviewer`, `final-reviewer`) and a `PreToolUse` hook that auto-downgrades non-compliant `model: opus` dispatches — keep passing explicit `model` + `subagent_type` when dispatching from Claude Code.
 
 ## Repository Structure
 
