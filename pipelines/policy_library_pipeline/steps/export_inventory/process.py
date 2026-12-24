@@ -20,10 +20,15 @@ _REVIEW_STATUSES = {
 }
 
 
-def _review_fields(candidate_id, decisions: dict) -> dict:
+def _review_fields(candidate: dict, decisions: dict) -> dict:
+    """Reviewer decision first, then rule exclusions for rows still open."""
+    candidate_id = candidate.get("candidate_id")
     record = decisions.get(candidate_id)
+    rule = candidate.get("auto_exclusion")
+    rule_fields = {"review_status": "excluded",
+                   "review_reason": rule["reason"]} if rule else None
     if record is None:
-        return {"review_status": "unreviewed", "review_reason": ""}
+        return rule_fields or {"review_status": "unreviewed", "review_reason": ""}
     status = None
     if isinstance(record, dict):
         status = _REVIEW_STATUSES.get(
@@ -31,6 +36,8 @@ def _review_fields(candidate_id, decisions: dict) -> dict:
     if status is None:
         raise ValueError(
             f"unrecognised review decision for candidate {candidate_id!r}: {record!r}")
+    if status == "needs_change" and rule_fields:
+        return rule_fields
     return {"review_status": status, "review_reason": record.get("reason") or ""}
 
 
@@ -53,14 +60,14 @@ def build_exports(input_data: dict, decisions: dict | None = None) -> tuple:
         domain_register.append(record)
 
     # Every new candidate stays reviewable; only the promotion queue drops
-    # the ones a reviewer excluded.
+    # the ones a reviewer or a rule excluded.
     review_candidates = []
     for candidate in candidates:
         if candidate.get("match_status") != "new":
             continue
         record = copy.deepcopy(candidate)
         record["evidence_tier"] = "Tier 0"
-        record.update(_review_fields(candidate.get("candidate_id"), decisions))
+        record.update(_review_fields(candidate, decisions))
         review_candidates.append(record)
     document_candidates = [
         record for record in review_candidates

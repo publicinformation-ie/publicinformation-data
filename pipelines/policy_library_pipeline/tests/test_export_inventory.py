@@ -250,3 +250,21 @@ def test_review_page_reads_full_review_list():
     from review.serve_review import DEFAULT_CANDIDATES
 
     assert DEFAULT_CANDIDATES.name == "review_candidates.json"
+
+
+def test_rule_excludes_unless_reviewer_accepted():
+    data = _input_data()
+    accepted, flagged = data["results"][:2]
+    unreviewed = _candidate(url="https://www.gov.ie/en/publication/news/")
+    data["results"].append(unreviewed)
+    for row in (accepted, flagged, unreviewed):
+        row["auto_exclusion"] = {"rule": "gov_ie_no_pdf", "reason": "No PDF on page"}
+    files, _ = build_exports(data, {
+        accepted["candidate_id"]: _decision("ok"),
+        flagged["candidate_id"]: _decision("not_ok", "code-change", "News item"),
+    })
+    assert [(c["review_status"], c["review_reason"])
+            for c in files["review_candidates.json"]] == [
+        ("accepted", ""), ("excluded", "No PDF on page"), ("excluded", "No PDF on page")]
+    assert [c["candidate_id"] for c in files["document_candidates.json"]] == [
+        accepted["candidate_id"]]

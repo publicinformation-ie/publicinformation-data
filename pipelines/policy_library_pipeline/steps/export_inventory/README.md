@@ -9,12 +9,13 @@ output directory (default: this step directory):
 - `policy_candidates.json` — distinct policies (grouped by
   `policy_title` slug) drawn from `match_status: "new"` candidates,
   including policies whose only candidates are HTML-only/list-only rows.
-  Reviewer-excluded candidates do not count.
+  Excluded candidates do not count.
 - `document_candidates.json` — Tier 0 promotion queue for
   `document_pipeline`: `match_status: "new"` only, each row tagged
   `evidence_tier: "Tier 0"`. `possible_duplicate`, `existing_document`,
   `existing_policy` and `conflict` rows are excluded, and so is any
-  candidate marked `Not OK` / `exclusion` in `review/decisions.json`. Each
+  candidate marked `Not OK` / `exclusion` in `review/decisions.json`, or
+  tagged by `apply_exclusion_rules` and not marked `OK` by a reviewer. Each
   row carries `review_status` (`accepted`, `needs_change` or `unreviewed`)
   and `review_reason`. Only `accepted` rows are ready for promotion.
 - `review_candidates.json` — every `match_status: "new"` candidate, including

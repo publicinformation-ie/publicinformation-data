@@ -201,7 +201,7 @@ Paid steps: `find_foi_pages_search` (apify), `find_disclosure_pages` (apify), `t
 
 Paid steps: `find_meeting_minutes_pages_search` (apify), `extract_motions` (llm).
 
-### `policy_library_pipeline` (10 steps)
+### `policy_library_pipeline` (11 steps)
 
 | # | Step |
 |---:|---|
@@ -211,10 +211,11 @@ Paid steps: `find_meeting_minutes_pages_search` (apify), `extract_motions` (llm)
 | 4 | `fetch_listings` |
 | 5 | `extract_candidates` |
 | 6 | `normalize_candidates` |
-| 7 | `map_domains` |
-| 8 | `link_motion_topics` |
-| 9 | `audit_lifecycle` |
-| 10 | `export_inventory` |
+| 7 | `apply_exclusion_rules` |
+| 8 | `map_domains` |
+| 9 | `link_motion_topics` |
+| 10 | `audit_lifecycle` |
+| 11 | `export_inventory` |
 
 ### `spc_pipeline` (8 steps)
 
