@@ -20,7 +20,7 @@ ALLOWED_ISSUE_TYPES = {"exclusion", "code-change"}
 MAX_BODY_BYTES = 1024 * 1024
 
 REVIEW_DIR = Path(__file__).resolve().parent
-DEFAULT_CANDIDATES = REVIEW_DIR.parent / "steps" / "export_inventory" / "document_candidates.json"
+DEFAULT_CANDIDATES = REVIEW_DIR.parent / "steps" / "export_inventory" / "review_candidates.json"
 DEFAULT_DECISIONS = REVIEW_DIR / "decisions.json"
 DEFAULT_PAGE = REVIEW_DIR / "index.html"
 
