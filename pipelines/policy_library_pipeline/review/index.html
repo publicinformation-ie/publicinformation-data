@@ -1,0 +1,836 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Policy candidate review</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --bg: #f4f5f7;
+      --card: #ffffff;
+      --text: #1f2933;
+      --muted: #5f6b7a;
+      --border: #d9dee5;
+      --ok: #1f7a4d;
+      --ok-bg: #e7f5ec;
+      --not-ok: #a33a2b;
+      --not-ok-bg: #fbece9;
+      --code: #7a4b00;
+      --code-bg: #fff3d6;
+      --accent: #2457a6;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.4;
+    }
+    [hidden] { display: none !important; }
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      background: #ffffff;
+      border-bottom: 1px solid var(--border);
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.06);
+    }
+    .topbar-inner {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 12px 16px;
+    }
+    .title-line {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 8px;
+    }
+    h1 { font-size: 1.15rem; margin: 0; }
+    .hint { color: var(--muted); font-size: 0.82rem; margin: 2px 0 8px; }
+    .counters {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px 14px;
+      font-size: 0.85rem;
+      margin: 4px 0 10px;
+    }
+    .counter strong { font-size: 0.95rem; }
+    .filters {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: end;
+      gap: 8px 12px;
+    }
+    .filters label {
+      display: flex;
+      flex-direction: column;
+      gap: 3px;
+      font-size: 0.75rem;
+      color: var(--muted);
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
+    }
+    .filters select,
+    .filters input {
+      font: inherit;
+      font-size: 0.9rem;
+      color: var(--text);
+      background: #fff;
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 5px 8px;
+      min-height: 32px;
+    }
+    .filters input[type="search"] { min-width: 220px; }
+    .header-tools {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-top: 10px;
+    }
+    .visible-count { color: var(--muted); font-size: 0.82rem; }
+    .stale {
+      margin-top: 8px;
+      padding: 6px 10px;
+      border-radius: 6px;
+      background: var(--code-bg);
+      color: var(--code);
+      font-size: 0.82rem;
+    }
+    .notice {
+      margin-top: 8px;
+      padding: 6px 10px;
+      border-radius: 6px;
+      background: var(--not-ok-bg);
+      color: var(--not-ok);
+      font-size: 0.85rem;
+    }
+    button {
+      font: inherit;
+      cursor: pointer;
+    }
+    .btn {
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 6px 12px;
+      background: #fff;
+      color: var(--text);
+      font-size: 0.88rem;
+    }
+    .btn:disabled { opacity: 0.55; cursor: default; }
+    .btn.ok {
+      border-color: var(--ok);
+      color: var(--ok);
+      background: var(--ok-bg);
+      font-weight: 600;
+    }
+    .btn.not-ok {
+      border-color: var(--not-ok);
+      color: var(--not-ok);
+      background: var(--not-ok-bg);
+      font-weight: 600;
+    }
+    .btn.primary {
+      border-color: var(--accent);
+      color: #fff;
+      background: var(--accent);
+    }
+    main {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 16px;
+    }
+    .rows { display: flex; flex-direction: column; gap: 10px; }
+    .candidate {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 12px 14px;
+    }
+    .candidate.decision-ok { border-left: 4px solid var(--ok); }
+    .candidate.decision-not_ok { border-left: 4px solid var(--not-ok); }
+    .candidate-title {
+      font-size: 1rem;
+      margin: 0 0 4px;
+      overflow-wrap: anywhere;
+    }
+    .candidate-title a { color: var(--accent); text-decoration: none; }
+    .candidate-title a:hover { text-decoration: underline; }
+    .publisher { color: var(--muted); font-size: 0.86rem; margin-bottom: 6px; }
+    .meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 5px 8px;
+      margin-bottom: 6px;
+    }
+    .chip {
+      display: inline-block;
+      font-size: 0.75rem;
+      color: var(--muted);
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 1px 8px;
+    }
+    .origins { margin: 4px 0 6px; }
+    .origin-note {
+      font-size: 0.8rem;
+      color: var(--muted);
+      border-left: 2px solid var(--border);
+      padding-left: 8px;
+      margin-top: 3px;
+      white-space: pre-wrap;
+      overflow-wrap: anywhere;
+    }
+    .decision {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      gap: 6px 10px;
+      margin: 6px 0;
+      font-size: 0.86rem;
+    }
+    .badge {
+      display: inline-block;
+      font-size: 0.75rem;
+      font-weight: 600;
+      border-radius: 999px;
+      padding: 2px 9px;
+    }
+    .badge.ok { background: var(--ok-bg); color: var(--ok); }
+    .badge.not_ok { background: var(--not-ok-bg); color: var(--not-ok); }
+    .badge.unreviewed { background: var(--bg); color: var(--muted); }
+    .issue-type {
+      font-size: 0.75rem;
+      border-radius: 999px;
+      padding: 2px 8px;
+      background: var(--code-bg);
+      color: var(--code);
+      font-weight: 600;
+    }
+    .reason {
+      flex-basis: 100%;
+      color: var(--text);
+      white-space: pre-wrap;
+      overflow-wrap: anywhere;
+    }
+    .actions { display: flex; flex-wrap: wrap; gap: 8px; }
+    .not-ok-form {
+      margin-top: 10px;
+      padding: 10px;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      background: #fafbfc;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .not-ok-form label {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+      font-size: 0.82rem;
+      color: var(--muted);
+    }
+    .not-ok-form textarea,
+    .not-ok-form select {
+      font: inherit;
+      font-size: 0.9rem;
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 7px 8px;
+      background: #fff;
+    }
+    .not-ok-form textarea { min-height: 64px; resize: vertical; }
+    .form-row { display: flex; flex-wrap: wrap; align-items: end; gap: 8px; }
+    .form-row label { min-width: 200px; }
+    .form-error { color: var(--not-ok); font-size: 0.84rem; min-height: 1em; }
+    .empty { color: var(--muted); padding: 24px 4px; }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="title-line">
+        <h1>Policy candidate review</h1>
+      </div>
+      <p class="hint">Mark each candidate OK or Not OK. Not OK requires a reason and a type: exclusion or code-change.</p>
+      <div class="counters">
+        <span class="counter">Reviewed <strong id="count-reviewed">0</strong></span>
+        <span class="counter">OK <strong id="count-ok">0</strong></span>
+        <span class="counter">Not OK <strong id="count-not-ok">0</strong></span>
+        <span class="counter">code-change <strong id="count-code-change">0</strong></span>
+        <span class="counter">Remaining <strong id="count-remaining">0</strong></span>
+      </div>
+      <div class="filters">
+        <label>Status
+          <select id="filter-status">
+            <option value="all">All</option>
+            <option value="unreviewed">Unreviewed</option>
+            <option value="ok">OK</option>
+            <option value="not_ok">Not OK</option>
+            <option value="code-change">code-change</option>
+          </select>
+        </label>
+        <label>Source kind
+          <select id="filter-source">
+            <option value="all">All</option>
+            <option value="listing">listing</option>
+            <option value="research_seed">research_seed</option>
+          </select>
+        </label>
+        <label>Date evidence
+          <select id="filter-date">
+            <option value="all">All</option>
+          </select>
+        </label>
+        <label>Search
+          <input id="filter-search" type="search" placeholder="Title, publisher or URL">
+        </label>
+      </div>
+      <div class="header-tools">
+        <span id="visible-count" class="visible-count"></span>
+        <button id="download-btn" class="btn" type="button">Download decisions JSON</button>
+      </div>
+      <div id="stale" class="stale" hidden></div>
+      <div id="notice" class="notice" role="alert" hidden></div>
+    </div>
+  </header>
+  <main>
+    <div id="rows" class="rows"></div>
+  </main>
+  <script>
+    (function () {
+      "use strict";
+
+      var state = {
+        candidates: [],
+        decisions: {},
+        summary: {
+          total: 0,
+          reviewed: 0,
+          ok: 0,
+          not_ok: 0,
+          "code-change": 0,
+          remaining: 0,
+          stale_decision_ids: []
+        }
+      };
+      var filters = {
+        status: "all",
+        source_kind: "all",
+        date_evidence: "all",
+        search: ""
+      };
+      var expandedId = null;
+      var dateFilterPopulated = false;
+
+      var els = {
+        rows: document.getElementById("rows"),
+        reviewed: document.getElementById("count-reviewed"),
+        ok: document.getElementById("count-ok"),
+        notOk: document.getElementById("count-not-ok"),
+        codeChange: document.getElementById("count-code-change"),
+        remaining: document.getElementById("count-remaining"),
+        visibleCount: document.getElementById("visible-count"),
+        stale: document.getElementById("stale"),
+        notice: document.getElementById("notice"),
+        status: document.getElementById("filter-status"),
+        source: document.getElementById("filter-source"),
+        date: document.getElementById("filter-date"),
+        search: document.getElementById("filter-search"),
+        download: document.getElementById("download-btn")
+      };
+
+      function el(tag, className, text) {
+        var node = document.createElement(tag);
+        if (className) {
+          node.className = className;
+        }
+        if (text !== undefined && text !== null) {
+          node.textContent = String(text);
+        }
+        return node;
+      }
+
+      function clearElement(node) {
+        while (node.firstChild) {
+          node.removeChild(node.firstChild);
+        }
+      }
+
+      function showNotice(message) {
+        els.notice.textContent = message;
+        els.notice.hidden = false;
+      }
+
+      function clearNotice() {
+        els.notice.textContent = "";
+        els.notice.hidden = true;
+      }
+
+      function computeSummary() {
+        var decisions = state.decisions || {};
+        var candidates = state.candidates || [];
+        var reviewed = 0;
+        var ok = 0;
+        var notOk = 0;
+        var codeChange = 0;
+        var seen = {};
+        candidates.forEach(function (candidate) {
+          var cid = candidate.candidate_id;
+          seen[cid] = true;
+          var record = decisions[cid];
+          if (!record) {
+            return;
+          }
+          reviewed += 1;
+          if (record.decision === "ok") {
+            ok += 1;
+          } else if (record.decision === "not_ok") {
+            notOk += 1;
+          }
+          if (record.issue_type === "code-change") {
+            codeChange += 1;
+          }
+        });
+        var stale = Object.keys(decisions).filter(function (cid) {
+          return !seen[cid];
+        }).sort();
+        return {
+          total: candidates.length,
+          reviewed: reviewed,
+          ok: ok,
+          not_ok: notOk,
+          "code-change": codeChange,
+          remaining: candidates.length - reviewed,
+          stale_decision_ids: stale
+        };
+      }
+
+      function renderHeader() {
+        var summary = state.summary || {};
+        els.reviewed.textContent = String(summary.reviewed || 0);
+        els.ok.textContent = String(summary.ok || 0);
+        els.notOk.textContent = String(summary.not_ok || 0);
+        els.codeChange.textContent = String(summary["code-change"] || 0);
+        els.remaining.textContent = String(summary.remaining || 0);
+        var stale = Array.isArray(summary.stale_decision_ids) ? summary.stale_decision_ids : [];
+        if (stale.length > 0) {
+          els.stale.hidden = false;
+          els.stale.textContent = "Stale decisions (candidate no longer in current list): " + stale.length + " — " + stale.join(", ");
+        } else {
+          els.stale.hidden = true;
+          els.stale.textContent = "";
+        }
+      }
+
+      function populateDateFilter() {
+        if (dateFilterPopulated) {
+          return;
+        }
+        dateFilterPopulated = true;
+        var values = {};
+        state.candidates.forEach(function (candidate) {
+          if (candidate.date_evidence) {
+            values[String(candidate.date_evidence)] = true;
+          }
+        });
+        Object.keys(values).sort().forEach(function (value) {
+          var option = document.createElement("option");
+          option.value = value;
+          option.textContent = value;
+          els.date.appendChild(option);
+        });
+      }
+
+      function matchesFilters(candidate) {
+        var decision = state.decisions[candidate.candidate_id];
+        if (filters.status === "unreviewed" && decision) {
+          return false;
+        }
+        if (filters.status === "ok" && (!decision || decision.decision !== "ok")) {
+          return false;
+        }
+        if (filters.status === "not_ok" && (!decision || decision.decision !== "not_ok")) {
+          return false;
+        }
+        if (filters.status === "code-change" && (!decision || decision.issue_type !== "code-change")) {
+          return false;
+        }
+        if (filters.source_kind !== "all" && candidate.source_kind !== filters.source_kind) {
+          return false;
+        }
+        if (filters.date_evidence !== "all" && String(candidate.date_evidence || "") !== filters.date_evidence) {
+          return false;
+        }
+        if (filters.search) {
+          var haystack = [
+            candidate.title_as_listed || "",
+            candidate.publisher_name || "",
+            candidate.url || ""
+          ].join(" ").toLowerCase();
+          if (haystack.indexOf(filters.search) === -1) {
+            return false;
+          }
+        }
+        return true;
+      }
+
+      function makeLink(url, text) {
+        if (typeof url === "string" && /^https?:\/\//i.test(url)) {
+          var link = document.createElement("a");
+          link.href = url;
+          link.target = "_blank";
+          link.rel = "noopener";
+          link.textContent = text;
+          return link;
+        }
+        return el("span", "", text);
+      }
+
+      function makeChip(text) {
+        return el("span", "chip", text);
+      }
+
+      function renderDecisionBlock(candidate) {
+        var decision = state.decisions[candidate.candidate_id];
+        var block = el("div", "decision");
+        if (!decision) {
+          block.appendChild(el("span", "badge unreviewed", "Unreviewed"));
+          return block;
+        }
+        if (decision.decision === "ok") {
+          block.appendChild(el("span", "badge ok", "OK"));
+        } else {
+          block.appendChild(el("span", "badge not_ok", "Not OK"));
+          if (decision.issue_type) {
+            block.appendChild(el("span", "issue-type", decision.issue_type));
+          }
+          if (decision.reason) {
+            block.appendChild(el("div", "reason", "Reason: " + decision.reason));
+          }
+        }
+        return block;
+      }
+
+      function renderNotOkForm(candidate) {
+        var existing = state.decisions[candidate.candidate_id];
+        var form = el("form", "not-ok-form");
+
+        var reasonLabel = el("label", "", "Reason (required)");
+        var textarea = document.createElement("textarea");
+        textarea.name = "reason";
+        textarea.rows = 2;
+        textarea.required = true;
+        textarea.placeholder = "Why is this not OK?";
+        if (existing && existing.decision === "not_ok") {
+          textarea.value = existing.reason || "";
+        }
+        reasonLabel.appendChild(textarea);
+
+        var typeLabel = el("label", "", "Type");
+        var select = document.createElement("select");
+        select.name = "issue_type";
+        var placeholder = document.createElement("option");
+        placeholder.value = "";
+        placeholder.textContent = "Choose exclusion or code-change";
+        select.appendChild(placeholder);
+        ["exclusion", "code-change"].forEach(function (value) {
+          var option = document.createElement("option");
+          option.value = value;
+          option.textContent = value;
+          select.appendChild(option);
+        });
+        if (existing && existing.decision === "not_ok" && existing.issue_type) {
+          select.value = existing.issue_type;
+        }
+        typeLabel.appendChild(select);
+
+        var error = el("div", "form-error");
+        error.setAttribute("role", "alert");
+
+        var cancel = el("button", "btn", "Cancel");
+        cancel.type = "button";
+        cancel.addEventListener("click", function () {
+          expandedId = null;
+          renderRows();
+        });
+
+        var save = el("button", "btn primary", "Save Not OK");
+        save.type = "submit";
+
+        var row = el("div", "form-row");
+        row.appendChild(typeLabel);
+        row.appendChild(save);
+        row.appendChild(cancel);
+
+        form.appendChild(reasonLabel);
+        form.appendChild(row);
+        form.appendChild(error);
+
+        form.addEventListener("submit", function (event) {
+          event.preventDefault();
+          var reason = textarea.value.trim();
+          var issueType = select.value;
+          if (!reason) {
+            error.textContent = "Reason is required.";
+            textarea.focus();
+            return;
+          }
+          if (issueType !== "exclusion" && issueType !== "code-change") {
+            error.textContent = "Choose exclusion or code-change.";
+            select.focus();
+            return;
+          }
+          error.textContent = "";
+          save.disabled = true;
+          cancel.disabled = true;
+          postDecision({
+            candidate_id: candidate.candidate_id,
+            decision: "not_ok",
+            reason: reason,
+            issue_type: issueType
+          }).then(function (record) {
+            expandedId = null;
+            clearNotice();
+            applyDecision(candidate.candidate_id, record);
+          }).catch(function (err) {
+            error.textContent = err.message || String(err);
+            save.disabled = false;
+            cancel.disabled = false;
+          });
+        });
+
+        return form;
+      }
+
+      function renderCandidate(candidate) {
+        var record = state.decisions[candidate.candidate_id];
+        var row = el("article", "candidate");
+        if (record && record.decision) {
+          row.classList.add("decision-" + record.decision);
+        }
+
+        var title = el("h2", "candidate-title");
+        title.appendChild(makeLink(candidate.url, candidate.title_as_listed || "Untitled candidate"));
+        row.appendChild(title);
+
+        row.appendChild(el("div", "publisher", candidate.publisher_name || "Unknown publisher"));
+
+        var meta = el("div", "meta");
+        meta.appendChild(makeChip(candidate.published_date || "undated"));
+        meta.appendChild(makeChip(candidate.source_kind || "unknown source"));
+        meta.appendChild(makeChip("date evidence: " + (candidate.date_evidence || "not_stated")));
+        meta.appendChild(makeChip("stage: " + (candidate.lifecycle_stage || "unstaged")));
+        row.appendChild(meta);
+
+        var origins = Array.isArray(candidate.origins) ? candidate.origins : [];
+        var notes = origins.map(function (origin) {
+          return origin && origin.note;
+        }).filter(function (note) {
+          return typeof note === "string" && note.trim().length > 0;
+        });
+        if (notes.length > 0) {
+          var originBox = el("div", "origins");
+          notes.forEach(function (note) {
+            originBox.appendChild(el("div", "origin-note", "Note: " + note));
+          });
+          row.appendChild(originBox);
+        }
+
+        row.appendChild(renderDecisionBlock(candidate));
+
+        var actions = el("div", "actions");
+        var okButton = el("button", "btn ok", "OK");
+        okButton.type = "button";
+        okButton.addEventListener("click", function () {
+          if (okButton.disabled) {
+            return;
+          }
+          okButton.disabled = true;
+          clearNotice();
+          postDecision({
+            candidate_id: candidate.candidate_id,
+            decision: "ok"
+          }).then(function (saved) {
+            if (expandedId === candidate.candidate_id) {
+              expandedId = null;
+            }
+            applyDecision(candidate.candidate_id, saved);
+          }).catch(function (err) {
+            showNotice(err.message || String(err));
+            okButton.disabled = false;
+          });
+        });
+
+        var notOkButton = el("button", "btn not-ok", "Not OK");
+        notOkButton.type = "button";
+        notOkButton.addEventListener("click", function () {
+          expandedId = expandedId === candidate.candidate_id ? null : candidate.candidate_id;
+          renderRows();
+        });
+
+        actions.appendChild(okButton);
+        actions.appendChild(notOkButton);
+
+        if (record) {
+          var clearButton = el("button", "btn", "Clear");
+          clearButton.type = "button";
+          clearButton.addEventListener("click", function () {
+            if (clearButton.disabled) {
+              return;
+            }
+            clearButton.disabled = true;
+            clearNotice();
+            clearDecision(candidate.candidate_id).then(function () {
+              delete state.decisions[candidate.candidate_id];
+              if (expandedId === candidate.candidate_id) {
+                expandedId = null;
+              }
+              state.summary = computeSummary();
+              renderHeader();
+              renderRows();
+            }).catch(function (err) {
+              showNotice(err.message || String(err));
+              clearButton.disabled = false;
+            });
+          });
+          actions.appendChild(clearButton);
+        }
+
+        row.appendChild(actions);
+
+        if (expandedId === candidate.candidate_id) {
+          row.appendChild(renderNotOkForm(candidate));
+        }
+        return row;
+      }
+
+      function renderRows() {
+        clearElement(els.rows);
+        var visible = state.candidates.filter(matchesFilters);
+        els.visibleCount.textContent = "Showing " + visible.length + " of " + state.candidates.length + " candidates";
+        if (visible.length === 0) {
+          els.rows.appendChild(el("p", "empty", "No candidates match these filters."));
+          return;
+        }
+        visible.forEach(function (candidate) {
+          els.rows.appendChild(renderCandidate(candidate));
+        });
+      }
+
+      function applyDecision(candidateId, record) {
+        state.decisions[candidateId] = record;
+        state.summary = computeSummary();
+        renderHeader();
+        renderRows();
+      }
+
+      function postDecision(payload) {
+        return fetch("/api/decision", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify(payload)
+        }).then(function (response) {
+          return response.json().catch(function () {
+            return null;
+          }).then(function (body) {
+            if (!response.ok) {
+              var message = body && body.error ? body.error : "Request failed (" + response.status + ")";
+              throw new Error(message);
+            }
+            return body;
+          });
+        });
+      }
+
+      function clearDecision(candidateId) {
+        var encoded = encodeURIComponent(candidateId);
+        return fetch("/api/decision?candidate_id=" + encoded, {
+          method: "DELETE"
+        }).then(function (response) {
+          return response.json().catch(function () {
+            return null;
+          }).then(function (body) {
+            if (!response.ok) {
+              var message = body && body.error ? body.error : "Request failed (" + response.status + ")";
+              throw new Error(message);
+            }
+            return body;
+          });
+        });
+      }
+
+      function loadState() {
+        return fetch("/api/state", { cache: "no-store" }).then(function (response) {
+          if (!response.ok) {
+            throw new Error("Could not load state (" + response.status + ")");
+          }
+          return response.json();
+        }).then(function (data) {
+          state.candidates = Array.isArray(data.candidates) ? data.candidates : [];
+          state.decisions = data.decisions && typeof data.decisions === "object" ? data.decisions : {};
+          state.summary = data.summary || computeSummary();
+          populateDateFilter();
+          renderHeader();
+          renderRows();
+        });
+      }
+
+      els.status.addEventListener("change", function () {
+        filters.status = els.status.value;
+        renderRows();
+      });
+      els.source.addEventListener("change", function () {
+        filters.source_kind = els.source.value;
+        renderRows();
+      });
+      els.date.addEventListener("change", function () {
+        filters.date_evidence = els.date.value;
+        renderRows();
+      });
+      els.search.addEventListener("input", function () {
+        filters.search = els.search.value.trim().toLowerCase();
+        renderRows();
+      });
+
+      els.download.addEventListener("click", function () {
+        clearNotice();
+        fetch("/api/state", { cache: "no-store" }).then(function (response) {
+          if (!response.ok) {
+            throw new Error("Could not load decisions (" + response.status + ")");
+          }
+          return response.json();
+        }).then(function (data) {
+          var payload = JSON.stringify({ decisions: data.decisions || {} }, null, 2) + "\n";
+          var blob = new Blob([payload], { type: "application/json" });
+          var url = URL.createObjectURL(blob);
+          var link = document.createElement("a");
+          link.href = url;
+          link.download = "decisions.json";
+          document.body.appendChild(link);
+          link.click();
+          document.body.removeChild(link);
+          setTimeout(function () {
+            URL.revokeObjectURL(url);
+          }, 1000);
+        }).catch(function (err) {
+          showNotice(err.message || String(err));
+        });
+      });
+
+      loadState().catch(function (err) {
+        showNotice("Could not load candidates: " + (err.message || String(err)));
+      });
+    })();
+  </script>
+</body>
+</html>
