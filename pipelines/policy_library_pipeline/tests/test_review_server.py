@@ -2,7 +2,7 @@ from pathlib import Path
 import json
 import pytest
 from pipelines.policy_library_pipeline.review.serve_review import (
-    build_state, load_candidates, load_decisions, save_decision,
+    build_state, clear_decision, load_candidates, load_decisions, save_decision,
 )
 
 
@@ -149,3 +149,50 @@ def test_get_root_serves_page(live_server):
     status, body = _request(port, "GET", "/")
     assert status == 200
     assert "OK Not OK" in body
+
+
+def test_page_hydrates_decisions_from_disk(live_server):
+    port, decisions_path = live_server
+    status, _ = _request(port, "POST", "/api/decision",
+                         {"candidate_id": "a", "decision": "not_ok",
+                          "reason": "bad link", "issue_type": "exclusion"})
+    assert status == 200
+    assert _request(port, "GET", "/")[0] == 200
+    status, body = _request(port, "GET", "/api/state")
+    assert json.loads(body)["decisions"]["a"]["reason"] == "bad link"
+
+
+def test_page_renders_user_text_without_inner_html():
+    page = (Path("pipelines/policy_library_pipeline/review/index.html")
+            .read_text(encoding="utf-8"))
+    assert "OK" in page and "Not OK" in page
+    assert "code-change" in page and "exclusion" in page
+    assert "/api/decision" in page and "/api/state" in page
+    assert "Clear" in page
+    assert "textContent" in page
+    assert "innerHTML" not in page
+
+
+def test_clear_decision_removes_record_and_persists(tmp_path):
+    p = tmp_path / "decisions.json"
+    save_decision(p, "abc", "ok", candidate=_candidate("abc"))
+    assert clear_decision(p, "abc") is True
+    assert load_decisions(p) == {}
+    assert clear_decision(p, "abc") is False
+
+
+def test_delete_decision_clears_and_updates_state(live_server):
+    port, decisions_path = live_server
+    status, _ = _request(port, "POST", "/api/decision",
+                         {"candidate_id": "a", "decision": "ok"})
+    assert status == 200
+    status, _ = _request(port, "DELETE", "/api/decision?candidate_id=a")
+    assert status == 200
+    assert "a" not in json.loads(decisions_path.read_text())["decisions"]
+    status, body = _request(port, "GET", "/api/state")
+    data = json.loads(body)
+    assert "a" not in data["decisions"]
+    assert data["summary"]["reviewed"] == 0
+    assert data["summary"]["remaining"] == 2
+    status, _ = _request(port, "DELETE", "/api/decision?candidate_id=zzz")
+    assert status == 404

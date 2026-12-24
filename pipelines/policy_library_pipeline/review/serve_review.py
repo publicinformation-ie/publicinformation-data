@@ -13,7 +13,7 @@ import threading
 from datetime import datetime, timezone
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
-from urllib.parse import urlsplit
+from urllib.parse import parse_qs, urlsplit
 
 ALLOWED_DECISIONS = {"ok", "not_ok"}
 ALLOWED_ISSUE_TYPES = {"exclusion", "code-change"}
@@ -43,6 +43,14 @@ def load_decisions(path: Path) -> dict[str, dict]:
     if not isinstance(decisions, dict):
         raise ValueError("decisions must be a JSON object")
     return decisions
+
+
+def _write_decisions(path: Path, decisions: dict) -> None:
+    path.parent.mkdir(parents=True, exist_ok=True)
+    payload = json.dumps({"decisions": decisions}, sort_keys=True, indent=2, ensure_ascii=False)
+    tmp_path = path.with_suffix(path.suffix + ".tmp")
+    tmp_path.write_text(payload + "\n", encoding="utf-8")
+    os.replace(tmp_path, path)
 
 
 def save_decision(
@@ -88,12 +96,19 @@ def save_decision(
             "url": url,
         }
         decisions[candidate_id] = record
-        path.parent.mkdir(parents=True, exist_ok=True)
-        payload = json.dumps({"decisions": decisions}, sort_keys=True, indent=2, ensure_ascii=False)
-        tmp_path = path.with_suffix(path.suffix + ".tmp")
-        tmp_path.write_text(payload + "\n", encoding="utf-8")
-        os.replace(tmp_path, path)
+        _write_decisions(path, decisions)
         return record
+
+
+def clear_decision(path: Path, candidate_id: str) -> bool:
+    path = Path(path)
+    with _DECISIONS_LOCK:
+        decisions = load_decisions(path)
+        if candidate_id not in decisions:
+            return False
+        del decisions[candidate_id]
+        _write_decisions(path, decisions)
+        return True
 
 
 def build_state(candidates_path: Path, decisions_path: Path) -> dict:
@@ -240,6 +255,30 @@ def make_handler(candidates_path: Path, decisions_path: Path, page_path: Path):
                 self._send_json(400, {"error": str(exc)})
                 return
             self._send_json(200, record)
+
+        def do_DELETE(self):
+            parsed = urlsplit(self.path)
+            if parsed.path != "/api/decision":
+                self._send_json(404, {"error": "not found"})
+                return
+            candidate_id = parse_qs(parsed.query).get("candidate_id", [""])[0]
+            if not candidate_id:
+                self._send_json(400, {"error": "candidate_id is required"})
+                return
+            try:
+                candidates = load_candidates(candidates_path)
+            except (OSError, ValueError) as exc:
+                self._send_json(500, {"error": str(exc)})
+                return
+            if not any(c.get("candidate_id") == candidate_id for c in candidates):
+                self._send_json(404, {"error": "unknown candidate_id"})
+                return
+            try:
+                removed = clear_decision(decisions_path, candidate_id)
+            except (OSError, ValueError) as exc:
+                self._send_json(500, {"error": str(exc)})
+                return
+            self._send_json(200, {"cleared": removed})
 
     return ReviewHandler
 
