@@ -40,8 +40,9 @@ pipelines/policy_library_pipeline/tests -q`.
 ## Steps
 
 `build_cofog_nace_crosswalk → enumerate_sources → import_research_seed →
-fetch_listings → extract_candidates → normalize_candidates → map_domains →
-link_motion_topics → audit_lifecycle → export_inventory`
+fetch_listings → extract_candidates → normalize_candidates →
+apply_exclusion_rules → map_domains → link_motion_topics → audit_lifecycle →
+export_inventory`
 
 Each step has a `README.md` under `steps/<step>/` describing its reads,
 writes and error types. All step outputs (`output.json`, `errors.json`,
@@ -101,7 +102,7 @@ writes and error types. All step outputs (`output.json`, `errors.json`,
   with only HTML/list-only candidate records).
 - `document_candidates.json` — Tier 0 promotion queue for
   `document_pipeline` (`match_status: "new"` only; `possible_duplicate`,
-  `existing_*`, `conflict` and reviewer-excluded rows left out; each row
+  `existing_*`, `conflict`, rule-excluded and reviewer-excluded rows left out; each row
   tagged `evidence_tier: "Tier 0"` and `review_status`).
 - `review_candidates.json` — every new candidate with its review status and
   reason, including excluded ones; read by the review page.

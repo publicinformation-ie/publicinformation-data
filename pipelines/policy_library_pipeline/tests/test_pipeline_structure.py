@@ -10,6 +10,7 @@ EXPECTED_STEPS = [
     "fetch_listings",
     "extract_candidates",
     "normalize_candidates",
+    "apply_exclusion_rules",
     "map_domains",
     "link_motion_topics",
     "audit_lifecycle",

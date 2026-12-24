@@ -743,6 +743,9 @@
         meta.appendChild(makeChip(candidate.source_kind || "unknown source"));
         meta.appendChild(makeChip("date evidence: " + (candidate.date_evidence || "not_stated")));
         meta.appendChild(makeChip("stage: " + (candidate.lifecycle_stage || "unstaged")));
+        if (candidate.auto_exclusion) {
+          meta.appendChild(makeChip("excluded by rule: " + candidate.auto_exclusion.reason));
+        }
         row.appendChild(meta);
 
         var origins = Array.isArray(candidate.origins) ? candidate.origins : [];
