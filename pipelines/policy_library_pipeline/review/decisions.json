@@ -370,9 +370,9 @@
     },
     "4dc3b0b43ea66fdd1b9dc9dd451c4fbe9bebd3d230a1aefc992f2790c7829758": {
       "decision": "not_ok",
-      "issue_type": "code-change",
-      "reason": "No document found",
-      "reviewed_at": "2026-12-24T12:14:40.296404+00:00",
+      "issue_type": "exclusion",
+      "reason": "No document found: the link leads to a \"page not found\" page",
+      "reviewed_at": "2026-12-24T15:11:59.655115+00:00",
       "title_as_listed": "National Action Plan for the Sustainable Use of Pesticides 2013 (cover)",
       "url": "http://www.pcs.agriculture.gov.ie/media/pesticides/content/sud/National%20Action%20Plan%20for%20the%20sustainable%20use%20of%20pesticides.pdf"
     },
