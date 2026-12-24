@@ -27,6 +27,10 @@ DEFAULT_PAGE = REVIEW_DIR / "index.html"
 _DECISIONS_LOCK = threading.Lock()
 
 
+class DecisionFileError(ValueError):
+    """The on-disk decisions file is malformed."""
+
+
 def load_candidates(path: Path) -> list[dict]:
     data = json.loads(Path(path).read_text(encoding="utf-8"))
     if not isinstance(data, list):
@@ -38,11 +42,15 @@ def load_decisions(path: Path) -> dict[str, dict]:
     path = Path(path)
     if not path.exists():
         return {}
-    data = json.loads(path.read_text(encoding="utf-8"))
-    decisions = data.get("decisions", {}) if isinstance(data, dict) else {}
-    if not isinstance(decisions, dict):
-        raise ValueError("decisions must be a JSON object")
-    return decisions
+    try:
+        data = json.loads(path.read_text(encoding="utf-8"))
+    except json.JSONDecodeError as exc:
+        raise DecisionFileError(f"invalid JSON in decisions file: {exc}") from exc
+    if not isinstance(data, dict) or not isinstance(data.get("decisions"), dict):
+        raise DecisionFileError(
+            "decisions file must be a JSON object with a 'decisions' object"
+        )
+    return data["decisions"]
 
 
 def _write_decisions(path: Path, decisions: dict) -> None:
@@ -62,9 +70,11 @@ def save_decision(
     candidate: dict | None = None,
     reviewed_at: str | None = None,
 ) -> dict:
-    if decision not in ALLOWED_DECISIONS:
+    if not isinstance(decision, str) or decision not in ALLOWED_DECISIONS:
         raise ValueError(f"invalid decision: {decision!r}")
-    if issue_type not in {None, *ALLOWED_ISSUE_TYPES}:
+    if issue_type is not None and (
+        not isinstance(issue_type, str) or issue_type not in ALLOWED_ISSUE_TYPES
+    ):
         raise ValueError(f"invalid issue_type: {issue_type!r}")
     if decision == "ok" and issue_type is not None:
         raise ValueError("issue_type is only allowed for not_ok")
@@ -251,6 +261,9 @@ def make_handler(candidates_path: Path, decisions_path: Path, page_path: Path):
                     issue_type,
                     candidate=candidate,
                 )
+            except DecisionFileError as exc:
+                self._send_json(500, {"error": str(exc)})
+                return
             except ValueError as exc:
                 self._send_json(400, {"error": str(exc)})
                 return
@@ -266,19 +279,19 @@ def make_handler(candidates_path: Path, decisions_path: Path, page_path: Path):
                 self._send_json(400, {"error": "candidate_id is required"})
                 return
             try:
+                decisions = load_decisions(decisions_path)
+                if candidate_id in decisions:
+                    removed = clear_decision(decisions_path, candidate_id)
+                    self._send_json(200, {"cleared": removed})
+                    return
                 candidates = load_candidates(candidates_path)
             except (OSError, ValueError) as exc:
                 self._send_json(500, {"error": str(exc)})
                 return
-            if not any(c.get("candidate_id") == candidate_id for c in candidates):
-                self._send_json(404, {"error": "unknown candidate_id"})
+            if any(c.get("candidate_id") == candidate_id for c in candidates):
+                self._send_json(200, {"cleared": False})
                 return
-            try:
-                removed = clear_decision(decisions_path, candidate_id)
-            except (OSError, ValueError) as exc:
-                self._send_json(500, {"error": str(exc)})
-                return
-            self._send_json(200, {"cleared": removed})
+            self._send_json(404, {"error": "unknown candidate_id"})
 
     return ReviewHandler
 

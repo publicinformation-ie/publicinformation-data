@@ -103,6 +103,33 @@
       color: var(--code);
       font-size: 0.82rem;
     }
+    .stale-section {
+      margin-bottom: 12px;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 8px 12px;
+    }
+    .stale-section summary {
+      cursor: pointer;
+      color: var(--code);
+      font-size: 0.86rem;
+      font-weight: 600;
+    }
+    .stale-list {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      margin-top: 8px;
+    }
+    .stale-item {
+      border-top: 1px solid var(--border);
+      padding-top: 8px;
+      font-size: 0.84rem;
+    }
+    .stale-title { overflow-wrap: anywhere; margin-bottom: 4px; }
+    .stale-title a { color: var(--accent); text-decoration: none; }
+    .stale-title a:hover { text-decoration: underline; }
     .notice {
       margin-top: 8px;
       padding: 6px 10px;
@@ -304,6 +331,12 @@
     </div>
   </header>
   <main>
+    <section id="stale-section" class="stale-section" hidden>
+      <details>
+        <summary id="stale-summary">Stale decisions</summary>
+        <div id="stale-list" class="stale-list"></div>
+      </details>
+    </section>
     <div id="rows" class="rows"></div>
   </main>
   <script>
@@ -330,6 +363,7 @@
         search: ""
       };
       var expandedId = null;
+      var drafts = {};
       var dateFilterPopulated = false;
 
       var els = {
@@ -341,6 +375,9 @@
         remaining: document.getElementById("count-remaining"),
         visibleCount: document.getElementById("visible-count"),
         stale: document.getElementById("stale"),
+        staleSection: document.getElementById("stale-section"),
+        staleSummary: document.getElementById("stale-summary"),
+        staleList: document.getElementById("stale-list"),
         notice: document.getElementById("notice"),
         status: document.getElementById("filter-status"),
         source: document.getElementById("filter-source"),
@@ -425,11 +462,67 @@
         var stale = Array.isArray(summary.stale_decision_ids) ? summary.stale_decision_ids : [];
         if (stale.length > 0) {
           els.stale.hidden = false;
-          els.stale.textContent = "Stale decisions (candidate no longer in current list): " + stale.length + " — " + stale.join(", ");
+          els.stale.textContent = "Stale decisions: " + stale.length;
         } else {
           els.stale.hidden = true;
           els.stale.textContent = "";
         }
+        renderStaleList();
+      }
+
+      function renderStaleList() {
+        clearElement(els.staleList);
+        var stale = Array.isArray(state.summary.stale_decision_ids) ? state.summary.stale_decision_ids : [];
+        if (stale.length === 0) {
+          els.staleSection.hidden = true;
+          els.staleSummary.textContent = "Stale decisions";
+          return;
+        }
+        els.staleSection.hidden = false;
+        els.staleSummary.textContent = "Stale decisions (" + stale.length + ") — no longer in the current candidate list";
+        stale.forEach(function (cid) {
+          var record = state.decisions[cid] || {};
+          var item = el("div", "stale-item");
+          var title = el("div", "stale-title");
+          title.appendChild(makeLink(record.url, record.title_as_listed || cid));
+          item.appendChild(title);
+
+          var meta = el("div", "decision");
+          if (record.decision === "ok") {
+            meta.appendChild(el("span", "badge ok", "OK"));
+          } else if (record.decision === "not_ok") {
+            meta.appendChild(el("span", "badge not_ok", "Not OK"));
+            if (record.issue_type) {
+              meta.appendChild(el("span", "issue-type", record.issue_type));
+            }
+          }
+          if (record.reason) {
+            meta.appendChild(el("div", "reason", "Reason: " + record.reason));
+          }
+          item.appendChild(meta);
+
+          var clearButton = el("button", "btn", "Clear");
+          clearButton.type = "button";
+          clearButton.addEventListener("click", function () {
+            if (clearButton.disabled) {
+              return;
+            }
+            clearButton.disabled = true;
+            clearNotice();
+            clearDecision(cid).then(function () {
+              delete state.decisions[cid];
+              delete drafts[cid];
+              state.summary = computeSummary();
+              renderHeader();
+              renderRows();
+            }).catch(function (err) {
+              showNotice(err.message || String(err));
+              clearButton.disabled = false;
+            });
+          });
+          item.appendChild(clearButton);
+          els.staleList.appendChild(item);
+        });
       }
 
       function populateDateFilter() {
@@ -523,6 +616,7 @@
 
       function renderNotOkForm(candidate) {
         var existing = state.decisions[candidate.candidate_id];
+        var draft = drafts[candidate.candidate_id];
         var form = el("form", "not-ok-form");
 
         var reasonLabel = el("label", "", "Reason (required)");
@@ -531,7 +625,9 @@
         textarea.rows = 2;
         textarea.required = true;
         textarea.placeholder = "Why is this not OK?";
-        if (existing && existing.decision === "not_ok") {
+        if (draft) {
+          textarea.value = draft.reason || "";
+        } else if (existing && existing.decision === "not_ok") {
           textarea.value = existing.reason || "";
         }
         reasonLabel.appendChild(textarea);
@@ -549,10 +645,21 @@
           option.textContent = value;
           select.appendChild(option);
         });
-        if (existing && existing.decision === "not_ok" && existing.issue_type) {
+        if (draft) {
+          select.value = draft.issue_type || "";
+        } else if (existing && existing.decision === "not_ok" && existing.issue_type) {
           select.value = existing.issue_type;
         }
         typeLabel.appendChild(select);
+
+        function rememberDraft() {
+          drafts[candidate.candidate_id] = {
+            reason: textarea.value,
+            issue_type: select.value
+          };
+        }
+        textarea.addEventListener("input", rememberDraft);
+        select.addEventListener("change", rememberDraft);
 
         var error = el("div", "form-error");
         error.setAttribute("role", "alert");
@@ -560,7 +667,10 @@
         var cancel = el("button", "btn", "Cancel");
         cancel.type = "button";
         cancel.addEventListener("click", function () {
-          expandedId = null;
+          delete drafts[candidate.candidate_id];
+          if (expandedId === candidate.candidate_id) {
+            expandedId = null;
+          }
           renderRows();
         });
 
@@ -599,7 +709,10 @@
             reason: reason,
             issue_type: issueType
           }).then(function (record) {
-            expandedId = null;
+            delete drafts[candidate.candidate_id];
+            if (expandedId === candidate.candidate_id) {
+              expandedId = null;
+            }
             clearNotice();
             applyDecision(candidate.candidate_id, record);
           }).catch(function (err) {
@@ -661,6 +774,7 @@
             candidate_id: candidate.candidate_id,
             decision: "ok"
           }).then(function (saved) {
+            delete drafts[candidate.candidate_id];
             if (expandedId === candidate.candidate_id) {
               expandedId = null;
             }
@@ -692,6 +806,7 @@
             clearNotice();
             clearDecision(candidate.candidate_id).then(function () {
               delete state.decisions[candidate.candidate_id];
+              delete drafts[candidate.candidate_id];
               if (expandedId === candidate.candidate_id) {
                 expandedId = null;
               }

@@ -173,6 +173,14 @@ def test_page_renders_user_text_without_inner_html():
     assert "innerHTML" not in page
 
 
+def test_page_keeps_drafts_and_lists_stale_decisions_outside_header():
+    page = (Path("pipelines/policy_library_pipeline/review/index.html")
+            .read_text(encoding="utf-8"))
+    assert "drafts" in page
+    assert "stale-list" in page
+    assert "stale_decision_ids.join" not in page
+
+
 def test_clear_decision_removes_record_and_persists(tmp_path):
     p = tmp_path / "decisions.json"
     save_decision(p, "abc", "ok", candidate=_candidate("abc"))
@@ -196,3 +204,32 @@ def test_delete_decision_clears_and_updates_state(live_server):
     assert data["summary"]["remaining"] == 2
     status, _ = _request(port, "DELETE", "/api/decision?candidate_id=zzz")
     assert status == 404
+
+
+def test_delete_accepts_stale_decision_id(live_server):
+    port, decisions_path = live_server
+    save_decision(decisions_path, "gone", "not_ok", "duplicate", "exclusion",
+                  candidate=_candidate("gone"))
+    status, _ = _request(port, "DELETE", "/api/decision?candidate_id=gone")
+    assert status == 200
+    assert "gone" not in json.loads(decisions_path.read_text())["decisions"]
+
+
+@pytest.mark.parametrize("text", ["[]", '{"other": {}}', '{"decisions": []}'])
+def test_load_decisions_rejects_wrong_shape_without_changing_file(tmp_path, text):
+    p = tmp_path / "decisions.json"
+    p.write_text(text, encoding="utf-8")
+    with pytest.raises(ValueError):
+        load_decisions(p)
+    assert p.read_text(encoding="utf-8") == text
+
+
+def test_malformed_decisions_file_returns_500_and_is_not_overwritten(live_server):
+    port, decisions_path = live_server
+    decisions_path.write_text("[]", encoding="utf-8")
+    status, _ = _request(port, "POST", "/api/decision",
+                         {"candidate_id": "a", "decision": "ok"})
+    assert status == 500
+    assert decisions_path.read_text(encoding="utf-8") == "[]"
+    status, _ = _request(port, "GET", "/api/state")
+    assert status == 500
