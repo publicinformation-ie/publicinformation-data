@@ -3,14 +3,26 @@
 
 from __future__ import annotations
 
+import argparse
 import json
 import os
+import socket
+import subprocess
+import sys
 import threading
 from datetime import datetime, timezone
+from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
+from urllib.parse import urlsplit
 
 ALLOWED_DECISIONS = {"ok", "not_ok"}
 ALLOWED_ISSUE_TYPES = {"exclusion", "code-change"}
+MAX_BODY_BYTES = 1024 * 1024
+
+REVIEW_DIR = Path(__file__).resolve().parent
+DEFAULT_CANDIDATES = REVIEW_DIR.parent / "steps" / "export_inventory" / "document_candidates.json"
+DEFAULT_DECISIONS = REVIEW_DIR / "decisions.json"
+DEFAULT_PAGE = REVIEW_DIR / "index.html"
 
 _DECISIONS_LOCK = threading.Lock()
 
@@ -120,3 +132,169 @@ def build_state(candidates_path: Path, decisions_path: Path) -> dict:
             "stale_decision_ids": stale,
         },
     }
+
+
+def _json_bytes(value) -> bytes:
+    return json.dumps(value, ensure_ascii=False).encode("utf-8")
+
+
+def make_handler(candidates_path: Path, decisions_path: Path, page_path: Path):
+    candidates_path = Path(candidates_path)
+    decisions_path = Path(decisions_path)
+    page_path = Path(page_path)
+
+    class ReviewHandler(BaseHTTPRequestHandler):
+        server_version = "PolicyCandidateReview/1.0"
+
+        def log_message(self, fmt, *args):
+            sys.stderr.write(
+                "%s - %s\n" % (self.log_date_time_string(), fmt % args)
+            )
+
+        def _send(self, status: int, content_type: str, body: bytes) -> None:
+            self.send_response(status)
+            self.send_header("Content-Type", content_type)
+            self.send_header("Content-Length", str(len(body)))
+            self.send_header("Cache-Control", "no-store")
+            self.send_header("X-Content-Type-Options", "nosniff")
+            self.end_headers()
+            self.wfile.write(body)
+
+        def _send_json(self, status: int, value) -> None:
+            self._send(status, "application/json; charset=utf-8", _json_bytes(value))
+
+        def do_GET(self):
+            route = urlsplit(self.path).path
+            if route == "/":
+                try:
+                    page = page_path.read_bytes()
+                except FileNotFoundError:
+                    self._send_json(404, {"error": "review page not found"})
+                    return
+                self._send(200, "text/html; charset=utf-8", page)
+            elif route == "/api/state":
+                try:
+                    state = build_state(candidates_path, decisions_path)
+                except (OSError, ValueError) as exc:
+                    self._send_json(500, {"error": str(exc)})
+                    return
+                self._send_json(200, state)
+            else:
+                self._send_json(404, {"error": "not found"})
+
+        def do_POST(self):
+            route = urlsplit(self.path).path
+            if route != "/api/decision":
+                self._send_json(404, {"error": "not found"})
+                return
+
+            try:
+                length = int(self.headers.get("Content-Length", ""))
+            except ValueError:
+                self._send_json(400, {"error": "invalid Content-Length"})
+                return
+            if length < 0 or length > MAX_BODY_BYTES:
+                self._send_json(413 if length > MAX_BODY_BYTES else 400,
+                                {"error": "invalid request body size"})
+                return
+            try:
+                payload = json.loads(self.rfile.read(length).decode("utf-8"))
+            except (UnicodeDecodeError, json.JSONDecodeError):
+                self._send_json(400, {"error": "invalid JSON body"})
+                return
+            if not isinstance(payload, dict):
+                self._send_json(400, {"error": "body must be a JSON object"})
+                return
+
+            candidate_id = payload.get("candidate_id")
+            if not isinstance(candidate_id, str) or not candidate_id:
+                self._send_json(400, {"error": "candidate_id is required"})
+                return
+            try:
+                candidates = load_candidates(candidates_path)
+            except (OSError, ValueError) as exc:
+                self._send_json(500, {"error": str(exc)})
+                return
+            candidate = next(
+                (c for c in candidates if c.get("candidate_id") == candidate_id),
+                None,
+            )
+            if candidate is None:
+                self._send_json(404, {"error": "unknown candidate_id"})
+                return
+
+            reason = payload.get("reason", "")
+            if reason is None:
+                reason = ""
+            issue_type = payload.get("issue_type")
+            try:
+                record = save_decision(
+                    decisions_path,
+                    candidate_id,
+                    payload.get("decision"),
+                    reason,
+                    issue_type,
+                    candidate=candidate,
+                )
+            except ValueError as exc:
+                self._send_json(400, {"error": str(exc)})
+                return
+            self._send_json(200, record)
+
+    return ReviewHandler
+
+
+def _detect_lan_ip() -> str | None:
+    try:
+        sock = socket.socket(socket.AF_INET, socket.SOCK_DGRAM)
+        try:
+            sock.connect(("8.8.8.8", 80))
+            ip = sock.getsockname()[0]
+        finally:
+            sock.close()
+        if ip and not ip.startswith("127."):
+            return ip
+    except OSError:
+        pass
+
+    for command in (["hostname", "-I"], ["ipconfig", "getifaddr", "en0"]):
+        try:
+            result = subprocess.run(
+                command, capture_output=True, text=True, timeout=2
+            )
+        except (OSError, subprocess.SubprocessError):
+            continue
+        for part in result.stdout.split():
+            if part and not part.startswith("127."):
+                return part
+    return None
+
+
+def main(argv: list[str] | None = None) -> int:
+    parser = argparse.ArgumentParser(
+        description="Serve the policy candidate review page on the LAN."
+    )
+    parser.add_argument("--host", default="0.0.0.0")
+    parser.add_argument("--port", type=int, default=8765)
+    parser.add_argument("--candidates", type=Path, default=DEFAULT_CANDIDATES)
+    parser.add_argument("--decisions", type=Path, default=DEFAULT_DECISIONS)
+    args = parser.parse_args(argv)
+
+    handler = make_handler(args.candidates, args.decisions, DEFAULT_PAGE)
+    server = ThreadingHTTPServer((args.host, args.port), handler)
+    print(f"Serving on http://{args.host}:{args.port}", flush=True)
+    if args.host == "0.0.0.0":
+        lan_ip = _detect_lan_ip()
+        if lan_ip:
+            print(f"LAN URL: http://{lan_ip}:{args.port}", flush=True)
+    try:
+        server.serve_forever()
+    except KeyboardInterrupt:
+        print("\nStopping review server.", flush=True)
+    finally:
+        server.server_close()
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

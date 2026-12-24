@@ -62,3 +62,90 @@ def test_stale_decisions_preserved_and_reported(tmp_path):
     assert state["summary"]["reviewed"] == 1
     assert state["summary"]["remaining"] == 1
     assert state["summary"]["stale_decision_ids"] == ["gone"]
+
+
+import http.client
+import threading
+from http.server import ThreadingHTTPServer
+from pipelines.policy_library_pipeline.review.serve_review import make_handler
+
+
+@pytest.fixture
+def live_server(tmp_path):
+    c = tmp_path / "candidates.json"
+    d = tmp_path / "decisions.json"
+    page = tmp_path / "index.html"
+    c.write_text(json.dumps([_candidate("a"), _candidate("b")]), encoding="utf-8")
+    page.write_text("<html><body>OK Not OK</body></html>", encoding="utf-8")
+    server = ThreadingHTTPServer(("127.0.0.1", 0), make_handler(c, d, page))
+    thread = threading.Thread(target=server.serve_forever, daemon=True)
+    thread.start()
+    yield server.server_port, d
+    server.shutdown()
+    server.server_close()
+
+
+def _request(port, method, path, body=None):
+    conn = http.client.HTTPConnection("127.0.0.1", port, timeout=5)
+    headers = {"Content-Type": "application/json"} if body is not None else {}
+    conn.request(method, path, body=json.dumps(body) if body is not None else None, headers=headers)
+    res = conn.getresponse()
+    payload = res.read().decode("utf-8")
+    conn.close()
+    return res.status, payload
+
+
+def test_get_state_returns_candidates_and_summary(live_server):
+    port, _ = live_server
+    status, body = _request(port, "GET", "/api/state")
+    assert status == 200
+    data = json.loads(body)
+    assert len(data["candidates"]) == 2
+    assert data["summary"]["total"] == 2
+    assert data["summary"]["reviewed"] == 0
+    assert data["summary"]["remaining"] == 2
+
+
+def test_post_decision_persists_and_reappears_in_state(live_server):
+    port, decisions_path = live_server
+    status, _ = _request(port, "POST", "/api/decision",
+                         {"candidate_id": "a", "decision": "not_ok",
+                          "reason": "facet link", "issue_type": "code-change"})
+    assert status == 200
+    assert json.loads(decisions_path.read_text())["decisions"]["a"]["reason"] == "facet link"
+    status, body = _request(port, "GET", "/api/state")
+    assert json.loads(body)["decisions"]["a"]["issue_type"] == "code-change"
+    assert json.loads(body)["summary"]["code-change"] == 1
+
+
+def test_not_ok_requires_reason(live_server):
+    port, decisions_path = live_server
+    status, _ = _request(port, "POST", "/api/decision",
+                         {"candidate_id": "a", "decision": "not_ok", "reason": " \n "})
+    assert status == 400
+    assert not decisions_path.exists()
+
+
+def test_unknown_candidate_returns_404(live_server):
+    port, _ = live_server
+    status, _ = _request(port, "POST", "/api/decision",
+                         {"candidate_id": "zzz", "decision": "ok"})
+    assert status == 404
+
+
+def test_sequential_decisions_on_same_candidate(live_server):
+    port, decisions_path = live_server
+    for decision, reason in [("not_ok", "first"), ("ok", ""), ("not_ok", "second")]:
+        status, _ = _request(port, "POST", "/api/decision",
+                             {"candidate_id": "a", "decision": decision, "reason": reason,
+                              "issue_type": "exclusion" if reason else None})
+        assert status == 200
+        assert json.loads(decisions_path.read_text())["decisions"]["a"]["decision"] == decision
+    assert json.loads(decisions_path.read_text())["decisions"]["a"]["reason"] == "second"
+
+
+def test_get_root_serves_page(live_server):
+    port, _ = live_server
+    status, body = _request(port, "GET", "/")
+    assert status == 200
+    assert "OK Not OK" in body
