@@ -8,6 +8,7 @@ import hashlib
 import io
 import json
 import os
+import subprocess
 import sys
 import tempfile
 import threading
@@ -366,6 +367,59 @@ _DEFAULT_PDF_TABLE_SETTINGS = {
 }
 
 
+_EDGE_SLACK = 3        # points; edges this close to the table belong to it
+_MIN_OPEN_GAP = 4      # points; smaller gaps are drawing noise, not a row
+_MAX_OPEN_GAP = 500    # points; a long request can fill most of a page
+
+
+def settings_for_page(page, table_settings: dict) -> dict:
+    """Return table settings that also keep a row with no outer border.
+
+    When a table continues on a new page, some logs draw the side borders of the
+    first row but not its top border. pdfplumber then leaves the whole row out.
+    Add the missing line, but only across the table's own columns, where its side
+    borders run past the detected table and the gap holds text. Full-width lines
+    are not safe: they join the table to page frames and change its columns.
+    """
+    tables = page.find_tables(table_settings)
+    if not tables:
+        return table_settings
+    sides = [e for e in page.edges if e["orientation"] == "v" and e["height"] > 10]
+    lines = []
+    for table in tables:
+        x0, top, x1, bottom = table.bbox
+        own = [e for e in sides if e["x0"] >= x0 - _EDGE_SLACK and e["x1"] <= x1 + _EDGE_SLACK]
+        above = [e for e in own
+                 if e["top"] < top - _MIN_OPEN_GAP and e["bottom"] >= top - _EDGE_SLACK]
+        below = [e for e in own
+                 if e["bottom"] > bottom + _MIN_OPEN_GAP and e["top"] <= bottom + _EDGE_SLACK]
+        for edges, y, start, end in (
+            (above, min((e["top"] for e in above), default=top), None, top),
+            (below, max((e["bottom"] for e in below), default=bottom), bottom, None),
+        ):
+            if not edges:
+                continue
+            start = y if start is None else start
+            end = y if end is None else end
+            left, right = min(e["x0"] for e in edges), max(e["x1"] for e in edges)
+            if end - start > _MAX_OPEN_GAP or right - left < 0.5 * (x1 - x0):
+                continue
+            if not any(start - 2 <= w["top"] and w["bottom"] <= end + 2
+                       and x0 - _EDGE_SLACK <= w["x0"] and w["x1"] <= x1 + _EDGE_SLACK
+                       for w in page.extract_words()):
+                continue
+            # The row has a column the detected table lacks, so its cells would land
+            # in the wrong columns: leave it for the missing-reference check.
+            if any(abs(e["top"] - start) <= _EDGE_SLACK and abs(e["bottom"] - end) <= _EDGE_SLACK
+                   and e not in own for e in sides):
+                continue
+            lines.append({"object_type": "line", "x0": left, "x1": right, "top": y,
+                          "bottom": y, "width": right - left, "height": 0})
+    if not lines:
+        return table_settings
+    return {**table_settings, "explicit_horizontal_lines": lines}
+
+
 def _score_rows(rows: list[list]) -> int:
     """Return count of distinct non-None canonical columns mapped from the header row."""
     from lib.table_utils import detect_header_row
@@ -488,7 +542,7 @@ def _extract_pdf(file_bytes, table_settings=None, skip_canonicalization_check=Fa
     with pdfplumber.open(io.BytesIO(file_bytes)) as pdf:
         n_pages = len(pdf.pages)
         for page in pdf.pages:
-            tables = page.extract_tables(table_settings=_ts)
+            tables = page.extract_tables(table_settings=settings_for_page(page, _ts))
             total_tables += len(tables)
             page_rows = []
             for table in tables:
@@ -596,6 +650,19 @@ def select_pdf_table(
     passing = [r for r in results if passes(r[2])]
     best = max(passing or results, key=key)
     return best[1], report(best[1])
+
+
+def _missing_from_table(file_bytes: bytes, rows: list) -> list[str]:
+    """References in the PDF text that the table lacks."""
+    from lib.reference_completeness import missing_references
+    try:
+        text = subprocess.run(["pdftotext", "-layout", "-", "-"], input=file_bytes,
+                              capture_output=True, timeout=120).stdout.decode("utf-8", "replace")
+    except (OSError, subprocess.SubprocessError) as e:
+        # The table is still usable; say that it was not checked.
+        print(f"Warning: references not checked against the PDF text: {e}", file=sys.stderr)
+        return []
+    return missing_references(text, rows)
 
 
 def _process_single_file(
@@ -717,6 +784,16 @@ def _process_single_file(
                     merge_stats, pdf_extractor = chosen.merge_stats, chosen.name
 
         if file_type == "pdf":
+            missing = _missing_from_table(file_bytes, rows)
+            if missing:
+                append_error(step_dir, {
+                    "step": STEP_NAME,
+                    "timestamp": datetime.datetime.now(datetime.timezone.utc).isoformat(),
+                    "error_type": "ReferencesMissingFromTable",
+                    "error_message": f"{len(missing)} request reference(s) printed in the PDF are not in the extracted table",
+                    "context": {"file_url": file_url, "public_body_id": item.get("public_body_id"),
+                                "references": missing},
+                })
             result_record = {
                 **item,
                 "sheet_name": sheet_name,
