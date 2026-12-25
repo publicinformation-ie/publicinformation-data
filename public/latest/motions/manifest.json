@@ -33,7 +33,7 @@
       "path": "bodies/cork-city-council.csv",
       "url": "https://data.publicinformation.ie/latest/motions/bodies/cork-city-council.csv",
       "row_count": 7277,
-      "sha256": "097d1ffe1b171c8de146d750dc971c08d7a6c9f2b17f7f8575d6af96a40fa4b0"
+      "sha256": "c2ebb5584e14e89946475b6624a8a5efe11478277189e988279fa15db1a355e0"
     },
     {
       "kind": "body",
@@ -73,7 +73,7 @@
       "path": "bodies/kerry-county-council.csv",
       "url": "https://data.publicinformation.ie/latest/motions/bodies/kerry-county-council.csv",
       "row_count": 2770,
-      "sha256": "6431d5d6c7b621c55ee042965cc6aed025e6ce6231122de58240f35ee17b8a5f"
+      "sha256": "c8923f28790066d5d6b216e1766fc8d4afa0806b31438c0e2630b92081881f1e"
     },
     {
       "kind": "body",
@@ -89,7 +89,7 @@
       "path": "bodies/kilkenny-county-council.csv",
       "url": "https://data.publicinformation.ie/latest/motions/bodies/kilkenny-county-council.csv",
       "row_count": 1211,
-      "sha256": "c2aa9904d56b53add76ccd7988e2e447bcb6f94012118cc14b838d9fd0ed5d5e"
+      "sha256": "d0c596e763053c839467a6310a5b8617122d74025d1c98843badc0242815534d"
     },
     {
       "kind": "body",
@@ -185,7 +185,7 @@
       "path": "bodies/tipperary-county-council.csv",
       "url": "https://data.publicinformation.ie/latest/motions/bodies/tipperary-county-council.csv",
       "row_count": 2011,
-      "sha256": "6ab959c49d714803792722caf303695ed5f8d3416fd0d09018a54948042d812c"
+      "sha256": "1750cc2ac56ef6c52fe56e75fd4ddc28f54d448da5d95652e4230ab6eab4c46b"
     },
     {
       "kind": "body",
@@ -201,7 +201,7 @@
       "path": "bodies/westmeath-county-council.csv",
       "url": "https://data.publicinformation.ie/latest/motions/bodies/westmeath-county-council.csv",
       "row_count": 1082,
-      "sha256": "45fc6c296827e772ee9619a5ebc5a2cfbee3606d505c9a1cf228f84bd95131a8"
+      "sha256": "1ac15fd4756bd97020689dbd3c1c5f193825c106bb1dc273c5e1d83472a79fc0"
     },
     {
       "kind": "body",

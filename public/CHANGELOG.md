@@ -4,6 +4,13 @@ All notable changes to the Public Bodies dataset will be documented in this file
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
+## [motions 3.1.0] - 2026-12-25 (name spacing)
+
+Content change. `owl:versionInfo` stays 3.1.0: no schema change.
+
+### Fixed
+- 42 `proposer` and `seconder` values. Niamh O'Connor (Cork City, 30) loses a stray space. Niall 'Botty' O'Callaghan (Kerry, 2), Peter ‘Chap’ Cleere (Kilkenny, 7) and Kevin ‘Boxer’ Moran (Westmeath, 2) get back the spaces around the nickname. `John 0’O’Shaughnessy` (Tipperary, 1) becomes `John O'Shaughnessy`; the source minutes have a stray `0’`. No motion, identifier or motion text changes.
+
 ## [motions 3.1.0] - 2026-12-25 (September to November 2026 minutes)
 
 Content change. `owl:versionInfo` stays 3.1.0: no schema change.
