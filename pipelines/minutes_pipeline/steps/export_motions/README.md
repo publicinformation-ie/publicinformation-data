@@ -4,7 +4,7 @@ Final fan-in that exports the canonical motion records grouped by authority, wri
 
 ## What it does
 
-1. Groups the flat canonical motion list (from `canonicalize_motions`) by `public_body_slug`.
+1. Groups the flat canonical motion list (from `normalize_person_names`) by `public_body_slug`.
 2. Writes the step's standard `output.json` (`metadata` + flat `results` of all motions).
 3. Writes **`public/motions/<slug>.json`** for each authority — `{public_body_slug, public_body_name, public_body_id, motions: [...]}`.
 4. Writes **`public/motions/index.json`** — `{authorities: [<slug>, …]}`.
@@ -17,7 +17,7 @@ The public files are the MVP motion dataset; review `public/motions/` before mer
 
 ## Input
 
-- `canonicalize_motions/output.json` (generated upstream)
+- `normalize_person_names/output.json` (generated upstream)
 
 ## Output
 

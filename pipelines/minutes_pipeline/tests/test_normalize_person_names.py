@@ -535,3 +535,14 @@ def test_backfill_over_records_already_carrying_ids_keeps_them():
              "seconder_councillor_id": None}]
     out, _ = normalize_records(recs, lookup, id_lookup=ids)
     assert out[0]["proposer_councillor_id"] == "x/philip-brady"
+
+
+@pytest.mark.parametrize("raw,expected", [
+    ("Niamh O' Connor", "Niamh O'Connor"),
+    ("Niamh O 'Connor", "Niamh O'Connor"),
+    ("F. Ó’ Súilleabháin", "F. Ó’Súilleabháin"),
+    ("Michael 'Moegie' Maher", "Michael 'Moegie' Maher"),
+    ("Michael ‘Moegie’ Maher", "Michael ‘Moegie’ Maher"),
+])
+def test_tidy_joins_a_split_surname_but_keeps_a_quoted_nickname(raw, expected):
+    assert tidy_display(raw) == expected
