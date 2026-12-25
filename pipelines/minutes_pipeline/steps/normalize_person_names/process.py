@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Normalise proposer/seconder person names to one display form per body.
 
-Sits between canonicalize_motions and export_motions; also runs standalone on
-the assembled publish file for backfill. Only proposer and seconder change."""
+Sits between keep_published_motions and export_motions, so a reviewed name
+merge also reaches motions that are already published. Only proposer and seconder change."""
 import argparse
 import json
 import sys

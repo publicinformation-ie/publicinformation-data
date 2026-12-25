@@ -102,7 +102,7 @@ def summarize_step(step_name: str, records: list) -> tuple:
     if step_name == "resolve_meeting_date":
         unresolved = sum(1 for r in records if not r.get("meeting_date"))
         return n, f"date_unresolved={unresolved}" if n else ""
-    if step_name in ("canonicalize_motions", "export_motions"):
+    if step_name in ("canonicalize_motions", "keep_published_motions", "export_motions"):
         return n, "motions" if n else ""
     return n, ""
 
@@ -227,6 +227,7 @@ SHORT_LABELS = {
     "dedupe_minutes_files": "dedupe",
     "classify_meeting_scope": "scope",
     "canonicalize_motions": "canon",
+    "keep_published_motions": "keep",
     "export_motions": "export",
 }
 

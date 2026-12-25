@@ -1,3 +1,5 @@
+import pytest
+
 from steps.dedupe_minutes_files.process import dedupe_records
 
 BODY = 1342
@@ -119,3 +121,21 @@ def test_meetings_split_from_one_file_are_never_copies_of_each_other():
     parts = [{**base, "text": text + " march", "meeting_part": 3},
              {**base, "text": text + " april", "meeting_part": 4}]
     assert dedupe_records(parts) == (parts, [])
+
+
+@pytest.mark.parametrize("force,bodies", [(False, [1, 2]), (True, [2])])
+def test_scoped_run_merges_notes_like_records(tmp_path, force, bodies):
+    import json
+    from steps.dedupe_minutes_files.process import run
+    src = tmp_path / "in.json"
+    src.write_text(json.dumps({"metadata": {}, "results": [
+        _rec(f"https://x.ie/{body}.pdf", body=body, motions=n, text=f"body {body} " * 100)
+        for body in (1, 2) for n in (1, 2)]}))
+    out = tmp_path / "out.json"
+    run(src, out, tmp_path)
+    run(src, out, tmp_path, public_body=2, force=force)
+    data = json.loads(out.read_text())
+    notes = data["metadata"]["duplicates"]
+    assert sorted(d["context"]["public_body_id"] for d in notes) == bodies
+    assert sorted(r["public_body_id"] for r in data["results"]) == bodies
+    assert data["metadata"]["duplicates_dropped"] == len(bodies)

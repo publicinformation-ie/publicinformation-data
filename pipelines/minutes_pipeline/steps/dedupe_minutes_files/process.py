@@ -169,8 +169,11 @@ def run(input_path, output_path, step_dir, public_body=None, force=False):
 
     output_path = Path(output_path)
     if public_body is not None and not force and output_path.exists():
-        existing = read_json(output_path).get("results", [])
-        kept = merge_replacing_body(existing, kept, public_body)
+        existing = read_json(output_path)
+        kept = merge_replacing_body(existing.get("results", []), kept, public_body)
+        # Other bodies' notes stay with their records; keep_published_motions needs them.
+        dropped = [d for d in existing.get("metadata", {}).get("duplicates", [])
+                   if d["context"].get("public_body_id") != public_body] + dropped
 
     write_json(output_path, {
         "metadata": {

@@ -19,8 +19,9 @@ The authoritative step order is defined in [`pipeline.json`](pipeline.json). Ste
 | 9 | [`dedupe_minutes_files`](steps/dedupe_minutes_files/) | Free. Drops repeated copies of one minutes document within a body: the same URL, identical text, or the same file name with near-identical text. It keeps the latest upload. Each dropped copy is a `DuplicateDocument` note in the `metadata` of its `output.json`. |
 | 10 | [`classify_meeting_scope`](steps/classify_meeting_scope/) | Free. Labels each document `council`, `municipal_district` or `committee` from the link text, the file name and the first-page heading, and names the district or committee. It drops no record. |
 | 11 | [`canonicalize_motions`](steps/canonicalize_motions/) | Deterministic fan-in: maps status to the closed set, resolves the composite id `<slug>/[<district or committee slug>/]<meeting_date>/m<NNN>`, dedupes motion text, and sets `meeting_type` from the scope label. |
-| 12 | [`normalize_person_names`](steps/normalize_person_names/) | Rewrites `proposer`/`seconder` to one bare display form per person per council, using the committed reviewed registry `persons.json`; unregistered names are tidied and counted, comma lists and role-only values are left unmerged. Also runs standalone on the assembled publish file for backfill. |
-| 13 | [`export_motions`](steps/export_motions/) | Groups by authority and writes `public/motions/<slug>.json` plus `public/motions/index.json`. Bodies listed in `steps/export_motions/held_back.json` are extracted but withheld from all published outputs. |
+| 12 | [`keep_published_motions`](steps/keep_published_motions/) | Free. Reads the published motions from the last commit and keeps them as they are; adds motions only from files that were never published, numbered after the published ones. A new extraction can therefore not remove, reword or renumber a published motion. Motions that a person should check are listed in its `errors.json`. |
+| 13 | [`normalize_person_names`](steps/normalize_person_names/) | Rewrites `proposer`/`seconder` to one bare display form per person per council, using the committed reviewed registry `persons.json`; unregistered names are tidied and counted, comma lists and role-only values are left unmerged. |
+| 14 | [`export_motions`](steps/export_motions/) | Groups by authority and writes `public/motions/<slug>.json` plus `public/motions/index.json`. Bodies listed in `steps/export_motions/held_back.json` are extracted but withheld from all published outputs. |
 
 > **Note:** `find_meeting_minutes_pages` and `extract_motions` write `dirty_ids.json` files that no downstream step reads (`find_meeting_minutes_pages_search` does not read its upstream, and `resolve_meeting_date` does not use the dirty file), so those files only grow and are not pending work.
 
@@ -39,11 +40,13 @@ Run from the repo root, passing the pipeline directory explicitly (the shared ru
 # Full pipeline
 uv run python pipelines/minutes_pipeline/process.py pipelines/minutes_pipeline --force --stop-on-error
 
-# Meath only (scope to one authority)
-uv run python pipelines/minutes_pipeline/process.py pipelines/minutes_pipeline --public-body 1511 --force --stop-on-error
+# Collect minutes for Meath only; stops before any paid extraction
+uv run python pipelines/minutes_pipeline/process.py pipelines/minutes_pipeline --public-body 1511 --to ocr_minutes_files --force --stop-on-error
 ```
 
-Warning: if a run reaches `extract_motions`, do not scope it with `--public-body` when that body already has extracted records. You pay for every file again. A scoped run deletes all of the body's records in `extract_motions/output.json` and extracts them again, with or without `--force`. The new output also changes `motion_id` values, because motion numbers per meeting date follow the record order. To extract only the new files of some bodies, run the step directly and unscoped. Give it an input file with only those bodies' `ocr_minutes_files` records:
+Do not publish from a `--public-body` run. With `--force`, a step writes only that body's records, and `export_motions` writes only that body even without it (including `public/motions/index.json`). Before you publish, run from `resolve_meeting_date` without `--public-body`. `scripts/transform_motions.py` stops if a published body is missing from the export.
+
+Warning: if a run reaches `extract_motions`, do not scope it with `--public-body` when that body already has extracted records. You pay for every file again. A scoped run deletes all of the body's records in `extract_motions/output.json` and extracts them again, with or without `--force`. The published motions of those files do not change (see `keep_published_motions`), so the new output is not used. To extract only the new files of some bodies, run the step directly and unscoped. Give it an input file with only those bodies' `ocr_minutes_files` records:
 
 ```bash
 P=pipelines/minutes_pipeline
