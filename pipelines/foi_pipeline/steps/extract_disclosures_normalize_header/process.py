@@ -48,7 +48,19 @@ def apply_header_override(item, override):
         return item, _error(item, "HeaderOverrideMismatch",
                             f"Override names {len(headers)} columns but the table has {filled} filled")
     header = [*headers, *[""] * (width - len(headers))]
-    return {**item, "rows": [header, *body], "header_row_idx": 0}, None
+    out = {**item, "rows": [header, *body], "header_row_idx": 0}
+    if "row_index_offset" in override:
+        out["row_index_offset"] = override["row_index_offset"]
+    return out, None
+
+
+def mark_recovered_rows(item: dict, indexes: list[int]) -> dict:
+    """Note which rows were added after the file was first published.
+
+    recovered_rows.json lists them by position in the rows this step writes, so
+    that extract_disclosures_canonicalize can leave the other rows' ids alone.
+    """
+    return {**item, "recovered_row_indexes": indexes}
 
 
 def process(input_data, step_dir, writer, verbose=False):
@@ -57,6 +69,8 @@ def process(input_data, step_dir, writer, verbose=False):
     write_json(errors_path, errors)
     overrides_path = Path(step_dir) / "header_overrides.json"
     overrides = read_json(overrides_path) if overrides_path.exists() else {}
+    recovered_path = Path(step_dir) / "recovered_rows.json"
+    recovered = read_json(recovered_path) if recovered_path.exists() else {}
 
     for item in input_data["results"]:
         file_url = item["file_url"]
@@ -85,6 +99,8 @@ def process(input_data, step_dir, writer, verbose=False):
             item, error = name_bare_date(item)
             if error:
                 errors.append(error)
+        if file_url in recovered:
+            item = mark_recovered_rows(item, recovered[file_url])
         writer.append([item])
 
         if verbose:

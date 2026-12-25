@@ -92,10 +92,6 @@ _STATUS_SYNONYMS: dict[str, list[str]] = {
         'Request Withdrawn',
         'Withdrew',
         'Withdrawal',
-        'Withdrawn and dealt with outside of FOI',
-        'Withdraw and handle outside FOI',
-        'Withdrawn and Handled Outside of FOI',
-        'Withdrawn/ ha',
         'Case Closed',
         'WITHDRA WN/OUT',
         'Not Progressed',     # request abandoned without formal withdrawal
@@ -121,6 +117,10 @@ _STATUS_SYNONYMS: dict[str, list[str]] = {
         'dealt with outside of F',                       # truncated "dealt with outside of FOI"
         'Dealt with out',                                # truncated "Dealt with outside FOI"
         'Dealt with outside of the FOI Act',
+        'Withdrawn and dealt with outside of FOI',
+        'Withdraw and handle outside FOI',
+        'Withdrawn and Handled Outside of FOI',
+        'Withdrawn/ ha',        # Longford: cut-off 'Withdrawn/ handled outside FOI'
     ],
     'Transferred': [
         'Transferred',
@@ -154,6 +154,7 @@ _STATUS_SYNONYMS: dict[str, list[str]] = {
         'Unknown',
         'Queried',
         'In Progress',        # still in progress at log publication time
+        'Awaiting final report',
         'Awaiting decision',  # outcome not recorded
         'Active',             # same — in-progress indicator
         'Blank Error',        # extraction artefact for blank status cell
@@ -189,7 +190,14 @@ for canonical, synonyms in _STATUS_SYNONYMS.items():
 _OUTCOME = r'(?:grant|refus|releas|approv)'
 # 'part' beside an outcome, or 'granted in part'. Not 'Refused Schedule 1, Part 1(q)'.
 _PARTIAL_RE = re.compile(
-    rf'\bp ?art(?:ly|ial|ially)?\W*{_OUTCOME}|\b{_OUTCOME}\w*\W+(?:in part|partly|partially|partial|part)\b(?!\W*\d)')
+    rf'^p\W*grant|\bp ?art(?:ly|ial|ially)?\W*{_OUTCOME}|\b{_OUTCOME}\w*\W+(?:in part|partly|partially|partial|part)\b(?!\W*\d)')
+
+
+# Withdrawn as an FOI request but still answered: the maintainer ruled that every
+# wording of this is 'Handled outside of FOI'. Limerick's unexplained 'WITHDRAWN/OUT'
+# stays Withdrawn, as does 'dealt with in subsequent refined request'.
+_WITHDRAWN_OUTSIDE_RE = re.compile(
+    r'\bwithdr.*(?:\boutside\b|\boutisde\b|\bouside\b|\bo/s\b|\bhandled?\b|\bdealt\b(?! with in\b))', re.DOTALL)
 
 
 _BOTH_RE = re.compile(r'(?<!to )\bgrant(?:ed)?\b.*\brefuse|\brefuse.*(?<!to )\bgrant(?:ed)?\b', re.DOTALL)
@@ -222,6 +230,9 @@ def _canonicalize_status_once(status: str | None) -> Optional[str]:
     if result:
         return result
 
+    if _WITHDRAWN_OUTSIDE_RE.search(norm) and 'grant' not in norm:
+        return 'Handled outside of FOI'
+
     all_synonyms = []
     for canonical, synonyms in _STATUS_SYNONYMS.items():
         for synonym in synonyms:
@@ -245,6 +256,9 @@ def _canonicalize_status_once(status: str | None) -> Optional[str]:
                     and has_partial and 'grant' in has_partial[0]:
                 return None
             if canonical == 'Granted' and re.search(r'\bnot granted\b', norm):
+                return 'Refused'
+            # 'Refused section 15 - records already released' explains a refusal
+            if canonical == 'Granted' and not has_partial and norm.startswith('refus'):
                 return 'Refused'
             # 'Part/Granted' and 'Granted in part' contain 'granted' but are not full grants
             if canonical in ('Granted', 'Refused') and has_partial:
