@@ -55,6 +55,13 @@ _SYNONYMS: dict[str, list[str]] = {
         # Meath County Council 2016–2019 PDFs (7-row multi-row header, assembled by normalize_header)
         'number assigned by the department',             # Meath 2018/2019
         'reference number assigned by the department',   # Meath 2016/2017
+        'reference number assigned by the departme nt',  # Meath 2025 (mid-word wrap)
+        # Body-specific and reworded reference headers
+        'ucd reference', 'file reference', 'internal reference',
+        'foi request number', 'foirequest number', 'foi number',
+        'tii foi ref', 'ref file no', 'ref id', 'ref.no', 'ref gmit', 'rté ref no',
+        'reference request number', 'request reference number', 'assignment id',
+        'our referen ce',                                # mid-word wrap
     ],
     'date_received': [
         'date received', "date rec'd", "date rcv'd",
@@ -192,6 +199,8 @@ _SYNONYMS: dict[str, list[str]] = {
         'query', 'summary scope', 'query/ceist', 'description of request',
         'subject', 'statement of request',
         'foi request summary', 'foi description',
+        'foi summary',                  # RTÉ
+        'descriptionofrequest',         # Fáilte Ireland PDF with spaces lost
         # additional synonyms derived from columns.csv profiling
         'information requested',
         'nature of request',

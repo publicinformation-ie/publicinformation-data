@@ -37,6 +37,12 @@ order:
    `errors.json` as `RowLengthMismatch` and dropped, since the field values
    cannot be reliably realigned.
 
+On automatically mapped files, a `foi_reference_id` value with no digit, or of
+eight or more words, is not a reference (description text or a heading that
+landed in that column). The field is left empty and the raw value is logged as
+`InvalidReferenceValue`; a row with nothing else in it then drops as a phantom.
+Files listed in `column_mappings.json` are not checked.
+
 Files with `rows: null` (PDFs) are silently skipped.
 
 ## Canonical columns

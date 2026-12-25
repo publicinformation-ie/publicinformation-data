@@ -51,6 +51,7 @@ The output includes enhanced metadata tracking deduplication statistics:
 | Scenario | Behavior |
 |----------|----------|
 | Same body, same ID | Keep first, remove subsequent |
+| Same body, same bare-number ID (`1`, `2`), different files | Keep both: numbering may restart in each log |
 | Same body, different ID | Keep both |
 | Different body, same ID | Keep both |
 | Null/empty ID | Always keep |

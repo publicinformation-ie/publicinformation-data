@@ -1,4 +1,16 @@
 {
+  "https://about.rte.ie/wp-content/uploads/2019/07/rte-freedom-of-information-q1-and-q2-disclosure-log-2017.pdf": {
+    "source_method": "manual",
+    "overridden": true,
+    "column_mapping": {
+      "0": "foi_reference_id",
+      "1": "date_received",
+      "2": "request_description",
+      "3": null,
+      "4": "requester_type",
+      "5": "decision_status"
+    }
+  },
   "https://www.fingal.ie/sites/default/files/2019-03/FOI%20Disclosure%20Log%202016.pdf": {
     "source_method": "manual",
     "overridden": true,
