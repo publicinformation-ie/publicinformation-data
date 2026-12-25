@@ -25,14 +25,21 @@
     skos:hiddenLabel "Access: Granted" ;
     skos:hiddenLabel "Admin Access" ;
     skos:hiddenLabel "Affirm (Internal Review)" ;
+    skos:hiddenLabel "Ceadaigh" ;
+    skos:hiddenLabel "Ceadaithe" ;
+    skos:hiddenLabel "Deonaithe" ;
     skos:hiddenLabel "Final" ;
     skos:hiddenLabel "Fully Released" ;
     skos:hiddenLabel "G r a n t e d" ;
     skos:hiddenLabel "GGrraanntteedd" ;
+    skos:hiddenLabel "Graned" ;
     skos:hiddenLabel "Grant" ;
     skos:hiddenLabel "Grant - FOI Non Personal" ;
     skos:hiddenLabel "Granted in Full" ;
+    skos:hiddenLabel "Grantedc" ;
+    skos:hiddenLabel "Gratnted" ;
     skos:hiddenLabel "Gtant" ;
+    skos:hiddenLabel "Gtanted" ;
     skos:hiddenLabel "Gtrant" ;
     skos:hiddenLabel "Issued" ;
     skos:hiddenLabel "Released" ;
@@ -47,9 +54,13 @@
     skos:scopeNote "Bodies log refusals for different reasons under this one label, so a count of Refused does not measure any single ground."@en ;
     skos:hiddenLabel "37(1)" ;
     skos:hiddenLabel "Access Refused" ;
+    skos:hiddenLabel "Administrative refusals" ;
+    skos:hiddenLabel "Diúltaigh" ;
+    skos:hiddenLabel "Diúltaithe" ;
     skos:hiddenLabel "INVALID" ;
     skos:hiddenLabel "Invalid Request" ;
     skos:hiddenLabel "No" ;
+    skos:hiddenLabel "Not a valid request" ;
     skos:hiddenLabel "Not Valid" ;
     skos:hiddenLabel "R e f u s e d" ;
     skos:hiddenLabel "Refusal" ;
@@ -68,6 +79,7 @@
     skos:notation "part-granted" ;
     skos:prefLabel "Part-Granted"@en ;
     skos:definition "The body reports that the request was granted in part: some records or parts of records were released and others withheld."@en ;
+    skos:hiddenLabel "Deonaithe i bpáirt" ;
     skos:hiddenLabel "Part" ;
     skos:hiddenLabel "Part -Grant" ;
     skos:hiddenLabel "Part Grant" ;
@@ -79,10 +91,12 @@
     skos:hiddenLabel "Part- Granted" ;
     skos:hiddenLabel "PART-GRAN" ;
     skos:hiddenLabel "Part-Grant" ;
+    skos:hiddenLabel "Partial Approval" ;
     skos:hiddenLabel "Partial Grant" ;
     skos:hiddenLabel "Partial Release" ;
     skos:hiddenLabel "Partially Granted" ;
     skos:hiddenLabel "Partly Granted" ;
+    skos:hiddenLabel "Páirt-cheadú" ;
     pi:status "active" ;
     skos:inScheme <https://data.publicinformation.ie/ns/foi-decision-status> .
 
@@ -99,6 +113,7 @@
     skos:hiddenLabel "WITHDRA WN/OUT" ;
     skos:hiddenLabel "Withdraw" ;
     skos:hiddenLabel "Withdraw and handle outside FOI" ;
+    skos:hiddenLabel "Withdrawal" ;
     skos:hiddenLabel "Withdrawn and dealt with outside of FOI" ;
     skos:hiddenLabel "Withdrawn and Handled Outside of FOI" ;
     skos:hiddenLabel "Withdrawn/ ha" ;
@@ -122,6 +137,7 @@
     skos:hiddenLabel "Information provided outside of the FOI Act." ;
     skos:hiddenLabel "Non FOI" ;
     skos:hiddenLabel "O/s FOI" ;
+    skos:hiddenLabel "Outisde FOI" ;
     skos:hiddenLabel "Outside AIE" ;
     skos:hiddenLabel "Outside FOI" ;
     skos:hiddenLabel "outside of FOI" ;
@@ -136,10 +152,12 @@
     skos:definition "The body reports that the request was transferred to another public body, so this body made no decision on it."@en ;
     skos:hiddenLabel "Redirected" ;
     skos:hiddenLabel "RETURNED" ;
+    skos:hiddenLabel "Tranferred" ;
     skos:hiddenLabel "Transfer" ;
     skos:hiddenLabel "Transfered" ;
     skos:hiddenLabel "Transferred to another body" ;
     skos:hiddenLabel "Transferred to DoD" ;
+    skos:hiddenLabel "Transferrred" ;
     pi:status "active" ;
     skos:inScheme <https://data.publicinformation.ie/ns/foi-decision-status> .
 
