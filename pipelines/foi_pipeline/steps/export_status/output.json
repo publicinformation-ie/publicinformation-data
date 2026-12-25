@@ -1,7 +1,7 @@
 {
   "metadata": {
     "step": "export_status",
-    "completed_at": "2026-12-11T17:06:44.751032+00:00"
+    "completed_at": "2026-12-25T13:02:28.699075+00:00"
   },
   "public_bodies": [
     {
@@ -383,7 +383,7 @@
           "status": "success"
         },
         "foi_requests": {
-          "valid": 124,
+          "valid": 182,
           "errors": 0,
           "status": "success"
         }
@@ -561,7 +561,7 @@
           "status": "success"
         },
         "foi_requests": {
-          "valid": 234,
+          "valid": 235,
           "errors": 0,
           "status": "success"
         }
@@ -666,7 +666,7 @@
           "status": "success"
         },
         "foi_requests": {
-          "valid": 324,
+          "valid": 452,
           "errors": 0,
           "status": "success"
         }
@@ -807,7 +807,7 @@
           "status": "success"
         },
         "foi_requests": {
-          "valid": 736,
+          "valid": 744,
           "errors": 0,
           "status": "success"
         }
@@ -984,7 +984,7 @@
           "status": "success"
         },
         "foi_requests": {
-          "valid": 58,
+          "valid": 192,
           "errors": 0,
           "status": "success"
         }
@@ -1339,7 +1339,7 @@
           "status": "success"
         },
         "foi_requests": {
-          "valid": 751,
+          "valid": 765,
           "errors": 0,
           "status": "success"
         }
@@ -1917,7 +1917,7 @@
           "status": "success"
         },
         "foi_requests": {
-          "valid": 4122,
+          "valid": 4116,
           "errors": 0,
           "status": "success"
         }
@@ -1953,7 +1953,7 @@
           "status": "success"
         },
         "foi_requests": {
-          "valid": 2757,
+          "valid": 2752,
           "errors": 0,
           "status": "success"
         }
@@ -2099,7 +2099,7 @@
           "status": "success"
         },
         "foi_requests": {
-          "valid": 2028,
+          "valid": 2027,
           "errors": 0,
           "status": "success"
         }
@@ -2136,7 +2136,7 @@
           "status": "success"
         },
         "foi_requests": {
-          "valid": 2499,
+          "valid": 2495,
           "errors": 0,
           "status": "success"
         }
@@ -2743,7 +2743,7 @@
           "status": "success"
         },
         "foi_requests": {
-          "valid": 691,
+          "valid": 376,
           "errors": 0,
           "status": "success"
         }
@@ -3202,7 +3202,7 @@
           "status": "success"
         },
         "foi_requests": {
-          "valid": 185,
+          "valid": 192,
           "errors": 0,
           "status": "success"
         }
@@ -4080,7 +4080,7 @@
           "status": "success"
         },
         "foi_requests": {
-          "valid": 440,
+          "valid": 438,
           "errors": 0,
           "status": "success"
         }
@@ -4185,7 +4185,7 @@
           "status": "success"
         },
         "foi_requests": {
-          "valid": 1010,
+          "valid": 1011,
           "errors": 0,
           "status": "success"
         }
@@ -4432,7 +4432,7 @@
           "status": "success"
         },
         "foi_requests": {
-          "valid": 140,
+          "valid": 141,
           "errors": 0,
           "status": "success"
         }
@@ -4503,7 +4503,7 @@
           "status": "success"
         },
         "foi_requests": {
-          "valid": 1555,
+          "valid": 1401,
           "errors": 0,
           "status": "success"
         }
@@ -5456,7 +5456,7 @@
           "status": "success"
         },
         "foi_requests": {
-          "valid": 87,
+          "valid": 91,
           "errors": 0,
           "status": "success"
         }
@@ -6446,7 +6446,7 @@
           "status": "success"
         },
         "foi_requests": {
-          "valid": 373,
+          "valid": 1504,
           "errors": 0,
           "status": "success"
         }
@@ -7398,7 +7398,7 @@
           "status": "success"
         },
         "foi_requests": {
-          "valid": 83,
+          "valid": 82,
           "errors": 0,
           "status": "success"
         }
@@ -7894,7 +7894,7 @@
           "status": "success"
         },
         "foi_requests": {
-          "valid": 766,
+          "valid": 765,
           "errors": 0,
           "status": "success"
         }
@@ -8070,7 +8070,7 @@
           "status": "success"
         },
         "foi_requests": {
-          "valid": 917,
+          "valid": 910,
           "errors": 0,
           "status": "success"
         }
