@@ -116,7 +116,7 @@ uv run python pipelines/minutes_pipeline/steps/normalize_person_names/apply_name
 
 ## Input / Output
 
-- Input: `canonicalize_motions/output.json` (or an assembled `{results}` file for backfill), `persons.json`, and the councillors roster side input.
+- Input: `keep_published_motions/output.json`, `persons.json`, and the councillors roster side input.
 - Output: same shape with `metadata.step`, `completed_at`, `scope` (`"all"` or `"scoped"`; the notes counts below cover the scoped body only when scoped), `total_records_output`, `changed`, `registry_hits`, `tier1_merges_applied`, `councillor_linked`, `councillor_unlinked`, `unregistered_keys`, and `roster` (pack counts/scope/fetched_at/stale); `results` with `proposer`/`seconder` normalised and `proposer_councillor_id`/`seconder_councillor_id` added.
 
 ## Notable files
