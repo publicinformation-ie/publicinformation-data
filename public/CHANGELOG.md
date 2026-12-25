@@ -4,6 +4,19 @@ All notable changes to the Public Bodies dataset will be documented in this file
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
+## [foi-disclosures 1.0.0] - 2026-12-25 (reference numbers recovered)
+
+Content change. `owl:versionInfo` stays 1.0.0: no schema change.
+
+### Changed
+- `foi_reference_id` is now filled for about 4,400 existing records whose source log has a reference column that was not recognised (records without one fall to 5,393 of 54,030).
+- Bare-number references (`1`, `2`, ...) identify a request only within its own log, so records from different logs are no longer merged on them. This restores requests that were missing, mostly from RTÉ.
+- The record count goes from 53,039 to 54,030. About 500 records are removed, mostly the same request published in two logs, which is now recognised by its reference. The `id` of the remaining records is unchanged.
+- Description text that had been published as a reference number is cleared.
+
+### Known limitations
+- Where a source log gives two different requests the same reference, only the first is kept. Eight removed records are affected or could not be compared.
+
 ## [motions 3.1.0] - 2026-12-25 (name spacing)
 
 Content change. `owl:versionInfo` stays 3.1.0: no schema change.
