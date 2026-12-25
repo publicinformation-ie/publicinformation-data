@@ -128,6 +128,14 @@ def _apply_manual_mapping(item: dict, mapping: dict) -> tuple[list, list, int]:
     return results, errors, header_rows_dropped
 
 
+def _is_not_a_reference(value) -> bool:
+    """True for text that cannot be a reference: no digit, or eight or more
+    words. Real references with notes run to six words; description fragments
+    that land in the reference column run longer."""
+    text = str(value)
+    return not any(c.isdigit() for c in text) or len(text.split()) >= 8
+
+
 def is_header_row(row: dict, threshold: int = 2) -> bool:
     """Return True if 2+ field values in the row match known column header synonyms."""
     matches = sum(
@@ -335,6 +343,23 @@ def canonicalize_file(item, column_swaps=None, column_mappings=None):
         if is_header_row(record):
             header_rows_dropped += 1
             continue
+
+        ref = record.get("foi_reference_id")
+        if ref not in (None, "") and _is_not_a_reference(ref):
+            errors.append({
+                "error_type": "InvalidReferenceValue",
+                "error_message": (
+                    "Reference cell has no digit or reads as prose; "
+                    "foi_reference_id left empty"
+                ),
+                "context": {
+                    "file_url": meta["file_url"],
+                    "public_body_id": meta["public_body_id"],
+                    "original_row_index": original_row_index,
+                    "raw_value": ref,
+                },
+            })
+            record["foi_reference_id"] = None
 
         if all(record.get(k) in (None, "") for k in CANONICAL_COLUMNS):
             errors.append({

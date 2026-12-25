@@ -1560,3 +1560,78 @@ def test_insufficient_columns_error_carries_public_body_id():
     _, errors, _ = canonicalize_file(item)
     assert errors[0]["error_type"] == "InsufficientColumns"
     assert errors[0]["context"]["public_body_id"] == BASE_META["public_body_id"]
+
+
+# Reference-column headers seen in published logs that were left unmapped, so
+# those rows were published with no foi_reference_id.
+@pytest.mark.parametrize("header", [
+    "UCD Reference",
+    "File Reference",
+    "FILE REFERENCE",
+    "Internal\nReference",
+    "FOI Request Number",
+    "FOIrequest number",
+    "FOI Number",
+    "TII FOI Ref.",
+    "Ref File No.",
+    "Ref ID",
+    "Ref.No.",
+    "Ref GMIT",
+    "RTÉ Ref No.",
+    "Reference request number",
+    "Request reference number",
+    "Assignment ID",
+    "Our Referen\nce",                                               # mid-word wrap
+    "Reference\nNumber\nAssigned\nby the\nDepartme\nnt",             # Meath 2025
+])
+def test_reference_header_variants_map_to_foi_reference_id(header):
+    assert canonicalize_header(header) == "foi_reference_id"
+
+
+@pytest.mark.parametrize("header", ["File", "REFERENCE REQUEST", "FOI Reference FOI146"])
+def test_ambiguous_reference_like_headers_stay_unmapped(header):
+    assert canonicalize_header(header) is None
+
+
+@pytest.mark.parametrize("header", ["FOI Summary", "Descriptionofrequest"])
+def test_description_header_variants_map_to_request_description(header):
+    assert canonicalize_header(header) == "request_description"
+
+
+def _ref_item(*rows):
+    return {
+        "public_body_id": "1", "name": "Body", "file_url": "https://example.ie/log.pdf",
+        "file_type": "pdf", "header_row_idx": 0,
+        "rows": [["File Reference", "Description", "Decision"], *rows],
+    }
+
+
+@pytest.mark.parametrize("value", [
+    "Records from a Planning Enforcement File",
+    "-",
+    "A copy of all records of invoices related to the works in 2022",
+])
+def test_non_reference_text_is_dropped_from_reference_field_and_logged(value):
+    results, errors, _ = canonicalize_file(_ref_item([value, "Roads", "Granted"]))
+    assert results[0]["foi_reference_id"] is None
+    assert results[0]["request_description"] == "Roads"
+    assert errors[0]["error_type"] == "InvalidReferenceValue"
+    assert errors[0]["context"]["raw_value"] == value
+    assert errors[0]["context"]["original_row_index"] == 1
+
+
+@pytest.mark.parametrize("value", [
+    "FOI-117-2018 (also refer to FOI-60-2018)",
+    "KCC Reference 15/58 OIC Reference 150423",
+    173,
+])
+def test_reference_values_are_kept(value):
+    results, errors, _ = canonicalize_file(_ref_item([value, "Roads", "Granted"]))
+    assert results[0]["foi_reference_id"] == value
+    assert errors == []
+
+
+def test_row_holding_only_a_stray_mark_in_the_reference_cell_is_not_a_record():
+    results, errors, _ = canonicalize_file(_ref_item([",", None, None]))
+    assert results == []
+    assert [e["error_type"] for e in errors] == ["InvalidReferenceValue", "PhantomRecord"]
