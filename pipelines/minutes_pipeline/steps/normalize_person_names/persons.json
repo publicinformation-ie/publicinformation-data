@@ -4927,7 +4927,7 @@
  {
   "public_body_slug": "kerry",
   "key": "niall botty ocallaghan",
-  "display": "Niall'Botty'O'Callaghan",
+  "display": "Niall 'Botty' O'Callaghan",
   "merged_from": [],
   "count": 1,
   "councillor_id": "kerry/niall-bottyocallaghan",
@@ -7042,9 +7042,11 @@
  {
   "public_body_slug": "kilkenny",
   "key": "peter chap cleere",
-  "display": "Peter‘Chap’Cleere",
+  "display": "Peter ‘Chap’ Cleere",
   "merged_from": [],
-  "count": 7
+  "count": 7,
+  "source_method": "manual",
+  "reason": "quoted nickname spacing restored from the recorded name; an earlier name tidy had joined it"
  },
  {
   "public_body_slug": "kilkenny",
@@ -14455,9 +14457,11 @@
  {
   "public_body_slug": "tipperary",
   "key": "john 0 oshaughnessy",
-  "display": "John 0’O’Shaughnessy",
+  "display": "John O'Shaughnessy",
   "merged_from": [],
-  "count": 1
+  "count": 1,
+  "source_method": "manual",
+  "reason": "stray '0’' in the minutes (LCDC 2016-10-17): John O'Shaughnessy is the only O'Shaughnessy listed present, and seconds the next item with the same proposer"
  },
  {
   "public_body_slug": "tipperary",
@@ -16408,9 +16412,11 @@
  {
   "public_body_slug": "westmeath",
   "key": "kevin boxer moran",
-  "display": "Kevin‘Boxer’Moran",
+  "display": "Kevin ‘Boxer’ Moran",
   "merged_from": [],
-  "count": 2
+  "count": 2,
+  "source_method": "manual",
+  "reason": "quoted nickname spacing restored from the recorded name; an earlier name tidy had joined it"
  },
  {
   "public_body_slug": "westmeath",
