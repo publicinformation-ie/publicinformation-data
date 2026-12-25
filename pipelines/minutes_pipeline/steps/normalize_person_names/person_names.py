@@ -131,7 +131,10 @@ def person_key(raw) -> str:
 
 _INITIAL_DOT = re.compile(r"(?<=\b[^\W\d_])\.(?=[^\W\d_])", flags=re.UNICODE)
 _SINGLE_LETTER = re.compile(r"^[^\W\d_]$", flags=re.UNICODE)
-_APOSTROPHE_SPACES = re.compile(r"\s*([’'‘])\s*")
+# Only after a surname's O or D ("O' Connor"): other quotes hold a nickname.
+# The lookahead skips a quote that is closed later: D 'Paddy' is an initial and a nickname.
+_APOSTROPHE_SPACES = re.compile(
+    r"\b([OoÓóDd])\s*([’'‘])\s*(?![^’'‘]*(?<!\b[OoÓóDd])[’'‘](?!\w))(?=\w)")
 
 
 def _title_core(token):
@@ -142,7 +145,7 @@ def _title_core(token):
 
 def tidy_display(raw):
     """Deterministic bare-name display: leading titles dropped, whitespace
-    collapsed, spaces around apostrophes removed, initials dotted.
+    collapsed, spaces removed in O' and D' surnames, initials dotted.
 
     Titles are dropped only as a leading run (so "John Moran, Mayor of
     Limerick" keeps its recorded wording); the registry, keyed by
@@ -150,7 +153,7 @@ def tidy_display(raw):
     for known people. Returns None for None/empty/all-title input."""
     if not isinstance(raw, str) or not raw.strip():
         return None
-    s = _APOSTROPHE_SPACES.sub(r"\1", _nfc(raw).strip())
+    s = _APOSTROPHE_SPACES.sub(r"\1\2", _nfc(raw).strip())
     s = _INITIAL_DOT.sub(". ", s)
     tokens = s.split()
     while tokens and _title_core(tokens[0]) in TITLE_TOKENS:

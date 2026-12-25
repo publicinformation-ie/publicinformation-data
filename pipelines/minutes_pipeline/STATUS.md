@@ -78,11 +78,13 @@ uv run python pipelines/minutes_pipeline/process.py pipelines/minutes_pipeline \
 # canonicalize_motions 53,874 motions (200 errors)
 ```
 
-**Publish path warning:** `canonicalize_motions` output is *not* the publishable corpus.
-Publishing is: assemble previously published motions verbatim (`public/motions/*.json`)
-plus canonical motions from never-published files under hold rules, then
-`export_motions` (which applies `held_back.json`), then `scripts/transform_motions.py`.
-Publishing canonicalize output directly would regress the dataset.
+**Publish path (updated 2026-12-25):** the pipeline step `keep_published_motions` now does
+the assembly described here. It keeps the published motions and adds motions from
+never-published files, so a normal run through `export_motions` followed by
+`scripts/transform_motions.py` is safe to publish after review. Its
+`errors.json` lists the motions held for a person to check (148 on 2026-12-25). Before that date the
+assembly was a script in `.cache/`, and a normal run would have changed about 1,400
+published motions.
 
 Re-running that assembly against the current published baseline reproduced the dataset
 exactly: **53,519 motions — 0 added, 0 removed, 0 changed.** The 194 motions the
@@ -298,8 +300,8 @@ uv run python pipelines/minutes_pipeline/status.py --public-body <slug>
 # downstream (free; populates gitignored step outputs):
 uv run python pipelines/minutes_pipeline/process.py pipelines/minutes_pipeline \
   --from resolve_meeting_date --to canonicalize_motions --force --stop-on-error
-# publish path: assemble published-verbatim + new canonical motions under the hold
-# rules, then export_motions (applies held_back.json), then scripts/transform_motions.py.
+# publish path: run on to export_motions (keep_published_motions protects published
+# motions, export_motions applies held_back.json), then scripts/transform_motions.py.
 # Never publish canonicalize_motions/output.json directly.
 ```
 
@@ -307,7 +309,7 @@ uv run python pipelines/minutes_pipeline/process.py pipelines/minutes_pipeline \
 
 Durable lessons, in the order they cost time:
 
-1. **The published corpus is assembled, not derived in one run.** Previously published
+1. **The published corpus is assembled, not derived in one run.** (`keep_published_motions` does this since 2026-12-25.) Previously published
    motions are kept verbatim (`public/motions/*.json`); only motions from
    never-published files are added, under explicit hold rules, and `export_motions`
    applies `held_back.json` last. Acceptance test for any data change: diff the export
@@ -323,7 +325,7 @@ Durable lessons, in the order they cost time:
    every body as drying at `resolve_meeting_date`. Trust `public/latest/motions/`
    for coverage; re-run downstream before diagnosing a "gap" from step outputs.
 4. **`export_motions` writes `public/motions/*.json` directly** from its `--input`.
-   Point it at the assembled file, never at canonicalize output, and check
+   Run it through the pipeline, never on canonicalize output, and check
    `git status -- public/` afterwards — a correct assembly rewrites byte-identical files.
 5. **Dead links announce themselves in bulk.** `transform_minutes_files` errors of the
    form "neither a PDF nor a DOCX" grouped by host identified all 112 dead files across
