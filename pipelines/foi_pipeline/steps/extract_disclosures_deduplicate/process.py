@@ -41,7 +41,8 @@ def deduplicate_records(records):
     """Deduplicate records by reference ID, or by content for null-ref records.
 
     Records with a foi_reference_id are deduplicated by
-    (public_body_id, foi_reference_id).  Records without one are deduplicated
+    (public_body_id, foi_reference_id), or by (public_body_id, file_url,
+    foi_reference_id) when the reference is a bare number.  Records without one are deduplicated
     by full content within the same file, which removes repeated page-header
     rows and blank separator rows that PDF extraction produces.
 
@@ -73,7 +74,12 @@ def deduplicate_records(records):
             continue
 
         # Create composite key: (public_body_id, normalized_foi_reference_id)
-        key = (body_id, str(ref_id).strip())
+        ref = str(ref_id).strip()
+        key = (body_id, ref)
+        # A bare number (1, 2, 3...) only identifies a request within its own
+        # log: some bodies restart numbering in each file.
+        if ref.rstrip(".").isdigit():
+            key = (body_id, record.get("file_url", ""), ref)
 
         if key in seen_ref:
             duplicate_count += 1

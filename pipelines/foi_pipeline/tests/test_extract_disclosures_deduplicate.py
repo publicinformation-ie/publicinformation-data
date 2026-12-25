@@ -122,3 +122,27 @@ def test_forced_public_body_run_keeps_other_bodies(tmp_path, monkeypatch):
     assert {"public_body_id": 1001, "foi_reference_id": "A", "marker": "keep"} in results
     assert not any(r.get("marker") == "stale" for r in results)
     assert sum(1 for r in results if r["public_body_id"] == 1002) == 1
+
+
+def test_bare_number_refs_are_only_duplicates_within_one_file():
+    """Some bodies restart numbering in each log (RTÉ: 1, 2, 3...)."""
+    records = [
+        _rec(url="https://example.com/q1.pdf", ref_id="1", desc="Taxi costs"),
+        _rec(url="https://example.com/q2.pdf", ref_id="1", desc="Staff surveys"),
+        _rec(url="https://example.com/q2.pdf", ref_id=" 1 ", desc="Staff surveys"),
+        _rec(url="https://example.com/q3.pdf", ref_id=1, desc="Hotel use"),
+        _rec(url="https://example.com/q4.pdf", ref_id="1.", desc="Complaints"),
+    ]
+    result, removed, _ = _proc.deduplicate_records(records)
+    assert [r["request_description"] for r in result] == ["Taxi costs", "Staff surveys", "Hotel use", "Complaints"]
+    assert removed == 1
+
+
+def test_structured_refs_are_duplicates_across_files():
+    records = [
+        _rec(url="https://example.com/q1.pdf", ref_id="FOI-001-2024"),
+        _rec(url="https://example.com/annual.pdf", ref_id="FOI-001-2024"),
+    ]
+    result, removed, _ = _proc.deduplicate_records(records)
+    assert len(result) == 1
+    assert removed == 1
