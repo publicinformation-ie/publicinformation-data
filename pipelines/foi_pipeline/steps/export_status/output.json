@@ -1,7 +1,7 @@
 {
   "metadata": {
     "step": "export_status",
-    "completed_at": "2026-12-25T17:26:26.890880+00:00"
+    "completed_at": "2026-12-25T20:02:04.356176+00:00"
   },
   "public_bodies": [
     {
@@ -1197,7 +1197,7 @@
           "status": "success"
         },
         "foi_requests": {
-          "valid": 1432,
+          "valid": 1433,
           "errors": 0,
           "status": "success"
         }
@@ -4185,7 +4185,7 @@
           "status": "success"
         },
         "foi_requests": {
-          "valid": 1120,
+          "valid": 1144,
           "errors": 0,
           "status": "success"
         }
@@ -7155,7 +7155,7 @@
         "foi_requests": {
           "valid": 3,
           "errors": 0,
-          "status": "failed"
+          "status": "success"
         }
       },
       "public_body_name": "Stewarts Care Limited",
@@ -7363,7 +7363,7 @@
           "status": "success"
         },
         "foi_requests": {
-          "valid": 41,
+          "valid": 47,
           "errors": 0,
           "status": "success"
         }
@@ -7824,7 +7824,7 @@
           "status": "success"
         },
         "foi_requests": {
-          "valid": 1083,
+          "valid": 1089,
           "errors": 0,
           "status": "success"
         }

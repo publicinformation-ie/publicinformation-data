@@ -26,6 +26,7 @@
     skos:hiddenLabel "jounalist" ;
     skos:hiddenLabel "journalists" ;
     skos:hiddenLabel "journlist" ;
+    skos:hiddenLabel "non personal media" ;
     pi:status "active" ;
     skos:inScheme <https://data.publicinformation.ie/ns/foi-requester-type> .
 

@@ -91,12 +91,14 @@
     skos:hiddenLabel "Part- Granted" ;
     skos:hiddenLabel "PART-GRAN" ;
     skos:hiddenLabel "Part-Grant" ;
+    skos:hiddenLabel "PartGranted" ;
     skos:hiddenLabel "Partial Approval" ;
     skos:hiddenLabel "Partial Grant" ;
     skos:hiddenLabel "Partial Release" ;
     skos:hiddenLabel "Partially Granted" ;
     skos:hiddenLabel "Partly Granted" ;
     skos:hiddenLabel "Páirt-cheadú" ;
+    skos:hiddenLabel "RequestPartGranted" ;
     pi:status "active" ;
     skos:inScheme <https://data.publicinformation.ie/ns/foi-decision-status> .
 
