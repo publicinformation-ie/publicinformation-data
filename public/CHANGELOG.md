@@ -4,6 +4,36 @@ All notable changes to the Public Bodies dataset will be documented in this file
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
+## [foi-disclosures 1.0.0] - 2026-12-25 (unrecognised headers)
+
+Content change. `owl:versionInfo` stays 1.0.0: no schema change.
+
+### Added
+- 2,621 records from logs whose column headers were missing, unreadable or not recognised, or whose first requests had been read as part of the header. The record count goes from 54,030 to 56,585. 24 of them are Kildare requests from 2016 whose log says only "Request for Personal Information".
+
+### Changed
+- Existing records gain values from columns that were not recognised: about 3,100 descriptions, 1,300 references, 5,700 dates received, 6,900 decision dates, 3,600 requester types and 4,000 decisions. The `id` of existing records is unchanged.
+- Dates that were published as printed in the source are now in ISO form.
+- Different requests to which a body gave the same reference are now all kept.
+
+### Fixed
+- 643 decisions are now `Part-Granted`. 614 had been published as `Granted` and 29 as `Refused`, although the source says, for example, "Granted in part" or "Part/Granted".
+- "Refusal - non personal" and similar are now the outcome, not `Personal` (71 records), and "Not granted" is now `Refused`, not `Granted`. A cell that gives two different outcomes keeps its source text and is flagged.
+- About 1,250 decision dates were the date the request was received (Cavan and two other bodies). Both dates are now in the right field.
+- Where the first column of a log is headed only "Date" and no other date is given, it is now the date received, not the decision date (130 records: Tailte Éireann, RTÉ, Higher Education Authority, Screen Ireland).
+- Due dates are no longer published as decision dates. About 370 records whose log gives only a due date now have no `decision_date`.
+- `requester_type` gives the requester's category, not `Non-Personal`, where the log has both.
+- A personal name in one `requester_type` value (Dundalk Institute of Technology, 2018) is removed.
+- About 290 published dates are now blank. Most of the source values are incomplete (`Jan 2025`, `09-May`), and the missing part had been filled in from the date of processing. The source text is in `known_issues`.
+- References and descriptions were in each other's column in the Fingal 2016 log, and dates were published as descriptions in the Dún Laoghaire-Rathdown 2024 log.
+
+### Removed
+- 66 records: mostly requests published in the same log at two addresses, and broken fragments of the Fingal 2016 log.
+
+### Known limitations
+- The Department of Social Protection logs for 2017 and 2020 spread each request over two rows with scrambled text, and are not reliable.
+- The Limerick 2021 log is missing about 46 requests, and about 30 requests in its 2022 log have no reference. Both were lost when the PDFs were read.
+
 ## [foi-disclosures 1.0.0] - 2026-12-25 (reference numbers recovered)
 
 Content change. `owl:versionInfo` stays 1.0.0: no schema change.

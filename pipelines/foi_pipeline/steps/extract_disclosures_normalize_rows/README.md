@@ -9,7 +9,9 @@ Normalizes all date values in disclosure log rows to ISO 8601 format (`YYYY-MM-D
 1. Identifies date columns using canonical column mapping (`date_received` and `decision_date`)
 2. Parses date values in various formats (DD/MM/YYYY, DD-MM-YYYY, DD.MM.YYYY, Month names, ordinals, etc.)
 3. Replaces unparseable values with `null` and logs errors
-4. Preserves all non-date column values unchanged
+4. Leaves rows that do not line up with the header alone; `extract_disclosures_canonicalize` realigns them and normalizes their dates
+5. Moves a status printed in front of a date ("Withdrawn 06/06/2024") back to an empty status cell
+6. Preserves all non-date column values unchanged
 
 ## Input
 
@@ -106,6 +108,10 @@ The step recognizes and normalizes the following date formats:
   space before the year (e.g., `25-Nov- 20`) -> `2020-11-25` — a PDF-extraction
   artifact seen in Louth/Limerick data
 - `YYYY-MM-DD` (ISO 8601) -> pass through validated
+
+- `YYYY.MM.DD` and `YYYY/MM/DD` (e.g., `2025.07.02`) -> `2025-07-02`
+
+An incomplete date (`Jan 2025`, `09-May`) is replaced with `null` and logged. The missing part is never filled in.
 
 Non-date values (e.g., `N/A`, `Decision Date`, `Part Granted`) are replaced with `null`.
 

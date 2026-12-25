@@ -2,14 +2,19 @@
 """Deduplicate FOI disclosure records by reference ID per public body."""
 
 import argparse
+import re
 import sys
 from datetime import datetime, timezone
+from difflib import SequenceMatcher
 from pathlib import Path
 
 from lib.cli_utils import add_common_args, filter_by_public_body, merge_replacing_body
 from lib.file_utils import read_json, write_json, write_status
 
 STEP_NAME = "extract_disclosures_deduplicate"
+
+_RESTARTING_RE = re.compile(r"\d+\.*|R\d{3}")
+_SHORT_COUNTER_RE = re.compile(r"FOI[ -]?\d{1,3}", re.IGNORECASE)
 
 # Canonical content fields used to fingerprint null-ref records
 _CONTENT_FIELDS = (
@@ -34,7 +39,42 @@ def _content_key(record):
         record.get("public_body_id"),
         record.get("file_url", ""),
         *tuple(str(record.get(f) or "").strip() for f in _CONTENT_FIELDS),
+        # Two rows can differ only in a value that was logged and emptied ("Jan 2025")
+        *sorted(str(i.get("raw_value")) for i in record.get("known_issues") or []),
     )
+
+
+def _year(record):
+    return str(record.get("date_received") or record.get("decision_date") or "")[:4]
+
+
+def _text(record):
+    return "".join(c for c in str(record.get("request_description") or "").lower() if c.isalnum())
+
+
+def _is_new_request(record, other):
+    """True if two records share a reference but are not the same request.
+
+    Two long descriptions with little in common are two requests, wherever they
+    were published: bodies do misnumber. Otherwise the records must come from
+    different files and have a different year, plus either different descriptions or a reference that
+    is only a short counter ("FOI-027"). A different year alone can be a typo.
+    """
+    a, b = _text(record)[:300], _text(other)[:300]
+    received = {str(r.get("date_received") or "") for r in (record, other)}
+    clear = min(len(a), len(b)) > 25 or (a and b and len(received - {""}) == 2)
+    if clear and a[:60] != b[:60] \
+            and SequenceMatcher(None, a, b, autojunk=False).ratio() < 0.5:
+        return True
+    if record.get("file_url") == other.get("file_url"):
+        return False
+    a, b = _year(record), _year(other)
+    if not a or not b or a == b:
+        return False
+    if _SHORT_COUNTER_RE.fullmatch(str(record["foi_reference_id"]).strip()):
+        return True
+    a, b = _text(record)[:60], _text(other)[:60]
+    return bool(a and b and a != b)
 
 
 def deduplicate_records(records):
@@ -53,7 +93,7 @@ def deduplicate_records(records):
         Tuple of (deduplicated_records, duplicate_count, null_id_count)
         where null_id_count counts null-ref records kept (after dedup).
     """
-    seen_ref = set()
+    seen_ref: dict[tuple, list] = {}
     seen_content = set()
     deduplicated = []
     duplicate_count = 0
@@ -78,14 +118,18 @@ def deduplicate_records(records):
         key = (body_id, ref)
         # A bare number (1, 2, 3...) only identifies a request within its own
         # log: some bodies restart numbering in each file.
-        if ref.rstrip(".").isdigit():
+        # The Health and Safety Authority does the same with R001, R002...
+        if _RESTARTING_RE.fullmatch(ref):
             key = (body_id, record.get("file_url", ""), ref)
 
-        if key in seen_ref:
+        # Some bodies restart "FOI-001" every year. A later log's FOI-001 is then a
+        # new request, not a republication of the first.
+        earlier = seen_ref.setdefault(key, [])
+        if any(not _is_new_request(record, other) for other in earlier):
             duplicate_count += 1
             continue
 
-        seen_ref.add(key)
+        earlier.append(record)
         deduplicated.append(record)
 
     return deduplicated, duplicate_count, null_id_count

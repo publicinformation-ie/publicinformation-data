@@ -16,6 +16,7 @@ from lib.status_map import (
     CANONICAL_STATUSES,
     canonicalize_status,
 )
+from steps.extract_disclosures_normalize_rows.process import normalize_date_value
 
 STEP_NAME = "extract_disclosures_canonicalize_rows"
 
@@ -29,7 +30,9 @@ def _classify_unrecognized(raw_status: str) -> str:
         return 'StatusValueIsRequesterType'
     if header_match is not None:
         return 'StatusValueIsColumnHeader'
-    if _DATE_PATTERN.search(raw_status):
+    # Only a cell that is nothing but a real date. 'Search & retrieval 17/7/19' is an
+    # outcome with a date in it, and '30/31/36' is a list of sections of the Act.
+    if _DATE_PATTERN.fullmatch(raw_status.strip()) and normalize_date_value(raw_status):
         return 'StatusValueIsDate'
     return 'UnrecognizedDecisionStatus'
 
@@ -77,6 +80,10 @@ def process_records(input_data, results_out, errors_out, verbose=False):
                     # Leave record["requester_type"] unchanged
 
         raw_status = record.get("decision_status")
+
+        # Excel stores a lone section number (36) as a number; check it like any other text
+        if isinstance(raw_status, (int, float)) and not isinstance(raw_status, bool):
+            raw_status = record["decision_status"] = str(raw_status)
 
         # If status is None or empty, pass through unchanged
         if raw_status is None or not isinstance(raw_status, str) or not raw_status.strip():

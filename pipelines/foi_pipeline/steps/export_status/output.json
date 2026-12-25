@@ -1,7 +1,7 @@
 {
   "metadata": {
     "step": "export_status",
-    "completed_at": "2026-12-25T13:02:28.699075+00:00"
+    "completed_at": "2026-12-25T20:24:36.025433+00:00"
   },
   "public_bodies": [
     {
@@ -137,7 +137,7 @@
           "status": "success"
         },
         "foi_requests": {
-          "valid": 375,
+          "valid": 493,
           "errors": 0,
           "status": "success"
         }
@@ -419,7 +419,7 @@
           "status": "success"
         },
         "foi_requests": {
-          "valid": 74,
+          "valid": 73,
           "errors": 0,
           "status": "success"
         }
@@ -524,7 +524,7 @@
           "status": "success"
         },
         "foi_requests": {
-          "valid": 727,
+          "valid": 790,
           "errors": 0,
           "status": "success"
         }
@@ -561,7 +561,7 @@
           "status": "success"
         },
         "foi_requests": {
-          "valid": 235,
+          "valid": 237,
           "errors": 0,
           "status": "success"
         }
@@ -807,7 +807,7 @@
           "status": "success"
         },
         "foi_requests": {
-          "valid": 744,
+          "valid": 946,
           "errors": 0,
           "status": "success"
         }
@@ -1197,7 +1197,7 @@
           "status": "success"
         },
         "foi_requests": {
-          "valid": 1432,
+          "valid": 1433,
           "errors": 0,
           "status": "success"
         }
@@ -1233,7 +1233,7 @@
           "status": "success"
         },
         "foi_requests": {
-          "valid": 1319,
+          "valid": 1320,
           "errors": 0,
           "status": "success"
         }
@@ -1339,7 +1339,7 @@
           "status": "success"
         },
         "foi_requests": {
-          "valid": 765,
+          "valid": 766,
           "errors": 0,
           "status": "success"
         }
@@ -1517,7 +1517,7 @@
           "status": "success"
         },
         "foi_requests": {
-          "valid": 1554,
+          "valid": 1557,
           "errors": 0,
           "status": "success"
         }
@@ -1590,7 +1590,7 @@
           "status": "success"
         },
         "foi_requests": {
-          "valid": 1589,
+          "valid": 1593,
           "errors": 0,
           "status": "success"
         }
@@ -1662,7 +1662,7 @@
           "status": "success"
         },
         "foi_requests": {
-          "valid": 703,
+          "valid": 704,
           "errors": 0,
           "status": "success"
         }
@@ -1917,7 +1917,7 @@
           "status": "success"
         },
         "foi_requests": {
-          "valid": 4116,
+          "valid": 4119,
           "errors": 0,
           "status": "success"
         }
@@ -2029,7 +2029,7 @@
           "status": "success"
         },
         "foi_requests": {
-          "valid": 419,
+          "valid": 500,
           "errors": 0,
           "status": "success"
         }
@@ -2099,7 +2099,7 @@
           "status": "success"
         },
         "foi_requests": {
-          "valid": 2027,
+          "valid": 2036,
           "errors": 0,
           "status": "success"
         }
@@ -2136,7 +2136,7 @@
           "status": "success"
         },
         "foi_requests": {
-          "valid": 2495,
+          "valid": 2614,
           "errors": 0,
           "status": "success"
         }
@@ -2210,7 +2210,7 @@
           "status": "success"
         },
         "foi_requests": {
-          "valid": 1404,
+          "valid": 1405,
           "errors": 0,
           "status": "success"
         }
@@ -2459,7 +2459,7 @@
           "status": "success"
         },
         "foi_requests": {
-          "valid": 762,
+          "valid": 779,
           "errors": 0,
           "status": "success"
         }
@@ -2495,7 +2495,7 @@
           "status": "success"
         },
         "foi_requests": {
-          "valid": 206,
+          "valid": 211,
           "errors": 0,
           "status": "success"
         }
@@ -2743,7 +2743,7 @@
           "status": "success"
         },
         "foi_requests": {
-          "valid": 376,
+          "valid": 377,
           "errors": 0,
           "status": "success"
         }
@@ -2778,7 +2778,7 @@
           "status": "success"
         },
         "foi_requests": {
-          "valid": 67,
+          "valid": 77,
           "errors": 0,
           "status": "success"
         }
@@ -2815,7 +2815,7 @@
           "status": "success"
         },
         "foi_requests": {
-          "valid": 903,
+          "valid": 1060,
           "errors": 0,
           "status": "success"
         }
@@ -2992,7 +2992,7 @@
           "status": "success"
         },
         "foi_requests": {
-          "valid": 646,
+          "valid": 750,
           "errors": 0,
           "status": "success"
         }
@@ -3097,7 +3097,7 @@
           "status": "success"
         },
         "foi_requests": {
-          "valid": 13,
+          "valid": 29,
           "errors": 0,
           "status": "success"
         }
@@ -3132,7 +3132,7 @@
           "status": "success"
         },
         "foi_requests": {
-          "valid": 639,
+          "valid": 662,
           "errors": 0,
           "status": "success"
         }
@@ -3342,7 +3342,7 @@
           "status": "success"
         },
         "foi_requests": {
-          "valid": 207,
+          "valid": 224,
           "errors": 0,
           "status": "success"
         }
@@ -3833,7 +3833,7 @@
           "status": "success"
         },
         "foi_requests": {
-          "valid": 25,
+          "valid": 29,
           "errors": 0,
           "status": "success"
         }
@@ -4080,7 +4080,7 @@
           "status": "success"
         },
         "foi_requests": {
-          "valid": 438,
+          "valid": 439,
           "errors": 0,
           "status": "success"
         }
@@ -4185,7 +4185,7 @@
           "status": "success"
         },
         "foi_requests": {
-          "valid": 1011,
+          "valid": 1144,
           "errors": 0,
           "status": "success"
         }
@@ -4432,7 +4432,7 @@
           "status": "success"
         },
         "foi_requests": {
-          "valid": 141,
+          "valid": 317,
           "errors": 0,
           "status": "success"
         }
@@ -4503,7 +4503,7 @@
           "status": "success"
         },
         "foi_requests": {
-          "valid": 1401,
+          "valid": 1597,
           "errors": 0,
           "status": "success"
         }
@@ -4574,9 +4574,9 @@
           "status": "success"
         },
         "foi_requests": {
-          "valid": 0,
+          "valid": 66,
           "errors": 0,
-          "status": "failed"
+          "status": "success"
         }
       },
       "public_body_name": "Longford and Westmeath Education and Training Board",
@@ -4682,7 +4682,7 @@
           "status": "success"
         },
         "foi_requests": {
-          "valid": 921,
+          "valid": 924,
           "errors": 0,
           "status": "success"
         }
@@ -4717,7 +4717,7 @@
           "status": "success"
         },
         "foi_requests": {
-          "valid": 94,
+          "valid": 49,
           "errors": 0,
           "status": "success"
         }
@@ -4788,7 +4788,7 @@
           "status": "success"
         },
         "foi_requests": {
-          "valid": 1132,
+          "valid": 1133,
           "errors": 0,
           "status": "success"
         }
@@ -5386,7 +5386,7 @@
           "status": "success"
         },
         "foi_requests": {
-          "valid": 14,
+          "valid": 119,
           "errors": 0,
           "status": "success"
         }
@@ -5456,7 +5456,7 @@
           "status": "success"
         },
         "foi_requests": {
-          "valid": 91,
+          "valid": 101,
           "errors": 0,
           "status": "success"
         }
@@ -5491,7 +5491,7 @@
           "status": "success"
         },
         "foi_requests": {
-          "valid": 959,
+          "valid": 968,
           "errors": 0,
           "status": "success"
         }
@@ -5741,7 +5741,7 @@
           "status": "success"
         },
         "foi_requests": {
-          "valid": 27,
+          "valid": 28,
           "errors": 0,
           "status": "success"
         }
@@ -6446,7 +6446,7 @@
           "status": "success"
         },
         "foi_requests": {
-          "valid": 1504,
+          "valid": 1765,
           "errors": 0,
           "status": "success"
         }
@@ -6517,9 +6517,9 @@
           "status": "success"
         },
         "foi_requests": {
-          "valid": 0,
+          "valid": 47,
           "errors": 0,
-          "status": "failed"
+          "status": "success"
         }
       },
       "public_body_name": "Residential Institutions Redress Board (RIRB)",
@@ -6871,7 +6871,7 @@
           "status": "success"
         },
         "foi_requests": {
-          "valid": 1024,
+          "valid": 1025,
           "errors": 0,
           "status": "success"
         }
@@ -6977,7 +6977,7 @@
           "status": "success"
         },
         "foi_requests": {
-          "valid": 341,
+          "valid": 451,
           "errors": 0,
           "status": "success"
         }
@@ -7155,7 +7155,7 @@
         "foi_requests": {
           "valid": 3,
           "errors": 0,
-          "status": "failed"
+          "status": "success"
         }
       },
       "public_body_name": "Stewarts Care Limited",
@@ -7363,7 +7363,7 @@
           "status": "success"
         },
         "foi_requests": {
-          "valid": 40,
+          "valid": 47,
           "errors": 0,
           "status": "success"
         }
@@ -7503,9 +7503,9 @@
           "status": "success"
         },
         "foi_requests": {
-          "valid": 0,
+          "valid": 14,
           "errors": 0,
-          "status": "failed"
+          "status": "success"
         }
       },
       "public_body_name": "Teilifís na Gaeilge - TG4",
@@ -7610,7 +7610,7 @@
           "status": "success"
         },
         "foi_requests": {
-          "valid": 201,
+          "valid": 204,
           "errors": 0,
           "status": "success"
         }
@@ -7824,7 +7824,7 @@
           "status": "success"
         },
         "foi_requests": {
-          "valid": 1047,
+          "valid": 1089,
           "errors": 0,
           "status": "success"
         }
@@ -7894,7 +7894,7 @@
           "status": "success"
         },
         "foi_requests": {
-          "valid": 765,
+          "valid": 771,
           "errors": 0,
           "status": "success"
         }
@@ -7929,7 +7929,7 @@
           "status": "success"
         },
         "foi_requests": {
-          "valid": 652,
+          "valid": 653,
           "errors": 0,
           "status": "success"
         }
@@ -8070,7 +8070,7 @@
           "status": "success"
         },
         "foi_requests": {
-          "valid": 910,
+          "valid": 912,
           "errors": 0,
           "status": "success"
         }
@@ -8281,7 +8281,7 @@
           "status": "success"
         },
         "foi_requests": {
-          "valid": 119,
+          "valid": 120,
           "errors": 0,
           "status": "success"
         }
@@ -8316,7 +8316,7 @@
           "status": "success"
         },
         "foi_requests": {
-          "valid": 5,
+          "valid": 7,
           "errors": 0,
           "status": "success"
         }
@@ -8351,7 +8351,7 @@
           "status": "success"
         },
         "foi_requests": {
-          "valid": 18,
+          "valid": 19,
           "errors": 0,
           "status": "success"
         }
@@ -8426,7 +8426,7 @@
           "status": "success"
         },
         "foi_requests": {
-          "valid": 437,
+          "valid": 441,
           "errors": 0,
           "status": "success"
         }
@@ -9270,7 +9270,7 @@
           "status": "success"
         },
         "foi_requests": {
-          "valid": 105,
+          "valid": 109,
           "errors": 0,
           "status": "success"
         }
@@ -9482,9 +9482,9 @@
           "status": "success"
         },
         "foi_requests": {
-          "valid": 0,
+          "valid": 12,
           "errors": 0,
-          "status": "failed"
+          "status": "success"
         }
       },
       "public_body_name": "St. Vincent’s University Hospital",
@@ -9587,7 +9587,7 @@
           "status": "failed"
         },
         "foi_requests": {
-          "valid": 1168,
+          "valid": 1190,
           "errors": 0,
           "status": "success"
         }
@@ -9658,7 +9658,7 @@
           "status": "failed"
         },
         "foi_requests": {
-          "valid": 112,
+          "valid": 314,
           "errors": 0,
           "status": "success"
         }
@@ -9696,7 +9696,7 @@
           "status": "success"
         },
         "foi_requests": {
-          "valid": 774,
+          "valid": 785,
           "errors": 0,
           "status": "success"
         }
@@ -9768,7 +9768,7 @@
           "status": "success"
         },
         "foi_requests": {
-          "valid": 123,
+          "valid": 304,
           "errors": 0,
           "status": "success"
         }

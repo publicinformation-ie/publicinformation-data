@@ -1,4 +1,5 @@
 """Requester type normalisation mapping for FOI disclosure records."""
+import re
 import unicodedata
 from typing import Optional
 
@@ -139,7 +140,31 @@ _LOOKUP: dict[str, str] = {
     'client request': 'Client',
     # Business/Interest Group
     'interested party': 'Business/Interest Group',
+    'non personal media': 'Journalist',
+    'special interest group': 'Business/Interest Group',
+    # Health and Safety Authority codes; the key is printed in its 2015 log
+    'sol': 'Solicitor', 'soll': 'Solicitor', 'sol-solicitor': 'Solicitor',
+    'jou': 'Journalist',
+    'ins': 'Business/Interest Group',  # insurance company
+    'pol': 'Elected-Unknown',          # politician
+    'oth': 'Other', 'oth-other': 'Other', 'o': 'Other',
+    # Irish (accents are stripped before lookup)
+    'iriseoir': 'Journalist',
+    'gno': 'Business/Interest Group',
+    'duine aonair': 'Individual',
+    # Abbreviations, typos and lost spaces
+    'solrs': 'Solicitor', 'lawyer': 'Solicitor', 'firm of solicitors': 'Solicitor',
+    'td': 'Elected-Oireachtas',
+    'cllr': 'Elected-Councillor',
+    'privateindividual': 'Individual',
+    'businessinterest group': 'Business/Interest Group',
+    'journlist': 'Journalist', 'jounalist': 'Journalist',
+    'oirecahtas': 'Elected-Oireachtas', 'oirechatas': 'Elected-Oireachtas',
+    'pulbic': 'Public',
 }
+
+# 'Journalist Non-Personal' names the requester, then the kind of request
+_REQUEST_KIND_SUFFIX = re.compile(r'\s+non-?\s?personal(?: request)?$')
 
 # Values that mean "no requester data was recorded" — not a category and not a
 # vocabulary gap. Per the project's skip-not-null rule these clear the field and
@@ -178,6 +203,9 @@ def _canonicalize_requester_type_once(value: str | None) -> Optional[str]:
     key = ''.join(c for c in decomposed if unicodedata.category(c) != 'Mn')
     if key in _LOOKUP:
         return _LOOKUP[key]
+    requester = _REQUEST_KIND_SUFFIX.sub('', key)
+    if requester in _LOOKUP:
+        return _LOOKUP[requester]
     # Bilingual 'English / Irish' (or reverse) forms: try each half after the
     # whole-value lookup fails. Only exact per-half matches count, so a misplaced
     # decision value like 'Ceadaithe/Granted' still returns None (analysis §4 M3).

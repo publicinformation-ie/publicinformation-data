@@ -1,9 +1,24 @@
 """Shared table processing utilities for the FOI pipeline."""
+import re
+
 from lib.text_utils import normalize_cell
 
 _CONTINUATION_NULL_THRESHOLD = 0.5  # row is a continuation if > 50% of cells are None
 _MAX_CONTINUATION_ROWS = 6
 _MAX_PROSE_CELL_LEN = 50  # sparse rows with any non-null cell longer than this are preamble, not header fragments
+
+_DATE_CELL_RE = re.compile(
+    r'\d{4}-\d{2}-\d{2}(?:T[\d:.]+)?|\d{1,2}[/.\-]\d{1,2}[/.\-](?:\d{4}|\d{2})')
+
+
+def _is_dated_row(row) -> bool:
+    """True if a cell is nothing but a full date, beside at least one other value.
+
+    Such a row is a request, never part of a header, however sparse it looks:
+    spreadsheets with hundreds of empty columns make every row look sparse.
+    """
+    filled = [str(c).strip() for c in row if c is not None and str(c).strip()]
+    return len(filled) >= 2 and any(_DATE_CELL_RE.fullmatch(c) for c in filled)
 
 
 def detect_header_row(rows, max_look_ahead=5):
@@ -59,6 +74,8 @@ def normalize_header_row(rows, header_row_idx, max_continuation_rows=_MAX_CONTIN
                    min(header_row_idx + 1 + max_continuation_rows, len(rows))):
         row = rows[i]
         if not row:  # empty list is falsy; not a continuation row, leave it in place
+            break
+        if _is_dated_row(row):
             break
         non_null = sum(1 for c in row if c is not None)
         null_fraction = 1 - (non_null / len(row))

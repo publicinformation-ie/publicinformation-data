@@ -26,7 +26,8 @@ order:
 2. **One cell short** (`len(row) == len(headers) - 1`) — a dropped spacer
    column is reinserted at its known position.
 3. **One cell long** (`len(row) == len(headers) + 1`) — the first blank cell
-   is removed.
+   is removed. With no blank cell, a description broken over two cells is
+   rejoined if the cells after it then line up.
 4. **More than one cell long, blank-collapse recoverable** — if stripping all
    blank cells leaves exactly `len(headers)` non-blank values, the blanks are
    collapsed and the row is processed normally. Every real value is intact
@@ -38,12 +39,15 @@ order:
    cannot be reliably realigned.
 
 On automatically mapped files, a `foi_reference_id` value with no digit, or of
-eight or more words, is not a reference (description text or a heading that
+eight or more words, or starting with a date, is not a reference (description text or a heading that
 landed in that column). The field is left empty and the raw value is logged as
 `InvalidReferenceValue`; a row with nothing else in it then drops as a phantom.
 Files listed in `column_mappings.json` are not checked.
 
 Files with `rows: null` (PDFs) are silently skipped.
+
+Dates that the previous step could not reach are converted to ISO form here. A
+value with no full date is left empty and logged, and kept in `known_issues`.
 
 ## Canonical columns
 
@@ -79,7 +83,11 @@ Each entry maps a `file_url` to an object with:
 
 **When to add an entry:** when `errors.json` reports `InsufficientColumns` for a file and the headers are in a format the synonym dictionary cannot handle (e.g. bilingual Irish PDFs, heavily OCR-corrupted PDFs, or PDFs where date and reference are merged into one column).
 
-**Example:** The Fingal 2016 PDF entry uses array syntax for column 0 because pdfplumber merges the date and FOI reference number into a single cell (`"05/01/2016 FOI/2016/0001"`). Splitting by whitespace separates them into `date_received` and `foi_reference_id`.
+Prefer `header_overrides.json` in `extract_disclosures_normalize_header`, which corrects the header before dates are parsed.
+
+## Redactions
+
+`redactions.json` lists fields that hold a personal name, keyed by `row_id`. The field is emptied and flagged in `known_issues`. Never write the name in that file.
 
 ## Notable files
 

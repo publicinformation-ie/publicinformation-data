@@ -1,0 +1,6 @@
+{
+  "afd7a78d3d98": {
+    "field": "requester_type",
+    "reason": "The source log names the requester instead of giving a category."
+  }
+}

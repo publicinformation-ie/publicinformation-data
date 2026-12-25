@@ -40,6 +40,8 @@ _STATUS_SYNONYMS: dict[str, list[str]] = {
         'GGrraanntteedd',   # OCR double-print artefact
         'Gtant',            # typo for "Grant"
         'Gtrant',           # typo for "Grant"
+        'Gtanted', 'Graned', 'Gratnted', 'Grantedc',  # typos for "Granted"
+        'Deonaithe', 'Ceadaithe', 'Ceadaigh',         # Irish
     ],
     'Refused': [
         'Refused',
@@ -58,6 +60,9 @@ _STATUS_SYNONYMS: dict[str, list[str]] = {
         'Not Valid',
         'Request not Valid',
         'Invalid Request',
+        'Not a valid request',
+        'Administrative refusals',
+        'Diúltaithe', 'Diúltaigh',  # Irish
         '37(1)',            # Courts Service — refused under s.37(1) FOI Act
     ],
     'Part-Granted': [
@@ -77,6 +82,8 @@ _STATUS_SYNONYMS: dict[str, list[str]] = {
         'Part Release',
         'Partial Release',
         'PART-GRAN',
+        'PartGranted', 'RequestPartGranted',  # letter-spaced text, rejoined
+        'Deonaithe i bpáirt', 'Páirt-cheadú', 'Partial Approval',  # Irish / bilingual
         'Part',
     ],
     'Withdrawn': [
@@ -84,6 +91,7 @@ _STATUS_SYNONYMS: dict[str, list[str]] = {
         'Withdraw',
         'Request Withdrawn',
         'Withdrew',
+        'Withdrawal',
         'Withdrawn and dealt with outside of FOI',
         'Withdraw and handle outside FOI',
         'Withdrawn and Handled Outside of FOI',
@@ -99,6 +107,7 @@ _STATUS_SYNONYMS: dict[str, list[str]] = {
         'Handled Outside',
         'Handled outside FOI',
         'O/s FOI',
+        'Outisde FOI',  # typo
         'Handled O/S FOI',
         'Non FOI',
         'Outside FOI',
@@ -121,6 +130,7 @@ _STATUS_SYNONYMS: dict[str, list[str]] = {
         'RETURNED',      # request returned/redirected to responsible body
         'Redirected',    # redirected to another body
         'Transfered',    # typo (one 'r')
+        'Tranferred', 'Transferrred',  # typos
     ],
     'Deemed Refused': [
         'Deemed Refused',
@@ -153,9 +163,17 @@ _STATUS_SYNONYMS: dict[str, list[str]] = {
 }
 
 
+# Letter codes used by the Health and Safety Authority; the key is printed in the
+# header of its 2015 log. Matched only as a whole cell, never inside other text.
+_EXACT_CODES: dict[str, str] = {
+    'fg': 'Granted', 'pg': 'Part-Granted', 'r': 'Refused', 't': 'Transferred', 'w': 'Withdrawn',
+    'ai': 'Unknown',  # awaiting information from requester
+}
+
+
 def _normalize_status(status: str) -> str:
     """Normalize a status string for matching."""
-    return normalize_header(status.replace('-', ' '))
+    return normalize_header(re.sub(r'[-\u2010-\u2015]', ' ', status))
 
 
 # Build inverted lookup dict at module load time for O(1) lookups
@@ -168,12 +186,24 @@ for canonical, synonyms in _STATUS_SYNONYMS.items():
             _STATUS_LOOKUP[norm] = canonical
 
 
+_OUTCOME = r'(?:grant|refus|releas|approv)'
+# 'part' beside an outcome, or 'granted in part'. Not 'Refused Schedule 1, Part 1(q)'.
+_PARTIAL_RE = re.compile(
+    rf'\bp ?art(?:ly|ial|ially)?\W*{_OUTCOME}|\b{_OUTCOME}\w*\W+(?:in part|partly|partially|partial|part)\b(?!\W*\d)')
+
+
+_BOTH_RE = re.compile(r'(?<!to )\bgrant(?:ed)?\b.*\brefuse|\brefuse.*(?<!to )\bgrant(?:ed)?\b', re.DOTALL)
+
+
 def canonicalize_status(status: str | None) -> Optional[str]:
     """Return the canonical status for a decision status string, or None.
 
     If every existing lookup fails, the lookup is repeated once on the value with
     surrounding punctuation removed, so values that resolved before resolve identically.
     """
+    if isinstance(status, str):
+        # 'P a r t G r a n t e d': letter-spaced text from PDFs
+        status = re.sub(r'\b(?:[A-Za-z] ){3,}[A-Za-z]\b', lambda m: m[0].replace(' ', ''), status)
     result = _canonicalize_status_once(status)
     if result is None and isinstance(status, str) and status.strip():
         stripped = strip_value_punctuation(status)
@@ -188,7 +218,7 @@ def _canonicalize_status_once(status: str | None) -> Optional[str]:
 
     norm = _normalize_status(status)
 
-    result = _STATUS_LOOKUP.get(norm)
+    result = _STATUS_LOOKUP.get(norm) or _EXACT_CODES.get(norm)
     if result:
         return result
 
@@ -203,6 +233,22 @@ def _canonicalize_status_once(status: str | None) -> Optional[str]:
     for _, canonical, norm_syn in all_synonyms:
         pattern = r'\b' + re.escape(norm_syn) + r'\b'
         if re.search(pattern, norm):
+            # 'Refusal - non personal' is a refusal; the label is not the outcome
+            if canonical == 'Personal' and re.search(_OUTCOME, norm):
+                continue
+            has_partial = _PARTIAL_RE.search(norm)
+            # Two different outcomes in one cell ('Refused (a) Granted (b)', 'Part Grant /
+            # Part Transferred'): not ours to choose, so leave it for a reviewer.
+            if canonical in ('Granted', 'Refused') and not has_partial and _BOTH_RE.search(norm):
+                return None
+            if canonical in ('Withdrawn', 'Transferred', 'Handled outside of FOI') \
+                    and has_partial and 'grant' in has_partial[0]:
+                return None
+            if canonical == 'Granted' and re.search(r'\bnot granted\b', norm):
+                return 'Refused'
+            # 'Part/Granted' and 'Granted in part' contain 'granted' but are not full grants
+            if canonical in ('Granted', 'Refused') and has_partial:
+                return 'Part-Granted'
             return canonical
 
     return None

@@ -67,7 +67,7 @@ def test_canonicalize_request_details():
 
 
 def test_canonicalize_outcome():
-    assert canonicalize_header("Outcome") is None  # not in schema — archive dropped it
+    assert canonicalize_header("Outcome") == "decision_status"
 
 
 def test_canonicalize_case_insensitive():
@@ -180,7 +180,7 @@ def test_canonicalize_file_maps_cork_2025_decision_headers():
     results, errors, _ = canonicalize_file({**BASE_META, "rows": rows, "header_row_idx": 0})
     assert len(results) == 1
     assert results[0]["decision_status"] == "Partially granted. 37 (1)"
-    assert results[0]["decision_date"] == "31/01/2025"
+    assert results[0]["decision_date"] == "2025-01-31"
     assert "decision_status" not in results[0].get("missing_columns", [])
     assert "decision_date" not in results[0].get("missing_columns", [])
     assert errors == []
@@ -263,12 +263,12 @@ def test_canonicalize_file_fills_none_for_optional_missing_columns():
 
 def test_canonicalize_file_drops_unrecognised_columns():
     rows = [
-        ["Our Reference", "Date Rec'd", "Request Details", "Outcome", "Refusal under Section"],
-        ["16/005", "2016-01-10", "some request", "Transferred", None],
+        ["Our Reference", "Date Rec'd", "Request Details", "Fee Charged", "Refusal under Section"],
+        ["16/005", "2016-01-10", "some request", "None", None],
     ]
     results, errors, _ = canonicalize_file({**BASE_META, "rows": rows, "header_row_idx": 0})
     assert len(results) == 1
-    assert "Outcome" not in results[0]
+    assert "Fee Charged" not in results[0]
     assert "Refusal under Section" not in results[0]
 
 
@@ -1073,7 +1073,7 @@ def test_row_two_longer_than_header_is_dropped_not_emitted():
     results, errors, _ = canonicalize_file({**BASE_META, "rows": rows, "header_row_idx": 0})
     # Only the normal 6-col row produces a record
     assert len(results) == 1
-    assert results[0]["date_received"] == "01/02/2017"
+    assert results[0]["date_received"] == "2017-02-01"
     assert results[0]["decision_status"] == "Granted"
 
 
@@ -1304,7 +1304,7 @@ def test_apply_manual_mapping_array_target_splits_cell():
     results, errors, dropped = _apply_manual_mapping(item, mapping)
     assert errors == []
     assert len(results) == 1
-    assert results[0]["date_received"] == "05/01/2016"
+    assert results[0]["date_received"] == "2016-01-05"
     assert results[0]["foi_reference_id"] == "FOI/2016/0001"
     assert results[0]["request_description"] == "Records about planning"
 
