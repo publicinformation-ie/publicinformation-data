@@ -55,7 +55,9 @@ def normalize_header(value):
     """
     if not isinstance(value, str):
         return value
+    # Zero-width spaces are invisible and only ever break the match
+    value = value.replace('\u200b', '')
     # Normalize all whitespace (including newlines, underscores) to single spaces
     result = re.sub(r'[\s_]+', ' ', value.strip())
-    # Lowercase and remove trailing punctuation
-    return re.sub(r'[\s.:/]+$', '', result.lower())
+    # Lowercase and remove trailing punctuation, including footnote asterisks
+    return re.sub(r'[\s.:/*]+$', '', result.lower())

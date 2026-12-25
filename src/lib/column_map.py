@@ -62,6 +62,11 @@ _SYNONYMS: dict[str, list[str]] = {
         'tii foi ref', 'ref file no', 'ref id', 'ref.no', 'ref gmit', 'rté ref no',
         'reference request number', 'request reference number', 'assignment id',
         'our referen ce',                                # mid-word wrap
+        # Clear variants found in the December 2026 review of unmapped headers
+        'trinity reference number',
+        'our ref number',
+        'rté foi no',
+        'f oi no',
     ],
     'date_received': [
         'date received', "date rec'd", "date rcv'd",
@@ -81,9 +86,31 @@ _SYNONYMS: dict[str, list[str]] = {
         'received date',
         # Meath County Council 2016–2019 PDFs (7-row multi-row header, assembled by normalize_header)
         'date of receipt of request in department',      # Meath 2018/2019 and 2016/2017 (same assembled form)
+        # Clear variants found in the December 2026 review of unmapped headers
+        'date foi received',
+        'date foi receive d',
+        'date foi request received',
+        'date opened',
+        'date recd',
+        'request received date',
+        'date request was received',
+        '1date request received',
+        'daterequest received',
+        'request date received',
+        'foi request date',
+        'date rec',
+        'date rec / dáta a fuarthas',
+        'dáta an iarratais / date of the request',
+        'dáta iarratais',
+        'date of reques t',
+        'request received',
+        'date submitted',
+        'date requested',
+        'date request',
+        'date receive',
     ],
     'decision_date': [
-        'decision date', 'due date', 'date issued', 'date released',
+        'decision date', 'date issued', 'date released',
         'date issued/dáta a eisíodh an cinneadh', 'decisiondate',
         'completion date', 'date of decision', 'date completed',
         'date of release', 'reply date', 'date of reply', 'date',
@@ -98,7 +125,6 @@ _SYNONYMS: dict[str, list[str]] = {
         'cinneadh eisithe/ decision issued',
         'cinneadh eisithe/decision made',      # Donegal compiled PDF (no spaces around /)
         'cinneadh eisithe/ decision made',     # Waterford 2025 (newline after / normalises to a space)
-        'decision due',
         # Leitrim and Fingal/DLR variants
         'date outcome',
         'dáta eisiúna',
@@ -123,6 +149,29 @@ _SYNONYMS: dict[str, list[str]] = {
         # Meath County Council 2016–2019 PDFs (7-row multi-row header, assembled by normalize_header)
         'the decision issued to the applicant',           # Meath 2018/2019 col 4
         'date when the decision issued to the applicant', # Meath 2016/2017 col 4
+        # Clear variants found in the December 2026 review of unmapped headers
+        'decision letter date',
+        'date decision issued',
+        'decision issued',
+        'date closed',
+        'decision made date',
+        'date response sent',
+        'decision letter issued',
+        'decision ltr issued',
+        'release date',
+        'releasedate',
+        'date of response',
+        'date resolved',
+        'date decision was made',
+        'date request issued',
+        'cinneadh eisithe / decision issued (date)',
+        'cinneadh eisithe/dec made',
+        'cinneadh seolta',
+        'dáta an chinnidh / date of the decision',
+        'response sent',
+        'response issued',
+        'date decision is',
+        'date decision i',
     ],
     'requester_type': [
         'requester type', 'category', 'category of requester', 'requester',
@@ -151,8 +200,29 @@ _SYNONYMS: dict[str, list[str]] = {
         'member of the',      # fragment of "Member of the Oireachtas/Public Representatives"
         'category of',        # fragment of "Category of Requester"
         'catagóir on',        # Irish fragment "Category of"
+        # Clear variants found in the December 2026 review of unmapped headers
+        'applicant details',
+        'applicant type',
+        'applicant category',
+        'category of req',
+        'categories of requests',
+        'requester details',
+        'requestor details',
+        'requested by',
+        'journalist / business etc',
+        'cineál iarratasóra',
+        'category of reuester',
+        'categoryof requester',
+        'categoryofrequester',
+        'requester dcategory',
+        'requester categor',
+        '.c ategory of request',
+        'iarrathóir',
+        'catagóir iarrthóra/req uestrr category',
+        'request type: journalists, business/ interest groups, oireachtas/ public representatives, other',
     ],
     'decision_status': [
+        'date decision',    # Tipperary: can hold the outcome; name_bare_date() renames it when it holds dates
         'decision made', 'decision', 'status', 'decision/cinneadh',
         'dm decision', 'reason',
         'foi decision',
@@ -177,13 +247,37 @@ _SYNONYMS: dict[str, list[str]] = {
         'decision and exemption applied',
         # Irish-language and reversed variants (Fingal, DLR, Tipperary PDFs)
         'cinneadh',
-        'date decision',    # Tipperary PDFs: "Date Decision" is their decision outcome column, not a date
+           # Tipperary PDFs: "Date Decision" is their decision outcome column, not a date
         'decision type',
         'Cineál\nCinneadh/Decisio\nn Type',  # Fingal 2022 PDF: pdfplumber splits "Decision" across lines
         # Task 2: header-leakage values (multi-row PDF headers bleeding into data)
         'made',               # 2nd line of split "Decision / Made" header (body 1211)
         # Meath County Council 2016–2019 PDFs (col 5 assembled from 7-row header)
         'summary of decision',                           # Meath 2016–2019 col 5
+        # Clear variants found in the December 2026 review of unmapped headers
+        'decision on request',
+        'level of release',
+        'outcome',
+        'final outcome',
+        'granted/refused',
+        'released/withheld',
+        'g/pg/r',
+        'an bhreith a tugadh / decision taken',
+        'cinneadh déanta',
+        'em decision',
+        'decision grant/part grant/refuse',
+        'decision: grant, part grant, refuse',
+        'decision (granted, granted in part, refused)',
+        'decision: whether granted, part-granted, or refused',
+        'decision made: granted/part granted/refused',
+        'decision made: whether it was granted in whole or in part, or refused',
+        'decision mode',
+        'cineál cinneadh/decis ion type',
+        'sdueecdision',
+        'sdsueecdision',
+        'ddecision',
+        'udeedcision',
+        'stage',
     ],
     'review_status': [
         'ir', 'ir/al', 'al', 'review status',
@@ -229,6 +323,27 @@ _SYNONYMS: dict[str, list[str]] = {
         'subject matter of request (non- personal only)',
         # Department of Justice
         'personal records',
+        # Clear variants found in the December 2026 review of unmapped headers
+        'freedom of information request',
+        'description of the request',
+        'summary of the request',
+        'details of request',
+        'details of request received',
+        'request as submitted',
+        'requests received',
+        'records relating to',
+        'records requesteda',
+        'scope of request',
+        'synopsis of request',
+        'subject of request',
+        'description of records',
+        'description of record',
+        'summary of request in 2018',
+        'brief description of request y',
+        'brief description of reque',
+        'b rief description of request',
+        'athchoirme iarratais',
+        'summary description of record',
     ],
 }
 
@@ -254,6 +369,9 @@ def canonicalize_header(header: str | None) -> Optional[str]:
     norm = _normalise(str(header))
     if norm in _LOOKUP:
         return _LOOKUP[norm]
+    # Strip a footnote printed inside the header ('Summary ... of Record *Please be aware ...')
+    if '*' in norm:
+        return _LOOKUP.get(_normalise(norm.split('*', 1)[0]))
     # Strip trailing ISO datetime suffix (e.g. 'Date of Decision 2024-01-31T00:00:00')
     iso_stripped = _ISO_DATETIME_SUFFIX.sub('', norm)
     if iso_stripped != norm:
@@ -272,6 +390,11 @@ def canonicalize_header(header: str | None) -> Optional[str]:
             if part and part in _LOOKUP:
                 return _LOOKUP[part]
     return None
+
+
+def is_repeated_header_row(row: list, threshold: int = 2) -> bool:
+    """True if 2+ raw cells are known column headers: a header reprinted at a page break."""
+    return sum(1 for cell in row if cell and canonicalize_header(str(cell)) is not None) >= threshold
 
 
 def canonicalize_headers(headers: list[str]) -> dict[str, Optional[str]]:

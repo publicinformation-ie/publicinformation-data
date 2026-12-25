@@ -11,18 +11,6 @@
       "5": "decision_status"
     }
   },
-  "https://www.fingal.ie/sites/default/files/2019-03/FOI%20Disclosure%20Log%202016.pdf": {
-    "source_method": "manual",
-    "overridden": true,
-    "column_mapping": {
-      "0": "date_received",
-      "1": "foi_reference_id",
-      "2": "request_description",
-      "3": "requester_type",
-      "4": "decision_status",
-      "5": "decision_date"
-    }
-  },
   "https://www.dlrcoco.ie/sites/dlrcoco/files/2024-03/2023%20Freedom%20of%20Information%20Disclosure%20Log_1.pdf": {
     "source_method": "manual",
     "overridden": true,

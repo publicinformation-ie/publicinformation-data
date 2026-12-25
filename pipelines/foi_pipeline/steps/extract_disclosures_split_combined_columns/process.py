@@ -13,8 +13,9 @@ import sys
 from pathlib import Path
 
 from lib.cli_utils import add_common_args, filter_by_public_body
-from lib.file_utils import read_json, write_status, IncrementalWriter
-from lib.column_map import COMBINED_DATE_HEADERS
+from lib.file_utils import read_json, write_json, write_status, IncrementalWriter
+from lib.column_map import COMBINED_DATE_HEADERS, is_repeated_header_row
+from lib.requester_type_map import canonicalize_requester_type
 from lib.text_utils import normalize_header
 from steps.extract_disclosures_canonicalize.column_map import canonicalize_header
 
@@ -54,6 +55,18 @@ _PURE_REFID_RE = re.compile(r'^\*?(\d{4,6})$')
 # Replacement header used when inserting the extracted reference ID column.
 # "FOI Reference Number" is already a synonym for foi_reference_id in column_map.py.
 _REFID_HEADER = "FOI Reference Number"
+
+# Two values run together in one column. These headers are never printed in a log:
+# header_overrides.json assigns them to the files that need the split.
+# header -> (pattern for the whole cell, the two replacement headers)
+_JOINED_COLUMNS = {
+    "date and reference": (
+        re.compile(r'(\d{1,2}/\d{1,2}/\d{4})\s+(FOI/\d{4}/\d+)'),
+        (_DATE_HEADER, _REFID_HEADER)),
+    "reference and requester type": (
+        re.compile(r'(FOI[ -]\d{3})\s+(\S.*)', re.DOTALL),
+        (_REFID_HEADER, "Requester Type")),
+}
 
 # Canonical names for date columns — split detection applies only to these.
 _DATE_CANONICALS = frozenset({"date_received", "decision_date"})
@@ -118,6 +131,52 @@ def split_refid_date_cell(cell) -> tuple:
     return (None, value)
 
 
+def _split_requester(text: str) -> tuple:
+    """Split 'Member of the Public Number of Parking Fines' after the requester type."""
+    words = text.split()
+    for n in range(len(words), 0, -1):
+        if canonicalize_requester_type(" ".join(words[:n])):
+            return " ".join(words[:n]), " ".join(words[n:]) or None
+    return text, None
+
+
+def split_joined_columns(item: dict) -> tuple:
+    """Split the columns named in _JOINED_COLUMNS. Returns (item, errors).
+
+    A row whose cell does not match is a header reprint or a torn row. Its other
+    cells cannot be trusted either, so it is emptied (keeping row numbers) and
+    logged unless it is a header.
+    """
+    rows, idx = item["rows"], item["header_row_idx"]
+    errors = []
+    for col, header in enumerate(rows[idx]):
+        spec = _JOINED_COLUMNS.get(normalize_header(str(header or "")))
+        if not spec:
+            continue
+        pattern, names = spec
+        new_rows = [list(r or []) for r in rows]
+        new_rows[idx][col:col + 1] = names
+        for i in range(idx + 1, len(new_rows)):
+            row = new_rows[i]
+            m = pattern.fullmatch(str(row[col] or "").strip()) if col < len(row) else None
+            if m:
+                row[col:col + 1] = m.groups()
+                if names[1] == "Requester Type" and row[col + 2] in (None, ""):
+                    row[col + 1:col + 3] = _split_requester(row[col + 1])
+                continue
+            new_rows[i] = []
+            if sum(c not in (None, "") for c in row) > 2 and not is_repeated_header_row(row):
+                errors.append({
+                    "error_type": "UnsplittableRow",
+                    "error_message": f"Cell does not hold '{header}'; row skipped",
+                    "context": {"file_url": item["file_url"],
+                                "public_body_id": item.get("public_body_id"),
+                                "original_row_index": i, "row_preview": row[:8]},
+                })
+        return {**item, "rows": new_rows}, errors
+    return item, errors
+
+
 def split_file(item: dict) -> tuple:
     """Split combined date+description columns in one file record.
 
@@ -128,6 +187,11 @@ def split_file(item: dict) -> tuple:
     header_row_idx = item.get("header_row_idx")
     if rows is None or header_row_idx is None or header_row_idx >= len(rows):
         return item, []
+
+    original = item
+    item, errors = split_joined_columns(item)
+    if item is not original:
+        return item, errors
 
     headers = rows[header_row_idx]
 
@@ -221,16 +285,19 @@ def main():
         print(f"Resuming: {len(writer.processed_keys)} already done, skipping...")
 
     splits_count = 0
+    errors = []
     for item in input_data.get("results", []):
         file_url = item.get("file_url")
         if writer.is_processed(file_url):
             continue
-        updated_item, _ = split_file(item)
+        updated_item, file_errors = split_file(item)
+        errors.extend(file_errors)
         if updated_item is not item:
             splits_count += 1
         writer.append([updated_item])
 
     count = writer.finalize()
+    write_json(step_dir / "errors.json", errors)
     write_status(step_dir, count)
 
     if args.verbose:

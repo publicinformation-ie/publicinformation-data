@@ -13072,12 +13072,12 @@
         "Inmhé"
       ],
       [
-        "Category ence No.",
-        null,
-        "n",
-        "Request",
-        "Date",
-        "anach / Intern"
+        "Reference and Requester Type",
+        "Description",
+        "Decision",
+        "Date Received",
+        "Decision Date",
+        null
       ],
       [
         "FOI 001 Member of the Public Number of Parking Fines Issued",
@@ -15702,11 +15702,11 @@
         "Athbhreithniú"
       ],
       [
-        "Iarratais/Date thagartha/Reference",
-        "larratais/Description of",
-        "iarrthóra/Requester",
-        "Cinneadh/Decision",
-        "Eisiúna/Date",
+        "Date and Reference",
+        "Description",
+        "Requester Type",
+        "Decision",
+        "Decision Date",
         null
       ],
       [

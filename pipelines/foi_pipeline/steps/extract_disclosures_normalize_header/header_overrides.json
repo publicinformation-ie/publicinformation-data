@@ -1,0 +1,1020 @@
+{
+  "https://www.fingal.ie/sites/default/files/2019-10/disclosure_log_april_to_end_of_june.pdf": {
+    "action": "insert",
+    "reason": "No header row: the table starts with the first request. Columns read from the values and from sibling logs by the same body.",
+    "headers": [
+      "Date Received",
+      "Reference Number",
+      "Description",
+      "Requester Type",
+      "Decision",
+      "Decision Date",
+      "Internal Review Decision",
+      "OIC Decision"
+    ]
+  },
+  "https://www.limerick.ie/sites/default/files/media/documents/2026-02/disclosure-log-jan-to-dec-2025_redacted.pdf": {
+    "action": "insert",
+    "reason": "No header row: the table starts with the first request. Columns read from the values and from sibling logs by the same body.",
+    "headers": [
+      "Reference Number",
+      "Description",
+      "Date Received",
+      "Personal/Non-Personal",
+      "Requester Type",
+      "Decision",
+      "Decision Date",
+      "Exemptions Used"
+    ]
+  },
+  "https://kildarecoco.ie/YourCouncil/GovernanceandCompliance/FreedomofInformation/DisclosureLog/Disclosure Log First Half 2023.pdf": {
+    "action": "insert",
+    "reason": "No header row: the table starts with the first request. Columns read from the values and from sibling logs by the same body.",
+    "headers": [
+      "Reference Number",
+      "Date Received",
+      "Description",
+      "Decision Date",
+      "Decision",
+      "Requester Type"
+    ]
+  },
+  "https://kildarecoco.ie/YourCouncil/GovernanceandCompliance/FreedomofInformation/DisclosureLog/FOI disclosure log  1st half 2020.pdf": {
+    "action": "insert",
+    "reason": "No header row: the table starts with the first request. Columns read from the values and from sibling logs by the same body.",
+    "headers": [
+      "Reference Number",
+      "Date Received",
+      "Description",
+      "Decision Date",
+      "Decision",
+      "Requester Type"
+    ]
+  },
+  "https://www.nsai.ie/images/uploads/general/AIE_Disclosure_Log_2017_-_2025.pdf": {
+    "action": "insert",
+    "reason": "No header row: the table starts with the first request. Columns read from the values and from sibling logs by the same body.",
+    "headers": [
+      "Reference Number",
+      "Date Received",
+      "Requester Type",
+      "Description",
+      "Decision Date",
+      "Decision"
+    ]
+  },
+  "https://www.museum.ie/getmedia/cf059273-e4b1-421a-a796-01465581a5e2/Non-personal-FOI-Log-2016.pdf": {
+    "action": "insert",
+    "reason": "No header row: the table starts with the first request. Columns read from the values and from sibling logs by the same body.",
+    "headers": [
+      "Row",
+      "Reference Number",
+      "Date Received",
+      "Requester Type",
+      "Description",
+      "Decision Date",
+      "Decision"
+    ]
+  },
+  "https://www.museum.ie/getmedia/9acec8df-1d6d-491b-8b98-d28076b35084/Non-personal-FOI-Log-2017.pdf": {
+    "action": "insert",
+    "reason": "No header row: the table starts with the first request. Columns read from the values and from sibling logs by the same body.",
+    "headers": [
+      "Row",
+      "Reference Number",
+      "Date Received",
+      "Requester Type",
+      "Description",
+      "Decision Date",
+      "Decision"
+    ]
+  },
+  "https://www.museum.ie/getmedia/1f56df4c-1046-461e-972b-92a89d933971/Non-personal-FOI-Log-2018-NEW.pdf": {
+    "action": "insert",
+    "reason": "No header row: the table starts with the first request. Columns read from the values and from sibling logs by the same body.",
+    "headers": [
+      "Row",
+      "Reference Number",
+      "Date Received",
+      "Requester Type",
+      "Description",
+      "Decision Date",
+      "Decision"
+    ]
+  },
+  "https://www.museum.ie/getmedia/f33ac09b-3ce8-4106-8062-1948472b08ee/Non-personal-FOI-Log-2019.pdf": {
+    "action": "insert",
+    "reason": "No header row: the table starts with the first request. Columns read from the values and from sibling logs by the same body.",
+    "headers": [
+      "Row",
+      "Reference Number",
+      "Date Received",
+      "Requester Type",
+      "Description",
+      "Decision Date",
+      "Decision"
+    ]
+  },
+  "https://www.museum.ie/getmedia/23519883-1bfb-414b-abb2-2e56f5727832/Non-personal-FOI-Log-2020.pdf": {
+    "action": "insert",
+    "reason": "No header row: the table starts with the first request. Columns read from the values and from sibling logs by the same body.",
+    "headers": [
+      "Row",
+      "Reference Number",
+      "Date Received",
+      "Requester Type",
+      "Description",
+      "Decision Date",
+      "Decision"
+    ]
+  },
+  "https://www.museum.ie/getmedia/7737f72e-a5bf-4982-b407-03a34fe6b561/Non-personal-FOI-Log-2021.pdf": {
+    "action": "insert",
+    "reason": "No header row: the table starts with the first request. Columns read from the values and from sibling logs by the same body.",
+    "headers": [
+      "Row",
+      "Reference Number",
+      "Date Received",
+      "Requester Type",
+      "Description",
+      "Decision Date",
+      "Decision"
+    ]
+  },
+  "https://www.museum.ie/getmedia/6bdee423-4cf5-4625-b119-a57b4ad53a24/Non-personal-FOI-Log-2022.pdf": {
+    "action": "insert",
+    "reason": "No header row: the table starts with the first request. Columns read from the values and from sibling logs by the same body.",
+    "headers": [
+      "Row",
+      "Reference Number",
+      "Date Received",
+      "Requester Type",
+      "Description",
+      "Decision Date",
+      "Decision"
+    ]
+  },
+  "https://www.museum.ie/getmedia/e93eb8b9-274e-41e6-9129-7f3ff3d86e88/Non-personal-FOI-Log-2023.pdf": {
+    "action": "insert",
+    "reason": "No header row: the table starts with the first request. Columns read from the values and from sibling logs by the same body.",
+    "headers": [
+      "Row",
+      "Reference Number",
+      "Date Received",
+      "Requester Type",
+      "Description",
+      "Decision Date",
+      "Decision"
+    ]
+  },
+  "https://www.leitrim.ie/Council/Corporate-Governance/Freedom-of-Information/Disclosure-Log/Disclosure-Log-Q4-2025.pdf": {
+    "action": "insert",
+    "reason": "No header row: the table starts with the first request. Columns read from the values and from sibling logs by the same body.",
+    "headers": [
+      "Reference Number",
+      "Date Received",
+      "Requester Type",
+      "Personal/Non-Personal",
+      "Description",
+      "Decision Date",
+      "Decision"
+    ]
+  },
+  "https://www.leitrim.ie/Council/Corporate-Governance/Freedom-of-Information/Disclosure-Log/Disclosure-log-Q1-2026.pdf": {
+    "action": "insert",
+    "reason": "No header row: the table starts with the first request. Columns read from the values and from sibling logs by the same body.",
+    "headers": [
+      "Reference Number",
+      "Date Received",
+      "Requester Type",
+      "Personal/Non-Personal",
+      "Description",
+      "Decision Date",
+      "Decision"
+    ]
+  },
+  "https://www.leitrim.ie/Council/Corporate-Governance/Freedom-of-Information/Disclosure-Log/Disclosure-log-Q3-2025.pdf": {
+    "action": "insert",
+    "reason": "No header row: the table starts with the first request. Columns read from the values and from sibling logs by the same body.",
+    "headers": [
+      "Reference Number",
+      "Date Received",
+      "Requester Type",
+      "Personal/Non-Personal",
+      "Description",
+      "Decision Date",
+      "Decision"
+    ]
+  },
+  "https://www.leitrim.ie/Council/Corporate-Governance/Freedom-of-Information/Disclosure-Log/Disclosure-log-Q2-2025.pdf": {
+    "action": "insert",
+    "reason": "No header row: the table starts with the first request. Columns read from the values and from sibling logs by the same body.",
+    "headers": [
+      "Reference Number",
+      "Date Received",
+      "Requester Type",
+      "Personal/Non-Personal",
+      "Description",
+      "Decision Date",
+      "Decision"
+    ]
+  },
+  "https://www.leitrim.ie/Council/Corporate-Governance/Freedom-of-Information/Disclosure-Log/Disclosure-log-Q1-2025.pdf": {
+    "action": "insert",
+    "reason": "No header row: the table starts with the first request. Columns read from the values and from sibling logs by the same body.",
+    "headers": [
+      "Reference Number",
+      "Date Received",
+      "Requester Type",
+      "Personal/Non-Personal",
+      "Description",
+      "Decision Date",
+      "Decision"
+    ]
+  },
+  "https://www.leitrim.ie/Council/Corporate-Governance/Freedom-of-Information/Disclosure-Log/Disclosure-Log-Q3-2024.pdf": {
+    "action": "insert",
+    "reason": "No header row: the table starts with the first request. Columns read from the values and from sibling logs by the same body.",
+    "headers": [
+      "Reference Number",
+      "Date Received",
+      "Requester Type",
+      "Personal/Non-Personal",
+      "Description",
+      "Decision Date",
+      "Decision"
+    ]
+  },
+  "https://www.leitrim.ie/Council/Corporate-Governance/Freedom-of-Information/Freedom-of-Information-Requests/Disclosure-Log-Q3-2022.pdf": {
+    "action": "insert",
+    "reason": "No header row: the table starts with the first request. Columns read from the values and from sibling logs by the same body.",
+    "headers": [
+      "Reference Number",
+      "Date Received",
+      "Requester Type",
+      "Personal/Non-Personal",
+      "Description",
+      "Decision Date",
+      "Decision"
+    ]
+  },
+  "https://www.leitrim.ie/Council/Corporate-Governance/Freedom-of-Information/Freedom-of-Information-Requests/Disclosure-Log-Q4-2022.pdf": {
+    "action": "insert",
+    "reason": "No header row: the table starts with the first request. Columns read from the values and from sibling logs by the same body.",
+    "headers": [
+      "Reference Number",
+      "Date Received",
+      "Requester Type",
+      "Personal/Non-Personal",
+      "Description",
+      "Decision Date",
+      "Decision"
+    ]
+  },
+  "https://www.leitrim.ie/Council/Corporate-Governance/Freedom-of-Information/Freedom-of-Information-Requests/Disclosure-Log-Q2-2022.pdf": {
+    "action": "insert",
+    "reason": "No header row: the table starts with the first request. Columns read from the values and from sibling logs by the same body.",
+    "headers": [
+      "Reference Number",
+      "Date Received",
+      "Requester Type",
+      "Personal/Non-Personal",
+      "Description",
+      "Decision Date",
+      "Decision"
+    ]
+  },
+  "https://www.leitrim.ie/Council/Corporate-Governance/Freedom-of-Information/Freedom-of-Information-Requests/Disclosure-Log-Q1-2022.pdf": {
+    "action": "insert",
+    "reason": "No header row: the table starts with the first request. Columns read from the values and from sibling logs by the same body.",
+    "headers": [
+      "Reference Number",
+      "Date Received",
+      "Requester Type",
+      "Personal/Non-Personal",
+      "Description",
+      "Decision Date",
+      "Decision"
+    ]
+  },
+  "https://www.leitrim.ie/Council/Corporate-Governance/Freedom-of-Information/Freedom-of-Information-Requests/Disclosure-Log-Q3-2021.pdf": {
+    "action": "insert",
+    "reason": "No header row: the table starts with the first request. Columns read from the values and from sibling logs by the same body.",
+    "headers": [
+      "Reference Number",
+      "Date Received",
+      "Requester Type",
+      "Personal/Non-Personal",
+      "Description",
+      "Decision Date",
+      "Decision"
+    ]
+  },
+  "https://www.hsa.ie/media/hf4e0xmx/foi-disclosure-log-2016.pdf": {
+    "action": "insert",
+    "reason": "No header row: the table starts with the first request. Columns read from the values and from sibling logs by the same body. Dates are printed as day/month with no year, so they are left empty and logged.",
+    "headers": [
+      "Reference Number",
+      "Date Received",
+      "Requester Type",
+      "Description",
+      "Decision Date",
+      "Decision"
+    ]
+  },
+  "https://www.hsa.ie/media/51rpmq2n/foi-disclosure-log-2017.pdf": {
+    "action": "insert",
+    "reason": "No header row: the table starts with the first request. Columns read from the values and from sibling logs by the same body. Dates are printed as day/month with no year, so they are left empty and logged.",
+    "headers": [
+      "Reference Number",
+      "Date Received",
+      "Requester Type",
+      "Description",
+      "Decision Date",
+      "Decision"
+    ]
+  },
+  "https://www.coru.ie/media/02fazylt/foi-disclosure-log-2024.pdf": {
+    "action": "insert",
+    "reason": "No header row: the table starts with the first request. Columns read from the values and from sibling logs by the same body.",
+    "headers": [
+      "Date Received",
+      "Reference Number",
+      "Description",
+      "Requester Type",
+      "Decision Date",
+      "Decision",
+      "Exemptions Used"
+    ]
+  },
+  "https://assets.gov.ie/static/documents/66495939/202512_DRCDG_Q4_DisclosureLog.pdf": {
+    "action": "insert",
+    "reason": "No header row: the table starts with the first request. Columns read from the values and from sibling logs by the same body.",
+    "headers": [
+      "Reference Number",
+      "Date Received",
+      "Requester Type",
+      "Personal/Non-Personal",
+      "Decision Date",
+      "Decision",
+      "Description"
+    ]
+  },
+  "https://assets.gov.ie/static/documents/disclosure-log-2020-q2.pdf": {
+    "action": "insert",
+    "reason": "No header row: the table starts with the first request. Columns read from the values and from sibling logs by the same body.",
+    "headers": [
+      "Reference Number",
+      "Requester Type",
+      "Description",
+      "Decision",
+      "Decision Date"
+    ]
+  },
+  "https://assets.gov.ie/static/documents/disclosure-log-2020-q4.pdf": {
+    "action": "insert",
+    "reason": "No header row: the table starts with the first request. Columns read from the values and from sibling logs by the same body.",
+    "headers": [
+      "Reference Number",
+      "Requester Type",
+      "Description",
+      "Decision",
+      "Decision Date"
+    ]
+  },
+  "https://www.fspo.ie/documents/FOI Disclosure Log - 2026 - Q2.pdf": {
+    "action": "insert",
+    "reason": "No header row: the table starts with the first request. Columns read from the values and from sibling logs by the same body.",
+    "headers": [
+      "Date Received",
+      "Requester Type",
+      "Description",
+      "Decision Date",
+      "Decision"
+    ]
+  },
+  "https://www.sportireland.ie/sites/default/files/media/document/2022-08/Foi%20Disclosure%20Log%202020.pdf": {
+    "action": "insert",
+    "reason": "No header row: the table starts with the first request. Columns read from the values and from sibling logs by the same body.",
+    "headers": [
+      "Date Received",
+      "Reference Number",
+      "Requester Type",
+      "Description",
+      "Decision Date",
+      "Decision"
+    ]
+  },
+  "https://www.sportireland.ie/sites/default/files/media/document/2022-08/FOI%20Disclosure%20Log%202021.pdf": {
+    "action": "insert",
+    "reason": "No header row: the table starts with the first request. Columns read from the values and from sibling logs by the same body.",
+    "headers": [
+      "Date Received",
+      "Reference Number",
+      "Requester Type",
+      "Description",
+      "Decision Date",
+      "Decision"
+    ]
+  },
+  "https://www.pleanala.ie/getmedia/61aa69a5-c9ab-4cb1-b0a3-79cb598c4901/FOI-Disclosure-Log-2026-Q1.pdf": {
+    "action": "insert",
+    "reason": "No header row: the table starts with the first request. Columns read from the values and from sibling logs by the same body.",
+    "headers": [
+      "Reference Number",
+      "Date Received",
+      "Related File",
+      "Description",
+      "Decision",
+      "Decision Date",
+      "IR/AL",
+      "Review Outcome"
+    ]
+  },
+  "https://www.pleanala.ie/getmedia/ea8911e0-ba3c-4042-a9ef-4dad224c7f97/FOI-Disclosure-Log-2025-Q3.pdf": {
+    "action": "insert",
+    "reason": "No header row: the table starts with the first request. Columns read from the values and from sibling logs by the same body.",
+    "headers": [
+      "Reference Number",
+      "Date Received",
+      "Related File",
+      "Description",
+      "Decision",
+      "Decision Date",
+      "IR/AL",
+      "Review Outcome"
+    ]
+  },
+  "https://www.pleanala.ie/getattachment/d065db2d-0995-4fbd-9081-d1a228972377/FOI-Disclosure-Log-2026-Q3_web.pdf?lang=en-IE": {
+    "action": "insert",
+    "reason": "No header row: the table starts with the first request. Columns read from the values and from sibling logs by the same body.",
+    "headers": [
+      "Reference Number",
+      "Date Received",
+      "Related File",
+      "Description",
+      "Decision",
+      "Decision Date",
+      "IR/AL",
+      "Review Outcome"
+    ]
+  },
+  "https://www.tipperarycoco.ie/sites/default/files/2023-02/FOI%20Disclosure%20Log%20January%202023.pdf": {
+    "action": "insert",
+    "reason": "No header row: the table starts with the first request. Columns read from the values and from sibling logs by the same body.",
+    "headers": [
+      "Reference Number",
+      "Date Received",
+      "Requester Type",
+      "Description",
+      "Decision Date",
+      "Decision"
+    ]
+  },
+  "https://www.tipperarycoco.ie/sites/default/files/2022-07/FOI%20Disclosure%20Log%20July%202021.pdf": {
+    "action": "insert",
+    "reason": "No header row: the table starts with the first request. Columns read from the values and from sibling logs by the same body.",
+    "headers": [
+      "Reference Number",
+      "Date Received",
+      "Requester Type",
+      "Description",
+      "Decision Date",
+      "Decision"
+    ]
+  },
+  "https://www.tipperarycoco.ie/sites/default/files/2022-07/FOI%20Disclosure%20Log%20October%202021.pdf": {
+    "action": "insert",
+    "reason": "No header row: the table starts with the first request. Columns read from the values and from sibling logs by the same body.",
+    "headers": [
+      "Reference Number",
+      "Date Received",
+      "Requester Type",
+      "Personal/Non-Personal",
+      "Description",
+      "Decision Date",
+      "Decision"
+    ]
+  },
+  "https://www.tipperarycoco.ie/sites/default/files/2022-07/FOI%20Disclosure%20Log%20April%202021.pdf": {
+    "action": "insert",
+    "reason": "No header row: the table starts with the first request. Columns read from the values and from sibling logs by the same body.",
+    "headers": [
+      "Reference Number",
+      "Date Received",
+      "Requester Type",
+      "Personal/Non-Personal",
+      "Description",
+      "Date Due",
+      "Decision Date",
+      "Decision"
+    ]
+  },
+  "https://www.tipperarycoco.ie/sites/default/files/2022-07/FOI%20Disclosure%20Log%20February%202021.pdf": {
+    "action": "insert",
+    "reason": "No header row: the table starts with the first request. Columns read from the values and from sibling logs by the same body.",
+    "headers": [
+      "Reference Number",
+      "Date Received",
+      "Requester Type",
+      "Personal/Non-Personal",
+      "Decision Date",
+      "Decision",
+      "Description"
+    ]
+  },
+  "https://www.lwetb.ie/wp-content/uploads/2026/08/FOI-Requests-Log.pdf": {
+    "action": "insert",
+    "reason": "No header row: the table starts with the first request. Columns read from the values and from sibling logs by the same body.",
+    "headers": [
+      "Date Received",
+      "Requester Type",
+      "Description",
+      "Decision"
+    ]
+  },
+  "https://www.galwaycity.ie/sites/default/files/2025-04/Tuairisc%20Nochta%20-%20Disclosure%20Log%202021.xlsx": {
+    "action": "replace",
+    "reason": "The printed header omits the date received column, so every later label sits one column too far left.",
+    "headers": [
+      "Reference Number",
+      "Description",
+      "Requester Type",
+      "Date Received",
+      "Decision Date",
+      "Decision"
+    ]
+  },
+  "https://www.hsa.ie/media/a32nsc52/foi-disclosure-log-2015.pdf": {
+    "action": "replace",
+    "reason": "The key to the codes is printed inside the header cells.",
+    "headers": [
+      "Reference Number",
+      "Requester Type",
+      "Personal/Non-Personal",
+      "Decision"
+    ]
+  },
+  "https://assets.gov.ie/static/documents/foi-requests-october-december-2018.pdf": {
+    "action": "replace",
+    "reason": "Spreadsheet column letters are printed inside the header cells.",
+    "headers": [
+      "Row",
+      "Reference Number",
+      "Date Received",
+      "Requester Type",
+      "Description",
+      "Due Date",
+      "Decision"
+    ]
+  },
+  "https://assets.gov.ie/static/documents/foi-requests-april-june-2018-63223afe-123b-4b22-b6fd-bb3aed0aef15.pdf": {
+    "action": "replace",
+    "reason": "Spreadsheet column letters are printed inside the header cells.",
+    "headers": [
+      "Row",
+      "Reference Number",
+      "Date Received",
+      "Requester Type",
+      "Description",
+      "Due Date",
+      "Decision"
+    ]
+  },
+  "https://assets.gov.ie/static/documents/foi-requests-january-march-2018.pdf": {
+    "action": "replace",
+    "reason": "Spreadsheet column letters are printed inside the header cells.",
+    "headers": [
+      "Row",
+      "Reference Number",
+      "Date Received",
+      "Requester Type",
+      "Description",
+      "Due Date",
+      "Decision"
+    ]
+  },
+  "https://www.tusla.ie/uploads/content/2026_FOI_Disclosure_Log_-_Quarter_1.pdf": {
+    "action": "replace",
+    "reason": "The reference column is headed \"Title\".",
+    "headers": [
+      "Reference Number",
+      "Requester Type",
+      "Description",
+      "Decision"
+    ]
+  },
+  "https://www.tusla.ie/uploads/content/2025_FOI_Disclosure_Log.pdf": {
+    "action": "replace",
+    "reason": "The reference column is headed \"Title\".",
+    "headers": [
+      "Reference Number",
+      "Requester Type",
+      "Description",
+      "Decision"
+    ]
+  },
+  "https://www.stvincents.ie/app/uploads/2019/03/FOI-Disclosure-Log-2018-Publication-Scheme-2.pdf": {
+    "action": "replace",
+    "reason": "Several labels are run together in one header cell.",
+    "headers": [
+      "Reference Number",
+      "Requester Type",
+      "Description",
+      "Decision"
+    ]
+  },
+  "https://www.taxappeals.ie/_fileupload/Purchases/PromptPayments/FOI%20Disclosure%20Log%20Q2%202023.pdf": {
+    "action": "replace",
+    "reason": "Several labels are run together in one header cell.",
+    "headers": [
+      "Reference Number",
+      "Personal/Non-Personal",
+      "Description",
+      "Decision Date",
+      "Decision"
+    ]
+  },
+  "https://www.mayo.ie/getmedia/b5612d9f-79d9-427e-865c-029d4f713e96/FOI-Disclosure-Log-Q3-2025.pdf": {
+    "action": "replace",
+    "reason": "The quarter is printed over the last three column labels.",
+    "headers": [
+      "Reference Number",
+      "Date Received",
+      "Requester Type",
+      "Description",
+      "Decision Date",
+      "Decision"
+    ]
+  },
+  "http://www.galway.ie/sites/default/files/2026-05/Freedom%20of%20Information%20Disclosure%20Log%202026%20%20%20%2801.01.26%20-%2031.03.26%29.pdf": {
+    "action": "replace",
+    "reason": "Two labels are interleaved in one header cell.",
+    "headers": [
+      "Date Received",
+      "Reference Number",
+      "Description",
+      "Requester Type",
+      "Date Due",
+      "Decision",
+      "Decision Date"
+    ]
+  },
+  "https://www.marine.ie/sites/default/files/MIFiles/Docs_Comms/FOI Disclosure Log (2016-2018).pdf": {
+    "action": "replace",
+    "reason": "Several labels are run together in one header cell.",
+    "headers": [
+      "Reference Number",
+      "Date Received",
+      "Requester Type",
+      "Description",
+      "Decision Date",
+      "Decision",
+      "Refusal under Section"
+    ]
+  },
+  "https://www.marine.ie/sites/default/files/MIFiles/Docs/Comms/foi-disclosure-log-2019-2025.pdf": {
+    "action": "replace",
+    "reason": "Several labels are run together in one header cell.",
+    "headers": [
+      "Reference Number",
+      "Date Received",
+      "Requester Type",
+      "Description",
+      "Decision Date",
+      "Decision",
+      "Refusal under Section"
+    ]
+  },
+  "https://marine.ie/sites/default/files/MIFiles/Docs/Comms/foi-disclosure-log-2019-2025.pdf": {
+    "action": "replace",
+    "reason": "Several labels are run together in one header cell.",
+    "headers": [
+      "Reference Number",
+      "Date Received",
+      "Requester Type",
+      "Description",
+      "Decision Date",
+      "Decision",
+      "Refusal under Section"
+    ]
+  },
+  "https://marine.ie/sites/default/files/MIFiles/Docs_Comms/FOI Disclosure Log (2016-2018).pdf": {
+    "action": "replace",
+    "reason": "Several labels are run together in one header cell.",
+    "headers": [
+      "Reference Number",
+      "Date Received",
+      "Requester Type",
+      "Description",
+      "Decision Date",
+      "Decision",
+      "Refusal under Section"
+    ]
+  },
+  "https://www.pleanala.ie/getattachment/de3b2509-7332-4819-80c5-3d41aabe826c/Disclosure-Log-2019-Q4.pdf?lang=en-IE": {
+    "action": "replace",
+    "reason": "\"303 Query\" runs two labels together.",
+    "headers": [
+      "Reference Number",
+      "Date Received",
+      "Related File",
+      "Description",
+      "Requester Type",
+      "Decision",
+      "Decision Date",
+      "IR",
+      "Review Outcome"
+    ]
+  },
+  "https://www.centralbank.ie/docs/default-source/tns/about---tns/freedom-of-information/disclosure-logs/freedom-of-information-disclosure-log---q1-2026-(non-personal-requests).pdf?sfvrsn=8aff731a_1": {
+    "action": "replace",
+    "reason": "The two lines of the header are interleaved, and the second column joins the date received to the description.",
+    "headers": [
+      "Reference Number",
+      "Date and Details of Request",
+      "Requester Type",
+      "Decision",
+      "Decision Date"
+    ]
+  },
+  "https://www.cityofdublinetb.ie/media/Disclosure-Log-2020.pdf": {
+    "action": "replace",
+    "reason": "The description column is headed \"Re\" and the first column holds the quarter.",
+    "headers": [
+      "Quarter",
+      "Reference Number",
+      "Date Received",
+      "Response Due",
+      "Requester Type",
+      "Description",
+      "Decision",
+      "Decision Date"
+    ]
+  },
+  "https://www.louthcoco.ie/media/i4jd2ruf/foi-disclosure-log-2026-july-to-september.pdf": {
+    "action": "replace",
+    "reason": "The description column is headed \"Abbreviation\".",
+    "headers": [
+      "Reference Number",
+      "Date Received",
+      "Description",
+      "Personal/Non-Personal",
+      "Requester Type",
+      "Decision Date",
+      "Decision"
+    ]
+  },
+  "https://kildarecoco.ie/YourCouncil/GovernanceandCompliance/FreedomofInformation/DisclosureLog/Kildare County Council FOI Disclosure Log JanuaryJune 2024.pdf": {
+    "action": "replace",
+    "reason": "Labels are split over three rows.",
+    "headers": [
+      "Reference Number",
+      "Description",
+      "Date Received",
+      "Personal/Non-Personal",
+      "Requester Type",
+      "Decision",
+      "Decision Date"
+    ]
+  },
+  "https://www.hiqa.ie/sites/default/files/2025-02/Freedom-of-Information-Disclosure-Log-2024.pdf": {
+    "action": "replace",
+    "reason": "\"FOI\", \"Received\" and \"Issued\" are too short to recognise in every file: they are also ordinary cell values.",
+    "headers": [
+      "Reference Number",
+      "APPLICANT CATEGORY",
+      "SUBJECT",
+      "DECISION"
+    ]
+  },
+  "https://www.hiqa.ie/sites/default/files/2023-09/FOI-Disclosure-Log-2022.pdf": {
+    "action": "replace",
+    "reason": "\"FOI\", \"Received\" and \"Issued\" are too short to recognise in every file: they are also ordinary cell values.",
+    "headers": [
+      "Reference Number",
+      "APPLICANT CATEGORY",
+      "SUBJECT",
+      "DECISION"
+    ]
+  },
+  "https://www.hiqa.ie/sites/default/files/2022-08/FOI-Disclosure-Log-2021.pdf": {
+    "action": "replace",
+    "reason": "\"FOI\", \"Received\" and \"Issued\" are too short to recognise in every file: they are also ordinary cell values.",
+    "headers": [
+      "Reference Number",
+      "APPLICANT CATEGORY",
+      "SUBJECT",
+      "DECISION"
+    ]
+  },
+  "https://www.hiqa.ie/sites/default/files/2022-08/FOI-Disclosure-Log-2020.pdf": {
+    "action": "replace",
+    "reason": "\"FOI\", \"Received\" and \"Issued\" are too short to recognise in every file: they are also ordinary cell values.",
+    "headers": [
+      "Reference Number",
+      "Applicant Category",
+      "Subject",
+      "Decision Made"
+    ]
+  },
+  "https://www.housingagency.ie/wp-content/uploads/2019/03/2016-foi-disclosure-register.pdf": {
+    "action": "replace",
+    "reason": "\"FOI\", \"Received\" and \"Issued\" are too short to recognise in every file: they are also ordinary cell values.",
+    "headers": [
+      "Date Received",
+      "FOI Ref",
+      "Status of FOI",
+      "Category of Requester",
+      "Request",
+      "Decision",
+      "Decision Date"
+    ]
+  },
+  "https://www.housingagency.ie/wp-content/uploads/2019/03/2017-foi-disclosure-register.pdf": {
+    "action": "replace",
+    "reason": "\"FOI\", \"Received\" and \"Issued\" are too short to recognise in every file: they are also ordinary cell values.",
+    "headers": [
+      "Date Received",
+      "FOI Ref",
+      "Status of FOI",
+      "Category of Requester",
+      "Request",
+      "Decision",
+      "Decision Date"
+    ]
+  },
+  "https://www.housingagency.ie/wp-content/uploads/2019/03/2018-foi-disclosure-register.pdf": {
+    "action": "replace",
+    "reason": "\"FOI\", \"Received\" and \"Issued\" are too short to recognise in every file: they are also ordinary cell values.",
+    "headers": [
+      "Date Received",
+      "FOI Ref",
+      "Status of FOI",
+      "Category of Requester",
+      "Request",
+      "Decision",
+      "Decision Date"
+    ]
+  },
+  "https://www.housingagency.ie/wp-content/uploads/2019/03/2019-foi-disclosure-register.pdf": {
+    "action": "replace",
+    "reason": "\"FOI\", \"Received\" and \"Issued\" are too short to recognise in every file: they are also ordinary cell values.",
+    "headers": [
+      "Date Received",
+      "FOI Ref",
+      "Status of FOI",
+      "Category of Requester",
+      "Request",
+      "Decision",
+      "Decision Date"
+    ]
+  },
+  "https://www.housingagency.ie/wp-content/uploads/2019/03/2020-foi-disclosure-register.pdf": {
+    "action": "replace",
+    "reason": "\"FOI\", \"Received\" and \"Issued\" are too short to recognise in every file: they are also ordinary cell values.",
+    "headers": [
+      "Date Received",
+      "FOI Ref",
+      "Status of FOI",
+      "Category of Requester",
+      "Request",
+      "Decision",
+      "Decision Date"
+    ]
+  },
+  "https://www.housingagency.ie/wp-content/uploads/2019/03/2021-foi-disclosure-register.pdf": {
+    "action": "replace",
+    "reason": "\"FOI\", \"Received\" and \"Issued\" are too short to recognise in every file: they are also ordinary cell values.",
+    "headers": [
+      "Date Received",
+      "FOI Ref",
+      "Status of FOI",
+      "Category of Requester",
+      "Request",
+      "Decision",
+      "Decision Date"
+    ]
+  },
+  "https://www.housingagency.ie/wp-content/uploads/2026/05/2022_Disclosure_Register.pdf": {
+    "action": "replace",
+    "reason": "\"FOI\", \"Received\" and \"Issued\" are too short to recognise in every file: they are also ordinary cell values.",
+    "headers": [
+      "Date Received",
+      "FOI Ref",
+      "Status",
+      "Category of Requester",
+      "Request",
+      "Decision",
+      "Decision Date"
+    ]
+  },
+  "https://www.housingagency.ie/wp-content/uploads/2026/05/2023_Disclosure_Register.pdf": {
+    "action": "replace",
+    "reason": "\"FOI\", \"Received\" and \"Issued\" are too short to recognise in every file: they are also ordinary cell values.",
+    "headers": [
+      "Date Received",
+      "FOI Ref",
+      "Status of FOI",
+      "Category of Requester",
+      "Request",
+      "Decision",
+      "Decision Date"
+    ]
+  },
+  "https://www.limerick.ie/sites/default/files/media/documents/2023-06/Disclosure-Log-January-December-2022.pdf": {
+    "action": "replace",
+    "reason": "\"FOI\", \"Received\" and \"Issued\" are too short to recognise in every file: they are also ordinary cell values.",
+    "headers": [
+      "FILE REFERENCE",
+      "DESCRIPTION",
+      "Date Received",
+      "TYPE",
+      "CATEGORY",
+      "DECISION",
+      "Decision Date",
+      "EXEMPTIONS USED"
+    ]
+  },
+  "https://www.nationaltransport.ie/wp-content/uploads/2022/11/2022-Q2-FOI-Disclosure-Log.pdf": {
+    "action": "replace",
+    "reason": "The first two labels are printed the wrong way round.",
+    "headers": [
+      "Reference Number",
+      "Date Received",
+      "Description",
+      "Requester Type",
+      "Decision",
+      "Decision Date"
+    ]
+  },
+  "https://www.ihrec.ie/downloads/Freedom-of-Information-Disclosure-Log-Q3-2024.pdf": {
+    "action": "replace",
+    "reason": "The header is printed over three rows.",
+    "headers": [
+      "Reference Number",
+      "Date Received",
+      "Decision Date",
+      "Personal/Non-Personal",
+      "Description",
+      "Requester Type",
+      "Decision"
+    ]
+  },
+  "https://a.storyblok.com/f/46384/x/ac3c8cd7ee/foi-disclosure-log-2018-2020.pdf": {
+    "action": "replace",
+    "reason": "The header is printed over two rows (\"Date\" / \"Request Received\").",
+    "headers": [
+      "Date Received",
+      "Reference Number",
+      "Description",
+      "Requester Type",
+      "Decision Date",
+      "Decision"
+    ]
+  },
+  "https://www.galwaycity.ie/sites/default/files/2025-04/Tuairisc%20Nochta%20-%20Disclosure%20Log%202020.xlsx": {
+    "action": "keep_ids",
+    "reason": "Rows once swallowed by the header are back. Requests that were already published keep their ids.",
+    "recovered_rows": 6
+  },
+  "https://hea.ie/assets/uploads/2025/07/2024-Disclosure-Log.xlsx": {
+    "action": "keep_ids",
+    "reason": "Rows once swallowed by the header are back. Requests that were already published keep their ids.",
+    "recovered_rows": 6
+  },
+  "https://hea.ie/assets/uploads/2024/03/2023-Disclosure-Log-2.xlsx": {
+    "action": "keep_ids",
+    "reason": "Rows once swallowed by the header are back. Requests that were already published keep their ids.",
+    "recovered_rows": 6
+  },
+  "https://www.tii.ie/media/wcuc04hx/2023-disclosure-log_final_english.xlsx": {
+    "action": "keep_ids",
+    "reason": "Rows once swallowed by the header are back. Requests that were already published keep their ids.",
+    "recovered_rows": 6
+  },
+  "https://rotunda.ie/rotunda-pdfs/foi/FOI%20Request%20Form.pdf?_t=1783531874": {
+    "action": "exclude",
+    "reason": "Blank FOI application form, not a disclosure log."
+  },
+  "https://www.stjames.ie/media/FOI General Request Form August 2026.pdf": {
+    "action": "exclude",
+    "reason": "Blank FOI application form, not a disclosure log."
+  },
+  "https://www.dlrcoco.ie/sites/dlrcoco/files/2024-02/Freedom%20of%20Information%20Application%20Form.pdf": {
+    "action": "exclude",
+    "reason": "Blank FOI application form, not a disclosure log."
+  },
+  "https://assets.oic.ie/media/283692/b9122c8c-643f-491f-a9c5-017e8df02109.pdf": {
+    "action": "exclude",
+    "reason": "Schedule of records for a single request, not a disclosure log."
+  },
+  "https://www.hse.gov.uk/foi/disclosure-pdfs/ecp14.pdf": {
+    "action": "exclude",
+    "reason": "UK Health and Safety Executive paper on pesticides, not a disclosure log."
+  },
+  "https://www.lwetb.ie/wp-content/uploads/2022/09/FOI-Log-@Q2_2022.pdf": {
+    "action": "exclude",
+    "reason": "Superseded: the same running log is republished with later requests as FOI-Requests-Log.pdf."
+  }
+}
