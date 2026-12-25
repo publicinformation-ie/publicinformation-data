@@ -69,3 +69,19 @@ def test_held_back_missing_file_means_no_filtering(tmp_path):
     assert held == ({}, {})
     motions = [_motion("a", 1235)]
     assert drop_held_back(motions, held) == (motions, {})
+
+
+def test_held_back_bodies_lose_their_authority_file(tmp_path):
+    import json
+    from steps.export_motions.process import remove_held_back_files
+
+    def write(slug, body_id, url):
+        (tmp_path / f"{slug}.json").write_text(json.dumps({"motions": [
+            {"public_body_id": body_id, "source_file_url": url}]}))
+
+    write("held", 1, "a")
+    write("all-files-held", 2, "h")
+    write("absent", 3, "b")
+    (tmp_path / "index.json").write_text(json.dumps({"authorities": []}))
+    remove_held_back_files(tmp_path, ({1: {}}, {"h": {}}))
+    assert sorted(p.name for p in tmp_path.iterdir()) == ["absent.json", "index.json"]

@@ -546,3 +546,15 @@ def test_backfill_over_records_already_carrying_ids_keeps_them():
 ])
 def test_tidy_joins_a_split_surname_but_keeps_a_quoted_nickname(raw, expected):
     assert tidy_display(raw) == expected
+
+
+@pytest.mark.parametrize("raw,expected", [
+    ("Patrick D 'Paddy' Murphy", "Patrick D. 'Paddy' Murphy"),
+    ("Patrick D ‘Big Paddy’ Murphy", "Patrick D. ‘Big Paddy’ Murphy"),
+    ("Seán D' Arcy", "Seán D'Arcy"),
+    ("Seán D 'Arcy", "Seán D'Arcy"),
+    ("Niamh O' Connor 'Nee' Ryan", "Niamh O'Connor 'Nee' Ryan"),
+    ("L. O’ Toole, G. O’ Connell", "L. O’Toole, G. O’Connell"),
+])
+def test_tidy_does_not_join_an_initial_to_a_nickname(raw, expected):
+    assert tidy_display(raw) == expected

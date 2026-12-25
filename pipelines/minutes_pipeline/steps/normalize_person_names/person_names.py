@@ -132,7 +132,9 @@ def person_key(raw) -> str:
 _INITIAL_DOT = re.compile(r"(?<=\b[^\W\d_])\.(?=[^\W\d_])", flags=re.UNICODE)
 _SINGLE_LETTER = re.compile(r"^[^\W\d_]$", flags=re.UNICODE)
 # Only after a surname's O or D ("O' Connor"): other quotes hold a nickname.
-_APOSTROPHE_SPACES = re.compile(r"\b([OoÓóDd])\s*([’'‘])\s*(?=\w)")
+# The lookahead skips a quote that is closed later: D 'Paddy' is an initial and a nickname.
+_APOSTROPHE_SPACES = re.compile(
+    r"\b([OoÓóDd])\s*([’'‘])\s*(?![^’'‘]*(?<!\b[OoÓóDd])[’'‘](?!\w))(?=\w)")
 
 
 def _title_core(token):

@@ -67,6 +67,10 @@ def _plain(text):
     return re.sub(r"\W+", " ", (text or "").lower()).strip()
 
 
+def _words(motion):
+    return set(_plain(motion["motion_text"]).split())
+
+
 def _split_id(motion_id):
     meeting, number = motion_id.rsplit("/m", 1)
     return meeting, int(number)
@@ -88,21 +92,35 @@ def keep_published(published, canonical, texts, duplicates, held_back):
     (bodies, file_urls) pair of export_motions."""
     held_bodies, held_files = held_back
     published_by_file = defaultdict(set)
+    published_dates, file_words = set(), defaultdict(list)
     seen, highest, near = defaultdict(set), Counter(), defaultdict(list)
     for m in published:
         meeting, number = _split_id(m["motion_id"])
         published_by_file[m["source_file_url"]].add(_norm(m["motion_text"]))
         seen[meeting].add(_norm(m["motion_text"]))
         highest[meeting] = max(highest[meeting], number)
-        near[meeting].append((m["source_file_url"], set(_plain(m["motion_text"]).split())))
+        near[meeting].append((m["source_file_url"], _words(m)))
+        published_dates.add((m["source_file_url"], m["meeting_date"]))
+        file_words[m["source_file_url"], m["public_body_id"], m["meeting_date"]].append(_words(m))
     published_meetings = set(highest)
-    copies = {d["context"]["kept_file_url"] for d in duplicates
-              if d["context"]["file_url"] in published_by_file} - set(published_by_file)
+    copies = defaultdict(set)  # new upload -> the published files it copies
+    for d in duplicates:
+        old, kept = d["context"]["file_url"], d["context"]["kept_file_url"]
+        if old in published_by_file and kept not in published_by_file:
+            copies[kept].add(old)
 
     plain_texts = {}
     ids = {m["motion_id"] for m in published}
     added, errors, left_out = [], [], Counter()
     pipeline_by_file = defaultdict(set)
+    for m in canonical:
+        if m["source_file_url"] in published_by_file:
+            pipeline_by_file[m["source_file_url"]].add(_norm(m["motion_text"]))
+    # Files whose published motions the pipeline still has word for word. Their
+    # other motions were left out before, so the checks can be repeated. In a
+    # file that was extracted again, they would mostly be new wordings.
+    unchanged = {u for u, texts_ in published_by_file.items() if texts_ <= pipeline_by_file.get(u, set())}
+    left_in_published = []
 
     def hold(error_type, message, m):
         left_out[error_type] += 1
@@ -115,43 +133,73 @@ def keep_published(published, canonical, texts, duplicates, held_back):
                         "motion_text": m["motion_text"]},
         })
 
-    for m in canonical:
+    def problem(m):
+        """(error_type, message) if a person must check the motion, else None."""
         url = m["source_file_url"]
-        if url in published_by_file:
-            pipeline_by_file[url].add(_norm(m["motion_text"]))
-            continue
-        if m["public_body_id"] in held_bodies or url in held_files:
-            left_out["HeldBack"] += 1
-            continue
-        if url in copies:
-            left_out["CopyOfPublishedDocument"] += 1
-            continue
         if any(_GARBLED.search(m.get(k) or "") for k in ("motion_text", "proposer", "seconder")):
-            hold("GarbledText", "text has wrongly decoded characters", m)
-            continue
+            return "GarbledText", "text has wrongly decoded characters"
         if url not in plain_texts:
             plain_texts[url] = _plain(texts.get(url))
         if m["meeting_type"] == "committee" and not _confirmed_in_minutes(m, plain_texts[url]):
-            hold("CommitteeMotionNotConfirmed",
-                 "committee motion not found in the minutes, or under "
-                 f"{MIN_COMMITTEE_WORDS} words", m)
-            continue
+            return ("CommitteeMotionNotConfirmed",
+                    f"committee motion not found in the minutes, or under {MIN_COMMITTEE_WORDS} words")
         meeting, _ = _split_id(m["motion_id"])
-        words = set(_plain(m["motion_text"]).split())
-        if any(similar(words, other) for file, other in near[meeting] if file != url):
-            hold("RepeatedMotion", "same motion in another copy of the minutes", m)
-            continue
-        near[meeting].append((url, words))
-        if meeting in published_meetings:
-            if _norm(m["motion_text"]) in seen[meeting]:
-                left_out["AlreadyPublished"] += 1
+        if any(similar(_words(m), other) for file, other in near[meeting] if file != url):
+            return "RepeatedMotion", "same motion in another copy of the minutes"
+
+    for m in canonical:
+        url = m["source_file_url"]
+        meeting, _ = _split_id(m["motion_id"])
+        held = m["public_body_id"] in held_bodies or url in held_files
+        if url in published_by_file:
+            # By date, not id: some committee slugs have changed.
+            if held:
                 continue
+            if (url, m["meeting_date"]) not in published_dates:
+                hold("UnpublishedMeetingInPublishedFile",
+                     "the file is published but has no published motion of this meeting", m)
+            elif url in unchanged:
+                left_in_published.append(m)
+            continue
+        if held:
+            left_out["HeldBack"] += 1
+            continue
+        originals = [words for old in copies.get(url, ())
+                     for words in file_words.get((old, m["public_body_id"], m["meeting_date"]), [])]
+        if originals:
+            if any(similar(_words(m), other) for other in originals):
+                left_out["CopyOfPublishedDocument"] += 1
+            else:
+                hold("UnmatchedMotionInCopy",
+                     "not found among the published motions of the copied document", m)
+            continue
+        if _norm(m["motion_text"]) in seen[meeting]:
+            left_out["AlreadyPublished"] += 1
+            continue
+        found = problem(m)
+        if found:
+            hold(*found, m)
+            continue
+        near[meeting].append((url, _words(m)))
+        if meeting in published_meetings:
             highest[meeting] += 1
             m = {**m, "motion_id": f"{meeting}/m{highest[meeting]:03d}"}
         if m["motion_id"] in ids:
             raise ValueError(f"motion_id used twice: {m['motion_id']}")
         ids.add(m["motion_id"])
         added.append(m)
+
+    # After the additions, so a repeat of an added motion is found too.
+    for m in left_in_published:
+        meeting, _ = _split_id(m["motion_id"])
+        if _norm(m["motion_text"]) in seen[meeting]:
+            continue
+        own = file_words.get((m["source_file_url"], m["public_body_id"], m["meeting_date"]), [])
+        if any(similar(_words(m), other) for other in own):
+            continue  # a new wording of a published motion
+        found = problem(m)
+        if found:
+            hold(*found, m)
 
     return published + added, errors, {
         "published": len(published),

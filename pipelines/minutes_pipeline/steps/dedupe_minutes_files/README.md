@@ -32,4 +32,4 @@ Kept records keep their input order and are passed through unchanged.
 
 ## Scope
 
-`--public-body` dedupes one body and merges the result back into the existing output.
+`--public-body` dedupes one body and merges its records and `metadata.duplicates` notes back into the existing output. With `--force` the output holds only that body's records and notes.
