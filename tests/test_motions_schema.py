@@ -63,7 +63,7 @@ def test_schema_enums_are_closed():
 def test_every_published_record_validates_against_schema(tmp_path):
     graph = _built_graph(tmp_path)
     schema = _schema()
-    assert len(graph) == 53519
+    assert len(graph) == 53866
     validator = validator_for(schema)(schema)
     for record in graph:
         validator.validate(record)
