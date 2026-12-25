@@ -346,6 +346,11 @@ def _return_status_to_its_column(row: list, date_col: int, status_col: Optional[
         row[status_col], row[date_col] = m.groups()
 
 
+def is_personal_placeholder(row: list) -> bool:
+    """True for 'Request | For | Personal | Information' printed across the columns."""
+    return " ".join(str(c).strip() for c in row if c).lower().endswith("request for personal information")
+
+
 def process_file(item: dict, step_dir: Path, verbose: bool = False) -> tuple[dict, list[dict]]:
     """Process a single file record, normalizing date values in date columns.
     
@@ -398,7 +403,7 @@ def process_file(item: dict, step_dir: Path, verbose: bool = False) -> tuple[dic
         # A row that does not line up with the header has other values in the "date"
         # columns, and normalizing would erase them. extract_disclosures_canonicalize
         # realigns such rows and normalizes their dates afterwards.
-        if len(row) != len(headers) or is_repeated_header_row(row):
+        if len(row) != len(headers) or is_repeated_header_row(row) or is_personal_placeholder(row):
             continue
         for col_idx in date_col_indices:
             if col_idx < len(row):

@@ -1,11 +1,13 @@
 #!/usr/bin/env python3
 import argparse
+import re
 import sys
 from collections import Counter
 from pathlib import Path
 
 from lib.cli_utils import add_common_args, filter_by_public_body
 from lib.table_utils import normalize_header_row  # used below; also imported from here by tests and experiments
+from lib.column_map import canonicalize_header
 from lib.file_utils import read_json, write_json, write_status, IncrementalWriter
 
 STEP_NAME = "extract_disclosures_normalize_header"
@@ -79,12 +81,56 @@ def process(input_data, step_dir, writer, verbose=False):
             item, error = apply_header_override(item, override)
             if error:
                 errors.append(error)
+        if item.get("rows"):
+            item, error = name_bare_date(item)
+            if error:
+                errors.append(error)
         writer.append([item])
 
         if verbose:
             print(".", end="", flush=True)
 
     write_json(errors_path, errors)
+
+
+_DATE_RE = re.compile(r"\s*\d{1,4}[-/. ]\w+[-/. ]\d{2,4}")
+_BARE_DATE = ("date", "dáta")
+
+
+def name_bare_date(item: dict) -> tuple[dict, dict | None]:
+    """Rename a column headed only 'Date' to say which date it holds.
+
+    With a named decision date and no date received, it is the date received. After
+    the date received, or straight after the decision, it is the decision date.
+    Otherwise the log does not say: rename it to a header nothing maps, and log it.
+    """
+    idx = item["header_row_idx"]
+    header = list(item["rows"][idx])
+    for col, label in enumerate(header):
+        # Holds the outcome in some Tipperary logs and the date in others
+        if " ".join(str(label or "").lower().split()) == "date decision":
+            cells = [str(r[col]) for r in item["rows"][idx + 1:] if r and col < len(r) and r[col]]
+            if sum(_DATE_RE.match(c) is not None for c in cells) * 2 > len(cells):
+                header[col] = "Date of Decision"
+                item = {**item, "rows": [*item["rows"][:idx], header, *item["rows"][idx + 1:]]}
+    labels = [str(h or "").strip().lower() for h in header]
+    bare = [i for i, label in enumerate(labels) if label in _BARE_DATE]
+    if not bare:
+        return item, None
+    fields = [None if label in _BARE_DATE else canonicalize_header(label) for label in labels]
+    if "date_received" in fields:
+        return item, None
+    error = None
+    if "decision_date" in fields:
+        name = "Date Received"
+    elif bare[0] and fields[bare[0] - 1] == "decision_status":
+        return item, None
+    else:
+        name = "Date (received or decided not stated)"
+        error = _error(item, "AmbiguousDateColumn", "Column 'Date' could be the date received or decided; left out")
+    header[bare[0]] = name
+    rows = [*item["rows"][:idx], header, *item["rows"][idx + 1:]]
+    return {**item, "rows": rows}, error
 
 
 def main():

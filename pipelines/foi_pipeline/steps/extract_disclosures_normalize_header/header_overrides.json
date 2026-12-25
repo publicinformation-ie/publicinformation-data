@@ -312,25 +312,25 @@
   },
   "https://www.hsa.ie/media/hf4e0xmx/foi-disclosure-log-2016.pdf": {
     "action": "insert",
-    "reason": "No header row: the table starts with the first request. Columns read from the values and from sibling logs by the same body. Dates are printed as day/month with no year, so they are not mapped.",
+    "reason": "No header row: the table starts with the first request. Columns read from the values and from sibling logs by the same body. Dates are printed as day/month with no year, so they are left empty and logged.",
     "headers": [
       "Reference Number",
-      "Received (day/month only)",
+      "Date Received",
       "Requester Type",
       "Description",
-      "Decided (day/month only)",
+      "Decision Date",
       "Decision"
     ]
   },
   "https://www.hsa.ie/media/51rpmq2n/foi-disclosure-log-2017.pdf": {
     "action": "insert",
-    "reason": "No header row: the table starts with the first request. Columns read from the values and from sibling logs by the same body. Dates are printed as day/month with no year, so they are not mapped.",
+    "reason": "No header row: the table starts with the first request. Columns read from the values and from sibling logs by the same body. Dates are printed as day/month with no year, so they are left empty and logged.",
     "headers": [
       "Reference Number",
-      "Received (day/month only)",
+      "Date Received",
       "Requester Type",
       "Description",
-      "Decided (day/month only)",
+      "Decision Date",
       "Decision"
     ]
   },
@@ -619,7 +619,7 @@
     "reason": "Several labels are run together in one header cell.",
     "headers": [
       "Reference Number",
-      "Personal/Non-Personal",
+      "Requester Type",
       "Description",
       "Decision"
     ]

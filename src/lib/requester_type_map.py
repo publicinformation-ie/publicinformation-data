@@ -140,6 +140,7 @@ _LOOKUP: dict[str, str] = {
     'client request': 'Client',
     # Business/Interest Group
     'interested party': 'Business/Interest Group',
+    'non personal media': 'Journalist',
     'special interest group': 'Business/Interest Group',
     # Health and Safety Authority codes; the key is printed in its 2015 log
     'sol': 'Solicitor', 'soll': 'Solicitor', 'sol-solicitor': 'Solicitor',

@@ -61,7 +61,9 @@ def _is_new_request(record, other):
     is only a short counter ("FOI-027"). A different year alone can be a typo.
     """
     a, b = _text(record)[:300], _text(other)[:300]
-    if min(len(a), len(b)) > 25 and a[:60] != b[:60] \
+    received = {str(r.get("date_received") or "") for r in (record, other)}
+    clear = min(len(a), len(b)) > 25 or (a and b and len(received - {""}) == 2)
+    if clear and a[:60] != b[:60] \
             and SequenceMatcher(None, a, b, autojunk=False).ratio() < 0.5:
         return True
     if record.get("file_url") == other.get("file_url"):

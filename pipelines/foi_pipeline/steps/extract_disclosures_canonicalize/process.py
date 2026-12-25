@@ -17,7 +17,11 @@ from lib.column_map import (
 )
 from lib.requester_type_map import canonicalize_requester_type
 from lib.status_map import canonicalize_status
-from steps.extract_disclosures_normalize_rows.process import SKIP_DATE_VALUES, normalize_date_value
+from steps.extract_disclosures_normalize_rows.process import (
+    SKIP_DATE_VALUES,
+    is_personal_placeholder,
+    normalize_date_value,
+)
 
 STEP_NAME = "extract_disclosures_canonicalize"
 
@@ -132,6 +136,7 @@ def _apply_manual_mapping(item: dict, mapping: dict) -> tuple[list, list, int]:
             item["file_url"], original_row_index - (item.get("row_index_offset") or 0))
         record["known_issues"] = list(date_known_issues.get(str(original_row_index), []))
         errors.extend(_finish_dates(record, meta, original_row_index))
+        _redact(record)
         results.append(record)
 
     return results, errors, header_rows_dropped
@@ -175,6 +180,36 @@ def _rejoin_split_description(row: list, columns: dict) -> list:
                 and not recognise(str(row[col + 1])) and recognise(str(row[col + 2])):
             return [*row[:col], f"{row[col]} {row[col + 1]}", *row[col + 2:]]
     return row
+
+
+_REDACTIONS = read_json(Path(__file__).parent / "redactions.json")
+
+
+def _redact(record: dict) -> None:
+    """Remove a personal name listed in redactions.json, which holds no names itself."""
+    entry = _REDACTIONS.get(record["row_id"])
+    if entry:
+        record[entry["field"]] = None
+        record["known_issues"].append({
+            "field": entry["field"], "issue_type": "UnrecognizedRequesterType",
+            "raw_value": "[personal name redacted]"})
+
+
+def _column_rank(rows: list, header_row_idx: int, col_idx: int, field: str) -> tuple:
+    """Order columns that claim the same field: usable values first, then distinct values.
+
+    'TYPE' (Personal/Non-Personal) and 'CATEGORY' (Journalist, Business...) both map
+    to requester_type, and only the second says who asked.
+    """
+    usable = 0
+    if field in ("requester_type", "decision_status"):
+        for row in rows[header_row_idx + 1:]:
+            value = str(row[col_idx] or "") if row and col_idx < len(row) else ""
+            if field == "decision_status":
+                usable += canonicalize_status(value) is not None
+            else:
+                usable += canonicalize_requester_type(value) not in (None, "Personal", "Non-Personal")
+    return usable, _column_cardinality(rows, header_row_idx, col_idx)
 
 
 def _finish_dates(record: dict, meta: dict, original_row_index: int) -> list[dict]:
@@ -272,10 +307,10 @@ def canonicalize_file(item, column_swaps=None, column_mappings=None):
         existing = canonical_to_col_idx.get(canonical)
         if existing is None:
             canonical_to_col_idx[canonical] = col_idx
-        elif _column_cardinality(rows, header_row_idx, col_idx) > \
-                _column_cardinality(rows, header_row_idx, existing):
+        elif _column_rank(rows, header_row_idx, col_idx, canonical) > \
+                _column_rank(rows, header_row_idx, existing, canonical):
             # Collision (M1a): two headers claim the same canonical field. Keep the
-            # column with more distinct values; discard the constant/generic one.
+            # column with more usable values, then the one with more distinct values.
             # Ties keep the first-by-index column (stable, prior behaviour).
             canonical_to_col_idx[canonical] = col_idx
 
@@ -324,6 +359,12 @@ def canonicalize_file(item, column_swaps=None, column_mappings=None):
         if _is_repeated_header_row(row):
             header_rows_dropped += 1
             continue
+        # A withheld personal request: one sentence spread over the cells after the
+        # reference. Put it in the description and leave the other columns empty.
+        desc_col = canonical_to_col_idx.get("request_description")
+        if desc_col is not None and is_personal_placeholder(row):
+            row = [*row[:desc_col], "Request for Personal Information"]
+            row += [None] * (len(headers) - len(row))
 
         # Root Cause A: when a row is shorter than the header by exactly one cell,
         # restore the dropped spacer column so that all subsequent values align.
@@ -432,6 +473,7 @@ def canonicalize_file(item, column_swaps=None, column_mappings=None):
             item["file_url"], original_row_index - (item.get("row_index_offset") or 0))
         record["known_issues"] = list(date_known_issues.get(str(original_row_index), []))
         errors.extend(_finish_dates(record, meta, original_row_index))
+        _redact(record)
         if missing_columns:
             record["missing_columns"] = missing_columns
         results.append(record)
