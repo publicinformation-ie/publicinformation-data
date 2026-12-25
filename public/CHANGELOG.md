@@ -4,6 +4,13 @@ All notable changes to the Public Bodies dataset will be documented in this file
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
+## [motions 3.1.0] - 2026-12-25 (September to November 2026 minutes)
+
+Content change. `owl:versionInfo` stays 3.1.0: no schema change.
+
+### Added
+- 347 motions from 31 minutes files not published before (53,519 -> 53,866). No published motion is removed or changed.
+
 ## [documents 3.9.0] - 2026-12-23
 
 Additive (MINOR) bundle-contract change: `index.json` `version` 3.8.0 -> 3.9.0. No bundle, `bundle_sha256`, slug or existing field changes.
