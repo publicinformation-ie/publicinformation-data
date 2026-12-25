@@ -110,7 +110,7 @@ _SYNONYMS: dict[str, list[str]] = {
         'date receive',
     ],
     'decision_date': [
-        'decision date', 'due date', 'date issued', 'date released',
+        'decision date', 'date issued', 'date released',
         'date issued/dáta a eisíodh an cinneadh', 'decisiondate',
         'completion date', 'date of decision', 'date completed',
         'date of release', 'reply date', 'date of reply', 'date',
@@ -125,7 +125,6 @@ _SYNONYMS: dict[str, list[str]] = {
         'cinneadh eisithe/ decision issued',
         'cinneadh eisithe/decision made',      # Donegal compiled PDF (no spaces around /)
         'cinneadh eisithe/ decision made',     # Waterford 2025 (newline after / normalises to a space)
-        'decision due',
         # Leitrim and Fingal/DLR variants
         'date outcome',
         'dáta eisiúna',
@@ -223,6 +222,7 @@ _SYNONYMS: dict[str, list[str]] = {
         'request type: journalists, business/ interest groups, oireachtas/ public representatives, other',
     ],
     'decision_status': [
+        'date decision',    # Tipperary: can hold the outcome; name_bare_date() renames it when it holds dates
         'decision made', 'decision', 'status', 'decision/cinneadh',
         'dm decision', 'reason',
         'foi decision',
@@ -247,7 +247,7 @@ _SYNONYMS: dict[str, list[str]] = {
         'decision and exemption applied',
         # Irish-language and reversed variants (Fingal, DLR, Tipperary PDFs)
         'cinneadh',
-        'date decision',    # Tipperary PDFs: "Date Decision" is their decision outcome column, not a date
+           # Tipperary PDFs: "Date Decision" is their decision outcome column, not a date
         'decision type',
         'Cineál\nCinneadh/Decisio\nn Type',  # Fingal 2022 PDF: pdfplumber splits "Decision" across lines
         # Task 2: header-leakage values (multi-row PDF headers bleeding into data)

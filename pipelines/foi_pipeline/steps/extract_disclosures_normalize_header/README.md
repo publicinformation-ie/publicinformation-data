@@ -57,6 +57,8 @@ Same structure as input, with `rows` modified: the detected header row has null 
 | `override.json` | Manual overrides (never overwritten) |
 | `pipeline-status.json` | Execution metadata |
 
+A column headed only "Date" is renamed from its neighbours: it is the date received when the log also names a decision date, and the decision date when it follows the date received or the decision. If the log does not settle it, the column is left out and logged as `AmbiguousDateColumn`. A "Due Date" is never used as a decision date.
+
 ## Header Overrides
 
 `header_overrides.json` holds one entry per file. Each has a `reason` and an `action`:

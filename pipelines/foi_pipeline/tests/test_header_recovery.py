@@ -207,3 +207,85 @@ def test_numeric_status_is_flagged():
     process_records({"results": [{"decision_status": 36}]}, out, errors)
     assert out[0]["decision_status"] == "36"
     assert out[0]["known_issues"][0]["issue_type"] == errors[0]["error_type"] == "UnrecognizedDecisionStatus"
+
+
+def test_personal_request_spread_over_columns_is_kept():
+    item = _item([["Reference", "Description", "Requester Type", "Decision", "Decision Date"],
+                  ["16/109", "Request", "For", "Personal", "Information"]])
+    item, _ = process_file(item, Path("."))
+    record = canonicalize_file(item)[0][0]
+    assert (record["foi_reference_id"], record["request_description"], record["requester_type"]) == (
+        "16/109", "Request for Personal Information", None)
+
+
+def test_listed_name_is_redacted(monkeypatch):
+    from steps.extract_disclosures_canonicalize import process as step
+    item = _item([["Reference", "Description", "Requester Type"], ["R/1", "a", "A Name"]])
+    row_id = canonicalize_file(item)[0][0]["row_id"]
+    monkeypatch.setattr(step, "_REDACTIONS", {row_id: {"field": "requester_type"}})
+    record = canonicalize_file(item)[0][0]
+    assert record["requester_type"] is None
+    assert "A Name" not in str(record)
+
+
+@pytest.mark.parametrize("raw,expected", [
+    ("Part/Granted", "Part-Granted"),
+    ("Part\u2010granted s37", "Part-Granted"),
+    ("Granted in part. Section 37(1).", "Part-Granted"),
+    ("Partly Released", "Part-Granted"),
+    ("Part Granted Part Refused under Section 15 (1) (a) of the Act", "Part-Granted"),
+    ("Refused Schedule 1, Part 1(q)", "Refused"),
+    ("Refused (insufficient particulars)", "Refused"),
+    ("Granted in full", "Granted"),
+])
+def test_partial_grants_are_not_published_as_full_grants(raw, expected):
+    assert canonicalize_status(raw) == expected
+
+
+def _named(headers):
+    from steps.extract_disclosures_normalize_header.process import name_bare_date
+    item, error = name_bare_date(_item([headers, ["x"] * len(headers)]))
+    return item["rows"][0], error and error["error_type"]
+
+
+def test_a_column_headed_date_is_named_from_its_neighbours():
+    assert _named(["Ref", "Date", "Decision", "Date of Decision"])[0][1] == "Date Received"
+    assert _named(["Date of Request", "Decision", "Date"]) == (["Date of Request", "Decision", "Date"], None)
+    assert _named(["Ref", "Decision", "Date"]) == (["Ref", "Decision", "Date"], None)
+    header, error = _named(["Date", "Case ID", "Request", "Decision"])
+    assert canonicalize_header(header[0]) is None and error == "AmbiguousDateColumn"
+
+
+def test_due_date_is_never_a_decision_date():
+    assert canonicalize_header("Due Date") is None
+    assert canonicalize_header("Decision due") is None
+
+
+@pytest.mark.parametrize("cell,expected", [("29/06/2026", "decision_date"), ("Refused", "decision_status")])
+def test_date_decision_is_named_from_its_values(cell, expected):
+    from steps.extract_disclosures_normalize_header.process import name_bare_date
+    item, _ = name_bare_date(_item([["Ref", "Date Decision"], ["R/1", cell]]))
+    assert canonicalize_header(item["rows"][0][1]) == expected
+
+
+def test_requester_category_beats_personal_or_non_personal():
+    item = _item([["Reference", "Description", "TYPE", "CATEGORY"],
+                  ["R/1", "a", "NON PERS", "OTHERS"], ["R/2", "b", "PERS", "OTHERS"]])
+    assert canonicalize_file(item)[0][0]["requester_type"] == "OTHERS"
+
+
+@pytest.mark.parametrize("raw,expected", [
+    ("Refusal - non personal", "Refused"),
+    ("Grant - Personal", "Granted"),
+    ("Personal", "Personal"),
+    ("Not granted", "Refused"),
+    ("Not granted – request handled outside of FOI", "Handled outside of FOI"),
+    ("P a r t - G r a n t e d", "Part-Granted"),
+    ("P a r t G r a n t e d", "Part-Granted"),
+    ("Granted – personal details removed.", "Granted"),
+    # Two outcomes in one cell are left for a reviewer
+    ("Refused (a) Granted (b)", None),
+    ("Part Grant / Part Transferred", None),
+])
+def test_outcome_words_are_read_in_context(raw, expected):
+    assert canonicalize_status(raw) == expected

@@ -85,6 +85,10 @@ Each entry maps a `file_url` to an object with:
 
 Prefer `header_overrides.json` in `extract_disclosures_normalize_header`, which corrects the header before dates are parsed.
 
+## Redactions
+
+`redactions.json` lists fields that hold a personal name, keyed by `row_id`. The field is emptied and flagged in `known_issues`. Never write the name in that file.
+
 ## Notable files
 
 - `column_map.py` — the synonym dictionary and `canonicalize_headers()` function.
