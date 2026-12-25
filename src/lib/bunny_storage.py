@@ -166,17 +166,27 @@ class BunnyStorage(_BunnyClient):
 
 
 class BunnyCdn(_BunnyClient):
-    """Bunny CDN purge API. `opener` and `sleep` are injectable for tests."""
+    """Bunny CDN purge API. `opener` and `sleep` are injectable for tests.
+
+    Bunny allows a burst of single-URL purges, then refills the allowance slowly
+    and answers 429. After BURST purges each one waits PACE_SECONDS first.
+    """
+    BURST = 100
+    PACE_SECONDS = 0.25
 
     def __init__(self, key, opener=None, sleep=time.sleep):
         if not key:
             raise self.error_class("BUNNY_PURGE_KEY must be set")
         super().__init__(key, opener=opener, sleep=sleep)
+        self._purges = 0
 
     def __repr__(self):
         return f"{type(self).__name__}()"
 
     def purge(self, url):
+        self._purges += 1
+        if self._purges > self.BURST:
+            self._sleep(self.PACE_SECONDS)
         encoded = urllib.parse.quote(url, safe="")
         request_url = f"{BUNNY_PURGE_HOST}/purge?url={encoded}&async=false"
         status, _ = self._request_url("purge", "POST", request_url, url)
