@@ -1,11 +1,15 @@
 """Manifest parsing and execution for publishing the built site tree."""
 import hashlib
+import http.client
 import json
 import os
 import re
 import sys
 import threading
+import time
+import urllib.error
 import urllib.parse
+import urllib.request
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from dataclasses import dataclass, field
 from datetime import datetime, timezone
@@ -17,6 +21,12 @@ MANIFEST_VERSION = 1
 OBJECT_ID_RE = re.compile(r"(?:[0-9a-f]{40}|[0-9a-f]{64})")
 SHA256_RE = re.compile(r"[0-9a-f]{64}")
 DEFAULT_SITE_BASE_URL = "https://data.publicinformation.ie"
+# Each changed file is purged by its own URL. A single folder purge left old
+# copies being served until they expired, so it is only used above this limit.
+MAX_EXACT_PURGES = 1000
+LIVE_CHECK_FILES = 20
+LIVE_CHECK_MAX_BYTES = 5_000_000
+LIVE_CHECK_WAITS = (5, 15, 30)
 
 
 class ManifestError(Exception):
@@ -299,8 +309,8 @@ def _purge_entries(base_url, part, paths):
             if dir_url not in seen:
                 seen.add(dir_url)
                 entries.append((dir_url, path))
-    if len(entries) > 50:
-        wildcard = f"{base_url}/documents/" if part == "documents" else f"{base_url}/"
+    if len(entries) > MAX_EXACT_PURGES:
+        wildcard = f"{base_url}/documents/*" if part == "documents" else f"{base_url}/*"
         label = paths[0] if paths else part
         return [(wildcard, label)]
     return entries
@@ -308,6 +318,69 @@ def _purge_entries(base_url, part, paths):
 
 def purge_urls(base_url, part, paths):
     return [url for url, _ in _purge_entries(base_url, part, paths)]
+
+
+class LiveSite:
+    """Reads published files the way a visitor does. `opener` is injectable."""
+
+    def __init__(self, opener=None):
+        self._open = opener or urllib.request.urlopen
+
+    def fetch(self, url):
+        """Return the body, or None when the site has no such file."""
+        req = urllib.request.Request(url, headers={"User-Agent": "deploy-check"})
+        try:
+            with self._open(req, timeout=60) as resp:
+                return resp.read()
+        except urllib.error.HTTPError as exc:
+            status = exc.code
+            exc.close()
+            if status == 404:
+                return None
+            raise
+
+
+def _spread(items, limit):
+    if len(items) <= limit:
+        return list(items)
+    return [items[i * len(items) // limit] for i in range(limit)]
+
+
+def _live_sample(part_plan):
+    """Map a sample of changed paths to the hash they should have, None if deleted."""
+    small = [f for f in part_plan.uploads if f.size <= LIVE_CHECK_MAX_BYTES]
+    sample: dict[str, str | None] = {
+        f.path: f.sha256 for f in _spread(small, LIVE_CHECK_FILES)}
+    sample.update(dict.fromkeys(_spread(part_plan.deletes, LIVE_CHECK_FILES)))
+    return sample
+
+
+def _fetch_sample(live, base_url, paths):
+    """Return {path: hash, or None when missing}; a failed request has no entry."""
+    found: dict[str, str | None] = {}
+    for path in paths:
+        try:
+            body = live.fetch(f"{base_url}/{_encode_site_path(path)}")
+        except (OSError, http.client.HTTPException):
+            continue
+        found[path] = None if body is None else hashlib.sha256(body).hexdigest()
+    return found
+
+
+def _check_live(live, base_url, expected, sleep):
+    """Return {path: problem} for sampled paths that are still not current."""
+    waiting = dict(expected)
+    for wait in (*LIVE_CHECK_WAITS, None):
+        found = _fetch_sample(live, base_url, waiting)
+        waiting = {
+            path: digest for path, digest in waiting.items()
+            if path not in found or found[path] != digest}
+        if not waiting or wait is None:
+            break
+        sleep(wait)
+    return {
+        path: "old copy still served" if path in found else "request failed"
+        for path in waiting}
 
 
 def _utc_now():
@@ -419,7 +492,7 @@ def _upload_batch(zone, root, batch, workers):
 
 
 def publish(plan, zones, *, purger=None, clock=None, workers=8, base_url=None,
-            emit=print, warn=None):
+            emit=print, warn=None, live=None, sleep=time.sleep):
     if workers < 1:
         raise PublishError("workers must be at least 1")
     if plan.refusals:
@@ -444,6 +517,7 @@ def publish(plan, zones, *, purger=None, clock=None, workers=8, base_url=None,
     deleted = 0
     failed_deletions = 0
     unchanged = 0
+    live_problems: dict[str, str] = {}
     for part_plan in plan.parts:
         part = part_plan.part
         zone = zones[part]
@@ -479,6 +553,12 @@ def publish(plan, zones, *, purger=None, clock=None, workers=8, base_url=None,
             pending=(new_commit, pending_paths))
         _put_manifest(zone, part, pending_data)
         emit(f"{part}: pending manifest saved ({len(pending_paths)} paths)")
+
+        live_expected: dict[str, str | None] = {}
+        if live is not None and base is not None:
+            live_expected = _live_sample(part_plan)
+            # Put the old copies in the cache, so the later check proves the purge.
+            _fetch_sample(live, base, live_expected)
 
         for batch in part_plan.batches:
             _upload_batch(zone, plan.root, batch, workers)
@@ -525,6 +605,14 @@ def publish(plan, zones, *, purger=None, clock=None, workers=8, base_url=None,
         _put_manifest(zone, part, data)
         emit(f"{part}: final manifest saved ({len(final_files)} files)")
 
+        for path in failed_delete_paths:
+            live_expected.pop(path, None)
+        if live_expected and live is not None and base is not None:
+            problems = _check_live(live, base, live_expected, sleep)
+            live_problems.update(problems)
+            if not problems:
+                emit(f"{part}: live check: {len(live_expected)} changed files are current")
+
         uploaded += len(part_plan.uploads)
         deleted += len(successful_deletes)
         failed_deletions += len(failed_delete_paths)
@@ -532,6 +620,11 @@ def publish(plan, zones, *, purger=None, clock=None, workers=8, base_url=None,
     emit(
         f"summary: uploaded {uploaded}, deleted {deleted}, "
         f"failed deletions {failed_deletions}, unchanged {unchanged}")
+    if live_problems:
+        detail = "; ".join(f"{why}: {path}" for path, why in sorted(live_problems.items()))
+        raise PublishError(
+            "published, but the live check failed (cached copies expire after about "
+            f"10 minutes; purge the zone in Bunny to clear them now): {detail}")
     return PublishSummary(
         uploaded=uploaded, deleted=deleted,
         failed_deletions=failed_deletions, unchanged=unchanged)

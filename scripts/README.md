@@ -322,6 +322,10 @@ A run plans first and writes nothing to a zone until the plan has no refusals. B
 
 Without `--dry-run`, each selected part is published in turn; `all` publishes `documents` before `data`. For each part the script writes a pending manifest, uploads in batches (plain files first, then index and manifest files deepest folder first, `llms.txt` last), purges the uploaded URLs, deletes paths that are no longer in the checkout, purges those URLs, and writes the final manifest.
 
+Each changed file is purged by its own URL, about four a second after the first 100, because one purge of the whole folder left old copies being served until they expired. Above 1,000 URLs the script falls back to a single wildcard purge.
+
+After each part it fetches up to 20 changed files (5 MB or smaller) and up to 20 deleted ones from the live site, and compares them with what was published. It fetches the same files before uploading, so that old copies are in the cache and the check tests the purge. If an old copy is still served after about 50 seconds of retries, the run exits 1 and names it. The new files are already published by then, so running the command again does not help: wait for the copies to expire (about 10 minutes) or purge the pull zone in Bunny. The check sees only the CDN location nearest to the machine that runs it.
+
 If a run fails (exit 1) or is interrupted (exit 130), run the same command again: the pending manifest marks its paths as having unknown content, so the next run uploads every path listed as pending again (not only the ones not yet uploaded) and retries pending deletions. A deletion that fails prints a warning and leaves the file in place; the manifest keeps it, so the next run tries the deletion again (the run still exits 0).
 
 It runs on any machine from a git checkout (no CI or GitHub credentials are needed) and needs full git history: a commit recorded in the manifest that is not in the clone is refused.

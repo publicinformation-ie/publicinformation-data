@@ -19,6 +19,7 @@ from src.lib import site_files  # noqa: E402
 from src.lib.bunny_storage import BunnyCdn, BunnyStorage, StorageError  # noqa: E402
 from src.lib.site_publish import (  # noqa: E402
     DeploymentPlan,
+    LiveSite,
     LocalFile,
     MANIFEST_PATH,
     PartPlan,
@@ -442,6 +443,7 @@ def main(argv=None, *, env=None, builders=None,
     args = ap.parse_args(argv)
     env = os.environ if env is None else env
     purger = None
+    live = None
     base_url = None
     try:
         parts = selected_parts(args.part)
@@ -458,6 +460,7 @@ def main(argv=None, *, env=None, builders=None,
             if not args.dry_run:
                 base_url = site_base_url(env)
                 purger = BunnyCdn(env["BUNNY_PURGE_KEY"], opener=opener)
+                live = LiveSite(opener=opener)
         zones = make_zones(args.target, parts, env, opener)
         plan = plan_deployment(
             Path(args.root), parts, zones,
@@ -485,7 +488,7 @@ def main(argv=None, *, env=None, builders=None,
     try:
         publish(
             plan, zones, purger=purger, clock=clock, workers=args.workers,
-            base_url=base_url, emit=print)
+            base_url=base_url, emit=print, live=live)
     except KeyboardInterrupt:
         print("publish interrupted; run the command again to repair the site",
               file=sys.stderr)
