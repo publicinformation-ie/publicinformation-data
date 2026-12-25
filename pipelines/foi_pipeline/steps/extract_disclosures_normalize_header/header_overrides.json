@@ -948,6 +948,31 @@
       "Decision Date"
     ]
   },
+  "https://www.ihrec.ie/downloads/Freedom-of-Information-Disclosure-Log-Q3-2024.pdf": {
+    "action": "replace",
+    "reason": "The header is printed over three rows.",
+    "headers": [
+      "Reference Number",
+      "Date Received",
+      "Decision Date",
+      "Personal/Non-Personal",
+      "Description",
+      "Requester Type",
+      "Decision"
+    ]
+  },
+  "https://a.storyblok.com/f/46384/x/ac3c8cd7ee/foi-disclosure-log-2018-2020.pdf": {
+    "action": "replace",
+    "reason": "The header is printed over two rows (\"Date\" / \"Request Received\").",
+    "headers": [
+      "Date Received",
+      "Reference Number",
+      "Description",
+      "Requester Type",
+      "Decision Date",
+      "Decision"
+    ]
+  },
   "https://www.galwaycity.ie/sites/default/files/2025-04/Tuairisc%20Nochta%20-%20Disclosure%20Log%202020.xlsx": {
     "action": "keep_ids",
     "reason": "Rows once swallowed by the header are back. Requests that were already published keep their ids.",

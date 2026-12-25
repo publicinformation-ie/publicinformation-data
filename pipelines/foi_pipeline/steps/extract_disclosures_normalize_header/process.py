@@ -100,7 +100,7 @@ _BARE_DATE = ("date", "dáta")
 def name_bare_date(item: dict) -> tuple[dict, dict | None]:
     """Rename a column headed only 'Date' to say which date it holds.
 
-    With a named decision date and no date received, it is the date received. After
+    With a named decision date and no date received, or as the first column, it is the date received. After
     the date received, or straight after the decision, it is the decision date.
     Otherwise the log does not say: rename it to a header nothing maps, and log it.
     """
@@ -121,7 +121,9 @@ def name_bare_date(item: dict) -> tuple[dict, dict | None]:
     if "date_received" in fields:
         return item, None
     error = None
-    if "decision_date" in fields:
+    # A log lists requests as they arrive, so a leading date column is the date received
+    # (confirmed by the maintainer from the Tailte Éireann, RTÉ and HEA logs).
+    if "decision_date" in fields or not any(labels[:bare[0]]):
         name = "Date Received"
     elif bare[0] and fields[bare[0] - 1] == "decision_status":
         return item, None

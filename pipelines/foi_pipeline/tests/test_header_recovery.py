@@ -252,8 +252,10 @@ def test_a_column_headed_date_is_named_from_its_neighbours():
     assert _named(["Ref", "Date", "Decision", "Date of Decision"])[0][1] == "Date Received"
     assert _named(["Date of Request", "Decision", "Date"]) == (["Date of Request", "Decision", "Date"], None)
     assert _named(["Ref", "Decision", "Date"]) == (["Ref", "Decision", "Date"], None)
-    header, error = _named(["Date", "Case ID", "Request", "Decision"])
-    assert canonicalize_header(header[0]) is None and error == "AmbiguousDateColumn"
+    assert _named(["Date", "Case ID", "Request", "Decision"]) == (["Date Received", "Case ID", "Request", "Decision"], None)
+    assert _named([None, "Date", "Reference", "Decision"])[0][1] == "Date Received"
+    header, error = _named(["Case ID", "Request", "Date", "Decision"])
+    assert canonicalize_header(header[2]) is None and error == "AmbiguousDateColumn"
 
 
 def test_due_date_is_never_a_decision_date():
