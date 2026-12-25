@@ -61,7 +61,7 @@ def test_result_is_stable_once_the_new_motions_are_published():
 
 def test_new_upload_of_a_published_document_is_left_out():
     dup = {"context": {"file_url": "https://x.ie/a.pdf", "kept_file_url": "https://x.ie/a_0.pdf"}}
-    new = motion(1, url="https://x.ie/a_0.pdf", text="Entirely different words here now")
+    new = motion(1, url="https://x.ie/a_0.pdf", text="That the council repair the road at Main Street!")
     records, _, meta = keep([motion(1)], [new], duplicates=[dup])
     assert records == [motion(1)]
     assert meta["left_out"] == {"CopyOfPublishedDocument": 1}
@@ -149,3 +149,67 @@ def test_lfs_pointer_is_fatal(repo):
     git(repo, "commit", "-qam", "pointer")
     with pytest.raises(ValueError, match="git lfs pull"):
         load_published(repo)
+
+
+def error_types(errors):
+    return [e["error_type"] for e in errors]
+
+
+def test_new_meeting_in_a_published_file_is_logged_not_published():
+    new = motion(1, meeting="kerry/2026-11-16", text="That the library open on Sundays")
+    records, errors, meta = keep([motion(1)], [new])
+    assert records == [motion(1)]
+    assert error_types(errors) == ["UnpublishedMeetingInPublishedFile"]
+    assert meta["left_out"] == {"UnpublishedMeetingInPublishedFile": 1}
+
+
+def test_changed_committee_slug_on_a_published_date_is_not_a_new_meeting():
+    renamed = motion(1, meeting="kerry/new-slug/2024-07-08")
+    assert keep([motion(1, meeting="kerry/old-slug/2024-07-08")], [renamed])[1] == []
+
+
+@pytest.mark.parametrize("held,error_type", [
+    (motion(2, text="Housing report"), "CommitteeMotionNotConfirmed"),
+    (motion(2, text="That Oâ€™Shea Road be repaired"), "GarbledText"),
+    (motion(2, text="That the library open every Sunday afternoon"), "RepeatedMotion"),
+])
+def test_held_motion_stays_logged_once_its_file_is_published(held, error_type):
+    if error_type == "CommitteeMotionNotConfirmed":
+        held = {**held, "meeting_type": "committee"}
+    other = motion(3, url="https://x.ie/b.pdf", text="That the library open every Sunday afternoon.")
+    published = [motion(1), other]
+    records, errors, meta = keep(published, [motion(1), held, other])
+    assert records == published
+    assert error_types(errors) == [error_type]
+    assert meta["left_out"] == {error_type: 1}
+
+
+def test_held_checks_skip_a_published_file_whose_extraction_changed():
+    reworded = motion(1, text="Housing report", meeting_type="committee")
+    assert keep([motion(1)], [reworded])[1] == []
+
+
+def test_identical_text_from_another_copy_is_already_published_without_error():
+    new = motion(1, url="https://x.ie/b.pdf")
+    records, errors, meta = keep([motion(1)], [new])
+    assert records == [motion(1)]
+    assert errors == []
+    assert meta["left_out"] == {"AlreadyPublished": 1}
+
+
+def copy_of_a(*canonical):
+    dup = {"context": {"file_url": "https://x.ie/a.pdf", "kept_file_url": "https://x.ie/a_0.pdf"}}
+    return keep([motion(1)], list(canonical), duplicates=[dup])
+
+
+def test_unmatched_motion_in_a_copy_is_logged_not_published():
+    new = motion(2, url="https://x.ie/a_0.pdf", text="That a memorial plaque be erected")
+    records, errors, meta = copy_of_a(new)
+    assert records == [motion(1)]
+    assert error_types(errors) == ["UnmatchedMotionInCopy"]
+    assert meta["left_out"] == {"UnmatchedMotionInCopy": 1}
+
+
+def test_other_meeting_in_a_copy_is_added():
+    new = motion(1, url="https://x.ie/a_0.pdf", meeting="kerry/2026-11-16")
+    assert copy_of_a(new)[0] == [motion(1), new]

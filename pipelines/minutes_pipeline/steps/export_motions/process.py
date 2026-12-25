@@ -65,6 +65,17 @@ def write_per_authority(grouped, out_dir):
     return written
 
 
+def remove_held_back_files(out_dir, held_back):
+    """Delete the per-authority files whose motions are now all held back.
+
+    A file that is only absent from the input is left alone."""
+    for path in sorted(Path(out_dir).glob("*.json")):
+        motions = read_json(path).get("motions")
+        if motions and not drop_held_back(motions, held_back)[0]:
+            path.unlink()
+            print(f"Removed held back file {path}", file=sys.stderr)
+
+
 def build_index(grouped):
     return {"authorities": sorted(grouped.keys())}
 
@@ -112,6 +123,7 @@ def main():
     repo_root = step_dir.parent.parent.parent.parent
     public_motions = repo_root / "public" / "motions"
     written = write_per_authority(grouped, public_motions)
+    remove_held_back_files(public_motions, held_back)
     write_json(public_motions / "index.json", build_index(grouped))
 
     print(f"Wrote {len(motions)} motions across {len(written)} authorities to "

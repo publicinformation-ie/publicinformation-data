@@ -41,6 +41,7 @@ PUBLIC_DIR = REPO_ROOT / "public"
 OUTPUT_DIR = "public/v3.1.0/motions"
 LATEST_DIR = "public/latest/motions"
 TTL_PATH = "public/catalog/dataset-motions.ttl"
+HELD_BACK_PATH = "pipelines/minutes_pipeline/steps/export_motions/held_back.json"
 # Per-body and per-municipal-district CSV splits. Committed as ordinary git
 # (see .gitattributes), written to latest/ only, like the FOI per-body files.
 SPLIT_ROOT = Path(LATEST_DIR)
@@ -264,6 +265,24 @@ def stale_split_files(generated, root=SPLIT_ROOT):
     return sorted(stale)
 
 
+def check_no_body_missing(rows, body_slug_lookup, root=SPLIT_ROOT):
+    """Abort before writing if a published body is absent from the export.
+
+    Publishing deletes the CSVs that the export does not produce. A body listed
+    in held_back.json is absent on purpose."""
+    held_path = Path(HELD_BACK_PATH)
+    held = json.loads(held_path.read_text()).get("bodies", {}) if held_path.is_file() else {}
+    present = {row["public_body"].rsplit("/", 1)[-1] for row in rows}
+    present |= {body_slug_lookup.get(int(body_id)) for body_id in held}
+    missing = sorted(p.stem for p in (Path(root) / "bodies").glob("*.csv") if p.stem not in present)
+    if missing:
+        raise ValueError(
+            f"The export has no motions for published bodies: {', '.join(missing)}. "
+            "Publishing would delete their files. Run the minutes pipeline from "
+            "keep_published_motions without --public-body, or add a body that must "
+            f"be removed to {HELD_BACK_PATH}.")
+
+
 def copy_to_latest():
     """Copy the committed metadata and README into latest/.
 
@@ -323,6 +342,7 @@ def main():
     check_no_empty_strings(records)
 
     fieldnames, rows = transform_to_csv_rows(records)
+    check_no_body_missing(rows, body_slug_lookup, root=Path(SPLIT_ROOT))
     changed = publish_splits(
         fieldnames, rows, ttl_path=Path(TTL_PATH), split_root=Path(SPLIT_ROOT))
     from scripts.build_motions_combined import build

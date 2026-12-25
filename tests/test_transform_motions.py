@@ -671,3 +671,36 @@ def test_rerun_after_failed_build_keeps_first_run_modified_date(tmp_path, monkey
     assert '"2026-03-01"' in ttl_text
     assert '"2026-03-02"' not in ttl_text
     assert (fixture["versioned"] / "motions.csv").is_file()
+
+
+def _two_body_fixture(tmp_path, monkeypatch, held):
+    a = _main_motion("a-council/2026-01-01/m001")
+    b = _main_motion("b-council/2026-01-01/m001", body_id=2,
+                     public_body_slug="b-council", public_body_name="Council B")
+    fixture = _setup_main_fixture(tmp_path, monkeypatch, [a, b])
+    (tmp_path / "pipelines/foi_pipeline/steps/db_upload/slug_seed.json").write_text(
+        json.dumps({"1": "a-council", "2": "b-council"}))
+    (tmp_path / "pipelines/foi_pipeline/steps/find_public_bodies/output.json").write_text(
+        json.dumps({"public_bodies": [{"public_body_id": 1, "name": "Council A"},
+                                      {"public_body_id": 2, "name": "Council B"}]}))
+    held_path = tmp_path / "held_back.json"
+    held_path.write_text(json.dumps({"bodies": held}))
+    monkeypatch.setattr(transform, "HELD_BACK_PATH", str(held_path))
+    transform.main()
+    _write_export(fixture["export"], [a])
+    return fixture
+
+
+def test_main_refuses_an_export_that_lacks_a_published_body(tmp_path, monkeypatch):
+    fixture = _two_body_fixture(tmp_path, monkeypatch, {})
+    before = {p: p.read_bytes() for p in fixture["public"].rglob("*") if p.is_file()}
+    with pytest.raises(ValueError, match="b-council.*without --public-body.*held_back.json"):
+        transform.main()
+    assert {p: p.read_bytes() for p in fixture["public"].rglob("*") if p.is_file()} == before
+
+
+def test_main_removes_the_files_of_a_held_back_body(tmp_path, monkeypatch):
+    fixture = _two_body_fixture(tmp_path, monkeypatch, {"2": {}})
+    transform.main()
+    assert not (fixture["latest"] / "bodies/b-council.csv").exists()
+    assert (fixture["latest"] / "bodies/a-council.csv").exists()

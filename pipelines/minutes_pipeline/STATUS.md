@@ -81,7 +81,8 @@ uv run python pipelines/minutes_pipeline/process.py pipelines/minutes_pipeline \
 **Publish path (updated 2026-12-25):** the pipeline step `keep_published_motions` now does
 the assembly described here. It keeps the published motions and adds motions from
 never-published files, so a normal run through `export_motions` followed by
-`scripts/transform_motions.py` is safe to publish after review. Before that date the
+`scripts/transform_motions.py` is safe to publish after review. Its
+`errors.json` lists the motions held for a person to check (148 on 2026-12-25). Before that date the
 assembly was a script in `.cache/`, and a normal run would have changed about 1,400
 published motions.
 
