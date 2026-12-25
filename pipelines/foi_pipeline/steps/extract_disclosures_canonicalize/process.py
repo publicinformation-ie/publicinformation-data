@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 import argparse
+import re
 import sys
 from datetime import datetime, timezone
 from pathlib import Path
@@ -12,9 +13,15 @@ from lib.column_map import (
     canonicalize_header,
     canonicalize_headers,
     compute_row_id,
+    is_repeated_header_row,
 )
+from lib.requester_type_map import canonicalize_requester_type
+from lib.status_map import canonicalize_status
+from steps.extract_disclosures_normalize_rows.process import SKIP_DATE_VALUES, normalize_date_value
 
 STEP_NAME = "extract_disclosures_canonicalize"
+
+_ISO_DATE_RE = re.compile(r"\d{4}-\d{2}-\d{2}")
 
 
 def load_column_swaps(step_dir: Path) -> dict[str, list[tuple[str, str]]]:
@@ -121,8 +128,10 @@ def _apply_manual_mapping(item: dict, mapping: dict) -> tuple[list, list, int]:
                 },
             })
             continue
-        record["row_id"] = compute_row_id(item["file_url"], original_row_index)
+        record["row_id"] = compute_row_id(
+            item["file_url"], original_row_index - (item.get("row_index_offset") or 0))
         record["known_issues"] = list(date_known_issues.get(str(original_row_index), []))
+        errors.extend(_finish_dates(record, meta, original_row_index))
         results.append(record)
 
     return results, errors, header_rows_dropped
@@ -130,9 +139,11 @@ def _apply_manual_mapping(item: dict, mapping: dict) -> tuple[list, list, int]:
 
 def _is_not_a_reference(value) -> bool:
     """True for text that cannot be a reference: no digit, or eight or more
-    words. Real references with notes run to six words; description fragments
-    that land in the reference column run longer."""
-    text = str(value)
+    words, or a date at the start. Real references with notes run to six words;
+    description fragments that land in the reference column run longer."""
+    text = str(value).strip()
+    if re.match(r"\d{1,2}/\d{1,2}/\d{4}\b", text):
+        return True
     return not any(c.isdigit() for c in text) or len(text.split()) >= 8
 
 
@@ -145,24 +156,59 @@ def is_header_row(row: dict, threshold: int = 2) -> bool:
     return matches >= threshold
 
 
-def _is_repeated_header_row(row: list, threshold: int = 2) -> bool:
-    """Return True if 2+ raw cells in an extracted row match known column header
-    synonyms.
+# Must run before any length-based branch in canonicalize_file()'s row loop: a
+# reprinted header can also be one cell short or long, and realigning it would
+# turn it into a fabricated record.
+_is_repeated_header_row = is_repeated_header_row
 
-    Mirrors is_header_row(), but operates on the raw row list before any
-    canonical-field mapping or length-based realignment runs. Repeated header
-    rows from page breaks in multi-page PDF tables can be hit by the same
-    multi-line text-wrap artifact that produces RowLengthMismatch overflow —
-    that can also land a repeated header at exactly len(headers)-1 or
-    len(headers)+1, where Root Cause A/B would otherwise silently "correct" it
-    into a fabricated data record instead of dropping it. Must run before any
-    length-based branch in canonicalize_file()'s row loop.
+
+def _rejoin_split_description(row: list, columns: dict) -> list:
+    """Rejoin a description broken over two cells in a row with one cell too many.
+
+    Only when the break is certain: the next column is a requester type or a
+    status, the cell sitting under it is not one, and the cell after that is.
     """
-    matches = sum(
-        1 for cell in row
-        if cell and canonicalize_header(str(cell)) is not None
-    )
-    return matches >= threshold
+    col = columns.get("request_description")
+    checks = {"requester_type": canonicalize_requester_type, "decision_status": canonicalize_status}
+    for field, recognise in checks.items():
+        if col is not None and columns.get(field) == col + 1 \
+                and not recognise(str(row[col + 1])) and recognise(str(row[col + 2])):
+            return [*row[:col], f"{row[col]} {row[col + 1]}", *row[col + 2:]]
+    return row
+
+
+def _finish_dates(record: dict, meta: dict, original_row_index: int) -> list[dict]:
+    """Bring dates the previous step could not reach to ISO form.
+
+    extract_disclosures_normalize_rows only touches rows that line up with the
+    header, and only columns whose header it recognises. Rows realigned here, and
+    files with a manual column mapping, still carry raw dates. A value that holds
+    no full date is emptied and logged, with the raw text kept in known_issues.
+    """
+    errors = []
+    for field in ("date_received", "decision_date"):
+        raw = record.get(field)
+        if raw in (None, "") or _ISO_DATE_RE.fullmatch(str(raw)):
+            continue
+        record[field] = normalize_date_value(str(raw))
+        if record[field] is not None or str(raw).strip().lower() in SKIP_DATE_VALUES:
+            continue
+        error_type = "UnparseableDate" if any(c.isdigit() for c in str(raw)) else "TextInDateColumn"
+        if any(i["field"] == field for i in record["known_issues"]):
+            continue
+        errors.append({
+            "error_type": error_type,
+            "error_message": f"{field} holds no full date; left empty",
+            "context": {
+                "file_url": meta["file_url"],
+                "public_body_id": meta["public_body_id"],
+                "original_row_index": original_row_index,
+                "raw_value": raw,
+            },
+        })
+        record["known_issues"].append(
+            {"field": field, "issue_type": error_type, "raw_value": str(raw)})
+    return errors
 
 
 def _is_column_letter_row(row: list) -> bool:
@@ -293,6 +339,8 @@ def canonicalize_file(item, column_swaps=None, column_mappings=None):
                     row = list(row)
                     del row[_extra_idx]
                     break
+            else:
+                row = _rejoin_split_description(row, canonical_to_col_idx)
         elif len(row) > len(headers) + 1:
             non_blank = [cell for cell in row if cell not in (None, "")]
             if len(non_blank) == len(headers):
@@ -349,7 +397,7 @@ def canonicalize_file(item, column_swaps=None, column_mappings=None):
             errors.append({
                 "error_type": "InvalidReferenceValue",
                 "error_message": (
-                    "Reference cell has no digit or reads as prose; "
+                    "Reference cell has no digit, or holds prose or a date; "
                     "foi_reference_id left empty"
                 ),
                 "context": {
@@ -380,8 +428,10 @@ def canonicalize_file(item, column_swaps=None, column_mappings=None):
         if req_desc and isinstance(req_desc, str) and req_desc.strip().lower() == "request":
             continue
 
-        record["row_id"] = compute_row_id(item["file_url"], original_row_index)
+        record["row_id"] = compute_row_id(
+            item["file_url"], original_row_index - (item.get("row_index_offset") or 0))
         record["known_issues"] = list(date_known_issues.get(str(original_row_index), []))
+        errors.extend(_finish_dates(record, meta, original_row_index))
         if missing_columns:
             record["missing_columns"] = missing_columns
         results.append(record)

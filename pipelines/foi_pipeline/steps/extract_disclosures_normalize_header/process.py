@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 import argparse
 import sys
+from collections import Counter
 from pathlib import Path
 
 from lib.cli_utils import add_common_args, filter_by_public_body
@@ -10,9 +11,50 @@ from lib.file_utils import read_json, write_json, write_status, IncrementalWrite
 STEP_NAME = "extract_disclosures_normalize_header"
 
 
+def _error(item, error_type, message):
+    return {
+        "error_type": error_type,
+        "error_message": message,
+        "context": {"file_url": item["file_url"], "public_body_id": item.get("public_body_id")},
+    }
+
+
+def apply_header_override(item, override):
+    """Apply one header_overrides.json entry. Returns (item, error or None).
+
+    insert:   the file has no header row; add one above the first request.
+    replace:  the printed header is wrong or ambiguous; swap it.
+    exclude:  the file is not a disclosure log.
+    keep_ids: rows once lost into the header are back; shift row numbering so
+              requests that were already published keep their ids.
+    """
+    action = override["action"]
+    if action == "exclude":
+        return ({**item, "rows": None, "header_row_idx": None},
+                _error(item, "ExcludedFile", f"Not published: {override['reason']}"))
+    if action == "keep_ids":
+        return {**item, "row_index_offset": override["recovered_rows"]}, None
+
+    rows, headers = item["rows"], override["headers"]
+    body = rows if action == "insert" else rows[item["header_row_idx"] + 1:]
+    # Judge the width by the usual row; canonicalize realigns or rejects odd ones.
+    width = Counter(len(row) for row in body).most_common(1)[0][0] if body else 0
+    # Spreadsheets can carry hundreds of empty columns to the right of the table.
+    filled = max((i + 1 for row in body if len(row) == width
+                  for i, c in enumerate(row) if c not in (None, "")), default=0)
+    if not filled <= len(headers) <= width:
+        return item, _error(item, "HeaderOverrideMismatch",
+                            f"Override names {len(headers)} columns but the table has {filled} filled")
+    header = [*headers, *[""] * (width - len(headers))]
+    return {**item, "rows": [header, *body], "header_row_idx": 0}, None
+
+
 def process(input_data, step_dir, writer, verbose=False):
     errors_path = Path(step_dir) / "errors.json"
-    write_json(errors_path, [])
+    errors = []
+    write_json(errors_path, errors)
+    overrides_path = Path(step_dir) / "header_overrides.json"
+    overrides = read_json(overrides_path) if overrides_path.exists() else {}
 
     for item in input_data["results"]:
         file_url = item["file_url"]
@@ -28,11 +70,21 @@ def process(input_data, step_dir, writer, verbose=False):
                 print(".", end="", flush=True)
             continue
 
-        new_rows, new_idx = normalize_header_row(rows, header_row_idx)
-        writer.append([{**item, "rows": new_rows, "header_row_idx": new_idx}])
+        override = overrides.get(file_url)
+        # A headerless table must not go through header repair: its first rows are data.
+        if not (override and override["action"] == "insert"):
+            new_rows, new_idx = normalize_header_row(rows, header_row_idx)
+            item = {**item, "rows": new_rows, "header_row_idx": new_idx}
+        if override:
+            item, error = apply_header_override(item, override)
+            if error:
+                errors.append(error)
+        writer.append([item])
 
         if verbose:
             print(".", end="", flush=True)
+
+    write_json(errors_path, errors)
 
 
 def main():

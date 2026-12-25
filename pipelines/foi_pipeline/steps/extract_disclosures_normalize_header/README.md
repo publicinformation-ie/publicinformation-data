@@ -9,7 +9,11 @@ Repairs null cells in the detected header row of each disclosure spreadsheet. Tw
 1. **Continuation-row merge**: rows immediately after the header that are mostly null (> 50% null cells, up to 3 rows) are treated as header continuation rows. Their non-null cells are joined onto the corresponding header cell with a space, then the continuation rows are removed.
 2. **Forward-fill**: remaining null cells in the header are replaced with the nearest preceding non-null value, repairing merged-cell spans common in PDF-extracted tables.
 
-`header_row_idx` is preserved unchanged; only the header row content and row list change.
+A row that holds a full date plus another value is a request, and is never merged into the header.
+
+Files whose header is missing, wrong or unreadable are corrected from `header_overrides.json` instead (see below).
+
+`header_row_idx` is preserved unchanged, except where an override inserts a header; only the header row content and row list change.
 
 ## Input
 
@@ -40,7 +44,7 @@ Repairs null cells in the detected header row of each disclosure spreadsheet. Tw
 
 Same structure as input, with `rows` modified: the detected header row has null cells repaired and continuation rows merged in. All other rows are unchanged.
 
-**Errors File:** `steps/extract_disclosures_normalize_header/errors.json` — reset to `[]` on each run (no per-record errors produced by this step).
+**Errors File:** `steps/extract_disclosures_normalize_header/errors.json` — `ExcludedFile` for each file excluded by an override, and `HeaderOverrideMismatch` when an override no longer fits its table.
 
 ## Notable Files
 
@@ -48,9 +52,23 @@ Same structure as input, with `rows` modified: the detected header row has null 
 |------|---------|
 | `process.py` | Main processing script |
 | `output.json` | Generated output with repaired headers |
-| `errors.json` | Error log (always empty; reset on each run) |
+| `errors.json` | Error log (excluded files and overrides that no longer fit) |
+| `header_overrides.json` | Corrected headers per file, keyed by `file_url` |
 | `override.json` | Manual overrides (never overwritten) |
 | `pipeline-status.json` | Execution metadata |
+
+## Header Overrides
+
+`header_overrides.json` holds one entry per file. Each has a `reason` and an `action`:
+
+| `action` | Use when | Effect |
+|---|---|---|
+| `insert` | The table has no header | Puts `headers` above the first row |
+| `replace` | The header is wrong or unreadable | Replaces it with `headers` |
+| `exclude` | The file is not a disclosure log | Drops the file and logs `ExcludedFile` |
+| `keep_ids` | Rows were recovered from the header | Keeps the ids of requests already published |
+
+`recovered_rows` is the number of rows gained above the first published row. It keeps published ids stable: recovered rows get new ids. List every column in `headers`, using `""` for columns to ignore. Check the column order against the source file first.
 
 ## Running This Step
 

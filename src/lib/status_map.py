@@ -40,6 +40,8 @@ _STATUS_SYNONYMS: dict[str, list[str]] = {
         'GGrraanntteedd',   # OCR double-print artefact
         'Gtant',            # typo for "Grant"
         'Gtrant',           # typo for "Grant"
+        'Gtanted', 'Graned', 'Gratnted', 'Grantedc',  # typos for "Granted"
+        'Deonaithe', 'Ceadaithe', 'Ceadaigh',         # Irish
     ],
     'Refused': [
         'Refused',
@@ -58,6 +60,9 @@ _STATUS_SYNONYMS: dict[str, list[str]] = {
         'Not Valid',
         'Request not Valid',
         'Invalid Request',
+        'Not a valid request',
+        'Administrative refusals',
+        'Diúltaithe', 'Diúltaigh',  # Irish
         '37(1)',            # Courts Service — refused under s.37(1) FOI Act
     ],
     'Part-Granted': [
@@ -77,6 +82,7 @@ _STATUS_SYNONYMS: dict[str, list[str]] = {
         'Part Release',
         'Partial Release',
         'PART-GRAN',
+        'Deonaithe i bpáirt', 'Páirt-cheadú', 'Partial Approval',  # Irish / bilingual
         'Part',
     ],
     'Withdrawn': [
@@ -84,6 +90,7 @@ _STATUS_SYNONYMS: dict[str, list[str]] = {
         'Withdraw',
         'Request Withdrawn',
         'Withdrew',
+        'Withdrawal',
         'Withdrawn and dealt with outside of FOI',
         'Withdraw and handle outside FOI',
         'Withdrawn and Handled Outside of FOI',
@@ -99,6 +106,7 @@ _STATUS_SYNONYMS: dict[str, list[str]] = {
         'Handled Outside',
         'Handled outside FOI',
         'O/s FOI',
+        'Outisde FOI',  # typo
         'Handled O/S FOI',
         'Non FOI',
         'Outside FOI',
@@ -121,6 +129,7 @@ _STATUS_SYNONYMS: dict[str, list[str]] = {
         'RETURNED',      # request returned/redirected to responsible body
         'Redirected',    # redirected to another body
         'Transfered',    # typo (one 'r')
+        'Tranferred', 'Transferrred',  # typos
     ],
     'Deemed Refused': [
         'Deemed Refused',
@@ -150,6 +159,14 @@ _STATUS_SYNONYMS: dict[str, list[str]] = {
         'Ext of time',        # extension granted; final outcome not yet recorded
         'On Hold',
     ],
+}
+
+
+# Letter codes used by the Health and Safety Authority; the key is printed in the
+# header of its 2015 log. Matched only as a whole cell, never inside other text.
+_EXACT_CODES: dict[str, str] = {
+    'fg': 'Granted', 'pg': 'Part-Granted', 'r': 'Refused', 't': 'Transferred', 'w': 'Withdrawn',
+    'ai': 'Unknown',  # awaiting information from requester
 }
 
 
@@ -188,7 +205,7 @@ def _canonicalize_status_once(status: str | None) -> Optional[str]:
 
     norm = _normalize_status(status)
 
-    result = _STATUS_LOOKUP.get(norm)
+    result = _STATUS_LOOKUP.get(norm) or _EXACT_CODES.get(norm)
     if result:
         return result
 

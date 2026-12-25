@@ -11,7 +11,8 @@ from dateutil.parser import parse as dateutil_parse
 
 from lib.cli_utils import add_common_args, filter_by_public_body
 from lib.file_utils import read_json, write_json, write_status, IncrementalWriter, append_errors
-from steps.extract_disclosures_canonicalize.column_map import canonicalize_header
+from lib.column_map import canonicalize_header, is_repeated_header_row
+from lib.status_map import canonicalize_status
 
 STEP_NAME = "extract_disclosures_normalize_rows"
 
@@ -70,8 +71,10 @@ _SUPERSCRIPT_ORDINAL_RE = re.compile(r'\^\{(st|nd|rd|th)\}', re.IGNORECASE)
 # Matches a date anywhere in a string (same alternation as _LEADING_DATE_RE but with
 # no required trailing content). Used to pull the first date out of a labelled or
 # multi-part value ('Ext to 13/06/2018', '(a) 01 April 2026 (b) 02 April 2026').
+_YEAR_FIRST_RE = re.compile(r'(\d{4})[./](\d{1,2})[./](\d{1,2})')
+
 _EMBEDDED_DATE_RE = re.compile(
-    r'('
+    r'(?<!\d)('
     r'\d{4}-\d{1,2}-\d{1,2}'                                                            # ISO YYYY-MM-DD
     r'|\d{1,2}(?:st|nd|rd|th)?\s+(?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)\w*\s+\d{4}'  # DD[ord] Month YYYY
     r'|\d{1,2}/\d{1,2}/\d{2,4}'                                                         # DD/MM/YYYY
@@ -81,13 +84,16 @@ _EMBEDDED_DATE_RE = re.compile(
     re.IGNORECASE,
 )
 
+# Two dates that differ in year, month and day; see normalize_date_value.
+_PARSE_DEFAULTS = (datetime(2000, 1, 1), datetime(2004, 2, 2))
+
 _MONTH_MAP = {
     'jan': 1, 'feb': 2, 'mar': 3, 'apr': 4, 'may': 5, 'jun': 6,
     'jul': 7, 'aug': 8, 'sep': 9, 'oct': 10, 'nov': 11, 'dec': 12
 }
 
 # Values in date columns that are intentionally non-dates (headers, status words, etc.)
-_SKIP_VALUES = frozenset({
+SKIP_DATE_VALUES = frozenset({
     'n/a', 'na', 'null', 'none', '', '-', '---',
     'date received', 'date', 'received', 'decision date',
     'decision', 'date issued', 'date of request',
@@ -169,7 +175,7 @@ def normalize_date_value(raw_value: Optional[str]) -> Optional[str]:
         if not value:
             return None
 
-    if value.lower() in _SKIP_VALUES:
+    if value.lower() in SKIP_DATE_VALUES:
         return None
 
     # Values longer than 60 characters cannot be dates — skip silently
@@ -183,6 +189,11 @@ def normalize_date_value(raw_value: Optional[str]) -> Optional[str]:
     # Strip LaTeX-style superscript ordinal markup so '6^{th} June 2023' reaches the
     # ordinal date pattern as '6th June 2023'.
     value = _SUPERSCRIPT_ORDINAL_RE.sub(r'\1', value)
+
+    # Year first with dots or slashes: '2025.07.02'
+    m = _YEAR_FIRST_RE.fullmatch(value)
+    if m:
+        value = '-'.join(m.groups())
 
     # If the value starts with a recognisable date prefix followed by extra content,
     # extract just the leading date. Otherwise fall back to the first date embedded
@@ -262,7 +273,14 @@ def normalize_date_value(raw_value: Optional[str]) -> Optional[str]:
     
     # Fall back to dateutil.parser with Irish date convention (DD/MM/YYYY)
     try:
-        parsed = dateutil_parse(value, dayfirst=True)
+        # dateutil fills missing parts from its default date (today, unless told
+        # otherwise). Parse against two defaults: if they disagree, the value has no
+        # full date ("Jan 2025", "09-May") and must not be completed by guesswork.
+        parsed, check = (
+            dateutil_parse(value, dayfirst=True, default=default) for default in _PARSE_DEFAULTS
+        )
+        if parsed.date() != check.date():
+            return None
         year = parsed.year
         month = parsed.month
         day = parsed.day
@@ -315,6 +333,19 @@ def is_date_column(header: Optional[str]) -> bool:
     return canonical in DATE_COLUMNS
 
 
+# "Withdrawn 06/06/2024": the status slid into the date column beside it
+_STATUS_THEN_DATE_RE = re.compile(r'([A-Za-z][A-Za-z -]*?)\s+(\d{1,2}/\d{1,2}/\d{4})')
+
+
+def _return_status_to_its_column(row: list, date_col: int, status_col: Optional[int]) -> None:
+    """Move a status found in front of a date back to an empty status cell."""
+    if status_col is None or row[status_col] not in (None, "") or date_col >= len(row):
+        return
+    m = _STATUS_THEN_DATE_RE.fullmatch(str(row[date_col] or "").strip())
+    if m and canonicalize_status(m.group(1)):
+        row[status_col], row[date_col] = m.groups()
+
+
 def process_file(item: dict, step_dir: Path, verbose: bool = False) -> tuple[dict, list[dict]]:
     """Process a single file record, normalizing date values in date columns.
     
@@ -356,13 +387,22 @@ def process_file(item: dict, step_dir: Path, verbose: bool = False) -> tuple[dic
     if verbose:
         print(f"  Found {len(date_col_indices)} date column(s) in {file_url}")
 
+    status_cols = [i for i, h in enumerate(headers) if canonicalize_header(h) == "decision_status"]
+    status_col = status_cols[0] if len(status_cols) == 1 else None
+
     # Process each data row (rows after header_row_idx)
     new_rows = list(rows)
     date_known_issues: dict[str, list[dict]] = {}
     for row_idx in range(header_row_idx + 1, len(rows)):
-        row = list(rows[row_idx])
+        row = list(rows[row_idx] or [])
+        # A row that does not line up with the header has other values in the "date"
+        # columns, and normalizing would erase them. extract_disclosures_canonicalize
+        # realigns such rows and normalizes their dates afterwards.
+        if len(row) != len(headers) or is_repeated_header_row(row):
+            continue
         for col_idx in date_col_indices:
             if col_idx < len(row):
+                _return_status_to_its_column(row, col_idx, status_col)
                 cell_value = row[col_idx]
                 # Get the canonical header name for error context
                 header_name = headers[col_idx] if col_idx < len(headers) else str(col_idx)
@@ -371,7 +411,7 @@ def process_file(item: dict, step_dir: Path, verbose: bool = False) -> tuple[dic
                 normalized = normalize_date_value(cell_value)
                 
                 cell_str = str(cell_value).strip() if cell_value is not None else ""
-                if normalized is None and cell_str and cell_str.lower() not in _SKIP_VALUES \
+                if normalized is None and cell_str and cell_str.lower() not in SKIP_DATE_VALUES \
                         and len(cell_str) <= 60:
                     # Values with no digits can never be dates — this is contamination
                     # (header leaks, descriptive text) rather than a genuine date-parse
