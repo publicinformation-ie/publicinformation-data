@@ -21,7 +21,11 @@
     skos:prefLabel "Journalist"@en ;
     skos:definition "A requester the body records as a journalist."@en ;
     skos:scopeNote "Overlaps Media: bodies use either label for press requests. The two are not merged; do not treat them as disjoint or sum them as distinct groups."@en ;
+    skos:hiddenLabel "iriseoir" ;
+    skos:hiddenLabel "jou" ;
+    skos:hiddenLabel "jounalist" ;
     skos:hiddenLabel "journalists" ;
+    skos:hiddenLabel "journlist" ;
     pi:status "active" ;
     skos:inScheme <https://data.publicinformation.ie/ns/foi-requester-type> .
 
@@ -32,6 +36,9 @@
     skos:definition "A requester the body records as other, or simply as an applicant, without a more specific category."@en ;
     skos:scopeNote "A residual category whose content differs between bodies."@en ;
     skos:hiddenLabel "applicant" ;
+    skos:hiddenLabel "o" ;
+    skos:hiddenLabel "oth" ;
+    skos:hiddenLabel "oth-other" ;
     skos:hiddenLabel "others" ;
     pi:status "active" ;
     skos:inScheme <https://data.publicinformation.ie/ns/foi-requester-type> .
@@ -95,16 +102,19 @@
     skos:hiddenLabel "business/inte rest group" ;
     skos:hiddenLabel "business/interest" ;
     skos:hiddenLabel "business/interest groups" ;
+    skos:hiddenLabel "businessinterest group" ;
     skos:hiddenLabel "campaign organisation" ;
     skos:hiddenLabel "campaign organization" ;
     skos:hiddenLabel "charitable organisation" ;
     skos:hiddenLabel "commercial" ;
     skos:hiddenLabel "company" ;
+    skos:hiddenLabel "gno" ;
     skos:hiddenLabel "group" ;
     skos:hiddenLabel "group business/interest" ;
     skos:hiddenLabel "groups" ;
     skos:hiddenLabel "housing association" ;
     skos:hiddenLabel "industry" ;
+    skos:hiddenLabel "ins" ;
     skos:hiddenLabel "interest group" ;
     skos:hiddenLabel "interest groups" ;
     skos:hiddenLabel "interested group" ;
@@ -113,6 +123,7 @@
     skos:hiddenLabel "ngo" ;
     skos:hiddenLabel "organisation" ;
     skos:hiddenLabel "residents association" ;
+    skos:hiddenLabel "special interest group" ;
     pi:status "active" ;
     skos:inScheme <https://data.publicinformation.ie/ns/foi-requester-type> .
 
@@ -142,7 +153,10 @@
     skos:hiddenLabel "oireachtas/public reps" ;
     skos:hiddenLabel "oireactas" ;
     skos:hiddenLabel "oireactas / public reps" ;
+    skos:hiddenLabel "oirecahtas" ;
+    skos:hiddenLabel "oirechatas" ;
     skos:hiddenLabel "public rep" ;
+    skos:hiddenLabel "td" ;
     skos:hiddenLabel "td / senator" ;
     pi:status "active" ;
     skos:inScheme <https://data.publicinformation.ie/ns/foi-requester-type> .
@@ -152,6 +166,7 @@
     skos:notation "elected-councillor" ;
     skos:prefLabel "Elected-Councillor"@en ;
     skos:definition "A requester the body records as a local authority councillor."@en ;
+    skos:hiddenLabel "cllr" ;
     skos:hiddenLabel "councillor" ;
     skos:hiddenLabel "member of local authority" ;
     pi:status "active" ;
@@ -164,6 +179,7 @@
     skos:definition "A requester the body records as an elected representative or politician without saying at which level."@en ;
     skos:scopeNote "May include Oireachtas members and councillors; do not add it to Elected-Oireachtas or Elected-Councillor."@en ;
     skos:hiddenLabel "elected member" ;
+    skos:hiddenLabel "pol" ;
     skos:hiddenLabel "politician" ;
     skos:hiddenLabel "public representative" ;
     pi:status "active" ;
@@ -186,7 +202,9 @@
     skos:prefLabel "Individual"@en ;
     skos:definition "A requester the body records as an individual or private individual."@en ;
     skos:scopeNote "Overlaps Member of the Public and Public. They are not merged; do not sum them as if disjoint."@en ;
+    skos:hiddenLabel "duine aonair" ;
     skos:hiddenLabel "private individual" ;
+    skos:hiddenLabel "privateindividual" ;
     pi:status "active" ;
     skos:inScheme <https://data.publicinformation.ie/ns/foi-requester-type> .
 
@@ -214,6 +232,7 @@
     skos:prefLabel "Public"@en ;
     skos:definition "A requester the body records simply as the public."@en ;
     skos:scopeNote "Overlaps Member of the Public and Individual. They are not merged; do not sum them as if disjoint."@en ;
+    skos:hiddenLabel "pulbic" ;
     pi:status "active" ;
     skos:inScheme <https://data.publicinformation.ie/ns/foi-requester-type> .
 
@@ -222,9 +241,15 @@
     skos:notation "solicitor" ;
     skos:prefLabel "Solicitor"@en ;
     skos:definition "A requester the body records as a solicitor or legal firm, including one acting for a client."@en ;
+    skos:hiddenLabel "firm of solicitors" ;
+    skos:hiddenLabel "lawyer" ;
     skos:hiddenLabel "legal firm" ;
+    skos:hiddenLabel "sol" ;
+    skos:hiddenLabel "sol-solicitor" ;
     skos:hiddenLabel "solicitor on behalf of member of the public" ;
     skos:hiddenLabel "solicitors" ;
+    skos:hiddenLabel "soll" ;
+    skos:hiddenLabel "solrs" ;
     pi:status "active" ;
     skos:inScheme <https://data.publicinformation.ie/ns/foi-requester-type> .
 
