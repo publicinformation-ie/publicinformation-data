@@ -2458,5 +2458,45 @@
     "link_text": "FOI Register - Disclosure Log 2017",
     "overridden": true,
     "source_method": "manual"
+  },
+  {
+    "public_body_id": 1394,
+    "name": "Health Service Executive",
+    "disclosure_page_url": "https://about.hse.ie/publications/?type=FOI+releases",
+    "file_url": "https://about.hse.ie/api/v2/download-file/file_based_publications/FOI_corporate_documents_disclosure_logs_-_April_to_June_2026_N8zP3VA.pdf",
+    "file_type": "pdf",
+    "link_text": "FOI corporate documents disclosure logs - April to June 2026",
+    "overridden": true,
+    "source_method": "manual"
+  },
+  {
+    "public_body_id": 1394,
+    "name": "Health Service Executive",
+    "disclosure_page_url": "https://about.hse.ie/publications/?type=FOI+releases",
+    "file_url": "https://about.hse.ie/api/v2/download-file/file_based_publications/FOI_Disclosure_Log_Q1_2026.pdf",
+    "file_type": "pdf",
+    "link_text": "FOI corporate documents disclosure logs - January to March 2026",
+    "overridden": true,
+    "source_method": "manual"
+  },
+  {
+    "public_body_id": 1394,
+    "name": "Health Service Executive",
+    "disclosure_page_url": "https://about.hse.ie/publications/?type=FOI+releases",
+    "file_url": "https://about.hse.ie/api/v2/download-file/file_based_publications/Q4_2025_Disclosure_Log_1.pdf",
+    "file_type": "pdf",
+    "link_text": "FOI corporate documents disclosure logs - October to December 2025",
+    "overridden": true,
+    "source_method": "manual"
+  },
+  {
+    "public_body_id": 1394,
+    "name": "Health Service Executive",
+    "disclosure_page_url": "https://about.hse.ie/publications/?type=FOI+releases",
+    "file_url": "https://about.hse.ie/api/v2/download-file/file_based_publications/FOI_Disclosure_Q3_2025.pdf",
+    "file_type": "pdf",
+    "link_text": "FOI corporate documents disclosure logs - July to September 2025",
+    "overridden": true,
+    "source_method": "manual"
   }
 ]

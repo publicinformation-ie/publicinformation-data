@@ -508,9 +508,44 @@ def _load_skip_mistral_urls(step_dir: Path) -> set[str]:
     return {url for url, entry in mappings.items() if entry.get("skip_mistral")}
 
 
+EXTRACTOR_OVERRIDES_FILE = "extractor_overrides.json"
+
+
+def _load_extractor_overrides(step_dir: Path) -> dict[str, str]:
+    """file_url -> candidate name for extractor_overrides.json entries.
+
+    An entry is {"extractor": <candidate name>, "reason": <non-empty text>}.
+    It makes that file use the named candidate and skips structure-based
+    selection. A name that is not a known candidate, a missing reason, or the
+    same file also setting pdf_extractor in column_mappings.json raises: an
+    unknown name is never replaced by a fallback.
+    """
+    path = Path(step_dir) / EXTRACTOR_OVERRIDES_FILE
+    if not path.exists():
+        return {}
+    data = json.loads(path.read_text())
+    mapped = _load_column_mappings(step_dir)
+    out = {}
+    for url, entry in data.items():
+        name = entry.get("extractor")
+        if name not in CANDIDATE_ORDER:
+            raise ValueError(
+                f"{EXTRACTOR_OVERRIDES_FILE}: {url}: extractor {name!r} not in {CANDIDATE_ORDER}")
+        reason = entry.get("reason")
+        if not isinstance(reason, str) or not reason.strip():
+            raise ValueError(f"{EXTRACTOR_OVERRIDES_FILE}: {url}: a non-empty reason is required")
+        if url in mapped and "pdf_extractor" in mapped[url]:
+            raise ValueError(
+                f"{url}: set in both {EXTRACTOR_OVERRIDES_FILE} and column_mappings.json "
+                f"(pdf_extractor); keep one")
+        out[url] = name
+    return out
+
+
 def _load_override_extractors(step_dir: Path) -> dict[str, str]:
     """file_url -> candidate name for overrides that set pdf_extractor: the
-    override's column_mapping was calibrated against that candidate's table."""
+    override's column_mapping was calibrated against that candidate's table.
+    Entries from extractor_overrides.json are added to the same map."""
     out = {}
     for url, entry in _load_column_mappings(step_dir).items():
         name = entry.get("pdf_extractor")
@@ -519,6 +554,7 @@ def _load_override_extractors(step_dir: Path) -> dict[str, str]:
         if name not in CANDIDATE_ORDER:
             raise ValueError(f"{url}: pdf_extractor {name!r} not in {CANDIDATE_ORDER}")
         out[url] = name
+    out.update(_load_extractor_overrides(step_dir))
     return out
 
 

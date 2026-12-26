@@ -298,5 +298,13 @@
     "disclosure_page_url": "https://www.alab.ie/informationrequests/foireturns/",
     "source_method": "manual",
     "overridden": true
+  },
+  {
+    "public_body_id": 1394,
+    "name": "Health Service Executive",
+    "foi_page_url": "https://www.hse.ie/freedom-of-information-foi-requests/",
+    "disclosure_page_url": "https://about.hse.ie/publications/?type=FOI+releases",
+    "source_method": "manual",
+    "overridden": true
   }
 ]
