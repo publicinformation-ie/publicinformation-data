@@ -19,6 +19,7 @@ from steps.transform_disclosure_files.process import (
     _DEFAULT_PDF_TABLE_SETTINGS,
     _merge_page_splits,
     serialise_cell,
+    settings_for_page,
 )
 
 CANDIDATE_NAMES = (
@@ -63,7 +64,7 @@ def _pdfplumber(name: str, file_bytes: bytes, settings: dict) -> Candidate | Non
     with pdfplumber.open(io.BytesIO(file_bytes)) as pdf:
         n_pages = len(pdf.pages)
         for page in pdf.pages:
-            tables = page.extract_tables(table_settings=settings)
+            tables = page.extract_tables(table_settings=settings_for_page(page, settings))
             n_tables += len(tables)
             pages_rows.append(
                 [[serialise_cell(c)[0] for c in row] for table in tables for row in table]

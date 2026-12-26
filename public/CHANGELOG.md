@@ -4,6 +4,30 @@ All notable changes to the Public Bodies dataset will be documented in this file
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
+## [foi-disclosures 1.0.0] - 2026-12-25 (skipped rows)
+
+Content change. `owl:versionInfo` stays 1.0.0: no schema change. Every existing record except one keeps its `id`.
+
+### Added
+- 149 records. 144 are the first request on a page, which was skipped when the PDF did not draw a line above it: Department of Justice (84), Louth (16), Offaly (13), and 9 other bodies. 5 are from Fingal 2022. The record count goes from 56,585 to 56,733.
+
+### Changed
+- A request withdrawn and then dealt with outside FOI is now always `Handled outside of FOI`. 139 records had been published as `Withdrawn`. Limerick's "WITHDRAWN/OUT" stays `Withdrawn`, because its logs do not say what it means.
+- Values from columns that were not recognised: about 510 requester types (Westmeath, Bord Iascaigh Mhara), 58 decision dates (Corporate Enforcement Authority, NTMA, Tipperary), 37 dates received (RTÉ) and 47 decisions (Residential Institutions Redress Board).
+- About 130 descriptions that were cut off at the end of a page are now complete.
+
+### Fixed
+- The Health and Safety Authority 2021 log had its references published as descriptions (34 records).
+- 7 records from the Fingal 2022 log had their values one column out of place.
+- References for the National Museum 2025 log (14) were row numbers, and those for one Rural and Community Development log (11) were missing.
+- "P. Granted" is now `Part-Granted` (21 records), not `Granted`. Two refusals that mention released records, and two requests still awaiting a report, are no longer `Granted`.
+
+### Removed
+- 1 record with no content except an outcome (Central Bank of Ireland).
+
+### Known limitations
+- At least 160 requests printed in the source logs are still missing, about 80 of them from Limerick (2021 and 2022). About 80 more are merged into the request beside them, mostly from Tusla, the Charities Regulator and the Department of Transport.
+
 ## [foi-disclosures 1.0.0] - 2026-12-25 (unrecognised headers)
 
 Content change. `owl:versionInfo` stays 1.0.0: no schema change.

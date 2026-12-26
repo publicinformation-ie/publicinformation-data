@@ -110,6 +110,9 @@ _SYNONYMS: dict[str, list[str]] = {
         'date receive',
     ],
     'decision_date': [
+        # reworded or cut off by the column width (CEA, NTMA, Tipperary)
+        'decision issue date', 'date response',
+        'date decision issue', 'date decision iss', 'date decision issu',
         'decision date', 'date issued', 'date released',
         'date issued/dáta a eisíodh an cinneadh', 'decisiondate',
         'completion date', 'date of decision', 'date completed',
@@ -222,6 +225,7 @@ _SYNONYMS: dict[str, list[str]] = {
         'request type: journalists, business/ interest groups, oireachtas/ public representatives, other',
     ],
     'decision_status': [
+        'request decision',
         'date decision',    # Tipperary: can hold the outcome; name_bare_date() renames it when it holds dates
         'decision made', 'decision', 'status', 'decision/cinneadh',
         'dm decision', 'reason',
@@ -372,6 +376,12 @@ def canonicalize_header(header: str | None) -> Optional[str]:
     # Strip a footnote printed inside the header ('Summary ... of Record *Please be aware ...')
     if '*' in norm:
         return _LOOKUP.get(_normalise(norm.split('*', 1)[0]))
+    # Strip the list of options printed after a label ('Requester category (Journalist, ...)')
+    # but not a bare 'Date (...)', which does not say which date it is.
+    if '(' in norm:
+        label = _normalise(norm.split('(', 1)[0])
+        if label != 'date' and label in _LOOKUP:
+            return _LOOKUP[label]
     # Strip trailing ISO datetime suffix (e.g. 'Date of Decision 2024-01-31T00:00:00')
     iso_stripped = _ISO_DATETIME_SUFFIX.sub('', norm)
     if iso_stripped != norm:
@@ -402,7 +412,7 @@ def canonicalize_headers(headers: list[str]) -> dict[str, Optional[str]]:
     return {h: canonicalize_header(h) for h in headers}
 
 
-def compute_row_id(file_url: str, row_index: int) -> str:
+def compute_row_id(file_url: str, row_index: int | str) -> str:
     """Deterministic 12-hex-char id for one data row within one disclosure file.
 
     row_index is the row's absolute position in the file's original `rows`

@@ -98,3 +98,9 @@ The continuation-row logic lives in `src/lib/table_utils.py` (`normalize_header_
 |-----------|---------|-------------|
 | `_CONTINUATION_NULL_THRESHOLD` | 0.5 | A row is a continuation row if > 50% of its cells are null |
 | `_MAX_CONTINUATION_ROWS` | 6 | Maximum number of rows after the header to consider as continuations |
+
+## `recovered_rows.json`
+
+Published `row_id`s depend on a row's position in its file. When a better extraction adds rows to a log that is already published, list the positions of the added rows here (positions in this step's output rows, by `file_url`). `extract_disclosures_canonicalize` then gives the added rows ids of their own and leaves every other row's id unchanged. This also protects `redactions.json`, which is keyed by `row_id`.
+
+After re-extracting a log, compare ids with the published data before publishing.

@@ -1016,5 +1016,72 @@
   "https://www.lwetb.ie/wp-content/uploads/2022/09/FOI-Log-@Q2_2022.pdf": {
     "action": "exclude",
     "reason": "Superseded: the same running log is republished with later requests as FOI-Requests-Log.pdf."
+  },
+  "https://www.hsa.ie/media/bp5j24qc/disclosure-log-2021.pdf": {
+    "action": "replace",
+    "reason": "The column headed \"Request\" holds the reference; \"Summary\" holds the description.",
+    "headers": [
+      "Request Assignment ID",
+      "Date Received",
+      "Category",
+      "Request Type",
+      "Decision Date",
+      "Decision Made",
+      "Summary"
+    ]
+  },
+  "https://about.rte.ie/wp-content/uploads/2022/01/RTE-FOI-DISCLOSURE-LOG-Q3-2021.pdf": {
+    "action": "replace",
+    "reason": "The heading \"Date FOI Received\" is one column to the right of its dates.",
+    "headers": [
+      "FOI No.",
+      "Date Received",
+      "",
+      "",
+      "Freedom of Information Request",
+      "Requester",
+      "Decision"
+    ]
+  },
+  "https://bim.ie/wp-content/uploads/2021/03/BIM-FOI-Log-2017-to-2019-Inclusive.pdf": {
+    "action": "replace",
+    "reason": "\"Request Type\" holds the requester category in this log; the heading lists the options.",
+    "headers": [
+      "",
+      "Date of Request",
+      "Requester Type",
+      "Description",
+      "Decision",
+      "Date of Response"
+    ]
+  },
+  "https://www.museum.ie/getmedia/1dd83c82-3ce7-4758-ac9c-262b9844c306/FOI-Log-2025_.xlsx": {
+    "action": "replace",
+    "reason": "\"Number\" is a row count; \"Ref. Number\" holds the reference.",
+    "headers": [
+      "Row",
+      "Reference Number",
+      "Date Received",
+      "Category",
+      "Subject",
+      "Due Date",
+      "Status",
+      "Internal Review"
+    ]
+  },
+  "https://assets.gov.ie/static/documents/foi-requests-july-september-2023.pdf": {
+    "action": "replace",
+    "reason": "The heading \"Request Assignment ID\" is split over three rows.",
+    "headers": [
+      "Request Assignment ID",
+      "Date Received",
+      "Category",
+      "Request Type",
+      "Due Date",
+      "Decision Date",
+      "Decision Made",
+      "Summary"
+    ],
+    "row_index_offset": -1
   }
 }
