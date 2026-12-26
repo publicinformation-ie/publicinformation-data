@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
-"""Compare two copies of the public site before a DNS switch.
+"""Compare two copies of the public site, or the live site with this checkout.
 
   python scripts/check_site_parity.py https://old.example https://new.example
   python scripts/check_site_parity.py build https://new.example
+  python scripts/check_site_parity.py build https://live.example --sample 100
 
 REFERENCE is a base URL or `build` for the local public/ tree. CANDIDATE is a
 base URL. Every difference is listed and the exit code is 1 when any is found.
@@ -11,6 +12,7 @@ import argparse
 import hashlib
 import http.client
 import json
+import random
 import re
 import subprocess
 import sys
@@ -36,6 +38,17 @@ MISSING_PATHS = (
     "parity-check-missing",
     "documents/parity-check-missing/meta.json",
     "latest/parity-check-missing/",
+)
+# Always part of a --sample run: the pages and indexes other files are found from.
+ENTRY_POINTS = (
+    "README.md",
+    "documents/index.html",
+    "documents/index.json",
+    "index.html",
+    "latest/foi-disclosures/bodies/manifest.json",
+    "latest/public-bodies/public-bodies.csv",
+    "llms.txt",
+    "status.json",
 )
 MISSING_VALUE = "(missing)"
 MAX_ATTEMPTS = 3
@@ -542,6 +555,20 @@ def _check_missing(reference: str, candidate: str,
     return diffs
 
 
+def sample_files(files: Iterable[str], count: int, seed: str) -> list[str]:
+    """Every entry point plus `count` other files, chosen by `seed` (the commit),
+    so a run can be repeated and each commit checks different files."""
+    if count < 1:
+        raise ParityUsageError("--sample must be at least 1")
+    everything = set(files)
+    absent = [path for path in ENTRY_POINTS if path not in everything]
+    if absent:
+        raise ParityError(f"entry point(s) not in the site files: {', '.join(absent)}")
+    others = sorted(everything.difference(ENTRY_POINTS))
+    chosen = random.Random(seed).sample(others, min(count, len(others)))
+    return sorted([*ENTRY_POINTS, *chosen])
+
+
 def check(reference: str, candidate: str, files: Iterable[str], root: str | Path,
           *, commit: str | None = None, workers: int = 8, only: str | None = None,
           sleep: Callable[[float], None] = time.sleep,
@@ -629,11 +656,15 @@ def main(argv: list[str] | None = None, *, root: str | Path = REPO,
     parser.add_argument("candidate")
     parser.add_argument("--report", metavar="FILE")
     parser.add_argument("--only", metavar="PREFIX")
+    parser.add_argument("--sample", type=int, metavar="N",
+                        help="check the entry points and N other files, chosen by commit")
     parser.add_argument("--workers", type=int, default=8)
     args = parser.parse_args(argv)
     report: ParityReport | None = None
     try:
         root_path = Path(root)
+        if args.sample is not None and args.only is not None:
+            raise ParityUsageError("--sample cannot be used with --only")
         if files is None:
             listing = site_files.list_site_files(root_path)
             if listing.missing:
@@ -645,6 +676,9 @@ def main(argv: list[str] | None = None, *, root: str | Path = REPO,
                     f"{len(listing.missing)} tracked {word} missing from disk "
                     f"under public/: {shown}{more}")
             files = listing.files
+        if args.sample is not None:
+            commit = _head(root_path) if commit is None else commit
+            files = sample_files(files, args.sample, commit)
         report = check(
             args.reference, args.candidate, files, root_path,
             commit=commit, workers=args.workers, only=args.only, sleep=sleep)
