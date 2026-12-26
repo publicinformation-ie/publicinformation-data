@@ -353,3 +353,16 @@ def test_cdn_key_never_appears_and_empty_key_is_rejected():
     assert "cdn-key" not in repr(client)
     with pytest.raises(StorageError):
         BunnyCdn("")
+
+
+def test_purge_slows_down_after_the_burst_allowance():
+    sleeps = []
+
+    class Response(io.BytesIO):
+        status = 204
+
+    client = BunnyCdn(
+        "cdn-key", opener=lambda req, timeout=None: Response(), sleep=sleeps.append)
+    for i in range(BunnyCdn.BURST + 2):
+        client.purge(f"https://example.test/{i}")
+    assert sleeps == [BunnyCdn.PACE_SECONDS] * 2
