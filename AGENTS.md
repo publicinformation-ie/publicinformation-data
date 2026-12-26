@@ -204,7 +204,7 @@ Always-run steps: `keep_published_motions`.
 
 Paid steps: `find_meeting_minutes_pages_search` (apify), `extract_motions` (llm).
 
-### `policy_library_pipeline` (10 steps)
+### `policy_library_pipeline` (11 steps)
 
 | # | Step |
 |---:|---|
@@ -214,10 +214,11 @@ Paid steps: `find_meeting_minutes_pages_search` (apify), `extract_motions` (llm)
 | 4 | `fetch_listings` |
 | 5 | `extract_candidates` |
 | 6 | `normalize_candidates` |
-| 7 | `map_domains` |
-| 8 | `link_motion_topics` |
-| 9 | `audit_lifecycle` |
-| 10 | `export_inventory` |
+| 7 | `apply_exclusion_rules` |
+| 8 | `map_domains` |
+| 9 | `link_motion_topics` |
+| 10 | `audit_lifecycle` |
+| 11 | `export_inventory` |
 
 ### `spc_pipeline` (8 steps)
 
@@ -262,7 +263,7 @@ Paid steps: `extract_spc_items` (llm).
 
 ## Tests
 
-Five separate suites, all via `uv run pytest`:
+Separate suites, all via `uv run pytest`:
 
 | Suite | Command |
 |---|---|
@@ -270,10 +271,11 @@ Five separate suites, all via `uv run pytest`:
 | Document pipeline | `uv run pytest pipelines/document_pipeline/tests -q` |
 | SPC pipeline steps | `uv run pytest pipelines/spc_pipeline/tests -q` |
 | Councillors pipeline | `uv run pytest pipelines/councillors_pipeline/tests -q` |
+| Policy library pipeline | `uv run pytest pipelines/policy_library_pipeline/tests -q` |
 | Scripts / transforms (repo root) | `uv run pytest tests/ -q` |
 | Type checking | `uv run pyright` (shared `src/` library) |
 
-CI currently enforces the five test suites, `pyright`, and generated-document consistency. No formatter or linter is enforced.
+CI currently enforces these test suites, `pyright`, and generated-document consistency. No formatter or linter is enforced.
 
 ## Pipeline Status
 

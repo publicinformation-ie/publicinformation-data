@@ -5,7 +5,7 @@ policy-domain library (Part 1). It searches official publication listings,
 merges them with a one-off deep-research bootstrap seed, deduplicates
 against the existing curatorial inventories, maps candidates to issue
 domains, links council motions by keyword, audits lifecycle stages with
-evidence, and emits four inventory artefacts. Only `document_candidates`
+evidence, and emits five inventory artefacts. Only `document_candidates`
 is a promotion queue for `document_pipeline`; this pipeline never writes to
 `documents.yml`.
 
@@ -40,8 +40,9 @@ pipelines/policy_library_pipeline/tests -q`.
 ## Steps
 
 `build_cofog_nace_crosswalk → enumerate_sources → import_research_seed →
-fetch_listings → extract_candidates → normalize_candidates → map_domains →
-link_motion_topics → audit_lifecycle → export_inventory`
+fetch_listings → extract_candidates → normalize_candidates →
+apply_exclusion_rules → map_domains → link_motion_topics → audit_lifecycle →
+export_inventory`
 
 Each step has a `README.md` under `steps/<step>/` describing its reads,
 writes and error types. All step outputs (`output.json`, `errors.json`,
@@ -93,7 +94,7 @@ writes and error types. All step outputs (`output.json`, `errors.json`,
 
 ## Outputs
 
-`export_inventory` writes four files in `steps/export_inventory/`:
+`export_inventory` writes five files in `steps/export_inventory/`:
 
 - `domain_register.json` — domains, COFOG codes, owner body IDs, motion
   keywords/cluster IDs and expanded `motion_clusters`.
@@ -101,13 +102,15 @@ writes and error types. All step outputs (`output.json`, `errors.json`,
   with only HTML/list-only candidate records).
 - `document_candidates.json` — Tier 0 promotion queue for
   `document_pipeline` (`match_status: "new"` only; `possible_duplicate`,
-  `existing_*` and `conflict` rows excluded; each row tagged
-  `evidence_tier: "Tier 0"`).
+  `existing_*`, `conflict`, rule-excluded and reviewer-excluded rows left out; each row
+  tagged `evidence_tier: "Tier 0"` and `review_status`).
+- `review_candidates.json` — every new candidate with its review status and
+  reason, including excluded ones; read by the review page.
 - `lifecycle_gaps.json` — sourced, date-bounded negative findings:
   `not_found` and `requires_verification` audit rows, each carrying
   `searched_sources` and `searched_on`.
 
-The four export files and all step outputs are **local, gitignored
+The five export files and all step outputs are **local, gitignored
 artefacts**. The repository is public and the publication decision is
 post-pilot; a fresh clone must re-run the pipeline to regenerate them.
 

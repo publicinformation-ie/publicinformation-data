@@ -9,11 +9,40 @@ from lib.body_refs import slugify
 from lib.cli_utils import add_common_args
 from lib.file_utils import read_json, write_json, write_status
 
+from review.serve_review import DEFAULT_DECISIONS, load_decisions
+
 STEP_NAME = "export_inventory"
 STEP_DIR = Path(__file__).parent
+_REVIEW_STATUSES = {
+    ("ok", None): "accepted",
+    ("not_ok", "exclusion"): "excluded",
+    ("not_ok", "code-change"): "needs_change",
+}
 
 
-def build_exports(input_data: dict) -> tuple:
+def _review_fields(candidate: dict, decisions: dict) -> dict:
+    """Reviewer decision first, then rule exclusions for rows still open."""
+    candidate_id = candidate.get("candidate_id")
+    record = decisions.get(candidate_id)
+    rule = candidate.get("auto_exclusion")
+    rule_fields = {"review_status": "excluded",
+                   "review_reason": rule["reason"]} if rule else None
+    if record is None:
+        return rule_fields or {"review_status": "unreviewed", "review_reason": ""}
+    status = None
+    if isinstance(record, dict):
+        status = _REVIEW_STATUSES.get(
+            (record.get("decision"), record.get("issue_type")))
+    if status is None:
+        raise ValueError(
+            f"unrecognised review decision for candidate {candidate_id!r}: {record!r}")
+    if status == "needs_change" and rule_fields:
+        return rule_fields
+    return {"review_status": status, "review_reason": record.get("reason") or ""}
+
+
+def build_exports(input_data: dict, decisions: dict | None = None) -> tuple:
+    decisions = decisions or {}
     candidates = input_data.get("results", [])
     domains = input_data.get("domain_register", [])
     clusters = input_data.get("motion_clusters", [])
@@ -30,18 +59,23 @@ def build_exports(input_data: dict) -> tuple:
             clusters_by_domain.get(domain.get("domain_id"), []))
         domain_register.append(record)
 
-    new_candidates = [
-        candidate for candidate in candidates
-        if candidate.get("match_status") == "new"
-    ]
-    document_candidates = []
-    for candidate in new_candidates:
+    # Every new candidate stays reviewable; only the promotion queue drops
+    # the ones a reviewer or a rule excluded.
+    review_candidates = []
+    for candidate in candidates:
+        if candidate.get("match_status") != "new":
+            continue
         record = copy.deepcopy(candidate)
         record["evidence_tier"] = "Tier 0"
-        document_candidates.append(record)
+        record.update(_review_fields(candidate, decisions))
+        review_candidates.append(record)
+    document_candidates = [
+        record for record in review_candidates
+        if record["review_status"] != "excluded"
+    ]
 
     policy_groups = {}
-    for candidate in new_candidates:
+    for candidate in document_candidates:
         policy_title = candidate.get("policy_title")
         if not policy_title:
             continue
@@ -75,30 +109,38 @@ def build_exports(input_data: dict) -> tuple:
         "domain_register.json": domain_register,
         "policy_candidates.json": policy_candidates,
         "document_candidates.json": document_candidates,
+        "review_candidates.json": review_candidates,
         "lifecycle_gaps.json": lifecycle_gaps,
     }
     status_counts = {}
     for candidate in candidates:
         status = candidate.get("match_status")
         status_counts[status] = status_counts.get(status, 0) + 1
+    review_counts = {}
+    for record in review_candidates:
+        status = record["review_status"]
+        review_counts[status] = review_counts.get(status, 0) + 1
     summary = {
         "domain_count": len(domain_register),
         "policy_candidate_count": len(policy_candidates),
         "document_candidate_count": len(document_candidates),
         "lifecycle_gap_count": len(lifecycle_gaps),
         "candidate_match_status_counts": status_counts,
+        "review_status_counts": review_counts,
     }
     return files, summary
 
 
 def main():
     parser = argparse.ArgumentParser(
-        description="Export the four policy library inventory artefacts"
+        description="Export the policy library inventory artefacts"
     )
     add_common_args(parser)
     parser.add_argument("--output-dir", default=None,
-                        help="Directory for the four JSON exports "
+                        help="Directory for the JSON exports "
                              "(defaults to the export_inventory step directory)")
+    parser.add_argument("--decisions", type=Path, default=DEFAULT_DECISIONS,
+                        help="Review decisions file (required to exist)")
     args = parser.parse_args()
 
     step_dir = STEP_DIR
@@ -111,7 +153,13 @@ def main():
         print(f"Fatal: could not read input: {e}", file=sys.stderr)
         sys.exit(1)
 
-    files, summary = build_exports(input_data)
+    try:
+        if not args.decisions.exists():
+            raise FileNotFoundError(f"no such file: {args.decisions}")
+        files, summary = build_exports(input_data, load_decisions(args.decisions))
+    except (OSError, ValueError) as e:
+        print(f"Fatal: could not apply review decisions: {e}", file=sys.stderr)
+        sys.exit(1)
     output_dir.mkdir(parents=True, exist_ok=True)
     file_results = []
     for file_name, content in files.items():

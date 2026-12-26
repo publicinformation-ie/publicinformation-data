@@ -6,6 +6,7 @@
     "fetch_listings",
     "extract_candidates",
     "normalize_candidates",
+    "apply_exclusion_rules",
     "map_domains",
     "link_motion_topics",
     "audit_lifecycle",
@@ -17,7 +18,8 @@
     "fetch_listings": "import_research_seed",
     "extract_candidates": "fetch_listings",
     "normalize_candidates": "extract_candidates",
-    "map_domains": "normalize_candidates",
+    "apply_exclusion_rules": "normalize_candidates",
+    "map_domains": "apply_exclusion_rules",
     "link_motion_topics": "map_domains",
     "audit_lifecycle": "link_motion_topics",
     "export_inventory": "audit_lifecycle"
