@@ -111,7 +111,39 @@ def _is_generic_title(text: str) -> bool:
     return False
 
 
+def _card_ancestor(link):
+    for node in link.parents:
+        if node.name in ("main", "body", "html"):
+            break
+        if node.name in ("article", "li", "tr") or any(
+                token in cls
+                for cls in node.get("class") or []
+                for token in ("card", "item", "publication")):
+            return node
+    return None
+
+
+def _card_title(card, link, listing_url):
+    """First non-generic title found inside the link's own card."""
+    for heading in card.find_all(["h1", "h2", "h3", "h4", "h5", "h6"]):
+        text = _collapse(heading.get_text(" ", strip=True))
+        if not _is_generic_title(text):
+            return text
+    key_url = normalize_url(urljoin(listing_url, link["href"].strip()))
+    for other in card.find_all("a", href=True):
+        text = _collapse(other.get_text(" ", strip=True))
+        if (not _is_generic_title(text) and normalize_url(
+                urljoin(listing_url, other["href"].strip())) == key_url):
+            return text
+    for img in link.find_all("img") or card.find_all("img"):
+        text = _collapse(img.get("alt") or "")
+        if not _is_generic_title(text):
+            return text
+    return None
+
+
 def _nearby_heading(link, allow_previous=True):
+    """Heading lookup for links that are not inside a card."""
     node = link
     for _ in range(4):
         node = node.parent
@@ -121,27 +153,28 @@ def _nearby_heading(link, allow_previous=True):
         if len(headings) == 1:
             return headings[0]
         if len(headings) > 1:
-            classes = node.get("class") or []
-            if node.name in ("article", "li", "tr") or any(
-                    any(token in cls for token in ("card", "item", "publication"))
-                    for cls in classes):
-                return headings[0]
             break
     if allow_previous:
         return link.find_previous(["h2", "h3", "h4", "h5", "h6"])
     return None
 
 
-def _link_title(link):
+def _link_title(link, listing_url):
     raw = _collapse(link.get_text(" ", strip=True))
     if raw and not _is_generic_title(raw):
         return raw
-    heading = _nearby_heading(
-        link, allow_previous=not _DOWNLOAD_SIZE_RE.match(raw.lower()))
-    if heading is not None:
-        heading_text = _collapse(heading.get_text(" ", strip=True))
-        if heading_text and not _is_generic_title(heading_text):
-            return heading_text
+    card = _card_ancestor(link)
+    if card is not None:
+        card_title = _card_title(card, link, listing_url)
+        if card_title:
+            return card_title
+    else:
+        heading = _nearby_heading(
+            link, allow_previous=not _DOWNLOAD_SIZE_RE.match(raw.lower()))
+        if heading is not None:
+            heading_text = _collapse(heading.get_text(" ", strip=True))
+            if heading_text and not _is_generic_title(heading_text):
+                return heading_text
     for attr in ("aria-label", "title"):
         value = link.get(attr)
         if value:
@@ -182,7 +215,7 @@ def extract_from_html(html: str, source: dict, accessed_on: str) -> list:
                     continue
                 if not _is_document_link(url):
                     continue
-                title = _link_title(link)
+                title = _link_title(link, listing_url)
                 if not title:
                     continue
                 key_url = normalize_url(url)

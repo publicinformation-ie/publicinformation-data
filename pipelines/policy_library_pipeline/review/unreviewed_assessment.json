@@ -1,0 +1,1113 @@
+{
+  "assessor": "opus",
+  "model": "claude-agent/opus",
+  "assessed_at": "2026-12-24",
+  "total": 110,
+  "summary": {
+    "permanent_policy": 9,
+    "progress_report": 7,
+    "something_else": 94
+  },
+  "items": [
+    {
+      "candidate_id": "4c3493a2f4a2083c8b6ec64c8bff67dc6eb8197ed748ab64a5dbf513d86b1615",
+      "title_as_listed": "Fisheries Management Notices 2027",
+      "category": "something_else",
+      "policy_name": null,
+      "period_years": null,
+      "confidence": "high",
+      "rationale": "Annual fisheries management notices are regulatory notices, not a policy or a report on one.",
+      "page_checked": false
+    },
+    {
+      "candidate_id": "aa412308d993ec4a5fbffae9648598b0e8b52f507b97a91fba9550f2a65a181a",
+      "title_as_listed": "2026 End of Year Payments - County by County Breakdown",
+      "category": "something_else",
+      "policy_name": null,
+      "period_years": null,
+      "confidence": "high",
+      "rationale": "County breakdown of payments is a statistics release.",
+      "page_checked": false
+    },
+    {
+      "candidate_id": "5c5b69405304038695345ba69504a38bda8dc66b659b7dd26cae33bad1a0542d",
+      "title_as_listed": "Statistics for Defective Concrete Block Scheme to the end of November 2026",
+      "category": "something_else",
+      "policy_name": null,
+      "period_years": null,
+      "confidence": "high",
+      "rationale": "Scheme statistics to a given month, not a policy or a policy progress report.",
+      "page_checked": false
+    },
+    {
+      "candidate_id": "f0f4cb2b7851bb35aeb67dd2e2a139f1e9494537cc6b6b8ba25d67cf69f676b7",
+      "title_as_listed": "Trail Repairs within Wicklow Mountains SAC – Determination on Screening for Appropriate Assessment",
+      "category": "something_else",
+      "policy_name": null,
+      "period_years": null,
+      "confidence": "high",
+      "rationale": "Statutory Appropriate Assessment screening determination for a single project.",
+      "page_checked": false
+    },
+    {
+      "candidate_id": "8012b6b1d9e5a93c8ca74ab740ce055e02f07abfae404c4412346c710e1d3ccc",
+      "title_as_listed": "Necessary Conservation Measures at Knocksink Woods SAC – Determination on Screening for Appropriate Assessment",
+      "category": "something_else",
+      "policy_name": null,
+      "period_years": null,
+      "confidence": "high",
+      "rationale": "Statutory Appropriate Assessment screening determination for a single project.",
+      "page_checked": false
+    },
+    {
+      "candidate_id": "0d7a67bc03675be7ab4c9c3ba1467cffb3ed9af6a2aeb3efadf3b1f1989aab70",
+      "title_as_listed": "Temporary Loop Walk Fencing within Doogort Machair/Lough Doo SAC – Determination on Screening for Appropriate Assessment",
+      "category": "something_else",
+      "policy_name": null,
+      "period_years": null,
+      "confidence": "high",
+      "rationale": "Statutory Appropriate Assessment screening determination for a single project.",
+      "page_checked": false
+    },
+    {
+      "candidate_id": "339705d1852a1568c9c0efe2bd6f31894d06143e05b8a3bc07b3079855e82ccd",
+      "title_as_listed": "Track Repairs within Wicklow Mountains SAC – Determination on Screening for Appropriate Assessment",
+      "category": "something_else",
+      "policy_name": null,
+      "period_years": null,
+      "confidence": "high",
+      "rationale": "Statutory Appropriate Assessment screening determination for a single project.",
+      "page_checked": false
+    },
+    {
+      "candidate_id": "7549ffb9f68c30886bed68de702077dba16d20ccef62d7f75d2e2df8000890ab",
+      "title_as_listed": "Refurbishment Works within Wicklow Mountains SAC – Determination on Screening for Appropriate Assessment",
+      "category": "something_else",
+      "policy_name": null,
+      "period_years": null,
+      "confidence": "high",
+      "rationale": "Statutory Appropriate Assessment screening determination for a single project.",
+      "page_checked": false
+    },
+    {
+      "candidate_id": "4c133470c55159d3f02b78c3037bc6932053c955c0d632d70f5722b06ba81533",
+      "title_as_listed": "Geotechnical Investigation at Clara Bog SAC – Determination on Screening for Appropriate Assessment",
+      "category": "something_else",
+      "policy_name": null,
+      "period_years": null,
+      "confidence": "high",
+      "rationale": "Statutory Appropriate Assessment screening determination for a single project.",
+      "page_checked": false
+    },
+    {
+      "candidate_id": "672974fab72b77b1848960d6b6e0256a627b4be2ccac8f271f0492ad4897a282",
+      "title_as_listed": "Contraception Prescribing Service",
+      "category": "something_else",
+      "policy_name": null,
+      "period_years": null,
+      "confidence": "medium",
+      "rationale": "Title indicates service information rather than a policy instrument; the page fetch was blocked (HTTP 403), so this rests on metadata only.",
+      "page_checked": false
+    },
+    {
+      "candidate_id": "670de201ac45a898290e3d59dc2abe8c0aa1f4d52d6711f619d6511a0a5423c8",
+      "title_as_listed": "Healthy Ireland Survey 2026",
+      "category": "something_else",
+      "policy_name": null,
+      "period_years": null,
+      "confidence": "medium",
+      "rationale": "Annual population health survey presenting statistics, not framed in the metadata as reporting on a specific policy.",
+      "page_checked": false
+    },
+    {
+      "candidate_id": "b6fab9886f1a5bdf175678d9ce067de1b3ae5a8bb3f4237d11bccf4e19284912",
+      "title_as_listed": "Compliance & Enforcement",
+      "category": "something_else",
+      "policy_name": null,
+      "period_years": null,
+      "confidence": "high",
+      "rationale": "EPA publications category listing page, not an individual document.",
+      "page_checked": false
+    },
+    {
+      "candidate_id": "907d831c3a395488d6b0944e8082c53b8c5645ed58559dc2d02169d1a72bec03",
+      "title_as_listed": "Monitoring & Assessment",
+      "category": "something_else",
+      "policy_name": null,
+      "period_years": null,
+      "confidence": "high",
+      "rationale": "EPA publications category listing page, not an individual document.",
+      "page_checked": false
+    },
+    {
+      "candidate_id": "cce9b600c2133edb17e6e2965d8f088ac0f194220c21bab3648520f11136857e",
+      "title_as_listed": "Licensing & Permitting",
+      "category": "something_else",
+      "policy_name": null,
+      "period_years": null,
+      "confidence": "high",
+      "rationale": "EPA publications category listing page, not an individual document.",
+      "page_checked": false
+    },
+    {
+      "candidate_id": "475ac0b8594beba7a0037f565113a658069f912286e922f9a44208ce508f0b71",
+      "title_as_listed": "Research",
+      "category": "something_else",
+      "policy_name": null,
+      "period_years": null,
+      "confidence": "high",
+      "rationale": "EPA publications category listing page, not an individual document.",
+      "page_checked": false
+    },
+    {
+      "candidate_id": "1ac7d0dc45fad24d42449e356bf8b31d33b7d5a519cbc3066d9dbde712932c98",
+      "title_as_listed": "Corporate",
+      "category": "something_else",
+      "policy_name": null,
+      "period_years": null,
+      "confidence": "high",
+      "rationale": "EPA publications category listing page, not an individual document.",
+      "page_checked": false
+    },
+    {
+      "candidate_id": "d1f2a9d06372de043d611581c01ff4c089433501801fbf09b144a57c437846f6",
+      "title_as_listed": "Circular Economy",
+      "category": "something_else",
+      "policy_name": null,
+      "period_years": null,
+      "confidence": "high",
+      "rationale": "EPA publications category listing page (conference material, procurement criteria), not an individual policy document.",
+      "page_checked": true
+    },
+    {
+      "candidate_id": "585f6595dac194c5077ef8012f53cc20e1670c699ffae9ff5d5321bc06898c37",
+      "title_as_listed": "HSE Absence report - National - November 2026",
+      "category": "something_else",
+      "policy_name": null,
+      "period_years": null,
+      "confidence": "high",
+      "rationale": "Monthly staff absence statistics.",
+      "page_checked": false
+    },
+    {
+      "candidate_id": "7115181aa713e878c6543e324df9b88e73c3e2d7c815150aff3b504cf5634da7",
+      "title_as_listed": "Hospital Patient Safety Indicator Report (HPSIR) for St. James's Hospital - October 2026",
+      "category": "something_else",
+      "policy_name": null,
+      "period_years": null,
+      "confidence": "high",
+      "rationale": "Monthly hospital patient safety indicator statistics for one hospital.",
+      "page_checked": false
+    },
+    {
+      "candidate_id": "20cfcbbb122d2ace4a3f499cb33b8a6bdb648cddeef1cea3bcd0f8c4e7d69d97",
+      "title_as_listed": "Organ Donation Transplant Ireland Annual Report 2025",
+      "category": "something_else",
+      "policy_name": null,
+      "period_years": null,
+      "confidence": "medium",
+      "rationale": "Annual activity and performance report of a clinical service; its page names no policy or strategy that it reports on.",
+      "page_checked": true
+    },
+    {
+      "candidate_id": "f6350f064380a08d787d4fe1a5e9548d0d53b5964b65310da5c3710cc2080ba9",
+      "title_as_listed": "Hospital Patient Safety Indicator Report (HPSIR) for Naas General Hospital - October 2026",
+      "category": "something_else",
+      "policy_name": null,
+      "period_years": null,
+      "confidence": "high",
+      "rationale": "Monthly hospital patient safety indicator statistics for one hospital.",
+      "page_checked": false
+    },
+    {
+      "candidate_id": "83e2532e35eb36a351ef3bbce9bee78e20ba355d6f909c590b7178b0ceecfb8b",
+      "title_as_listed": "Irish Maternity Indicator System (IMIS) National Report Quarter 2 2026",
+      "category": "something_else",
+      "policy_name": null,
+      "period_years": null,
+      "confidence": "high",
+      "rationale": "Quarterly maternity indicator statistics.",
+      "page_checked": false
+    },
+    {
+      "candidate_id": "54ed1ec810826156210a13928ab1036e663aac2162b4f38b1e4056514f3a8bf3",
+      "title_as_listed": "Health Needs Assessment for the Prevention of Drugs and Alcohol in Ireland",
+      "category": "something_else",
+      "policy_name": null,
+      "period_years": null,
+      "confidence": "high",
+      "rationale": "One-off needs assessment to inform prevention planning, not a policy or a report on one.",
+      "page_checked": true
+    },
+    {
+      "candidate_id": "e9bff6e604f3cf7ddb39452d216b561ed3487642f62efe622e1c5b87e5ce8802",
+      "title_as_listed": "Hospital Patient Safety Indicator Report (HPSIR) for Children's Health Ireland at Temple Street - September 2026",
+      "category": "something_else",
+      "policy_name": null,
+      "period_years": null,
+      "confidence": "high",
+      "rationale": "Monthly hospital patient safety indicator statistics for one hospital.",
+      "page_checked": false
+    },
+    {
+      "candidate_id": "ca7ed5557690d1ce96902d75ba16822b7f7ed067a5f451b332afbff5bcd1d27c",
+      "title_as_listed": "Hospital Patient Safety Indicator Report (HPSIR) for Children's Health Ireland at Tallaght - September 2026",
+      "category": "something_else",
+      "policy_name": null,
+      "period_years": null,
+      "confidence": "high",
+      "rationale": "Monthly hospital patient safety indicator statistics for one hospital.",
+      "page_checked": false
+    },
+    {
+      "candidate_id": "bc387d2ba449ccf1a7069a08352609912745e294fae8c5e9b5d57c86b68f4dba",
+      "title_as_listed": "Hospital Patient Safety Indicator Report (HPSIR) for Tallaght University Hospital - October 2026",
+      "category": "something_else",
+      "policy_name": null,
+      "period_years": null,
+      "confidence": "high",
+      "rationale": "Monthly hospital patient safety indicator statistics for one hospital.",
+      "page_checked": false
+    },
+    {
+      "candidate_id": "352e0783ebe9ada3c7509e38e81dfffcbf447b5818a6c635eb358ceff7b07712",
+      "title_as_listed": "Hospital Patient Safety Indicator Report (HPSIR) for Children's Health Ireland at Crumlin - September 2026",
+      "category": "something_else",
+      "policy_name": null,
+      "period_years": null,
+      "confidence": "high",
+      "rationale": "Monthly hospital patient safety indicator statistics for one hospital.",
+      "page_checked": false
+    },
+    {
+      "candidate_id": "80821227c8f470e023a308def9818b1933e51ce1f044dfb89ade28b4805486ec",
+      "title_as_listed": "Guidance Note 15 Cook-chill Systems in the Food Service Sector 09-12-2026 A cook-chill food is a food product produced using a cook-chill system with a shelf life not greater than five...",
+      "category": "something_else",
+      "policy_name": null,
+      "period_years": null,
+      "confidence": "high",
+      "rationale": "Technical compliance guidance note for food businesses.",
+      "page_checked": false
+    },
+    {
+      "candidate_id": "73a176f58bc7552e4cd3293b7b0ba62974135e2a7ade45685109a9f9d9ca5949",
+      "title_as_listed": "Public Consultation Report on General Non-Specific Health Claims",
+      "category": "something_else",
+      "policy_name": null,
+      "period_years": null,
+      "confidence": "high",
+      "rationale": "Report on a public consultation.",
+      "page_checked": false
+    },
+    {
+      "candidate_id": "19303736e634d215d9b10e79ed5ae89c58f6cb0592e96cf321737f390c1fee78",
+      "title_as_listed": "Evaluation of consumer and food business views on a Food Hygiene Rating Scheme for Ireland",
+      "category": "something_else",
+      "policy_name": null,
+      "period_years": null,
+      "confidence": "medium",
+      "rationale": "One-off research evaluating options or views on a food hygiene rating scheme for Ireland, not a review of an adopted Irish policy.",
+      "page_checked": false
+    },
+    {
+      "candidate_id": "df27e1e8fa84115dd3e3cb6d2ed8e0f04dae928305b0313f8cd6317a1b8d1437",
+      "title_as_listed": "Evaluation of food hygiene rating schemes and recommendations for Ireland",
+      "category": "something_else",
+      "policy_name": null,
+      "period_years": null,
+      "confidence": "medium",
+      "rationale": "One-off research evaluating options or views on a food hygiene rating scheme for Ireland, not a review of an adopted Irish policy.",
+      "page_checked": false
+    },
+    {
+      "candidate_id": "1976886249165225ff1ac875617cbcf4c96c67cc9664d0191f60557b2899fa16",
+      "title_as_listed": "Guidance Note 25 Guidance for the assessment of compliance of legislation applicable to natural mineral waters, spring waters and other water",
+      "category": "something_else",
+      "policy_name": null,
+      "period_years": null,
+      "confidence": "high",
+      "rationale": "Technical compliance guidance note for food businesses.",
+      "page_checked": false
+    },
+    {
+      "candidate_id": "a426dc059b6eeebbd3267a17d24d4af453ebee97a63492a9761c822f4345cf10",
+      "title_as_listed": "Guidance Note 37 Good Manufacturing Practices for the Production of Ready-to-eat Unpasteurised Fermented Plant-based Products",
+      "category": "something_else",
+      "policy_name": null,
+      "period_years": null,
+      "confidence": "high",
+      "rationale": "Technical compliance guidance note for food businesses.",
+      "page_checked": false
+    },
+    {
+      "candidate_id": "4857ca5097b870a5ff4e83d7915efecd320b6cae254116f7a5e534caf612da08",
+      "title_as_listed": "Today’s Farm October – November – December 2026",
+      "category": "something_else",
+      "policy_name": null,
+      "period_years": null,
+      "confidence": "high",
+      "rationale": "Issue of a Teagasc periodical.",
+      "page_checked": false
+    },
+    {
+      "candidate_id": "40468e76446c092280dfe0fc14d22e918d6f4a8b6413de90a3821f60cd32b85f",
+      "title_as_listed": "TResearch Autumn/Winter 2026",
+      "category": "something_else",
+      "policy_name": null,
+      "period_years": null,
+      "confidence": "high",
+      "rationale": "Issue of a Teagasc periodical.",
+      "page_checked": false
+    },
+    {
+      "candidate_id": "08a415d757f13bcacae3e6ad147f773734809cd27e161d9a42a70acd3b04ab6c",
+      "title_as_listed": "TResearch Autumn/Winter 2026",
+      "category": "something_else",
+      "policy_name": null,
+      "period_years": null,
+      "confidence": "high",
+      "rationale": "Listed title does not match the URL; the page is the National Farm Survey Sustainability Report 2025, a statistical report not tied to a policy.",
+      "page_checked": true
+    },
+    {
+      "candidate_id": "b2e29fd6120d12b843f47f0f9ef7dd027d32b21707567586baf38f1816de7838",
+      "title_as_listed": "TResearch Autumn/Winter 2026",
+      "category": "something_else",
+      "policy_name": null,
+      "period_years": null,
+      "confidence": "high",
+      "rationale": "Listed title does not match the URL; the URL points to presentations on the National Farm Survey Sustainability Report 2025.",
+      "page_checked": false
+    },
+    {
+      "candidate_id": "585c102dbb75d3a0e01e6b161ea05d04d14ae1142fc7e33455fa1b98621e98ba",
+      "title_as_listed": "TResearch Autumn/Winter 2026",
+      "category": "something_else",
+      "policy_name": null,
+      "period_years": null,
+      "confidence": "high",
+      "rationale": "Listed title does not match the URL; the URL points to a call for evidence on farm capital investments after CAP 2027.",
+      "page_checked": false
+    },
+    {
+      "candidate_id": "cea05eeae876438d9f601901293e82b8186373c4b2abb1912a5eefffe288405b",
+      "title_as_listed": "TResearch Autumn/Winter 2026",
+      "category": "something_else",
+      "policy_name": null,
+      "period_years": null,
+      "confidence": "high",
+      "rationale": "Listed title does not match the URL; the URL points to conference or symposium material.",
+      "page_checked": false
+    },
+    {
+      "candidate_id": "d86d92aca0e9b542885e2165d2c0d0724d0056424086441764d6eca76e483dd7",
+      "title_as_listed": "TResearch Autumn/Winter 2026",
+      "category": "something_else",
+      "policy_name": null,
+      "period_years": null,
+      "confidence": "high",
+      "rationale": "Listed title does not match the URL; the page is the Outlook 2027 economic situation and outlook publication.",
+      "page_checked": true
+    },
+    {
+      "candidate_id": "6322a8be63379bef8060c949cd00c99da6acfa84edd266a9d05da349f8cbc011",
+      "title_as_listed": "TResearch Autumn/Winter 2026",
+      "category": "something_else",
+      "policy_name": null,
+      "period_years": null,
+      "confidence": "high",
+      "rationale": "Listed title does not match the URL; the URL points to Outlook 2027 presentations.",
+      "page_checked": false
+    },
+    {
+      "candidate_id": "c505bbaa7e33902a119a3baee034c66c2980335c7c027c44ca05c72739f83032",
+      "title_as_listed": "TResearch Autumn/Winter 2026",
+      "category": "something_else",
+      "policy_name": null,
+      "period_years": null,
+      "confidence": "high",
+      "rationale": "Listed title does not match the URL; the URL points to conference or symposium material.",
+      "page_checked": false
+    },
+    {
+      "candidate_id": "ae9a80a5a7192d0b3c21c7db651917d07ed6d2ad8228a95cfb097b7cde4a9fea",
+      "title_as_listed": "TResearch Autumn/Winter 2026",
+      "category": "something_else",
+      "policy_name": null,
+      "period_years": null,
+      "confidence": "high",
+      "rationale": "Listed title does not match the URL; the URL points to conference or symposium material.",
+      "page_checked": false
+    },
+    {
+      "candidate_id": "0d7378bb594c0f17ceb94eacec4bffa6926723f07f59d5a57ea1c0a65330d58e",
+      "title_as_listed": "TResearch Autumn/Winter 2026",
+      "category": "something_else",
+      "policy_name": null,
+      "period_years": null,
+      "confidence": "high",
+      "rationale": "Listed title does not match the URL; the URL points to conference or symposium material.",
+      "page_checked": false
+    },
+    {
+      "candidate_id": "e748422659a245bb83ce3d23cb830a5dba9294e955ed9bd1d610939e93edb883",
+      "title_as_listed": "TResearch Autumn/Winter 2026",
+      "category": "something_else",
+      "policy_name": null,
+      "period_years": null,
+      "confidence": "high",
+      "rationale": "Listed title does not match the URL; the URL points to conference or symposium material.",
+      "page_checked": false
+    },
+    {
+      "candidate_id": "54a788296716bd8d21eb62182b0a4ba30292598565a0c1740a9b18dd1fcae321",
+      "title_as_listed": "Sustainability Strategy",
+      "category": "something_else",
+      "policy_name": null,
+      "period_years": null,
+      "confidence": "low",
+      "rationale": "Listed title does not match the URL; the PDF is a guide to caring for archival collections; a real Sustainability Strategy may exist at another URL and would be a policy.",
+      "page_checked": true
+    },
+    {
+      "candidate_id": "33eb13c942ffca9636537e50fe0fe72be092824c03fad91357cfa8b14dbd3f95",
+      "title_as_listed": "Archival Collections Guide",
+      "category": "progress_report",
+      "policy_name": "Our Place in Time: Heritage Council Strategic Plan 2023-2028",
+      "period_years": "2025",
+      "confidence": "medium",
+      "rationale": "Listed title does not match the URL; the PDF is the Heritage Council Annual Report 2025, which reports on the year and refers to delivering the 2023-2028 strategic plan.",
+      "page_checked": true
+    },
+    {
+      "candidate_id": "cd0f51f8787a72361f99bbbb2422a08d173ee92854f146f66e0072e2fea35745",
+      "title_as_listed": "2025 Annual Report of The Heritage Council",
+      "category": "permanent_policy",
+      "policy_name": "Heritage Council Diversity, Equity and Inclusion (DEI) Policy",
+      "period_years": null,
+      "confidence": "medium",
+      "rationale": "Listed title does not match the URL; the PDF is the Heritage Council DEI Policy, labelled a working document, with no policy period of its own stated.",
+      "page_checked": true
+    },
+    {
+      "candidate_id": "581c0563ba0aa3924f396946315393e5b5e2872f96718f1bdcd7352dd1ff27b8",
+      "title_as_listed": "Heritage Council DEI Policy",
+      "category": "something_else",
+      "policy_name": null,
+      "period_years": null,
+      "confidence": "medium",
+      "rationale": "Listed title does not match the URL; the PDF is a County Biodiversity Areas FAQ; the DEI Policy itself is the PDF listed under \"2025 Annual Report of The Heritage Council\".",
+      "page_checked": true
+    },
+    {
+      "candidate_id": "51940e07e83d083550255db5701060b4ed9d5c13d4cdc321e352a439fa930b8c",
+      "title_as_listed": "County Biodiversity Areas FAQs",
+      "category": "progress_report",
+      "policy_name": "Our Place in Time: Heritage Council Strategic Plan 2023-2028",
+      "period_years": "2024",
+      "confidence": "medium",
+      "rationale": "Listed title does not match the URL; the PDF is the Heritage Council Annual Report 2024, a corporate annual report from within the 2023-2028 strategic plan period; the link to that plan is inferred.",
+      "page_checked": true
+    },
+    {
+      "candidate_id": "a1a366a43284061fb8f44d2a43b3dcc585fd20a34dcd12b6faa08750cff1767e",
+      "title_as_listed": "Heritage Council 2024 Annual Report",
+      "category": "something_else",
+      "policy_name": null,
+      "period_years": null,
+      "confidence": "medium",
+      "rationale": "Listed title does not match the URL; the PDF is an independent research report that says it does not represent Heritage Council policy.",
+      "page_checked": true
+    },
+    {
+      "candidate_id": "aee3b43786566f7a46777f69d7f11fbe8145ffc053be899d68d0c4c0f7c3ce82",
+      "title_as_listed": "Best Practice in Community Management of Heritage Rich Landscapes",
+      "category": "something_else",
+      "policy_name": null,
+      "period_years": null,
+      "confidence": "high",
+      "rationale": "Listed title does not match the URL; the URL points to a Transition Year Adopt a Monument guide.",
+      "page_checked": false
+    },
+    {
+      "candidate_id": "b28f5212be9128b7d8f914231cf34d501e0210ee55044e5449b23f1f0dbfb27d",
+      "title_as_listed": "TY Adopt a Monument Guide",
+      "category": "something_else",
+      "policy_name": null,
+      "period_years": null,
+      "confidence": "high",
+      "rationale": "Listed title does not match the URL; the URL points to a guide on supporting biodiversity in faith grounds.",
+      "page_checked": false
+    },
+    {
+      "candidate_id": "de6f93cdb0083f26da15c0e0ab694adc0560f5897412e68395c749281c28d67f",
+      "title_as_listed": "Interreg PROGRESS Action Plan",
+      "category": "permanent_policy",
+      "policy_name": "Interreg PROGRESS Action Plan for the Eastern and Midland Regional Assembly",
+      "period_years": null,
+      "confidence": "medium",
+      "rationale": "Action plan dated July 2022 to improve RSES implementation on ecosystem services; it is an EU project deliverable, and only the project period (to July 2023) is stated.",
+      "page_checked": true
+    },
+    {
+      "candidate_id": "17df0c5f46c9272ac629edec5b0dee8bb4b0cf9df8b120b9487652aa2614e370",
+      "title_as_listed": "Pilot Action Technical Report",
+      "category": "something_else",
+      "policy_name": null,
+      "period_years": null,
+      "confidence": "high",
+      "rationale": "Technical report on a green infrastructure mapping pilot.",
+      "page_checked": true
+    },
+    {
+      "candidate_id": "eec4e1223ef0da50de169ea5c78716b8f1ccababd213305d229febd3e7dc1264",
+      "title_as_listed": "Workshop Summary Document",
+      "category": "something_else",
+      "policy_name": null,
+      "period_years": null,
+      "confidence": "high",
+      "rationale": "Workshop summary.",
+      "page_checked": false
+    },
+    {
+      "candidate_id": "1745ca7ffa1c070b4d3be75826847647f0c440949e8765326879ab1de53eb03a",
+      "title_as_listed": "Handbook #1",
+      "category": "something_else",
+      "policy_name": null,
+      "period_years": null,
+      "confidence": "high",
+      "rationale": "Project handbook published with the Interreg PROGRESS materials, not a policy instrument.",
+      "page_checked": false
+    },
+    {
+      "candidate_id": "2f4de12713cdad2dafaef22bccddfa1eb85e58a087f1db887d0d33d81f05e5cf",
+      "title_as_listed": "Infographic #1",
+      "category": "something_else",
+      "policy_name": null,
+      "period_years": null,
+      "confidence": "high",
+      "rationale": "Project infographic, not a policy instrument.",
+      "page_checked": false
+    },
+    {
+      "candidate_id": "486ba079da4452aa534de0313e6c4183116e386c9b52b8267d41379ec185ad59",
+      "title_as_listed": "Policy Brief #1",
+      "category": "something_else",
+      "policy_name": null,
+      "period_years": null,
+      "confidence": "high",
+      "rationale": "Knowledge-sharing brief on valuing ecosystem services, not an adopted policy.",
+      "page_checked": true
+    },
+    {
+      "candidate_id": "3ef63380c22b0251168df490ac20334232417bbe3d86ebb2a4395cf2182562e0",
+      "title_as_listed": "Handbook #2",
+      "category": "something_else",
+      "policy_name": null,
+      "period_years": null,
+      "confidence": "high",
+      "rationale": "Project handbook published with the Interreg PROGRESS materials, not a policy instrument.",
+      "page_checked": false
+    },
+    {
+      "candidate_id": "c8f5545ccb718c64b0965303af6784da97974fb3d98f86dd9d900c4172e5cadc",
+      "title_as_listed": "Infographic #2",
+      "category": "something_else",
+      "policy_name": null,
+      "period_years": null,
+      "confidence": "high",
+      "rationale": "Project infographic, not a policy instrument.",
+      "page_checked": false
+    },
+    {
+      "candidate_id": "8425465b3ea47948f9ad2fcffe42dd85a20fc98fb61953151c920c224dd42148",
+      "title_as_listed": "Policy Brief #2",
+      "category": "something_else",
+      "policy_name": null,
+      "period_years": null,
+      "confidence": "high",
+      "rationale": "Knowledge-sharing policy brief in the same project series as Policy Brief #1, not an adopted policy.",
+      "page_checked": false
+    },
+    {
+      "candidate_id": "26ab2bdebe193ba2dc99209fe89f4ee85dbf0c0e057dc294852538f38e474471",
+      "title_as_listed": "Handbook #3",
+      "category": "something_else",
+      "policy_name": null,
+      "period_years": null,
+      "confidence": "high",
+      "rationale": "Project handbook published with the Interreg PROGRESS materials, not a policy instrument.",
+      "page_checked": false
+    },
+    {
+      "candidate_id": "1e3747a3fd9013e85f9453bd3b0e9bd522f97a0d325182b86c00cd2da7ddf3f8",
+      "title_as_listed": "Infographic #3",
+      "category": "something_else",
+      "policy_name": null,
+      "period_years": null,
+      "confidence": "high",
+      "rationale": "Project infographic, not a policy instrument.",
+      "page_checked": false
+    },
+    {
+      "candidate_id": "fa3694cb6514ee3da75823d2937f1e272f6f4b236341c68476b694118648e8b9",
+      "title_as_listed": "Policy Brief #3",
+      "category": "something_else",
+      "policy_name": null,
+      "period_years": null,
+      "confidence": "high",
+      "rationale": "Knowledge-sharing policy brief in the same project series as Policy Brief #1, not an adopted policy.",
+      "page_checked": false
+    },
+    {
+      "candidate_id": "6421737eb46a1e1ff76cb80599217b68a0033abc7db73ed37af3f389fc1ed9ac",
+      "title_as_listed": "Handbook #4",
+      "category": "something_else",
+      "policy_name": null,
+      "period_years": null,
+      "confidence": "high",
+      "rationale": "Project handbook published with the Interreg PROGRESS materials, not a policy instrument.",
+      "page_checked": false
+    },
+    {
+      "candidate_id": "a8c6cd4404eabe4af064a27fd232fa93212a15f90ab34ea644f63afbad09d961",
+      "title_as_listed": "Infographic #4",
+      "category": "something_else",
+      "policy_name": null,
+      "period_years": null,
+      "confidence": "high",
+      "rationale": "Project infographic, not a policy instrument.",
+      "page_checked": false
+    },
+    {
+      "candidate_id": "e96be1a5fae9c54f9eff4697bbda3bc1dccc422cada0e1be6241855e831d2c1a",
+      "title_as_listed": "Policy Brief #4",
+      "category": "something_else",
+      "policy_name": null,
+      "period_years": null,
+      "confidence": "high",
+      "rationale": "Knowledge-sharing policy brief in the same project series as Policy Brief #1, not an adopted policy.",
+      "page_checked": false
+    },
+    {
+      "candidate_id": "9cb04405b13150f2968ece41e18ef1c0047bafc8da821601d381c716cc7f3129",
+      "title_as_listed": "Regional Economic Profile",
+      "category": "something_else",
+      "policy_name": null,
+      "period_years": null,
+      "confidence": "high",
+      "rationale": "Regional economic profile data and analysis.",
+      "page_checked": false
+    },
+    {
+      "candidate_id": "79b807f78279b3d7a83edddb2783ae0b6f43cc2799048c46ad2b16640bbe1b81",
+      "title_as_listed": "Regional Economic Profile: Summary Infographics",
+      "category": "something_else",
+      "policy_name": null,
+      "period_years": null,
+      "confidence": "high",
+      "rationale": "Regional economic profile data and analysis.",
+      "page_checked": false
+    },
+    {
+      "candidate_id": "63e519f74c76ccb554b86a1ed605a21d632e8a42a2f79828edc69834ca7b7de7",
+      "title_as_listed": "Regional Economic Briefing Note: Higher Education Attainment Rates",
+      "category": "something_else",
+      "policy_name": null,
+      "period_years": null,
+      "confidence": "high",
+      "rationale": "Regional economic briefing note presenting statistics.",
+      "page_checked": false
+    },
+    {
+      "candidate_id": "6487df98063b812743bcf422cebd770cd647e7ef5e5df3164912bc5b13fea7fd",
+      "title_as_listed": "NWRA’s County Data Dashboards – Cavan",
+      "category": "something_else",
+      "policy_name": null,
+      "period_years": null,
+      "confidence": "high",
+      "rationale": "County data dashboard of statistics.",
+      "page_checked": false
+    },
+    {
+      "candidate_id": "437a2dde5bd02747e353d259327698084033f56ffac6e9d20442b1c8cf5eef59",
+      "title_as_listed": "NWRA’s County Data Dashboards – Donegal",
+      "category": "something_else",
+      "policy_name": null,
+      "period_years": null,
+      "confidence": "high",
+      "rationale": "County data dashboard of statistics.",
+      "page_checked": false
+    },
+    {
+      "candidate_id": "af9f6043e3cd270411bf14bfd600bcb47dbf64169d265464ad5cc9e8cb965b60",
+      "title_as_listed": "NWRA’s County Data Dashboards – Galway",
+      "category": "something_else",
+      "policy_name": null,
+      "period_years": null,
+      "confidence": "high",
+      "rationale": "County data dashboard of statistics.",
+      "page_checked": false
+    },
+    {
+      "candidate_id": "fd00ba610366de0e4b82ed41ef650501769f358c17350c88d94c54ff8e6f8c5f",
+      "title_as_listed": "NWRA’s County Data Dashboards – Leitrim",
+      "category": "something_else",
+      "policy_name": null,
+      "period_years": null,
+      "confidence": "high",
+      "rationale": "County data dashboard of statistics.",
+      "page_checked": false
+    },
+    {
+      "candidate_id": "f0d65abb6165f2ee77149079783fc692a1d4d6ae8e33d959b5ed4b4c7a4a3b80",
+      "title_as_listed": "NWRA’s County Data Dashboards – Mayo",
+      "category": "something_else",
+      "policy_name": null,
+      "period_years": null,
+      "confidence": "high",
+      "rationale": "County data dashboard of statistics.",
+      "page_checked": false
+    },
+    {
+      "candidate_id": "3dc94389900cc619c81c6996d6365e531cdc6a250ff671d1d9ab8e7badf453d7",
+      "title_as_listed": "NWRA’s County Data Dashboards – Monaghan",
+      "category": "something_else",
+      "policy_name": null,
+      "period_years": null,
+      "confidence": "high",
+      "rationale": "County data dashboard of statistics.",
+      "page_checked": false
+    },
+    {
+      "candidate_id": "d2f7ce68d11478c7d2c7679ca8eea924211e7fc25cc6691aec0f98a867b06d7f",
+      "title_as_listed": "NWRA’s County Data Dashboards – Roscommon",
+      "category": "something_else",
+      "policy_name": null,
+      "period_years": null,
+      "confidence": "high",
+      "rationale": "County data dashboard of statistics.",
+      "page_checked": false
+    },
+    {
+      "candidate_id": "97ad8cdaefb18b1a0bc7c9da88ad65b643e7043ce62ba3e25382a2419b1ae0d5",
+      "title_as_listed": "NWRA’s County Data Dashboards – Sligo",
+      "category": "something_else",
+      "policy_name": null,
+      "period_years": null,
+      "confidence": "high",
+      "rationale": "County data dashboard of statistics.",
+      "page_checked": false
+    },
+    {
+      "candidate_id": "31a2f4fd0b8b5a7b31522db83d5a5688a0b296e4093a03dc19095474f1409a13",
+      "title_as_listed": "Regional Economic Briefing Note – Eurostat Regional Statistics",
+      "category": "something_else",
+      "policy_name": null,
+      "period_years": null,
+      "confidence": "high",
+      "rationale": "Regional economic briefing note presenting statistics.",
+      "page_checked": false
+    },
+    {
+      "candidate_id": "f00b07a7fd4dc981ea02985a1ee030de320104596f6f8ee457f3d9ec0bd95870",
+      "title_as_listed": "Regional Economic Briefing Note on County / Regional GDP, Disposable Income and Employment (Infographics)",
+      "category": "something_else",
+      "policy_name": null,
+      "period_years": null,
+      "confidence": "high",
+      "rationale": "Regional economic briefing note presenting statistics.",
+      "page_checked": false
+    },
+    {
+      "candidate_id": "ac76cf4b5b50369021cce72d81820091378f615b9c71f5a88137832c06d604c4",
+      "title_as_listed": "Regional Economic Briefing Note on “ Regional Innovation Scoreboard ”",
+      "category": "something_else",
+      "policy_name": null,
+      "period_years": null,
+      "confidence": "high",
+      "rationale": "Regional economic briefing note presenting statistics.",
+      "page_checked": false
+    },
+    {
+      "candidate_id": "ca310258ec05212994e3e4644d13e34ff8714dc38a142c45f2c21345263b5c86",
+      "title_as_listed": "Regional Economic Briefing Note on “ Regional & County Card Payment Data ”",
+      "category": "something_else",
+      "policy_name": null,
+      "period_years": null,
+      "confidence": "high",
+      "rationale": "Regional economic briefing note presenting statistics.",
+      "page_checked": false
+    },
+    {
+      "candidate_id": "069e212b92cf061dbe0dd5d0f0287ddc7c8c4e9b10d68de35dee73eeb7dadb3a",
+      "title_as_listed": "Regional Economic Briefing Note on “ Disposable Income 2023 ”",
+      "category": "something_else",
+      "policy_name": null,
+      "period_years": null,
+      "confidence": "high",
+      "rationale": "Regional economic briefing note presenting statistics.",
+      "page_checked": false
+    },
+    {
+      "candidate_id": "7fdf4018f07d5f5b5834dfa31303253688cb9e15aeea8927266befadd1b001b0",
+      "title_as_listed": "Regional Infrastructure Tracker",
+      "category": "progress_report",
+      "policy_name": "National Planning Framework; Northern and Western Regional Spatial and Economic Strategy 2020-2032",
+      "period_years": "2016 to April 2024",
+      "confidence": "medium",
+      "rationale": "Tracks infrastructure investment, assesses progress on National Planning Framework outcomes and cites the RSES objective requiring a tracker and progress report every two years.",
+      "page_checked": true
+    },
+    {
+      "candidate_id": "3f33ef64f209513857439cef428e9c0f10ec2f115dca20a2e9c32876e2ecd3ff",
+      "title_as_listed": "Regional Economic Briefing Note on “ Regional Housing Activity ”",
+      "category": "something_else",
+      "policy_name": null,
+      "period_years": null,
+      "confidence": "high",
+      "rationale": "Regional economic briefing note presenting statistics.",
+      "page_checked": false
+    },
+    {
+      "candidate_id": "caf0d5794140345a1e61fa09f0d95c8c638519ed565e8841abc2e0e552f5071c",
+      "title_as_listed": "Regional Economic Briefing Note on “ Annual Employment Survey ”",
+      "category": "something_else",
+      "policy_name": null,
+      "period_years": null,
+      "confidence": "high",
+      "rationale": "Regional economic briefing note presenting statistics.",
+      "page_checked": false
+    },
+    {
+      "candidate_id": "dec623fd254a7a0c02ee9c291ad8be01d4208d9e8b43fdd29258c22fe8777ce8",
+      "title_as_listed": "Regional Economic Briefing Note on “ Regional Competitiveness Index ”",
+      "category": "something_else",
+      "policy_name": null,
+      "period_years": null,
+      "confidence": "high",
+      "rationale": "Regional economic briefing note presenting statistics.",
+      "page_checked": false
+    },
+    {
+      "candidate_id": "44c8824cc655ebb30309f8d44bdc3e88cb1c5220d103db6dc6f42a4105550f93",
+      "title_as_listed": "Regional Economic Briefing Note on “ Regional GDP Statistics ”",
+      "category": "something_else",
+      "policy_name": null,
+      "period_years": null,
+      "confidence": "high",
+      "rationale": "Regional economic briefing note presenting statistics.",
+      "page_checked": false
+    },
+    {
+      "candidate_id": "074958e28a821c3a230d02154d82e0c6b6135ebf09968d1580892b71fbf8dded",
+      "title_as_listed": "Regional EV Charge Point Analysis",
+      "category": "something_else",
+      "policy_name": null,
+      "period_years": null,
+      "confidence": "high",
+      "rationale": "One-off regional analysis.",
+      "page_checked": false
+    },
+    {
+      "candidate_id": "d8b2de2f7ea835065a522e5d5cdc0327efe7ffbc83c5244b80657825a2c884ff",
+      "title_as_listed": "Reimagining Regional Development",
+      "category": "something_else",
+      "policy_name": null,
+      "period_years": null,
+      "confidence": "medium",
+      "rationale": "Promotional explainer about the Regional Spatial and Economic Strategy, not the strategy or a progress report.",
+      "page_checked": true
+    },
+    {
+      "candidate_id": "2d028793a73e5cb8c8fe2167e0d4a6c0bc9cca4ea8fa01f4423b6274d4640ede",
+      "title_as_listed": "Economic Impact of the Atlantic Technological University",
+      "category": "something_else",
+      "policy_name": null,
+      "period_years": null,
+      "confidence": "high",
+      "rationale": "One-off economic impact study.",
+      "page_checked": false
+    },
+    {
+      "candidate_id": "e3b521719030fd883482ac4ed6bf7f0bfb06d81ef3eb4a3cb2904cd6bab04422",
+      "title_as_listed": "Regional Vacancy and Dereliction Analysis",
+      "category": "something_else",
+      "policy_name": null,
+      "period_years": null,
+      "confidence": "high",
+      "rationale": "One-off regional analysis.",
+      "page_checked": false
+    },
+    {
+      "candidate_id": "3f82a2386f6c01737e5e1f5d281d1d0b3198642eb592b587248b9ff82c935119",
+      "title_as_listed": "COVID-19 Regional Economic Analysis",
+      "category": "something_else",
+      "policy_name": null,
+      "period_years": null,
+      "confidence": "high",
+      "rationale": "One-off economic analysis of COVID-19 effects.",
+      "page_checked": false
+    },
+    {
+      "candidate_id": "aff7ca541e08f14956d8201a6babdd01163e7a4f1d9780f80aa24e24dbcfca07",
+      "title_as_listed": "A Region in Transition: The Way Forward",
+      "category": "something_else",
+      "policy_name": null,
+      "period_years": null,
+      "confidence": "medium",
+      "rationale": "Economic analysis with recommendations on the regional reclassification, not an adopted policy instrument.",
+      "page_checked": true
+    },
+    {
+      "candidate_id": "eea0b6da2062f369cafc2f4bf586c24eae1bd2f2871cfc4ec6aeb01b7b616c1a",
+      "title_as_listed": "Irish National Action Plan for the Sustainable Use of Pesticides (Plant Protection Products), February 2019 (cover); DAFM PCS link labels it \"Irish National Action Plan for the Sustainable Use of Pesticides - February 2019\"; also circulated as Review of Irish National Action Plan for the Sustainable Use of Pesticides (Plant Protection Products), February 2019",
+      "category": "permanent_policy",
+      "policy_name": "Irish National Action Plan for the Sustainable Use of Pesticides",
+      "period_years": null,
+      "confidence": "high",
+      "rationale": "The February 2019 National Action Plan itself, which reviews and replaces the 2013 plan; no end date is stated.",
+      "page_checked": false
+    },
+    {
+      "candidate_id": "c781a23c325bd4eae5b41bd476dba7a695deddd31b5bc0055c02c58dac8d213d",
+      "title_as_listed": "National Pesticides and Drinking Water Action Group (NPDWAG) minutes, Backweston AgriLabs Building – 29 May 2024",
+      "category": "something_else",
+      "policy_name": null,
+      "period_years": null,
+      "confidence": "high",
+      "rationale": "Meeting minutes of an action group.",
+      "page_checked": false
+    },
+    {
+      "candidate_id": "a55179005896644d96768b8a519d2ac3db944ae9609db7babc70dc52b24c7a66",
+      "title_as_listed": "Ireland's 4th National Biodiversity Action Plan 2023–2030; launched as \"Actions For Nature\" – Ireland's new National Biodiversity Action Plan",
+      "category": "permanent_policy",
+      "policy_name": "National Biodiversity Action Plan 2023-2030",
+      "period_years": "2023-2030",
+      "confidence": "high",
+      "rationale": "National action plan with a stated multi-year period.",
+      "page_checked": false
+    },
+    {
+      "candidate_id": "9ea53d777d6df5bc33a46e26eb3f71ddc03f4eb6720888e729f134c0cec0f08c",
+      "title_as_listed": "National Biodiversity Action Plan 2023-2030 Implementation Report 2025 (cover); gov.ie calls it \"2025 Implementation Report – 4th National Biodiversity Action Plan\" and \"2025 Report on Implementation of Ireland's National Biodiversity Action Plan 2023-2030\"",
+      "category": "progress_report",
+      "policy_name": "National Biodiversity Action Plan 2023-2030",
+      "period_years": "2025",
+      "confidence": "high",
+      "rationale": "Implementation report on the 4th National Biodiversity Action Plan.",
+      "page_checked": false
+    },
+    {
+      "candidate_id": "dbac1aaadcbf7e2f8bec2b2e85a25db06246f0b35a4d044f4dfe88e4222d4247",
+      "title_as_listed": "Food Vision 2030 – A World Leader in Sustainable Food Systems",
+      "category": "permanent_policy",
+      "policy_name": "Food Vision 2030",
+      "period_years": "to 2030",
+      "confidence": "high",
+      "rationale": "National agri-food strategy to 2030.",
+      "page_checked": false
+    },
+    {
+      "candidate_id": "b2e5714e5ce25e55e41b5b3bf6e21b407efc84da275862a34000a25178b2fdf2",
+      "title_as_listed": "Report of the Food Vision 2030 Tillage Group (cover: \"FOOD VISION 2030 TILLAGE GROUP REPORT\", April 2024)",
+      "category": "progress_report",
+      "policy_name": "Food Vision 2030",
+      "period_years": null,
+      "confidence": "low",
+      "rationale": "Sector group report on implementing Food Vision 2030 in tillage; it could also be read as a sectoral action plan in its own right.",
+      "page_checked": false
+    },
+    {
+      "candidate_id": "540777c24d2c2f0fdd23fe66b2357435b59d4e2cb12de12d2b7afe0fcce8fdd7",
+      "title_as_listed": "National Irish Organic Strategy 2024 to 2030 (cover); gov.ie press release title \"National Organic Strategy 2024 – 2030\"",
+      "category": "permanent_policy",
+      "policy_name": "National Irish Organic Strategy 2024 to 2030",
+      "period_years": "2024-2030",
+      "confidence": "high",
+      "rationale": "National strategy with a stated multi-year period.",
+      "page_checked": false
+    },
+    {
+      "candidate_id": "994f3ac6d1ffd38d4cc829ef72a7c0c43ff56b65fe184abd325daa2c691f39f7",
+      "title_as_listed": "CAP Strategic Plan 2023-2027 Summary Ireland (summary); full plan Ireland – CAP Strategic Plan 2023-2027 (CCI 2023IE06AFSP001)",
+      "category": "permanent_policy",
+      "policy_name": "CAP Strategic Plan 2023-2027 (Ireland)",
+      "period_years": "2023-2027",
+      "confidence": "high",
+      "rationale": "National strategic plan with a stated multi-year period; the listing covers the summary and full plan.",
+      "page_checked": false
+    },
+    {
+      "candidate_id": "96fcd29b4855e3deab5fc3953b703f95975e432cb535f3abef26641d815971c9",
+      "title_as_listed": "Public consultation on the EU Commissions proposal for a Sustainable Use of Pesticides Regulation (gov.ie consultation page)",
+      "category": "something_else",
+      "policy_name": null,
+      "period_years": null,
+      "confidence": "high",
+      "rationale": "Public consultation page on an EU proposal.",
+      "page_checked": false
+    },
+    {
+      "candidate_id": "83b49a37dd788e8c92ace34898a94fe654ea1a23305d70bb332bc48d588f4071",
+      "title_as_listed": "Joint Position Paper: Pesticides in Drinking Water, September 2019",
+      "category": "something_else",
+      "policy_name": null,
+      "period_years": null,
+      "confidence": "medium",
+      "rationale": "Joint agency technical position paper, not a policy, strategy or plan with a period.",
+      "page_checked": false
+    },
+    {
+      "candidate_id": "3efc3430c93b8f664e7eba792711648fa72a300306cf59c3c7d9eef606fe23ee",
+      "title_as_listed": "Glyphosate (consumer advice page)",
+      "category": "something_else",
+      "policy_name": null,
+      "period_years": null,
+      "confidence": "high",
+      "rationale": "Consumer information page.",
+      "page_checked": false
+    },
+    {
+      "candidate_id": "28b2cedae6bbfdcc11a7fd7dec3856f61c2dfd56ccd6254d123255469876e090",
+      "title_as_listed": "County Development Plan 2022–2028 Written Statement",
+      "category": "permanent_policy",
+      "policy_name": "Dún Laoghaire-Rathdown County Development Plan 2022-2028",
+      "period_years": "2022-2028",
+      "confidence": "high",
+      "rationale": "Written statement of an adopted statutory development plan.",
+      "page_checked": false
+    },
+    {
+      "candidate_id": "2cb04c75d27939bc71b88183897df1bd61afb86f4cdfe5b4ca5b1a5405f0c016",
+      "title_as_listed": "Westmeath County Council Rational Use of Pesticides Policy 2023 (listed on Council agenda as Draft Westmeath County Council Rational use of Pesticides Policy 2023)",
+      "category": "permanent_policy",
+      "policy_name": "Westmeath County Council Rational Use of Pesticides Policy 2023",
+      "period_years": null,
+      "confidence": "high",
+      "rationale": "Council policy recorded as adopted on 24 July 2023; no end date is stated and the linked file is named as a draft.",
+      "page_checked": false
+    },
+    {
+      "candidate_id": "5e08555927da076f47ea834dd0bd83f9187d8c6aaaf21a90963325c13a0e91c3",
+      "title_as_listed": "Kildare 2025 CAP Implementation Progress Report (as described in note; PDF file name \"2025 KCC CAP Implementation Progress Report for Elected Members Final\")",
+      "category": "progress_report",
+      "policy_name": "Kildare County Council Climate Action Plan 2024-2029",
+      "period_years": "2025",
+      "confidence": "high",
+      "rationale": "Implementation progress report on the council climate action plan.",
+      "page_checked": false
+    },
+    {
+      "candidate_id": "4cadb9461be6b16db2cbae4c6b5ff5b22ed52fb0bbd4c61e8cbb15f333abdc0e",
+      "title_as_listed": "Louth 2025 LACAP implementation report (as described in note; PDF file name \"lcc-lacap-action-implementation-reporting-for-elected-members-for-2025-003.pdf\")",
+      "category": "progress_report",
+      "policy_name": "Louth County Council Climate Action Plan 2024-2029",
+      "period_years": "2025",
+      "confidence": "high",
+      "rationale": "Implementation report for elected members on the council climate action plan.",
+      "page_checked": false
+    }
+  ]
+}

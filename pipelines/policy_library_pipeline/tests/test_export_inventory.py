@@ -2,6 +2,8 @@ import json
 import sys
 from pathlib import Path
 
+import pytest
+
 from domain_model import candidate_key
 from steps.export_inventory.process import build_exports
 
@@ -110,6 +112,7 @@ def test_build_exports_excludes_conflict_and_possible_duplicate():
         "domain_register.json",
         "policy_candidates.json",
         "document_candidates.json",
+        "review_candidates.json",
         "lifecycle_gaps.json",
     }
     doc_candidates = files["document_candidates.json"]
@@ -152,7 +155,7 @@ def test_domain_register_includes_motion_evidence():
     assert register[0]["motion_clusters"][0]["matched_keyword"] == "glyphosat"
 
 
-def test_export_main_writes_all_four_files(tmp_path, monkeypatch):
+def test_export_main_writes_all_files(tmp_path, monkeypatch):
     from steps.export_inventory import process as proc
 
     monkeypatch.setattr(proc, "STEP_DIR", tmp_path)
@@ -160,14 +163,108 @@ def test_export_main_writes_all_four_files(tmp_path, monkeypatch):
     input_path.write_text(json.dumps(_input_data()))
     output_dir = tmp_path / "exports"
     output_path = tmp_path / "output.json"
+    decisions_path = tmp_path / "decisions.json"
+    decisions_path.write_text(json.dumps({"decisions": {}}))
     monkeypatch.setattr(sys, "argv", [
         "process.py", "--input", str(input_path), "--output", str(output_path),
-        "--output-dir", str(output_dir),
+        "--output-dir", str(output_dir), "--decisions", str(decisions_path),
     ])
     proc.main()
     for name in ("domain_register.json", "policy_candidates.json",
-                 "document_candidates.json", "lifecycle_gaps.json"):
+                 "document_candidates.json", "review_candidates.json",
+                 "lifecycle_gaps.json"):
         assert (output_dir / name).exists()
     output = json.loads(output_path.read_text())
     assert output["summary"]["document_candidate_count"] == 2
     assert output["summary"]["lifecycle_gap_count"] == 2
+
+
+def _decision(decision, issue_type=None, reason=""):
+    return {"decision": decision, "issue_type": issue_type, "reason": reason}
+
+
+def test_excluded_candidates_leave_promotion_queue_but_stay_reviewable():
+    data = _input_data()
+    keep, drop = data["results"][:2]
+    drop["policy_title"] = "Only In Excluded Row"
+    files, summary = build_exports(data, {
+        keep["candidate_id"]: _decision("ok"),
+        drop["candidate_id"]: _decision("not_ok", "exclusion", "Once-off report"),
+        "no-longer-listed": _decision("not_ok", "exclusion", "Gone"),
+    })
+    queue = files["document_candidates.json"]
+    assert [(c["candidate_id"], c["review_status"]) for c in queue] == [
+        (keep["candidate_id"], "accepted")]
+    assert [(c["candidate_id"], c["review_status"], c["review_reason"])
+            for c in files["review_candidates.json"]] == [
+        (keep["candidate_id"], "accepted", ""),
+        (drop["candidate_id"], "excluded", "Once-off report"),
+    ]
+    assert [p["policy_title"] for p in files["policy_candidates.json"]] == [
+        "Pesticide Action Plan"]
+    assert summary["document_candidate_count"] == 1
+    assert summary["review_status_counts"] == {"accepted": 1, "excluded": 1}
+
+
+def test_unreviewed_and_code_change_candidates_stay_queued_and_labelled():
+    data = _input_data()
+    files, _ = build_exports(data, {
+        data["results"][0]["candidate_id"]:
+            _decision("not_ok", "code-change", "No document found"),
+    })
+    assert [(c["review_status"], c["review_reason"])
+            for c in files["document_candidates.json"]] == [
+        ("needs_change", "No document found"), ("unreviewed", "")]
+
+
+def test_unrecognised_decision_is_rejected():
+    data = _input_data()
+    cid = data["results"][0]["candidate_id"]
+    for bad in (_decision("not_ok"), _decision("maybe"), "ok"):
+        with pytest.raises(ValueError):
+            build_exports(data, {cid: bad})
+
+
+@pytest.mark.parametrize("content", [None, "{not json", "[]"])
+def test_missing_or_malformed_decisions_file_is_fatal(tmp_path, monkeypatch, content):
+    from steps.export_inventory import process as proc
+
+    monkeypatch.setattr(proc, "STEP_DIR", tmp_path)
+    input_path = tmp_path / "input.json"
+    input_path.write_text(json.dumps(_input_data()))
+    decisions_path = tmp_path / "decisions.json"
+    if content is not None:
+        decisions_path.write_text(content)
+    monkeypatch.setattr(sys, "argv", [
+        "process.py", "--input", str(input_path),
+        "--output", str(tmp_path / "output.json"),
+        "--output-dir", str(tmp_path), "--decisions", str(decisions_path),
+    ])
+    with pytest.raises(SystemExit) as exc:
+        proc.main()
+    assert exc.value.code == 1
+    assert not (tmp_path / "document_candidates.json").exists()
+
+
+def test_review_page_reads_full_review_list():
+    from review.serve_review import DEFAULT_CANDIDATES
+
+    assert DEFAULT_CANDIDATES.name == "review_candidates.json"
+
+
+def test_rule_excludes_unless_reviewer_accepted():
+    data = _input_data()
+    accepted, flagged = data["results"][:2]
+    unreviewed = _candidate(url="https://www.gov.ie/en/publication/news/")
+    data["results"].append(unreviewed)
+    for row in (accepted, flagged, unreviewed):
+        row["auto_exclusion"] = {"rule": "gov_ie_no_pdf", "reason": "No PDF on page"}
+    files, _ = build_exports(data, {
+        accepted["candidate_id"]: _decision("ok"),
+        flagged["candidate_id"]: _decision("not_ok", "code-change", "News item"),
+    })
+    assert [(c["review_status"], c["review_reason"])
+            for c in files["review_candidates.json"]] == [
+        ("accepted", ""), ("excluded", "No PDF on page"), ("excluded", "No PDF on page")]
+    assert [c["candidate_id"] for c in files["document_candidates.json"]] == [
+        accepted["candidate_id"]]
