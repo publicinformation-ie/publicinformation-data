@@ -1661,15 +1661,89 @@ def test_purge_urls_directory_and_wildcard():
     assert site_publish.purge_urls(
         base, "documents", ["documents/my file.json"]) == [
             f"{base}/documents/my%20file.json"]
-    fifty = [f"documents/f{i}.json" for i in range(50)]
-    assert len(site_publish.purge_urls(base, "documents", fifty)) == 50
-    fifty_one = [f"documents/f{i}.json" for i in range(51)]
-    assert site_publish.purge_urls(base, "documents", fifty_one) == [
-        f"{base}/documents/"]
+
+
+def test_large_publish_purges_each_changed_file():
+    base = "https://data.publicinformation.ie"
+    paths = [f"f{i}.json" for i in range(site_publish.MAX_EXACT_PURGES)]
+    assert site_publish.purge_urls(base, "data", paths) == [
+        f"{base}/{p}" for p in paths]
+
+
+def test_purge_above_the_limit_uses_an_explicit_wildcard():
+    base = "https://data.publicinformation.ie"
+    names = [f"f{i}.json" for i in range(site_publish.MAX_EXACT_PURGES + 1)]
+    assert site_publish.purge_urls(base, "data", names) == [f"{base}/*"]
     assert site_publish.purge_urls(
-        base, "data", [f"f{i}.json" for i in range(51)]) == [f"{base}/"]
-    expanded = [f"f{i}.json" for i in range(49)] + ["index.html"]
-    assert site_publish.purge_urls(base, "data", expanded) == [f"{base}/"]
+        base, "documents", [f"documents/{n}" for n in names]) == [
+            f"{base}/documents/*"]
+
+
+class FakeLive:
+    """Serves a zone's files as the CDN would; `stale` holds old cached copies."""
+    def __init__(self, zone, stale=None):
+        self.zone = zone
+        self.stale = stale or {}
+        self.sleeps = []
+
+    def fetch(self, url):
+        path = url.removeprefix(BASE + "/")
+        return self.stale.get(path, self.zone.files.get(path))
+
+
+def republish_with_live(tmp_path, stale, recover=False):
+    root = make_repo(tmp_path, {
+        "public/documents/kept.json": "kept", "public/documents/gone.json": "gone"})
+    zone = MemoryZone("documents")
+    publish_plan(root, ["documents"], {"documents": zone})
+    (root / "public/documents/gone.json").unlink()
+    write(root, "public/documents/doc-a/new.json", "new\n")
+    commit_all(root)
+    live = FakeLive(zone, stale)
+    plan = deploy_site.plan_deployment(
+        root, ["documents"], {"documents": zone}, built_files=(), builders={},
+        allow_mass_delete=True)
+    assert plan.refusals == []
+    out = []
+
+    def sleep(seconds):
+        live.sleeps.append(seconds)
+        if recover:
+            live.stale = {}
+
+    site_publish.publish(
+        plan, {"documents": zone}, purger=FakePurger(), clock=fixed_clock,
+        workers=1, base_url=BASE, emit=out.append, live=live, sleep=sleep)
+    return live, out
+
+
+def test_live_check_passes_when_the_site_serves_the_new_files(tmp_path):
+    live, out = republish_with_live(tmp_path, {})
+    assert any("live check: 2 changed files are current" in line for line in out)
+    assert live.sleeps == []
+
+
+def test_live_check_retries_before_giving_up(tmp_path):
+    live, out = republish_with_live(
+        tmp_path, {"documents/doc-a/new.json": b"old"}, recover=True)
+    assert len(live.sleeps) == 1
+    assert any("are current" in line for line in out)
+
+
+@pytest.mark.parametrize("path", ["documents/doc-a/new.json", "documents/gone.json"])
+def test_live_check_fails_when_an_old_copy_is_still_served(tmp_path, path):
+    with pytest.raises(site_publish.PublishError, match="old copy.*" + path):
+        republish_with_live(tmp_path, {path: b"old"})
+
+
+def test_live_site_fetch_returns_bytes_and_none_for_missing():
+    def opener(req, timeout=None):
+        if req.full_url.endswith("/gone"):
+            raise urllib.error.HTTPError(req.full_url, 404, "x", Message(), io.BytesIO())
+        return io.BytesIO(b"body")
+    live = site_publish.LiveSite(opener=opener)
+    assert live.fetch(BASE + "/here") == b"body"
+    assert live.fetch(BASE + "/gone") is None
 
 
 def test_site_base_url_default_strip_and_https_check():
