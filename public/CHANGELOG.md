@@ -4,6 +4,16 @@ All notable changes to the Public Bodies dataset will be documented in this file
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
+## [foi-disclosures 1.0.0, public-bodies 2.0.0] - 2026-12-26 (HSE FOI source)
+
+Content change. No `owl:versionInfo` or record `id` changes.
+
+### Changed
+- Health Service Executive (public body 1394): the FOI page, FOI contact email and disclosure page now come from the HSE's own pages. The FOI page is https://www.hse.ie/freedom-of-information-foi-requests/, the FOI contact email is corporatefoirequests@hse.ie, and the disclosure page is https://about.hse.ie/publications/?type=FOI+releases. Previously the FOI and disclosure pages pointed at a job advert, the email was not found, and the disclosure files were UK (hse.gov.uk) documents.
+
+### Added
+- 661 HSE FOI requests from July 2025 to June 2026, taken from four disclosure logs: 180 (July to September 2025), 162 (October to December 2025), 165 (January to March 2026) and 154 (April to June 2026). Decisions are kept as printed. Two requests from October to December 2025 and eight from July to September 2025 read "Decision Pending at Time of Publication", and those values are kept as printed rather than mapped to a canonical status. Response due dates are not used as decision dates.
+
 ## [foi-disclosures 1.0.0, public-bodies 2.0.0] - 2026-12-26 (personal email addresses)
 
 Content change. No `owl:versionInfo` or record `id` changes.
