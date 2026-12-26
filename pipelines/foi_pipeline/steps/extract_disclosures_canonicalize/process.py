@@ -2,6 +2,7 @@
 import argparse
 import re
 import sys
+from collections import Counter
 from datetime import datetime, timezone
 from pathlib import Path
 
@@ -86,10 +87,15 @@ def _apply_manual_mapping(item: dict, mapping: dict) -> tuple[list, list, int]:
     errors = []
     header_rows_dropped = 0
     date_known_issues = item.get("date_known_issues") or {}
+    widths = Counter(len(r) for r in rows[header_row_idx + 1:] if r)
+    usual_width = widths.most_common(1)[0][0] if widths else 0
     # Process data rows (skip header)
     for original_row_index, row in enumerate(rows[header_row_idx + 1:], start=header_row_idx + 1):
         if not row:
             continue
+        # Some pages carry an extra empty column on the left, which shifts every field
+        if len(row) == usual_width + 1 and row[0] in (None, ""):
+            row = row[1:]
         record = {**meta}
         # Initialize all canonical columns to None
         for key in CANONICAL_COLUMNS:
@@ -132,14 +138,23 @@ def _apply_manual_mapping(item: dict, mapping: dict) -> tuple[list, list, int]:
                 },
             })
             continue
-        record["row_id"] = compute_row_id(
-            item["file_url"], original_row_index - (item.get("row_index_offset") or 0))
+        record["row_id"] = _row_id(item, original_row_index)
         record["known_issues"] = list(date_known_issues.get(str(original_row_index), []))
         errors.extend(_finish_dates(record, meta, original_row_index))
         _redact(record)
         results.append(record)
 
     return results, errors, header_rows_dropped
+
+
+def _row_id(item: dict, index: int) -> str:
+    """Id for one row. Rows recovered later get ids of their own, so the rows
+    that were already published keep the ids they have."""
+    recovered = item.get("recovered_row_indexes") or []
+    if index in recovered:
+        return compute_row_id(item["file_url"], f"recovered:{index}")
+    earlier = sum(i < index for i in recovered)
+    return compute_row_id(item["file_url"], index - earlier - (item.get("row_index_offset") or 0))
 
 
 def _is_not_a_reference(value) -> bool:
@@ -469,8 +484,7 @@ def canonicalize_file(item, column_swaps=None, column_mappings=None):
         if req_desc and isinstance(req_desc, str) and req_desc.strip().lower() == "request":
             continue
 
-        record["row_id"] = compute_row_id(
-            item["file_url"], original_row_index - (item.get("row_index_offset") or 0))
+        record["row_id"] = _row_id(item, original_row_index)
         record["known_issues"] = list(date_known_issues.get(str(original_row_index), []))
         errors.extend(_finish_dates(record, meta, original_row_index))
         _redact(record)

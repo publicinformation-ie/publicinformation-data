@@ -114,11 +114,7 @@
     skos:hiddenLabel "sought refinement" ;
     skos:hiddenLabel "WITHDRA WN/OUT" ;
     skos:hiddenLabel "Withdraw" ;
-    skos:hiddenLabel "Withdraw and handle outside FOI" ;
     skos:hiddenLabel "Withdrawal" ;
-    skos:hiddenLabel "Withdrawn and dealt with outside of FOI" ;
-    skos:hiddenLabel "Withdrawn and Handled Outside of FOI" ;
-    skos:hiddenLabel "Withdrawn/ ha" ;
     skos:hiddenLabel "Withdrew" ;
     pi:status "active" ;
     skos:inScheme <https://data.publicinformation.ie/ns/foi-decision-status> .
@@ -144,6 +140,10 @@
     skos:hiddenLabel "Outside FOI" ;
     skos:hiddenLabel "outside of FOI" ;
     skos:hiddenLabel "outside of FOI Act" ;
+    skos:hiddenLabel "Withdraw and handle outside FOI" ;
+    skos:hiddenLabel "Withdrawn and dealt with outside of FOI" ;
+    skos:hiddenLabel "Withdrawn and Handled Outside of FOI" ;
+    skos:hiddenLabel "Withdrawn/ ha" ;
     pi:status "active" ;
     skos:inScheme <https://data.publicinformation.ie/ns/foi-decision-status> .
 
@@ -196,6 +196,7 @@
     skos:scopeNote "Unknown is not a refusal and not a grant. Exclude it from outcome rates, as with any missingness state."@en ;
     skos:hiddenLabel "Active" ;
     skos:hiddenLabel "Awaiting decision" ;
+    skos:hiddenLabel "Awaiting final report" ;
     skos:hiddenLabel "Blank Error" ;
     skos:hiddenLabel "Ext of time" ;
     skos:hiddenLabel "In Progress" ;
