@@ -8,6 +8,7 @@ from pathlib import Path
 
 from lib.cli_utils import add_common_args, filter_by_public_body, merge_replacing_body, merge_errors_replacing_body
 from lib.file_utils import read_json, write_json, write_status
+from lib.redact_emails import redact_emails
 from lib.column_map import (
     CANONICAL_COLUMNS,
     REQUIRED_COLUMNS,
@@ -201,7 +202,16 @@ _REDACTIONS = read_json(Path(__file__).parent / "redactions.json")
 
 
 def _redact(record: dict) -> None:
-    """Remove a personal name listed in redactions.json, which holds no names itself."""
+    """Remove listed personal email addresses, and names listed in redactions.json.
+
+    Neither list holds the address or name itself.
+    """
+    for key, value in record.items():
+        if isinstance(value, str):
+            record[key] = redact_emails(value)
+    for issue in record["known_issues"]:
+        if isinstance(issue.get("raw_value"), str):
+            issue["raw_value"] = redact_emails(issue["raw_value"])
     entry = _REDACTIONS.get(record["row_id"])
     if entry:
         record[entry["field"]] = None

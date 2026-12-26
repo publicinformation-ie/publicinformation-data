@@ -3258,8 +3258,8 @@
           "status": "success"
         },
         "foi_email": {
-          "email": "chris.kane@hse.ie",
-          "status": "success"
+          "email": null,
+          "status": "failed"
         },
         "disclosures_page": {
           "url": "https://about.hse.ie/jobs/job-search/grade-v-freedom-of-information-coordinator-grad-v-comhordaitheoir-saorail-faisneise-galway-university-hospitals-g12140/",
