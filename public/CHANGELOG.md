@@ -4,6 +4,16 @@ All notable changes to the Public Bodies dataset will be documented in this file
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
+## [foi-disclosures 1.0.0, public-bodies 2.0.0] - 2026-12-26 (personal email addresses)
+
+Content change. No `owl:versionInfo` or record `id` changes.
+
+### Removed
+- Personal email addresses, of private people and of named officials and staff, are now shown as `[email removed]` in FOI request descriptions. One home address was removed in the same way.
+- The Health Service Executive FOI email was a named person's address taken from a job advert. It is now empty. This also changes the `v2.0.0` public bodies files.
+
+Earlier copies remain in git history and in published releases. Published source documents under `documents/` are unchanged.
+
 ## [foi-disclosures 1.0.0] - 2026-12-25 (skipped rows)
 
 Content change. `owl:versionInfo` stays 1.0.0: no schema change. Every existing record except one keeps its `id`.

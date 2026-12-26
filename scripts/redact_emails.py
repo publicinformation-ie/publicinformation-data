@@ -1,0 +1,41 @@
+#!/usr/bin/env python3
+"""Remove listed personal email addresses from tracked files (see src/lib/redact_emails.py).
+
+Run from the repository root. ``--check`` only lists the files and exits 1.
+"""
+
+import subprocess
+import sys
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+
+from src.lib.redact_emails import redact_emails  # noqa: E402
+
+
+def main(argv: list[str]) -> int:
+    check = "--check" in argv
+    names = subprocess.run(["git", "ls-files", "-z"], capture_output=True,
+                           text=True, check=True).stdout.split("\0")
+    changed = []
+    for name in filter(None, names):
+        path = Path(name)
+        if not path.is_file():
+            continue
+        try:
+            text = path.read_bytes().decode("utf-8")
+        except UnicodeDecodeError:
+            continue
+        redacted = redact_emails(text)
+        if redacted != text:
+            changed.append(name)
+            if not check:
+                path.write_bytes(redacted.encode("utf-8"))
+    for name in changed:
+        print(name)
+    print(f"{len(changed)} files {'hold a listed address' if check else 'redacted'}")
+    return 1 if check and changed else 0
+
+
+if __name__ == "__main__":
+    sys.exit(main(sys.argv[1:]))
