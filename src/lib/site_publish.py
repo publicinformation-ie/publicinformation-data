@@ -26,7 +26,7 @@ DEFAULT_SITE_BASE_URL = "https://data.publicinformation.ie"
 MAX_EXACT_PURGES = 1000
 LIVE_CHECK_FILES = 20
 LIVE_CHECK_MAX_BYTES = 5_000_000
-LIVE_CHECK_WAITS = (5, 15, 30)
+LIVE_CHECK_WAITS = (5, 15, 30, 60, 60, 60, 60)  # about 5 minutes in total
 
 
 class ManifestError(Exception):
