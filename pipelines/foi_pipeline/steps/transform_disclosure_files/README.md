@@ -167,6 +167,24 @@ different row structure.
 An entry may also set `pdf_extractor: "<candidate>"` (one of `CANDIDATE_ORDER`);
 the file is then extracted with that candidate instead of `_extract_pdf`.
 
+### Per-file extractor overrides (`extractor_overrides.json`)
+
+This step's `extractor_overrides.json` (committed, opt-in) maps a `file_url` to
+`{"extractor": "<candidate>", "reason": "<non-empty text>"}`. The named candidate
+extracts that file and PDF structure selection (`select_pdf_table`) is skipped.
+Mistral is not called for that file either.
+
+- An unknown `extractor` name, a missing or blank `reason`, or a URL that also
+  sets `pdf_extractor` in `column_mappings.json` raises at the start of the step.
+  The whole step fails so the problem is seen; nothing falls back to selection.
+- If the named candidate finds no table, the file gets a `ValueError` entry in
+  `errors.json` (`no tables found (<extractor>)`) and no record. It is not retried
+  with another extractor.
+- Files without an entry are unchanged.
+- Current entries: the four HSE disclosure logs (`pymupdf`). pdfplumber drops
+  request dates and categories from rows whose left-hand cells are not ruled;
+  PyMuPDF `find_tables` reads every date in those files.
+
 ### Errors
 
 | Condition | error_type |

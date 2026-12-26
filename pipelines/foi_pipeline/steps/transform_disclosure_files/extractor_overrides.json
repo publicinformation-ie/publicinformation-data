@@ -1,0 +1,18 @@
+{
+  "https://about.hse.ie/api/v2/download-file/file_based_publications/FOI_corporate_documents_disclosure_logs_-_April_to_June_2026_N8zP3VA.pdf": {
+    "extractor": "pymupdf",
+    "reason": "pdfplumber loses request dates in the Date Received column (lost cells in tables with unruled left columns). PyMuPDF find_tables reads every date in this file (checked 2026-12-26)."
+  },
+  "https://about.hse.ie/api/v2/download-file/file_based_publications/FOI_Disclosure_Log_Q1_2026.pdf": {
+    "extractor": "pymupdf",
+    "reason": "pdfplumber loses request dates in the Date Received column (lost cells in tables with unruled left columns). PyMuPDF find_tables reads every date in this file (checked 2026-12-26)."
+  },
+  "https://about.hse.ie/api/v2/download-file/file_based_publications/Q4_2025_Disclosure_Log_1.pdf": {
+    "extractor": "pymupdf",
+    "reason": "pdfplumber loses request dates in the Date Received column (lost cells in tables with unruled left columns). PyMuPDF find_tables reads every date in this file (checked 2026-12-26)."
+  },
+  "https://about.hse.ie/api/v2/download-file/file_based_publications/FOI_Disclosure_Q3_2025.pdf": {
+    "extractor": "pymupdf",
+    "reason": "pdfplumber loses request dates in the Date Received column (lost cells in tables with unruled left columns). PyMuPDF find_tables reads every date in this file (checked 2026-12-26)."
+  }
+}

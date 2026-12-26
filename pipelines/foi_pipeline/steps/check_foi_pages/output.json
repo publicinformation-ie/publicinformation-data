@@ -553,11 +553,12 @@
       "public_body_id": 1394,
       "name": "Health Service Executive",
       "official_website_url": "https://www.hse.ie/",
-      "foi_page_url": "https://about.hse.ie/jobs/job-search/grade-v-freedom-of-information-coordinator-grad-v-comhordaitheoir-saorail-faisneise-galway-university-hospitals-g12140/",
-      "source_method": "crawl",
+      "foi_page_url": "https://www.hse.ie/freedom-of-information-foi-requests/",
+      "source_method": "manual",
+      "overridden": true,
       "is_reachable": true,
       "http_status": 200,
-      "checked_at": "2026-07-03T09:59:27.205187+00:00"
+      "checked_at": "2026-12-26T11:12:18.130630+00:00"
     },
     {
       "public_body_id": 1400,

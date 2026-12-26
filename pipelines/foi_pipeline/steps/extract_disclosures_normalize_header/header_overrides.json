@@ -1083,5 +1083,49 @@
       "Summary"
     ],
     "row_index_offset": -1
+  },
+  "https://about.hse.ie/api/v2/download-file/file_based_publications/FOI_corporate_documents_disclosure_logs_-_April_to_June_2026_N8zP3VA.pdf": {
+    "action": "replace",
+    "reason": "The printed header 'Decision Maker/s' holds the outcome (Granted, Refused, etc.), so it is read as Decision. 'Response Due By' is a due date, not a decision date, so it is left unmapped.",
+    "headers": [
+      "Category",
+      "Date Received",
+      "Description",
+      "Decision",
+      ""
+    ]
+  },
+  "https://about.hse.ie/api/v2/download-file/file_based_publications/FOI_Disclosure_Log_Q1_2026.pdf": {
+    "action": "replace",
+    "reason": "The printed header 'Decision Maker/s' holds the outcome (Granted, Refused, etc.), so it is read as Decision. 'Response Due By' is a due date, not a decision date, so it is left unmapped.",
+    "headers": [
+      "Category",
+      "Date Received",
+      "Description",
+      "Decision",
+      ""
+    ]
+  },
+  "https://about.hse.ie/api/v2/download-file/file_based_publications/Q4_2025_Disclosure_Log_1.pdf": {
+    "action": "replace",
+    "reason": "The printed header 'Decision Maker/s' holds the outcome (Granted, Refused, etc.), so it is read as Decision. 'Response Due By' is a due date, not a decision date, so it is left unmapped.",
+    "headers": [
+      "Category",
+      "Date Received",
+      "Description",
+      "Decision",
+      ""
+    ]
+  },
+  "https://about.hse.ie/api/v2/download-file/file_based_publications/FOI_Disclosure_Q3_2025.pdf": {
+    "action": "replace",
+    "reason": "The printed header 'Decision Maker/s' holds the outcome (Granted, Refused, etc.), so it is read as Decision. 'Response Due By' is a due date, not a decision date, so it is left unmapped.",
+    "headers": [
+      "Category",
+      "Date Received",
+      "Description",
+      "Decision",
+      ""
+    ]
   }
 }
