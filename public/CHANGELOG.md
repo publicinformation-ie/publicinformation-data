@@ -4,6 +4,16 @@ All notable changes to the Public Bodies dataset will be documented in this file
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
+## [foi-disclosures 1.0.0] - 2026-12-26 (Cavan County Council 2017)
+
+Content change. No `owl:versionInfo` change. All remaining records keep their `id`.
+
+### Fixed
+- Request 17/FOI/5 was published without a decision, because the source spreadsheet continues it on a second row. It now shows Granted, decision date 2017-01-24, with the full description.
+
+### Removed
+- One record made from that second row (`by the Council`, id `6c150d652abd`).
+
 ## [foi-disclosures 1.0.0, public-bodies 2.0.0] - 2026-12-26 (personal email addresses)
 
 Content change. No `owl:versionInfo` or record `id` changes.
