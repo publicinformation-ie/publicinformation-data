@@ -1691,7 +1691,7 @@ class FakeLive:
         return self.stale.get(path, self.zone.files.get(path))
 
 
-def republish_with_live(tmp_path, stale, recover=False):
+def republish_with_live(tmp_path, stale, recover_after=None):
     root = make_repo(tmp_path, {
         "public/documents/kept.json": "kept", "public/documents/gone.json": "gone"})
     zone = MemoryZone("documents")
@@ -1708,7 +1708,7 @@ def republish_with_live(tmp_path, stale, recover=False):
 
     def sleep(seconds):
         live.sleeps.append(seconds)
-        if recover:
+        if recover_after is not None and sum(live.sleeps) >= recover_after:
             live.stale = {}
 
     site_publish.publish(
@@ -1725,8 +1725,16 @@ def test_live_check_passes_when_the_site_serves_the_new_files(tmp_path):
 
 def test_live_check_retries_before_giving_up(tmp_path):
     live, out = republish_with_live(
-        tmp_path, {"documents/doc-a/new.json": b"old"}, recover=True)
+        tmp_path, {"documents/doc-a/new.json": b"old"}, recover_after=1)
     assert len(live.sleeps) == 1
+    assert any("are current" in line for line in out)
+
+
+def test_live_check_waits_minutes_for_a_slow_edge(tmp_path):
+    # An edge served an old copy for longer than 50 seconds after its purge.
+    live, out = republish_with_live(
+        tmp_path, {"documents/doc-a/new.json": b"old"}, recover_after=240)
+    assert 240 <= sum(live.sleeps) <= 300
     assert any("are current" in line for line in out)
 
 
