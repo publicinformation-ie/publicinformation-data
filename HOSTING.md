@@ -51,7 +51,7 @@ They are stored in the GitHub environment `data-site`, which only `main` can use
 
 ## Automated publish
 
-`.github/workflows/deploy-bunny.yml` publishes `public/` to Bunny. It runs on every merge to `main`, and can be started by hand with `gh workflow run deploy-bunny.yml --ref main`. It checks out full history and the LFS files, installs the build requirements, then runs `python scripts/deploy_site.py all --target bunny` with the environment's secrets and `SITE_BASE_URL`, which builds the FOI combined files, document archives and combined motions files, uploads both parts, purges and deletes. Runs queue and are never cancelled. A merge into `main` therefore publishes to the live site within a few minutes.
+`.github/workflows/deploy-bunny.yml` publishes `public/` to Bunny. It runs on every merge to `main`, and can be started by hand with `gh workflow run deploy-bunny.yml --ref main`. It checks out full history and the LFS files, installs the build requirements, then runs `python scripts/deploy_site.py all --target bunny` with the environment's secrets and `SITE_BASE_URL`, which builds the FOI combined files, document archives and combined motions files, uploads both parts, purges and deletes. It then compares a sample of the live site with the commit (`check_site_parity.py --sample 100`): the homepage and main indexes every time, plus 100 other files that vary by commit. If that step fails, the publish has already happened: read the listed differences, then run the workflow again or roll back. Runs queue and are never cancelled. A merge into `main` therefore publishes to the live site within a few minutes.
 
 ## Publish by hand
 1. Check out the commit to publish, with full history and LFS files (`git lfs pull`). The document archive build needs the LFS files present and no network.
@@ -65,7 +65,7 @@ If a run stops part-way, run it again. Details are in `scripts/README.md`.
 
 `publicinformation.ie` is served by Bunny DNS (zone 774990). The `data` record is a CNAME to `data-publicinformation-ie.b-cdn.net` with TTL 60 s. The certificate is managed by Bunny and renews over HTTP.
 
-The root domain and `www` still point to the main website's pull zone. The old `_git-pages-repository.data` TXT record is left in place.
+The root domain and `www` still point to the main website's pull zone.
 
 ## Roll back
 - **Bad content:** check out the last good commit and publish it with `--allow-older-commit`. A revert on `main` is better when there is time.

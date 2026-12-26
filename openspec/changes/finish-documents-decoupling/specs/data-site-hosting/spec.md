@@ -28,6 +28,13 @@ CI SHALL fail when a built file that the publish needs is missing from the built
 - **WHEN** a file under `public/` is a Git LFS pointer
 - **THEN** CI fails and names the file
 
+### Requirement: Each automated publish is checked on the live site
+After an automated publish, the workflow SHALL compare a sample of live files with the published commit, and SHALL fail when any differs. The sample SHALL always include the homepage and the main indexes, and the other files SHALL vary by commit.
+
+#### Scenario: Live file differs
+- **WHEN** a sampled live file does not match the published commit after a retry
+- **THEN** the workflow fails and names the file
+
 ## REMOVED Requirements
 
 ### Requirement: The site stays within its host's size limit
