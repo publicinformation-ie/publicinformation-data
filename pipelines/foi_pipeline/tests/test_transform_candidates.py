@@ -215,3 +215,11 @@ def test_header_position_uses_row_rules_when_the_reference_is_centred():
         ["24-0002", "", "Second request starts here too", "Refused"],
         ["24-0003", "", "Third request", "Refused"],
     ]
+
+
+def test_references_with_a_spaced_year_start_a_row():
+    """Crawford Art Gallery prints 'FOI 1001 - 2017' and 'FOI 1013 -2024'."""
+    from steps.transform_disclosure_files.candidates import _ROW_START
+    for text in ("FOI 1001 - 2017", "FOI 1013 -2024", "FOI 1005 – 2021"):
+        assert _ROW_START.match(text).group(0) == text
+    assert not _ROW_START.match("FOI 1001 requests")

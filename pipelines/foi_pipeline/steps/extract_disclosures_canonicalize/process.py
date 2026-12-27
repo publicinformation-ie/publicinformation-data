@@ -9,6 +9,7 @@ from pathlib import Path
 from lib.cli_utils import add_common_args, filter_by_public_body, merge_replacing_body, merge_errors_replacing_body
 from lib.file_utils import read_json, write_json, write_status
 from lib.redact_emails import redact_emails
+from lib.redact_personal import redact_personal
 from lib.column_map import (
     CANONICAL_COLUMNS,
     REQUIRED_COLUMNS,
@@ -152,9 +153,32 @@ def _apply_manual_mapping(item: dict, mapping: dict) -> tuple[list, list, int]:
     return results, errors, header_rows_dropped
 
 
+# {file_url: {"moved": {id by position: published id}, "retired": [published ids]}} for
+# files whose rows moved when they were read again. See the README.
+_PUBLISHED_ROW_IDS = read_json(Path(__file__).parent / "published_row_ids.json")
+
+
 def _row_id(item: dict, index: int) -> str:
-    """Id for one row. Rows recovered later get ids of their own, so the rows
-    that were already published keep the ids they have."""
+    """Id for one row, keeping the id it was first published under.
+
+    A row must never take over an id that belonged to another request, so one that
+    lands on such an id gets an id of its own.
+    """
+    row_id = _positional_row_id(item, index)
+    published = _PUBLISHED_ROW_IDS.get(item["file_url"])
+    if not published:
+        return row_id
+    moved = published["moved"]
+    if row_id in moved:
+        return moved[row_id]
+    if row_id in moved.values() or row_id in published["retired"]:
+        return compute_row_id(item["file_url"], f"recovered:{index}")
+    return row_id
+
+
+def _positional_row_id(item: dict, index: int) -> str:
+    """Id from the row's position. Rows recovered later get ids of their own, so
+    the rows that were already published keep the ids they have."""
     recovered = item.get("recovered_row_indexes") or []
     if index in recovered:
         return compute_row_id(item["file_url"], f"recovered:{index}")
@@ -207,16 +231,16 @@ _REDACTIONS = read_json(Path(__file__).parent / "redactions.json")
 
 
 def _redact(record: dict) -> None:
-    """Remove listed personal email addresses, and names listed in redactions.json.
+    """Remove personal details, listed email addresses, and names listed in redactions.json.
 
     Neither list holds the address or name itself.
     """
     for key, value in record.items():
         if isinstance(value, str):
-            record[key] = redact_emails(value)
+            record[key] = redact_emails(redact_personal(value))
     for issue in record["known_issues"]:
         if isinstance(issue.get("raw_value"), str):
-            issue["raw_value"] = redact_emails(issue["raw_value"])
+            issue["raw_value"] = redact_emails(redact_personal(issue["raw_value"]))
     entry = _REDACTIONS.get(record["row_id"])
     # The transform step has already removed names from the raw rows
     if not entry and record.get("requester_type") == NAME_PLACEHOLDER:

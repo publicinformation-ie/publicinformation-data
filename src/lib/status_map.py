@@ -225,6 +225,9 @@ def _canonicalize_status_once(status: str | None) -> Optional[str]:
         return None
 
     norm = _normalize_status(status)
+    # Someone who applied for a student grant, not a request that was granted
+    if norm == 'grant applicant':
+        return None
 
     result = _STATUS_LOOKUP.get(norm) or _EXACT_CODES.get(norm)
     if result:

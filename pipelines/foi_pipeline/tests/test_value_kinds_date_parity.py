@@ -9,7 +9,7 @@ NORMALIZER_RE = _DATE_PATTERNS[1][0]
 SAMPLES = [
     "04-Jan-18", "4-Jan-2018", "04-JAN-18", "04-jan-18", "04-Jan- 18",
     "04-Jan-  18", "04-Jan 18", "04-Jan-2", "04-Jan-20188", "2 7 - J a n -20",
-    "Jan-18", "-Jan-18", "04-January-18", "04-Jan", "04-Foo-18", "123-Jan-18",
+    "Jan-18", "-Jan-18", "04-January-18", "04-Jan", "04-Foo-18", "04-Sept-25", "123-Jan-18",
     "04/01/2018", "2018-01-04", "", "04-Jan-18 ", "x04-Jan-18",
 ]
 

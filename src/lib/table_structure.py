@@ -22,7 +22,7 @@ from collections import Counter
 from dataclasses import dataclass
 
 from lib.continuation_rows import merge_continuation_rows
-from lib.column_map import canonicalize_header, canonicalize_headers
+from lib.column_map import canonicalize_header, canonicalize_headers, is_repeated_header_row
 from lib.date_parse import parse_date
 from lib.table_utils import detect_header_row, normalize_header_row
 from lib.value_kinds import ROLE_KIND, cell_kinds, foreign_kind, is_full_date, strip_value_punctuation
@@ -31,6 +31,7 @@ _RUN_TOGETHER_RE = re.compile(r"[a-z]{2,}[A-Z][a-z]")
 # CamelCase brand names (WhatsApp, EirGrid) are not run-together words.
 _BRAND_RE = re.compile(r"^[A-Z][a-z]{2,}[A-Z][a-z]+$")
 _REF_CHARS_RE = re.compile(r"[A-Za-z/\-]")
+_NUMERIC_DATE_RE = re.compile(r"\d{1,2}[/.-]\d{1,2}[/.-](?:\d{4}|\d{2})")
 _MIN_TYPED_CELLS = 5
 
 
@@ -114,7 +115,7 @@ def _cell_type(cell) -> str:
     text = " ".join(_text(cell).split())
     if not text:
         return "empty"
-    if parse_date(text) is not None:
+    if parse_date(text) is not None or _NUMERIC_DATE_RE.fullmatch(text):
         return "date"
     if text.isdigit():
         return "number"
@@ -189,13 +190,17 @@ _COMMON_SHORT = frozenset(
 )
 
 
+_NA_EDGE_RE = re.compile(r"(?:^|\s)n/a\s*$", re.IGNORECASE)
+_NA_START_RE = re.compile(r"\s*n/a(?!\w)", re.IGNORECASE)
+
+
 def _is_stub_pair(left: str, right: str) -> bool:
     """A word broken by a column boundary: a stub on at least one side.
 
     Two adjacent complete values (``Journalist`` | ``all records``) are not.
     """
     # "n/a" is a whole value, not the edge of a word.
-    if "n/a" in (left.strip().lower(), right.strip().lower()):
+    if _NA_EDGE_RE.search(left) or _NA_START_RE.match(right):
         return False
     # Letters of any alphabet: "líon" is one word, not the stub "l".
     last_m = re.search(r"[^\W\d_]+$", left)
@@ -278,30 +283,38 @@ def _header_role_map(rows: list[list]) -> dict[int, str]:
     return out
 
 
-def unswap_decision_cells(rows: list[list]) -> list[list]:
-    """Put back a decision and its date where a row prints one in the other's column.
+def _swap_columns(roles: dict[int, str], first: str, second: str) -> tuple[int, int] | None:
+    """The one column of each role, or None when either is missing or claimed twice."""
+    a = [c for c, r in roles.items() if r == first]
+    b = [c for c, r in roles.items() if r == second]
+    return (a[0], b[0]) if len(a) == len(b) == 1 else None
 
-    Only when both cells are unmistakable: the date column holds a status and no
-    date, and the status column holds a full date and no status.
+
+def unswap_cells(rows: list[list]) -> list[list]:
+    """Put back values a row prints in each other's column.
+
+    A decision and its date, or a request's date and its reference. Only when both
+    cells are unmistakable: the date column holds the other value and no date, and
+    the other column holds a full date and nothing of its own kind.
     """
     if not rows:
         return rows
     hidx = detect_header_row(rows)
     roles = _header_role_map(rows[hidx:])
-    dates = [c for c, r in roles.items() if r == "decision_date"]
-    statuses = [c for c, r in roles.items() if r == "decision_status"]
-    if len(dates) != 1 or len(statuses) != 1:
-        return rows
-    d, s = dates[0], statuses[0]
+    pairs = [(cols, kind) for cols, kind in (
+        (_swap_columns(roles, "decision_date", "decision_status"), "status"),
+        (_swap_columns(roles, "date_received", "foi_reference_id"), "reference"),
+    ) if cols]
 
     def fixed(row):
-        if not row or max(d, s) >= len(row):
-            return row
-        in_date, in_status = cell_kinds(row[d]), cell_kinds(row[s])
-        if ("status" in in_date and "date" not in in_date
-                and is_full_date(row[s]) and "status" not in in_status):
-            row = list(row)
-            row[d], row[s] = row[s], row[d]
+        for (d, o), kind in pairs:
+            if not row or max(d, o) >= len(row):
+                continue
+            in_date, in_other = cell_kinds(row[d]), cell_kinds(row[o])
+            if (kind in in_date and "date" not in in_date
+                    and is_full_date(row[o]) and kind not in in_other):
+                row = list(row)
+                row[d], row[o] = row[o], row[d]
         return row
 
     return rows[:hidx + 1] + [fixed(r) for r in rows[hidx + 1:]]
@@ -398,7 +411,9 @@ def score_table(rows: list[list],
 
     if role_map is None:
         role_map = _header_role_map(rows)
-    role_metrics = _role_metrics(data, role_map)
+    # A header reprinted in other words holds no values, and
+    # extract_disclosures_canonicalize drops it.
+    role_metrics = _role_metrics([r for r in data if not is_repeated_header_row(r)], role_map)
 
     purity = _column_type_purity(data)
     composite = (width_uniformity * purity * (1 - fragment_share)

@@ -1,5 +1,8 @@
 #!/usr/bin/env python3
-"""Remove listed personal email addresses from tracked files (see src/lib/redact_emails.py).
+"""Remove personal details from tracked files.
+
+Listed email and home addresses go from every file (see src/lib/redact_emails.py), and
+any JSON string holding a PPS number or date of birth (see src/lib/redact_personal.py).
 
 Run from the repository root. ``--check`` only lists the files and exits 1.
 """
@@ -11,6 +14,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
 from src.lib.redact_emails import redact_emails  # noqa: E402
+from src.lib.redact_personal import redact_personal_json  # noqa: E402
 
 
 def main(argv: list[str]) -> int:
@@ -27,13 +31,16 @@ def main(argv: list[str]) -> int:
         except UnicodeDecodeError:
             continue
         redacted = redact_emails(text)
+        if path.suffix in (".json", ".ndjson", ".jsonld"):
+            edges = '"|' if path.parent.name == "ocr_cache" else '"'
+            redacted = redact_personal_json(redacted, edges)
         if redacted != text:
             changed.append(name)
             if not check:
                 path.write_bytes(redacted.encode("utf-8"))
     for name in changed:
         print(name)
-    print(f"{len(changed)} files {'hold a listed address' if check else 'redacted'}")
+    print(f"{len(changed)} files {'hold personal details' if check else 'redacted'}")
     return 1 if check and changed else 0
 
 

@@ -94,6 +94,7 @@ Prefer `header_overrides.json` in `extract_disclosures_normalize_header`, which 
 - `column_map.py` — the synonym dictionary and `canonicalize_headers()` function.
 - `column_mappings.json` — file-level manual column mapping overrides for files that fail automated canonicalization.
 - `column_swaps.json` — per-file pair swaps applied after automated canonicalization (fixes transposed columns).
+- `published_row_ids.json` — for files whose rows moved when they were read again: `moved` maps the id a row gets from its position to the id it was published under, and `retired` lists published ids that no row has now. No row takes over the id of another request.
 - `errors.json` — files where required columns could not be found.
 
 ## Continuation rows and row overrides

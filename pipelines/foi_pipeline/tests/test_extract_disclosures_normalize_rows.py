@@ -810,3 +810,50 @@ def test_hyphen_typed_beside_a_slash_is_not_guessed():
     assert normalize_date_value("6/1-/2021") is None
     assert normalize_date_value("14/09-2023") == "2023-09-14"
     assert normalize_date_value("- 23/07/2020") == "2020-07-23"
+
+
+def _dated(*dates):
+    rows = [["Reference Number", "Date Received", "Decision Date"]]
+    rows += [[f"FOI/{i}", a, b] for i, (a, b) in enumerate(dates)]
+    return {"file_url": "u", "public_body_id": 1, "name": "B", "rows": rows, "header_row_idx": 0}
+
+
+def test_month_first_file_is_read_month_first(tmp_path):
+    """Galway County Council 2019: '2/28/2019' shows that '1/2/2019' is 2 January."""
+    from steps.extract_disclosures_normalize_rows.process import process_file
+    out, _ = process_file(
+        _dated(("1/2/2019", "2/28/2019"), ("1/3/2019", "1/30/2019"), ("8/20/2019", "9/19/2019")), tmp_path)
+    assert [r[1:] for r in out["rows"][1:]] == [
+        ["2019-01-02", "2019-02-28"], ["2019-01-03", "2019-01-30"], ["2019-08-20", "2019-09-19"]]
+
+
+def test_one_stray_month_first_date_does_not_turn_a_file(tmp_path):
+    from steps.extract_disclosures_normalize_rows.process import process_file
+    out, _ = process_file(
+        _dated(("1/2/2019", "28/2/2019"), ("2/28/2019", "3/28/2019"), ("4/20/2019", "4/5/2019")), tmp_path)
+    assert out["rows"][1][1] == "2019-02-01"
+    assert out["rows"][3][2] == "2019-05-04"
+
+
+def test_column_of_spreadsheet_day_numbers_is_read_as_dates(tmp_path):
+    """Department of Education Q2 2021 prints dates as Excel day numbers."""
+    from steps.extract_disclosures_normalize_rows.process import process_file
+    out, _ = process_file(
+        _dated(("44287", "28/2/2021"), ("44301", "28/3/2021"), ("44298", "28/4/2021")), tmp_path)
+    assert [r[1] for r in out["rows"][1:]] == ["2021-04-01", "2021-04-15", "2021-04-12"]
+
+
+def test_stray_five_digit_number_is_not_a_date(tmp_path):
+    from steps.extract_disclosures_normalize_rows.process import process_file
+    out, _ = process_file(
+        _dated(("44287", "28/2/2021"), ("15/4/2021", "28/3/2021"), ("16/4/2021", "28/4/2021")), tmp_path)
+    assert out["rows"][1][1] is None
+
+
+def test_two_date_styles_in_one_file_are_judged_apart(tmp_path):
+    """Bord Iascaigh Mhara 2023: 28/02/2023 is day first, 9/6/23 is 6 September."""
+    from steps.extract_disclosures_normalize_rows.process import process_file
+    out, _ = process_file(
+        _dated(("8/03/2023", "28/03/2023"), ("8/21/23", "8/30/23"), ("9/13/23", "9/6/23")), tmp_path)
+    assert [r[1:] for r in out["rows"][1:]] == [
+        ["2023-03-08", "2023-03-28"], ["2023-08-21", "2023-08-30"], ["2023-09-13", "2023-09-06"]]
