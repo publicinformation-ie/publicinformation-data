@@ -4,6 +4,22 @@ All notable changes to the Public Bodies dataset will be documented in this file
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
+## [foi-disclosures 1.0.0, public-bodies 2.0.0] - 2026-12-27 (FOI refresh)
+
+Content change. No `owl:versionInfo` change.
+
+### Added
+- FOI requests from six government departments that had none: Public Expenditure; Education and Youth; Health; Culture, Communications and Sport; Children, Disability and Equality; and Finance.
+- Further requests from other bodies' new logs, including Social Protection, Wicklow County Council and the Department of Defence. The dataset now holds 68,142 records.
+
+### Fixed
+- Column headings in the Health and Social Protection logs that were not recognised.
+- Columns shifted in the Financial Services and Pensions Ombudsman's 2021 log.
+
+### Removed
+- Three Louth County Council records (`2e819835d0c6`, `3e62ca6aa067`, `b2f4ffb4467e`) from a second copy of the 2018 log that the council withdrew. The same requests remain from the other copy.
+- Personal email addresses and one requester name printed in source logs.
+
 ## [foi-disclosures 1.0.0, public-bodies 2.0.0] - 2026-12-26 (HSE FOI source)
 
 Content change. No `owl:versionInfo` or record `id` changes.
