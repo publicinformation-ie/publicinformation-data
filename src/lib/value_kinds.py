@@ -65,6 +65,17 @@ def _is_date(text: str) -> bool:
     return len(tokens) >= 2 and one(tokens[0])
 
 
+def is_full_date(cell) -> bool:
+    """True when the cell opens with a day, month and year."""
+    from lib.date_parse import parse_date
+
+    text = " ".join(_text(cell).split())
+    return any(
+        _is_numeric_date(t) or bool(_D_MON_YY_RE.match(t))
+        or (parse_date(t) or {}).get("precision") == "day"
+        for t in (text, *text.split()[:1]))
+
+
 def _is_reference(text: str) -> bool:
     if (len(text.split()) == 1 and any(c.isdigit() for c in text)
             and _REF_CHARS_RE.search(text)):

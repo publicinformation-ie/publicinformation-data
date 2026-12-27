@@ -25,7 +25,7 @@ from lib.continuation_rows import merge_continuation_rows
 from lib.column_map import canonicalize_header, canonicalize_headers
 from lib.date_parse import parse_date
 from lib.table_utils import detect_header_row, normalize_header_row
-from lib.value_kinds import ROLE_KIND, cell_kinds, foreign_kind, strip_value_punctuation
+from lib.value_kinds import ROLE_KIND, cell_kinds, foreign_kind, is_full_date, strip_value_punctuation
 
 _RUN_TOGETHER_RE = re.compile(r"[a-z]{2,}[A-Z][a-z]")
 # CamelCase brand names (WhatsApp, EirGrid) are not run-together words.
@@ -282,7 +282,7 @@ def unswap_decision_cells(rows: list[list]) -> list[list]:
     """Put back a decision and its date where a row prints one in the other's column.
 
     Only when both cells are unmistakable: the date column holds a status and no
-    date, and the status column holds a date and no status.
+    date, and the status column holds a full date and no status.
     """
     if not rows:
         return rows
@@ -299,7 +299,7 @@ def unswap_decision_cells(rows: list[list]) -> list[list]:
             return row
         in_date, in_status = cell_kinds(row[d]), cell_kinds(row[s])
         if ("status" in in_date and "date" not in in_date
-                and "date" in in_status and "status" not in in_status):
+                and is_full_date(row[s]) and "status" not in in_status):
             row = list(row)
             row[d], row[s] = row[s], row[d]
         return row
