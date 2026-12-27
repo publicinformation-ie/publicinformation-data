@@ -379,3 +379,12 @@ def test_csv_saved_as_xls_is_read_as_csv(tmp_path):
 def test_unreadable_binary_xls_stays_unverified(tmp_path):
     result = _verify(tmp_path, "https://x.ie/a.xls", "xls", b"\xd0\xcf\x11\xe0\x00\x00,\x00,\x00")
     assert result["verification_status"] == "unverified"
+
+
+def test_foilog_file_name_verifies(tmp_path):
+    # Coimisiún na Meán logs with no heading row: nothing but requests in the text.
+    result = _verify(
+        tmp_path, "https://x.ie/2024/11/20240403_2023_FOILOG_CC-1.pdf", "pdf", b"x",
+        text="1223 02/05/2023 Individual I am asking for all versions of the plan",
+    )
+    assert result["verification_status"] == "verified"
