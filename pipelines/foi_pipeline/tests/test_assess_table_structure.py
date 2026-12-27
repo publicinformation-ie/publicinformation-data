@@ -188,3 +188,18 @@ def test_fingal_2023_shaped_record_gated_on_role_contamination(tmp_path):
     assert out[0]["table_structure_unreliable"] is True
     assert len(errs) == 1
     assert "role_contamination" in errs[0]["context"]["failed_checks"]
+
+
+def test_override_with_a_combined_column_does_not_crash_the_gate(tmp_path):
+    from steps.assess_table_structure.process import _load_override_role_maps
+
+    mappings = tmp_path / "extract_disclosures_canonicalize"
+    mappings.mkdir()
+    (mappings / "column_mappings.json").write_text(
+        '{"u": {"column_mapping": {"0": ["date_received", "foi_reference_id"], '
+        '"1": "requester_type", "2": null}}}'
+    )
+
+    assert _load_override_role_maps(tmp_path / "assess_table_structure") == {
+        "u": {1: "requester_type"}
+    }
