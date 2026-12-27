@@ -1,0 +1,118 @@
+{
+  "c8a7a4adfc68": {
+    "file_url": "https://assets.gov.ie/static/documents/276f24c1/FOI_Disclosure_Log_Q2_2026.pdf",
+    "action": "append_to",
+    "target": "f48637019264",
+    "expect": "The documents I’m seeking are:",
+    "reason": "Rest of request 26-0106, split from it by a blank line or a page break in the PDF."
+  },
+  "0b86a37fd1b6": {
+    "file_url": "https://assets.gov.ie/static/documents/276f24c1/FOI_Disclosure_Log_Q2_2026.pdf",
+    "action": "append_to",
+    "target": "f48637019264",
+    "expect": "This request does not seek access to:",
+    "reason": "Rest of request 26-0106, split from it by a blank line or a page break in the PDF."
+  },
+  "75118a29b9f8": {
+    "file_url": "https://assets.gov.ie/static/documents/276f24c1/FOI_Disclosure_Log_Q2_2026.pdf",
+    "action": "append_to",
+    "target": "2fced99f0991",
+    "expect": "Records sought (insofar",
+    "reason": "Rest of request 26-0144, split from it by a blank line or a page break in the PDF."
+  },
+  "ea5cd7ea2e16": {
+    "file_url": "https://assets.gov.ie/static/documents/276f24c1/FOI_Disclosure_Log_Q2_2026.pdf",
+    "action": "append_to",
+    "target": "2fced99f0991",
+    "expect": "Exchequer cost, or on employment",
+    "reason": "Rest of request 26-0144, split from it by a blank line or a page break in the PDF."
+  },
+  "78feccf2cf00": {
+    "file_url": "https://assets.gov.ie/static/documents/276f24c1/FOI_Disclosure_Log_Q2_2026.pdf",
+    "action": "append_to",
+    "target": "2fced99f0991",
+    "expect": "I do not agree to search",
+    "reason": "Rest of request 26-0144, split from it by a blank line or a page break in the PDF."
+  },
+  "57fb84903bf6": {
+    "file_url": "https://assets.gov.ie/static/documents/freedom-of-information-requests-quarter-4-2021.pdf",
+    "action": "duplicate_of",
+    "target": "f614298802d3",
+    "expect": "Payments made to XXXX from 01/",
+    "reason": "The Q4 2021 log reprints this Q3 2021 request with a shorter summary."
+  },
+  "50e13e866431": {
+    "file_url": "https://assets.gov.ie/static/documents/freedom-of-information-requests-quarter-4-2021.pdf",
+    "action": "duplicate_of",
+    "target": "2c8db2b31af9",
+    "expect": "Corr. btw Laura Magahy & Minis",
+    "reason": "The Q4 2021 log reprints this Q3 2021 request with a shorter summary."
+  },
+  "fb08317dc6eb": {
+    "file_url": "https://assets.gov.ie/static/documents/freedom-of-information-requests-quarter-4-2021.pdf",
+    "action": "duplicate_of",
+    "target": "b938456a5d8f",
+    "expect": "Documents which reference the ",
+    "reason": "The Q4 2021 log reprints this Q3 2021 request with a shorter summary."
+  },
+  "0909909b438a": {
+    "file_url": "https://assets.gov.ie/static/documents/freedom-of-information-requests-quarter-4-2021.pdf",
+    "action": "duplicate_of",
+    "target": "c672325beeb6",
+    "expect": "Documents which specifically r",
+    "reason": "The Q4 2021 log reprints this Q3 2021 request with a shorter summary."
+  },
+  "36dd67e73cef": {
+    "file_url": "https://assets.gov.ie/static/documents/freedom-of-information-requests-quarter-4-2021.pdf",
+    "action": "duplicate_of",
+    "target": "0cf6f4d56764",
+    "expect": "Corr. btw Ms Laura Magahy & St",
+    "reason": "The Q4 2021 log reprints this Q3 2021 request with a shorter summary."
+  },
+  "7631a22deb6e": {
+    "file_url": "https://assets.gov.ie/static/documents/freedom-of-information-requests-quarter-4-2021.pdf",
+    "action": "duplicate_of",
+    "target": "589dbf8b31a1",
+    "expect": "Corr. from Tom Keane & Laura M",
+    "reason": "The Q4 2021 log reprints this Q3 2021 request with a shorter summary."
+  },
+  "5f6506fc9b03": {
+    "file_url": "https://assets.gov.ie/static/documents/freedom-of-information-requests-quarter-4-2021.pdf",
+    "action": "duplicate_of",
+    "target": "5c1f386260e6",
+    "expect": "Corr. btw the Minister/Tom Kea",
+    "reason": "The Q4 2021 log reprints this Q3 2021 request with a shorter summary."
+  },
+  "fc71193aeae7": {
+    "file_url": "https://assets.gov.ie/static/documents/freedom-of-information-requests-quarter-4-2021.pdf",
+    "action": "duplicate_of",
+    "target": "08cdebe2fc53",
+    "expect": "Corr. btw CMO/DCMO/ Secretary ",
+    "reason": "The Q4 2021 log reprints this Q3 2021 request with a shorter summary."
+  },
+  "6099f1cc5142": {
+    "file_url": "https://assets.gov.ie/static/documents/freedom-of-information-requests-quarter-4-2021.pdf",
+    "action": "duplicate_of",
+    "target": "dcc3573e4b29",
+    "expect": "Corr. about the death in servi",
+    "reason": "The Q4 2021 log reprints this Q3 2021 request with a shorter summary."
+  },
+  "0d6eb1f3892c": {
+    "file_url": "https://assets.gov.ie/static/documents/Freedom_of_Information_Requests_Quarter_4_-_2024_1.pdf",
+    "action": "exclude",
+    "expect": "TEST",
+    "reason": "The log prints a test entry: \"FOI-0337-2024 TEST N/A N/A TEST\"."
+  },
+  "fedd47e564af": {
+    "file_url": "https://assets.gov.ie/static/documents/foi-disclosure-log-q1-2016.pdf",
+    "action": "set",
+    "fields": {
+      "request_description": "All records relating to the investigation into the suspected cyber-attacks that disrupted access to a number of government websites on the 21/22 January 2016",
+      "requester_type": "Journalist",
+      "decision_date": "2016-03-02",
+      "decision_status": "Refused"
+    },
+    "expect": "suspected cyber-at",
+    "reason": "The description overflows its cell in the PDF and interleaves with the next three columns. Values read from the rendered page and the PDF text layer, 2026-12-27."
+  }
+}
