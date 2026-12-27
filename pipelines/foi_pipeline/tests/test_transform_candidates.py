@@ -102,3 +102,18 @@ def test_mistral_cache_candidate_reports_one_page_and_no_multiple_tables(pdf_byt
     assert cand is not None
     assert cand.sheet_name == "page 1"
     assert cand.has_multiple is False
+
+
+def test_camelot_lattice_does_not_group_first_letters_vertically(monkeypatch, pdf_bytes, tmp_path):
+    """pdfminer's vertical grouping pulls each paragraph's first letter to the start
+    of the cell ("I T S I am making... request ... his request")."""
+    camelot = pytest.importorskip("camelot")
+    seen = {}
+
+    def read_pdf(path, **kwargs):
+        seen.update(kwargs)
+        return []
+
+    monkeypatch.setattr(camelot, "read_pdf", read_pdf)
+    extract_candidate("camelot_lattice", pdf_bytes, file_url="https://x/y.pdf", ocr_cache_dir=tmp_path)
+    assert seen["layout_kwargs"] == {"detect_vertical": False}
