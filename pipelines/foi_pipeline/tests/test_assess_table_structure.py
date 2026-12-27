@@ -219,3 +219,24 @@ def test_swapped_decision_and_date_cells_are_put_back():
 
     assert unswap_decision_cells(rows) == [
         header, rows[1], ["F-2", "02/07/2025", "16/07/2025", "Refused"], rows[3], rows[4]]
+
+
+def test_a_bare_year_in_the_status_column_is_not_swapped():
+    from lib.table_structure import unswap_decision_cells
+
+    rows = [["FOI Req No", "Date Received", "Decision Date", "Decision"],
+            ["F-1", "01/07/2025", "Refused", "2019"],
+            ["F-2", "01/07/2025", "Refused", "July 2019"]]
+
+    assert unswap_decision_cells(rows) == rows
+
+
+def test_swapped_cells_are_logged(tmp_path):
+    from steps.assess_table_structure import process as step
+
+    step._rebuild_errors(tmp_path, [{"file_url": "u", "public_body_id": 1,
+                                     "swapped_decision_rows": [2, 5]}])
+
+    (error,) = json.loads((tmp_path / "errors.json").read_text())
+    assert error["error_type"] == "SwappedDecisionCells"
+    assert error["context"] == {"public_body_id": 1, "file_url": "u", "row_indices": [2, 5]}
