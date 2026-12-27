@@ -4,6 +4,24 @@ All notable changes to the Public Bodies dataset will be documented in this file
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
+## [foi-disclosures 1.0.0] - 2026-12-27 (recovered FOI logs)
+
+Content change. No `owl:versionInfo` change. The dataset now holds 75,551 records.
+
+### Added
+- 1,752 requests from disclosure logs that could not be read before, or were read only in part. The largest sets are from the Department of Social Protection (449), Cork County Council (415), Galway County Council (202), An Coimisiún Pleanála (195) and the Department of Education and Youth (121).
+- Crawford Art Gallery's log.
+
+### Fixed
+- Mayo County Council, Quarter 3 2025: each description is now on its own request.
+- Leitrim County Council, Quarter 2 2026: references and requester types are now in their own fields.
+- An Coimisiún Pleanála: case numbers and internal review answers are no longer part of the description.
+- Dates printed month first (`2/28/2019`) or as spreadsheet day numbers (`44287`) are read correctly in the logs that use them.
+
+### Removed
+- Three rows that were not requests of their own: a repeated entry, an empty row and a loose line of text.
+- Personal details (dates of birth) that public bodies left in two published requests. The requests are still listed.
+
 ## [foi-disclosures 1.0.0] - 2026-12-27 (missing FOI logs)
 
 Content change. No `owl:versionInfo` change. The dataset now holds 73,802 records.

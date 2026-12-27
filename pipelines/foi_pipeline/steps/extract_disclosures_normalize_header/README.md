@@ -66,7 +66,7 @@ A column headed only "Date" is renamed from its neighbours: it is the date recei
 | `action` | Use when | Effect |
 |---|---|---|
 | `insert` | The table has no header | Puts `headers` above the first row |
-| `replace` | The header is wrong or unreadable | Replaces it with `headers` |
+| `replace` | The header is wrong or unreadable | Replaces it with `headers`. `assess_table_structure` uses the replaced headings too |
 | `exclude` | The file is not a disclosure log | Drops the file and logs `ExcludedFile` |
 | `keep_ids` | Rows were recovered from the header | Keeps the ids of requests already published |
 

@@ -109,6 +109,11 @@ The step recognizes and normalizes the following date formats:
   artifact seen in Louth/Limerick data
 - `YYYY-MM-DD` (ISO 8601) -> pass through validated
 
+Two styles are read only when the file itself shows that it uses them:
+
+- Month first (`2/28/2019`): at least three dates that can only be month first, and none that can only be day first. Dates with two-digit and four-digit years are judged apart, because one file can mix them.
+- Spreadsheet day numbers (`44287` is 1 April 2021): every value in the column is such a number.
+
 - `YYYY.MM.DD` and `YYYY/MM/DD` (e.g., `2025.07.02`) -> `2025-07-02`
 
 An incomplete date (`Jan 2025`, `09-May`) is replaced with `null` and logged. The missing part is never filled in.
