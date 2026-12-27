@@ -1129,5 +1129,6 @@
     ]
   },
   "https://www.lawreform.ie/wp-content/uploads/2026/03/foi-log-10072025-1.pdf": {"action": "replace", "reason": "The decision column is headed 'Access', which no synonym covers.", "headers": ["Date Received", "Brief description of request", "Decision", "Date of reply"]},
-  "https://assets.gov.ie/static/documents/foi-disclosure-log-2020-cc0ddded-c4aa-4714-bc1f-bcd8e8daf7eb.pdf": {"action": "insert", "reason": "The printed header is split over three lines and header repair drops it together with the first request (14858).", "headers": ["Date and FOI Number", "Requester Type", "Request", "Decision", "Decision Date"]}
+  "https://assets.gov.ie/static/documents/foi-disclosure-log-2020-cc0ddded-c4aa-4714-bc1f-bcd8e8daf7eb.pdf": {"action": "insert", "reason": "The printed header is split over three lines and header repair drops it together with the first request (14858).", "headers": ["Date and FOI Number", "Requester Type", "Request", "Decision", "Decision Date"]},
+  "https://www.cnam.ie/app/uploads/2025/07/20250703_2024_Q4_FOILOG_For-Publication_update_CC.pdf": {"action": "replace", "reason": "'Decision Sent' is the decision date; no synonym covers it.", "headers": ["FOI Number", "Date Received", "Requester", "Request Summary", "Decision Date", "Decision"]}
 }

@@ -5478,5 +5478,85 @@
     "link_text": "Disclosure Log 2026 6 monthsFile type .pdf",
     "overridden": true,
     "source_method": "manual"
+  },
+  {
+    "public_body_id": 1148,
+    "name": "Coimisiún na Meán",
+    "disclosure_page_url": "https://www.cnam.ie/governance/freedom-of-information/",
+    "file_url": "https://www.cnam.ie/app/uploads/2026/02/20260217_2025_Q3_FOILOG_EN_For-Publication__CC.pdf",
+    "file_type": "pdf",
+    "link_text": "2025 Q3 (PDF)",
+    "overridden": true,
+    "source_method": "manual"
+  },
+  {
+    "public_body_id": 1148,
+    "name": "Coimisiún na Meán",
+    "disclosure_page_url": "https://www.cnam.ie/governance/freedom-of-information/",
+    "file_url": "https://www.cnam.ie/app/uploads/2026/02/20260217_2025_Q2_FOILOG_ENG_For-Publication_CC.pdf",
+    "file_type": "pdf",
+    "link_text": "2025 Q2 (PDF)",
+    "overridden": true,
+    "source_method": "manual"
+  },
+  {
+    "public_body_id": 1148,
+    "name": "Coimisiún na Meán",
+    "disclosure_page_url": "https://www.cnam.ie/governance/freedom-of-information/",
+    "file_url": "https://www.cnam.ie/app/uploads/2025/07/20250717_2025_Q1_FOILOG_For-Publication_CC-1.pdf",
+    "file_type": "pdf",
+    "link_text": "2025 Q1 (PDF)",
+    "overridden": true,
+    "source_method": "manual"
+  },
+  {
+    "public_body_id": 1148,
+    "name": "Coimisiún na Meán",
+    "disclosure_page_url": "https://www.cnam.ie/governance/freedom-of-information/",
+    "file_url": "https://www.cnam.ie/app/uploads/2025/07/20250703_2024_Q4_FOILOG_For-Publication_update_CC.pdf",
+    "file_type": "pdf",
+    "link_text": "2024 Q4 (PDF)",
+    "overridden": true,
+    "source_method": "manual"
+  },
+  {
+    "public_body_id": 1148,
+    "name": "Coimisiún na Meán",
+    "disclosure_page_url": "https://www.cnam.ie/governance/freedom-of-information/",
+    "file_url": "https://www.cnam.ie/app/uploads/2025/07/20250703_2024_Q3_FOILOG_For-Publication_update_CC.pdf",
+    "file_type": "pdf",
+    "link_text": "2024 Q3 (PDF)",
+    "overridden": true,
+    "source_method": "manual"
+  },
+  {
+    "public_body_id": 1148,
+    "name": "Coimisiún na Meán",
+    "disclosure_page_url": "https://www.cnam.ie/governance/freedom-of-information/",
+    "file_url": "https://www.cnam.ie/app/uploads/2025/02/20250130_2024_Q2_FOILOG_For-Publication_CC.pdf",
+    "file_type": "pdf",
+    "link_text": "2024 Q2 (PDF)",
+    "overridden": true,
+    "source_method": "manual"
+  },
+  {
+    "public_body_id": 1148,
+    "name": "Coimisiún na Meán",
+    "disclosure_page_url": "https://www.cnam.ie/governance/freedom-of-information/",
+    "file_url": "https://www.cnam.ie/app/uploads/2025/02/20250130_2024_Q1_FOILOG_For-Publication_CC.pdf",
+    "file_type": "pdf",
+    "link_text": "2024 Q1 (PDF)",
+    "overridden": true,
+    "source_method": "manual"
+  },
+  {
+    "public_body_id": 1148,
+    "name": "Coimisiún na Meán",
+    "disclosure_page_url": "https://www.cnam.ie/governance/freedom-of-information/",
+    "file_url": "https://www.cnam.ie/app/uploads/2024/11/20240403_2023_FOILOG_CC-1.pdf",
+    "file_type": "pdf",
+    "link_text": "2023 (PDF)",
+    "overridden": true,
+    "source_method": "manual"
   }
 ]
