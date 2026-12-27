@@ -1,7 +1,7 @@
 {
   "metadata": {
     "step": "export_status",
-    "completed_at": "2026-12-27T18:11:10.292810+00:00"
+    "completed_at": "2026-12-27T20:03:30.630503+00:00"
   },
   "public_bodies": [
     {
@@ -137,7 +137,7 @@
           "status": "success"
         },
         "foi_requests": {
-          "valid": 493,
+          "valid": 517,
           "errors": 0,
           "status": "success"
         }
@@ -561,7 +561,7 @@
           "status": "success"
         },
         "foi_requests": {
-          "valid": 236,
+          "valid": 361,
           "errors": 0,
           "status": "success"
         }
@@ -930,8 +930,9 @@
           "status": "success"
         },
         "foi_page": {
-          "url": null,
-          "status": "success"
+          "url": "https://www.cnam.ie/governance/freedom-of-information/",
+          "status": "success",
+          "verified": true
         },
         "foi_email": {
           "email": "foi@cnam.ie",
@@ -939,19 +940,20 @@
           "verified": true
         },
         "disclosures_page": {
-          "url": "https://www.gov.ie/en/department-of-finance/organisation-information/foi-disclosure-log-and-information-routinely-published-by-the-department-of-finance/",
-          "status": "success"
+          "url": "https://www.cnam.ie/governance/freedom-of-information/",
+          "status": "success",
+          "verified": true
         },
         "disclosure_files": {
-          "total": 0,
-          "valid": 0,
+          "total": 8,
+          "valid": 8,
           "failed": 0,
-          "status": "failed"
+          "status": "success"
         },
         "foi_requests": {
-          "valid": 0,
+          "valid": 90,
           "errors": 0,
-          "status": "failed"
+          "status": "success"
         }
       },
       "public_body_name": "Coimisiún na Meán",
@@ -1055,7 +1057,7 @@
           "status": "success"
         },
         "foi_requests": {
-          "valid": 76,
+          "valid": 221,
           "errors": 0,
           "status": "success"
         }
@@ -1268,7 +1270,7 @@
           "status": "success"
         },
         "foi_requests": {
-          "valid": 55,
+          "valid": 73,
           "errors": 0,
           "status": "success"
         }
@@ -1553,7 +1555,7 @@
           "status": "success"
         },
         "foi_requests": {
-          "valid": 1194,
+          "valid": 1267,
           "errors": 0,
           "status": "success"
         }
@@ -1620,12 +1622,12 @@
         },
         "disclosure_files": {
           "total": 33,
-          "valid": 28,
+          "valid": 33,
           "failed": 0,
           "status": "success"
         },
         "foi_requests": {
-          "valid": 1460,
+          "valid": 2039,
           "errors": 0,
           "status": "success"
         }
@@ -1662,7 +1664,7 @@
           "status": "success"
         },
         "foi_requests": {
-          "valid": 770,
+          "valid": 884,
           "errors": 0,
           "status": "success"
         }
@@ -1699,7 +1701,7 @@
           "status": "success"
         },
         "foi_requests": {
-          "valid": 2056,
+          "valid": 2147,
           "errors": 0,
           "status": "success"
         }
@@ -1734,9 +1736,9 @@
           "status": "success"
         },
         "foi_requests": {
-          "valid": 0,
+          "valid": 258,
           "errors": 0,
-          "status": "failed"
+          "status": "success"
         }
       },
       "public_body_name": "Department of Enterprise, Tourism and Employment",
@@ -1771,7 +1773,7 @@
           "status": "success"
         },
         "foi_requests": {
-          "valid": 594,
+          "valid": 1399,
           "errors": 0,
           "status": "success"
         }
@@ -1808,7 +1810,7 @@
           "status": "success"
         },
         "foi_requests": {
-          "valid": 822,
+          "valid": 1034,
           "errors": 0,
           "status": "success"
         }
@@ -1876,12 +1878,12 @@
         },
         "disclosure_files": {
           "total": 43,
-          "valid": 22,
+          "valid": 41,
           "failed": 0,
           "status": "success"
         },
         "foi_requests": {
-          "valid": 1823,
+          "valid": 3561,
           "errors": 0,
           "status": "success"
         }
@@ -1990,7 +1992,7 @@
           "status": "success"
         },
         "foi_requests": {
-          "valid": 2358,
+          "valid": 2537,
           "errors": 0,
           "status": "success"
         }
@@ -2029,7 +2031,7 @@
           "status": "success"
         },
         "foi_requests": {
-          "valid": 500,
+          "valid": 520,
           "errors": 0,
           "status": "success"
         }
@@ -2064,7 +2066,7 @@
           "status": "success"
         },
         "foi_requests": {
-          "valid": 913,
+          "valid": 1421,
           "errors": 0,
           "status": "success"
         }
@@ -2317,7 +2319,7 @@
           "status": "success"
         },
         "foi_requests": {
-          "valid": 712,
+          "valid": 1083,
           "errors": 0,
           "status": "success"
         }
@@ -2778,7 +2780,7 @@
           "status": "success"
         },
         "foi_requests": {
-          "valid": 79,
+          "valid": 93,
           "errors": 0,
           "status": "success"
         }
@@ -3132,7 +3134,7 @@
           "status": "success"
         },
         "foi_requests": {
-          "valid": 668,
+          "valid": 771,
           "errors": 0,
           "status": "success"
         }
@@ -3857,18 +3859,20 @@
           "status": "success"
         },
         "foi_email": {
-          "email": "foi@electoralcommission.ie",
-          "status": "success"
+          "email": null,
+          "status": "failed",
+          "verified": false
         },
         "disclosures_page": {
-          "url": "https://www.electoralcommission.ie/governance/foi-scheme/",
-          "status": "success"
+          "url": null,
+          "status": "failed",
+          "verified": false
         },
         "disclosure_files": {
-          "total": 1,
+          "total": 0,
           "valid": 0,
           "failed": 0,
-          "status": "success"
+          "status": "failed"
         },
         "foi_requests": {
           "valid": 0,
@@ -4330,9 +4334,9 @@
           "status": "success"
         },
         "foi_requests": {
-          "valid": 0,
+          "valid": 22,
           "errors": 0,
-          "status": "failed"
+          "status": "success"
         }
       },
       "public_body_name": "Law Reform Commission",
@@ -4558,8 +4562,9 @@
           "status": "success"
         },
         "foi_page": {
-          "url": "https://www.lwetb.ie/freedom-of-information/",
-          "status": "success"
+          "url": null,
+          "status": "failed",
+          "verified": false
         },
         "foi_email": {
           "email": "foi@lwetb.ie",
@@ -4567,8 +4572,9 @@
           "verified": true
         },
         "disclosures_page": {
-          "url": "https://www.lwetb.ie/freedom-of-information/",
-          "status": "success"
+          "url": null,
+          "status": "failed",
+          "verified": false
         },
         "disclosure_files": {
           "total": 4,
@@ -5072,7 +5078,7 @@
           "status": "success"
         },
         "foi_requests": {
-          "valid": 251,
+          "valid": 272,
           "errors": 0,
           "status": "success"
         }
@@ -5779,7 +5785,7 @@
           "status": "failed"
         },
         "foi_requests": {
-          "valid": 1248,
+          "valid": 1384,
           "errors": 0,
           "status": "success"
         }
@@ -7366,7 +7372,7 @@
           "status": "success"
         },
         "foi_requests": {
-          "valid": 49,
+          "valid": 50,
           "errors": 0,
           "status": "success"
         }
@@ -7436,7 +7442,7 @@
           "status": "success"
         },
         "foi_requests": {
-          "valid": 320,
+          "valid": 331,
           "errors": 0,
           "status": "success"
         }
@@ -7968,7 +7974,7 @@
           "status": "success"
         },
         "foi_requests": {
-          "valid": 98,
+          "valid": 110,
           "errors": 0,
           "status": "success"
         }
@@ -8466,7 +8472,7 @@
           "status": "success"
         },
         "foi_requests": {
-          "valid": 1113,
+          "valid": 1114,
           "errors": 0,
           "status": "success"
         }
@@ -9203,7 +9209,7 @@
           "status": "success"
         },
         "foi_requests": {
-          "valid": 18,
+          "valid": 64,
           "errors": 0,
           "status": "success"
         }

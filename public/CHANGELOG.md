@@ -4,6 +4,23 @@ All notable changes to the Public Bodies dataset will be documented in this file
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
+## [foi-disclosures 1.0.0] - 2026-12-27 (missing FOI logs)
+
+Content change. No `owl:versionInfo` change. The dataset now holds 73,802 records.
+
+### Added
+- 5,717 requests from disclosure logs that were found but not published, the largest sets from the Departments of Health, Finance, Culture and Social Protection, Dublin City Council and the Department of Enterprise.
+- Coimisiún na Meán's own quarterly logs, and the Tax Appeals Commission log for Quarter 3 2026 (a scan, typed in by hand).
+
+### Changed
+- Requester names and personal email addresses printed in source logs are not published.
+- Two requests whose log prints the request date as the decision, and one whose spreadsheet holds 1900-01-01 as the decision date, now have that field empty, with the printed value in `known_issues`.
+- Pieces of two requests split across a page break are joined back together.
+
+### Removed
+- Links to the Longford and Westmeath ETB FOI page, because the site has been hacked. Records and file addresses are unchanged.
+- The FOI page, file and email listed for the Irish Manuscripts Commission, which belong to the Electoral Commission.
+
 ## [foi-disclosures 1.0.0] - 2026-12-27 (FOI data quality)
 
 Content change. No `owl:versionInfo` change. The dataset now holds 68,085 records.
