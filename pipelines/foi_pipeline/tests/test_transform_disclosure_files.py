@@ -1950,3 +1950,12 @@ def test_override_pdf_extractor_none_candidate_raises_no_record(tmp_path, monkey
     res, calls = _run_single(tmp_path, monkeypatch, mistral_enabled=False, cand=None)
     assert calls["cand"] == ["camelot_lattice"]
     assert res[0] == []
+
+
+def test_csv_saved_as_xls_in_windows_1252_keeps_its_accents():
+    from steps.transform_disclosure_files.process import _extract_xls_csv_fallback
+
+    _, rows, _, _ = _extract_xls_csv_fallback(
+        "Ref,Summary\r\n1,Plean Gníomhaíochta €5m\r\n".encode("cp1252")
+    )
+    assert rows[1] == ["1", "Plean Gníomhaíochta €5m"]
