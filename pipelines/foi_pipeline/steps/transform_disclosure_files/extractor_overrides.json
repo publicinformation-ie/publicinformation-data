@@ -14,5 +14,6 @@
   "https://about.hse.ie/api/v2/download-file/file_based_publications/FOI_Disclosure_Q3_2025.pdf": {
     "extractor": "pymupdf",
     "reason": "pdfplumber loses request dates in the Date Received column (lost cells in tables with unruled left columns). PyMuPDF find_tables reads every date in this file (checked 2026-12-26)."
-  }
+  },
+  "https://www.fspo.ie/documents/FOI-Disclosure-Log-2021.pdf": {"extractor": "camelot_lattice", "reason": "PyMuPDF adds empty columns that shift requester type and dates; camelot_lattice reads the five columns as published (checked 2026-12-27)."}
 }

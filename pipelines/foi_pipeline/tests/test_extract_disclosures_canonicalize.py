@@ -466,6 +466,9 @@ def test_canonicalize_brief_description_of_the_request():
 def test_canonicalize_summary_of_the_information_records_requested():
     assert canonicalize_header("Summary of the Information/Records Requested") == "request_description"
 
+def test_canonicalize_summary_of_scope():
+    assert canonicalize_header("Summary of Scope") == "request_description"
+
 def test_canonicalize_records_requested():
     assert canonicalize_header("Records Requested") == "request_description"
 
@@ -1635,3 +1638,16 @@ def test_row_holding_only_a_stray_mark_in_the_reference_cell_is_not_a_record():
     results, errors, _ = canonicalize_file(_ref_item([",", None, None]))
     assert results == []
     assert [e["error_type"] for e in errors] == ["InvalidReferenceValue", "PhantomRecord"]
+
+
+@pytest.mark.parametrize("header, expected", [
+    ("DEPARTMENT OF SOCIAL PROTECTION (DSP) Summary of 2016 FOI Requests (Categories of Records Sought)",
+     "request_description"),
+    ("DEPARTMENT OF EMPLOYMENT AFFAIRS AND SOCIAL PROTECTION (DEASP) Summary of 2018 FOI Requests",
+     "request_description"),
+    ("R eference", "foi_reference_id"),
+    ("Decision D ate", "decision_date"),
+    ("D ecision", "decision_status"),
+])
+def test_canonicalize_headers_seen_in_department_logs(header, expected):
+    assert canonicalize_header(header) == expected
