@@ -114,5 +114,20 @@
     },
     "expect": "suspected cyber-at",
     "reason": "The description overflows its cell in the PDF and interleaves with the next three columns. Values read from the rendered page and the PDF text layer, 2026-12-27."
+  },
+  "089520ca2d3f": {
+    "file_url": "https://www.centralbank.ie/docs/default-source/tns/about---tns/freedom-of-information/disclosure-logs/freedom-of-information-disclosure-log-2025-(non-personal-requests).pdf?sfvrsn=7bc26d1a_2",
+    "action": "set",
+    "fields": {
+      "request_description": "The EBA on Monday published an opinion on money laundering and terrorist financing risks affecting the EU's financial sector (link here), which refers to a questionnaire sent to EU competent authorities on the issue of AML and CFT. It doesn't specify when the questionnaire was sent. ...I wish to request, ...access to the EBA questionnaire as completed by the CBI."
+    },
+    "expect": "questionnaire as completed by the CBI. ... access to the following",
+    "reason": "Checked against page 15 of the PDF: OCR appended the whole of request FOI-2025-001656 to this one. FOI-2025-001656 is missing from the OCR text and is not published."
+  },
+  "e88f9c74722d": {
+    "file_url": "https://assets.gov.ie/static/documents/foi-disclosure-log-2020-cc0ddded-c4aa-4714-bc1f-bcd8e8daf7eb.pdf",
+    "action": "exclude",
+    "expect": "",
+    "reason": "The printed column header, not a request."
   }
 }

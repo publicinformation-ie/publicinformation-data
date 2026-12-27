@@ -35,7 +35,7 @@ def _load_override_role_maps(step_dir) -> dict[str, dict[int, str]]:
     out = {}
     for url, entry in json.loads(path.read_text()).items():
         out[url] = {int(i): role for i, role in entry.get("column_mapping", {}).items()
-                    if role in ROLE_KIND}
+                    if isinstance(role, str) and role in ROLE_KIND}
     return out
 
 
