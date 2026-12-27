@@ -56,8 +56,8 @@ _PURE_REFID_RE = re.compile(r'^\*?(\d{4,6})$')
 # "FOI Reference Number" is already a synonym for foi_reference_id in column_map.py.
 _REFID_HEADER = "FOI Reference Number"
 
-# Two values run together in one column. These headers are never printed in a log:
-# header_overrides.json assigns them to the files that need the split.
+# Two values run together in one column. A header is either printed like that or
+# assigned by header_overrides.json to the files that need the split.
 # header -> (pattern for the whole cell, the two replacement headers)
 _JOINED_COLUMNS = {
     "date and reference": (
@@ -66,6 +66,10 @@ _JOINED_COLUMNS = {
     "reference and requester type": (
         re.compile(r'(FOI[ -]\d{3})\s+(\S.*)', re.DOTALL),
         (_REFID_HEADER, "Requester Type")),
+    # Printed as two headings but extracted as one column.
+    "decisiondate category": (
+        re.compile(r'(\d{2}/\d{2}/\d{4})\s+(\S.*)'),
+        ("Decision Date", "Requester Type")),
 }
 
 # Canonical names for date columns — split detection applies only to these.

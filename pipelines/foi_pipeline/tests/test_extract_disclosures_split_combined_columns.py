@@ -317,3 +317,16 @@ class TestSplitFileRefidDate:
         assert result["rows"][0][2] == "Request Details"
         assert result["rows"][1][1] == "29 December 2022"
         assert result["rows"][1][2] == "Records about emissions"
+
+
+def test_decision_date_and_category_column_is_split():
+    item = {"file_url": "u", "public_body_id": 1, "header_row_idx": 0, "rows": [
+        ["Reference_No", "DecisionDate Category", "Decision_Made"],
+        ["R1", "06/07/2021 Business/Interest Group", "Granted"],
+    ]}
+    out, errors = split_file(item)
+    assert out["rows"] == [
+        ["Reference_No", "Decision Date", "Requester Type", "Decision_Made"],
+        ["R1", "06/07/2021", "Business/Interest Group", "Granted"],
+    ]
+    assert errors == []

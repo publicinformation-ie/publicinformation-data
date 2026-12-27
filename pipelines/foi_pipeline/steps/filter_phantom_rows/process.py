@@ -5,7 +5,7 @@ from pathlib import Path
 
 from lib.continuation_rows import MULTI_ROW_TOLERANCE, is_continuation_row, is_sparse_layout, merge_continuation_rows  # noqa: F401
 from lib.cli_utils import add_common_args, filter_by_public_body
-from lib.file_utils import read_json, write_status, IncrementalWriter
+from lib.file_utils import append_errors, read_json, write_status, IncrementalWriter
 
 STEP_NAME = "filter_phantom_rows"
 
@@ -44,6 +44,29 @@ def _merge_continuation_rows(rows):
     return merge_continuation_rows(rows)
 
 
+def _merge_bottom_aligned_rows(rows, column):
+    """For tables whose other cells sit on the last line of a tall row.
+
+    Lines holding only `column` belong to the row below them, not the one above.
+    Returns (rows, n_merged, leftover_texts); lines with no row below are kept.
+    """
+    out, pending, merged = [], [], 0
+    for row in rows:
+        filled = [i for i, c in enumerate(row) if not _is_blank_cell(c)]
+        if filled == [column]:
+            pending.append(row)
+            continue
+        if pending and len(filled) > 1 and column in filled:
+            text = " ".join(str(r[column]) for r in pending)
+            row = [*row[:column], f"{text} {row[column]}", *row[column + 1:]]
+            merged += len(pending)
+        else:
+            out.extend(pending)
+        pending = []
+        out.append(row)
+    return out + pending, merged, [r[column] for r in pending]
+
+
 def _prune_null_columns(rows):
     """Remove all-None columns from extracted PDF rows. Returns (rows, n_pruned)."""
     if not rows:
@@ -58,7 +81,9 @@ def _prune_null_columns(rows):
     return [[v for i, v in enumerate(row) if i not in to_drop] for row in rows], len(to_drop)
 
 
-def process(input_data, writer, verbose=False):
+def process(input_data, writer, verbose=False, bottom_aligned=None):
+    bottom_aligned = bottom_aligned or {}
+    errors = []
     for item in input_data["results"]:
         file_url = item["file_url"]
         if writer.is_processed(file_url):
@@ -73,7 +98,18 @@ def process(input_data, writer, verbose=False):
 
         stats = {}
         if item.get("file_type") == "pdf":
-            rows, merged = _merge_continuation_rows(rows)
+            if file_url in bottom_aligned:
+                rows, merged, leftover = _merge_bottom_aligned_rows(
+                    rows, bottom_aligned[file_url]["column"])
+                errors.extend({
+                    "step": STEP_NAME,
+                    "error_type": "UnattachedFragment",
+                    "error_message": "Line has no row below it to join",
+                    "context": {"file_url": file_url,
+                                "public_body_id": item.get("public_body_id"), "text": text},
+                } for text in leftover)
+            else:
+                rows, merged = _merge_continuation_rows(rows)
             if merged:
                 stats["fragments_merged"] = merged
         rows, dropped = _drop_blank_rows(rows)
@@ -90,6 +126,7 @@ def process(input_data, writer, verbose=False):
         writer.append([out])
         if verbose:
             print(".", end="", flush=True)
+    return errors
 
 
 def main():
@@ -125,7 +162,11 @@ def main():
     if writer.processed_keys:
         print(f"Resuming: {len(writer.processed_keys)} already done, skipping...")
 
-    process(input_data, writer, verbose=args.verbose)
+    bottom_path = step_dir / "bottom_aligned_tables.json"
+    errors = process(input_data, writer, verbose=args.verbose,
+                     bottom_aligned=read_json(bottom_path) if bottom_path.exists() else {})
+    if errors:
+        append_errors(step_dir, errors)
     count = writer.finalize()
     write_status(step_dir, count)
     if args.verbose:
