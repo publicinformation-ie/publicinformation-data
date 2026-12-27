@@ -1,5 +1,6 @@
 from steps.filter_phantom_rows.process import (
     _drop_blank_rows,
+    _merge_bottom_aligned_rows,
     _merge_continuation_rows,
     _prune_null_columns,
     process,
@@ -353,3 +354,24 @@ def test_process_xlsx_structural_fixes_not_applied(make_writer):
     import json
     out = json.loads(writer.output_path.read_text())["results"]
     assert len(out[0]["rows"]) == 3
+
+
+def test_bottom_aligned_table_joins_fragments_to_the_row_below():
+    url = "https://example.ie/bottom.pdf"
+    rows = [
+        [None, "Title", None],
+        ["Ref", "Status", "Details"],
+        ["R1", "Granted", "one"],
+        [None, None, "start of two"],
+        [None, None, "middle"],
+        ["R2", "Refused", "end."],
+    ]
+    out = _merge_bottom_aligned_rows(rows, column=2)
+    assert out == (
+        [rows[0], rows[1], rows[2], ["R2", "Refused", "start of two middle end."]], 2, [])
+
+
+def test_bottom_aligned_trailing_fragment_is_kept_and_reported():
+    rows = [["R1", "Granted", "one"], [None, None, "left over"]]
+    out, merged, leftover = _merge_bottom_aligned_rows(rows, column=2)
+    assert out == rows and merged == 0 and leftover == ["left over"]

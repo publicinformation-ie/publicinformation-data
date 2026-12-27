@@ -1316,3 +1316,49 @@ def test_find_foi_email_pages_keyless_override_is_verified():
     body_map = make_body_map(1001)
     merge_find_foi_email_pages(body_map, {"results": [_email_rec(1001, "foi@a.ie", overridden=True)]})
     assert body_map[1001]["status"]["foi_email"]["verified"] is True
+
+
+def test_withdrawn_pages_are_not_published(tmp_path):
+    from steps.export_status.process import merge, write_disclosure_files_output
+
+    hacked = "https://www.example.ie/foi/"
+    other = "https://www.other.ie/foi/"
+    bodies = [{"public_body_id": i, "name": n, "official_website_url": "", "category": "",
+               "status": {field: {"url": None, "status": "not_attempted", "verified": False}
+                          for field in ("website_url", "foi_page", "disclosures_page")}
+               | {"foi_email": {"email": None, "status": "not_attempted", "verified": False}}
+               | {"disclosure_files": {"total": 0, "valid": 0, "failed": 0, "status": ""}}}
+              for i, n in ((1, "A"), (2, "B"))]
+    pages = [{"public_body_id": i, "foi_page_url": u, "disclosure_page_url": u}
+             for i, u in ((1, hacked), (2, other))]
+    outputs = {
+        "find_public_bodies_subject_to_foi": {"public_bodies": bodies},
+        "find_foi_pages": {"results": pages},
+        "check_foi_pages": {"results": [{**p, "is_reachable": True} for p in pages]},
+        "find_disclosure_pages": {"results": pages},
+        "find_disclosure_files": {"results": [
+            {**p, "file_url": p["disclosure_page_url"] + "log.pdf", "file_type": "pdf"}
+            for p in pages] + [
+                {**pages[1], "file_url": "https://wrong.ie/a.pdf", "file_type": "pdf"}]},
+    }
+    for step, data in outputs.items():
+        (tmp_path / step).mkdir()
+        (tmp_path / step / "output.json").write_text(json.dumps(data))
+    (tmp_path / "export_status").mkdir()
+    (tmp_path / "export_status" / "withdrawn.json").write_text(
+        json.dumps({hacked: "hacked", "x@wrong.ie": "wrong body",
+                    "https://wrong.ie/a.pdf": "wrong body"}))
+    (tmp_path / "get_foi_emails").mkdir()
+    (tmp_path / "get_foi_emails" / "output.json").write_text(json.dumps({"results": [
+        {"public_body_id": 1, "foi_email": "x@wrong.ie", "email_status": "found"}]}))
+
+    merged = {b["public_body_id"]: b["status"] for b in merge(tmp_path, list(outputs) + ["get_foi_emails"])}
+
+    for field in ("foi_page", "disclosures_page"):
+        assert merged[1][field] == {"url": None, "status": "failed", "verified": False}
+        assert merged[2][field]["url"] == other
+    files = json.loads(write_disclosure_files_output(tmp_path, tmp_path).read_text())
+    assert [(f["source_page_url"], f["document_url"]) for f in files] == [
+        ("", hacked + "log.pdf"), (other, other + "log.pdf")]
+    assert merged[1]["foi_email"] == {"email": None, "status": "failed", "verified": False}
+    assert merged[2]["disclosure_files"]["total"] == 1

@@ -306,5 +306,13 @@
     "disclosure_page_url": "https://about.hse.ie/publications/?type=FOI+releases",
     "source_method": "manual",
     "overridden": true
+  },
+  {
+    "public_body_id": 1148,
+    "name": "Coimisiún na Meán",
+    "foi_page_url": "https://www.cnam.ie/governance/freedom-of-information/",
+    "disclosure_page_url": "https://www.cnam.ie/governance/freedom-of-information/",
+    "source_method": "manual",
+    "overridden": true
   }
 ]

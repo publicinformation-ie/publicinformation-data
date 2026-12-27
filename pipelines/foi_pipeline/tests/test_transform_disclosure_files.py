@@ -2,6 +2,7 @@ import datetime
 import decimal
 import io
 import json
+from pathlib import Path
 import pytest
 import openpyxl
 import xlwt
@@ -1950,3 +1951,54 @@ def test_override_pdf_extractor_none_candidate_raises_no_record(tmp_path, monkey
     res, calls = _run_single(tmp_path, monkeypatch, mistral_enabled=False, cand=None)
     assert calls["cand"] == ["camelot_lattice"]
     assert res[0] == []
+
+
+def test_csv_saved_as_xls_in_windows_1252_keeps_its_accents():
+    from steps.transform_disclosure_files.process import _extract_xls_csv_fallback
+
+    _, rows, _, _ = _extract_xls_csv_fallback(
+        "Ref,Summary\r\n1,Plean Gníomhaíochta €5m\r\n".encode("cp1252")
+    )
+    assert rows[1] == ["1", "Plean Gníomhaíochta €5m"]
+
+
+def test_redact_rows_replaces_names_in_listed_requester_column(monkeypatch):
+    from steps.transform_disclosure_files import process as step
+
+    monkeypatch.setattr(step, "REQUESTER_NAME_COLUMNS",
+                        {"u": {"column": 1, "keep": ["Name of Requester", "Buisness"]}})
+    rows = [["Ref", "Name of\nRequester", "x"],
+            ["1", "Jane Example, Some Paper", None],
+            ["2", "Journalist", ""],
+            ["3", "Buisness", "a"],
+            ["4", "", "b"],
+            ["5"]]
+
+    assert step.redact_rows("u", rows) == [
+        ["Ref", "Name of\nRequester", "x"],
+        ["1", step.NAME_PLACEHOLDER, None],
+        ["2", "Journalist", ""],
+        ["3", "Buisness", "a"],
+        ["4", "", "b"],
+        ["5"]]
+    assert step.redact_rows("other", rows) == rows
+
+
+def test_redact_rows_removes_listed_emails(monkeypatch):
+    from steps.transform_disclosure_files import process as step
+
+    monkeypatch.setattr(step, "redact_emails", lambda text: text.replace("secret", "[gone]"))
+
+    assert step.redact_rows("other", [["a secret", 3, None]]) == [["a [gone]", 3, None]]
+
+
+def test_header_position_decision_headings_are_understood():
+    from lib.column_map import canonicalize_header
+
+    step_dir = Path(__file__).parents[1] / "steps" / "transform_disclosure_files"
+    overrides = json.loads((step_dir / "extractor_overrides.json").read_text())
+    unknown = {(url, h) for url, entry in overrides.items()
+               for h in entry.get("headers", [])
+               if h.startswith("Decision") and canonicalize_header(h) is None}
+
+    assert not unknown

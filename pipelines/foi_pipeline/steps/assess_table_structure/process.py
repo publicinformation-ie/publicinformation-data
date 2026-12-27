@@ -17,7 +17,7 @@ from pathlib import Path
 from lib.cli_utils import add_common_args, filter_by_public_body
 from lib.file_utils import IncrementalWriter, append_errors, read_json, write_json, write_status
 from lib.value_kinds import ROLE_KIND
-from lib.table_structure import DEFAULT_THRESHOLDS, StructureScore, failed_checks, passes, score_table
+from lib.table_structure import DEFAULT_THRESHOLDS, StructureScore, failed_checks, passes, score_table, unswap_decision_cells
 
 STEP_NAME = "assess_table_structure"
 ERROR_MESSAGE = "no extractor produced a structurally reliable table"
@@ -35,7 +35,7 @@ def _load_override_role_maps(step_dir) -> dict[str, dict[int, str]]:
     out = {}
     for url, entry in json.loads(path.read_text()).items():
         out[url] = {int(i): role for i, role in entry.get("column_mapping", {}).items()
-                    if role in ROLE_KIND}
+                    if isinstance(role, str) and role in ROLE_KIND}
     return out
 
 
@@ -55,6 +55,19 @@ def _error_for(record) -> dict:
     }
 
 
+def _swap_error_for(record) -> dict:
+    return {
+        "step": STEP_NAME,
+        "error_type": "SwappedDecisionCells",
+        "error_message": "Decision and date were printed in each other's column; put back",
+        "context": {
+            "public_body_id": record.get("public_body_id"),
+            "file_url": record["file_url"],
+            "row_indices": record["swapped_decision_rows"],
+        },
+    }
+
+
 def _rebuild_errors(step_dir, results):
     """Rewrite errors.json from the final results: one entry per excluded file.
 
@@ -64,6 +77,7 @@ def _rebuild_errors(step_dir, results):
     errors_path = Path(step_dir) / "errors.json"
     write_json(errors_path, [])
     append_errors(step_dir, [_error_for(r) for r in results if r.get("table_structure_unreliable")])
+    append_errors(step_dir, [_swap_error_for(r) for r in results if r.get("swapped_decision_rows")])
 
 
 def process(input_data, writer, step_dir=None, verbose=False):
@@ -78,8 +92,15 @@ def process(input_data, writer, step_dir=None, verbose=False):
             writer.append([{**item}])
             continue
 
+        swapped = []
+        if item.get("file_type") == "pdf" and file_url not in override_maps:
+            fixed = unswap_decision_cells(rows)
+            swapped = [i for i, (old, new) in enumerate(zip(rows, fixed)) if old != new]
+            rows = fixed
         score = score_table(rows, role_map=override_maps.get(file_url))
-        out = {**item, "table_structure": asdict(score)}
+        out = {**item, "rows": rows, "table_structure": asdict(score)}
+        if swapped:
+            out["swapped_decision_rows"] = swapped
         if item.get("file_type") == "pdf" and not passes(score, DEFAULT_THRESHOLDS):
             out["rows"] = []
             out["table_structure_unreliable"] = True

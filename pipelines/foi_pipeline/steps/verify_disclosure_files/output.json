@@ -1,7 +1,7 @@
 {
   "metadata": {
     "step": "verify_disclosure_files",
-    "completed_at": "2026-12-27T16:10:01.950791+00:00"
+    "completed_at": "2026-12-27T18:47:12.012353+00:00"
   },
   "results": [
     {
@@ -16425,8 +16425,28 @@
       "verification_signal": null
     },
     {
+      "public_body_id": 1557,
+      "name": "National Gallery of Ireland",
+      "disclosure_page_url": "https://www.nationalgallery.ie/FOI",
+      "file_url": "https://www.nationalgallery.ie/sites/default/files/2026-09/Freedom-of-Information-Act-2014-Publication-Scheme-2026.pdf",
+      "file_type": "pdf",
+      "link_text": "Freedom of Information Publication Scheme.",
+      "verification_status": "rejected",
+      "verification_signal": null
+    },
+    {
       "public_body_id": 1551,
       "name": "National Concert Hall",
+      "disclosure_page_url": "https://www.nationalgallery.ie/FOI",
+      "file_url": "https://www.nationalgallery.ie/sites/default/files/2018-07/Website%20Terms%20of%20Use%20July%202018.pdf",
+      "file_type": "pdf",
+      "link_text": "Terms and conditions",
+      "verification_status": "rejected",
+      "verification_signal": null
+    },
+    {
+      "public_body_id": 1557,
+      "name": "National Gallery of Ireland",
       "disclosure_page_url": "https://www.nationalgallery.ie/FOI",
       "file_url": "https://www.nationalgallery.ie/sites/default/files/2018-07/Website%20Terms%20of%20Use%20July%202018.pdf",
       "file_type": "pdf",
@@ -16445,8 +16465,28 @@
       "verification_signal": null
     },
     {
+      "public_body_id": 1557,
+      "name": "National Gallery of Ireland",
+      "disclosure_page_url": "https://www.nationalgallery.ie/FOI",
+      "file_url": "https://www.nationalgallery.ie/sites/default/files/2026-11/Sarah-Cecilia-Harrison-Essay-Winner-2026_Winner_Dairine-Vanston_Migration-Transnational-Irish-Modernism.pdf",
+      "file_type": "pdf",
+      "link_text": "Read the 2026 award-winning essay here.",
+      "verification_status": "rejected",
+      "verification_signal": null
+    },
+    {
       "public_body_id": 1551,
       "name": "National Concert Hall",
+      "disclosure_page_url": "https://www.nationalgallery.ie/FOI",
+      "file_url": "https://www.nationalgallery.ie/sites/default/files/2025-11/Deirdre_Kelly_Kathleen_Fox_chronicler_of_Irish_history-SCH-Prizewinner-2025.pdf",
+      "file_type": "pdf",
+      "link_text": "Kathleen Fox: Chronicler of Irish History",
+      "verification_status": "rejected",
+      "verification_signal": null
+    },
+    {
+      "public_body_id": 1557,
+      "name": "National Gallery of Ireland",
       "disclosure_page_url": "https://www.nationalgallery.ie/FOI",
       "file_url": "https://www.nationalgallery.ie/sites/default/files/2025-11/Deirdre_Kelly_Kathleen_Fox_chronicler_of_Irish_history-SCH-Prizewinner-2025.pdf",
       "file_type": "pdf",
@@ -16465,8 +16505,28 @@
       "verification_signal": null
     },
     {
+      "public_body_id": 1557,
+      "name": "National Gallery of Ireland",
+      "disclosure_page_url": "https://www.nationalgallery.ie/FOI",
+      "file_url": "https://www.nationalgallery.ie/sites/default/files/2024-11/sarah-cecilia-harrison-2024-winner-ella-sloane-the-education-of-the-work-girls-dun-emer.pdf",
+      "file_type": "pdf",
+      "link_text": "Read her winning essay‘The education of the work-girls’: Evaluating Dún Emer’s educational objective through the literary and visual material of Leabhar Dún Éimirehere.",
+      "verification_status": "rejected",
+      "verification_signal": null
+    },
+    {
       "public_body_id": 1551,
       "name": "National Concert Hall",
+      "disclosure_page_url": "https://www.nationalgallery.ie/FOI",
+      "file_url": "https://www.nationalgallery.ie/sites/default/files/2023-11/sarah-cecilia-harrison-essay-2023-john-christopher-vaughan-mary-swanzy.pdf",
+      "file_type": "pdf",
+      "link_text": "Read his winning essayIn the Mood for God: Colour and Mysticism in the Art of Mary Swanzyhere.",
+      "verification_status": "rejected",
+      "verification_signal": null
+    },
+    {
+      "public_body_id": 1557,
+      "name": "National Gallery of Ireland",
       "disclosure_page_url": "https://www.nationalgallery.ie/FOI",
       "file_url": "https://www.nationalgallery.ie/sites/default/files/2023-11/sarah-cecilia-harrison-essay-2023-john-christopher-vaughan-mary-swanzy.pdf",
       "file_type": "pdf",
@@ -18665,66 +18725,6 @@
       "verification_signal": null
     },
     {
-      "public_body_id": 1557,
-      "name": "National Gallery of Ireland",
-      "disclosure_page_url": "https://www.nationalgallery.ie/FOI",
-      "file_url": "https://www.nationalgallery.ie/sites/default/files/2026-09/Freedom-of-Information-Act-2014-Publication-Scheme-2026.pdf",
-      "file_type": "pdf",
-      "link_text": "Freedom of Information Publication Scheme.",
-      "verification_status": "rejected",
-      "verification_signal": null
-    },
-    {
-      "public_body_id": 1557,
-      "name": "National Gallery of Ireland",
-      "disclosure_page_url": "https://www.nationalgallery.ie/FOI",
-      "file_url": "https://www.nationalgallery.ie/sites/default/files/2018-07/Website%20Terms%20of%20Use%20July%202018.pdf",
-      "file_type": "pdf",
-      "link_text": "Terms and conditions",
-      "verification_status": "rejected",
-      "verification_signal": null
-    },
-    {
-      "public_body_id": 1557,
-      "name": "National Gallery of Ireland",
-      "disclosure_page_url": "https://www.nationalgallery.ie/FOI",
-      "file_url": "https://www.nationalgallery.ie/sites/default/files/2026-11/Sarah-Cecilia-Harrison-Essay-Winner-2026_Winner_Dairine-Vanston_Migration-Transnational-Irish-Modernism.pdf",
-      "file_type": "pdf",
-      "link_text": "Read the 2026 award-winning essay here.",
-      "verification_status": "rejected",
-      "verification_signal": null
-    },
-    {
-      "public_body_id": 1557,
-      "name": "National Gallery of Ireland",
-      "disclosure_page_url": "https://www.nationalgallery.ie/FOI",
-      "file_url": "https://www.nationalgallery.ie/sites/default/files/2025-11/Deirdre_Kelly_Kathleen_Fox_chronicler_of_Irish_history-SCH-Prizewinner-2025.pdf",
-      "file_type": "pdf",
-      "link_text": "Kathleen Fox: Chronicler of Irish History",
-      "verification_status": "rejected",
-      "verification_signal": null
-    },
-    {
-      "public_body_id": 1557,
-      "name": "National Gallery of Ireland",
-      "disclosure_page_url": "https://www.nationalgallery.ie/FOI",
-      "file_url": "https://www.nationalgallery.ie/sites/default/files/2023-11/sarah-cecilia-harrison-essay-2023-john-christopher-vaughan-mary-swanzy.pdf",
-      "file_type": "pdf",
-      "link_text": "Read his winning essayIn the Mood for God: Colour and Mysticism in the Art of Mary Swanzyhere.",
-      "verification_status": "rejected",
-      "verification_signal": null
-    },
-    {
-      "public_body_id": 1557,
-      "name": "National Gallery of Ireland",
-      "disclosure_page_url": "https://www.nationalgallery.ie/FOI",
-      "file_url": "https://www.nationalgallery.ie/sites/default/files/2024-11/sarah-cecilia-harrison-2024-winner-ella-sloane-the-education-of-the-work-girls-dun-emer.pdf",
-      "file_type": "pdf",
-      "link_text": "Read her winning essay‘The education of the work-girls’: Evaluating Dún Emer’s educational objective through the literary and visual material of Leabhar Dún Éimirehere.",
-      "verification_status": "rejected",
-      "verification_signal": null
-    },
-    {
       "public_body_id": 1433,
       "name": "Irish Blood Transfusion Service (IBTS)",
       "disclosure_page_url": "https://www.giveblood.ie/media/newsroom/foi/",
@@ -20097,8 +20097,8 @@
       "link_text": "View",
       "overridden": true,
       "source_method": "manual",
-      "verification_status": "rejected",
-      "verification_signal": null
+      "verification_status": "verified",
+      "verification_signal": "url:freedom of information requests quarter"
     },
     {
       "public_body_id": 1206,
@@ -20133,8 +20133,8 @@
       "link_text": "View",
       "overridden": true,
       "source_method": "manual",
-      "verification_status": "rejected",
-      "verification_signal": null
+      "verification_status": "verified",
+      "verification_signal": "url:freedom of information requests quarter"
     },
     {
       "public_body_id": 1206,
@@ -20145,8 +20145,8 @@
       "link_text": "View",
       "overridden": true,
       "source_method": "manual",
-      "verification_status": "rejected",
-      "verification_signal": null
+      "verification_status": "verified",
+      "verification_signal": "url:freedom of information requests quarter"
     },
     {
       "public_body_id": 1206,
@@ -20157,8 +20157,8 @@
       "link_text": "View",
       "overridden": true,
       "source_method": "manual",
-      "verification_status": "rejected",
-      "verification_signal": null
+      "verification_status": "verified",
+      "verification_signal": "url:freedom of information requests quarter"
     },
     {
       "public_body_id": 1206,
@@ -20169,8 +20169,8 @@
       "link_text": "View",
       "overridden": true,
       "source_method": "manual",
-      "verification_status": "rejected",
-      "verification_signal": null
+      "verification_status": "verified",
+      "verification_signal": "url:freedom of information requests quarter"
     },
     {
       "public_body_id": 1206,
@@ -20181,8 +20181,8 @@
       "link_text": "View",
       "overridden": true,
       "source_method": "manual",
-      "verification_status": "rejected",
-      "verification_signal": null
+      "verification_status": "verified",
+      "verification_signal": "url:freedom of information requests quarter"
     },
     {
       "public_body_id": 1206,
@@ -20193,8 +20193,8 @@
       "link_text": "View",
       "overridden": true,
       "source_method": "manual",
-      "verification_status": "rejected",
-      "verification_signal": null
+      "verification_status": "verified",
+      "verification_signal": "url:freedom of information requests quarter"
     },
     {
       "public_body_id": 1206,
@@ -20205,8 +20205,8 @@
       "link_text": "View",
       "overridden": true,
       "source_method": "manual",
-      "verification_status": "rejected",
-      "verification_signal": null
+      "verification_status": "verified",
+      "verification_signal": "url:freedom of information requests quarter"
     },
     {
       "public_body_id": 1206,
@@ -20217,8 +20217,8 @@
       "link_text": "View",
       "overridden": true,
       "source_method": "manual",
-      "verification_status": "rejected",
-      "verification_signal": null
+      "verification_status": "verified",
+      "verification_signal": "url:freedom of information requests quarter"
     },
     {
       "public_body_id": 1206,
@@ -20229,8 +20229,8 @@
       "link_text": "View",
       "overridden": true,
       "source_method": "manual",
-      "verification_status": "rejected",
-      "verification_signal": null
+      "verification_status": "verified",
+      "verification_signal": "url:freedom of information requests quarter"
     },
     {
       "public_body_id": 1206,
@@ -20241,8 +20241,8 @@
       "link_text": "View",
       "overridden": true,
       "source_method": "manual",
-      "verification_status": "rejected",
-      "verification_signal": null
+      "verification_status": "verified",
+      "verification_signal": "url:freedom of information requests quarter"
     },
     {
       "public_body_id": 1206,
@@ -20253,8 +20253,8 @@
       "link_text": "View",
       "overridden": true,
       "source_method": "manual",
-      "verification_status": "unverified",
-      "verification_signal": null
+      "verification_status": "verified",
+      "verification_signal": "url:freedom of information requests quarter"
     },
     {
       "public_body_id": 1206,
@@ -20265,8 +20265,8 @@
       "link_text": "View",
       "overridden": true,
       "source_method": "manual",
-      "verification_status": "rejected",
-      "verification_signal": null
+      "verification_status": "verified",
+      "verification_signal": "url:freedom of information requests quarter"
     },
     {
       "public_body_id": 1206,
@@ -20277,8 +20277,8 @@
       "link_text": "View",
       "overridden": true,
       "source_method": "manual",
-      "verification_status": "unverified",
-      "verification_signal": null
+      "verification_status": "verified",
+      "verification_signal": "url:freedom of information requests quarter"
     },
     {
       "public_body_id": 1206,
@@ -20289,8 +20289,8 @@
       "link_text": "View",
       "overridden": true,
       "source_method": "manual",
-      "verification_status": "rejected",
-      "verification_signal": null
+      "verification_status": "verified",
+      "verification_signal": "url:freedom of information requests quarter"
     },
     {
       "public_body_id": 1206,
@@ -20301,8 +20301,8 @@
       "link_text": "View",
       "overridden": true,
       "source_method": "manual",
-      "verification_status": "rejected",
-      "verification_signal": null
+      "verification_status": "verified",
+      "verification_signal": "url:freedom of information requests quarter"
     },
     {
       "public_body_id": 1206,
@@ -20313,8 +20313,8 @@
       "link_text": "View",
       "overridden": true,
       "source_method": "manual",
-      "verification_status": "rejected",
-      "verification_signal": null
+      "verification_status": "verified",
+      "verification_signal": "url:freedom of information requests quarter"
     },
     {
       "public_body_id": 1206,
@@ -20325,8 +20325,8 @@
       "link_text": "View",
       "overridden": true,
       "source_method": "manual",
-      "verification_status": "rejected",
-      "verification_signal": null
+      "verification_status": "verified",
+      "verification_signal": "url:freedom of information requests quarter"
     },
     {
       "public_body_id": 1206,
@@ -20337,8 +20337,8 @@
       "link_text": "View",
       "overridden": true,
       "source_method": "manual",
-      "verification_status": "rejected",
-      "verification_signal": null
+      "verification_status": "verified",
+      "verification_signal": "url:freedom of information requests quarter"
     },
     {
       "public_body_id": 1206,
@@ -20349,8 +20349,8 @@
       "link_text": "View",
       "overridden": true,
       "source_method": "manual",
-      "verification_status": "rejected",
-      "verification_signal": null
+      "verification_status": "verified",
+      "verification_signal": "url:freedom of information requests quarter"
     },
     {
       "public_body_id": 1201,
@@ -20469,8 +20469,8 @@
       "link_text": "View",
       "overridden": true,
       "source_method": "manual",
-      "verification_status": "rejected",
-      "verification_signal": null
+      "verification_status": "verified",
+      "verification_signal": "url:freedom of information requests quarter"
     },
     {
       "public_body_id": 1201,
@@ -21153,8 +21153,8 @@
       "link_text": "Download",
       "overridden": true,
       "source_method": "manual",
-      "verification_status": "unverified",
-      "verification_signal": null
+      "verification_status": "verified",
+      "verification_signal": "freedom of information, date received"
     },
     {
       "public_body_id": 1199,
@@ -21165,8 +21165,8 @@
       "link_text": "Download",
       "overridden": true,
       "source_method": "manual",
-      "verification_status": "unverified",
-      "verification_signal": null
+      "verification_status": "verified",
+      "verification_signal": "freedom of information, date received"
     },
     {
       "public_body_id": 1199,
@@ -21177,8 +21177,8 @@
       "link_text": "Download",
       "overridden": true,
       "source_method": "manual",
-      "verification_status": "unverified",
-      "verification_signal": null
+      "verification_status": "verified",
+      "verification_signal": "freedom of information, date received"
     },
     {
       "public_body_id": 1199,
@@ -21189,8 +21189,8 @@
       "link_text": "Download",
       "overridden": true,
       "source_method": "manual",
-      "verification_status": "unverified",
-      "verification_signal": null
+      "verification_status": "verified",
+      "verification_signal": "freedom of information, decision"
     },
     {
       "public_body_id": 1199,
@@ -21201,8 +21201,8 @@
       "link_text": "Download",
       "overridden": true,
       "source_method": "manual",
-      "verification_status": "unverified",
-      "verification_signal": null
+      "verification_status": "verified",
+      "verification_signal": "freedom of information, decision"
     },
     {
       "public_body_id": 1211,
@@ -22929,6 +22929,102 @@
       "link_text": "Download",
       "verification_status": "verified",
       "verification_signal": "freedom of information disclosure"
+    },
+    {
+      "public_body_id": 1148,
+      "name": "Coimisiún na Meán",
+      "disclosure_page_url": "https://www.cnam.ie/governance/freedom-of-information/",
+      "file_url": "https://www.cnam.ie/app/uploads/2025/07/20250717_2025_Q1_FOILOG_For-Publication_CC-1.pdf",
+      "file_type": "pdf",
+      "link_text": "2025 Q1 (PDF)",
+      "overridden": true,
+      "source_method": "manual",
+      "verification_status": "verified",
+      "verification_signal": "disclosure log"
+    },
+    {
+      "public_body_id": 1148,
+      "name": "Coimisiún na Meán",
+      "disclosure_page_url": "https://www.cnam.ie/governance/freedom-of-information/",
+      "file_url": "https://www.cnam.ie/app/uploads/2025/07/20250703_2024_Q4_FOILOG_For-Publication_update_CC.pdf",
+      "file_type": "pdf",
+      "link_text": "2024 Q4 (PDF)",
+      "overridden": true,
+      "source_method": "manual",
+      "verification_status": "verified",
+      "verification_signal": "disclosure log"
+    },
+    {
+      "public_body_id": 1148,
+      "name": "Coimisiún na Meán",
+      "disclosure_page_url": "https://www.cnam.ie/governance/freedom-of-information/",
+      "file_url": "https://www.cnam.ie/app/uploads/2026/02/20260217_2025_Q2_FOILOG_ENG_For-Publication_CC.pdf",
+      "file_type": "pdf",
+      "link_text": "2025 Q2 (PDF)",
+      "overridden": true,
+      "source_method": "manual",
+      "verification_status": "verified",
+      "verification_signal": "url:foilog"
+    },
+    {
+      "public_body_id": 1148,
+      "name": "Coimisiún na Meán",
+      "disclosure_page_url": "https://www.cnam.ie/governance/freedom-of-information/",
+      "file_url": "https://www.cnam.ie/app/uploads/2026/02/20260217_2025_Q3_FOILOG_EN_For-Publication__CC.pdf",
+      "file_type": "pdf",
+      "link_text": "2025 Q3 (PDF)",
+      "overridden": true,
+      "source_method": "manual",
+      "verification_status": "verified",
+      "verification_signal": "disclosure log"
+    },
+    {
+      "public_body_id": 1148,
+      "name": "Coimisiún na Meán",
+      "disclosure_page_url": "https://www.cnam.ie/governance/freedom-of-information/",
+      "file_url": "https://www.cnam.ie/app/uploads/2025/07/20250703_2024_Q3_FOILOG_For-Publication_update_CC.pdf",
+      "file_type": "pdf",
+      "link_text": "2024 Q3 (PDF)",
+      "overridden": true,
+      "source_method": "manual",
+      "verification_status": "verified",
+      "verification_signal": "disclosure log"
+    },
+    {
+      "public_body_id": 1148,
+      "name": "Coimisiún na Meán",
+      "disclosure_page_url": "https://www.cnam.ie/governance/freedom-of-information/",
+      "file_url": "https://www.cnam.ie/app/uploads/2025/02/20250130_2024_Q2_FOILOG_For-Publication_CC.pdf",
+      "file_type": "pdf",
+      "link_text": "2024 Q2 (PDF)",
+      "overridden": true,
+      "source_method": "manual",
+      "verification_status": "verified",
+      "verification_signal": "disclosure log"
+    },
+    {
+      "public_body_id": 1148,
+      "name": "Coimisiún na Meán",
+      "disclosure_page_url": "https://www.cnam.ie/governance/freedom-of-information/",
+      "file_url": "https://www.cnam.ie/app/uploads/2025/02/20250130_2024_Q1_FOILOG_For-Publication_CC.pdf",
+      "file_type": "pdf",
+      "link_text": "2024 Q1 (PDF)",
+      "overridden": true,
+      "source_method": "manual",
+      "verification_status": "verified",
+      "verification_signal": "disclosure log"
+    },
+    {
+      "public_body_id": 1148,
+      "name": "Coimisiún na Meán",
+      "disclosure_page_url": "https://www.cnam.ie/governance/freedom-of-information/",
+      "file_url": "https://www.cnam.ie/app/uploads/2024/11/20240403_2023_FOILOG_CC-1.pdf",
+      "file_type": "pdf",
+      "link_text": "2023 (PDF)",
+      "overridden": true,
+      "source_method": "manual",
+      "verification_status": "verified",
+      "verification_signal": "url:foilog"
     }
   ]
 }

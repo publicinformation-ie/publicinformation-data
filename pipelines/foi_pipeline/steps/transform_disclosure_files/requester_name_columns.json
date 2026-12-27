@@ -1,0 +1,39 @@
+{
+  "https://assets.gov.ie/static/documents/foi-disclosure-log-q1-2018-48fa498c-06f2-4605-8779-752acb41dc8f.pdf": {
+    "column": 1,
+    "keep": [
+      "Requester Type"
+    ]
+  },
+  "https://assets.gov.ie/static/documents/freedom-of-information-requests-quarter-4-2018-8b9c497b-c3f7-402b-9769-147710658929.pdf": {
+    "column": 3,
+    "keep": [
+      "Category of Requester",
+      "Buisness Interest Group"
+    ]
+  },
+  "https://assets.gov.ie/static/documents/freedom-of-information-requests-quarter-3-2017-66b13a67-d806-4e79-8bd8-8e250fa2c846.pdf": {
+    "column": 3,
+    "keep": [
+      "Category of Requester"
+    ]
+  },
+  "https://assets.gov.ie/static/documents/freedom-of-information-requests-quarter-4-2016-1e73d305-215c-4bb1-aa7b-bda494c332bf.pdf": {
+    "column": 3,
+    "keep": [
+      "Category of Requester"
+    ]
+  },
+  "https://assets.gov.ie/static/documents/freedom-of-information-requests-quarter-3-2016-216fdebf-b4b8-46f6-aa05-79d55ffd88db.pdf": {
+    "column": 3,
+    "keep": [
+      "Name of Requester"
+    ]
+  },
+  "https://assets.gov.ie/static/documents/freedom-of-information-requests-quarter-2-2016-0a0d345a-2840-41fa-8b80-e3951b0129e0.pdf": {
+    "column": 3,
+    "keep": [
+      "Category of Requester"
+    ]
+  }
+}

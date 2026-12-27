@@ -102,3 +102,116 @@ def test_mistral_cache_candidate_reports_one_page_and_no_multiple_tables(pdf_byt
     assert cand is not None
     assert cand.sheet_name == "page 1"
     assert cand.has_multiple is False
+
+
+def test_camelot_lattice_does_not_group_first_letters_vertically(monkeypatch, pdf_bytes, tmp_path):
+    """pdfminer's vertical grouping pulls each paragraph's first letter to the start
+    of the cell ("I T S I am making... request ... his request")."""
+    camelot = pytest.importorskip("camelot")
+    seen = {}
+
+    def read_pdf(path, **kwargs):
+        seen.update(kwargs)
+        return []
+
+    monkeypatch.setattr(camelot, "read_pdf", read_pdf)
+    extract_candidate("camelot_lattice", pdf_bytes, file_url="https://x/y.pdf", ocr_cache_dir=tmp_path)
+    assert seen["layout_kwargs"] == {"detect_vertical": False}
+
+
+def _unruled_pdf(pages):
+    """A PDF with words at fixed positions and no ruling lines."""
+    import pymupdf
+
+    doc = pymupdf.open()
+    for lines in pages:
+        page = doc.new_page()
+        for y, cells in lines:
+            for x, text in cells:
+                page.insert_text((x, y), text, fontsize=8)
+    return doc.tobytes()
+
+
+def test_header_position_reads_columns_from_the_heading_positions():
+    from steps.transform_disclosure_files.candidates import header_position
+
+    headers = ["Case ID", "Requester Type", "Request", "Decision"]
+    pdf = _unruled_pdf([
+        [(80, [(40, "FOI log")]),
+         (100, [(40, "Case ID"), (130, "Requester Type"), (240, "Request"), (450, "Decision")]),
+         # The second cell starts left of its own heading and runs on from the first.
+         (120, [(40, "24-0003 Other"), (240, "All records about"), (450, "Granted")]),
+         (132, [(240, "the new bridge")]),
+         (150, [(40, "23- 0150"), (130, "Journalist"), (240, "Diary"), (450, "Refused")])],
+        # Later pages repeat no heading and have a page number at the foot.
+        [(100, [(40, "24-0004"), (130, "Journalist"), (240, "Emails"), (450, "Granted")]),
+         (820, [(300, "2")])],
+    ])
+
+    assert header_position(pdf, headers).rows == [
+        headers,
+        ["24-0003", "Other", "All records about the new bridge", "Granted"],
+        ["23-0150", "Journalist", "Diary", "Refused"],
+        ["24-0004", "Journalist", "Emails", "Granted"],
+    ]
+
+
+def test_header_position_finds_nothing_without_the_headings():
+    from steps.transform_disclosure_files.candidates import header_position
+
+    pdf = _unruled_pdf([[(100, [(40, "How to make a request")])]])
+
+    assert header_position(pdf, ["Case ID", "Request", "Decision"]) is None
+
+
+def test_header_position_handles_given_positions_wrapped_references_and_page_furniture():
+    from steps.transform_disclosure_files.candidates import header_position
+
+    headers = ["Case ID", "Requester Type", "Request", "Decision"]
+    heading = [(70, "Case ID"), (120, "Requester Type"), (300, "Request"), (450, "Decision")]
+    pdf = _unruled_pdf([
+        [(100, heading),
+         # The request column starts well left of its centred heading.
+         (120, [(72, "23-"), (120, "Journalist"), (200, "Letters about"), (450, "Refused")]),
+         (132, [(72, "0052"), (200, "excise duty")]),
+         (700, [(280, "Page 1 of 2")])],
+        # A title above the repeated heading belongs to no row.
+        [(80, [(120, "FOI log, Quarter 2")]),
+         (100, heading),
+         (120, [(72, "23-0053"), (120, "Other"), (200, "Emails"), (450, "Granted")])],
+    ])
+
+    assert header_position(pdf, headers, [70, 120, 200, 450]).rows == [
+        headers,
+        ["23-0052", "Journalist", "Letters about excise duty", "Refused"],
+        ["23-0053", "Other", "Emails", "Granted"],
+    ]
+
+
+def test_header_position_uses_row_rules_when_the_reference_is_centred():
+    import pymupdf
+    from steps.transform_disclosure_files.candidates import header_position
+
+    headers = ["Case ID", "Requester Type", "Request", "Decision"]
+    doc = pymupdf.open()
+    page = doc.new_page()
+    for y, x, text in [
+        (100, 72, "Case ID"), (100, 130, "Requester Type"), (100, 260, "Request"), (100, 450, "Decision"),
+        (120, 260, "First request"),
+        (140, 260, "starts above"), (140, 72, "24-0001"),
+        (160, 260, "its reference"), (160, 450, "Granted"),
+        (180, 260, "Second request starts"),
+        (200, 72, "24-0002"), (200, 260, "here too"), (200, 450, "Refused"),
+        # The table goes on below the last rule drawn.
+        (220, 72, "24-0003"), (220, 260, "Third request"), (220, 450, "Refused"),
+    ]:
+        page.insert_text((x, y), text, fontsize=8)
+    for y in (108, 168, 208):
+        page.draw_line((60, y), (520, y))
+
+    assert header_position(doc.tobytes(), headers).rows == [
+        headers,
+        ["24-0001", "", "First request starts above its reference", "Granted"],
+        ["24-0002", "", "Second request starts here too", "Refused"],
+        ["24-0003", "", "Third request", "Refused"],
+    ]

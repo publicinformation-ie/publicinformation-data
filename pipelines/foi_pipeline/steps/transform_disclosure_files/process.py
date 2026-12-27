@@ -20,9 +20,35 @@ from typing import Literal
 from lib.cli_utils import add_common_args, filter_by_public_body
 from lib.file_utils import append_error, read_json, write_json, write_status, IncrementalWriter
 from lib.http_utils import fetch
+from lib.redact_emails import redact_emails
+from lib.requester_type_map import canonicalize_requester_type
 from steps.transform_disclosure_files.mistral_ocr import call_mistral_ocr, markdown_to_pages
 
 STEP_NAME = "transform_disclosure_files"
+
+NAME_PLACEHOLDER = "[name removed]"
+
+# {file_url: {"column": index, "keep": [cells]}} for logs whose requester column
+# names people. The names themselves are not listed: every cell in that column
+# that is neither a requester category nor in "keep" is replaced.
+REQUESTER_NAME_COLUMNS = read_json(Path(__file__).parent / "requester_name_columns.json")
+
+
+def redact_rows(file_url: str, rows: list) -> list:
+    """Remove personal email addresses and requester names from raw rows."""
+    config = REQUESTER_NAME_COLUMNS.get(file_url)
+    keep = {" ".join(v.split()) for v in config["keep"]} if config else set()
+
+    def cell(index, value):
+        if not isinstance(value, str):
+            return value
+        if config and index == config["column"]:
+            text = " ".join(value.split())
+            if text and text not in keep and canonicalize_requester_type(text) is None:
+                return NAME_PLACEHOLDER
+        return redact_emails(value)
+
+    return [[cell(i, v) for i, v in enumerate(row)] if row else row for row in rows]
 
 
 class DisclosureFileCache:
@@ -319,7 +345,11 @@ def _extract_xls_csv_fallback(file_bytes):
     Returns (sheet_name, rows, fallback_cells, has_multiple_sheets).
     """
     import csv
-    text = file_bytes.decode("utf-8", errors="replace")
+    try:
+        text = file_bytes.decode("utf-8")
+    except UnicodeDecodeError:
+        # Excel on Windows saves CSV as Windows-1252.
+        text = file_bytes.decode("cp1252", errors="replace")
     reader = csv.reader(io.StringIO(text))
     rows = [[cell if cell != "" else None for cell in row] for row in reader]
     # Drop trailing all-None rows that csv.reader may produce from trailing newlines
@@ -509,6 +539,8 @@ def _load_skip_mistral_urls(step_dir: Path) -> set[str]:
 
 
 EXTRACTOR_OVERRIDES_FILE = "extractor_overrides.json"
+# Only reachable through an override: it needs the file's headings.
+_HEADER_POSITION = "header_position"
 
 
 def _load_extractor_overrides(step_dir: Path) -> dict[str, str]:
@@ -528,7 +560,17 @@ def _load_extractor_overrides(step_dir: Path) -> dict[str, str]:
     out = {}
     for url, entry in data.items():
         name = entry.get("extractor")
-        if name not in CANDIDATE_ORDER:
+        if name == _HEADER_POSITION:
+            headers = entry.get("headers")
+            if not (isinstance(headers, list) and len(headers) > 2
+                    and all(isinstance(h, str) and h.strip() for h in headers)):
+                raise ValueError(
+                    f"{EXTRACTOR_OVERRIDES_FILE}: {url}: {name} needs a list of headers")
+            positions = entry.get("positions")
+            if positions is not None and len(positions) != len(headers):
+                raise ValueError(
+                    f"{EXTRACTOR_OVERRIDES_FILE}: {url}: one position is needed per header")
+        elif name not in CANDIDATE_ORDER:
             raise ValueError(
                 f"{EXTRACTOR_OVERRIDES_FILE}: {url}: extractor {name!r} not in {CANDIDATE_ORDER}")
         reason = entry.get("reason")
@@ -538,7 +580,7 @@ def _load_extractor_overrides(step_dir: Path) -> dict[str, str]:
             raise ValueError(
                 f"{url}: set in both {EXTRACTOR_OVERRIDES_FILE} and column_mappings.json "
                 f"(pdf_extractor); keep one")
-        out[url] = name
+        out[url] = (name, entry["headers"], entry.get("positions")) if name == _HEADER_POSITION else name
     return out
 
 
@@ -790,12 +832,16 @@ def _process_single_file(
             if pdf_extractor is None:
                 if override_extractors and file_url in override_extractors:
                     from steps.transform_disclosure_files import candidates
-                    cand = candidates.extract_candidate(
-                        override_extractors[file_url], file_bytes, file_url=file_url,
-                        ocr_cache_dir=Path(ocr_cache_dir) if ocr_cache_dir else Path(step_dir) / "ocr_cache",
-                    )
+                    spec = override_extractors[file_url]
+                    if isinstance(spec, tuple):
+                        cand = candidates.header_position(file_bytes, spec[1], spec[2])
+                    else:
+                        cand = candidates.extract_candidate(
+                            spec, file_bytes, file_url=file_url,
+                            ocr_cache_dir=Path(ocr_cache_dir) if ocr_cache_dir else Path(step_dir) / "ocr_cache",
+                        )
                     if cand is None:
-                        raise ValueError(f"no tables found ({override_extractors[file_url]})")
+                        raise ValueError(f"no tables found ({spec})")
                     sheet_name, rows, has_multiple = cand.sheet_name, cand.rows, cand.has_multiple
                     merge_stats, pdf_extractor = cand.merge_stats, cand.name
                 elif file_url in manual_override_urls:
@@ -985,6 +1031,8 @@ def process(input_data, step_dir, writer, verbose=False, workers=8, mistral_work
     all_results = []
     for i, (result_list, mark_processed) in enumerate(results):
         file_url = items_to_process[i]["file_url"]
+        for result in result_list:
+            result["rows"] = redact_rows(file_url, result["rows"])
         all_results.extend(result_list)
         if not result_list and mark_processed:
             writer.processed_keys.add(file_url)

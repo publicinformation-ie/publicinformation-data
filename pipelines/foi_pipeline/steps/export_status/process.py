@@ -234,20 +234,34 @@ def write_public_output(output, repo_root):
     return public_path
 
 
+def load_withdrawn(steps_dir):
+    """Page URLs, file URLs and emails that must not be published (value -> reason).
+
+    For a hacked page, or one that belongs to a different body. Applied to the
+    merged status and the disclosure file list, so a later crawl that finds the
+    value again does not publish it. Extracted records are not touched.
+    """
+    path = Path(steps_dir) / STEP_NAME / "withdrawn.json"
+    return read_json(path) if path.exists() else {}
+
+
 def write_disclosure_files_output(steps_dir, repo_root):
     input_path = Path(steps_dir) / "find_disclosure_files" / "output.json"
     if not input_path.exists():
         return None
     data = read_json(input_path)
+    withdrawn = load_withdrawn(steps_dir)
     records = [
         {
             "public_body_id": r["public_body_id"],
             "document_url": r["file_url"],
-            "source_page_url": r["disclosure_page_url"],
+            "source_page_url": ("" if r["disclosure_page_url"] in withdrawn
+                                else r["disclosure_page_url"]),
             "file_type": r["file_type"],
             "date_added": None,
         }
         for r in data["results"]
+        if r["file_url"] not in withdrawn
     ]
     public_dir = Path(repo_root) / "public"
     public_dir.mkdir(parents=True, exist_ok=True)
@@ -317,6 +331,7 @@ def merge(steps_dir, pipeline_steps, target_public_body=None, coverage=None,
         body["public_body_category"] = body.pop("category")
         body.pop("short_name", None)
 
+    withdrawn = load_withdrawn(steps_dir)
     universe = known_body_ids(steps_dir)
     orphans_by_step = {}
     for step_name in pipeline_steps:
@@ -329,6 +344,9 @@ def merge(steps_dir, pipeline_steps, target_public_body=None, coverage=None,
         if not output_path.exists():
             continue
         step_data = filter_by_public_body(read_json(output_path), target_public_body)
+        if step_name == "find_disclosure_files":
+            step_data = {**step_data, "results": [
+                r for r in step_data["results"] if r["file_url"] not in withdrawn]}
         merger(body_map, step_data)
         if coverage is not None and step_name in PER_BODY_STEPS:
             covered_ids = {
@@ -364,6 +382,13 @@ def merge(steps_dir, pipeline_steps, target_public_body=None, coverage=None,
             f"export_status: {len(all_ids)} disclosure public_body_id(s) "
             f"not in the canonical body map: {all_ids} (from steps: {details})"
         )
+
+    for body in body_map.values():
+        for field in ("foi_page", "disclosures_page"):
+            if body["status"][field]["url"] in withdrawn:
+                body["status"][field] = {"url": None, "status": "failed", "verified": False}
+        if body["status"]["foi_email"]["email"] in withdrawn:
+            body["status"]["foi_email"] = {"email": None, "status": "failed", "verified": False}
 
     return list(body_map.values())
 
