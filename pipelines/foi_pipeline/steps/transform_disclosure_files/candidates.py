@@ -92,7 +92,12 @@ def _camelot(name: str, flavor: str, file_bytes: bytes) -> Candidate | None:
 
     with _PYMUPDF_LOCK, pymupdf.open(stream=file_bytes, filetype="pdf") as doc:
         n_pages = doc.page_count
-    kwargs = {"backend": _PyMuPDFImageBackend()} if flavor == "lattice" else {}
+    kwargs = {}
+    if flavor == "lattice":
+        # pdfminer's vertical grouping joins the first letters of a cell's
+        # paragraphs into one "vertical line" and moves them to its start.
+        kwargs = {"backend": _PyMuPDFImageBackend(),
+                  "layout_kwargs": {"detect_vertical": False}}
     fd, path = tempfile.mkstemp(suffix=".pdf")
     try:
         with os.fdopen(fd, "wb") as f:
