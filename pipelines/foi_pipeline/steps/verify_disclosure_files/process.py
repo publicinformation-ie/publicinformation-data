@@ -47,10 +47,12 @@ NON_FOI_URL_PATTERNS: list[str] = [
     "frequently asked questions",
 ]
 
-# Matched against the file name and link text only: in a document's own text the
-# phrase also appears in guides on how to make a request. The Department of
-# Health names its logs this way and their text holds one weak keyword only.
-LOG_NAME_PATTERN = re.compile(r"freedom of information requests quarter [1-4]\b", re.IGNORECASE)
+# Matched against the file name and link text only: in a document's own text these
+# phrases also appear in guides on how to make a request. For logs whose text holds
+# too few keywords: the Department of Health names its logs "freedom of information
+# requests quarter N", and Coimisiún na Meán "FOILOG".
+LOG_NAME_PATTERN = re.compile(
+    r"freedom of information requests quarter [1-4]\b|\bfoilog\b", re.IGNORECASE)
 
 # Each tuple: ALL phrases must appear in content (lowercased) to trigger rejection.
 # Used for document types that can't be reliably identified by URL alone.
@@ -375,7 +377,7 @@ def _verify_one(item, cache, step_dir, exclusions=None):
             if url_status == "verified":
                 status, signal = url_status, f"url:{url_signal}"
             elif LOG_NAME_PATTERN.search(url_text):
-                status, signal = "verified", "url:freedom of information requests quarter"
+                status, signal = "verified", f"url:{LOG_NAME_PATTERN.search(url_text)[0].lower()}"
 
         return {**item, "verification_status": status, "verification_signal": signal}
     except Exception as e:
