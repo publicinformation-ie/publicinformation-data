@@ -44,6 +44,13 @@ skipped by the mergers and reported under "Retired bodies still referenced by
 disclosure steps" for review, because raising would wedge every subsequent run.
 A hand-curated (`overridden`) record naming an out-of-scope body still raises.
 
+## Withdrawn pages
+
+`withdrawn_pages.json` maps a page URL to the reason it must not be linked to,
+for example a hacked page. A matching FOI page or disclosures page is published
+with no URL, and matching files get an empty `source_page_url`. Records and file
+URLs are not touched. Remove the entry once the page is safe again.
+
 ## Input
 
 All step `output.json` files (read directly from sibling step directories, not via the `--input` argument).
