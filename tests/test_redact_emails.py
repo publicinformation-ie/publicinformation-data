@@ -25,6 +25,9 @@ def listed(monkeypatch):
     ("jo.bloggs@\nexample.ie", "[email removed]"),
     (r"line\njo.bloggs@example.ie", r"line\n[email removed]"),
     ("jo.bloggs@example.ie.Dates", "[email removed].Dates"),
+    ("jo.bloggs@example.ieor bob@x.ie", "[email removed]or bob@x.ie"),
+    ("sent from@jo.bloggs@example.ie", "sent from@[email removed]"),
+    ("by@x.iefromjo.bloggs@example.ieor more", "by@x.iefrom[email removed]or more"),
     ("foi@example.ie", "foi@example.ie"),
 ])
 def test_redacts_listed_address(listed, text, expected):
