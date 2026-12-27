@@ -19,6 +19,10 @@ from lib.column_map import (
 )
 from lib.requester_type_map import canonicalize_requester_type
 from lib.status_map import canonicalize_status
+from steps.extract_disclosures_canonicalize.row_repairs import (
+    apply_row_overrides,
+    merge_marked_continuations,
+)
 from steps.extract_disclosures_normalize_rows.process import (
     SKIP_DATE_VALUES,
     is_personal_placeholder,
@@ -511,6 +515,8 @@ def process(input_data, results_out, errors_out, column_swaps=None, column_mappi
         if item.get("rows") is None:
             continue
         file_records, file_errors, dropped = canonicalize_file(item, column_swaps, column_mappings)
+        file_records, repair_errors = merge_marked_continuations(file_records)
+        file_errors = [*file_errors, *repair_errors]
         results_out.extend(file_records)
         errors_out.extend(file_errors)
         total_dropped += dropped
@@ -546,6 +552,11 @@ def main():
     if args.public_body is not None and output_path.exists():
         existing = read_json(output_path).get("results", [])
         results = merge_replacing_body(existing, results, args.public_body)
+
+    overrides_path = step_dir / "row_overrides.json"
+    if overrides_path.exists():
+        results, override_errors = apply_row_overrides(results, read_json(overrides_path))
+        errors.extend(override_errors)
 
     write_json(output_path, {
         "metadata": {
