@@ -4,6 +4,11 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
+    inputs:
+      allow_older_commit:
+        description: Publish even if the live commit is not in this history (after a history rewrite or a rollback)
+        type: boolean
+        default: false
 
 permissions:
   contents: read
@@ -51,7 +56,7 @@ jobs:
           BUNNY_DOCUMENTS_STORAGE_KEY: ${{ secrets.BUNNY_DOCUMENTS_STORAGE_KEY }}
           BUNNY_PURGE_KEY: ${{ secrets.BUNNY_PURGE_KEY }}
           SITE_BASE_URL: ${{ vars.SITE_BASE_URL }}
-        run: python scripts/deploy_site.py all --target bunny
+        run: python scripts/deploy_site.py all --target bunny ${{ inputs.allow_older_commit && '--allow-older-commit' || '' }}
       # Files are already live here, so a failure is an alert, not a block. The
       # second try allows for a purge that has not reached every edge server.
       - name: Check a sample of the live site

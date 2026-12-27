@@ -53,7 +53,8 @@ def test_deploy_bunny_workflow_triggers_permissions_and_environment():
     # No paths filter: GitHub only matches it against the first 300 changed
     # files, so a large merge would silently skip the publish.
     assert "push:\n    branches: [main]\n  workflow_dispatch:" in text
-    assert "workflow_dispatch:" in text
+    # Off by default, so only a manual run can skip the check on the live commit.
+    assert "allow_older_commit:" in text and "default: false" in text
     # Only the environment data-site can use the publish secrets, and it is
     # limited to main.
     assert "permissions:\n  contents: read\n" in text
