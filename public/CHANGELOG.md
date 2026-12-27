@@ -4,6 +4,20 @@ All notable changes to the Public Bodies dataset will be documented in this file
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
+## [foi-disclosures 1.0.0] - 2026-12-27 (FOI data quality)
+
+Content change. No `owl:versionInfo` change. The dataset now holds 68,085 records.
+
+### Fixed
+- Descriptions, and some dates, outcomes and requester types, where a PDF reader had moved the first character of each paragraph to the start of the cell.
+- Department of Education, Quarter 3 2021: decision date and requester type are now separate fields, and each description is on its own request.
+- Department of Public Expenditure record `fedd47e564af`, whose description had run into the next three fields.
+- Department of Health `f614298802d3`: the log prints the decision date as "6/1-/2021". It was read as 6 January 2021 and is now empty, with the printed value in `known_issues`.
+
+### Removed
+- 56 records that were not separate requests: 42 continuation rows and 5 fragments, now part of the description of the request they belong to, and 9 Department of Health requests printed again in the Quarter 4 2021 log.
+- One test entry printed in a Department of Health log (`0d6eb1f3892c`).
+
 ## [foi-disclosures 1.0.0, public-bodies 2.0.0] - 2026-12-27 (FOI refresh)
 
 Content change. No `owl:versionInfo` change.
