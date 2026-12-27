@@ -72,7 +72,7 @@ def apply_row_overrides(records: list, overrides: dict) -> tuple[list, list]:
     Each entry is keyed by row_id and holds file_url, reason, expect (text the
     row's description must contain) and action:
 
-    - set: replace the values in `fields`
+    - set: replace the values in `fields`; `known_issues` records and logs why
     - append_to: the row is a fragment of the request `target`
     - duplicate_of: the same request is published as `target`
     - exclude: the row is not a request
@@ -103,6 +103,9 @@ def apply_row_overrides(records: list, overrides: dict) -> tuple[list, list]:
             record.update(entry["fields"])
             record["known_issues"] = [
                 i for i in record["known_issues"] if i.get("field") not in entry["fields"]]
+            for issue in entry.get("known_issues", []):
+                record["known_issues"].append(dict(issue))
+                errors.append(_error(record, issue["issue_type"], entry["reason"]))
             continue
         if action == "append_to":
             _append(target, record)
