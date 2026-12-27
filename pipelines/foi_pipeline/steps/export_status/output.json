@@ -1,7 +1,7 @@
 {
   "metadata": {
     "step": "export_status",
-    "completed_at": "2026-12-27T16:41:05.733932+00:00"
+    "completed_at": "2026-12-27T18:11:10.292810+00:00"
   },
   "public_bodies": [
     {
@@ -1055,7 +1055,7 @@
           "status": "success"
         },
         "foi_requests": {
-          "valid": 79,
+          "valid": 76,
           "errors": 0,
           "status": "success"
         }
@@ -1771,7 +1771,7 @@
           "status": "success"
         },
         "foi_requests": {
-          "valid": 599,
+          "valid": 594,
           "errors": 0,
           "status": "success"
         }
@@ -1881,7 +1881,7 @@
           "status": "success"
         },
         "foi_requests": {
-          "valid": 1833,
+          "valid": 1823,
           "errors": 0,
           "status": "success"
         }
@@ -1917,7 +1917,7 @@
           "status": "success"
         },
         "foi_requests": {
-          "valid": 4119,
+          "valid": 4118,
           "errors": 0,
           "status": "success"
         }
@@ -1990,7 +1990,7 @@
           "status": "success"
         },
         "foi_requests": {
-          "valid": 2396,
+          "valid": 2358,
           "errors": 0,
           "status": "success"
         }
