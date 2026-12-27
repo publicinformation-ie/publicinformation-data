@@ -194,11 +194,13 @@ def _is_stub_pair(left: str, right: str) -> bool:
 
     Two adjacent complete values (``Journalist`` | ``all records``) are not.
     """
-    if not (re.search(r"[A-Za-z]$", left) and re.match(r"[a-z]", right)):
+    # "n/a" is a whole value, not the edge of a word.
+    if "n/a" in (left.strip().lower(), right.strip().lower()):
         return False
-    last_m = re.search(r"[A-Za-z]+$", left)
-    first_m = re.match(r"[a-z]+", right)
-    if last_m is None or first_m is None:
+    # Letters of any alphabet: "líon" is one word, not the stub "l".
+    last_m = re.search(r"[^\W\d_]+$", left)
+    first_m = re.match(r"[^\W\d_]+", right)
+    if last_m is None or first_m is None or not first_m.group(0)[0].islower():
         return False
     last, first = last_m.group(0), first_m.group(0)
     return ((len(last) <= 3 and last.lower() not in _COMMON_SHORT)

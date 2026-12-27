@@ -412,3 +412,25 @@ def test_mapped_but_unmeasured_contamination_does_not_gate_it():
                               "anchored_row_share": 0.1})
     fc = failed_checks(score)
     assert "role_contamination" not in fc and "anchored_row_share" in fc
+
+
+def test_not_applicable_is_not_a_broken_word():
+    from lib.table_structure import _is_stub_pair
+
+    assert not _is_stub_pair("Granted", "n/a")
+    assert not _is_stub_pair("N/A", "ongoing matters")
+    assert _is_stub_pair("Jou", "rnalist")
+
+
+def test_accented_words_are_not_broken_words():
+    from lib.table_structure import _is_stub_pair
+
+    # FSPO logs in Irish: "líon" is one word, not the stub "l".
+    assert not _is_stub_pair("Iriseoir", "líon na ngearán")
+
+
+def test_reference_printed_with_spaces_is_not_a_date():
+    from lib.value_kinds import foreign_kind
+
+    for ref in ("0266- 2026", "17 - 093"):
+        assert foreign_kind(ref, "foi_reference_id") is None, ref

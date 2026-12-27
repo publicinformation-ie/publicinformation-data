@@ -28,6 +28,8 @@ _D_MON_YY_RE = re.compile(
     r'^(\d{1,2})-(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)[-\s]+(\d{2,4})$',
     re.IGNORECASE,
 )
+# Two numbers around a spaced hyphen: "0266- 2026", "17 - 093". Not a date.
+_SPACED_REF_RE = re.compile(r"^\d{2,4}(\s+-\s*|-\s+)\d{2,4}$")
 _DIGITS_RE = re.compile(r"^\d+\.?$")
 _PUNCT = ".,;:"
 
@@ -80,9 +82,9 @@ def _kinds(cell) -> tuple[frozenset[Kind], bool]:
     if not text:
         return frozenset(), False
     kinds: set[Kind] = set()
-    if _is_date(text):
+    if _is_date(text) and not _SPACED_REF_RE.match(text):
         kinds.add("date")
-    if _is_reference(text):
+    if _is_reference(text) or _SPACED_REF_RE.match(text):
         kinds.add("reference")
     if canonicalize_status(text) is not None:
         kinds.add("status")
