@@ -116,3 +116,15 @@ def test_override_for_an_absent_file_is_silent():
     other = rec("a", "R1", "x", file_url="https://example.ie/other.pdf")
     out, errors = apply_row_overrides([other], {"zz": override("exclude")})
     assert len(out) == 1 and errors == []
+
+
+def test_set_override_can_record_why_a_value_was_emptied():
+    note = {"field": "decision_status", "issue_type": "UnrecognizedDecisionStatus",
+            "raw_value": "29/03/2016"}
+    record = rec("b", "R1", "y", decision_status="29/03/2016")
+    out, errors = apply_row_overrides([record], {"b": override(
+        "set", fields={"decision_status": None}, known_issues=[note])})
+
+    assert out[0]["decision_status"] is None
+    assert out[0]["known_issues"] == [note]
+    assert [e["error_type"] for e in errors] == ["UnrecognizedDecisionStatus"]
