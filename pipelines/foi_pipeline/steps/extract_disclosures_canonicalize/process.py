@@ -202,6 +202,7 @@ def _rejoin_split_description(row: list, columns: dict) -> list:
     return row
 
 
+NAME_PLACEHOLDER = "[name removed]"
 _REDACTIONS = read_json(Path(__file__).parent / "redactions.json")
 
 
@@ -217,6 +218,9 @@ def _redact(record: dict) -> None:
         if isinstance(issue.get("raw_value"), str):
             issue["raw_value"] = redact_emails(issue["raw_value"])
     entry = _REDACTIONS.get(record["row_id"])
+    # The transform step has already removed names from the raw rows
+    if not entry and record.get("requester_type") == NAME_PLACEHOLDER:
+        entry = {"field": "requester_type"}
     if entry:
         record[entry["field"]] = None
         record["known_issues"].append({
