@@ -26,6 +26,7 @@ COMBINED_DATE_HEADERS: frozenset[str] = frozenset({
 
 _SYNONYMS: dict[str, list[str]] = {
     'foi_reference_id': [
+        'r eference',
         'our ref', 'our ref.', 'foi reference number', 'request assignment id',
         'request number', 'ref no', 'ref no.', 'ref. no.', 'reference number',
         'case id', 'query number', 'ref number', 'foi reference', 'request id',
@@ -110,6 +111,7 @@ _SYNONYMS: dict[str, list[str]] = {
         'date receive',
     ],
     'decision_date': [
+        'decision d ate',
         # reworded or cut off by the column width (CEA, NTMA, Tipperary)
         'decision issue date', 'date response',
         'date decision issue', 'date decision iss', 'date decision issu',
@@ -225,6 +227,7 @@ _SYNONYMS: dict[str, list[str]] = {
         'request type: journalists, business/ interest groups, oireachtas/ public representatives, other',
     ],
     'decision_status': [
+        'd ecision',
         'request decision',
         'date decision',    # Tipperary: can hold the outcome; name_bare_date() renames it when it holds dates
         'decision made', 'decision', 'status', 'decision/cinneadh',
@@ -292,9 +295,11 @@ _SYNONYMS: dict[str, list[str]] = {
         'related file', 'related file/uimhir cháis', 'related request',
     ],
     'request_description': [
+        'department of social protection (dsp) summary of 2016 foi requests (categories of records sought)',
+        'department of employment affairs and social protection (deasp) summary of 2018 foi requests',
         'description', 'request details', 'request', 'summary',
         'summary of request', 'request summary', 'request description',
-        'query', 'summary scope', 'query/ceist', 'description of request',
+        'query', 'summary scope', 'summary of scope', 'query/ceist', 'description of request',
         'subject', 'statement of request',
         'foi request summary', 'foi description',
         'foi summary',                  # RTÉ

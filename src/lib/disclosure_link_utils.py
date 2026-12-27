@@ -84,6 +84,16 @@ def _score_link(url, link_text):
     return 1
 
 
+def _keep_www(url, base_url):
+    """Give a link to the page's own site the page's www. File URLs key
+    published row ids and manual mappings, so dropping it would change both."""
+    parsed = urlparse(url)
+    base_host = urlparse(base_url).netloc
+    if base_host == f"www.{parsed.netloc}":
+        return parsed._replace(netloc=base_host).geturl()
+    return url
+
+
 def find_file_links(html, base_url, follow_year_pages=True):
     soup = BeautifulSoup(html, "html.parser")
     files = []
@@ -94,7 +104,7 @@ def find_file_links(html, base_url, follow_year_pages=True):
         href = link["href"]
         if not isinstance(href, str):
             continue
-        full_url = urljoin(base_url, href)
+        full_url = _keep_www(urljoin(base_url, href), base_url)
 
         if not is_safe_url(full_url):
             continue

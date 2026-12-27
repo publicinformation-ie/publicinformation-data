@@ -11,6 +11,9 @@ import re
 PLACEHOLDER = "[email removed]"
 
 PERSONAL_EMAIL_HASHES = frozenset({
+    "117c74d6f3af7aa292ae94c8e698231228da9a1223073bc41f2127bc92f4e3b2",
+    "4a00fc445a55fd12a13d05e636fa3aba8cc6ca591be3d516af1c0b00efaf8c30",
+    "a0e3f9eae73a1f2708faaeb7cd249236722852ecbcdcf19a2ef1a00da322ef36",
     "a9fbea9c594ef0a9477daf68ff6e3a726e94088da9c208790338e3865add1ef4",
     "191d229419d0ecd0572c28bb21772b290e95ded3b56d6ca17cfead03d373f75f",
     "2a08a005c1d58c8b3a54c187906b6d8b5b0d404c59898f3babc9752c468f5422",
