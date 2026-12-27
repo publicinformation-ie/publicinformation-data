@@ -20,9 +20,35 @@ from typing import Literal
 from lib.cli_utils import add_common_args, filter_by_public_body
 from lib.file_utils import append_error, read_json, write_json, write_status, IncrementalWriter
 from lib.http_utils import fetch
+from lib.redact_emails import redact_emails
+from lib.requester_type_map import canonicalize_requester_type
 from steps.transform_disclosure_files.mistral_ocr import call_mistral_ocr, markdown_to_pages
 
 STEP_NAME = "transform_disclosure_files"
+
+NAME_PLACEHOLDER = "[name removed]"
+
+# {file_url: {"column": index, "keep": [cells]}} for logs whose requester column
+# names people. The names themselves are not listed: every cell in that column
+# that is neither a requester category nor in "keep" is replaced.
+REQUESTER_NAME_COLUMNS = read_json(Path(__file__).parent / "requester_name_columns.json")
+
+
+def redact_rows(file_url: str, rows: list) -> list:
+    """Remove personal email addresses and requester names from raw rows."""
+    config = REQUESTER_NAME_COLUMNS.get(file_url)
+    keep = {" ".join(v.split()) for v in config["keep"]} if config else set()
+
+    def cell(index, value):
+        if not isinstance(value, str):
+            return value
+        if config and index == config["column"]:
+            text = " ".join(value.split())
+            if text and text not in keep and canonicalize_requester_type(text) is None:
+                return NAME_PLACEHOLDER
+        return redact_emails(value)
+
+    return [[cell(i, v) for i, v in enumerate(row)] if row else row for row in rows]
 
 
 class DisclosureFileCache:
@@ -1005,6 +1031,8 @@ def process(input_data, step_dir, writer, verbose=False, workers=8, mistral_work
     all_results = []
     for i, (result_list, mark_processed) in enumerate(results):
         file_url = items_to_process[i]["file_url"]
+        for result in result_list:
+            result["rows"] = redact_rows(file_url, result["rows"])
         all_results.extend(result_list)
         if not result_list and mark_processed:
             writer.processed_keys.add(file_url)
