@@ -234,16 +234,28 @@ def write_public_output(output, repo_root):
     return public_path
 
 
+def withdrawn_pages(steps_dir):
+    """Pages that must not be linked to (URL -> reason), e.g. a hacked page.
+
+    Applied after every merge and to the disclosure file list, so a later crawl
+    that finds the page again does not publish it. Records and file URLs stay.
+    """
+    path = Path(steps_dir) / STEP_NAME / "withdrawn_pages.json"
+    return read_json(path) if path.exists() else {}
+
+
 def write_disclosure_files_output(steps_dir, repo_root):
     input_path = Path(steps_dir) / "find_disclosure_files" / "output.json"
     if not input_path.exists():
         return None
     data = read_json(input_path)
+    withdrawn = withdrawn_pages(steps_dir)
     records = [
         {
             "public_body_id": r["public_body_id"],
             "document_url": r["file_url"],
-            "source_page_url": r["disclosure_page_url"],
+            "source_page_url": ("" if r["disclosure_page_url"] in withdrawn
+                                else r["disclosure_page_url"]),
             "file_type": r["file_type"],
             "date_added": None,
         }
@@ -364,6 +376,12 @@ def merge(steps_dir, pipeline_steps, target_public_body=None, coverage=None,
             f"export_status: {len(all_ids)} disclosure public_body_id(s) "
             f"not in the canonical body map: {all_ids} (from steps: {details})"
         )
+
+    withdrawn = withdrawn_pages(steps_dir)
+    for body in body_map.values():
+        for field in ("foi_page", "disclosures_page"):
+            if body["status"][field]["url"] in withdrawn:
+                body["status"][field] = {"url": None, "status": "failed", "verified": False}
 
     return list(body_map.values())
 
