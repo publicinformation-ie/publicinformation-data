@@ -338,3 +338,32 @@ def test_process_scoped_run_only_changes_target_body(tmp_path):
     assert by_url[URL_A]["verification_status"] == "verified"
     assert by_url[URL_B]["verification_signal"] == EXCLUSION_SIGNAL
     assert w.dirty_body_ids == {2}
+
+
+def _verify(tmp_path, url, file_type, content, text=None):
+    cache = DisclosureFileCache(tmp_path / "cache")
+    cache._get_cache_path(url).write_bytes(content)
+    item = {"public_body_id": 1, "file_url": url, "file_type": file_type, "link_text": "View"}
+    if text is None:
+        return _verify_one(item, cache, tmp_path)
+    with unittest.mock.patch(
+        "steps.verify_disclosure_files.process._extract_text_pdf", return_value=text
+    ):
+        return _verify_one(item, cache, tmp_path)
+
+
+def test_quarterly_freedom_of_information_requests_file_name_verifies(tmp_path):
+    # Department of Health logs: the only keyword in the text is "Decision".
+    result = _verify(
+        tmp_path, "https://x.ie/freedom-of-information-requests-quarter-2-2021.pdf", "pdf", b"x",
+        text="Date Our Summary of Request Category of Decision Decision Made",
+    )
+    assert result["verification_status"] == "verified"
+
+
+def test_guide_to_making_freedom_of_information_requests_stays_rejected(tmp_path):
+    result = _verify(
+        tmp_path, "https://x.ie/making-freedom-of-information-requests.pdf", "pdf", b"x",
+        text="How to make a request. We will tell you our decision.",
+    )
+    assert result["verification_status"] == "rejected"
