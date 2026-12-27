@@ -319,7 +319,11 @@ def _extract_xls_csv_fallback(file_bytes):
     Returns (sheet_name, rows, fallback_cells, has_multiple_sheets).
     """
     import csv
-    text = file_bytes.decode("utf-8", errors="replace")
+    try:
+        text = file_bytes.decode("utf-8")
+    except UnicodeDecodeError:
+        # Excel on Windows saves CSV as Windows-1252.
+        text = file_bytes.decode("cp1252", errors="replace")
     reader = csv.reader(io.StringIO(text))
     rows = [[cell if cell != "" else None for cell in row] for row in reader]
     # Drop trailing all-None rows that csv.reader may produce from trailing newlines

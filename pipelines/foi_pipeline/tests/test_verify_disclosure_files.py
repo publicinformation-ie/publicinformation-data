@@ -367,3 +367,15 @@ def test_guide_to_making_freedom_of_information_requests_stays_rejected(tmp_path
         text="How to make a request. We will tell you our decision.",
     )
     assert result["verification_status"] == "rejected"
+
+
+def test_csv_saved_as_xls_is_read_as_csv(tmp_path):
+    content = (b"Request Number,Date Received,Request Category,Decision Date,Decision Made\r\n"
+               b"CHG-FOI-2019-1,02/01/2019,Journalist,30/01/2019,Granted\r\n")
+    result = _verify(tmp_path, "https://x.ie/2019-jan-mar.xls", "xls", content)
+    assert result["verification_status"] == "verified"
+
+
+def test_unreadable_binary_xls_stays_unverified(tmp_path):
+    result = _verify(tmp_path, "https://x.ie/a.xls", "xls", b"\xd0\xcf\x11\xe0\x00\x00,\x00,\x00")
+    assert result["verification_status"] == "unverified"

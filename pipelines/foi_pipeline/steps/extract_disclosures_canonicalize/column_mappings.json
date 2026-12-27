@@ -191,5 +191,7 @@
       "4": "date_received",
       "5": "decision_date"
     }
-  }
+  },
+  "https://assets.gov.ie/static/documents/2016-foi-requests.xls": {"source_method": "manual", "overridden": true, "column_mapping": {"0": "foi_reference_id", "1": "date_received", "2": "requester_type", "3": "request_description", "5": "decision_status"}},
+  "https://assets.gov.ie/static/documents/2019-foi-requests-jan-mar.xls": {"source_method": "manual", "overridden": true, "column_mapping": {"0": "foi_reference_id", "1": "date_received", "2": "requester_type", "3": "decision_date", "4": "decision_status", "5": "request_description"}}
 }

@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 import argparse
+import csv
 import datetime
 import fcntl
 import hashlib
@@ -202,7 +203,13 @@ def _extract_text_xls(file_bytes):
     """Collect up to 100 cell values from first sheet of an XLS. Returns str or None."""
     import xlrd
     try:
-        wb = xlrd.open_workbook(file_contents=file_bytes)
+        try:
+            wb = xlrd.open_workbook(file_contents=file_bytes)
+        except xlrd.XLRDError as e:
+            # Some bodies save a CSV export with an .xls extension.
+            if "Expected BOF record" in str(e):
+                return _extract_text_csv(file_bytes)
+            raise
         ws = wb.sheets()[0]
         cells = []
         for row_idx in range(ws.nrows):
@@ -217,6 +224,15 @@ def _extract_text_xls(file_bytes):
         return " ".join(cells)
     except Exception:
         return None
+
+
+def _extract_text_csv(file_bytes):
+    """Collect up to 100 cell values from CSV bytes. Returns str or None."""
+    if b"\x00" in file_bytes:
+        return None
+    text = file_bytes.decode("utf-8", errors="replace")
+    cells = [c for row in csv.reader(io.StringIO(text)) for c in row if c.strip()]
+    return " ".join(cells[:100])
 
 
 def _score_text(text):
