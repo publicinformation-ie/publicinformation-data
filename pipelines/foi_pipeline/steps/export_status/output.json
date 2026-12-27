@@ -1,7 +1,7 @@
 {
   "metadata": {
     "step": "export_status",
-    "completed_at": "2026-12-25T22:42:35.046422+00:00"
+    "completed_at": "2026-12-27T16:41:05.733932+00:00"
   },
   "public_bodies": [
     {
@@ -518,13 +518,13 @@
           "status": "success"
         },
         "disclosure_files": {
-          "total": 37,
+          "total": 35,
           "valid": 11,
           "failed": 0,
           "status": "success"
         },
         "foi_requests": {
-          "valid": 790,
+          "valid": 789,
           "errors": 0,
           "status": "success"
         }
@@ -1547,15 +1547,15 @@
           "verified": true
         },
         "disclosure_files": {
-          "total": 0,
-          "valid": 0,
+          "total": 22,
+          "valid": 22,
           "failed": 0,
-          "status": "failed"
+          "status": "success"
         },
         "foi_requests": {
-          "valid": 0,
+          "valid": 1194,
           "errors": 0,
-          "status": "failed"
+          "status": "success"
         }
       },
       "public_body_name": "Department of Children, Disability and Equality",
@@ -1619,15 +1619,15 @@
           "status": "success"
         },
         "disclosure_files": {
-          "total": 0,
-          "valid": 0,
+          "total": 33,
+          "valid": 28,
           "failed": 0,
-          "status": "failed"
+          "status": "success"
         },
         "foi_requests": {
-          "valid": 0,
+          "valid": 1460,
           "errors": 0,
-          "status": "failed"
+          "status": "success"
         }
       },
       "public_body_name": "Department of Culture, Communications and Sport",
@@ -1656,13 +1656,13 @@
           "verified": true
         },
         "disclosure_files": {
-          "total": 24,
-          "valid": 24,
+          "total": 26,
+          "valid": 26,
           "failed": 0,
           "status": "success"
         },
         "foi_requests": {
-          "valid": 709,
+          "valid": 770,
           "errors": 0,
           "status": "success"
         }
@@ -1693,15 +1693,15 @@
           "verified": true
         },
         "disclosure_files": {
-          "total": 0,
-          "valid": 0,
+          "total": 37,
+          "valid": 37,
           "failed": 0,
-          "status": "failed"
+          "status": "success"
         },
         "foi_requests": {
-          "valid": 0,
+          "valid": 2056,
           "errors": 0,
-          "status": "failed"
+          "status": "success"
         }
       },
       "public_body_name": "Department of Education and Youth",
@@ -1765,15 +1765,15 @@
           "verified": true
         },
         "disclosure_files": {
-          "total": 0,
-          "valid": 0,
+          "total": 17,
+          "valid": 17,
           "failed": 0,
-          "status": "failed"
+          "status": "success"
         },
         "foi_requests": {
-          "valid": 0,
+          "valid": 599,
           "errors": 0,
-          "status": "failed"
+          "status": "success"
         }
       },
       "public_body_name": "Department of Finance",
@@ -1875,15 +1875,15 @@
           "verified": true
         },
         "disclosure_files": {
-          "total": 0,
-          "valid": 0,
+          "total": 43,
+          "valid": 22,
           "failed": 0,
-          "status": "failed"
+          "status": "success"
         },
         "foi_requests": {
-          "valid": 0,
+          "valid": 1833,
           "errors": 0,
-          "status": "failed"
+          "status": "success"
         }
       },
       "public_body_name": "Department of Health",
@@ -1984,15 +1984,15 @@
           "verified": true
         },
         "disclosure_files": {
-          "total": 0,
-          "valid": 0,
+          "total": 43,
+          "valid": 43,
           "failed": 0,
-          "status": "failed"
+          "status": "success"
         },
         "foi_requests": {
-          "valid": 0,
+          "valid": 2396,
           "errors": 0,
-          "status": "failed"
+          "status": "success"
         }
       },
       "public_body_name": "Department of Public Expenditure, Infrastructure, Public Service Reform and Digitalisation",
@@ -2058,13 +2058,13 @@
           "status": "success"
         },
         "disclosure_files": {
-          "total": 0,
-          "valid": 0,
+          "total": 26,
+          "valid": 26,
           "failed": 0,
-          "status": "failed"
+          "status": "success"
         },
         "foi_requests": {
-          "valid": 89,
+          "valid": 913,
           "errors": 0,
           "status": "success"
         }
@@ -2489,8 +2489,8 @@
           "status": "success"
         },
         "disclosure_files": {
-          "total": 12,
-          "valid": 12,
+          "total": 13,
+          "valid": 13,
           "failed": 0,
           "status": "success"
         },
@@ -2772,13 +2772,13 @@
           "status": "success"
         },
         "disclosure_files": {
-          "total": 38,
-          "valid": 19,
+          "total": 39,
+          "valid": 20,
           "failed": 0,
           "status": "success"
         },
         "foi_requests": {
-          "valid": 77,
+          "valid": 79,
           "errors": 0,
           "status": "success"
         }
@@ -3690,7 +3690,7 @@
           "status": "success"
         },
         "disclosure_files": {
-          "total": 60,
+          "total": 61,
           "valid": 0,
           "failed": 0,
           "status": "success"
@@ -3795,7 +3795,7 @@
           "status": "success"
         },
         "disclosure_files": {
-          "total": 11,
+          "total": 12,
           "valid": 11,
           "failed": 0,
           "status": "success"
@@ -3936,15 +3936,15 @@
           "status": "success"
         },
         "disclosure_files": {
-          "total": 2,
-          "valid": 0,
+          "total": 3,
+          "valid": 1,
           "failed": 0,
           "status": "success"
         },
         "foi_requests": {
-          "valid": 0,
+          "valid": 33,
           "errors": 0,
-          "status": "failed"
+          "status": "success"
         }
       },
       "public_body_name": "Irish Prison Service",
@@ -4679,13 +4679,13 @@
           "verified": true
         },
         "disclosure_files": {
-          "total": 11,
-          "valid": 11,
+          "total": 12,
+          "valid": 12,
           "failed": 0,
           "status": "success"
         },
         "foi_requests": {
-          "valid": 940,
+          "valid": 1044,
           "errors": 0,
           "status": "success"
         }
@@ -5136,7 +5136,7 @@
           "status": "success"
         },
         "disclosure_files": {
-          "total": 5,
+          "total": 6,
           "valid": 0,
           "failed": 0,
           "status": "success"
@@ -5277,7 +5277,7 @@
           "status": "success"
         },
         "disclosure_files": {
-          "total": 5,
+          "total": 6,
           "valid": 0,
           "failed": 0,
           "status": "success"
@@ -7360,13 +7360,13 @@
           "status": "success"
         },
         "disclosure_files": {
-          "total": 35,
-          "valid": 34,
+          "total": 37,
+          "valid": 35,
           "failed": 0,
           "status": "success"
         },
         "foi_requests": {
-          "valid": 47,
+          "valid": 49,
           "errors": 0,
           "status": "success"
         }
@@ -7430,8 +7430,8 @@
           "status": "success"
         },
         "disclosure_files": {
-          "total": 9,
-          "valid": 9,
+          "total": 10,
+          "valid": 10,
           "failed": 0,
           "status": "success"
         },
@@ -7712,7 +7712,7 @@
           "status": "success"
         },
         "disclosure_files": {
-          "total": 2,
+          "total": 3,
           "valid": 0,
           "failed": 0,
           "status": "success"
@@ -7821,13 +7821,13 @@
           "verified": true
         },
         "disclosure_files": {
-          "total": 124,
-          "valid": 124,
+          "total": 125,
+          "valid": 125,
           "failed": 0,
           "status": "success"
         },
         "foi_requests": {
-          "valid": 1089,
+          "valid": 1111,
           "errors": 0,
           "status": "success"
         }
@@ -8460,13 +8460,13 @@
           "verified": true
         },
         "disclosure_files": {
-          "total": 9,
-          "valid": 9,
+          "total": 10,
+          "valid": 10,
           "failed": 0,
           "status": "success"
         },
         "foi_requests": {
-          "valid": 1006,
+          "valid": 1113,
           "errors": 0,
           "status": "success"
         }
@@ -9479,13 +9479,13 @@
           "status": "success"
         },
         "disclosure_files": {
-          "total": 3,
-          "valid": 1,
+          "total": 5,
+          "valid": 3,
           "failed": 0,
           "status": "success"
         },
         "foi_requests": {
-          "valid": 12,
+          "valid": 68,
           "errors": 0,
           "status": "success"
         }

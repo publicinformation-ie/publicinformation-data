@@ -35,3 +35,12 @@ def test_find_file_links_deduplicates_same_url():
     html = '<html><body><a href="/q1.pdf">Q1</a><a href="/q1.pdf">Q1 again</a></body></html>'
     files = find_file_links(html, "https://dept.ie/")
     assert len(files) == 1
+
+
+def test_find_file_links_keeps_the_pages_www_on_same_site_links():
+    """A page that starts linking without www must not change published URLs."""
+    html = '<a href="https://example.ie/files/log-2023.pdf">FOI log</a>'
+
+    files = find_file_links(html, "https://www.example.ie/foi", follow_year_pages=False)
+
+    assert [f["file_url"] for f in files] == ["https://www.example.ie/files/log-2023.pdf"]
