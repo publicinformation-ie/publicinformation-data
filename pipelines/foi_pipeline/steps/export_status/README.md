@@ -44,12 +44,13 @@ skipped by the mergers and reported under "Retired bodies still referenced by
 disclosure steps" for review, because raising would wedge every subsequent run.
 A hand-curated (`overridden`) record naming an out-of-scope body still raises.
 
-## Withdrawn pages
+## Withdrawn values
 
-`withdrawn_pages.json` maps a page URL to the reason it must not be linked to,
-for example a hacked page. A matching FOI page or disclosures page is published
-with no URL, and matching files get an empty `source_page_url`. Records and file
-URLs are not touched. Remove the entry once the page is safe again.
+`withdrawn.json` maps a page URL, file URL or email to the reason it must not be
+published: a hacked page, or one that belongs to a different body. A matching FOI
+page, disclosures page or email is published as not found, matching pages give
+their files an empty `source_page_url`, and matching files are left out. Extracted
+records are not touched. Remove the entry once the value is right again.
 
 ## Input
 
