@@ -186,6 +186,11 @@ def normalize_date_value(raw_value: Optional[str]) -> Optional[str]:
     if not re.search(r'\d', value):
         return None
 
+    # A hyphen typed beside another separator ("6/1-/2021") stands where a digit
+    # should be. Reading it as a date would invent the month.
+    if re.search(r'\d(-[/.]|[/.]-)\d', value):
+        return None
+
     # Strip LaTeX-style superscript ordinal markup so '6^{th} June 2023' reaches the
     # ordinal date pattern as '6th June 2023'.
     value = _SUPERSCRIPT_ORDINAL_RE.sub(r'\1', value)
