@@ -336,7 +336,7 @@ Refusals and the flag that allows each:
 |---|---|
 | uncommitted or untracked changes under `public/` | `--allow-uncommitted` |
 | tracked files missing from disk under `public/` | `--allow-uncommitted` |
-| a recorded or pending commit is missing from the clone, or `HEAD` does not descend from it | `--allow-older-commit` |
+| a recorded or pending commit is missing from the clone, or `HEAD` does not descend from it | `--allow-older-commit` (tick `allow_older_commit` when starting the workflow by hand) |
 | deletions would remove more than 10% of the files in the zone | `--allow-mass-delete` |
 | a file in a selected part under `public/` is a Git LFS pointer | none |
 | a file in a selected part under `public/` has an unknown content type | none |
