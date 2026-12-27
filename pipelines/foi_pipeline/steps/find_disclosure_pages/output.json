@@ -1811,10 +1811,10 @@
     {
       "public_body_id": 1148,
       "name": "Coimisiún na Meán",
-      "foi_page_url": "https://www.gov.ie/en/department-of-finance/organisation-information/freedom-of-information-foi/",
-      "disclosure_page_url": "https://www.gov.ie/en/department-of-finance/organisation-information/foi-disclosure-log-and-information-routinely-published-by-the-department-of-finance/",
-      "confidence": "high",
-      "source_method": "crawl"
+      "foi_page_url": "https://www.cnam.ie/governance/freedom-of-information/",
+      "disclosure_page_url": "https://www.cnam.ie/governance/freedom-of-information/",
+      "source_method": "manual",
+      "overridden": true
     }
   ]
 }
