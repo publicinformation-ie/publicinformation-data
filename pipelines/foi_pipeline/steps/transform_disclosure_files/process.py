@@ -21,6 +21,7 @@ from lib.cli_utils import add_common_args, filter_by_public_body
 from lib.file_utils import append_error, read_json, write_json, write_status, IncrementalWriter
 from lib.http_utils import fetch
 from lib.redact_emails import redact_emails
+from lib.redact_personal import redact_personal
 from lib.requester_type_map import canonicalize_requester_type
 from steps.transform_disclosure_files.mistral_ocr import call_mistral_ocr, markdown_to_pages
 
@@ -35,7 +36,7 @@ REQUESTER_NAME_COLUMNS = read_json(Path(__file__).parent / "requester_name_colum
 
 
 def redact_rows(file_url: str, rows: list) -> list:
-    """Remove personal email addresses and requester names from raw rows."""
+    """Remove personal details and requester names from raw rows."""
     config = REQUESTER_NAME_COLUMNS.get(file_url)
     keep = {" ".join(v.split()) for v in config["keep"]} if config else set()
 
@@ -46,7 +47,7 @@ def redact_rows(file_url: str, rows: list) -> list:
             text = " ".join(value.split())
             if text and text not in keep and canonicalize_requester_type(text) is None:
                 return NAME_PLACEHOLDER
-        return redact_emails(value)
+        return redact_emails(redact_personal(value))
 
     return [[cell(i, v) for i, v in enumerate(row)] if row else row for row in rows]
 
