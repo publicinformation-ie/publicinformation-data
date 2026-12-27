@@ -15,5 +15,7 @@
     "extractor": "pymupdf",
     "reason": "pdfplumber loses request dates in the Date Received column (lost cells in tables with unruled left columns). PyMuPDF find_tables reads every date in this file (checked 2026-12-26)."
   },
-  "https://www.fspo.ie/documents/FOI-Disclosure-Log-2021.pdf": {"extractor": "camelot_lattice", "reason": "PyMuPDF adds empty columns that shift requester type and dates; camelot_lattice reads the five columns as published (checked 2026-12-27)."}
+  "https://www.fspo.ie/documents/FOI-Disclosure-Log-2021.pdf": {"extractor": "camelot_lattice", "reason": "PyMuPDF adds empty columns that shift requester type and dates; camelot_lattice reads the five columns as published (checked 2026-12-27)."},
+  "https://assets.gov.ie/static/documents/foi-disclosure-log-q3-2017.pdf": {"extractor": "mistral_cache", "reason": "pdfplumber keeps 31 of the 61 requests; the cached OCR reads 60 (checked 2026-12-27)."},
+  "https://assets.nama.ie/uploads/documents/Copy-of-FOI-Disclosure-log-2024.pdf": {"extractor": "pymupdf", "reason": "pdfplumber moves the end of a description into the requester column (2024-009) (checked 2026-12-27)."}
 }
