@@ -142,5 +142,13 @@
     "foi_page_url": "https://www.hse.ie/freedom-of-information-foi-requests/",
     "source_method": "manual",
     "overridden": true
+  },
+  {
+    "public_body_id": 1148,
+    "name": "Coimisiún na Meán",
+    "official_website_url": "https://www.cnam.ie/",
+    "foi_page_url": "https://www.cnam.ie/governance/freedom-of-information/",
+    "source_method": "manual",
+    "overridden": true
   }
 ]

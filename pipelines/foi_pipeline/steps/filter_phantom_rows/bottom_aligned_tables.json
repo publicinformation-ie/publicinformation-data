@@ -1,0 +1,6 @@
+{
+  "https://assets.gov.ie/static/documents/foi-summary-of-non-personal-requests-submitted-to-the-department-of-education-in-quart.pdf": {
+    "column": 3,
+    "reason": "Reference, date and decision sit on the last line of each row, so the description lines above them belong to that row. Checked against the PDF text for all 80 rows, 2026-12-27."
+  }
+}

@@ -28,6 +28,8 @@ _D_MON_YY_RE = re.compile(
     r'^(\d{1,2})-(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)[-\s]+(\d{2,4})$',
     re.IGNORECASE,
 )
+# Two numbers around a spaced hyphen: "0266- 2026", "17 - 093". Not a date.
+_SPACED_REF_RE = re.compile(r"^\d{2,4}(\s+-\s*|-\s+)\d{2,4}$")
 _DIGITS_RE = re.compile(r"^\d+\.?$")
 _PUNCT = ".,;:"
 
@@ -63,6 +65,17 @@ def _is_date(text: str) -> bool:
     return len(tokens) >= 2 and one(tokens[0])
 
 
+def is_full_date(cell) -> bool:
+    """True when the cell opens with a day, month and year."""
+    from lib.date_parse import parse_date
+
+    text = " ".join(_text(cell).split())
+    return any(
+        _is_numeric_date(t) or bool(_D_MON_YY_RE.match(t))
+        or (parse_date(t) or {}).get("precision") == "day"
+        for t in (text, *text.split()[:1]))
+
+
 def _is_reference(text: str) -> bool:
     if (len(text.split()) == 1 and any(c.isdigit() for c in text)
             and _REF_CHARS_RE.search(text)):
@@ -80,9 +93,9 @@ def _kinds(cell) -> tuple[frozenset[Kind], bool]:
     if not text:
         return frozenset(), False
     kinds: set[Kind] = set()
-    if _is_date(text):
+    if _is_date(text) and not _SPACED_REF_RE.match(text):
         kinds.add("date")
-    if _is_reference(text):
+    if _is_reference(text) or _SPACED_REF_RE.match(text):
         kinds.add("reference")
     if canonicalize_status(text) is not None:
         kinds.add("status")

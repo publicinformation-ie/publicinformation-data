@@ -338,3 +338,53 @@ def test_process_scoped_run_only_changes_target_body(tmp_path):
     assert by_url[URL_A]["verification_status"] == "verified"
     assert by_url[URL_B]["verification_signal"] == EXCLUSION_SIGNAL
     assert w.dirty_body_ids == {2}
+
+
+def _verify(tmp_path, url, file_type, content, text=None):
+    cache = DisclosureFileCache(tmp_path / "cache")
+    cache._get_cache_path(url).write_bytes(content)
+    item = {"public_body_id": 1, "file_url": url, "file_type": file_type, "link_text": "View"}
+    if text is None:
+        return _verify_one(item, cache, tmp_path)
+    with unittest.mock.patch(
+        "steps.verify_disclosure_files.process._extract_text_pdf", return_value=text
+    ):
+        return _verify_one(item, cache, tmp_path)
+
+
+def test_quarterly_freedom_of_information_requests_file_name_verifies(tmp_path):
+    # Department of Health logs: the only keyword in the text is "Decision".
+    result = _verify(
+        tmp_path, "https://x.ie/freedom-of-information-requests-quarter-2-2021.pdf", "pdf", b"x",
+        text="Date Our Summary of Request Category of Decision Decision Made",
+    )
+    assert result["verification_status"] == "verified"
+
+
+def test_guide_to_making_freedom_of_information_requests_stays_rejected(tmp_path):
+    result = _verify(
+        tmp_path, "https://x.ie/making-freedom-of-information-requests.pdf", "pdf", b"x",
+        text="How to make a request. We will tell you our decision.",
+    )
+    assert result["verification_status"] == "rejected"
+
+
+def test_csv_saved_as_xls_is_read_as_csv(tmp_path):
+    content = (b"Request Number,Date Received,Request Category,Decision Date,Decision Made\r\n"
+               b"CHG-FOI-2019-1,02/01/2019,Journalist,30/01/2019,Granted\r\n")
+    result = _verify(tmp_path, "https://x.ie/2019-jan-mar.xls", "xls", content)
+    assert result["verification_status"] == "verified"
+
+
+def test_unreadable_binary_xls_stays_unverified(tmp_path):
+    result = _verify(tmp_path, "https://x.ie/a.xls", "xls", b"\xd0\xcf\x11\xe0\x00\x00,\x00,\x00")
+    assert result["verification_status"] == "unverified"
+
+
+def test_foilog_file_name_verifies(tmp_path):
+    # Coimisiún na Meán logs with no heading row: nothing but requests in the text.
+    result = _verify(
+        tmp_path, "https://x.ie/2024/11/20240403_2023_FOILOG_CC-1.pdf", "pdf", b"x",
+        text="1223 02/05/2023 Individual I am asking for all versions of the plan",
+    )
+    assert result["verification_status"] == "verified"

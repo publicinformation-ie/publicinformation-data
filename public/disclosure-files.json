@@ -1652,13 +1652,6 @@
     "date_added": null
   },
   {
-    "public_body_id": 1439,
-    "document_url": "https://ec-report.s3.eu-west-1.amazonaws.com/maps/European_Parliment_Constituencies_Fin.pdf",
-    "source_page_url": "https://www.electoralcommission.ie/governance/foi-scheme/",
-    "file_type": "pdf",
-    "date_added": null
-  },
-  {
     "public_body_id": 1417,
     "document_url": "https://www.fisheriesireland.ie/sites/default/files/2025-11/Habitats%20and%20Conservation%20Funding%20Call%202026_0.pdf",
     "source_page_url": "https://www.fisheriesireland.ie/who-we-are/how-we-can-help/freedom-of-information",
@@ -12728,28 +12721,28 @@
   {
     "public_body_id": 1496,
     "document_url": "https://www.lwetb.ie/wp-content/uploads/2022/09/FOI-Log-@Q2_2022.pdf",
-    "source_page_url": "https://www.lwetb.ie/freedom-of-information/",
+    "source_page_url": "",
     "file_type": "pdf",
     "date_added": null
   },
   {
     "public_body_id": 1496,
     "document_url": "https://www.lwetb.ie/wp-content/uploads/2020/02/QQI-Appeals.pdf",
-    "source_page_url": "https://www.lwetb.ie/freedom-of-information/",
+    "source_page_url": "",
     "file_type": "pdf",
     "date_added": null
   },
   {
     "public_body_id": 1496,
     "document_url": "https://www.lwetb.ie/wp-content/uploads/2026/08/FOI-Requests-Log.pdf",
-    "source_page_url": "https://www.lwetb.ie/freedom-of-information/",
+    "source_page_url": "",
     "file_type": "pdf",
     "date_added": null
   },
   {
     "public_body_id": 1496,
     "document_url": "https://www.lwetb.ie/wp-content/uploads/2026/06/Parliamentary-Questions.pdf",
-    "source_page_url": "https://www.lwetb.ie/freedom-of-information/",
+    "source_page_url": "",
     "file_type": "pdf",
     "date_added": null
   },
@@ -14857,6 +14850,62 @@
     "public_body_id": 1244,
     "document_url": "https://www.dlrcoco.ie/sites/dlrcoco/files/2023-09/2021%20Freedom%20of%20Information%20Disclosure%20Log.pdf",
     "source_page_url": "https://www.dlrcoco.ie/council-democracy/governance/freedom-information-1",
+    "file_type": "pdf",
+    "date_added": null
+  },
+  {
+    "public_body_id": 1148,
+    "document_url": "https://www.cnam.ie/app/uploads/2026/02/20260217_2025_Q3_FOILOG_EN_For-Publication__CC.pdf",
+    "source_page_url": "https://www.cnam.ie/governance/freedom-of-information/",
+    "file_type": "pdf",
+    "date_added": null
+  },
+  {
+    "public_body_id": 1148,
+    "document_url": "https://www.cnam.ie/app/uploads/2026/02/20260217_2025_Q2_FOILOG_ENG_For-Publication_CC.pdf",
+    "source_page_url": "https://www.cnam.ie/governance/freedom-of-information/",
+    "file_type": "pdf",
+    "date_added": null
+  },
+  {
+    "public_body_id": 1148,
+    "document_url": "https://www.cnam.ie/app/uploads/2025/07/20250717_2025_Q1_FOILOG_For-Publication_CC-1.pdf",
+    "source_page_url": "https://www.cnam.ie/governance/freedom-of-information/",
+    "file_type": "pdf",
+    "date_added": null
+  },
+  {
+    "public_body_id": 1148,
+    "document_url": "https://www.cnam.ie/app/uploads/2025/07/20250703_2024_Q4_FOILOG_For-Publication_update_CC.pdf",
+    "source_page_url": "https://www.cnam.ie/governance/freedom-of-information/",
+    "file_type": "pdf",
+    "date_added": null
+  },
+  {
+    "public_body_id": 1148,
+    "document_url": "https://www.cnam.ie/app/uploads/2025/07/20250703_2024_Q3_FOILOG_For-Publication_update_CC.pdf",
+    "source_page_url": "https://www.cnam.ie/governance/freedom-of-information/",
+    "file_type": "pdf",
+    "date_added": null
+  },
+  {
+    "public_body_id": 1148,
+    "document_url": "https://www.cnam.ie/app/uploads/2025/02/20250130_2024_Q2_FOILOG_For-Publication_CC.pdf",
+    "source_page_url": "https://www.cnam.ie/governance/freedom-of-information/",
+    "file_type": "pdf",
+    "date_added": null
+  },
+  {
+    "public_body_id": 1148,
+    "document_url": "https://www.cnam.ie/app/uploads/2025/02/20250130_2024_Q1_FOILOG_For-Publication_CC.pdf",
+    "source_page_url": "https://www.cnam.ie/governance/freedom-of-information/",
+    "file_type": "pdf",
+    "date_added": null
+  },
+  {
+    "public_body_id": 1148,
+    "document_url": "https://www.cnam.ie/app/uploads/2024/11/20240403_2023_FOILOG_CC-1.pdf",
+    "source_page_url": "https://www.cnam.ie/governance/freedom-of-information/",
     "file_type": "pdf",
     "date_added": null
   }

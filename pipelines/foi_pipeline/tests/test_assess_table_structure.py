@@ -188,3 +188,55 @@ def test_fingal_2023_shaped_record_gated_on_role_contamination(tmp_path):
     assert out[0]["table_structure_unreliable"] is True
     assert len(errs) == 1
     assert "role_contamination" in errs[0]["context"]["failed_checks"]
+
+
+def test_override_with_a_combined_column_does_not_crash_the_gate(tmp_path):
+    from steps.assess_table_structure.process import _load_override_role_maps
+
+    mappings = tmp_path / "extract_disclosures_canonicalize"
+    mappings.mkdir()
+    (mappings / "column_mappings.json").write_text(
+        '{"u": {"column_mapping": {"0": ["date_received", "foi_reference_id"], '
+        '"1": "requester_type", "2": null}}}'
+    )
+
+    assert _load_override_role_maps(tmp_path / "assess_table_structure") == {
+        "u": {1: "requester_type"}
+    }
+
+
+def test_swapped_decision_and_date_cells_are_put_back():
+    from lib.table_structure import unswap_decision_cells
+
+    header = ["FOI Req No", "Date Received", "Decision Date", "Decision"]
+    rows = [
+        header,
+        ["F-1", "01/07/2025", "15/07/2025", "Granted"],
+        ["F-2", "02/07/2025", "Refused", "16/07/2025"],
+        ["F-3", "03/07/2025", "N/A", "Withdrawn"],
+        ["F-4", "04/07/2025", "Refused", "Refused"],
+    ]
+
+    assert unswap_decision_cells(rows) == [
+        header, rows[1], ["F-2", "02/07/2025", "16/07/2025", "Refused"], rows[3], rows[4]]
+
+
+def test_a_bare_year_in_the_status_column_is_not_swapped():
+    from lib.table_structure import unswap_decision_cells
+
+    rows = [["FOI Req No", "Date Received", "Decision Date", "Decision"],
+            ["F-1", "01/07/2025", "Refused", "2019"],
+            ["F-2", "01/07/2025", "Refused", "July 2019"]]
+
+    assert unswap_decision_cells(rows) == rows
+
+
+def test_swapped_cells_are_logged(tmp_path):
+    from steps.assess_table_structure import process as step
+
+    step._rebuild_errors(tmp_path, [{"file_url": "u", "public_body_id": 1,
+                                     "swapped_decision_rows": [2, 5]}])
+
+    (error,) = json.loads((tmp_path / "errors.json").read_text())
+    assert error["error_type"] == "SwappedDecisionCells"
+    assert error["context"] == {"public_body_id": 1, "file_url": "u", "row_indices": [2, 5]}

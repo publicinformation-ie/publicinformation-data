@@ -25,7 +25,7 @@ from lib.continuation_rows import merge_continuation_rows
 from lib.column_map import canonicalize_header, canonicalize_headers
 from lib.date_parse import parse_date
 from lib.table_utils import detect_header_row, normalize_header_row
-from lib.value_kinds import ROLE_KIND, cell_kinds, foreign_kind, strip_value_punctuation
+from lib.value_kinds import ROLE_KIND, cell_kinds, foreign_kind, is_full_date, strip_value_punctuation
 
 _RUN_TOGETHER_RE = re.compile(r"[a-z]{2,}[A-Z][a-z]")
 # CamelCase brand names (WhatsApp, EirGrid) are not run-together words.
@@ -194,11 +194,13 @@ def _is_stub_pair(left: str, right: str) -> bool:
 
     Two adjacent complete values (``Journalist`` | ``all records``) are not.
     """
-    if not (re.search(r"[A-Za-z]$", left) and re.match(r"[a-z]", right)):
+    # "n/a" is a whole value, not the edge of a word.
+    if "n/a" in (left.strip().lower(), right.strip().lower()):
         return False
-    last_m = re.search(r"[A-Za-z]+$", left)
-    first_m = re.match(r"[a-z]+", right)
-    if last_m is None or first_m is None:
+    # Letters of any alphabet: "líon" is one word, not the stub "l".
+    last_m = re.search(r"[^\W\d_]+$", left)
+    first_m = re.match(r"[^\W\d_]+", right)
+    if last_m is None or first_m is None or not first_m.group(0)[0].islower():
         return False
     last, first = last_m.group(0), first_m.group(0)
     return ((len(last) <= 3 and last.lower() not in _COMMON_SHORT)
@@ -274,6 +276,35 @@ def _header_role_map(rows: list[list]) -> dict[int, str]:
         if canon in ROLE_KIND:
             out[i] = canon
     return out
+
+
+def unswap_decision_cells(rows: list[list]) -> list[list]:
+    """Put back a decision and its date where a row prints one in the other's column.
+
+    Only when both cells are unmistakable: the date column holds a status and no
+    date, and the status column holds a full date and no status.
+    """
+    if not rows:
+        return rows
+    hidx = detect_header_row(rows)
+    roles = _header_role_map(rows[hidx:])
+    dates = [c for c, r in roles.items() if r == "decision_date"]
+    statuses = [c for c, r in roles.items() if r == "decision_status"]
+    if len(dates) != 1 or len(statuses) != 1:
+        return rows
+    d, s = dates[0], statuses[0]
+
+    def fixed(row):
+        if not row or max(d, s) >= len(row):
+            return row
+        in_date, in_status = cell_kinds(row[d]), cell_kinds(row[s])
+        if ("status" in in_date and "date" not in in_date
+                and is_full_date(row[s]) and "status" not in in_status):
+            row = list(row)
+            row[d], row[s] = row[s], row[d]
+        return row
+
+    return rows[:hidx + 1] + [fixed(r) for r in rows[hidx + 1:]]
 
 
 def _role_metrics(data: list[list], role_map: dict[int, str]) -> dict:

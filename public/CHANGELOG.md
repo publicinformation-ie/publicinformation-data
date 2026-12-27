@@ -4,6 +4,37 @@ All notable changes to the Public Bodies dataset will be documented in this file
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
+## [foi-disclosures 1.0.0] - 2026-12-27 (missing FOI logs)
+
+Content change. No `owl:versionInfo` change. The dataset now holds 73,802 records.
+
+### Added
+- 5,717 requests from disclosure logs that were found but not published, the largest sets from the Departments of Health, Finance, Culture and Social Protection, Dublin City Council and the Department of Enterprise.
+- Coimisiún na Meán's own quarterly logs, and the Tax Appeals Commission log for Quarter 3 2026 (a scan, typed in by hand).
+
+### Changed
+- Requester names and personal email addresses printed in source logs are not published.
+- Two requests whose log prints the request date as the decision, and one whose spreadsheet holds 1900-01-01 as the decision date, now have that field empty, with the printed value in `known_issues`.
+- Pieces of two requests split across a page break are joined back together.
+
+### Removed
+- Links to the Longford and Westmeath ETB FOI page, because the site has been hacked. Records and file addresses are unchanged.
+- The FOI page, file and email listed for the Irish Manuscripts Commission, which belong to the Electoral Commission.
+
+## [foi-disclosures 1.0.0] - 2026-12-27 (FOI data quality)
+
+Content change. No `owl:versionInfo` change. The dataset now holds 68,085 records.
+
+### Fixed
+- Descriptions, and some dates, outcomes and requester types, where a PDF reader had moved the first character of each paragraph to the start of the cell.
+- Department of Education, Quarter 3 2021: decision date and requester type are now separate fields, and each description is on its own request.
+- Department of Public Expenditure record `fedd47e564af`, whose description had run into the next three fields.
+- Department of Health `f614298802d3`: the log prints the decision date as "6/1-/2021". It was read as 6 January 2021 and is now empty, with the printed value in `known_issues`.
+
+### Removed
+- 56 records that were not separate requests: 42 continuation rows and 5 fragments, now part of the description of the request they belong to, and 9 Department of Health requests printed again in the Quarter 4 2021 log.
+- One test entry printed in a Department of Health log (`0d6eb1f3892c`).
+
 ## [foi-disclosures 1.0.0, public-bodies 2.0.0] - 2026-12-27 (FOI refresh)
 
 Content change. No `owl:versionInfo` change.

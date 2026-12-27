@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 import argparse
+import csv
 import datetime
 import fcntl
 import hashlib
@@ -45,6 +46,13 @@ NON_FOI_URL_PATTERNS: list[str] = [
     "faq",
     "frequently asked questions",
 ]
+
+# Matched against the file name and link text only: in a document's own text these
+# phrases also appear in guides on how to make a request. For logs whose text holds
+# too few keywords: the Department of Health names its logs "freedom of information
+# requests quarter N", and Coimisiún na Meán "FOILOG".
+LOG_NAME_PATTERN = re.compile(
+    r"freedom of information requests quarter [1-4]\b|\bfoilog\b", re.IGNORECASE)
 
 # Each tuple: ALL phrases must appear in content (lowercased) to trigger rejection.
 # Used for document types that can't be reliably identified by URL alone.
@@ -197,7 +205,13 @@ def _extract_text_xls(file_bytes):
     """Collect up to 100 cell values from first sheet of an XLS. Returns str or None."""
     import xlrd
     try:
-        wb = xlrd.open_workbook(file_contents=file_bytes)
+        try:
+            wb = xlrd.open_workbook(file_contents=file_bytes)
+        except xlrd.XLRDError as e:
+            # Some bodies save a CSV export with an .xls extension.
+            if "Expected BOF record" in str(e):
+                return _extract_text_csv(file_bytes)
+            raise
         ws = wb.sheets()[0]
         cells = []
         for row_idx in range(ws.nrows):
@@ -212,6 +226,15 @@ def _extract_text_xls(file_bytes):
         return " ".join(cells)
     except Exception:
         return None
+
+
+def _extract_text_csv(file_bytes):
+    """Collect up to 100 cell values from CSV bytes. Returns str or None."""
+    if b"\x00" in file_bytes:
+        return None
+    text = file_bytes.decode("utf-8", errors="replace")
+    cells = [c for row in csv.reader(io.StringIO(text)) for c in row if c.strip()]
+    return " ".join(cells[:100])
 
 
 def _score_text(text):
@@ -353,6 +376,8 @@ def _verify_one(item, cache, step_dir, exclusions=None):
             url_status, url_signal = _score_text(url_text)
             if url_status == "verified":
                 status, signal = url_status, f"url:{url_signal}"
+            elif LOG_NAME_PATTERN.search(url_text):
+                status, signal = "verified", f"url:{LOG_NAME_PATTERN.search(url_text)[0].lower()}"
 
         return {**item, "verification_status": status, "verification_signal": signal}
     except Exception as e:

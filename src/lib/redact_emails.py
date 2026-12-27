@@ -39,6 +39,7 @@ PERSONAL_EMAIL_HASHES = frozenset({
     "dfeb7cba4f4f7c055f9fa96f99014a6369158ff6d1d4b3a598cbbb9b539c212a",
     "e77ce8be38126e6c4f5217468b3d72d139faa8086973b1ef1002cc9b15fbfd64",
     "f6b41ae8330c16fb0652a19e370f7dce17d49218701eb92311ded4a2c20075f8",
+    "b9587f2521f245a9beb9cc5400328487eede2d5b1d468b4702d3bcc53209af8f",
 })
 
 ADDRESS_PLACEHOLDER = "[address removed]"
@@ -53,19 +54,39 @@ _GAP = r"(?:\s|\\n)*"
 _EMAIL = re.compile(
     rf"([A-Za-z0-9._%+'-]+){_GAP}@{_GAP}"
     rf"([A-Za-z0-9-]+(?:{_GAP}\.[A-Za-z0-9-]+)+)")
+# Glued text makes matches overlap ("by@x.iefromjo@y.ie"), so each "@" is
+# looked at on its own.
+_LOCAL = re.compile(rf"([A-Za-z0-9._%+'-]+){_GAP}(?=@)")
+_DOMAIN = re.compile(
+    rf"@{_GAP}([A-Za-z0-9-]+(?:{_GAP}\.[A-Za-z0-9-]+)+)")
 
 
-def _redact_match(match: re.Match) -> str:
-    local, domain = match[1], match[2]
-    # Extraction can glue words to either side ("toname@x.ie", "x.com. Dates"),
-    # so try every ending of the local part and every start of the domain.
-    ends = [m.start() for m in re.finditer(r"\.", domain)][1:] + [len(domain)]
+def _listed_span(local: str, domain: str) -> tuple[int, int] | None:
+    """Where a listed address starts in ``local`` and ends in ``domain``."""
+    # Extraction can glue words to either side ("toname@x.ie", "x.ieor"), so try
+    # every ending of the local part, every start of the domain, and every
+    # shortening of its last label.
+    dots = [m.start() for m in re.finditer(r"\.", domain)]
+    ends = list(range(len(domain), dots[-1] + 2, -1)) + dots[1:][::-1]
     for start in range(len(local)):
         for end in ends:
             address = local[start:] + "@" + re.sub(_GAP, "", domain[:end])
             if hashlib.sha256(address.lower().encode()).hexdigest() in PERSONAL_EMAIL_HASHES:
-                return local[:start] + PLACEHOLDER + domain[end:]
-    return match[0]
+                return start, end
+    return None
+
+
+def _redact_listed_emails(text: str) -> str:
+    out, done = [], 0
+    for local in _LOCAL.finditer(text):
+        domain = _DOMAIN.match(text, local.end())
+        if not domain:
+            continue
+        span = _listed_span(local[1], domain[1])
+        if span and local.start(1) + span[0] >= done:
+            out += [text[done:local.start(1) + span[0]], PLACEHOLDER]
+            done = domain.start(1) + span[1]
+    return "".join(out) + text[done:]
 
 
 # "<number> Sli <name>, <area>, <town>"
@@ -86,4 +107,4 @@ def redact_emails(text: str) -> str:
         text = _HOME_ADDRESS.sub(_redact_address, text)
     if "@" not in text:
         return text
-    return _EMAIL.sub(_redact_match, text)
+    return _redact_listed_emails(text)

@@ -803,3 +803,10 @@ def test_contamination_still_unparseable():
 def test_calendar_invalid_date_still_none():
     # Structurally date-shaped but impossible -> None (error logged upstream).
     assert normalize_date_value("30/02/2016") is None
+
+
+def test_hyphen_typed_beside_a_slash_is_not_guessed():
+    # "6/1-/2021" in a source log (06/10/2021 mistyped) was read as 6 January.
+    assert normalize_date_value("6/1-/2021") is None
+    assert normalize_date_value("14/09-2023") == "2023-09-14"
+    assert normalize_date_value("- 23/07/2020") == "2020-07-23"
