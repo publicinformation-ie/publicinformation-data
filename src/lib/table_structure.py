@@ -278,6 +278,35 @@ def _header_role_map(rows: list[list]) -> dict[int, str]:
     return out
 
 
+def unswap_decision_cells(rows: list[list]) -> list[list]:
+    """Put back a decision and its date where a row prints one in the other's column.
+
+    Only when both cells are unmistakable: the date column holds a status and no
+    date, and the status column holds a date and no status.
+    """
+    if not rows:
+        return rows
+    hidx = detect_header_row(rows)
+    roles = _header_role_map(rows[hidx:])
+    dates = [c for c, r in roles.items() if r == "decision_date"]
+    statuses = [c for c, r in roles.items() if r == "decision_status"]
+    if len(dates) != 1 or len(statuses) != 1:
+        return rows
+    d, s = dates[0], statuses[0]
+
+    def fixed(row):
+        if not row or max(d, s) >= len(row):
+            return row
+        in_date, in_status = cell_kinds(row[d]), cell_kinds(row[s])
+        if ("status" in in_date and "date" not in in_date
+                and "date" in in_status and "status" not in in_status):
+            row = list(row)
+            row[d], row[s] = row[s], row[d]
+        return row
+
+    return rows[:hidx + 1] + [fixed(r) for r in rows[hidx + 1:]]
+
+
 def _role_metrics(data: list[list], role_map: dict[int, str]) -> dict:
     unmapped = len(role_map) < 2
     result: dict = {"roles_unmapped": unmapped}

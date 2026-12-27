@@ -17,7 +17,7 @@ from pathlib import Path
 from lib.cli_utils import add_common_args, filter_by_public_body
 from lib.file_utils import IncrementalWriter, append_errors, read_json, write_json, write_status
 from lib.value_kinds import ROLE_KIND
-from lib.table_structure import DEFAULT_THRESHOLDS, StructureScore, failed_checks, passes, score_table
+from lib.table_structure import DEFAULT_THRESHOLDS, StructureScore, failed_checks, passes, score_table, unswap_decision_cells
 
 STEP_NAME = "assess_table_structure"
 ERROR_MESSAGE = "no extractor produced a structurally reliable table"
@@ -78,8 +78,10 @@ def process(input_data, writer, step_dir=None, verbose=False):
             writer.append([{**item}])
             continue
 
+        if item.get("file_type") == "pdf" and file_url not in override_maps:
+            rows = unswap_decision_cells(rows)
         score = score_table(rows, role_map=override_maps.get(file_url))
-        out = {**item, "table_structure": asdict(score)}
+        out = {**item, "rows": rows, "table_structure": asdict(score)}
         if item.get("file_type") == "pdf" and not passes(score, DEFAULT_THRESHOLDS):
             out["rows"] = []
             out["table_structure_unreliable"] = True

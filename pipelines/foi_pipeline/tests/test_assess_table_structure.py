@@ -203,3 +203,19 @@ def test_override_with_a_combined_column_does_not_crash_the_gate(tmp_path):
     assert _load_override_role_maps(tmp_path / "assess_table_structure") == {
         "u": {1: "requester_type"}
     }
+
+
+def test_swapped_decision_and_date_cells_are_put_back():
+    from lib.table_structure import unswap_decision_cells
+
+    header = ["FOI Req No", "Date Received", "Decision Date", "Decision"]
+    rows = [
+        header,
+        ["F-1", "01/07/2025", "15/07/2025", "Granted"],
+        ["F-2", "02/07/2025", "Refused", "16/07/2025"],
+        ["F-3", "03/07/2025", "N/A", "Withdrawn"],
+        ["F-4", "04/07/2025", "Refused", "Refused"],
+    ]
+
+    assert unswap_decision_cells(rows) == [
+        header, rows[1], ["F-2", "02/07/2025", "16/07/2025", "Refused"], rows[3], rows[4]]
