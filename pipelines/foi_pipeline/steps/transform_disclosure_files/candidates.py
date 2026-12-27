@@ -7,10 +7,13 @@ is identical across extractors. No candidate makes a network or paid call:
 """
 from __future__ import annotations
 
+import bisect
 import io
 import os
 import tempfile
+import re
 import threading
+from collections import Counter
 from dataclasses import dataclass
 from pathlib import Path
 
@@ -153,6 +156,143 @@ def _mistral_cache(file_bytes: bytes, file_url: str, ocr_cache_dir: Path) -> Can
     # Markdown "pages" are OCR table chunks, not PDF pages or pdfplumber tables;
     # report like the live Mistral path: sheet "page 1", no multiple tables.
     return _finish("mistral_cache", pages, 1, 1)
+
+
+# A request reference as the first thing on a line starts a new row.
+_ROW_START = re.compile(
+    r"^(To be assigned|FOI/\d{7}|FOI/Req/\d\d/\d+|FOI-\d+-\d{4}|FOI/\d{4}/\d+|AIE-\d+-\d+-\d{4}|FOI[-/ ]?\d{2,4}[-/]\d+"
+    r"|\d\d-\s?\d{3,4}|\d\d/\d{3,4}|\d{4}[-/]\d{4}|\d{4}$|\d\d-$)(?=\s|$)")
+_PAGE_NUMBER = re.compile(r"Page \d+ of \d+")
+_TITLE_ZONE = 120
+_MARGIN = 45  # running heads and page numbers sit within this of the page edge
+
+
+def header_position(file_bytes: bytes, headers: list[str],
+                    positions: list[float] | None = None) -> Candidate | None:
+    """Read an unruled table by where its columns start.
+
+    ``headers`` are the file's column headings, left to right. A word belongs to
+    the last column starting at or before it; ``positions`` gives those starts
+    when the headings are centred over their columns. A line that opens with a
+    reference starts a row; other lines continue the row above. For files whose
+    columns no table finder separates; used only when a file is configured for it.
+    """
+    import pdfplumber
+
+    starts = [h.split()[0].lower() for h in headers]
+    rows: list[list] = []
+    xs: list[float] = []
+    with pdfplumber.open(io.BytesIO(file_bytes)) as pdf:
+        n_pages = len(pdf.pages)
+        pages = [(page, _lines(page)) for page in pdf.pages]
+        running = _running_titles(pages)
+        for page, lines in pages:
+            found = [_heading_positions(line, starts) for line in lines]
+            # Anything above a page's heading is a title, not part of a row.
+            first = next((i for i, f in enumerate(found) if f), None)
+            if first is not None:
+                xs = list(positions or found[first])
+                lines = lines[first + 1:]
+                if not rows:
+                    rows.append(list(headers))
+            if not xs:
+                continue
+            body = [
+                line for line in lines
+                if _MARGIN <= line[0]["top"] <= page.height - _MARGIN
+                and not _PAGE_NUMBER.fullmatch(_text_of(line))
+                and not _heading_positions(line, starts)
+                and not (line[0]["top"] < _TITLE_ZONE and _text_of(line) in running)
+            ]
+            for cells in _table_rows(body, xs, _row_rules(page)):
+                start = _ROW_START.match(cells[0])
+                # "23-" with its number on the next line is one reference.
+                wrapped = len(rows) > 1 and rows[-1][0].endswith("-") and cells[0].isdigit()
+                if start and not wrapped:
+                    # Text of the next column can begin left of where it should.
+                    rest = cells[0][start.end():].strip()
+                    cells[0] = re.sub(r"-\s+", "-", start.group(0))
+                    cells[1] = f"{rest} {cells[1]}".strip()
+                    rows.append(cells)
+                elif len(rows) > 1:
+                    if wrapped:
+                        rows[-1][0], cells[0] = rows[-1][0] + cells[0], ""
+                    rows[-1] = _join(rows[-1], cells)
+    if len(rows) < 2:
+        return None
+    return _finish("header_position", [rows], 1, n_pages)
+
+
+def _lines(page) -> list[list[dict]]:
+    """The page's words as lines, top to bottom and left to right."""
+    grouped: dict[int, list] = {}
+    for word in page.extract_words():
+        grouped.setdefault(round(word["top"] / 3), []).append(word)
+    return [sorted(grouped[k], key=lambda w: w["x0"]) for k in sorted(grouped)]
+
+
+def _text_of(line: list[dict]) -> str:
+    return " ".join(w["text"] for w in line)
+
+
+def _running_titles(pages: list) -> set[str]:
+    """Lines repeated near the top of most pages: titles, not table text."""
+    if len(pages) < 3:
+        return set()
+    seen = Counter(
+        text for _, lines in pages
+        for text in {_text_of(line) for line in lines if line[0]["top"] < _TITLE_ZONE})
+    return {text for text, n in seen.items() if n > len(pages) / 2}
+
+
+def _row_rules(page) -> list[float]:
+    """Heights of the horizontal rules on a page, closest duplicates merged."""
+    rules: list[float] = []
+    for top in sorted(e["top"] for e in page.horizontal_edges if e["x1"] - e["x0"] > 100):
+        if not rules or top - rules[-1] > 3:
+            rules.append(top)
+    return rules
+
+
+def _join(above: list[str], below: list[str]) -> list[str]:
+    return [f"{a} {b}".strip() for a, b in zip(above, below)]
+
+
+def _table_rows(lines: list[list[dict]], xs: list[float], rules: list[float]) -> list[list[str]]:
+    """The cells of each table row on a page.
+
+    With ruled rows, the lines between two rules are one row wherever its
+    reference sits. Text outside the outer rules is kept: a table split over
+    pages often has no rule at the break. Without rules each line is returned
+    on its own.
+    """
+    ruled = len(rules) > 1
+    groups: list[tuple[int, list[str]]] = []
+    for line in lines:
+        cells = [""] * len(xs)
+        for word in line:
+            col = max([i for i, x in enumerate(xs) if word["x0"] >= x - 12] or [0])
+            cells[col] = f"{cells[col]} {word['text']}".strip()
+        band = bisect.bisect(rules, (line[0]["top"] + line[0]["bottom"]) / 2) if ruled else len(groups)
+        # A second reference between the same rules means a rule is missing.
+        if (groups and groups[-1][0] == band
+                and not (_ROW_START.match(cells[0]) and _ROW_START.match(groups[-1][1][0]))):
+            groups[-1] = (band, _join(groups[-1][1], cells))
+        else:
+            groups.append((band, cells))
+    return [cells for _, cells in groups]
+
+
+def _heading_positions(line: list[dict], starts: list[str]) -> list[float]:
+    """Left edge of each heading when the line holds them all in order, else []."""
+    xs: list[float] = []
+    words = iter(line)
+    for start in starts:
+        word = next((w for w in words if w["text"].lower().startswith(start)), None)
+        if word is None:
+            return []
+        xs.append(word["x0"])
+    return xs
 
 
 def extract_candidate(

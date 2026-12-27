@@ -513,6 +513,8 @@ def _load_skip_mistral_urls(step_dir: Path) -> set[str]:
 
 
 EXTRACTOR_OVERRIDES_FILE = "extractor_overrides.json"
+# Only reachable through an override: it needs the file's headings.
+_HEADER_POSITION = "header_position"
 
 
 def _load_extractor_overrides(step_dir: Path) -> dict[str, str]:
@@ -532,7 +534,17 @@ def _load_extractor_overrides(step_dir: Path) -> dict[str, str]:
     out = {}
     for url, entry in data.items():
         name = entry.get("extractor")
-        if name not in CANDIDATE_ORDER:
+        if name == _HEADER_POSITION:
+            headers = entry.get("headers")
+            if not (isinstance(headers, list) and len(headers) > 2
+                    and all(isinstance(h, str) and h.strip() for h in headers)):
+                raise ValueError(
+                    f"{EXTRACTOR_OVERRIDES_FILE}: {url}: {name} needs a list of headers")
+            positions = entry.get("positions")
+            if positions is not None and len(positions) != len(headers):
+                raise ValueError(
+                    f"{EXTRACTOR_OVERRIDES_FILE}: {url}: one position is needed per header")
+        elif name not in CANDIDATE_ORDER:
             raise ValueError(
                 f"{EXTRACTOR_OVERRIDES_FILE}: {url}: extractor {name!r} not in {CANDIDATE_ORDER}")
         reason = entry.get("reason")
@@ -542,7 +554,7 @@ def _load_extractor_overrides(step_dir: Path) -> dict[str, str]:
             raise ValueError(
                 f"{url}: set in both {EXTRACTOR_OVERRIDES_FILE} and column_mappings.json "
                 f"(pdf_extractor); keep one")
-        out[url] = name
+        out[url] = (name, entry["headers"], entry.get("positions")) if name == _HEADER_POSITION else name
     return out
 
 
@@ -794,12 +806,16 @@ def _process_single_file(
             if pdf_extractor is None:
                 if override_extractors and file_url in override_extractors:
                     from steps.transform_disclosure_files import candidates
-                    cand = candidates.extract_candidate(
-                        override_extractors[file_url], file_bytes, file_url=file_url,
-                        ocr_cache_dir=Path(ocr_cache_dir) if ocr_cache_dir else Path(step_dir) / "ocr_cache",
-                    )
+                    spec = override_extractors[file_url]
+                    if isinstance(spec, tuple):
+                        cand = candidates.header_position(file_bytes, spec[1], spec[2])
+                    else:
+                        cand = candidates.extract_candidate(
+                            spec, file_bytes, file_url=file_url,
+                            ocr_cache_dir=Path(ocr_cache_dir) if ocr_cache_dir else Path(step_dir) / "ocr_cache",
+                        )
                     if cand is None:
-                        raise ValueError(f"no tables found ({override_extractors[file_url]})")
+                        raise ValueError(f"no tables found ({spec})")
                     sheet_name, rows, has_multiple = cand.sheet_name, cand.rows, cand.has_multiple
                     merge_stats, pdf_extractor = cand.merge_stats, cand.name
                 elif file_url in manual_override_urls:
