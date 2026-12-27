@@ -3,7 +3,7 @@ import json
 
 import pytest
 
-from src.lib.redact_personal import PLACEHOLDER, redact_personal, redact_personal_json
+from src.lib.redact_personal import PLACEHOLDER, redact_personal, redact_personal_csv, redact_personal_json
 
 
 @pytest.mark.parametrize("text", [
@@ -42,3 +42,8 @@ def test_only_the_table_cell_goes_from_cached_ocr():
     source = '{"markdown": "| 1 | My son\\\\nDOB: 1 May 1970 | Granted |\\\\n| 2 | Roads | Refused |"}'
     assert redact_personal_json(source, cell_edges='"|') == (
         '{"markdown": "| 1 |' + PLACEHOLDER + '| Granted |\\\\n| 2 | Roads | Refused |"}')
+
+
+def test_only_the_csv_cell_goes():
+    source = 'ref,request\r\n1,"My ""son"", A\nDOB: 1 May 1970"\r\n2,DOB 1 May 1970\r\n3,Roads\r\n'
+    assert redact_personal_csv(source) == f"ref,request\r\n1,{PLACEHOLDER}\r\n2,{PLACEHOLDER}\r\n3,Roads\r\n"

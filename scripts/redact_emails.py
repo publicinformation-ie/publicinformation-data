@@ -2,7 +2,7 @@
 """Remove personal details from tracked files.
 
 Listed email and home addresses go from every file (see src/lib/redact_emails.py), and
-any JSON string holding a PPS number or date of birth (see src/lib/redact_personal.py).
+any JSON string or CSV cell holding a PPS number or date of birth (see src/lib/redact_personal.py).
 
 Run from the repository root. ``--check`` only lists the files and exits 1.
 """
@@ -14,7 +14,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
 from src.lib.redact_emails import redact_emails  # noqa: E402
-from src.lib.redact_personal import redact_personal_json  # noqa: E402
+from src.lib.redact_personal import redact_personal_csv, redact_personal_json  # noqa: E402
 
 
 def main(argv: list[str]) -> int:
@@ -34,6 +34,8 @@ def main(argv: list[str]) -> int:
         if path.suffix in (".json", ".ndjson", ".jsonld"):
             edges = '"|' if path.parent.name == "ocr_cache" else '"'
             redacted = redact_personal_json(redacted, edges)
+        elif path.suffix == ".csv":
+            redacted = redact_personal_csv(redacted)
         if redacted != text:
             changed.append(name)
             if not check:

@@ -5,7 +5,12 @@ cell usually names the person and gives an address too, so all of it is removed,
 not only the number.
 """
 
+import csv
+import io
 import re
+import sys
+
+csv.field_size_limit(sys.maxsize)
 
 PLACEHOLDER = "[personal details removed]"
 
@@ -65,3 +70,15 @@ def redact_personal_json(source: str, cell_edges: str = '"') -> str:
         out += [source[done:_edge_before(source, start, cell_edges)], PLACEHOLDER]
         done = _edge_after(source, end, cell_edges)
     return "".join(out) + source[done:]
+
+
+def redact_personal_csv(source: str) -> str:
+    """Apply :func:`redact_personal` to each CSV cell, keeping the rest of the file."""
+    if not _LABEL.search(source):
+        return source
+    for row in csv.reader(io.StringIO(source, newline="")):
+        for cell in row:
+            if redact_personal(cell) != cell:
+                quoted = '"' + cell.replace('"', '""') + '"'
+                source = source.replace(quoted if quoted in source else cell, PLACEHOLDER)
+    return source
