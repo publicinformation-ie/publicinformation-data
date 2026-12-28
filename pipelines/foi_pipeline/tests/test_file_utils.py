@@ -208,6 +208,7 @@ class TestIncrementalWriter:
         w.append([{"public_body_id": 1, "val": "x"}])
         w.append([{"public_body_id": 2, "val": "y"}, {"public_body_id": 2, "val": "z"}])
         assert len(w.results) == 3
+        w.finalize()
         data = read_json(tmp_path / "output.json")
         assert len(data["results"]) == 3
 
@@ -252,6 +253,7 @@ class TestIncrementalWriter:
         # Verify tmp file is used (replaced, not left behind)
         w = IncrementalWriter(tmp_path / "output.json", "test_step")
         w.append([{"public_body_id": 1}])
+        w.finalize()
         assert not (tmp_path / "output.tmp").exists()
         assert (tmp_path / "output.json").exists()
 
@@ -722,3 +724,214 @@ def test_append_error_is_safe_across_processes(tmp_path):
     for p in procs:
         assert p.wait(timeout=60) == 0
     assert len(read_json(tmp_path / "errors.json")) == 6 * 40
+
+
+class TestIncrementalWriterJournal:
+    """Records are journalled as they arrive; output.json is written once."""
+
+    def _input(self, tmp_path, text="input"):
+        path = tmp_path / "input.json"
+        path.write_text(text)
+        return path
+
+    def _results(self, out):
+        return read_json(out)["results"]
+
+    def test_output_written_once_and_journal_grows_linearly(self, tmp_path, monkeypatch):
+        import lib.file_utils as fu
+        out = tmp_path / "output.json"
+        written = []
+        real = fu.write_json
+        monkeypatch.setattr(fu, "write_json",
+                            lambda p, d: (written.append(Path(p)), real(p, d)))
+        records = [{"public_body_id": i, "text": "x" * 200} for i in range(100)]
+        w = IncrementalWriter(out, "s")
+        for record in records:
+            w.append([record])
+        size = (tmp_path / "output.partial.ndjson").stat().st_size
+        assert size < 2 * sum(len(json.dumps(r)) for r in records)
+        w.finalize()
+        assert written.count(out) == 1
+
+    def test_existing_output_untouched_until_finalize(self, tmp_path):
+        out = tmp_path / "output.json"
+        write_json(out, {"metadata": {}, "results": [{"public_body_id": 1}]})
+        before = out.read_bytes()
+        w = IncrementalWriter(out, "s")
+        w.append([{"public_body_id": 2}])
+        assert out.read_bytes() == before
+        assert (tmp_path / "output.partial.ndjson").exists()
+        w.finalize()
+        assert not (tmp_path / "output.partial.ndjson").exists()
+        assert [r["public_body_id"] for r in self._results(out)] == [1, 2]
+
+    def test_resume_matches_uninterrupted_run(self, tmp_path):
+        def run(folder, crash):
+            folder.mkdir()
+            out = folder / "output.json"
+            write_json(out, {"metadata": {}, "results": [{"public_body_id": 0}]})
+            override = folder / "override.json"
+            write_json(override, [{"public_body_id": 9, "overridden": True}])
+            make = lambda: IncrementalWriter(out, "s", override_path=override)
+            w = make()
+            # Several records for one key are all kept.
+            w.append([{"public_body_id": 1, "n": 1}, {"public_body_id": 1, "n": 2}])
+            if crash:
+                w = make()
+                assert w.processed_keys == {0, 1, 9}
+            w.append([{"public_body_id": 2}])
+            w.finalize()
+            data = read_json(out)
+            del data["metadata"]["completed_at"]
+            return data
+
+        assert run(tmp_path / "a", True) == run(tmp_path / "b", False)
+
+    def _interrupted(self, tmp_path, input_text="input", **kwargs):
+        out = tmp_path / "output.json"
+        write_json(out, {"metadata": {}, "results": [{"public_body_id": 1}]})
+        w = IncrementalWriter(out, "s", input_path=self._input(tmp_path, input_text), **kwargs)
+        w.append([{"public_body_id": 2}])
+        return out
+
+    def test_same_input_and_scope_continues(self, tmp_path):
+        out = self._interrupted(tmp_path)
+        w = IncrementalWriter(out, "s", input_path=tmp_path / "input.json")
+        assert w.processed_keys == {1, 2}
+
+    def test_force_starts_again(self, tmp_path):
+        out = self._interrupted(tmp_path)
+        w = IncrementalWriter(out, "s", input_path=tmp_path / "input.json", force=True)
+        assert w.processed_keys == set()
+        w.finalize()
+        assert self._results(out) == []
+
+    def test_changed_input_starts_again_and_keeps_stale_journal(self, tmp_path):
+        from lib.step_journal import read_journal
+        out = self._interrupted(tmp_path)
+        w = IncrementalWriter(out, "s", input_path=self._input(tmp_path, "new input"))
+        assert w.processed_keys == {1}
+        stale = tmp_path / "output.partial.stale.ndjson"
+        assert read_journal(stale)[1] == [{"public_body_id": 2}]
+
+    def test_changed_input_after_forced_run_ignores_old_output(self, tmp_path):
+        out = self._interrupted(tmp_path, force=True)
+        new_input = self._input(tmp_path, "new input")
+        w = IncrementalWriter(out, "s", input_path=new_input)
+        assert w.processed_keys == set()
+        # ... and still does after a second interruption.
+        w = IncrementalWriter(out, "s", input_path=new_input)
+        assert w.processed_keys == set()
+
+    def test_resumed_forced_run_still_ignores_old_output(self, tmp_path):
+        out = self._interrupted(tmp_path, force=True)
+        w = IncrementalWriter(out, "s", input_path=tmp_path / "input.json")
+        assert w.processed_keys == {2}
+
+    @pytest.mark.parametrize("scope", [{"target_public_body": 1}, {"target_key": 1}])
+    def test_scope_mismatch_stops(self, tmp_path, scope):
+        out = self._interrupted(tmp_path)
+        partial = tmp_path / "output.partial.ndjson"
+        before = partial.read_bytes()
+        with pytest.raises(ValueError, match="--force"):
+            IncrementalWriter(out, "s", input_path=tmp_path / "input.json", **scope)
+        assert partial.read_bytes() == before
+
+    def test_directory_input_resumes(self, tmp_path):
+        out = tmp_path / "output.json"
+        IncrementalWriter(out, "s", input_path=tmp_path).append([{"public_body_id": 1}])
+        assert IncrementalWriter(out, "s", input_path=tmp_path).processed_keys == {1}
+
+    def test_replaced_record_appears_once_after_resume(self, tmp_path):
+        out = tmp_path / "output.json"
+        write_json(out, {"metadata": {}, "results": [{"public_body_id": 1, "v": "old"}]})
+        w = IncrementalWriter(out, "s")
+        w.results = []
+        w.processed_keys.discard(1)
+        w.append([{"public_body_id": 1, "v": "new"}])
+        IncrementalWriter(out, "s").finalize()
+        assert self._results(out) == [{"public_body_id": 1, "v": "new"}]
+
+    def test_eviction_after_construction_survives_resume(self, tmp_path):
+        out = tmp_path / "output.json"
+        write_json(out, {"metadata": {}, "results": [{"public_body_id": 1}]})
+        w = IncrementalWriter(out, "s")
+        w._evict_keys({1})  # as resolve_website_urls does
+        w = IncrementalWriter(out, "s")
+        assert w.processed_keys == set()
+        w.finalize()
+        assert self._results(out) == []
+        assert read_json(tmp_path / "dirty_ids.json") == [1]
+
+    def test_crashed_dirty_run(self, tmp_path):
+        out = tmp_path / "output.json"
+        write_json(out, {"metadata": {}, "results": [
+            {"public_body_id": 1, "v": "old"}, {"public_body_id": 2, "v": "old"}]})
+        (tmp_path / "up").mkdir()
+        up = tmp_path / "up" / "dirty_ids.json"
+        write_json(up, [1, 2])
+        w = IncrementalWriter(out, "s", upstream_dirty_path=up)
+        w.append([{"public_body_id": 1, "v": "new"}])
+        w = IncrementalWriter(out, "s", upstream_dirty_path=up)
+        assert w.is_processed(1) and not w.is_processed(2)
+        w.finalize()
+        assert self._results(out) == [{"public_body_id": 1, "v": "new"}]
+        assert read_json(tmp_path / "dirty_ids.json") == [1, 2]
+        assert read_json(up) == []
+
+    def test_empty_append_writes_no_record(self, tmp_path):
+        from lib.step_journal import read_journal
+        w = IncrementalWriter(tmp_path / "output.json", "s")
+        w.append([])
+        assert read_journal(tmp_path / "output.partial.ndjson")[1] == []
+
+    def test_override_appears_once_after_resume(self, tmp_path):
+        out = tmp_path / "output.json"
+        override = tmp_path / "override.json"
+        record = {"public_body_id": 9, "overridden": True}
+        write_json(override, [record])
+        IncrementalWriter(out, "s", override_path=override).append([{"public_body_id": 1}])
+        IncrementalWriter(out, "s", override_path=override).finalize()
+        assert self._results(out) == [record, {"public_body_id": 1}]
+
+    def test_override_added_after_a_crash_wins(self, tmp_path):
+        out = tmp_path / "output.json"
+        override = tmp_path / "override.json"
+        IncrementalWriter(out, "s", override_path=override).append([{"public_body_id": 9}])
+        write_json(override, [{"public_body_id": 9, "overridden": True}])
+        IncrementalWriter(out, "s", override_path=override).finalize()
+        assert self._results(out) == [{"public_body_id": 9, "overridden": True}]
+
+    @pytest.mark.parametrize("survivor", ["output.partial.ndjson", "dirty_ids.json"])
+    def test_crash_inside_finalize_then_rerun(self, tmp_path, monkeypatch, survivor):
+        import lib.file_utils as fu
+        out = tmp_path / "output.json"
+        write_json(out, {"metadata": {}, "results": [{"public_body_id": 1, "v": "old"}]})
+        (tmp_path / "up").mkdir()
+        up = tmp_path / "up" / "dirty_ids.json"
+        write_json(up, [1])
+        w = IncrementalWriter(out, "s", upstream_dirty_path=up)
+        w.append([{"public_body_id": 1, "v": "new"}])
+
+        real_write, real_unlink = fu.write_json, Path.unlink
+
+        def die_on_write(path, data):
+            if Path(path) == tmp_path / survivor:
+                raise KeyboardInterrupt
+            real_write(path, data)
+
+        def die_on_unlink(self, *args, **kwargs):
+            if self.name == survivor:
+                raise KeyboardInterrupt
+            real_unlink(self, *args, **kwargs)
+
+        monkeypatch.setattr(fu, "write_json", die_on_write)
+        monkeypatch.setattr(Path, "unlink", die_on_unlink)
+        with pytest.raises(KeyboardInterrupt):
+            w.finalize()
+        monkeypatch.undo()
+
+        IncrementalWriter(out, "s", upstream_dirty_path=up).finalize()
+        assert self._results(out) == [{"public_body_id": 1, "v": "new"}]
+        assert read_json(tmp_path / "dirty_ids.json") == [1]
+        assert read_json(up) == []

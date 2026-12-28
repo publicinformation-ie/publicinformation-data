@@ -3,11 +3,14 @@ import fcntl
 import json
 import jsonschema
 import os
+import sys
 import tempfile
 import threading
 from datetime import datetime, timezone
 from pathlib import Path
 from urllib.parse import urlparse
+
+from lib.step_journal import Journal, Progress, fingerprint, partial_path, read_journal
 
 _append_error_locks: dict[str, threading.Lock] = {}
 _append_error_locks_meta = threading.Lock()
@@ -57,6 +60,10 @@ def write_json(path, data):
         raise
 
 
+# A journal line that records an eviction made after construction, not a record.
+_EVICTED = "__evicted_body_ids__"
+
+
 def read_dirty_ids(path) -> set[int]:
     """Read a dirty_ids.json file, validating it is a JSON list of integers.
 
@@ -96,10 +103,18 @@ class IncrementalWriter:
     Single-consumer invariant: each dirty_ids.json is drained by exactly one
     consumer (the next step, via upstream_dirty_path). Two readers of one file
     means the first to finalize drains it for both.
+
+    append() writes each record once, to <output stem>.partial.ndjson;
+    output.json is written only by finalize(). A later, unforced run with the
+    same input file and scope continues that partial file: previous output
+    minus what was evicted, with journalled records replacing those of the
+    same key. It does not evict again (a changed upstream always means a
+    changed input fingerprint).
     """
     def __init__(self, output_path, step_name, key_field="public_body_id",
                  force=False, override_path=None, upstream_dirty_path=None,
-                 target_public_body=None, target_key=None, record_completed_at=True):
+                 target_public_body=None, target_key=None, record_completed_at=True,
+                 input_path=None):
         # Steps whose output is committed pass False so an unchanged run
         # leaves a byte-identical file (a timestamp would change every run).
         self.record_completed_at = record_completed_at
@@ -110,9 +125,30 @@ class IncrementalWriter:
         self.processed_keys = set()
         self.dirty_body_ids = set()
         self._force = force
+        self._journal: Journal | None = None
+        self._override_keys: set = set()
 
-        if ((not force or target_public_body is not None or target_key is not None)
-                and self.output_path.exists()):
+        partial = partial_path(self.output_path)
+        input_fingerprint = fingerprint(Path(input_path) if input_path else None)
+        scope = [target_public_body, target_key]
+        # An unscoped forced run starts from nothing; a scoped one keeps the
+        # other records of the existing output.
+        base_empty = force and target_public_body is None and target_key is None
+        header, journalled, stale = None, [], False
+        if not force and partial.exists():
+            header, journalled = read_journal(partial)
+            if header["scope"] != scope:
+                raise ValueError(
+                    f"{partial} is from an interrupted run of a different scope "
+                    f"[public_body, key]={header['scope']}. Finish that run, or "
+                    f"pass --force to discard it."
+                )
+            base_empty = header["base"] == "empty"
+            if header["input"] != input_fingerprint:
+                header, journalled, stale = None, [], True
+        resuming = header is not None
+
+        if not base_empty and self.output_path.exists():
             try:
                 existing = read_json(self.output_path)
                 self.results = existing.get("results", [])
@@ -138,9 +174,6 @@ class IncrementalWriter:
                     f"body ID(s) (not evicted): "
                     f"{', '.join(str(k) for k in sorted(self.deferred_dirty_body_ids))}"
                 )
-            self._evict_keys({target_public_body})
-        else:
-            self._evict_keys(self._upstream_dirty_ids)
 
         # IDs this run takes responsibility for: they are removed from the
         # upstream file and added to our own at finalize(), even if we held
@@ -152,7 +185,33 @@ class IncrementalWriter:
         else:
             self._consumed_upstream_ids = set(self._upstream_dirty_ids)
 
-        if target_key is not None:
+        self._restored_dirty_ids: set = set()
+        journal_records = []
+        if header is not None:
+            # Restore what the interrupted run evicted and took responsibility for.
+            self._consumed_upstream_ids = set(header["consumed_body_ids"])
+            self._restored_dirty_ids = set(header["dirty_body_ids"])
+            evicted = set(header["evicted_body_ids"])
+            for record in journalled:
+                if _EVICTED in record:
+                    evicted.update(record[_EVICTED])
+                    self._restored_dirty_ids.update(record[_EVICTED])
+                else:
+                    journal_records.append(record)
+            replaced = {r[key_field] for r in journal_records if key_field in r}
+            self.results = [
+                r for r in self.results
+                if r.get("public_body_id") not in evicted
+                and not (key_field in r and r[key_field] in replaced)
+                and not (target_key is not None and r.get(key_field) == target_key)
+            ]
+            self.processed_keys = {r[key_field] for r in self.results if key_field in r}
+        else:
+            self._evict_keys({target_public_body} if target_public_body is not None
+                             else self._upstream_dirty_ids)
+            evicted = set(self.dirty_body_ids)
+
+        if header is None and target_key is not None:
             # Scoped re-run of one key_field value (e.g. --doc): drop that
             # record so it is recomputed, and keep every other record intact.
             # Mirrors _evict_keys but keys on key_field rather than
@@ -169,6 +228,40 @@ class IncrementalWriter:
         if override_path and Path(override_path).exists():
             self._load_overrides(Path(override_path))
 
+        if header is not None:
+            # An override added since the interruption beats the journal.
+            new_overrides = self._override_keys - set(header["override_keys"])
+            journal_records = [r for r in journal_records
+                               if r.get(key_field) not in new_overrides]
+            self.results.extend(journal_records)
+            self.processed_keys.update(
+                r[key_field] for r in journal_records if key_field in r)
+            print(f"Resuming an interrupted run: {len(journal_records)} "
+                  f"record(s) from {partial.name}")
+
+        # Nothing on disk changes until everything above has succeeded.
+        if stale:
+            os.replace(partial, partial.with_name(
+                f"{self.output_path.stem}.partial.stale.ndjson"))
+            print(f"Input changed since the interrupted run: starting again. "
+                  f"Its records are kept in {self.output_path.stem}.partial.stale.ndjson")
+        if resuming:
+            self._journal = Journal.reopen(partial)
+        else:
+            self._journal = Journal.create(partial, {
+                "version": 1,
+                "step": step_name,
+                "input": input_fingerprint,
+                "scope": scope,
+                "base": "empty" if base_empty else "output",
+                "evicted_body_ids": sorted(evicted),
+                "dirty_body_ids": sorted(self.dirty_body_ids),
+                "consumed_body_ids": sorted(self._consumed_upstream_ids),
+                "override_keys": sorted(self._override_keys, key=str),
+            })
+        self._progress = Progress(sys.stderr)
+        self._items_done = 0
+
     def _evict_keys(self, body_ids: set):
         """Remove all records whose public_body_id is in body_ids from
         self.results, drop their keys from processed_keys, and mark them
@@ -184,6 +277,8 @@ class IncrementalWriter:
         self.results = [r for r in self.results if r.get("public_body_id") not in body_ids]
         self.processed_keys -= evicted_keys
         self.dirty_body_ids.update(evicted_body_ids)
+        if self._journal is not None:
+            self._journal.append([{_EVICTED: sorted(evicted_body_ids)}])
         print(
             f"Dirty: evicted {len(to_evict)} record(s) for "
             f"{len(evicted_body_ids)} body ID(s): "
@@ -242,6 +337,7 @@ class IncrementalWriter:
                 evicted_keys.add(key)
             self.results.append(record)
             self.processed_keys.add(key)
+            self._override_keys.add(key)
             loaded_ids.append(key)
 
         if loaded_ids:
@@ -254,15 +350,20 @@ class IncrementalWriter:
         return key in self.processed_keys
 
     def append(self, items: list):
+        self._journal.append(items)
         self.results.extend(items)
         for item in items:
             if self.key_field in item:
                 self.processed_keys.add(item[self.key_field])
-        write_json(
-            self.output_path,
-            {"metadata": {"step": self.step_name}, "results": self.results},
-        )
-        print(".", end="", flush=True)
+        self._items_done += 1
+        self._progress.items(self._items_done)
+        if not self._progress.tty:  # dots would break up the progress line
+            print(".", end="", flush=True)
+
+    def discard(self) -> None:
+        """Drop the partial file without writing output.json."""
+        self._journal.close()
+        partial_path(self.output_path).unlink(missing_ok=True)
 
     def finalize(self) -> int:
         # Single-consumer invariant: each dirty_ids.json is drained by exactly
@@ -271,6 +372,7 @@ class IncrementalWriter:
         own_path = self.output_path.parent / "dirty_ids.json"
         # Validate before any write so a corrupt file never gets overwritten.
         previous_own = read_dirty_ids(own_path) if own_path.exists() else set()
+        previous_own |= self._restored_dirty_ids
         metadata = {"step": self.step_name}
         if self.record_completed_at:
             metadata["completed_at"] = datetime.now(timezone.utc).isoformat()
@@ -290,6 +392,10 @@ class IncrementalWriter:
                 f"this step as up to date; drain them with: "
                 f"process.py --from {self.step_name} --stop-on-error"
             )
+        # Last: until here a rerun resumes and writes the same files again.
+        self._journal.close()
+        partial_path(self.output_path).unlink(missing_ok=True)
+        self._progress.done()
         print()
         return len(self.results)
 
