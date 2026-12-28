@@ -14,8 +14,10 @@ def test_scoped_run_keeps_other_bodies_errors(tmp_path, monkeypatch, make_writer
     ]))
     monkeypatch.setattr(process_mod, "_fetch_one",
                         lambda item: (item["public_body_id"], item["minutes_page_url"], [], [], None))
+    writer = make_writer(STEP_NAME, force=False)
     process({"results": [{"public_body_id": 1716,
                           "minutes_page_url": "https://www.sligococo.ie/YourCouncil/CountyCouncil/Minutes/Minutes2026/"}]},
-            tmp_path, make_writer(STEP_NAME))
+            tmp_path, writer)
+    writer.finalize()
     errors = read_json(tmp_path / "errors.json")
     assert [e["error_type"] for e in errors] == ["Keep"]

@@ -10,7 +10,9 @@ from datetime import datetime, timezone
 from pathlib import Path
 from urllib.parse import urlparse
 
-from lib.step_journal import Journal, Progress, fingerprint, partial_path, read_journal
+from lib.step_journal import (ERRORS_PARTIAL, FOLDED, RESUMED, Journal, Progress,
+                              fingerprint, partial_path, read_errors_since,
+                              read_journal, unfolded_errors)
 
 _append_error_locks: dict[str, threading.Lock] = {}
 _append_error_locks_meta = threading.Lock()
@@ -245,6 +247,24 @@ class IncrementalWriter:
                 f"{self.output_path.stem}.partial.stale.ndjson"))
             print(f"Input changed since the interrupted run: starting again. "
                   f"Its records are kept in {self.output_path.stem}.partial.stale.ndjson")
+        errors_partial = self.output_path.parent / ERRORS_PARTIAL
+        if base_empty and not resuming:
+            # An unscoped forced run redoes everything: old errors go.
+            errors_partial.unlink(missing_ok=True)
+            errors_path = self.output_path.parent / "errors.json"
+            if errors_path.exists():
+                write_json(errors_path, [])
+        elif not resuming:
+            # Left by an abandoned run: keep those errors.
+            _fold_errors(self.output_path.parent)
+            errors_partial.unlink(missing_ok=True)
+        if resuming and errors_partial.exists():
+            journal = Journal.reopen(errors_partial)
+            journal.append([RESUMED])
+        else:
+            journal = Journal.create(errors_partial, {"version": 1, "step": step_name})
+        journal.close()
+        self._errors_offset = errors_partial.stat().st_size
         if resuming:
             self._journal = Journal.reopen(partial)
         else:
@@ -350,20 +370,38 @@ class IncrementalWriter:
         return key in self.processed_keys
 
     def append(self, items: list):
+        assert self._journal is not None
         self._journal.append(items)
         self.results.extend(items)
         for item in items:
             if self.key_field in item:
                 self.processed_keys.add(item[self.key_field])
         self._items_done += 1
+        self._report_errors()
         self._progress.items(self._items_done)
         if not self._progress.tty:  # dots would break up the progress line
             print(".", end="", flush=True)
 
+    def _report_errors(self) -> None:
+        # Read from the file, so errors from worker processes show too.
+        errors, self._errors_offset = read_errors_since(
+            self.output_path.parent / ERRORS_PARTIAL, self._errors_offset)
+        for error in errors:
+            self._progress.error(error)
+
     def discard(self) -> None:
-        """Drop the partial file without writing output.json."""
+        """Write errors.json and drop the partial files, without writing
+        output.json."""
+        self._close_journals()
+
+    def _close_journals(self) -> None:
+        self._report_errors()
+        _fold_errors(self.output_path.parent)
+        # Removed only once everything is written: until then a rerun resumes.
+        assert self._journal is not None
         self._journal.close()
         partial_path(self.output_path).unlink(missing_ok=True)
+        (self.output_path.parent / ERRORS_PARTIAL).unlink(missing_ok=True)
 
     def finalize(self) -> int:
         # Single-consumer invariant: each dirty_ids.json is drained by exactly
@@ -392,9 +430,7 @@ class IncrementalWriter:
                 f"this step as up to date; drain them with: "
                 f"process.py --from {self.step_name} --stop-on-error"
             )
-        # Last: until here a rerun resumes and writes the same files again.
-        self._journal.close()
-        partial_path(self.output_path).unlink(missing_ok=True)
+        self._close_journals()
         self._progress.done()
         print()
         return len(self.results)
@@ -470,29 +506,54 @@ def _sanitize_error(error_dict):
     }
 
 
-def append_error(step_dir, error_dict):
+def _read_errors(errors_path):
+    try:
+        return read_json(errors_path)
+    except (FileNotFoundError, json.JSONDecodeError):
+        return []
+
+
+def _add_errors(step_dir, errors):
+    """Journal the errors while a step has errors.partial.ndjson open, else
+    rewrite errors.json. The file's presence is the signal, so this works from
+    worker processes."""
     errors_path = Path(step_dir) / "errors.json"
+    partial = Path(step_dir) / ERRORS_PARTIAL
     with _errors_file_lock(errors_path):
-        try:
-            errors = read_json(errors_path)
-        except (FileNotFoundError, json.JSONDecodeError):
-            errors = []
-        errors.append(_sanitize_error(error_dict))
-        write_json(errors_path, errors)
+        if partial.exists():
+            journal = Journal.reopen(partial)
+            journal.append(errors)
+            journal.close()
+        else:
+            write_json(errors_path, _read_errors(errors_path) + errors)
+
+
+def _fold_errors(step_dir):
+    """Add errors.partial.ndjson to errors.json. The caller removes it."""
+    errors_path = Path(step_dir) / "errors.json"
+    partial = Path(step_dir) / ERRORS_PARTIAL
+    if not partial.exists():
+        return
+    with _errors_file_lock(errors_path):
+        journal = Journal.reopen(partial)
+        existing = _read_errors(errors_path)
+        new = unfolded_errors(read_journal(partial)[1], existing)
+        if new:
+            # Marked first: if we die after the write, a rerun skips these.
+            journal.append([FOLDED])
+            write_json(errors_path, existing + new)
+        journal.close()
+
+
+def append_error(step_dir, error_dict):
+    _add_errors(step_dir, [_sanitize_error(error_dict)])
 
 
 def append_errors(step_dir, error_list):
     """Batch-append multiple errors in a single read/write cycle."""
     if not error_list:
         return
-    errors_path = Path(step_dir) / "errors.json"
-    with _errors_file_lock(errors_path):
-        try:
-            errors = read_json(errors_path)
-        except (FileNotFoundError, json.JSONDecodeError):
-            errors = []
-        errors.extend(_sanitize_error(e) for e in error_list)
-        write_json(errors_path, errors)
+    _add_errors(step_dir, [_sanitize_error(e) for e in error_list])
 
 
 def errors_outside_bodies(errors_path, body_ids):

@@ -49,6 +49,7 @@ def test_fetch_failure_id_appears_in_errors(tmp_path):
 
     with patch("steps.resolve_website_urls.process.fetch", side_effect=Exception("timeout")):
         process({"public_bodies": [_make_body(99, "Failing Body", url="http://example.com")]}, tmp_path, writer)
+    writer.finalize()
 
     errors = json.loads((tmp_path / "errors.json").read_text())
     assert len(errors) == 1

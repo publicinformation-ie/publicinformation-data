@@ -935,3 +935,166 @@ class TestIncrementalWriterJournal:
         assert self._results(out) == [{"public_body_id": 1, "v": "new"}]
         assert read_json(tmp_path / "dirty_ids.json") == [1]
         assert read_json(up) == []
+
+
+def _error(message, step="s", timestamp="t"):
+    return {"step": step, "timestamp": timestamp, "error_type": "Boom",
+            "error_message": message, "context": {}}
+
+
+class TestErrorJournal:
+    def _messages(self, tmp_path):
+        return [e["error_message"] for e in read_json(tmp_path / "errors.json")]
+
+    def test_errors_json_written_once_at_the_end(self, tmp_path, monkeypatch):
+        import lib.file_utils as fu
+        written = []
+        real = fu.write_json
+        monkeypatch.setattr(fu, "write_json",
+                            lambda p, d: (written.append(Path(p).name), real(p, d)))
+        w = IncrementalWriter(tmp_path / "output.json", "s")
+        for i in range(100):
+            append_error(tmp_path, _error(str(i)))
+        assert not (tmp_path / "errors.json").exists()
+        w.finalize()
+        assert written.count("errors.json") == 1
+        assert self._messages(tmp_path) == [str(i) for i in range(100)]
+        assert not (tmp_path / "errors.partial.ndjson").exists()
+
+    def test_batch_errors_are_journalled(self, tmp_path):
+        from lib.file_utils import append_errors
+        w = IncrementalWriter(tmp_path / "output.json", "s")
+        append_errors(tmp_path, [_error("a"), _error("b")])
+        assert not (tmp_path / "errors.json").exists()
+        w.finalize()
+        assert self._messages(tmp_path) == ["a", "b"]
+
+    def test_without_an_open_writer_errors_json_updates_at_once(self, tmp_path):
+        IncrementalWriter(tmp_path / "output.json", "s").finalize()
+        append_error(tmp_path, _error("a"))
+        assert self._messages(tmp_path) == ["a"]
+
+    def test_clean_run_creates_no_errors_json(self, tmp_path):
+        IncrementalWriter(tmp_path / "output.json", "s").finalize()
+        assert not (tmp_path / "errors.json").exists()
+
+    def test_errors_from_worker_processes(self, tmp_path):
+        import os
+        import subprocess
+
+        w = IncrementalWriter(tmp_path / "output.json", "s")
+        env = {**os.environ, "PYTHONPATH": os.pathsep.join(sys.path)}
+        procs = [subprocess.Popen(
+            [sys.executable, "-c", _APPEND_WORKER, str(tmp_path), str(n), "40"], env=env)
+            for n in range(4)]
+        for p in procs:
+            assert p.wait(timeout=60) == 0
+        w.append([])
+        w.finalize()
+        assert len(read_json(tmp_path / "errors.json")) == 160
+
+    def test_crash_and_resume_keeps_errors_without_repeats(self, tmp_path):
+        out = tmp_path / "output.json"
+        write_json(tmp_path / "errors.json", [_error("earlier")])
+        IncrementalWriter(out, "s")
+        append_error(tmp_path, _error("item-a", timestamp="t1"))
+        append_error(tmp_path, _error("item-b", timestamp="t1"))
+        w = IncrementalWriter(out, "s")
+        append_error(tmp_path, _error("item-b", timestamp="t2"))  # redone
+        w.finalize()
+        assert self._messages(tmp_path) == ["earlier", "item-a", "item-b"]
+
+    def test_normal_run_keeps_repeated_errors(self, tmp_path):
+        w = IncrementalWriter(tmp_path / "output.json", "s")
+        append_error(tmp_path, _error("a", timestamp="t1"))
+        append_error(tmp_path, _error("a", timestamp="t2"))
+        w.finalize()
+        assert self._messages(tmp_path) == ["a", "a"]
+
+    def test_unscoped_force_clears_earlier_errors(self, tmp_path):
+        write_json(tmp_path / "errors.json", [_error("old")])
+        IncrementalWriter(tmp_path / "output.json", "s")
+        append_error(tmp_path, _error("interrupted"))
+        IncrementalWriter(tmp_path / "output.json", "s", force=True).finalize()
+        assert read_json(tmp_path / "errors.json") == []
+
+    @pytest.mark.parametrize("kwargs", [{}, {"force": True, "target_public_body": 1}])
+    def test_scoped_or_ordinary_run_keeps_earlier_errors(self, tmp_path, kwargs):
+        write_json(tmp_path / "errors.json", [_error("old")])
+        w = IncrementalWriter(tmp_path / "output.json", "s", **kwargs)
+        append_error(tmp_path, _error("new"))
+        w.finalize()
+        assert self._messages(tmp_path) == ["old", "new"]
+
+    def test_changed_input_keeps_the_abandoned_runs_errors(self, tmp_path):
+        source = tmp_path / "input.json"
+        source.write_text("one")
+        IncrementalWriter(tmp_path / "output.json", "s", input_path=source)
+        append_error(tmp_path, _error("abandoned"))
+        source.write_text("three")
+        w = IncrementalWriter(tmp_path / "output.json", "s", input_path=source)
+        assert self._messages(tmp_path) == ["abandoned"]
+        w.finalize()
+        assert self._messages(tmp_path) == ["abandoned"]
+
+    def test_discard_keeps_errors_and_no_partial_files(self, tmp_path):
+        w = IncrementalWriter(tmp_path / "output.retry.tmp.json", "s", force=True)
+        w.append([{"public_body_id": 1}])
+        append_error(tmp_path, _error("a"))
+        w.discard()
+        assert self._messages(tmp_path) == ["a"]
+        assert not list(tmp_path.glob("*.ndjson"))
+        assert not (tmp_path / "output.retry.tmp.json").exists()
+
+    @pytest.mark.parametrize("survivor", ["output.partial.ndjson", "errors.partial.ndjson"])
+    def test_crash_inside_finalize_does_not_duplicate_errors(
+            self, tmp_path, monkeypatch, survivor):
+        out = tmp_path / "output.json"
+        w = IncrementalWriter(out, "s")
+        append_error(tmp_path, _error("a"))
+        w.append([{"public_body_id": 1}])
+        real_unlink = Path.unlink
+
+        def die(self, *args, **kwargs):
+            if self.name == survivor:
+                raise KeyboardInterrupt
+            real_unlink(self, *args, **kwargs)
+
+        monkeypatch.setattr(Path, "unlink", die)
+        with pytest.raises(KeyboardInterrupt):
+            w.finalize()
+        monkeypatch.undo()
+        w = IncrementalWriter(out, "s")
+        append_error(tmp_path, _error("b"))
+        w.finalize()
+        assert self._messages(tmp_path) == ["a", "b"]
+        assert not list(tmp_path.glob("*.ndjson"))
+
+    def test_step_that_clears_errors_json_on_rerun_keeps_journalled_errors(
+            self, tmp_path, monkeypatch):
+        import lib.file_utils as fu
+        out = tmp_path / "output.json"
+        w = IncrementalWriter(out, "s")
+        append_error(tmp_path, _error("a"))
+        real_unlink = Path.unlink
+
+        def die(self, *args, **kwargs):
+            if self.name == "output.partial.ndjson":
+                raise KeyboardInterrupt
+            real_unlink(self, *args, **kwargs)
+
+        monkeypatch.setattr(Path, "unlink", die)
+        with pytest.raises(KeyboardInterrupt):
+            w.finalize()
+        monkeypatch.undo()
+        w = IncrementalWriter(out, "s")
+        write_json(tmp_path / "errors.json", [])  # many steps do this on entry
+        w.finalize()
+        assert self._messages(tmp_path) == ["a"]
+
+    def test_errors_are_printed_as_the_step_runs(self, tmp_path, capsys):
+        w = IncrementalWriter(tmp_path / "output.json", "s")
+        append_error(tmp_path, {**_error("visible"), "context": {"name": "SECRET"}})
+        w.append([])
+        err = capsys.readouterr().err
+        assert "Boom: visible" in err and "SECRET" not in err

@@ -264,6 +264,7 @@ def test_process_logs_exclusions_to_errors_json(tmp_path, make_writer):
             "public_body_id": 1876, "municipal_district": None,
             "minutes_page_url": "https://www.wicklow.ie/minutes",
             "source_method": "crawl"}]}, tmp_path, writer)
+        writer.finalize()
     assert writer.results == []
     errors = json.loads((tmp_path / "errors.json").read_text())
     assert len(errors) == 1

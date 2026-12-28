@@ -69,6 +69,7 @@ def test_body_not_found_goes_to_errors_json(tmp_path, make_writer, monkeypatch):
     )
     writer = make_writer(STEP)
     process(CRAWL_OUTPUT, tmp_path, writer, crawl_errors=CRAWL_ERRORS)
+    writer.finalize()
     assert all(r["public_body_id"] != 1002 for r in writer.results)
     errors = json.loads((tmp_path / "errors.json").read_text())
     assert any(e["context"]["public_body_id"] == 1002 for e in errors)

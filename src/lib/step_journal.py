@@ -14,6 +14,10 @@ from collections import Counter
 from pathlib import Path
 
 ERROR_PRINT_LIMIT = 5
+ERRORS_PARTIAL = "errors.partial.ndjson"
+# Control lines in the errors journal; every other line is an error.
+RESUMED = {"__resumed__": True}
+FOLDED = {"__folded__": True}
 
 
 def partial_path(output_path: Path) -> Path:
@@ -92,6 +96,57 @@ def read_journal(path: Path) -> tuple[dict, list[dict]]:
     if not parsed:
         raise ValueError(f"Unreadable journal {path}: line 1")
     return parsed[0], parsed[1:]
+
+
+def _key(error: dict, ignore: tuple = ()) -> str:
+    return json.dumps({k: v for k, v in error.items() if k not in ignore},
+                      sort_keys=True, ensure_ascii=False)
+
+
+def unfolded_errors(entries: list[dict], existing: list) -> list[dict]:
+    """The journalled errors that still need adding to errors.json.
+
+    After a resume, an error repeating one journalled before it (same apart
+    from the timestamp) is dropped: the item was redone. If a previous
+    finalize() got as far as writing errors.json, the errors it wrote are
+    skipped."""
+    kept: list[dict] = []
+    before_fold = 0
+    all_kept: Counter = Counter()
+    repeatable: Counter = Counter()
+    for entry in entries:
+        if entry == FOLDED:
+            before_fold = len(kept)
+        elif entry == RESUMED:
+            repeatable = Counter(all_kept)
+        else:
+            key = _key(entry, ignore=("timestamp",))
+            if repeatable[key]:
+                repeatable[key] -= 1
+                continue
+            kept.append(entry)
+            all_kept[key] += 1
+    written = Counter(_key(e) for e in existing if isinstance(e, dict))
+    remaining = []
+    for error in kept[:before_fold]:
+        key = _key(error)
+        if written[key]:
+            written[key] -= 1
+        else:
+            remaining.append(error)
+    return remaining + kept[before_fold:]
+
+
+def read_errors_since(path: Path, offset: int) -> tuple[list[dict], int]:
+    """Errors in complete lines after offset, and the new offset."""
+    if not Path(path).exists():
+        return [], offset
+    with open(path, "rb") as f:
+        f.seek(offset)
+        chunk = f.read()
+    end = chunk.rfind(b"\n") + 1
+    entries = [json.loads(line) for line in chunk[:end].split(b"\n")[:-1]]
+    return [e for e in entries if e not in (RESUMED, FOLDED)], offset + end
 
 
 class Progress:

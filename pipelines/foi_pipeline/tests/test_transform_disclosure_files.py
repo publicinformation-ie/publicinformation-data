@@ -1016,6 +1016,7 @@ def test_process_pdf_no_tables_logs_error_and_skips_record(requests_mock, tmp_pa
     requests_mock.get(PDF_URL, content=pdf_bytes)
     writer = make_writer(STEP_NAME, key_field="file_url")
     process(PDF_INPUT, tmp_path, writer)
+    writer.finalize()
     assert writer.results == []
     errors = json.loads((tmp_path / "errors.json").read_text())
     assert len(errors) == 1
@@ -1027,6 +1028,7 @@ def test_process_pdf_corrupt_logs_error_and_skips_record(requests_mock, tmp_path
     requests_mock.get(PDF_URL, content=b"not a valid pdf")
     writer = make_writer(STEP_NAME, key_field="file_url")
     process(PDF_INPUT, tmp_path, writer)
+    writer.finalize()
     assert writer.results == []
     errors = json.loads((tmp_path / "errors.json").read_text())
     assert len(errors) == 1
@@ -1106,6 +1108,7 @@ def test_process_download_failure_logs_error(requests_mock, tmp_path, make_write
                       exc=req.exceptions.ConnectionError("timeout"))
     writer = make_writer(STEP_NAME, key_field="file_url")
     process(XLSX_INPUT, tmp_path, writer)
+    writer.finalize()
     assert writer.results == []  # no record written
     errors = json.loads((tmp_path / "errors.json").read_text())
     assert len(errors) == 1
@@ -1117,6 +1120,7 @@ def test_process_parse_failure_logs_error(requests_mock, tmp_path, make_writer):
     requests_mock.get("https://assets.gov.ie/log.xlsx", content=b"not-a-valid-xlsx")
     writer = make_writer(STEP_NAME, key_field="file_url")
     process(XLSX_INPUT, tmp_path, writer)
+    writer.finalize()
     assert writer.results == []
     errors = json.loads((tmp_path / "errors.json").read_text())
     assert len(errors) == 1
@@ -1132,6 +1136,7 @@ def test_errors_persist_across_process_calls(requests_mock, tmp_path, make_write
                       exc=req.exceptions.ConnectionError("timeout"))
     writer = make_writer(STEP_NAME, key_field="file_url")
     process(XLSX_INPUT, tmp_path, writer)
+    writer.finalize()
 
     errors_after_first = json.loads((tmp_path / "errors.json").read_text())
     assert len(errors_after_first) == 1
@@ -1143,8 +1148,9 @@ def test_errors_persist_across_process_calls(requests_mock, tmp_path, make_write
     }
     requests_mock.get("https://assets.gov.ie/other.xlsx",
                       exc=req.exceptions.ConnectionError("timeout2"))
-    writer2 = make_writer(STEP_NAME, key_field="file_url")
+    writer2 = make_writer(STEP_NAME, key_field="file_url", force=False)
     process(second_input, tmp_path, writer2)
+    writer2.finalize()
 
     errors_after_second = json.loads((tmp_path / "errors.json").read_text())
     assert len(errors_after_second) == 2, (

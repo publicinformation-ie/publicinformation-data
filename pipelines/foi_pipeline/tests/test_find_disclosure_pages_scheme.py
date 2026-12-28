@@ -20,6 +20,7 @@ def run(tmp_path, make_writer):
         writer = make_writer(STEP_NAME)
         process({"results": [{"public_body_id": 1, "name": "Body", "foi_page_url": FOI}]},
                 tmp_path, writer)
+        writer.finalize()
         errors = json.loads((tmp_path / "errors.json").read_text())
         return next(r for r in writer.results if r["public_body_id"] == 1), errors
     return _run
