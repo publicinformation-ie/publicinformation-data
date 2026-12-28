@@ -1,4 +1,5 @@
 """Status normalization mapping for FOI decision status values."""
+import functools
 import re
 from typing import Optional
 
@@ -209,17 +210,19 @@ def canonicalize_status(status: str | None) -> Optional[str]:
     If every existing lookup fails, the lookup is repeated once on the value with
     surrounding punctuation removed, so values that resolved before resolve identically.
     """
-    if isinstance(status, str):
-        # 'P a r t G r a n t e d': letter-spaced text from PDFs
-        status = re.sub(r'\b(?:[A-Za-z] ){3,}[A-Za-z]\b', lambda m: m[0].replace(' ', ''), status)
+    if not isinstance(status, str):
+        return None  # also: a list cell cannot be a cache key
+    # 'P a r t G r a n t e d': letter-spaced text from PDFs
+    status = re.sub(r'\b(?:[A-Za-z] ){3,}[A-Za-z]\b', lambda m: m[0].replace(' ', ''), status)
     result = _canonicalize_status_once(status)
-    if result is None and isinstance(status, str) and status.strip():
+    if result is None and status.strip():
         stripped = strip_value_punctuation(status)
         if stripped:
             result = _canonicalize_status_once(stripped)
     return result
 
 
+@functools.lru_cache(maxsize=None)
 def _canonicalize_status_once(status: str | None) -> Optional[str]:
     if not status or not isinstance(status, str) or not status.strip():
         return None

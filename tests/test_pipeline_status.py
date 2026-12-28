@@ -4,7 +4,9 @@ from pathlib import Path
 
 import pytest
 
+from lib.file_utils import IncrementalWriter
 from scripts.pipeline_status import (
+    interrupted_run,
     Command,
     PipelineReport,
     main,
@@ -490,3 +492,109 @@ def test_load_config_rejects_bad_slow_steps(tmp_path, slow):
     p = make_pipeline(tmp_path, "x_pipeline", {"steps": ["a"], "slow_steps": slow})
     with pytest.raises(PipelineDataError):
         load_config(p)
+
+
+# ---------- interrupted steps ----------
+
+def interrupt(p: Path, name: str) -> None:
+    d = step_dir(p, name)
+    d.mkdir(parents=True, exist_ok=True)
+    (d / "output.partial.ndjson").write_text(
+        '{"scope": [null, null], "base": "empty", "forced": true}\n')
+
+
+def test_partial_state_beats_ok_and_never(tmp_path):
+    p = make_pipeline(tmp_path, "x_pipeline", {"steps": ["a", "b", "c"]})
+    write_output(tmp_path, step_dir(p, "a"), T0)
+    write_output(tmp_path, step_dir(p, "b"), T0 + 10)
+    interrupt(p, "b")
+    interrupt(p, "c")
+    assert [s.state for s in states(tmp_path, p)] == ["ok", "partial", "partial"]
+
+
+def test_partial_step_is_finished_first_then_the_rest_forced(tmp_path, capsys):
+    p = build(
+        tmp_path, list("abcd"),
+        {"a": T0, "b": T0 + 10, "c": T0 + 20, "d": T0 + 30},
+        paid_steps={"b": ["llm"], "d": ["apify"]},
+    )
+    interrupt(p, "b")
+    r = build_report(tmp_path, p)
+    assert r.status == "needs_run"
+    assert r.run_start == "b"
+    assert r.window == ["b", "c", "d"]
+    assert r.commands == [
+        Command(BASE + " --from b --to b", ["b"]),
+        Command(BASE + " --from c --force", ["d"]),
+    ]
+    main(["--pipeline", "x"], repo_root=tmp_path)
+    out = capsys.readouterr().out
+    assert "--from b --to b  # PAID: b (llm)" in out
+    assert "--from c --force  # PAID: d (apify)" in out
+
+
+def test_partial_last_step_has_one_command(tmp_path):
+    p = build(tmp_path, list("ab"), {"a": T0, "b": T0 + 10})
+    interrupt(p, "b")
+    assert build_report(tmp_path, p).commands == [Command(BASE + " --from b --to b", [])]
+
+
+def test_partial_step_takes_priority_over_an_earlier_one(tmp_path):
+    # The normal command would run on through the partial step without --force.
+    p = build(tmp_path, list("abc"), {"a": T0 + 20, "b": T0 + 10, "c": T0 + 30})
+    interrupt(p, "c")
+    r = build_report(tmp_path, p)
+    assert r.run_start == "c"
+    assert r.window == ["c"]
+    assert r.commands == [Command(BASE + " --from c --to c", [])]
+
+
+def header(p: Path, name: str, scope, base="output", forced=False) -> None:
+    d = step_dir(p, name)
+    d.mkdir(parents=True, exist_ok=True)
+    (d / "output.partial.ndjson").write_text(json.dumps(
+        {"version": 1, "scope": scope, "base": base, "forced": forced}) + "\nnot read\n")
+
+
+def recovery(tmp_path, scope, **kwargs):
+    p = build(tmp_path, list("abc"), {"a": T0, "b": T0 + 10, "c": T0 + 20},
+              paid_steps={"c": ["llm"]})
+    header(p, "b", scope, **kwargs)
+    return [(c.command.removeprefix(BASE), c.paid_steps)
+            for c in build_report(tmp_path, p).commands]
+
+
+@pytest.mark.parametrize("scope,kwargs,finish,rest", [
+    ([None, None], {}, "", " --from c"),
+    ([None, None], {"base": "empty", "forced": True}, "", " --from c --force"),
+    ([None, None], {"forced": True}, "", " --from c --force"),
+    ([42, None], {}, " --public-body 42", " --from c --public-body 42"),
+    ([None, "a-plan"], {}, " --doc a-plan", " --from c --force --doc a-plan"),
+])
+def test_recovery_follows_the_interrupted_run(tmp_path, scope, kwargs, finish, rest):
+    assert recovery(tmp_path, scope, **kwargs) == [
+        (" --from b --to b" + finish, []), (rest, ["c"])]
+
+
+@pytest.mark.parametrize("first_line", ["not json\n", "{}\n", "", '{"scope": 1}\n'])
+def test_unreadable_partial_header_suggests_nothing(tmp_path, capsys, first_line):
+    p = build(tmp_path, list("ab"), {"a": T0, "b": T0 + 10}, paid_steps={"b": ["llm"]})
+    interrupt(p, "b")
+    (step_dir(p, "b") / "output.partial.ndjson").write_text(first_line)
+    r = build_report(tmp_path, p)
+    assert r.status == "needs_run"
+    assert r.commands == []
+    assert "unreadable" in r.note and "b" in r.note
+    main([], repo_root=tmp_path)
+    assert "unreadable" in capsys.readouterr().out
+
+
+@pytest.mark.parametrize("kwargs,expected", [
+    ({}, ("", False)),
+    ({"force": True}, ("", True)),
+    ({"force": True, "target_public_body": 42}, (" --public-body 42", False)),
+    ({"force": True, "target_key": "a-plan.2026"}, (" --doc a-plan.2026", False)),
+])
+def test_interrupted_run_reads_the_writers_own_header(tmp_path, kwargs, expected):
+    IncrementalWriter(tmp_path / "output.json", "s", **kwargs)
+    assert interrupted_run(tmp_path / "output.json") == expected

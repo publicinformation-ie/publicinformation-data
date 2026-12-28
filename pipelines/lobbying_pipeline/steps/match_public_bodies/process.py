@@ -60,7 +60,8 @@ def main():
         sys.exit(1)
     candidates = load_candidates(candidates_path)
 
-    writer = IncrementalWriter(output_path, STEP_NAME, key_field="lobbyingie_id", force=args.force)
+    writer = IncrementalWriter(output_path, STEP_NAME, key_field="lobbyingie_id", force=args.force,
+        input_path=args.input)
 
     if writer.processed_keys:
         print(f"Resuming: {len(writer.processed_keys)} already done, skipping...")

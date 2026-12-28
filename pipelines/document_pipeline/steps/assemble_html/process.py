@@ -743,7 +743,7 @@ def main():
     documents = load_documents()
     writer = IncrementalWriter(output_path, STEP_NAME, key_field="doc_slug",
                                force=args.force, target_key=args.doc,
-                               record_completed_at=False)
+                               record_completed_at=False, input_path=args.input)
     process(sorted(extracts), converts=converts, structures=_index(results("detect_structure")),
             extracts=extracts, detect=_index(results("detect_graphic_pages")),
             rasterised=_index(results("rasterise_graphic_pages"), "doc_id"),

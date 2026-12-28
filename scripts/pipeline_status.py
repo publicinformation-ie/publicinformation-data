@@ -2,13 +2,15 @@
 
 Usage: uv run python scripts/pipeline_status.py [--pipeline NAME] [--json]
 
-Never imports or runs a step. Only stats output.json; reads pipeline.json,
+Never imports or runs a step. Only stats output.json and its partial file
+(present while a step is unfinished); reads pipeline.json,
 pipeline-status.json and errors.json.
 """
 from __future__ import annotations
 
 import argparse
 import json
+import re
 import sys
 from dataclasses import dataclass, field
 from datetime import datetime
@@ -140,6 +142,8 @@ def read_steps(repo_root: Path, pipeline_dir: Path, config: dict) -> list[StepIn
         upstream = name.startswith("/")
         if upstream:
             state = "upstream"
+        elif out.with_name("output.partial.ndjson").exists():
+            state = "partial"  # interrupted (or running now)
         elif not out.exists():
             state = "never"
         else:
@@ -179,7 +183,8 @@ def run_window(steps: list[StepInfo], from_step: str | None = None) -> list[str]
     for i, s in enumerate(steps):
         if i < start or s.state == "upstream":
             continue
-        if s.name == from_step or s.state in ("never", "stale", "always") or s.input in will_run:
+        if (s.name == from_step or s.state in ("never", "stale", "partial", "always")
+                or s.input in will_run):
             will_run.add(s.name)
     return [s.name for s in steps if s.name in will_run]
 
@@ -230,6 +235,55 @@ def suggest_commands(
     return [Command(f"{base} --to {before}", []), Command(base, paid_in, slow_in)]
 
 
+def interrupted_run(output: Path) -> tuple[str, bool] | None:
+    """(scope flags, whether it was an unscoped forced run) from the header of a
+    partial file; None if unreadable. Only the first line is read."""
+    try:
+        with open(output.with_name("output.partial.ndjson"), "rb") as f:
+            header = json.loads(f.readline())
+        body, key = header["scope"]
+        forced = header["base"] == "empty" or header.get("forced") is True
+    except (OSError, ValueError, KeyError, TypeError):
+        return None
+    if body is not None and type(body) is not int:
+        return None
+    if key is not None and not (isinstance(key, str) and re.fullmatch(r"[\w.-]+", key)):
+        return None
+    flags = "" if body is None else f" --public-body {body}"
+    if key is not None:
+        flags += f" --doc {key}"
+    return flags, forced
+
+
+def recovery_commands(dir_name: str, steps: list[StepInfo], name: str,
+                      scope: str, forced: bool) -> list[Command]:
+    """Finish an interrupted step without --force, so its finished items are
+    kept, then run the later steps. After an unscoped forced run they are forced
+    too: it marks nothing dirty, so unforced they would keep old results. A
+    --doc run always needs --force downstream."""
+    base = f"uv run python pipelines/{dir_name}/process.py pipelines/{dir_name} --stop-on-error"
+
+    def command(flags: str, window: list[str]) -> Command:
+        in_window = set(window)
+        return Command(
+            f"{base} {flags}",
+            [s.name for s in steps if s.name in in_window and s.paid],
+            [s.name for s in steps if s.name in in_window and s.slow],
+        )
+
+    commands = [command(f"--from {name} --to {name}{scope}", [name])]
+    rest = steps_after(steps, name)
+    if rest:
+        force = " --force" if forced or "--doc" in scope else ""
+        commands.append(command(f"--from {rest[0]}{force}{scope}", rest))
+    return commands
+
+
+def steps_after(steps: list[StepInfo], name: str) -> list[str]:
+    names = [s.name for s in steps]
+    return [s.name for s in steps[names.index(name) + 1:] if s.state != "upstream"]
+
+
 @dataclass
 class PipelineReport:
     dir_name: str
@@ -271,7 +325,11 @@ def build_report(repo_root: Path, pipeline_dir: Path) -> PipelineReport:
     commands: list[Command] = []
     volume = None
     note = None
-    run_start = next((s.name for s in steps if s.state in ("never", "stale")), None)
+    # An interrupted step comes first, even after an earlier stale one: the
+    # ordinary command would run on through it without forcing the later steps.
+    first = next((s for s in steps if s.state == "partial"),
+                 next((s for s in steps if s.state in ("never", "stale")), None))
+    run_start = first.name if first is not None else None
     code_from = next((s.name for s in steps if s.state == "code"), None)
 
     blocker = next(
@@ -280,6 +338,17 @@ def build_report(repo_root: Path, pipeline_dir: Path) -> PipelineReport:
     )
     if blocker is not None:
         status, blocked_by = "blocked", Path(blocker.name).parts[2]
+    elif first is not None and first.state == "partial":
+        status = "needs_run"
+        window = [first.name, *steps_after(steps, first.name)]
+        volume = input_volume(run_start)
+        interrupted = interrupted_run(first.output)
+        if interrupted is None:
+            note = (f"{first.name}: unreadable header in output.partial.ndjson, so no "
+                    f"command is suggested. See \"Interrupted runs and resuming\" in "
+                    f"pipelines/foi_pipeline/AGENTS.md.")
+        else:
+            commands = recovery_commands(dir_name, steps, first.name, *interrupted)
     elif run_start is not None:
         status = "needs_run"
         window = run_window(steps)

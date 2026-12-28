@@ -6,6 +6,18 @@ For the top-level pipeline overview, see the parent [AGENTS.md](../AGENTS.md).
 
 When a step transforms or canonicalizes record data: **if a value cannot be reasonably and deterministically reconstructed, write an error to the step's `errors.json` and let a human reviewer handle it.** Do not reconstruct with fragile heuristics, and never silently null or rewrite a field to make it fit — a false positive or a silent loss of information is worse than an explicit, reviewable error. See the [Core Data-Handling Principle](../../../AGENTS.md#core-data-handling-principle) in the top-level AGENTS.md.
 
+## Writing records and errors
+
+Use `IncrementalWriter` and always pass `input_path`, the file the step reads (`args.input`, or the real source file if `--input` is only a folder; `None` for a temporary writer). Without it an interrupted run is resumed even after the input has changed. `tests/test_step_writer_usage.py` enforces this.
+
+- Pass `target_public_body` / `target_key` if the step is scoped. An unscoped `--force` writer clears `errors.json`.
+- Log errors with `append_error` / `append_errors` as they happen, before saving the item's record, so a resume neither loses nor repeats them.
+- Call `writer.flush_errors()` before exiting on purpose without `finalize()`, and `writer.discard()` for a temporary writer.
+- An item is done once a record with its key is appended: give each item's append at least one keyed record.
+- To replace a record, remove it from `writer.results` and its key from `writer.processed_keys` before appending.
+
+See [Interrupted runs and resuming](../AGENTS.md#interrupted-runs-and-resuming).
+
 ## Quick Start: Running Steps
 
 **To run all steps via the process script:**

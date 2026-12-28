@@ -53,7 +53,7 @@ def test_scoped_meeting_run_skips_other_overrides_and_keeps_errors(tmp_path, mon
     monkeypatch.setattr(meeting_mod, "fetch", fake_fetch)
     authorities = [{"public_body_id": 1511, "name": "Meath", "slug": "meath",
                     "official_website_url": "https://www.meath.ie/", "municipal_districts": []}]
-    writer = make_writer(MEETING_STEP)
+    writer = make_writer(MEETING_STEP, force=False)
     meeting_process({"results": authorities}, tmp_path, writer)
     writer.finalize()
 

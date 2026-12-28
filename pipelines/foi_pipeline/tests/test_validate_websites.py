@@ -37,6 +37,7 @@ def test_connection_error_logs_error_and_marks_unreachable(requests_mock, tmp_pa
     requests_mock.get("https://dept-a.ie/", exc=req.exceptions.ConnectionError("refused"))
     requests_mock.get("https://dept-b.ie/", status_code=200)
     process(INPUT, tmp_path, writer)
+    writer.finalize()
     a = next(r for r in writer.results if r["public_body_id"] == 1001)
     assert a["is_reachable"] is False
     assert a["http_status"] is None
@@ -69,6 +70,7 @@ def test_errors_json_reset_on_each_run(requests_mock, tmp_path, make_writer):
     requests_mock.get("https://dept-a.ie/", exc=req.exceptions.ConnectionError("x"))
     requests_mock.get("https://dept-b.ie/", status_code=200)
     process(INPUT, tmp_path, writer)
+    writer.finalize()
     errors = json.loads((tmp_path / "errors.json").read_text())
     assert len(errors) == 1
 

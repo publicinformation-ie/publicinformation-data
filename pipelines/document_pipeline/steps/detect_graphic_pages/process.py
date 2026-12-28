@@ -215,7 +215,7 @@ def main():
                       for d in load_documents() if d.get("graphic_pages")}
 
     writer = IncrementalWriter(output_path, STEP_NAME, key_field="doc_slug",
-                               force=args.force, target_key=args.doc)
+                               force=args.force, target_key=args.doc, input_path=args.input)
     process(upstream_records, input_path.parent, graphic_config, step_dir, writer,
             doc_slug=args.doc, verbose=args.verbose)
     count = writer.finalize()

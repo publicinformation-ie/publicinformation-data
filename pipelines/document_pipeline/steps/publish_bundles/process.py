@@ -1367,6 +1367,7 @@ def process(records, fetched_by_doc, structures_by_doc, assemble_dir,
         write_json(errors_path,
                    retained_errors(previous_errors, input_keys, replaced))
         append_errors(step_dir, guard_errors)
+        writer.flush_errors()
         raise PublishGuardError(guard_errors)
 
     documents = records
@@ -1524,6 +1525,7 @@ def process(records, fetched_by_doc, structures_by_doc, assemble_dir,
     backstop = check_index()
     if backstop:
         append_errors(step_dir, backstop)
+        writer.flush_errors()
         raise PublishGuardError(backstop)
 
     _write_index_json(writer.results, public_root, wanted, checks_by_doc or {},
@@ -1711,7 +1713,7 @@ def main():
         _exit_refused(errors)
 
     writer = IncrementalWriter(output_path, STEP_NAME, key_field="doc_slug",
-                               force=args.force, target_key=args.doc)
+                               force=args.force, target_key=args.doc, input_path=args.input)
     if writer.processed_keys:
         print(f"Resuming: {len(writer.processed_keys)} already done, skipping...")
 

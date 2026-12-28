@@ -11,6 +11,7 @@ from bs4 import BeautifulSoup
 from lib.cli_utils import add_common_args, filter_by_public_body
 from lib.file_utils import append_error, read_json, write_json, write_status, IncrementalWriter
 from lib.http_utils import fetch, is_safe_url, validate_url_or_raise
+from lib.step_journal import partial_path
 
 STEP_NAME = "find_foi_pages"
 FOI_KEYWORDS = ["foi", "freedom of information", "freedom-of-information", "freedom_of_information"]
@@ -173,6 +174,11 @@ def retry(input_path, output_path, step_dir):
     """Re-process bodies listed in errors.json and merge into existing output.json."""
     errors_path = Path(step_dir) / "errors.json"
 
+    # The retry would replace output.json and errors.json under the unfinished run.
+    if partial_path(output_path).exists():
+        sys.exit(f"Error: {partial_path(output_path)} is from an interrupted run. "
+                 f"Finish it, or run --force, before --retry.")
+
     if not errors_path.exists():
         print("No errors to retry")
         return
@@ -193,13 +199,16 @@ def retry(input_path, output_path, step_dir):
 
     # Process retry subset using a temporary writer
     tmp_output = output_path.with_suffix(".retry.tmp.json")
+    retry_writer = None
     try:
         override_path = Path(step_dir) / "override.json"
         retry_writer = IncrementalWriter(tmp_output, STEP_NAME, force=True,
-                                         override_path=override_path)
+                                         override_path=override_path, input_path=None)
         process(retry_input, step_dir, retry_writer)
         new_results = retry_writer.results
     finally:
+        if retry_writer is not None:
+            retry_writer.discard()  # keeps its errors, drops its partial files
         if tmp_output.exists():
             tmp_output.unlink()
 
@@ -264,7 +273,7 @@ def main():
 
     writer = IncrementalWriter(output_path, STEP_NAME, force=args.force,
                                override_path=override_path,
-                               target_public_body=args.public_body)
+                               target_public_body=args.public_body, input_path=args.input)
 
     if writer.processed_keys:
         print(f"Resuming: {len(writer.processed_keys)} already done, skipping...")

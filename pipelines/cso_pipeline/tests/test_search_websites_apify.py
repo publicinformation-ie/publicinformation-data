@@ -157,7 +157,7 @@ def test_research_drops_stale_error_for_that_body_only(tmp_path, monkeypatch):
         {"step": STEP_NAME, "error_type": "WebsiteNotFound", "error_message": "Apify returned no results",
          "context": {"public_body_id": 2, "query": "other body"}},
     ])
-    writer = IncrementalWriter(tmp_path / "output.json", STEP_NAME, force=True)
+    writer = IncrementalWriter(tmp_path / "output.json", STEP_NAME, force=False)
 
     process(_input_data(_make_body(1, "Abbey Theatre")), tmp_path, writer)
     writer.finalize()

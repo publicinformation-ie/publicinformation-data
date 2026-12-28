@@ -102,6 +102,7 @@ def test_connection_error_logs_and_skips_body(requests_mock, tmp_path, make_writ
     writer = make_writer(STEP_NAME)
     requests_mock.get("https://dept-a.ie/foi/", exc=req.exceptions.ConnectionError("x"))
     process(INPUT, tmp_path, writer)
+    writer.finalize()
     assert all(r["public_body_id"] != 1001 for r in writer.results)
     errors = json.loads((tmp_path / "errors.json").read_text())
     assert errors[0]["step"] == STEP_NAME

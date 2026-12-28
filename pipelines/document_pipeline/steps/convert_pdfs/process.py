@@ -567,7 +567,7 @@ def main():
                          for d in documents if d.get("converter_options")}
 
     writer = IncrementalWriter(output_path, STEP_NAME, key_field="doc_slug",
-                               force=args.force, target_key=args.doc)
+                               force=args.force, target_key=args.doc, input_path=args.input)
     if writer.processed_keys:
         print(f"Resuming: {len(writer.processed_keys)} already done, skipping...")
 

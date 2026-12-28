@@ -58,6 +58,7 @@ def test_connection_error_logs_error_and_marks_unreachable(requests_mock, tmp_pa
     requests_mock.get("https://dept-a.ie/foi/", exc=req.exceptions.ConnectionError("refused"))
     requests_mock.get("https://dept-b.ie/foi/", status_code=200)
     process(INPUT, tmp_path, writer)
+    writer.finalize()
     a = next(r for r in writer.results if r["public_body_id"] == 1001)
     assert a["is_reachable"] is False
     assert a["http_status"] is None

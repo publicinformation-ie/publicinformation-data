@@ -46,6 +46,7 @@ def test_coordinates_are_rounded_to_two_places(tmp_path, make_writer):
 def test_the_outline_is_recorded_when_present(tmp_path, make_writer):
     writer = make_writer("extract_pages")
     process(_upstream(tmp_path), tmp_path, tmp_path, writer)
+    writer.finalize()
 
     (record,) = json.loads((tmp_path / "output.json").read_text())["results"]
     assert "outline" in record

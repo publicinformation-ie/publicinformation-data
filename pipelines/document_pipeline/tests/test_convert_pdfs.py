@@ -117,6 +117,7 @@ def env(tmp_path, monkeypatch):
                        converters or {s: "marker" for s in slugs}, self.step_dir, writer,
                        self.store, config or self.config, doc_slug=doc_slug,
                        workers=workers, converter_options=converter_options)
+            writer.finalize()
             return writer.results
 
         def entries(self):

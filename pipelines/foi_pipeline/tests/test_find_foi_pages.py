@@ -48,6 +48,7 @@ def test_connection_error_logs_and_skips_body(requests_mock, tmp_path, make_writ
     writer = make_writer(STEP_NAME)
     requests_mock.get("https://dept-a.ie/", exc=req.exceptions.ConnectionError("refused"))
     process(INPUT, tmp_path, writer)
+    writer.finalize()
     assert len(writer.results) == 0
     errors = json.loads((tmp_path / "errors.json").read_text())
     assert len(errors) == 1
@@ -117,6 +118,7 @@ def test_no_foi_found_logs_error(requests_mock, tmp_path, make_writer):
     writer = make_writer(STEP_NAME)
     requests_mock.get("https://dept-a.ie/", text=HTML_WITHOUT_FOI)
     process(INPUT, tmp_path, writer)
+    writer.finalize()
     assert len(writer.results) == 0
     errors = json.loads((tmp_path / "errors.json").read_text())
     assert len(errors) == 1
@@ -129,6 +131,7 @@ def test_blocklisted_url_logs_error(requests_mock, tmp_path, make_writer):
     requests_mock.get("https://agency-a.ie/", text=BLOCKED_URL_HTML)
     requests_mock.get("https://agency-b.ie/", text=HTML_WITH_FOI_LINK)
     process(BLOCKLIST_INPUT, tmp_path, writer)
+    writer.finalize()
     errors = json.loads((tmp_path / "errors.json").read_text())
     blocklist_errors = [e for e in errors if e["error_type"] == "BlocklistedFoiPageUrl"]
     assert len(blocklist_errors) == 1
@@ -165,6 +168,7 @@ def test_duplicate_foi_urls_logged_to_errors(requests_mock, tmp_path, make_write
     requests_mock.get("https://agency-a.ie/", text=DUPLICATE_FOI_HTML)
     requests_mock.get("https://agency-b.ie/", text=DUPLICATE_FOI_HTML)
     process(BLOCKLIST_INPUT, tmp_path, writer)
+    writer.finalize()
     errors = json.loads((tmp_path / "errors.json").read_text())
     duplicate_errors = [e for e in errors if e.get("error_type") == "DuplicateFoiPageUrl"]
     assert len(duplicate_errors) == 2

@@ -23,7 +23,7 @@ from pathlib import Path
 
 import pymupdf
 
-from documents import load_documents
+from documents import DOCUMENTS_PATH, load_documents
 from lib.cli_utils import add_doc_arg
 from lib.file_utils import (IncrementalWriter, append_error, read_json, retained_errors,
                             write_json, write_status)
@@ -321,7 +321,8 @@ def main():
             doc["url"] = Path(local_overrides[doc["doc_slug"]]).resolve().as_uri()
 
     writer = IncrementalWriter(output_path, STEP_NAME, key_field="doc_slug",
-                               force=args.force, target_key=args.doc)
+                               force=args.force, target_key=args.doc,
+        input_path=DOCUMENTS_PATH)
     if writer.processed_keys:
         print(f"Resuming: {len(writer.processed_keys)} already done, skipping...")
 

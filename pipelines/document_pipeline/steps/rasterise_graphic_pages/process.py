@@ -244,7 +244,7 @@ def main():
                 pdf_paths[record["doc_slug"]] = fetch_dir / record["pdf_path"]
 
     writer = IncrementalWriter(output_path, STEP_NAME, key_field="doc_id",
-                               force=args.force, target_key=args.doc)
+                               force=args.force, target_key=args.doc, input_path=args.input)
     process(upstream_records, pdf_paths, step_dir, writer,
             doc_id=args.doc, verbose=args.verbose)
     count = writer.finalize()

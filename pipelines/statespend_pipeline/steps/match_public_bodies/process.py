@@ -98,7 +98,8 @@ def main():
     candidates = load_candidates(candidates_path)
     attrs_by_id = load_attrs(candidates_path)
 
-    writer = IncrementalWriter(output_path, STEP_NAME, key_field="statespend_id", force=args.force)
+    writer = IncrementalWriter(output_path, STEP_NAME, key_field="statespend_id", force=args.force,
+        input_path=args.input)
 
     if writer.processed_keys:
         print(f"Resuming: {len(writer.processed_keys)} already done, skipping...")

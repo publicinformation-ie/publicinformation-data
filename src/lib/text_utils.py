@@ -1,4 +1,5 @@
 """Shared text normalization utilities for the FOI pipeline."""
+import functools
 import re
 
 _CID_RE = re.compile(r'\(cid:\d+\)')
@@ -55,6 +56,11 @@ def normalize_header(value):
     """
     if not isinstance(value, str):
         return value
+    return _normalize_header_text(value)
+
+
+@functools.lru_cache(maxsize=None)
+def _normalize_header_text(value: str) -> str:
     # Zero-width spaces are invisible and only ever break the match
     value = value.replace('\u200b', '')
     # Normalize all whitespace (including newlines, underscores) to single spaces

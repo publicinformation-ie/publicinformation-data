@@ -211,6 +211,7 @@ def test_not_found_goes_to_errors_json(tmp_path, make_writer, monkeypatch):
     writer = make_writer(STEP, key_field="minutes_page_url")
     process({"metadata": CRAWL_OUTPUT["metadata"], "results": []}, tmp_path, writer,
             crawl_errors=CRAWL_ERRORS, authorities_by_id=AUTHORITIES)
+    writer.finalize()
     assert all(r["public_body_id"] != 1244 for r in writer.results)
     errors = json.loads((tmp_path / "errors.json").read_text())
     assert any(e["error_type"] == "MinutesPageNotFound"
@@ -231,6 +232,7 @@ def test_null_website_skipped_without_search(tmp_path, make_writer, monkeypatch)
     writer = make_writer(STEP, key_field="minutes_page_url")
     process({"metadata": CRAWL_OUTPUT["metadata"], "results": []}, tmp_path, writer,
             crawl_errors=null_errors, authorities_by_id=null_authorities)
+    writer.finalize()
     errors = json.loads((tmp_path / "errors.json").read_text())
     assert any(e["error_type"] == "MissingWebsiteUrl"
                and e["context"]["public_body_id"] == 1085 for e in errors)
