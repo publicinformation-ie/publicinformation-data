@@ -247,6 +247,8 @@ def main():
     if args.force:
         # Clean slate: previously quarantined urls get a fresh OCR attempt.
         quarantined = set()
+        # Saved now: an unforced resume must not reload the old list.
+        _save_quarantine(step_dir, quarantined)
     else:
         quarantined = _load_quarantine(step_dir)
 

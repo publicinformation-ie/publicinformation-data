@@ -210,3 +210,24 @@ def test_thin_docx_record_is_quarantined_without_download_or_ocr(
     errors = read_json(tmp_path / "errors.json")
     assert [e["error_type"] for e in errors] == [error_type]
     assert "Word document" in errors[0]["error_message"]
+
+
+def test_forced_run_saves_the_emptied_quarantine_before_working(tmp_path, monkeypatch):
+    import sys
+
+    import steps.ocr_minutes_files.process as step
+
+    write_json(tmp_path / "quarantined_ids.json", ["https://x.ie/old.pdf"])
+    write_json(tmp_path / "input.json", {"results": []})
+
+    def interrupted(*args, **kwargs):
+        raise KeyboardInterrupt
+
+    monkeypatch.setattr(step, "__file__", str(tmp_path / "process.py"))
+    monkeypatch.setattr(step, "process", interrupted)
+    monkeypatch.setattr(sys, "argv", [
+        "process.py", "--input", str(tmp_path / "input.json"),
+        "--output", str(tmp_path / "output.json"), "--force"])
+    with pytest.raises(KeyboardInterrupt):
+        step.main()
+    assert read_json(tmp_path / "quarantined_ids.json") == []
