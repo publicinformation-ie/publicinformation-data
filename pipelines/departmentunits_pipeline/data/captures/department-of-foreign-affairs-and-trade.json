@@ -1,0 +1,442 @@
+{
+  "page_url": "https://www.gov.ie/en/department-of-foreign-affairs/organisation-information/department-of-foreign-affairs-and-trade-who-does-what/",
+  "source_updated": "2026-03-31",
+  "retrieved": "2026-12-28",
+  "html_sha256": "6f0cb48dc86d848c2b92ed763627e1d6cc63d36fca8c546e4609151a048dda65",
+  "blocks": [
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Secretary General"
+    },
+    {
+      "kind": "role",
+      "title": "Secretary General",
+      "role_url": "https://www.gov.ie/en/department-of-foreign-affairs/roles/secretary-general/"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Deputy Secretary General"
+    },
+    {
+      "kind": "role",
+      "title": "Deputy Secretary General",
+      "role_url": "https://www.gov.ie/en/department-of-foreign-affairs/roles/deputy-secretary-general/"
+    },
+    {
+      "kind": "direct_reports"
+    },
+    {
+      "kind": "role",
+      "title": "Counsellor, Finance Division",
+      "role_url": "https://www.gov.ie/en/department-of-foreign-affairs/roles/counsellor-finance-division/"
+    },
+    {
+      "kind": "role",
+      "title": "Director General, Corporate Services Division",
+      "role_url": "https://www.gov.ie/en/department-of-foreign-affairs/roles/director-general-corporate-services-division/"
+    },
+    {
+      "kind": "role",
+      "title": "Director General, Human Resources Division",
+      "role_url": "https://www.gov.ie/en/department-of-foreign-affairs/roles/director-general-human-resources-division/"
+    },
+    {
+      "kind": "role",
+      "title": "Counsellor, Corporate Services Division",
+      "role_url": "https://www.gov.ie/en/department-of-foreign-affairs/roles/counsellor-corporate-services-division/"
+    },
+    {
+      "kind": "role",
+      "title": "Counsellor, Corporate Services Division",
+      "role_url": "https://www.gov.ie/en/department-of-foreign-affairs/roles/counsellor-corporate-services-division/"
+    },
+    {
+      "kind": "role",
+      "title": "Counsellor, Corporate Services Division",
+      "role_url": "https://www.gov.ie/en/department-of-foreign-affairs/roles/counsellor-corporate-services-division/"
+    },
+    {
+      "kind": "role",
+      "title": "Counsellor, Corporate Services Division",
+      "role_url": "https://www.gov.ie/en/department-of-foreign-affairs/roles/counsellor-corporate-services-division/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Corporate Services Division",
+      "role_url": "https://www.gov.ie/en/department-of-foreign-affairs/roles/principal-officer-corporate-services-division/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Corporate Services Division",
+      "role_url": "https://www.gov.ie/en/department-of-foreign-affairs/roles/principal-officer-corporate-services-division/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Corporate Services Division",
+      "role_url": "https://www.gov.ie/en/department-of-foreign-affairs/roles/principal-officer-corporate-services-division/"
+    },
+    {
+      "kind": "role",
+      "title": "Director General, Corporate Services Division",
+      "role_url": "https://www.gov.ie/en/department-of-foreign-affairs/roles/director-general-corporate-services-division/"
+    },
+    {
+      "kind": "role",
+      "title": "Director General, Human Resources Division",
+      "role_url": "https://www.gov.ie/en/department-of-foreign-affairs/roles/director-general-human-resources-division/"
+    },
+    {
+      "kind": "role",
+      "title": "Counsellor, Human Resources Division",
+      "role_url": "https://www.gov.ie/en/department-of-foreign-affairs/roles/counsellor-human-resources-division/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Human Resources Division",
+      "role_url": "https://www.gov.ie/en/department-of-foreign-affairs/roles/principal-officer-human-resources-division/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Human Resources Division",
+      "role_url": "https://www.gov.ie/en/department-of-foreign-affairs/roles/principal-officer-human-resources-division/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Human Resources Division",
+      "role_url": "https://www.gov.ie/en/department-of-foreign-affairs/roles/principal-officer-human-resources-division/"
+    },
+    {
+      "kind": "role",
+      "title": "Director General, Citizen Services Division",
+      "role_url": "https://www.gov.ie/en/department-of-foreign-affairs/roles/director-general-citizen-services-division/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Citizen Services Division",
+      "role_url": "https://www.gov.ie/en/department-of-foreign-affairs/roles/principal-officer-citizen-services-division/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Citizen Services Division",
+      "role_url": "https://www.gov.ie/en/department-of-foreign-affairs/roles/principal-officer-citizen-services-division/"
+    },
+    {
+      "kind": "role",
+      "title": "Counsellor, Citizen Services Division",
+      "role_url": "https://www.gov.ie/en/department-of-foreign-affairs/roles/counsellor-citizen-services-division/"
+    },
+    {
+      "kind": "role",
+      "title": "Counsellor, Citizen Services Division",
+      "role_url": "https://www.gov.ie/en/department-of-foreign-affairs/roles/counsellor-citizen-services-division/"
+    },
+    {
+      "kind": "role",
+      "title": "Counsellor, Citizen Services Division",
+      "role_url": "https://www.gov.ie/en/department-of-foreign-affairs/roles/counsellor-citizen-services-division/"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Assistant Secretary, Ireland, United Kingdom & Americas Division"
+    },
+    {
+      "kind": "role",
+      "title": "Assistant Secretary, Ireland, United Kingdom & Americas Division",
+      "role_url": "https://www.gov.ie/en/department-of-foreign-affairs/roles/assistant-secretary-ireland-united-kingdom-americas-division/"
+    },
+    {
+      "kind": "direct_reports"
+    },
+    {
+      "kind": "role",
+      "title": "Counsellor, Ireland, United Kingdom and Americas Division",
+      "role_url": "https://www.gov.ie/en/department-of-foreign-affairs/roles/counsellor-ireland-united-kingdom-and-americas-division/"
+    },
+    {
+      "kind": "role",
+      "title": "Counsellor, Ireland, United Kingdom and Americas Division",
+      "role_url": "https://www.gov.ie/en/department-of-foreign-affairs/roles/counsellor-ireland-united-kingdom-and-americas-division/"
+    },
+    {
+      "kind": "role",
+      "title": "Counsellor, Ireland, United Kingdom and Americas Division",
+      "role_url": "https://www.gov.ie/en/department-of-foreign-affairs/roles/counsellor-ireland-united-kingdom-and-americas-division/"
+    },
+    {
+      "kind": "role",
+      "title": "Counsellor, Ireland, United Kingdom and Americas Division",
+      "role_url": "https://www.gov.ie/en/department-of-foreign-affairs/roles/counsellor-ireland-united-kingdom-and-americas-division/"
+    },
+    {
+      "kind": "role",
+      "title": "Counsellor, Ireland, United Kingdom and Americas Division",
+      "role_url": "https://www.gov.ie/en/department-of-foreign-affairs/roles/counsellor-ireland-united-kingdom-and-americas-division/"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Principal Officer, Evaluation and Audit Unit"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Evaluation and Audit Unit",
+      "role_url": "https://www.gov.ie/en/department-of-foreign-affairs/roles/principal-officer-evaluation-and-audit-unit/"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Political Director"
+    },
+    {
+      "kind": "role",
+      "title": "Political Director",
+      "role_url": "https://www.gov.ie/en/department-of-foreign-affairs/roles/political-director/"
+    },
+    {
+      "kind": "direct_reports"
+    },
+    {
+      "kind": "role",
+      "title": "Counsellor",
+      "role_url": "https://www.gov.ie/en/department-of-foreign-affairs/roles/counsellor/"
+    },
+    {
+      "kind": "role",
+      "title": "Counsellor, International Security Policy Unit",
+      "role_url": "https://www.gov.ie/en/department-of-foreign-affairs/roles/counsellor-international-security-policy-unit/"
+    },
+    {
+      "kind": "role",
+      "title": "Counsellor, Political Division",
+      "role_url": "https://www.gov.ie/en/department-of-foreign-affairs/roles/counsellor-political-division-3/"
+    },
+    {
+      "kind": "role",
+      "title": "Counsellor, Political Division",
+      "role_url": "https://www.gov.ie/en/department-of-foreign-affairs/roles/counsellor-political-division/"
+    },
+    {
+      "kind": "role",
+      "title": "Counsellor, Political Division",
+      "role_url": "https://www.gov.ie/en/department-of-foreign-affairs/roles/counsellor-political-division/"
+    },
+    {
+      "kind": "role",
+      "title": "Counsellor, Political Division",
+      "role_url": "https://www.gov.ie/en/department-of-foreign-affairs/roles/counsellor-political-division/"
+    },
+    {
+      "kind": "role",
+      "title": "Counsellor, Political Division",
+      "role_url": "https://www.gov.ie/en/department-of-foreign-affairs/roles/counsellor-political-division/"
+    },
+    {
+      "kind": "role",
+      "title": "Counsellor, Political Division",
+      "role_url": "https://www.gov.ie/en/department-of-foreign-affairs/roles/counsellor-political-division/"
+    },
+    {
+      "kind": "role",
+      "title": "Counsellor, Political Division",
+      "role_url": "https://www.gov.ie/en/department-of-foreign-affairs/roles/counsellor-political-division-2/"
+    },
+    {
+      "kind": "role",
+      "title": "Assistant Secretary, Global Ireland and Economic Division",
+      "role_url": "https://www.gov.ie/en/department-of-foreign-affairs/roles/assistant-secretary-global-ireland-and-economic-division/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Global Ireland and Economic Division",
+      "role_url": "https://www.gov.ie/en/department-of-foreign-affairs/roles/principal-officer-global-ireland-and-economic-division/"
+    },
+    {
+      "kind": "role",
+      "title": "Counsellor, Global Ireland and Economic Division",
+      "role_url": "https://www.gov.ie/en/department-of-foreign-affairs/roles/counsellor-global-ireland-and-economic-division/"
+    },
+    {
+      "kind": "role",
+      "title": "Counsellor, Global Ireland and Economic Division",
+      "role_url": "https://www.gov.ie/en/department-of-foreign-affairs/roles/counsellor-global-ireland-and-economic-division/"
+    },
+    {
+      "kind": "role",
+      "title": "Counsellor, Global Ireland and Economic Division",
+      "role_url": "https://www.gov.ie/en/department-of-foreign-affairs/roles/counsellor-global-ireland-and-economic-division/"
+    },
+    {
+      "kind": "role",
+      "title": "Counsellor, Global Ireland and Economic Division",
+      "role_url": "https://www.gov.ie/en/department-of-foreign-affairs/roles/counsellor-global-ireland-and-economic-division/"
+    },
+    {
+      "kind": "role",
+      "title": "Counsellor, Global Ireland and Economic Division",
+      "role_url": "https://www.gov.ie/en/department-of-foreign-affairs/roles/counsellor-global-ireland-and-economic-division/"
+    },
+    {
+      "kind": "role",
+      "title": "Assistant Secretary, Development Cooperation and Africa Divison",
+      "role_url": "https://www.gov.ie/en/department-of-foreign-affairs/roles/assistant-secretary-development-cooperation-and-africa-divison/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Development Cooperation and Africa Division",
+      "role_url": "https://www.gov.ie/en/department-of-foreign-affairs/roles/principal-officer-development-cooperation-and-africa-division/"
+    },
+    {
+      "kind": "role",
+      "title": "Counsellor, Development Cooperation and Africa Division",
+      "role_url": "https://www.gov.ie/en/department-of-foreign-affairs/roles/counsellor-development-cooperation-and-africa-division/"
+    },
+    {
+      "kind": "role",
+      "title": "Director, Development Cooperation and Africa Division",
+      "role_url": "https://www.gov.ie/en/department-of-foreign-affairs/roles/director-development-cooperation-and-africa-division/"
+    },
+    {
+      "kind": "role",
+      "title": "Counsellor, Development Cooperation and Africa Division",
+      "role_url": "https://www.gov.ie/en/department-of-foreign-affairs/roles/counsellor-development-cooperation-and-africa-division/"
+    },
+    {
+      "kind": "role",
+      "title": "Counsellor, Development Cooperation and Africa Division",
+      "role_url": "https://www.gov.ie/en/department-of-foreign-affairs/roles/counsellor-development-cooperation-and-africa-division/"
+    },
+    {
+      "kind": "role",
+      "title": "Counsellor, Development Cooperation and Africa Division",
+      "role_url": "https://www.gov.ie/en/department-of-foreign-affairs/roles/counsellor-development-cooperation-and-africa-division-2/"
+    },
+    {
+      "kind": "role",
+      "title": "Counsellor, Development Cooperation and Africa Division",
+      "role_url": "https://www.gov.ie/en/department-of-foreign-affairs/roles/counsellor-development-cooperation-and-africa-division/"
+    },
+    {
+      "kind": "role",
+      "title": "Counsellor, Development Cooperation and Africa Division",
+      "role_url": "https://www.gov.ie/en/department-of-foreign-affairs/roles/counsellor-development-cooperation-and-africa-division-3/"
+    },
+    {
+      "kind": "role",
+      "title": "Counsellor, Development Cooperation and Africa Division",
+      "role_url": "https://www.gov.ie/en/department-of-foreign-affairs/roles/counsellor-development-cooperation-and-africa-division/"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Counsellor, Policy Planning Unit"
+    },
+    {
+      "kind": "role",
+      "title": "Counsellor, Policy Planning Unit",
+      "role_url": "https://www.gov.ie/en/department-of-foreign-affairs/roles/counsellor-policy-planning-unit-2/"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Director General, European Union Division"
+    },
+    {
+      "kind": "role",
+      "title": "Director General, European Union Division",
+      "role_url": "https://www.gov.ie/en/department-of-foreign-affairs/roles/director-general-european-union-division/"
+    },
+    {
+      "kind": "direct_reports"
+    },
+    {
+      "kind": "role",
+      "title": "Counsellor, European Union Division",
+      "role_url": "https://www.gov.ie/en/department-of-foreign-affairs/roles/counsellor-european-union-division-6/"
+    },
+    {
+      "kind": "role",
+      "title": "Counsellor, European Union Division",
+      "role_url": "https://www.gov.ie/en/department-of-foreign-affairs/roles/counsellor-european-union-division/"
+    },
+    {
+      "kind": "role",
+      "title": "Counsellor, European Union Division",
+      "role_url": "https://www.gov.ie/en/department-of-foreign-affairs/roles/counsellor-european-union-division-2/"
+    },
+    {
+      "kind": "role",
+      "title": "Counsellor, European Union Division",
+      "role_url": "https://www.gov.ie/en/department-of-foreign-affairs/roles/counsellor-european-union-division-3/"
+    },
+    {
+      "kind": "role",
+      "title": "Counsellor, European Union Division",
+      "role_url": "https://www.gov.ie/en/department-of-foreign-affairs/roles/counsellor-european-union-division-4/"
+    },
+    {
+      "kind": "role",
+      "title": "Counsellor, European Union Division",
+      "role_url": "https://www.gov.ie/en/department-of-foreign-affairs/roles/counsellor-european-union-division-5/"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Counsellor, Strategy, Governance and Change Unit"
+    },
+    {
+      "kind": "role",
+      "title": "Counsellor, Strategy, Governance and Change Unit",
+      "role_url": "https://www.gov.ie/en/department-of-foreign-affairs/roles/counsellor-strategy-governance-and-change-unit/"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Legal Adviser, Legal Division"
+    },
+    {
+      "kind": "role",
+      "title": "Legal Adviser, Legal Division",
+      "role_url": "https://www.gov.ie/en/department-of-foreign-affairs/roles/legal-adviser-legal-division/"
+    },
+    {
+      "kind": "direct_reports"
+    },
+    {
+      "kind": "role",
+      "title": "Legal Counsellor, Legal Division",
+      "role_url": "https://www.gov.ie/en/department-of-foreign-affairs/roles/legal-counsellor-legal-division/"
+    },
+    {
+      "kind": "role",
+      "title": "Legal Counsellor, Legal Division",
+      "role_url": "https://www.gov.ie/en/department-of-foreign-affairs/roles/legal-counsellor-legal-division/"
+    },
+    {
+      "kind": "role",
+      "title": "Legal Counsellor, Legal Division",
+      "role_url": "https://www.gov.ie/en/department-of-foreign-affairs/roles/legal-counsellor-legal-division/"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Director General, Protocol Division"
+    },
+    {
+      "kind": "role",
+      "title": "Director General, Protocol Division",
+      "role_url": "https://www.gov.ie/en/department-of-foreign-affairs/roles/director-general-protocol-division/"
+    },
+    {
+      "kind": "direct_reports"
+    },
+    {
+      "kind": "role",
+      "title": "Counsellor, Protocol Division",
+      "role_url": "https://www.gov.ie/en/department-of-foreign-affairs/roles/counsellor-protocol-division/"
+    }
+  ],
+  "held_back": []
+}

@@ -28,6 +28,16 @@ The gov.ie departments directory provides the canonical list of Irish government
 
 ---
 
+### Department "Who Does What" pages
+
+Used by the department-units dataset: the units of the 18 government departments and role descriptions for some of them. Pages are saved by hand or with a page-reading tool, because gov.ie refuses scripted downloads. Officials' names, photographs and biography links are not committed or published.
+
+**Licence:** departments publish under the Irish PSI licence (CC BY 4.0), with notices worded differently; not all 18 have been checked.
+
+> Contains Irish Public Sector Information licensed under a Creative Commons Attribution 4.0 International (CC BY 4.0) licence.
+
+---
+
 ## foi.gov.ie
 
 **Source:** [foi.gov.ie — All FOI Bodies](https://foi.gov.ie/all-foi-bodies)

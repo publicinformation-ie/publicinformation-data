@@ -19,6 +19,7 @@ there and in the GitHub repository.
 | [datacatalogue.gov.ie Links](latest/datacatalogue-gov-ie-links/README.md) | Links from each public body to its organisation page on datacatalogue.gov.ie, the Public Service Data Catalogue of the data public sector bodies hold. |
 | [lobbying.ie Links](latest/lobbying-ie-links/README.md) | Links from each public body to its page on lobbying.ie, Ireland's Register of Lobbying. |
 | [Consultation Feeds](latest/consultation-feeds/README.md) | Links from each local authority to its RSS feed of open and upcoming public consultations, where it publishes one. |
+| [Department Units](latest/department-units/README.md) | The divisions and units of the 18 government departments, with evidenced links from units to public bodies. A unit with no link means none was found in the sources checked. |
 | [Staff Numbers](latest/staff-numbers/README.md) | Full-time-equivalent staff numbers for public bodies in the latest reported quarter, from the Department of Public Expenditure's public service numbers file. |
 | [Public Body Actions](latest/public-body-actions/README.md) | The published commitments ("actions") of public bodies, taken from their strategy and action-plan documents, with status updates from later progress reports. |
 | [Motions](latest/motions/README.md) | Motions moved at meetings of Irish local authorities, from the authorities' published meeting minutes. |

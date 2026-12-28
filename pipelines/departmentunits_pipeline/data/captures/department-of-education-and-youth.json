@@ -1,0 +1,649 @@
+{
+  "page_url": "https://www.gov.ie/en/department-of-education/organisation-information/department-of-education-who-does-what/",
+  "source_updated": "2026-10-12",
+  "retrieved": "2026-12-28",
+  "html_sha256": "6f6e5482d08b7e4b4784178feaac102f24f79e65bd26ab9e14bd0cb27d752476",
+  "blocks": [
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Secretary General"
+    },
+    {
+      "kind": "role",
+      "title": "Secretary General of the Department of Education and Youth",
+      "role_url": "https://www.gov.ie/en/department-of-education/roles/secretary-general-of-the-department-of-education/"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Head of Internal Audit (Principal)"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Internal and EU Audit",
+      "role_url": "https://www.gov.ie/en/department-of-education/roles/principal-officer-internal-and-eu-audit/"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Assistant Secretary, Special Education, NEPS, Residential Institutions and Commission of Investigation"
+    },
+    {
+      "kind": "role",
+      "title": "Assistant Secretary, Special Education, NEPS and Redress",
+      "role_url": "https://www.gov.ie/en/department-of-education/roles/assistant-secretary-special-education-neps-and-redress/"
+    },
+    {
+      "kind": "direct_reports"
+    },
+    {
+      "kind": "role",
+      "title": "Director - NEPS (National Educational Psychological Service)",
+      "role_url": "https://www.gov.ie/en/department-of-education/roles/director-neps-national-educational-psychological-service/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, National Educational Psychological Service (NEPS) Operations",
+      "role_url": "https://www.gov.ie/en/department-of-education/roles/principal-officer-national-educational-psychological-service/"
+    },
+    {
+      "kind": "role",
+      "title": "Assistant Director - NEPS, National Educational Psychological Service",
+      "role_url": "https://www.gov.ie/en/department-of-education/roles/assistant-director-neps-national-educational-psychological-service-3/"
+    },
+    {
+      "kind": "role",
+      "title": "Assistant Director - NEPS, National Educational Psychological Service",
+      "role_url": "https://www.gov.ie/en/department-of-education/roles/assistant-director-neps-national-educational-psychological-service-5/"
+    },
+    {
+      "kind": "role",
+      "title": "Assistant Director – NEPS, National Educational Psychological Service",
+      "role_url": "https://www.gov.ie/en/department-of-education/roles/assistant-director-neps-national-educational-psychological-service/"
+    },
+    {
+      "kind": "role",
+      "title": "Assistant Director - NEPS, National Educational Psychological Service",
+      "role_url": "https://www.gov.ie/en/department-of-education/roles/assistant-director-neps-national-educational-psychological-service-3/"
+    },
+    {
+      "kind": "role",
+      "title": "Assistant Director - NEPS, National Educational Psychological Service",
+      "role_url": "https://www.gov.ie/en/department-of-education/roles/assistant-director-neps-national-educational-psychological-service-3/"
+    },
+    {
+      "kind": "role",
+      "title": "Assistant Director - NEPS, National Educational Psychological Service",
+      "role_url": "https://www.gov.ie/en/department-of-education/roles/assistant-director-neps-national-educational-psychological-service-3/"
+    },
+    {
+      "kind": "role",
+      "title": "Assistant Director - NEPS, National Educational Psychological Service",
+      "role_url": "https://www.gov.ie/en/department-of-education/roles/assistant-director-neps-national-educational-psychological-service-2/"
+    },
+    {
+      "kind": "role",
+      "title": "Assistant Director - NEPS, National Educational Psychological Service",
+      "role_url": "https://www.gov.ie/en/department-of-education/roles/assistant-director-neps-national-educational-psychological-service-4/"
+    },
+    {
+      "kind": "role",
+      "title": "Assistant Director - NEPS, National Educational Psychological Service",
+      "role_url": "https://www.gov.ie/en/department-of-education/roles/assistant-director-neps-national-educational-psychological-service-5/"
+    },
+    {
+      "kind": "role",
+      "title": "Assistant Director, National Educational Psychological Service",
+      "role_url": "https://www.gov.ie/en/department-of-education/roles/assistant-director-national-educational-psychological-service/"
+    },
+    {
+      "kind": "role",
+      "title": "Assistant Director – NEPS, National Educational Psychological Service",
+      "role_url": "https://www.gov.ie/en/department-of-education/roles/assistant-director-neps-national-educational-psychological-service/"
+    },
+    {
+      "kind": "role",
+      "title": "Director of Inclusion",
+      "role_url": "https://www.gov.ie/en/department-of-education/roles/director-of-inclusion/"
+    },
+    {
+      "kind": "role",
+      "title": "Special Education Operations, Governance and Litigation",
+      "role_url": "https://www.gov.ie/en/department-of-education/roles/special-education-operations-governance-and-litigation/"
+    },
+    {
+      "kind": "role",
+      "title": "Special Education, Forward Planning and Special Schools",
+      "role_url": "https://www.gov.ie/en/department-of-education/roles/special-education-forward-planning-and-special-schools/"
+    },
+    {
+      "kind": "role",
+      "title": "Special Education SNA Workforce Development Unit",
+      "role_url": "https://www.gov.ie/en/department-of-education/roles/special-education-sna-workforce-development-unit/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Special Education Therapy and Inclusion Services",
+      "role_url": "https://www.gov.ie/en/department-of-education/roles/principal-officer-special-education-section/"
+    },
+    {
+      "kind": "role",
+      "title": "Assistant Chief Inspector - Special Education Policy",
+      "role_url": "https://www.gov.ie/en/department-of-education/roles/assistant-chief-inspector-special-education-policy/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Residential Institutions Redress Unit",
+      "role_url": "https://www.gov.ie/en/department-of-education/roles/principal-officer-residential-institutions-redress-unit/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Commission of Investigation",
+      "role_url": "https://www.gov.ie/en/department-of-education/roles/principal-officer-commission-of-investigation/"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Assistant Secretary, People Division"
+    },
+    {
+      "kind": "role",
+      "title": "Assistant Secretary for People Division",
+      "role_url": "https://www.gov.ie/en/department-of-education/roles/assistant-secretary-for-workforce/"
+    },
+    {
+      "kind": "direct_reports"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Head of Human Resources",
+      "role_url": "https://www.gov.ie/en/department-of-education/roles/principal-officer-hr-operations/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Head of People Strategy and Organisational Development",
+      "role_url": "https://www.gov.ie/en/department-of-education/roles/principal-officer-hr-strategy-and-organisation-development/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, External Staff Relations Unit",
+      "role_url": "https://www.gov.ie/en/department-of-education/roles/principal-officer-external-staff-relations-unit/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Terms and Conditions",
+      "role_url": "https://www.gov.ie/en/department-of-education/roles/principal-officer-teachers-and-snas-terms-and-conditions/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Initial Teacher Education and Teaching Council",
+      "role_url": "https://www.gov.ie/en/department-of-education/roles/principal-officer-initial-teacher-education-and-teaching-council/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Strategy and Development",
+      "role_url": "https://www.gov.ie/en/department-of-education/roles/principal-officer-strategy-and-development-2/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Research, Evaluation and Knowledge Mobilisation",
+      "role_url": "https://www.gov.ie/en/department-of-education/roles/principal-officer-research-evaluation-and-knowledge-mobilisation/"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Assistant Secretary, Finance, Corporate Services, Communications and Parents and Learners"
+    },
+    {
+      "kind": "role",
+      "title": "Assistant Secretary, Finance, Corporate Services, Communications and Parents and Learners",
+      "role_url": "https://www.gov.ie/en/department-of-education/roles/assistant-secretary-finance-corporate-services-communications-and-patents-and-learners/"
+    },
+    {
+      "kind": "direct_reports"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Finance – Operations and Development",
+      "role_url": "https://www.gov.ie/en/department-of-education/roles/principal-officer-finance-operations-and-development/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Finance – Estimates and Strategy",
+      "role_url": "https://www.gov.ie/en/department-of-education/roles/principal-officer-finance-estimates-and-strategy/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Corporate Services",
+      "role_url": "https://www.gov.ie/en/department-of-education/roles/principal-officer-corporate-services/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Communications and Stakeholder Engagement",
+      "role_url": "https://www.gov.ie/en/department-of-education/roles/principal-officer-communications-and-stakeholder-engagement/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Parents and Learners Unit",
+      "role_url": "https://www.gov.ie/en/department-of-education/roles/principal-officer-parents-and-learners-unit/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Review of School Leadership and System Governanace",
+      "role_url": "https://www.gov.ie/en/department-of-education/roles/principal-officer-curriculum-and-assessment-unit-4/"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Assistant Secretary for Schools, Social Inclusion and Youth"
+    },
+    {
+      "kind": "role",
+      "title": "Assistant Secretary for Schools, Social Inclusion and Youth",
+      "role_url": "https://www.gov.ie/en/department-of-education/roles/assistant-secretary-for-schools-students-and-social-inclusion/"
+    },
+    {
+      "kind": "direct_reports"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, School Governance",
+      "role_url": "https://www.gov.ie/en/department-of-education/roles/principal-officer-teacher-allocations-and-school-governance-policy-unit/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Schools Financial",
+      "role_url": "https://www.gov.ie/en/department-of-education/roles/principal-officer-schools-financial/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, ETB Finance and Governance",
+      "role_url": "https://www.gov.ie/en/department-of-education/roles/principal-officer-etb-financialadministrative-personnel/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Social Inclusion Unit",
+      "role_url": "https://www.gov.ie/en/department-of-education/roles/principal-officer-social-inclusion-unit/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Social Inclusion Unit",
+      "role_url": "https://www.gov.ie/en/department-of-education/roles/principal-officer-social-inclusion-unit/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Youth Strategy, International and Coordination",
+      "role_url": "https://www.gov.ie/en/department-of-education/roles/principal-officer-youth-affairs-unit/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Youth Operations, Finance and Governance",
+      "role_url": "https://www.gov.ie/en/department-of-education/roles/principal-officer-youth-operations-finance-and-governance/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Data and Finance Reform Projects",
+      "role_url": "https://www.gov.ie/en/department-of-education/roles/principal-officer-data-and-finance-reform-projects/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Schools Projects",
+      "role_url": "https://www.gov.ie/en/department-of-education/roles/principal-officer-schools-financial-and-database/"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Assistant Secretary, Corporate Services"
+    },
+    {
+      "kind": "role",
+      "title": "Assistant Secretary for Corporate Services",
+      "role_url": "https://www.gov.ie/en/department-of-education/roles/assistant-secretary-for-corporate-services/"
+    },
+    {
+      "kind": "direct_reports"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, International",
+      "role_url": "https://www.gov.ie/en/department-of-education/roles/principal-officer-international-and-northsouth-co-operation/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Offices of the Ministers and Secretary General",
+      "role_url": "https://www.gov.ie/en/department-of-education/roles/principal-officer-programme-manager/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Sectoral Governance and Risk",
+      "role_url": "https://www.gov.ie/en/department-of-education/roles/principal-officer-governance-and-risk/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Central Policy Unit",
+      "role_url": "https://www.gov.ie/en/department-of-education/roles/principal-officer-central-policylegal-services/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Legal",
+      "role_url": "https://www.gov.ie/en/department-of-education/roles/principal-officer-legal/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Data Compliance",
+      "role_url": "https://www.gov.ie/en/department-of-education/roles/principal-officer-data-governance-and-strategy/"
+    },
+    {
+      "kind": "role",
+      "title": "Assistant Chief Inspector Level for Gaeilge – English medium.",
+      "role_url": "https://www.gov.ie/en/department-of-education/roles/assistant-chief-inspector-level-for-gaeilge-english-medium/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Gaeilge - Irish Medium and Gaeltacht Education",
+      "role_url": "https://www.gov.ie/en/department-of-education/roles/principal-officer-gaeilge-irish-medium-and-gaeltacht-education/"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Assistant Secretary, Planning and Building Unit"
+    },
+    {
+      "kind": "role",
+      "title": "Assistant Secretary for Planning and Building",
+      "role_url": "https://www.gov.ie/en/department-of-education/roles/assistant-secretary-for-planning-and-building/"
+    },
+    {
+      "kind": "direct_reports"
+    },
+    {
+      "kind": "role",
+      "title": "Director, Planning and Building Unit",
+      "role_url": "https://www.gov.ie/en/department-of-education/roles/director-planning-and-building-unit-2/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Major Projects Delivery",
+      "role_url": "https://www.gov.ie/en/department-of-education/roles/principal-officer-major-projects-design-and-construction/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Devolved Projects Delivery",
+      "role_url": "https://www.gov.ie/en/department-of-education/roles/acting-principal-officer-devolved-projects-delivery/"
+    },
+    {
+      "kind": "role",
+      "title": "Technical Manager, Modular Delivery, Modern Methods of Construction",
+      "role_url": "https://www.gov.ie/en/department-of-education/roles/technical-manager-accommodation-needs-assessment-and-modular-delivery/"
+    },
+    {
+      "kind": "role",
+      "title": "Technical Manager, Programme Coordination and Delivery Support",
+      "role_url": "https://www.gov.ie/en/department-of-education/roles/technical-manager-programme-coordination-and-delivery-support/"
+    },
+    {
+      "kind": "role",
+      "title": "Programme Manager, Procurement and Central Supports",
+      "role_url": "https://www.gov.ie/en/department-of-education/roles/programme-manager-procurement-and-central-supports/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Schools Remediation, Retrofit and Refurbishment",
+      "role_url": "https://www.gov.ie/en/department-of-education/roles/principal-officer-schools-remediation-retrofit-and-refurbishment/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Reconfiguration and School Property, PPP School Operations Management",
+      "role_url": "https://www.gov.ie/en/department-of-education/roles/principal-officer-reconfiguration-and-school-property-management/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, PBU Finance, Strategic Co-ordination, Programme Management, Reform & GIS Development",
+      "role_url": "https://www.gov.ie/en/department-of-education/roles/finance-co-ordination-and-programme-management/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Forward Planning and Site Acquisitions",
+      "role_url": "https://www.gov.ie/en/department-of-education/roles/acting-principal-officer-forward-planning-and-site-acquisitions/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Strategic Infrastructure Appraisal",
+      "role_url": "https://www.gov.ie/en/department-of-education/roles/principal-officer-devolved-projects-section/"
+    },
+    {
+      "kind": "role",
+      "title": "Technical Manager, Climate Action Unit",
+      "role_url": "https://www.gov.ie/en/department-of-education/roles/technical-manager-climate-action-unit/"
+    },
+    {
+      "kind": "role",
+      "title": "Technical Manager, Digital Strategy and Projects",
+      "role_url": "https://www.gov.ie/en/department-of-education/roles/technical-manager-digital-strategy-and-projects/"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Assistant Secretary, Curriculum and Assessment"
+    },
+    {
+      "kind": "role",
+      "title": "Assistant Secretary for Curriculum, Assessment and Teacher Professional Learning",
+      "role_url": "https://www.gov.ie/en/department-of-education/roles/assistant-secretary-for-curriculum-assessment-and-teacher-professional-learning/"
+    },
+    {
+      "kind": "direct_reports"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Curriculum and Assessment Policy (Primary)",
+      "role_url": "https://www.gov.ie/en/department-of-education/roles/principal-officer-curriculum-and-assessment-unit/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Curriculum and Assessment Policy (Post-Primary)",
+      "role_url": "https://www.gov.ie/en/department-of-education/roles/principal-officer-curriculum-and-assessment-unit-3/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Senior Cycle Redevelopment",
+      "role_url": "https://www.gov.ie/en/department-of-education/roles/principal-officer-curriculum-and-assessment-unit-2/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Teacher Professional Learning and Early Years",
+      "role_url": "https://www.gov.ie/en/department-of-education/roles/principal-officer-teacher-professional-learning-and-early-years/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Parental Complaints/Child Protection",
+      "role_url": "https://www.gov.ie/en/department-of-education/roles/principal-officer-parental-complaintschild-protection/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, School Workforce Policy and Planning Unit",
+      "role_url": "https://www.gov.ie/en/department-of-education/roles/principal-officer-school-workforce-policy-and-planning-unit/"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Assistant Secretary, Major Operations"
+    },
+    {
+      "kind": "role",
+      "title": "Assistant Secretary, Major Operations",
+      "role_url": "https://www.gov.ie/en/department-of-education/roles/assistant-secretary-major-operations/"
+    },
+    {
+      "kind": "direct_reports"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Schools Payroll",
+      "role_url": "https://www.gov.ie/en/department-of-education/roles/principal-officer-teacher-payroll/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Schools Payroll",
+      "role_url": "https://www.gov.ie/en/department-of-education/roles/principal-officer-schools-employee-payroll/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Pensions Unit",
+      "role_url": "https://www.gov.ie/en/department-of-education/roles/principal-officer-pensions-unit-2/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, ESBS Payroll Operations ETB",
+      "role_url": "https://www.gov.ie/en/department-of-education/roles/principal-officer-esbs-payroll-shared-services/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Higher Ed Payroll Shared Services",
+      "role_url": "https://www.gov.ie/en/department-of-education/roles/principal-officer-higher-ed-payroll-shared-services/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Education Shared Business Services (ESBS) Finance ETB",
+      "role_url": "https://www.gov.ie/en/department-of-education/roles/principal-officer-education-shared-business-services-esbs-finance-shared-services-2/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Education Procurement Oversight",
+      "role_url": "https://www.gov.ie/en/department-of-education/roles/principal-officer-shared-services-implementation-unit-and-procurement/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, School Transport Operations",
+      "role_url": "https://www.gov.ie/en/department-of-education/roles/principal-officeracting-school-transport-section/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, School Transport Governance and Reform",
+      "role_url": "https://www.gov.ie/en/department-of-education/roles/principal-officer-school-transport-governance-and-reform/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, FET Funding and Reporting Reform",
+      "role_url": "https://www.gov.ie/en/department-of-education/roles/principal-officer-fet-funding-and-reporting-reform/"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Assistant Secretary, Chief Information Officer"
+    },
+    {
+      "kind": "role",
+      "title": "Assistant Secretary, Chief Information Officer",
+      "role_url": "https://www.gov.ie/en/department-of-education/roles/assistant-secretary-chief-information-officer/"
+    },
+    {
+      "kind": "direct_reports"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, ICT Service Delivery",
+      "role_url": "https://www.gov.ie/en/department-of-education/roles/principal-officer-it-unit/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, ICT Business Applications",
+      "role_url": "https://www.gov.ie/en/department-of-education/roles/principal-officer-ict-business-applications/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, ICT School Employee HCM Payroll",
+      "role_url": "https://www.gov.ie/en/department-of-education/roles/principal-officer-public-service-reform-programme-office-shared-services/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, IT Data Office",
+      "role_url": "https://www.gov.ie/en/department-of-education/roles/principal-officer-it-data-office/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Digital Strategy for Schools",
+      "role_url": "https://www.gov.ie/en/department-of-education/roles/principal-officer-digital-strategy-for-schools/"
+    },
+    {
+      "kind": "role",
+      "title": "(Acting) Principal Officer, Programme Management Office",
+      "role_url": "https://www.gov.ie/en/department-of-education/roles/principal-officer-programme-management-office/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Statistics",
+      "role_url": "https://www.gov.ie/en/department-of-education/roles/senior-statistician-statistics/"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Chief Inspector, Education"
+    },
+    {
+      "kind": "role",
+      "title": "Chief Inspector",
+      "role_url": "https://www.gov.ie/en/department-of-education/roles/chief-inspector/"
+    },
+    {
+      "kind": "direct_reports"
+    },
+    {
+      "kind": "role",
+      "title": "Deputy Chief Inspector",
+      "role_url": "https://www.gov.ie/en/department-of-education/roles/deputy-chief-inspector-education-inspectorate-2/"
+    },
+    {
+      "kind": "role",
+      "title": "Chief Quality Officer",
+      "role_url": "https://www.gov.ie/en/department-of-education/roles/chief-quality-officer/"
+    },
+    {
+      "kind": "role",
+      "title": "Assistant Chief Inspector",
+      "role_url": "https://www.gov.ie/en/department-of-education/roles/assistant-chief-inspector-education-inspectorate/"
+    },
+    {
+      "kind": "role",
+      "title": "Assistant Chief Inspector",
+      "role_url": "https://www.gov.ie/en/department-of-education/roles/assistant-chief-inspector-education-inspectorate/"
+    },
+    {
+      "kind": "role",
+      "title": "Assistant Chief Inspector",
+      "role_url": "https://www.gov.ie/en/department-of-education/roles/assistant-chief-inspector-education-inspectorate/"
+    },
+    {
+      "kind": "role",
+      "title": "Assistant Chief Inspector",
+      "role_url": "https://www.gov.ie/en/department-of-education/roles/assistant-chief-inspector-education-inspectorate/"
+    },
+    {
+      "kind": "role",
+      "title": "Assistant Chief Inspector",
+      "role_url": "https://www.gov.ie/en/department-of-education/roles/assistant-chief-inspector-education-inspectorate/"
+    },
+    {
+      "kind": "role",
+      "title": "(Acting) Assistant Chief Inspector",
+      "role_url": "https://www.gov.ie/en/department-of-education/roles/acting-evaluation-support-and-research-unit/"
+    },
+    {
+      "kind": "role",
+      "title": "Assistant Chief Inspector",
+      "role_url": "https://www.gov.ie/en/department-of-education/roles/assistant-chief-inspector-education-inspectorate/"
+    },
+    {
+      "kind": "role",
+      "title": "Assistant Chief Inspector",
+      "role_url": "https://www.gov.ie/en/department-of-education/roles/assistant-chief-inspector-education-inspectorate/"
+    },
+    {
+      "kind": "role",
+      "title": "Assistant Chief Inspector",
+      "role_url": "https://www.gov.ie/en/department-of-education/roles/assistant-chief-inspector-education-inspectorate/"
+    }
+  ],
+  "held_back": []
+}

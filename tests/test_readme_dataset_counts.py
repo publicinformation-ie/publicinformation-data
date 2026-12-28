@@ -25,6 +25,7 @@ PRIMARY = {
     "data.gov.ie Links": ("data-gov-ie-links", "data-gov-ie-links.csv"),
     "datacatalogue.gov.ie Links": ("datacatalogue-gov-ie-links", "datacatalogue-gov-ie-links.csv"),
     "lobbying.ie Links": ("lobbying-ie-links", "lobbying-ie-links.csv"),
+    "Department Units": ("department-units", "units.csv"),
     "Staff Numbers": ("staff-numbers", "staff-numbers.csv"),
     "Public Body Actions": ("public-body-actions", "actions.csv"),
     "Motions": ("motions", "motions.csv"),

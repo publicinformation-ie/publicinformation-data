@@ -29,7 +29,7 @@ Start at [`public/README.md`](public/README.md) — the data hub, with one entry
 
 #### Curated Linked Data datasets
 
-<!-- count:datasets -->15<!-- /count --> datasets are published as versioned Linked Data under `public/latest/<dataset>/` (always the newest release) and `public/vX.Y.Z/<dataset>/` (immutable per-version snapshots), each with its own README, CSV and CSV metadata, and JSON-LD where the dataset provides it (Transport Policies is CSV/CSVW only; SPC Meetings publishes per-table JSON-LD; Transport RACI publishes CSV/CSVW, JSON and TTL variants):
+<!-- count:datasets -->16<!-- /count --> datasets are published as versioned Linked Data under `public/latest/<dataset>/` (always the newest release) and `public/vX.Y.Z/<dataset>/` (immutable per-version snapshots), each with its own README, CSV and CSV metadata, and JSON-LD where the dataset provides it (Transport Policies is CSV/CSVW only; SPC Meetings publishes per-table JSON-LD; Transport RACI publishes CSV/CSVW, JSON and TTL variants):
 
 | Dataset | Version | Records | Docs |
 |---------|---------|---------|------|
@@ -42,6 +42,7 @@ Start at [`public/README.md`](public/README.md) — the data hub, with one entry
 | datacatalogue.gov.ie Links | v1.0.0 | 76 | [`public/latest/datacatalogue-gov-ie-links/README.md`](public/latest/datacatalogue-gov-ie-links/README.md) |
 | lobbying.ie Links | v1.0.0 | 121 | [`public/latest/lobbying-ie-links/README.md`](public/latest/lobbying-ie-links/README.md) |
 | Consultation Feeds | v1.0.0 | 26 | [`public/latest/consultation-feeds/README.md`](public/latest/consultation-feeds/README.md) |
+| Department Units | v1.0.0 | 942 | [`public/latest/department-units/README.md`](public/latest/department-units/README.md) |
 | Staff Numbers | v1.0.0 | 220 | [`public/latest/staff-numbers/README.md`](public/latest/staff-numbers/README.md) |
 | Public Body Actions | v3.5.0 | 1,169 | [`public/latest/public-body-actions/README.md`](public/latest/public-body-actions/README.md) |
 | Motions | v3.1.0 | 53,866 | [`public/latest/motions/README.md`](public/latest/motions/README.md) |
@@ -313,7 +314,7 @@ All files in the `public/` directory are safe for direct use. There are two tier
 
 ### Curated Linked Data datasets
 
-The curated datasets — Public Bodies, FOI Disclosures, FOI Request Files, Who Does What, data.gov.ie Links, datacatalogue.gov.ie Links, lobbying.ie Links, Consultation Feeds, Staff Numbers, Public Body Actions, Motions, Active Travel Allocations, SPC Meetings, Transport RACI, and Transport Policies — implement 3-4 star Linked Data best practices and are published as JSON-LD + CSV where applicable (Transport Policies is CSV only) under `public/latest/<dataset>/` (always the newest release) and `public/vX.Y.Z/<dataset>/` (immutable per-version snapshots). Each dataset has its own `README.md` documenting its data model, versioning, and provenance — see the table in [Get the Data](#get-the-data) above. Shared technical-reference files:
+The curated datasets — Public Bodies, FOI Disclosures, FOI Request Files, Who Does What, data.gov.ie Links, datacatalogue.gov.ie Links, lobbying.ie Links, Consultation Feeds, Department Units, Staff Numbers, Public Body Actions, Motions, Active Travel Allocations, SPC Meetings, Transport RACI, and Transport Policies — implement 3-4 star Linked Data best practices and are published as JSON-LD + CSV where applicable (Transport Policies is CSV only) under `public/latest/<dataset>/` (always the newest release) and `public/vX.Y.Z/<dataset>/` (immutable per-version snapshots). Each dataset has its own `README.md` documenting its data model, versioning, and provenance — see the table in [Get the Data](#get-the-data) above. Shared technical-reference files:
 
 - **`public/catalog/`**: DCAT-AP 3.0 compliant dataset metadata (RDF/Turtle), one `.ttl` per dataset
 - **`public/schemas/`**: JSON Schema for validation, one per dataset

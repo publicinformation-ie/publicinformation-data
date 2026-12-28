@@ -1,0 +1,408 @@
+{
+  "page_url": "https://www.gov.ie/en/department-of-climate-energy-and-the-environment/organisation-information/department-of-the-environment-climate-and-communications-who-does-what/",
+  "source_updated": "2026-11-27",
+  "retrieved": "2026-12-28",
+  "html_sha256": "cd6b8ce95d215f5166597832cd88124a64180256d0706e1203d1dd6f97d9162d",
+  "blocks": [
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Secretary General"
+    },
+    {
+      "kind": "role",
+      "title": "Secretary General of the Department of Climate, Energy and the Environment",
+      "role_url": "https://www.gov.ie/en/department-of-climate-energy-and-the-environment/roles/secretary-general-of-the-department-of-the-environment-climate-and-communications/"
+    },
+    {
+      "kind": "direct_reports"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Assistant Secretary, Grid and Strategy"
+    },
+    {
+      "kind": "role",
+      "title": "Assistant Secretary, Grid and Strategy",
+      "role_url": "https://www.gov.ie/en/department-of-climate-energy-and-the-environment/roles/assistant-secretary-grid-and-strategy/"
+    },
+    {
+      "kind": "direct_reports"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Grid Governance and Investment Section",
+      "role_url": "https://www.gov.ie/en/department-of-climate-energy-and-the-environment/roles/grid-governance-and-investment/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Corporate Governance - Commercial",
+      "role_url": "https://www.gov.ie/en/department-of-climate-energy-and-the-environment/roles/principal-officer-corporate-governance-commercial/"
+    },
+    {
+      "kind": "role",
+      "title": "Chief Technical Advisory Officer, Energy Technical Advisory Section",
+      "role_url": "https://www.gov.ie/en/department-of-climate-energy-and-the-environment/roles/chief-technical-advisor-energy-technical-advisory-unit/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Electricity Networks and Systems",
+      "role_url": "https://www.gov.ie/en/department-of-climate-energy-and-the-environment/roles/principal-officer-electricity-networks-and-systems/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Grid Policy",
+      "role_url": "https://www.gov.ie/en/department-of-climate-energy-and-the-environment/roles/grid-policy/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Energy Strategic Planning",
+      "role_url": "https://www.gov.ie/en/department-of-climate-energy-and-the-environment/roles/principal-officer-energy-strategic-planning/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Grid Adaptation and Emergency Planning",
+      "role_url": "https://www.gov.ie/en/department-of-climate-energy-and-the-environment/roles/principal-officer-grid-adaptation-and-emergency-planning/"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Assistant Secretary, Climate Action and Environment Policy"
+    },
+    {
+      "kind": "role",
+      "title": "Assistant Secretary, Climate Action and Environment",
+      "role_url": "https://www.gov.ie/en/department-of-climate-energy-and-the-environment/roles/assistant-secretary-environment-climate-action-and-environment/"
+    },
+    {
+      "kind": "direct_reports"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Advisor, Environment and Climate Research and Advisory Section",
+      "role_url": "https://www.gov.ie/en/department-of-climate-energy-and-the-environment/roles/principal-advisor-environment-and-climate-research-and-advisory-section/"
+    },
+    {
+      "kind": "role",
+      "title": "Senior Advisor, Environment and Climate Research and Advisory Section",
+      "role_url": "https://www.gov.ie/en/department-of-climate-energy-and-the-environment/roles/senior-advisor-environment-and-climate-research-and-advisory-section/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, National Adaptation Policy and the Bioeconomy",
+      "role_url": "https://www.gov.ie/en/department-of-climate-energy-and-the-environment/roles/principal-officer-national-adaptation-policy-and-the-bioeconomy/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Air, Noise and EPA Licencing",
+      "role_url": "https://www.gov.ie/en/department-of-climate-energy-and-the-environment/roles/principal-officer-air-noise-and-epa-licencing/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Citizens and Communities",
+      "role_url": "https://www.gov.ie/en/department-of-climate-energy-and-the-environment/roles/principal-officer-citizens-and-communities/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Climate Policy, Planning and Implementation",
+      "role_url": "https://www.gov.ie/en/department-of-climate-energy-and-the-environment/roles/principal-officer-climate-policy-planning-and-implementation/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Land and ETS",
+      "role_url": "https://www.gov.ie/en/department-of-climate-energy-and-the-environment/roles/principal-officer-land-and-ets/"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Assistant Secretary, Security of Supply and Generation"
+    },
+    {
+      "kind": "role",
+      "title": "Assistant Secretary, Security of Supply and Generation",
+      "role_url": "https://www.gov.ie/en/department-of-climate-energy-and-the-environment/roles/assistant-secretary-security-of-supply-and-generation/"
+    },
+    {
+      "kind": "direct_reports"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Offshore Wind Development Section",
+      "role_url": "https://www.gov.ie/en/department-of-climate-energy-and-the-environment/roles/principal-officer-offshore-wind-development/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Renewable Electricity",
+      "role_url": "https://www.gov.ie/en/department-of-climate-energy-and-the-environment/roles/principal-officer-renewable-electricity/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Strategic Gas Emergency Reserve Delivery",
+      "role_url": "https://www.gov.ie/en/department-of-climate-energy-and-the-environment/roles/principal-officer-strategic-gas-emergency-reserve-delivery/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Wholesale Electricty Markets, Generation and Storage",
+      "role_url": "https://www.gov.ie/en/department-of-climate-energy-and-the-environment/roles/principal-officer-wholesale-electricty-markets-generation-and-storage/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Electricity Storage and Hydrogen Policy",
+      "role_url": "https://www.gov.ie/en/department-of-climate-energy-and-the-environment/roles/principal-officer-electricity-storage-and-hydrogen-policy/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Future Offshore Energy",
+      "role_url": "https://www.gov.ie/en/department-of-climate-energy-and-the-environment/roles/principal-officer-future-offshore-energy/"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Assistant Secretary, Corporate Affairs and Strategic Development"
+    },
+    {
+      "kind": "role",
+      "title": "Assistant Secretary, Corporate Affairs and Strategic Development",
+      "role_url": "https://www.gov.ie/en/department-of-climate-energy-and-the-environment/roles/assistant-secretary-corporate-affairs-and-strategic-development/"
+    },
+    {
+      "kind": "direct_reports"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Multiannual Funding Section",
+      "role_url": "https://www.gov.ie/en/department-of-climate-energy-and-the-environment/roles/principal-officer-multiannual-funding-section-1/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Multiannual Funding Section",
+      "role_url": "https://www.gov.ie/en/department-of-climate-energy-and-the-environment/roles/principal-officer-multiannual-funding-section/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Finance",
+      "role_url": "https://www.gov.ie/en/department-of-climate-energy-and-the-environment/roles/principal-officer-finance/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Solicitor, Legal Unit",
+      "role_url": "https://www.gov.ie/en/department-of-climate-energy-and-the-environment/roles/principal-solicitor-legal-unit/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Strategic Human Resources",
+      "role_url": "https://www.gov.ie/en/department-of-climate-energy-and-the-environment/roles/principal-officer-strategic-human-resources/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Internal Corporate Governance Section",
+      "role_url": "https://www.gov.ie/en/department-of-climate-energy-and-the-environment/roles/principal-officer-internal-corporate-governance-section/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Corporate Services and Organisation Strategy Section",
+      "role_url": "https://www.gov.ie/en/department-of-climate-energy-and-the-environment/roles/principal-officer-corporate-services-and-organisation-strategy/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Information and Communications Technology",
+      "role_url": "https://www.gov.ie/en/department-of-climate-energy-and-the-environment/roles/principal-officer-information-and-communications-technology/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Communications and Media Relations Section",
+      "role_url": "https://www.gov.ie/en/department-of-climate-energy-and-the-environment/roles/principal-officer-communications-and-media-relations-section/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Corporate Operations Office",
+      "role_url": "https://www.gov.ie/en/department-of-climate-energy-and-the-environment/roles/principal-officer-corporate-operations-office/"
+    },
+    {
+      "kind": "role",
+      "title": "Financial Advisor, Financial and Commercial Advisory Services Section",
+      "role_url": "https://www.gov.ie/en/department-of-climate-energy-and-the-environment/roles/financial-advisor-financial-and-commercial-advisory-services-section/"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Chief Audit Officer"
+    },
+    {
+      "kind": "role",
+      "title": "Chief Audit Officer",
+      "role_url": "https://www.gov.ie/en/department-of-climate-energy-and-the-environment/roles/chief-audit-officer/"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Assistant Secretary, Circular Economy and Resource Efficiency"
+    },
+    {
+      "kind": "role",
+      "title": "Assistant Secretary, Circular Economy and Resource Efficiency",
+      "role_url": "https://www.gov.ie/en/department-of-climate-energy-and-the-environment/roles/assistant-secretary-circular-economy-and-resource-efficiency/"
+    },
+    {
+      "kind": "direct_reports"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Circular Economy - Strategic Policy",
+      "role_url": "https://www.gov.ie/en/department-of-climate-energy-and-the-environment/roles/principal-officer-circular-economy-strategic-policy/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Circular Economy - Materials Management",
+      "role_url": "https://www.gov.ie/en/department-of-climate-energy-and-the-environment/roles/principal-officer-circular-economy-materials-management/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Geoscience Policy and GSI Governance",
+      "role_url": "https://www.gov.ie/en/department-of-climate-energy-and-the-environment/roles/principal-officer-geoscience-policy-and-gsi-governance/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Inland Fisheries",
+      "role_url": "https://www.gov.ie/en/department-of-climate-energy-and-the-environment/roles/principal-officer-inland-fisheries/"
+    },
+    {
+      "kind": "role",
+      "title": "Director, Geological Survey Ireland",
+      "role_url": "https://www.gov.ie/en/department-of-climate-energy-and-the-environment/roles/director-geological-survey-ireland/"
+    },
+    {
+      "kind": "role",
+      "title": "Head of Geoscience Regulation Office (GSRO)",
+      "role_url": "https://www.gov.ie/en/department-of-climate-energy-and-the-environment/roles/head-of-geoscience-regulation-office-gsro/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, CERE Programme Delivery",
+      "role_url": "https://www.gov.ie/en/department-of-climate-energy-and-the-environment/roles/principal-officer-cere-programme-delivery/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Corporate Governance - Non-Commercial",
+      "role_url": "https://www.gov.ie/en/department-of-climate-energy-and-the-environment/roles/principal-officer-corporate-governance-non-commercial/"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Assistant Secretary, Demand, Energy Affordability and Competitiveness"
+    },
+    {
+      "kind": "role",
+      "title": "Assistant Secretary, Demand, Energy Affordability and Competitiveness",
+      "role_url": "https://www.gov.ie/en/department-of-climate-energy-and-the-environment/roles/assistant-secretary-demand-energy-affordability-and-competitiveness/"
+    },
+    {
+      "kind": "direct_reports"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Public Sector and Enterprise Energy Efficiency",
+      "role_url": "https://www.gov.ie/en/department-of-climate-energy-and-the-environment/roles/principal-officer-public-sector-and-enterprise-energy-efficency/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Residential and Community Energy Efficiency",
+      "role_url": "https://www.gov.ie/en/department-of-climate-energy-and-the-environment/roles/principal-officer-residential-and-communal-energy-efficiency/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Renewable Heat Policy, Gas Safety and EU Transposition",
+      "role_url": "https://www.gov.ie/en/department-of-climate-energy-and-the-environment/roles/principal-officer-renewable-heat-policy-gas-safety-and-eu-transposition/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Renewable Heat Delivery Section",
+      "role_url": "https://www.gov.ie/en/department-of-climate-energy-and-the-environment/roles/principal-officer-renewable-heat-delivery-section/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Energy Demand, Competitiveness and Productivity",
+      "role_url": "https://www.gov.ie/en/department-of-climate-energy-and-the-environment/roles/principal-officer-energy-demand-competitiveness-and-productivity/"
+    },
+    {
+      "kind": "role",
+      "title": "Senior Economist, Economic Advisory Section",
+      "role_url": "https://www.gov.ie/en/department-of-climate-energy-and-the-environment/roles/senior-economist-economic-advisory-section/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Retail Energy Affordability, Policy and Regulation Section",
+      "role_url": "https://www.gov.ie/en/department-of-climate-energy-and-the-environment/roles/principal-officer-retail-energy-policy-and-regulation-section/"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Assistant Secretary, EU, International and Marine Affairs"
+    },
+    {
+      "kind": "role",
+      "title": "Assistant Secretary, EU, International and Marine Affairs",
+      "role_url": "https://www.gov.ie/en/department-of-climate-energy-and-the-environment/roles/assistant-secretary-eu-international-and-marine-affairs/"
+    },
+    {
+      "kind": "direct_reports"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, EU and International Energy",
+      "role_url": "https://www.gov.ie/en/department-of-climate-energy-and-the-environment/roles/principal-officer-eu-and-international-energy/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Presidency Programme Management Office",
+      "role_url": "https://www.gov.ie/en/department-of-climate-energy-and-the-environment/roles/principal-officer-presidency-programme-management-office/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Marine Strategic Policy Section",
+      "role_url": "https://www.gov.ie/en/department-of-climate-energy-and-the-environment/roles/principal-officer-marine-strategic-policy-section/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, EU and International Climate",
+      "role_url": "https://www.gov.ie/en/department-of-climate-energy-and-the-environment/roles/principal-officer-eu-and-international-climate/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, EU and International Environment and Circular Economy",
+      "role_url": "https://www.gov.ie/en/department-of-climate-energy-and-the-environment/roles/principal-officer-eu-and-international-environment-and-circular-economy/"
+    },
+    {
+      "kind": "role",
+      "title": "Senior Advisor, EU and International Environment and Circular Economy",
+      "role_url": "https://www.gov.ie/en/department-of-climate-energy-and-the-environment/roles/senior-advisor-eu-and-international-environment-and-circular-economy/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Advisor, Marine Environment and Planning",
+      "role_url": "https://www.gov.ie/en/department-of-climate-energy-and-the-environment/roles/principal-advisor-marine-environment-and-planning/"
+    },
+    {
+      "kind": "role",
+      "title": "Senior Planning Advisor, Marine Environment and Planning",
+      "role_url": "https://www.gov.ie/en/department-of-climate-energy-and-the-environment/roles/senior-planning-advisor-marine-environment-and-planning/"
+    },
+    {
+      "kind": "role",
+      "title": "Senior Marine Advisor, Marine Environment and Planning",
+      "role_url": "https://www.gov.ie/en/department-of-climate-energy-and-the-environment/roles/senior-marine-advisor-marine-environment-and-planning/"
+    },
+    {
+      "kind": "role",
+      "title": "Senior Marine Advisor, Marine Environment and Planning",
+      "role_url": "https://www.gov.ie/en/department-of-climate-energy-and-the-environment/roles/senior-marine-advisor-marine-environment-and-planning-1/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, DMAP Implementation and Marine Regulation",
+      "role_url": "https://www.gov.ie/en/department-of-climate-energy-and-the-environment/roles/principal-officer-dmap-implementation-and-marine-regulation/"
+    }
+  ],
+  "held_back": []
+}

@@ -44,6 +44,10 @@ Links from each public body to its page on lobbying.ie, Ireland's Register of Lo
 
 Links from each local authority to its RSS feed of open and upcoming public consultations, where it publishes one: subscribe to a single council with its `feed_url`, or import the [OPML file](latest/consultation-feeds/consultation-feeds.opml) into a feed reader to follow all 26 at once. Five councils (Clare, Cork County, Dún Laoghaire-Rathdown, Leitrim and Wicklow) do not publish a usable feed and are not listed yet.
 
+## [Department units](https://data.publicinformation.ie/latest/department-units/units.csv)
+
+The divisions and units gov.ie lists for each of the 18 government departments, and the public bodies a few of them oversee or name. Most units have no link: that means none was found in the pages checked, not that none exists. The links are in a separate file. See also [the links](https://data.publicinformation.ie/latest/department-units/unit-body-links.csv).
+
 ## [Staff numbers](https://data.publicinformation.ie/latest/staff-numbers/staff-numbers.csv)
 
 Full-time-equivalent (FTE) staff numbers for the latest reported quarter, from the Department of Public Expenditure's public service numbers file. Each row is linked to a public body where its name could be matched; aggregates such as Second Level Education are kept as unmatched rows so the totals still add up.

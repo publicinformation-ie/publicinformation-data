@@ -100,6 +100,15 @@ Paid steps: `search_websites_apify` (apify), `search_websites_llm` (llm).
 | 2 | `match_public_bodies` |
 | 3 | `apply_overrides` |
 
+### `departmentunits_pipeline` (4 steps)
+
+| # | Step |
+|---:|---|
+| 1 | `parse_unit_roles` |
+| 2 | `resolve_units` |
+| 3 | `propose_body_links` |
+| 4 | `apply_links` |
+
 ### `document_pipeline` (21 steps)
 
 | # | Step |
@@ -271,6 +280,7 @@ Separate suites, all via `uv run pytest`:
 | Document pipeline | `uv run pytest pipelines/document_pipeline/tests -q` |
 | SPC pipeline steps | `uv run pytest pipelines/spc_pipeline/tests -q` |
 | Councillors pipeline | `uv run pytest pipelines/councillors_pipeline/tests -q` |
+| Department units pipeline | `uv run pytest pipelines/departmentunits_pipeline/tests -q` |
 | Policy library pipeline | `uv run pytest pipelines/policy_library_pipeline/tests -q` |
 | Scripts / transforms (repo root) | `uv run pytest tests/ -q` |
 | Type checking | `uv run pyright` (shared `src/` library) |
@@ -331,6 +341,7 @@ pipelines/
   cso_pipeline/        # CSO Register ingestion; resolve_website_urls reused by foi_pipeline
   councillors_pipeline/  # Current councillor roster from contactyourtd.ie (unofficial); settles minutes proposer/seconder names
   wdw_pipeline/        # "Who Does What" plain-English descriptions
+  departmentunits_pipeline/  # Department divisions and units, and their links to public bodies → department-units
   datagovie_pipeline/  # data.gov.ie organisation links
   datacatalogue_pipeline/  # datacatalogue.gov.ie organisation links
   foigovie_pipeline/   # foi.gov.ie body matching

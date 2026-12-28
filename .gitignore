@@ -120,3 +120,4 @@ pipelines/document_pipeline/node_modules/
 # policy_library_pipeline local outputs (exports are internal until post-pilot publish decision; listing cache is regenerable)
 pipelines/policy_library_pipeline/steps/fetch_listings/cache/
 pipelines/policy_library_pipeline/steps/export_inventory/*.json
+pipelines/departmentunits_pipeline/data/html/

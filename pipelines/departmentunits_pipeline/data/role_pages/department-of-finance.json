@@ -1,0 +1,41 @@
+[
+  {
+    "role_url": "https://www.gov.ie/en/department-of-finance/roles/deputy-head-of-unit-shareholding-and-financial-advisory-division/",
+    "title": "Deputy Head of Unit, Shareholding and Financial Advisory Division",
+    "source_updated": "2025-04-12",
+    "retrieved": "2026-12-28",
+    "html_sha256": "0981c77442dcf22c8c2e0bcef1e592c018f2d433af8058d51a4685eb2a3b5141",
+    "sentences": [],
+    "held_back": []
+  },
+  {
+    "role_url": "https://www.gov.ie/en/department-of-finance/roles/head-of-the-shareholding-and-financial-advisory-division/",
+    "title": "Head of the Shareholding and Financial Advisory Division",
+    "source_updated": "2025-04-11",
+    "retrieved": "2026-12-28",
+    "html_sha256": "3cd17625c5358ff670af9582119dae23ae1b6925d7f532e1abc493ba1020daaf",
+    "sentences": [
+      "The Head of the Shareholding and Financial Advisory Division has responsibility at Assistant Secretary level equivalent for managing the State’s investments in the banking sector.",
+      "The role also requires advising the Minister for Finance, Public Expenditure & Reform on their interests in the National Asset Managment Agency (NAMA) and the Irish Bank Resolution Corporation (IBRC) (in Special Liquidation) and on Credit Union policy."
+    ],
+    "held_back": []
+  },
+  {
+    "role_url": "https://www.gov.ie/en/department-of-finance/roles/principal-officer-shareholding-and-financial-advisory-division/",
+    "title": "Principal Officer, Shareholding and Financial Advisory Division",
+    "source_updated": "2023-07-28",
+    "retrieved": "2026-12-28",
+    "html_sha256": "03ae60e3b90bf336c188b70b50bc2cab5a06d9943093d436d5c43955c27bd704",
+    "sentences": [],
+    "held_back": []
+  },
+  {
+    "role_url": "https://www.gov.ie/en/department-of-finance/roles/specialist-shareholding-and-financial-advisory-division/",
+    "title": "Specialist, Shareholding and Financial Advisory Division",
+    "source_updated": "2025-04-12",
+    "retrieved": "2026-12-28",
+    "html_sha256": "d4e24caada27e9523f4d000a7a8b051768eb2074f59b3446e74862ad2aa4e737",
+    "sentences": [],
+    "held_back": []
+  }
+]

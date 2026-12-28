@@ -1,0 +1,64 @@
+[
+  {
+    "role_url": "https://www.gov.ie/en/department-of-climate-energy-and-the-environment/roles/grid-governance-and-investment/",
+    "title": "Principal Officer, Grid Governance and Investment Section",
+    "source_updated": "2026-11-20",
+    "retrieved": "2026-12-28",
+    "html_sha256": "8cb28bdf18efa0544204518d58b8b4c41f535acbd940d0f151fbc9ab5edf0bff",
+    "sentences": [],
+    "held_back": []
+  },
+  {
+    "role_url": "https://www.gov.ie/en/department-of-climate-energy-and-the-environment/roles/principal-officer-air-noise-and-epa-licencing/",
+    "title": "Principal Officer, Air, Noise and EPA Licencing",
+    "source_updated": "2026-11-24",
+    "retrieved": "2026-12-28",
+    "html_sha256": "9e9a17c073032da1c5fc2b1e22eafe0df7f56d47e197cbb2a0de34f5d054fe8c",
+    "sentences": [
+      "The Principal Officer leading the Air, Noise and EPA Licencing Section is responsible for policy and legislation and works with the Environment and Climate Research and Advisory Section, across:",
+      "Environmental Protection Agency industrial licensing (Industrial Emissions / Integrated Pollution Control) including Environment (Miscellaneous Provisions) Bill 2025 and EIA Extraction of Peat (infringement)",
+      "Environmental Noise Directive and noise nuisance under the EPA Act 1992"
+    ],
+    "held_back": []
+  },
+  {
+    "role_url": "https://www.gov.ie/en/department-of-climate-energy-and-the-environment/roles/principal-officer-corporate-governance-commercial/",
+    "title": "Principal Officer, Corporate Governance - Commercial",
+    "source_updated": "2026-11-20",
+    "retrieved": "2026-12-28",
+    "html_sha256": "4059e6c396038d7d87bbb1c445e53a23dca6ef75d2cce4d122026a7fe88776ff",
+    "sentences": [],
+    "held_back": []
+  },
+  {
+    "role_url": "https://www.gov.ie/en/department-of-climate-energy-and-the-environment/roles/principal-officer-corporate-governance-non-commercial/",
+    "title": "Principal Officer, Corporate Governance - Non-Commercial",
+    "source_updated": "2026-01-09",
+    "retrieved": "2026-12-28",
+    "html_sha256": "06f5462bda673be2364f58f2408cde74bb22a665d2c5a71acf02287abf71f7c3",
+    "sentences": [
+      "The Principal Officer has responsibility for ensuring effective corporate governance of the non-commercial bodies under the aegis of the Department of Climate, Energy and the Environment."
+    ],
+    "held_back": []
+  },
+  {
+    "role_url": "https://www.gov.ie/en/department-of-climate-energy-and-the-environment/roles/principal-officer-geoscience-policy-and-gsi-governance/",
+    "title": "Principal Officer, Geoscience Policy and GSI Governance",
+    "source_updated": "2026-11-27",
+    "retrieved": "2026-12-28",
+    "html_sha256": "b476c5e222b49db6a85944307edfb7bd1a825ad8370a685247c62bc121a538ae",
+    "sentences": [],
+    "held_back": []
+  },
+  {
+    "role_url": "https://www.gov.ie/en/department-of-climate-energy-and-the-environment/roles/principal-officer-internal-corporate-governance-section/",
+    "title": "Principal Officer, Internal Corporate Governance Section",
+    "source_updated": "2026-11-25",
+    "retrieved": "2026-12-28",
+    "html_sha256": "75a01d50f9325f36aac169bc5a45e1574972a09b94d83008e35e00623101c20a",
+    "sentences": [
+      "The Internal Corporate Governance Section is responsible for a number of key internal control functions, including:"
+    ],
+    "held_back": []
+  }
+]

@@ -1,0 +1,345 @@
+{
+  "page_url": "https://www.gov.ie/en/department-of-children-disability-and-equality/organisation-information/department-of-children-equality-disability-integration-and-youth-who-does-what/",
+  "source_updated": "2026-05-15",
+  "retrieved": "2026-12-28",
+  "html_sha256": "4e2dbd075f819cc08fc6e8cdc4f4c4526b54ab19fdd34734f670acb43f4ad98b",
+  "blocks": [
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Secretary General"
+    },
+    {
+      "kind": "role",
+      "title": "Secretary General of the Department of Children, Disability and Equality",
+      "role_url": "https://www.gov.ie/en/department-of-children-disability-and-equality/roles/secretary-general-of-the-department-of-children-equality-disability-integration-and-youth/"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Disability Division"
+    },
+    {
+      "kind": "role",
+      "title": "Assistant Secretary, Disability Division",
+      "role_url": "https://www.gov.ie/en/department-of-children-disability-and-equality/roles/assistant-secretary-disability-division/"
+    },
+    {
+      "kind": "direct_reports"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Disability Finance and Reform",
+      "role_url": "https://www.gov.ie/en/department-of-children-disability-and-equality/roles/principal-officer-disability-finance-and-reform/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Disability Governance and Performance",
+      "role_url": "https://www.gov.ie/en/department-of-children-disability-and-equality/roles/principal-officer-disability-governance-and-performance/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Disability Day Services",
+      "role_url": "https://www.gov.ie/en/department-of-children-disability-and-equality/roles/principal-officer-disability-day-services/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Disability Children's Services",
+      "role_url": "https://www.gov.ie/en/department-of-children-disability-and-equality/roles/principal-officer-disability-childrens-services/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Disability Residential Services",
+      "role_url": "https://www.gov.ie/en/department-of-children-disability-and-equality/roles/principal-officer-disability-residential-services/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Disability Equality Policy",
+      "role_url": "https://www.gov.ie/en/department-of-children-disability-and-equality/roles/principal-officer-equality-policy/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Disability Policy Unit",
+      "role_url": "https://www.gov.ie/en/department-of-children-disability-and-equality/roles/principal-officer-disability-policy-unit/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Disability Vision and Strategy",
+      "role_url": "https://www.gov.ie/en/department-of-children-disability-and-equality/roles/principal-officer-disability-vision-and-strategy/"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Early Learning and Care and School-Age Childcare Division"
+    },
+    {
+      "kind": "role",
+      "title": "Assistant Secretary, Early Learning and Care and School-Age Childcare Division",
+      "role_url": "https://www.gov.ie/en/department-of-children-disability-and-equality/roles/assistant-secretary-early-years-division/"
+    },
+    {
+      "kind": "direct_reports"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Operations, Communications and Co-ordination, ECCE, AIM and NCS",
+      "role_url": "https://www.gov.ie/en/department-of-children-disability-and-equality/roles/principal-officer-scheme-oversight-communication-and-coordination/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Government and Systems Development",
+      "role_url": "https://www.gov.ie/en/department-of-children-disability-and-equality/roles/principal-officer-government-and-systems-development/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Finance and Compliance",
+      "role_url": "https://www.gov.ie/en/department-of-children-disability-and-equality/roles/principal-officer-finance-compliance-research-and-data/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Sector Development",
+      "role_url": "https://www.gov.ie/en/department-of-children-disability-and-equality/roles/principal-officer-sector-development-acting/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Quality, Childminding and Early Years Strategy",
+      "role_url": "https://www.gov.ie/en/department-of-children-disability-and-equality/roles/principal-officer-quality/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Access and Inclusion, Research and Data",
+      "role_url": "https://www.gov.ie/en/department-of-children-disability-and-equality/roles/principal-officer-access-and-inclusion/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Forward Planning and Delivery",
+      "role_url": "https://www.gov.ie/en/department-of-children-disability-and-equality/roles/principal-officer-supply/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Workforce",
+      "role_url": "https://www.gov.ie/en/department-of-children-disability-and-equality/roles/principal-officer-workforce/"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Child Policy and Tusla Governance Division"
+    },
+    {
+      "kind": "role",
+      "title": "Assistant Secretary, Prevention, Early Intervention and Child Protection Division",
+      "role_url": "https://www.gov.ie/en/department-of-children-disability-and-equality/roles/assistant-secretary-prevention-early-intervention-child-protection-division/"
+    },
+    {
+      "kind": "direct_reports"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Alternative Care Policy Unit",
+      "role_url": "https://www.gov.ie/en/department-of-children-disability-and-equality/roles/principal-officer-alternative-care-policy-unit/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Principal Officer, Child Protection Operations and Performance Unit",
+      "role_url": "https://www.gov.ie/en/department-of-children-disability-and-equality/roles/child-protection-operations-performance-unit/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Tusla Governance and Performance Oversight Unit",
+      "role_url": "https://www.gov.ie/en/department-of-children-disability-and-equality/roles/principal-officer-tusla-governance-and-performance-oversight-unit/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Child Protection Policy and Legislation Unit",
+      "role_url": "https://www.gov.ie/en/department-of-children-disability-and-equality/roles/principal-officer-child-protection-policy-and-legislation-unit/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Prevention and Early Intervention Policy Unit",
+      "role_url": "https://www.gov.ie/en/department-of-children-disability-and-equality/roles/principal-officer-parenting-support-policy-unit/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Children's Detention Schools Unit",
+      "role_url": "https://www.gov.ie/en/department-of-children-disability-and-equality/roles/principal-officer-childrens-detention-schools-unit/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Alternative Care Capacity Unit",
+      "role_url": "https://www.gov.ie/en/department-of-children-disability-and-equality/roles/principal-officer-alternative-care-capacity-unit/"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Equality, Rights and Participation Division"
+    },
+    {
+      "kind": "role",
+      "title": "Acting Assistant Secretary, Equality, Rights and Participation Division",
+      "role_url": "https://www.gov.ie/en/department-of-children-disability-and-equality/roles/assistant-secretary-equality-participation-youth-international-and-adoption-division/"
+    },
+    {
+      "kind": "direct_reports"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Equality and Gender Equality",
+      "role_url": "https://www.gov.ie/en/department-of-children-disability-and-equality/roles/principal-officer-equality-and-gender-equality/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Traveller, Roma and LGBTI+ Policy",
+      "role_url": "https://www.gov.ie/en/department-of-children-disability-and-equality/roles/principal-officer-traveller-roma-and-lgbti-policy/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Play, Participation and Recreation Unit",
+      "role_url": "https://www.gov.ie/en/department-of-children-disability-and-equality/roles/principal-officer-play-participation-and-recreation-unit/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, EU and International Unit",
+      "role_url": "https://www.gov.ie/en/department-of-children-disability-and-equality/roles/principal-officer-eu-and-international-unit/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Adoption Policy Unit",
+      "role_url": "https://www.gov.ie/en/department-of-children-disability-and-equality/roles/principal-officer-adoption-policy/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Child Rights Policy Unit",
+      "role_url": "https://www.gov.ie/en/department-of-children-disability-and-equality/roles/principal-officer-child-rights-policy-unit/"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Mother and Baby Homes, Finance and Research Division"
+    },
+    {
+      "kind": "role",
+      "title": "Assistant Secretary General, Mother and Baby Homes, Finance and Research Division",
+      "role_url": "https://www.gov.ie/en/department-of-children-disability-and-equality/roles/assistant-secretary-mother-and-baby-homes-finance-and-research-division/"
+    },
+    {
+      "kind": "direct_reports"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Payment Scheme Executive Office",
+      "role_url": "https://www.gov.ie/en/department-of-children-disability-and-equality/roles/principal-officer-payment-scheme-executive-office/"
+    },
+    {
+      "kind": "role",
+      "title": "Senior Statistician, Data and Analytics Unit (Seconded to the Department of Children, Disability and Equality)",
+      "role_url": "https://www.gov.ie/en/department-of-children-disability-and-equality/roles/senior-statistician-data-and-analytics-seconded-to-the-department-of-children-equality-disability-integration-and-youth/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Memorialisation and Historic Burials Unit",
+      "role_url": "https://www.gov.ie/en/department-of-children-disability-and-equality/roles/principal-officer-memorialisation-and-historic-burials-unit/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Mother and Baby Homes Action Plan Unit",
+      "role_url": "https://www.gov.ie/en/department-of-children-disability-and-equality/roles/principal-officer-mother-and-baby-homes-action-plan-unit/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Research and Evaluation Unit",
+      "role_url": "https://www.gov.ie/en/department-of-children-disability-and-equality/roles/principal-officer-research-and-evaluation/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Finance Payments and Accounts",
+      "role_url": "https://www.gov.ie/en/department-of-children-disability-and-equality/roles/principal-officer-payments-and-accounts/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Finance Vote Management",
+      "role_url": "https://www.gov.ie/en/department-of-children-disability-and-equality/roles/principal-officer-finance/"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Organisation and Strategy Development Division"
+    },
+    {
+      "kind": "role",
+      "title": "Assistant Secretary, Organisation and Strategy Development Division",
+      "role_url": "https://www.gov.ie/en/department-of-children-disability-and-equality/roles/assistant-secretary-organisation-and-strategy-development-and-business-capability-division/"
+    },
+    {
+      "kind": "direct_reports"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Corporate Governance and Strategic Coordination Unit",
+      "role_url": "https://www.gov.ie/en/department-of-children-disability-and-equality/roles/principal-officer-corporate-governance-and-climate-action-unit/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Department Learning & Development /External HR Governance",
+      "role_url": "https://www.gov.ie/en/department-of-children-disability-and-equality/roles/principal-officer-facilities-management-and-external-hr/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Operations and Climate Action",
+      "role_url": "https://www.gov.ie/en/department-of-children-disability-and-equality/roles/principal-officer-operations-and-climate-action/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Human Resources",
+      "role_url": "https://www.gov.ie/en/department-of-children-disability-and-equality/roles/principal-officer-human-resources-learning-and-development-and-people-strategy/"
+    },
+    {
+      "kind": "role",
+      "title": "Príomhoifigeach, Athrú Straitéiseach Gnó",
+      "role_url": "https://www.gov.ie/en/department-of-children-disability-and-equality/roles/principal-officer-programme-development-office/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Digital Strategy and Delivery",
+      "role_url": "https://www.gov.ie/en/department-of-children-disability-and-equality/roles/principal-officer-ict-and-procurement/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Legal",
+      "role_url": "https://www.gov.ie/en/department-of-children-disability-and-equality/roles/principal-officer-legal/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Communications Unit",
+      "role_url": "https://www.gov.ie/en/department-of-children-disability-and-equality/roles/principal-officer-communications-unit/"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Director of Guardian ad litem National Service"
+    },
+    {
+      "kind": "role",
+      "title": "Director, Guardian ad litem National Service",
+      "role_url": "https://www.gov.ie/en/department-of-children-disability-and-equality/roles/director-guardian-ad-litem-national-service/"
+    },
+    {
+      "kind": "direct_reports"
+    },
+    {
+      "kind": "role",
+      "title": "Head of Guardian ad litem National Service",
+      "role_url": "https://www.gov.ie/en/department-of-children-disability-and-equality/roles/head-of-guardian-ad-litem-national-service/"
+    },
+    {
+      "kind": "role",
+      "title": "Head of Corporate Services",
+      "role_url": "https://www.gov.ie/en/department-of-children-disability-and-equality/roles/head-of-corporate-services/"
+    }
+  ],
+  "held_back": [
+    {
+      "reason": "no_role_title",
+      "role_url": null
+    }
+  ]
+}

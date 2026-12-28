@@ -1,0 +1,10 @@
+{
+  "refresh_target_days": 90,
+  "steps": [
+    "parse_unit_roles",
+    "resolve_units",
+    "propose_body_links",
+    "apply_links"
+  ],
+  "body_list_step": "/pipelines/foi_pipeline/steps/find_public_bodies"
+}

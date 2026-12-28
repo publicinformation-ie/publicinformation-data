@@ -1,0 +1,47 @@
+[
+  {
+    "role_url": "https://www.gov.ie/en/department-of-culture-communications-and-sport/roles/contract-compliance-governance-digital-connectivity-office/",
+    "title": "Principal Officer, Contract Compliance & Governance, Digital Connectivity Office",
+    "source_updated": "2026-08-11",
+    "retrieved": "2026-12-28",
+    "html_sha256": "7502de1d9e788e29805e07d7204e05e221fffd692734e24a2c25af1d23858ea6",
+    "sentences": [
+      "They lead on contract compliance and governance with specific responsibility for these areas of implementation of the National Broadband Plan.",
+      "They oversee the management of the contracts for Phase I and II of the Metropolitan Area Networks (MANs)."
+    ],
+    "held_back": []
+  },
+  {
+    "role_url": "https://www.gov.ie/en/department-of-culture-communications-and-sport/roles/principal-officer-corporate-governance/",
+    "title": "Principal Officer, Corporate Governance & Services",
+    "source_updated": "2026-08-07",
+    "retrieved": "2026-12-28",
+    "html_sha256": "14704460c6bb4e2f4d1de3051574dfabb1517ae56ad70f5ffbe2c4973c0110fc",
+    "sentences": [
+      "Responsibility at Head of Business Unit level for developing and supporting corporate governance structures within the Department."
+    ],
+    "held_back": []
+  },
+  {
+    "role_url": "https://www.gov.ie/en/department-of-culture-communications-and-sport/roles/principal-officer-finance-state-body-governance/",
+    "title": "Principal Officer, State Body Governance",
+    "source_updated": "2026-06-24",
+    "retrieved": "2026-12-28",
+    "html_sha256": "eb90ba607f7f25137e0f2ad8f0e85e2333981bfd94a6c06fc8a86ab406617703",
+    "sentences": [
+      "Responsible at Principal Officer level for the development, support and coordination of best practice in terms of governance oversight of state bodies funded from the Department's Vote."
+    ],
+    "held_back": []
+  },
+  {
+    "role_url": "https://www.gov.ie/en/department-of-culture-communications-and-sport/roles/principal-officer-psm-governance-and-policy/",
+    "title": "Principal Officer, PSM Governance and Policy",
+    "source_updated": "2025-04-09",
+    "retrieved": "2026-12-28",
+    "html_sha256": "fd0b8e3284d0194985f2af3a9430691f6d7abeff93204f99c326342d9e22d171",
+    "sentences": [
+      "Responsibility at Head of Business Unit level for corporate governance oversight of RTÉ, TG4 and Coimisiún na Meán, policy related to public service broadcasters, as well as free to air public service broadcasting and the designation of events for free to air broadcasting."
+    ],
+    "held_back": []
+  }
+]

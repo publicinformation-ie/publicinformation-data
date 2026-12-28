@@ -1,0 +1,262 @@
+{
+  "page_url": "https://www.gov.ie/en/department-of-defence/organisation-information/department-of-defence-who-does-what/",
+  "source_updated": "2026-11-25",
+  "retrieved": "2026-12-28",
+  "html_sha256": "960267d110e6228190db592b9d8f3076a73da6acab3d47704a95abf1901e1295",
+  "blocks": [
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Secretary General"
+    },
+    {
+      "kind": "role",
+      "title": "Secretary General of the Department of Defence",
+      "role_url": "https://www.gov.ie/en/department-of-defence/roles/secretary-general-of-the-department-of-defence/"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Assistant Secretary, Corporate Affairs"
+    },
+    {
+      "kind": "role",
+      "title": "Assistant Secretary Corporate Affairs",
+      "role_url": "https://www.gov.ie/en/department-of-defence/roles/assistant-secretary-corporate-affairs/"
+    },
+    {
+      "kind": "direct_reports"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Communications",
+      "role_url": "https://www.gov.ie/en/department-of-defence/roles/principal-officer-communications/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Corporate Support Branch",
+      "role_url": "https://www.gov.ie/en/department-of-defence/roles/principal-officer-corporate-support-branch/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Finance Branch",
+      "role_url": "https://www.gov.ie/en/department-of-defence/roles/principal-officer-finance-branch-finance-and-accounts/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, People and Development Branch",
+      "role_url": "https://www.gov.ie/en/department-of-defence/roles/principal-officer-people-and-development-branch/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Finance Branch - Payroll and Pensions",
+      "role_url": "https://www.gov.ie/en/department-of-defence/roles/principal-officer-finance-branch-payroll-and-pensions/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Internal Audit",
+      "role_url": "https://www.gov.ie/en/department-of-defence/roles/assistant-principal-officer-internal-audit-section/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Military Aviation Authority",
+      "role_url": "https://www.gov.ie/en/department-of-defence/roles/principal-officer-military-aviation-authority/"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Assistant Secretary, Defence & Security Policy"
+    },
+    {
+      "kind": "role",
+      "title": "Assistant Secretary, Defence & Security Policy",
+      "role_url": "https://www.gov.ie/en/department-of-defence/roles/assistant-secretary-defence-security-policy/"
+    },
+    {
+      "kind": "direct_reports"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, International Security and Defence Policy Branch",
+      "role_url": "https://www.gov.ie/en/department-of-defence/roles/principal-officer-international-security-and-defence-policy-branch/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer , National Security & Defence Policy",
+      "role_url": "https://www.gov.ie/en/department-of-defence/roles/principal-officer-national-security-defence-policy/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Legislation Branch",
+      "role_url": "https://www.gov.ie/en/department-of-defence/roles/principal-officer-legislation-branch/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Legislation Branch",
+      "role_url": "https://www.gov.ie/en/department-of-defence/roles/principal-officer-legislation-branch/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Permanent Representative, Brussels",
+      "role_url": "https://www.gov.ie/en/department-of-defence/roles/principal-officer-brussels-office/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer (Acting), Maritime Security Unit",
+      "role_url": "https://www.gov.ie/en/department-of-defence/roles/principal-officer-office-of-maritime-security/"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Assistant Secretary, Strategic Change & Capability Development"
+    },
+    {
+      "kind": "role",
+      "title": "Assistant Secretary for Strategic Change & Capability Development",
+      "role_url": "https://www.gov.ie/en/department-of-defence/roles/assistant-secretary-for-strategic-change-capability-development/"
+    },
+    {
+      "kind": "direct_reports"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Capability Development Unit",
+      "role_url": "https://www.gov.ie/en/department-of-defence/roles/principal-officer-capability-development-unit/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer- Procurement & Acquisitions",
+      "role_url": "https://www.gov.ie/en/department-of-defence/roles/principal-officer-procurement-acquisitions-branch/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer- Procurement & Acquisitions",
+      "role_url": "https://www.gov.ie/en/department-of-defence/roles/principal-officer-procurement-acquisitions-branch/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer- Procurement & Acquisitions",
+      "role_url": "https://www.gov.ie/en/department-of-defence/roles/principal-officer-procurement-acquisitions-branch/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer- Change Management Office",
+      "role_url": "https://www.gov.ie/en/department-of-defence/roles/principal-officer-change-management-office/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, ICT/Enterprise Branch",
+      "role_url": "https://www.gov.ie/en/department-of-defence/roles/principal-officer-ictenterprise-branch/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, ICT/Enterprise Branch",
+      "role_url": "https://www.gov.ie/en/department-of-defence/roles/principal-officer-ictenterprise-branch/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, EU Industry Engagement",
+      "role_url": "https://www.gov.ie/en/department-of-defence/roles/principal-officer-eu-industry-engagement/"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Assistant Secretary, Defence Capability People Policy"
+    },
+    {
+      "kind": "role",
+      "title": "Assistant Secretary, Defence Capability People Policy",
+      "role_url": "https://www.gov.ie/en/department-of-defence/roles/assistant-secretary-defence-capability-people-policy/"
+    },
+    {
+      "kind": "direct_reports"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Defence Forces Personnel Policy Branch",
+      "role_url": "https://www.gov.ie/en/department-of-defence/roles/principal-officer-defence-forces-personnel-policy-branch/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Support Services and Veteran Affairs",
+      "role_url": "https://www.gov.ie/en/department-of-defence/roles/principal-officer-support-services-and-veteran-affairs/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Capability (People) Development & Support Branch",
+      "role_url": "https://www.gov.ie/en/department-of-defence/roles/principal-officer-capability-people-development-support-branch/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Conciliation and Arbitration Branch",
+      "role_url": "https://www.gov.ie/en/department-of-defence/roles/principal-officer-conciliation-and-arbitration-branch/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Litigation Branch",
+      "role_url": "https://www.gov.ie/en/department-of-defence/roles/principal-officer-litigation-branch/"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Assistant Secretary (Acting), IRG Implementation"
+    },
+    {
+      "kind": "role",
+      "title": "Assistant Secretary (Acting) in IRG Implementation Division",
+      "role_url": "https://www.gov.ie/en/department-of-defence/roles/acting-assistant-secretary-irg-implementation-division/"
+    },
+    {
+      "kind": "direct_reports"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer - IRG Implementation",
+      "role_url": "https://www.gov.ie/en/department-of-defence/roles/principal-officer-irg-implementation/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Inquiries, Statutory and Non Statutory",
+      "role_url": "https://www.gov.ie/en/department-of-defence/roles/principal-officer-irg-implementation-division-inquiries-statutory-non-statutory/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, External Oversight Body",
+      "role_url": "https://www.gov.ie/en/department-of-defence/roles/principal-officer-external-oversight-body/"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Assistant Secretary, Emergency Operations, and Infrastructure Oversight"
+    },
+    {
+      "kind": "role",
+      "title": "Assistant Secretary in Emergency, Operations and Infrastructure Oversight",
+      "role_url": "https://www.gov.ie/en/department-of-defence/roles/assistant-secretary-of-emergency-operations-and-infrastructure-oversight/"
+    },
+    {
+      "kind": "direct_reports"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Civil Defence Branch",
+      "role_url": "https://www.gov.ie/en/department-of-defence/roles/principal-officer-civil-defence-branch/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, National Operations Policy",
+      "role_url": "https://www.gov.ie/en/department-of-defence/roles/principal-officer-national-operations-policy/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Property Management Branch",
+      "role_url": "https://www.gov.ie/en/department-of-defence/roles/principal-officer-property-management-branch/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Office of Emergency Planning Branch",
+      "role_url": "https://www.gov.ie/en/department-of-defence/roles/principal-officer-office-of-emergency-planning-branch/"
+    }
+  ],
+  "held_back": []
+}

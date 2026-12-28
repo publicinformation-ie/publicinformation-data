@@ -41,6 +41,7 @@ GENERATOR_SCRIPTS = (
     "transform_consultation_feeds.py",
     "transform_datacatalogue_links.py",
     "transform_datagovie_links.py",
+    "transform_department_units.py",
     "transform_foi_request_files.py",
     "transform_lobbying_links.py",
     "transform_motions.py",

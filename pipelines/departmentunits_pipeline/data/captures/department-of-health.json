@@ -1,0 +1,496 @@
+{
+  "page_url": "https://www.gov.ie/en/department-of-health/organisation-information/department-of-health-who-does-what/",
+  "source_updated": "2026-11-13",
+  "retrieved": "2026-12-28",
+  "html_sha256": "612f6b70b61e245f1e57d374a0b95b75c3cb7dec282164f782e176b04b8eb7e1",
+  "blocks": [
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Secretary General"
+    },
+    {
+      "kind": "role",
+      "title": "Secretary General",
+      "role_url": "https://www.gov.ie/en/department-of-health/roles/secretary-general/"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Assistant Secretary, Primary Care Oversight and Performance"
+    },
+    {
+      "kind": "role",
+      "title": "Assistant Secretary, Primary Care Oversight and Performance",
+      "role_url": "https://www.gov.ie/en/department-of-health/roles/assistant-secretary-primary-care-oversight-and-performance/"
+    },
+    {
+      "kind": "direct_reports"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Oral Health Policy",
+      "role_url": "https://www.gov.ie/en/department-of-health/roles/principal-officer-oral-health-policy/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Medicines Pricing and Reimbursement Policy Unit",
+      "role_url": "https://www.gov.ie/en/department-of-health/roles/principal-officer-community-pharmacy-dental-optical-and-aural-policy/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, GP Services and GMS Contract",
+      "role_url": "https://www.gov.ie/en/department-of-health/roles/principal-officer-gp-services-and-gms-contract/"
+    },
+    {
+      "kind": "role",
+      "title": "Chief Dental Officer",
+      "role_url": "https://www.gov.ie/en/department-of-health/roles/chief-dental-officer/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Eligibility Policy",
+      "role_url": "https://www.gov.ie/en/department-of-health/roles/principal-officer-eligibility-policy/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Primary Care Policy",
+      "role_url": "https://www.gov.ie/en/department-of-health/roles/principal-officer-primary-care-policy/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Future Eligibility",
+      "role_url": "https://www.gov.ie/en/department-of-health/roles/principal-officer-future-eligibility/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Pharmacy Reform, Oversight and Controlled Substances",
+      "role_url": "https://www.gov.ie/en/department-of-health/roles/principal-officer-medicines-controlled-drugs-and-pharmacy-regulation-2/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Medicines and Medical Devices Policy and Regulation",
+      "role_url": "https://www.gov.ie/en/department-of-health/roles/principal-officer-medicines-and-medical-devices-policy-and-regulation/"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Assistant Secretary, Social Care, Mental Health, Drugs Policy and Unscheduled Care"
+    },
+    {
+      "kind": "role",
+      "title": "Assistant Secretary, Social Care, Mental Health and Unscheduled Care",
+      "role_url": "https://www.gov.ie/en/department-of-health/roles/assistant-secretary-social-care-mental-health-drugs-policy-and-unscheduled-care/"
+    },
+    {
+      "kind": "direct_reports"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Social Care Projects",
+      "role_url": "https://www.gov.ie/en/department-of-health/roles/principal-officer-social-care-projects/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Older Persons Strategy",
+      "role_url": "https://www.gov.ie/en/department-of-health/roles/principal-officer-older-persons-strategy/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Home Support / Older Persons Hub",
+      "role_url": "https://www.gov.ie/en/department-of-health/roles/principal-officer-home-support-older-persons-hub/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Older Persons Residential Care",
+      "role_url": "https://www.gov.ie/en/department-of-health/roles/principal-officer-older-persons-residential-care/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Mental Health Policy",
+      "role_url": "https://www.gov.ie/en/department-of-health/roles/principal-officer-mental-health-2/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Mental Health Strategy",
+      "role_url": "https://www.gov.ie/en/department-of-health/roles/principal-officer-mental-health/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Unscheduled Care Performance",
+      "role_url": "https://www.gov.ie/en/department-of-health/roles/principal-officer-unscheduled-care-performance/"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Assistant Secretary, Acute Hospitals Oversight and Performance"
+    },
+    {
+      "kind": "role",
+      "title": "Assistant Secretary, Acute Hospitals Oversight and Performance",
+      "role_url": "https://www.gov.ie/en/department-of-health/roles/assistant-secretary-acute-hospitals-oversight-and-performance/"
+    },
+    {
+      "kind": "direct_reports"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Paediatric & Acute Service Reform",
+      "role_url": "https://www.gov.ie/en/department-of-health/roles/principal-officer-acute-paediatric-policy-unit/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Pre-Hospital Emergency Care, Trauma and Critical Care Policy",
+      "role_url": "https://www.gov.ie/en/department-of-health/roles/principal-officer-pre-hospital-emergency-care-trauma-and-critical-care-policy/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Maternity & Gynaecology Policy",
+      "role_url": "https://www.gov.ie/en/department-of-health/roles/principal-officer-maternity-gynaecology-policy/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Scheduled Care Performance",
+      "role_url": "https://www.gov.ie/en/department-of-health/roles/principal-officer-scheduled-care-performance/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Acute Hospital Strategic Policy & Performance Oversight",
+      "role_url": "https://www.gov.ie/en/department-of-health/roles/principal-officer-acute-hospital-strategic-policy-performance-oversight/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Blood and Organ Transplant Policy",
+      "role_url": "https://www.gov.ie/en/department-of-health/roles/principal-officer-blood-and-organ-transplant-policy/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Cancer Policy",
+      "role_url": "https://www.gov.ie/en/department-of-health/roles/principal-officer-cancer-policy/"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Chief Nursing Officer, Nursing/Midwifery, Professional Regulation, Workforce Planning, Allied Health Professionals"
+    },
+    {
+      "kind": "role",
+      "title": "Chief Nursing Officer",
+      "role_url": "https://www.gov.ie/en/department-of-health/roles/chief-nursing-officer/"
+    },
+    {
+      "kind": "direct_reports"
+    },
+    {
+      "kind": "role",
+      "title": "Director, National Patient Safety Office",
+      "role_url": "https://www.gov.ie/en/department-of-health/roles/director-national-patient-safety-office/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Patient Safety Legislation and Advocacy",
+      "role_url": "https://www.gov.ie/en/department-of-health/roles/principal-officer-patient-safety-legislation-and-advocacy/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Nursing and Midwifery Policy",
+      "role_url": "https://www.gov.ie/en/department-of-health/roles/principal-officer-nursing-and-midwifery-policy/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Patient Safety Policy and Governance",
+      "role_url": "https://www.gov.ie/en/department-of-health/roles/principal-officer-patient-safety-policy-and-governance/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Clinical Effectiveness",
+      "role_url": "https://www.gov.ie/en/department-of-health/roles/acting-principal-officer-clinical-effectiveness-antimicrobial-resistance/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Professional Regulation",
+      "role_url": "https://www.gov.ie/en/department-of-health/roles/principal-officer-professional-regulation/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Population Health Screening and Cardiovascular Policy",
+      "role_url": "https://www.gov.ie/en/department-of-health/roles/principal-officer-population-health-screening-and-cardiovascular-policy/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Strategic Workforce Planning",
+      "role_url": "https://www.gov.ie/en/department-of-health/roles/principal-officer-strategic-workforce-planning/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Workforce Reform",
+      "role_url": "https://www.gov.ie/en/department-of-health/roles/principal-officer-workforce-reform/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Patient Safety Surveillance and Performance",
+      "role_url": "https://www.gov.ie/en/department-of-health/roles/principal-officer-patient-safety-surveillance-and-performance/"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Chief Medical Officer, Office of the Chief Medical Officer"
+    },
+    {
+      "kind": "role",
+      "title": "Chief Medical Officer",
+      "role_url": "https://www.gov.ie/en/department-of-health/roles/chief-medical-officer/"
+    },
+    {
+      "kind": "direct_reports"
+    },
+    {
+      "kind": "role",
+      "title": "Deputy Chief Medical Officer",
+      "role_url": "https://www.gov.ie/en/department-of-health/roles/deputy-chief-medical-officer-4/"
+    },
+    {
+      "kind": "role",
+      "title": "Deputy Chief Medical Officer",
+      "role_url": "https://www.gov.ie/en/department-of-health/roles/deputy-chief-medical-officer-3/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Immunisation Policy Unit",
+      "role_url": "https://www.gov.ie/en/department-of-health/roles/principal-officer-immunisation-and-infectious-diseases-policy/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Rare Disease and Sexual Health Policy",
+      "role_url": "https://www.gov.ie/en/department-of-health/roles/principal-officer-rare-diseases-rehabilitation-policy-unit/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Tobacco and Alcohol Control",
+      "role_url": "https://www.gov.ie/en/department-of-health/roles/principal-officer-tobacco-and-alcohol-control/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Health and Wellbeing",
+      "role_url": "https://www.gov.ie/en/department-of-health/roles/principal-officer-health-and-wellbeing/"
+    },
+    {
+      "kind": "role",
+      "title": "Health Ethics Officer",
+      "role_url": "https://www.gov.ie/en/department-of-health/roles/chief-bioethics-officer/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Assisted Human Reproduction and Termination of Pregnancy Policy Unit",
+      "role_url": "https://www.gov.ie/en/department-of-health/roles/principal-officer-bioethics/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Public Health Reform",
+      "role_url": "https://www.gov.ie/en/department-of-health/roles/principal-officer-public-health-reform/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Health Security",
+      "role_url": "https://www.gov.ie/en/department-of-health/roles/principal-officer-health-security/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Food and Environmental Health",
+      "role_url": "https://www.gov.ie/en/department-of-health/roles/principal-officer-food-and-environmental-health/"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Assistant Secretary, Health Infrastructure"
+    },
+    {
+      "kind": "role",
+      "title": "Assistant Secretary, Health Infrastructure",
+      "role_url": "https://www.gov.ie/en/department-of-health/roles/assistant-secretary-health-infrastructure/"
+    },
+    {
+      "kind": "direct_reports"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Major Capital Projects",
+      "role_url": "https://www.gov.ie/en/department-of-health/roles/principal-officer-major-capital-projects/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, eHealth & Health Information Systems",
+      "role_url": "https://www.gov.ie/en/department-of-health/roles/principal-officer-ehealth-health-information-systems/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Capital Infrastructure Unit",
+      "role_url": "https://www.gov.ie/en/department-of-health/roles/principal-officer-capitalinfrastructure/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Elective Hospitals Policy",
+      "role_url": "https://www.gov.ie/en/department-of-health/roles/principal-officer-elective-hospitals-policy/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Strategic Health Infrastructure Planning Unit",
+      "role_url": "https://www.gov.ie/en/department-of-health/roles/principal-officer-stategic-health-infrastructure-planning-unit/"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Assistant Secretary, Corporate Affairs"
+    },
+    {
+      "kind": "role",
+      "title": "Assistant Secretary, Corporate Affairs",
+      "role_url": "https://www.gov.ie/en/department-of-health/roles/assistant-secretary-corporate-affairs/"
+    },
+    {
+      "kind": "direct_reports"
+    },
+    {
+      "kind": "role",
+      "title": "Head of Legal Unit",
+      "role_url": "https://www.gov.ie/en/department-of-health/roles/head-of-legal-unit/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Corporate Services and ICT Internal",
+      "role_url": "https://www.gov.ie/en/department-of-health/roles/principal-officer-corporate-services-and-ict-internal/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Clinical Indemnity & Strategic Coordination Unit",
+      "role_url": "https://www.gov.ie/en/department-of-health/roles/principal-officer-corporate-legislation/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Internal Audit",
+      "role_url": "https://www.gov.ie/en/department-of-health/roles/principal-officer-internal-audit/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Governance & Risk",
+      "role_url": "https://www.gov.ie/en/department-of-health/roles/principal-officer-governance-risk/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Media Relations",
+      "role_url": "https://www.gov.ie/en/department-of-health/roles/principal-officer-press-and-communications/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Drugs Policy and Social Inclusion",
+      "role_url": "https://www.gov.ie/en/department-of-health/roles/principal-officer-drugs-policy-and-social-inclusion/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Paediatric Governance Legislation",
+      "role_url": "https://www.gov.ie/en/department-of-health/roles/principal-officer-paediatric-governance-legislation/"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Assistant Secretary, Research & Development and Health Analytics Division"
+    },
+    {
+      "kind": "role",
+      "title": "Assistant Secretary, Research and Development and Health Analytics Division",
+      "role_url": "https://www.gov.ie/en/department-of-health/roles/assistant-secretary-research-and-development-and-health-analytics-division/"
+    },
+    {
+      "kind": "direct_reports"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Strategic Research & Evaluation",
+      "role_url": "https://www.gov.ie/en/department-of-health/roles/principal-officer-research-services-and-policy/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Health Research and Innovation Policy",
+      "role_url": "https://www.gov.ie/en/department-of-health/roles/principal-officer-health-research-and-innovation-policy/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, North-South, EU and International",
+      "role_url": "https://www.gov.ie/en/department-of-health/roles/principal-officer-north-south-eu-and-international/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Policy, Strategy and Innovation Policy",
+      "role_url": "https://www.gov.ie/en/department-of-health/roles/principal-officer-policy-strategy-and-integration/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Health Information Policy",
+      "role_url": "https://www.gov.ie/en/department-of-health/roles/principal-officer-health-information-policy/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Statistics and Analytics Service",
+      "role_url": "https://www.gov.ie/en/department-of-health/roles/principal-officer-statistics-and-analytics-service/"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Assistant Secretary, Resources"
+    },
+    {
+      "kind": "role",
+      "title": "Assistant Secretary, Resources",
+      "role_url": "https://www.gov.ie/en/department-of-health/roles/assistant-secretary-resources/"
+    },
+    {
+      "kind": "direct_reports"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Finance Business Support",
+      "role_url": "https://www.gov.ie/en/department-of-health/roles/principal-officer-finance-business-support/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Performance Management",
+      "role_url": "https://www.gov.ie/en/department-of-health/roles/principal-officer-performance-management/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, National Employee and Industrial Relations Unit",
+      "role_url": "https://www.gov.ie/en/department-of-health/roles/principal-officer-industrial-relations/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Private Health Insurance",
+      "role_url": "https://www.gov.ie/en/department-of-health/roles/principal-officer-private-health-insurance/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Central Finance & Accounts",
+      "role_url": "https://www.gov.ie/en/department-of-health/roles/principal-officer-central-finance-accounts/"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Chief Operations Officer, Corporate Operations Office"
+    },
+    {
+      "kind": "role",
+      "title": "Chief Operations Officer, Corporate Operations Office",
+      "role_url": "https://www.gov.ie/en/department-of-health/roles/chief-operations-officer-corporate-operations-office/"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Principal Officer, Strategic HR"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Strategic HR",
+      "role_url": "https://www.gov.ie/en/department-of-health/roles/principal-officer-strategic-hr-2/"
+    }
+  ],
+  "held_back": []
+}
