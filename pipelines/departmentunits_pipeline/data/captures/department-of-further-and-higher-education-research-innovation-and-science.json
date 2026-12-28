@@ -1,0 +1,257 @@
+{
+  "page_url": "https://www.gov.ie/en/department-of-further-and-higher-education-research-innovation-and-science/organisation-information/department-of-further-and-higher-education-research-innovation-and-science-who-does-what/",
+  "source_updated": "2026-07-09",
+  "retrieved": "2026-12-28",
+  "html_sha256": "691af4e9a0899055d666026b343cb57401b2e0fa0153b5451544933c28f1ff36",
+  "blocks": [
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Secretary General"
+    },
+    {
+      "kind": "role",
+      "title": "Secretary General of the Department of Further and Higher Education, Research, Innovation and Science",
+      "role_url": "https://www.gov.ie/en/department-of-further-and-higher-education-research-innovation-and-science/roles/secretary-general-of-the-department-of-further-and-higher-education-research-innovation-and-science/"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Assistant Secretary – Higher Education"
+    },
+    {
+      "kind": "role",
+      "title": "Assistant Secretary, Higher Education - Policy Division",
+      "role_url": "https://www.gov.ie/en/department-of-further-and-higher-education-research-innovation-and-science/roles/assistant-secretary-higher-education-policy-division/"
+    },
+    {
+      "kind": "direct_reports"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Higher Education Systems & Policy & Reform",
+      "role_url": "https://www.gov.ie/en/department-of-further-and-higher-education-research-innovation-and-science/roles/principal-officer-higher-education-policy-reform/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Higher Education Learners and Skills",
+      "role_url": "https://www.gov.ie/en/department-of-further-and-higher-education-research-innovation-and-science/roles/higher-education-learners-and-skills/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Higher Education Access",
+      "role_url": "https://www.gov.ie/en/department-of-further-and-higher-education-research-innovation-and-science/roles/principal-officer-edi-and-social-policy/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Student Support / SUSI",
+      "role_url": "https://www.gov.ie/en/department-of-further-and-higher-education-research-innovation-and-science/roles/principal-officer-student-support-susi/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Higher Education Funding",
+      "role_url": "https://www.gov.ie/en/department-of-further-and-higher-education-research-innovation-and-science/roles/principal-officer-higher-education-funding/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Higher Education Quality and Higher Education Governance",
+      "role_url": "https://www.gov.ie/en/department-of-further-and-higher-education-research-innovation-and-science/roles/principal-officer-higher-education-quality-and-higher-education-governance/"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Assistant Secretary, Skills Policy and Further Education and Training"
+    },
+    {
+      "kind": "role",
+      "title": "Assistant Secretary, Skills Policy and FET Division",
+      "role_url": "https://www.gov.ie/en/department-of-further-and-higher-education-research-innovation-and-science/roles/assistant-secretary-skills-policy-and-fet-division/"
+    },
+    {
+      "kind": "direct_reports"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, FET Funding and Governance",
+      "role_url": "https://www.gov.ie/en/department-of-further-and-higher-education-research-innovation-and-science/roles/principal-officer-fet-funding-and-governance/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Skills",
+      "role_url": "https://www.gov.ie/en/department-of-further-and-higher-education-research-innovation-and-science/roles/principal-officer-construction-and-green-skills/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, FET Strategy and Reform",
+      "role_url": "https://www.gov.ie/en/department-of-further-and-higher-education-research-innovation-and-science/roles/principal-officer-fet-strategy-and-reform/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Apprenticeship Policy",
+      "role_url": "https://www.gov.ie/en/department-of-further-and-higher-education-research-innovation-and-science/roles/principal-officer-apprenticeship-policy/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, FET Pathways",
+      "role_url": "https://www.gov.ie/en/department-of-further-and-higher-education-research-innovation-and-science/roles/principal-officer-fet-pathways/"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Assistant Secretary, Research, Innovation and EU/International"
+    },
+    {
+      "kind": "role",
+      "title": "Assistant Secretary, Research and Innvovation Division",
+      "role_url": "https://www.gov.ie/en/department-of-further-and-higher-education-research-innovation-and-science/roles/assistant-secretary-research-and-innvovation-division/"
+    },
+    {
+      "kind": "direct_reports"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, ESF, EGF",
+      "role_url": "https://www.gov.ie/en/department-of-further-and-higher-education-research-innovation-and-science/roles/principal-officer-esf-egf/"
+    },
+    {
+      "kind": "role",
+      "title": "Counsellor - EU Presidency (Brussels)",
+      "role_url": "https://www.gov.ie/en/department-of-further-and-higher-education-research-innovation-and-science/roles/counsellor-eu-presidency-brussels/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Research Policy Programmes",
+      "role_url": "https://www.gov.ie/en/department-of-further-and-higher-education-research-innovation-and-science/roles/principal-officer-research-policy-programmes/"
+    },
+    {
+      "kind": "role",
+      "title": "A/Principal Officer - International",
+      "role_url": "https://www.gov.ie/en/department-of-further-and-higher-education-research-innovation-and-science/roles/aprincipal-officer-international-section/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Research Policy, Funding and Governance",
+      "role_url": "https://www.gov.ie/en/department-of-further-and-higher-education-research-innovation-and-science/roles/principal-officer-research-policy-funding-and-governance/"
+    },
+    {
+      "kind": "role",
+      "title": "A/Principal Officer - Research Innovation and Tertiary Education (ERITE)",
+      "role_url": "https://www.gov.ie/en/department-of-further-and-higher-education-research-innovation-and-science/roles/aprincipal-officer-research-innovation-and-tertiary-education-erite/"
+    },
+    {
+      "kind": "role",
+      "title": "A/Principal Officer - EU Presidency and Tertiary Education Unit",
+      "role_url": "https://www.gov.ie/en/department-of-further-and-higher-education-research-innovation-and-science/roles/aprincipal-officer-eu-presidency-and-tertiary-education-unit/"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Assistant Secretary, Capital"
+    },
+    {
+      "kind": "role",
+      "title": "Assistant Secretary, Corporate Services and Capital Division",
+      "role_url": "https://www.gov.ie/en/department-of-further-and-higher-education-research-innovation-and-science/roles/assistant-secretary-corporate-services-and-capital-division/"
+    },
+    {
+      "kind": "direct_reports"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Capital Programmes",
+      "role_url": "https://www.gov.ie/en/department-of-further-and-higher-education-research-innovation-and-science/roles/principal-officer-capital-programmes/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Programme Development Governance and Evaluation",
+      "role_url": "https://www.gov.ie/en/department-of-further-and-higher-education-research-innovation-and-science/roles/principal-officer-programme-development-governance-and-evaluation/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Student Accommodation Unit",
+      "role_url": "https://www.gov.ie/en/department-of-further-and-higher-education-research-innovation-and-science/roles/principal-officer-student-accommodation-unit/"
+    },
+    {
+      "kind": "role",
+      "title": "Technical Manager - Professional and Technical Unit",
+      "role_url": "https://www.gov.ie/en/department-of-further-and-higher-education-research-innovation-and-science/roles/technical-manager-professional-and-technical-unit/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Climate Action and Capital Planning",
+      "role_url": "https://www.gov.ie/en/department-of-further-and-higher-education-research-innovation-and-science/roles/principal-officer-climate-action-and-capital-planning/"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Director of Corporate Services"
+    },
+    {
+      "kind": "role",
+      "title": "Director of Corporate Services, Corporate Services and Capital Division",
+      "role_url": "https://www.gov.ie/en/department-of-further-and-higher-education-research-innovation-and-science/roles/director-of-corporate-services-corporate-services-and-capital-division/"
+    },
+    {
+      "kind": "direct_reports"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Human Resources/ Sectoral Pensions",
+      "role_url": "https://www.gov.ie/en/department-of-further-and-higher-education-research-innovation-and-science/roles/principal-officer-human-resources-sectoral-pensions/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Finance Unit",
+      "role_url": "https://www.gov.ie/en/department-of-further-and-higher-education-research-innovation-and-science/roles/principal-officer-finance-unit-2/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Communications",
+      "role_url": "https://www.gov.ie/en/department-of-further-and-higher-education-research-innovation-and-science/roles/principal-officer-communications/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, External Staff Relations",
+      "role_url": "https://www.gov.ie/en/department-of-further-and-higher-education-research-innovation-and-science/roles/principal-officer-external-staff-relations/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Data and Evaluation",
+      "role_url": "https://www.gov.ie/en/department-of-further-and-higher-education-research-innovation-and-science/roles/principal-officer-data-and-evaluation/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Corporate and Sectoral Governance",
+      "role_url": "https://www.gov.ie/en/department-of-further-and-higher-education-research-innovation-and-science/roles/principal-officer-corporate-and-sectoral-governance/"
+    },
+    {
+      "kind": "role",
+      "title": "Chief Operating Officer",
+      "role_url": "https://www.gov.ie/en/department-of-further-and-higher-education-research-innovation-and-science/roles/chief-operating-officer/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, ICT and Digital",
+      "role_url": "https://www.gov.ie/en/department-of-further-and-higher-education-research-innovation-and-science/roles/principal-officer-ict-and-digital/"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Assistant Secretary, Government Science Advisor"
+    },
+    {
+      "kind": "role",
+      "title": "Assistant Secretary, Office of Government Science Advisor",
+      "role_url": "https://www.gov.ie/en/department-of-further-and-higher-education-research-innovation-and-science/roles/assistant-secretary-office-of-government-science-advisor/"
+    },
+    {
+      "kind": "direct_reports"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Office of Government Science Advisor",
+      "role_url": "https://www.gov.ie/en/department-of-further-and-higher-education-research-innovation-and-science/roles/principal-officer-office-of-government-science-advisor/"
+    }
+  ],
+  "held_back": []
+}

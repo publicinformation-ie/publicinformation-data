@@ -1,0 +1,563 @@
+{
+  "page_url": "https://www.gov.ie/en/department-of-social-protection/organisation-information/department-of-social-protection-who-does-what/",
+  "source_updated": "2026-12-08",
+  "retrieved": "2026-12-28",
+  "html_sha256": "1ec48b221d463fd84aea94dd98f0233e70133ad53e572eb1c9755ec3c6fdbb41",
+  "blocks": [
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Secretary General"
+    },
+    {
+      "kind": "role",
+      "title": "Secretary General of the Department of Social Protection",
+      "role_url": "https://www.gov.ie/en/department-of-social-protection/roles/secretary-general-of-the-department-of-social-protection/"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Deputy Secretary, Deputy Secretary's Office"
+    },
+    {
+      "kind": "role",
+      "title": "Deputy Secretary, Deputy Secretary General's Office",
+      "role_url": "https://www.gov.ie/en/department-of-social-protection/roles/deputy-secretary-deputy-secretary-generals-office/"
+    },
+    {
+      "kind": "direct_reports"
+    },
+    {
+      "kind": "role",
+      "title": "Assistant Secretary, Jobseeker's and Employment Services",
+      "role_url": "https://www.gov.ie/en/department-of-social-protection/roles/assistant-secretary-general-employment-services/"
+    },
+    {
+      "kind": "role",
+      "title": "Assistant Secretary, Human Resources",
+      "role_url": "https://www.gov.ie/en/department-of-social-protection/roles/assistant-secretary-human-resources/"
+    },
+    {
+      "kind": "role",
+      "title": "Assistant Secretary, Information Services",
+      "role_url": "https://www.gov.ie/en/department-of-social-protection/roles/assistant-secretary-information-services/"
+    },
+    {
+      "kind": "role",
+      "title": "Acting Assistant Secretary, Pensions, Disability and Caring",
+      "role_url": "https://www.gov.ie/en/department-of-social-protection/roles/acting-assistant-secretary-pensions-disability-and-caring/"
+    },
+    {
+      "kind": "role",
+      "title": "Assistant Secretary, International",
+      "role_url": "https://www.gov.ie/en/department-of-social-protection/roles/assistant-secretary-international/"
+    },
+    {
+      "kind": "role",
+      "title": "Assistant Secretary, Budget and Finance",
+      "role_url": "https://www.gov.ie/en/department-of-social-protection/roles/assistant-secretary-budget-and-finance/"
+    },
+    {
+      "kind": "role",
+      "title": "Assistant Secretary, Service Development and SWA",
+      "role_url": "https://www.gov.ie/en/department-of-social-protection/roles/assistant-secretary-service-development/"
+    },
+    {
+      "kind": "role",
+      "title": "Assistant Secretary, Operations Control",
+      "role_url": "https://www.gov.ie/en/department-of-social-protection/roles/assistant-secretary-operations-control/"
+    },
+    {
+      "kind": "role",
+      "title": "Assistant Secretary, Centralised Operations",
+      "role_url": "https://www.gov.ie/en/department-of-social-protection/roles/assistant-secretary-centralised-operations/"
+    },
+    {
+      "kind": "role",
+      "title": "Assistant Secretary, Regions",
+      "role_url": "https://www.gov.ie/en/department-of-social-protection/roles/assistant-secretary-regions/"
+    },
+    {
+      "kind": "role",
+      "title": "Chief Medical Officer, Medical Review and Assessment Section",
+      "role_url": "https://www.gov.ie/en/department-of-social-protection/roles/chief-medical-officer-medical-review-and-assessment-section/"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Assistant Secretary, Budget and Finance"
+    },
+    {
+      "kind": "role",
+      "title": "Assistant Secretary, Budget and Finance",
+      "role_url": "https://www.gov.ie/en/department-of-social-protection/roles/assistant-secretary-budget-and-finance/"
+    },
+    {
+      "kind": "direct_reports"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Financial Control",
+      "role_url": "https://www.gov.ie/en/department-of-social-protection/roles/principal-officer-financial-control/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Estimates / EU Funding Compliance",
+      "role_url": "https://www.gov.ie/en/department-of-social-protection/roles/principal-officer-estimates-eu-funding-compliance/"
+    },
+    {
+      "kind": "role",
+      "title": "Legislation/Planning Sec/ FOI/Minister’s Office",
+      "role_url": "https://www.gov.ie/en/department-of-social-protection/roles/legislationplanning-sec-foiministers-office/"
+    },
+    {
+      "kind": "role",
+      "title": "Stats and Business Intelligence",
+      "role_url": "https://www.gov.ie/en/department-of-social-protection/roles/stats-and-business-intelligence/"
+    },
+    {
+      "kind": "role",
+      "title": "Social Welfare Policy / Social Inclusion",
+      "role_url": "https://www.gov.ie/en/department-of-social-protection/roles/social-welfare-policy-social-inclusion/"
+    },
+    {
+      "kind": "role",
+      "title": "Data Analytics Research & Development",
+      "role_url": "https://www.gov.ie/en/department-of-social-protection/roles/data-analytics-research-development/"
+    },
+    {
+      "kind": "role",
+      "title": "Financial Management Shared Services",
+      "role_url": "https://www.gov.ie/en/department-of-social-protection/roles/financial-management-shared-services/"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Assistant Secretary, Human Resources"
+    },
+    {
+      "kind": "role",
+      "title": "Assistant Secretary, Human Resources",
+      "role_url": "https://www.gov.ie/en/department-of-social-protection/roles/assistant-secretary-human-resources/"
+    },
+    {
+      "kind": "direct_reports"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Learning and Development",
+      "role_url": "https://www.gov.ie/en/department-of-social-protection/roles/principal-officer-staff-engagement-and-ld/"
+    },
+    {
+      "kind": "role",
+      "title": "Work Force Planning",
+      "role_url": "https://www.gov.ie/en/department-of-social-protection/roles/work-force-planning/"
+    },
+    {
+      "kind": "role",
+      "title": "Personnel Officer (Principal), Performance",
+      "role_url": "https://www.gov.ie/en/department-of-social-protection/roles/personnel-officer-principal-performanceer/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Legal Affairs",
+      "role_url": "https://www.gov.ie/en/department-of-social-protection/roles/principal-officer-legal-affairs/"
+    },
+    {
+      "kind": "role",
+      "title": "Org Development and Design (ODD)",
+      "role_url": "https://www.gov.ie/en/department-of-social-protection/roles/org-development-and-design-odd/"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Assistant Secretary, Information Services"
+    },
+    {
+      "kind": "role",
+      "title": "Assistant Secretary, Information Services",
+      "role_url": "https://www.gov.ie/en/department-of-social-protection/roles/assistant-secretary-information-services/"
+    },
+    {
+      "kind": "direct_reports"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Enterprise Architecture",
+      "role_url": "https://www.gov.ie/en/department-of-social-protection/roles/principal-officer-enterprise-architecture/"
+    },
+    {
+      "kind": "role",
+      "title": "CRS Modernisation and Reporting",
+      "role_url": "https://www.gov.ie/en/department-of-social-protection/roles/crs-modernisation-and-reporting/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Digital Platforms",
+      "role_url": "https://www.gov.ie/en/department-of-social-protection/roles/principal-officer-digital-platforms/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Cloud Implementation",
+      "role_url": "https://www.gov.ie/en/department-of-social-protection/roles/principal-officer-cloud-implementation/"
+    },
+    {
+      "kind": "role",
+      "title": "IT Operations, Governance and Business Modernisation",
+      "role_url": "https://www.gov.ie/en/department-of-social-protection/roles/it-operations-governance-and-business-modernisation/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Service Delivery",
+      "role_url": "https://www.gov.ie/en/department-of-social-protection/roles/principal-officer-service-development/"
+    },
+    {
+      "kind": "role",
+      "title": "IS Infrastructure & Operations",
+      "role_url": "https://www.gov.ie/en/department-of-social-protection/roles/is-infrastructure-operations/"
+    },
+    {
+      "kind": "role",
+      "title": "Information and Cyber Security Unit",
+      "role_url": "https://www.gov.ie/en/department-of-social-protection/roles/information-and-cyber-security-unit/"
+    },
+    {
+      "kind": "role",
+      "title": "Short Term Schemes",
+      "role_url": "https://www.gov.ie/en/department-of-social-protection/roles/short-term-schemes/"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Acting Assistant Secretary, Pensions, Disability and Caring"
+    },
+    {
+      "kind": "role",
+      "title": "Acting Assistant Secretary, Pensions, Disability and Caring",
+      "role_url": "https://www.gov.ie/en/department-of-social-protection/roles/acting-assistant-secretary-pensions-disability-and-caring/"
+    },
+    {
+      "kind": "direct_reports"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Pensions including Auto-Enrolment",
+      "role_url": "https://www.gov.ie/en/department-of-social-protection/roles/principal-officer-pensions-including-auto-enrolment/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, PRSI Policy/Actuarial Analysis",
+      "role_url": "https://www.gov.ie/en/department-of-social-protection/roles/principal-officer-prsi-policyactuarial-analysis/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Disability and Carers Policy",
+      "role_url": "https://www.gov.ie/en/department-of-social-protection/roles/principal-officer-disability-and-carers-policy/"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Assistant Secretary, International"
+    },
+    {
+      "kind": "role",
+      "title": "Assistant Secretary, International",
+      "role_url": "https://www.gov.ie/en/department-of-social-protection/roles/assistant-secretary-international/"
+    },
+    {
+      "kind": "direct_reports"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, International",
+      "role_url": "https://www.gov.ie/en/department-of-social-protection/roles/principal-officer-eu-international/"
+    },
+    {
+      "kind": "role",
+      "title": "EU",
+      "role_url": "https://www.gov.ie/en/department-of-social-protection/roles/eu/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Communications and Press Office (incl CIB)",
+      "role_url": "https://www.gov.ie/en/department-of-social-protection/roles/principal-officer-communications-and-press-office/"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Assistant Secretary, Jobseeker and Employment Services"
+    },
+    {
+      "kind": "role",
+      "title": "Assistant Secretary, Jobseeker's and Employment Services",
+      "role_url": "https://www.gov.ie/en/department-of-social-protection/roles/assistant-secretary-general-employment-services/"
+    },
+    {
+      "kind": "direct_reports"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Jobseekers / Lone Parents Policy",
+      "role_url": "https://www.gov.ie/en/department-of-social-protection/roles/principal-officer-jobseekers-lone-parents-policy/"
+    },
+    {
+      "kind": "role",
+      "title": "Child Benefit and Family Care Payments (Mat/ Pat/Parental/DCA/Carers/TB)",
+      "role_url": "https://www.gov.ie/en/department-of-social-protection/roles/child-benefit-and-family-care-payments-mat-patparentaldcacarerstb/"
+    },
+    {
+      "kind": "role",
+      "title": "Labour Market and Employment Services Policy",
+      "role_url": "https://www.gov.ie/en/department-of-social-protection/roles/labour-market-and-employment-services-policy/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Employment Services Operations",
+      "role_url": "https://www.gov.ie/en/department-of-social-protection/roles/principal-officer-employment-services-operations/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Employment Programmes",
+      "role_url": "https://www.gov.ie/en/department-of-social-protection/roles/principal-officer-employment-programmes/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Employer Relations",
+      "role_url": "https://www.gov.ie/en/department-of-social-protection/roles/principal-officer-employer-relations/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Contracted Public Employment Services and Branch Office Support Unit",
+      "role_url": "https://www.gov.ie/en/department-of-social-protection/roles/principal-officer-contracted-public-employment-services-incl-bo/"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Assistant Secretary, Service Development"
+    },
+    {
+      "kind": "role",
+      "title": "Assistant Secretary, Service Development and SWA",
+      "role_url": "https://www.gov.ie/en/department-of-social-protection/roles/assistant-secretary-service-development/"
+    },
+    {
+      "kind": "direct_reports"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Customer Services (incl Digital)",
+      "role_url": "https://www.gov.ie/en/department-of-social-protection/roles/principal-officer-digital-services-2/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, SWA/School Meals/HHB Policy",
+      "role_url": "https://www.gov.ie/en/department-of-social-protection/roles/principal-officer-swa/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Facilities Management",
+      "role_url": "https://www.gov.ie/en/department-of-social-protection/roles/principal-officer-facilities-management/"
+    },
+    {
+      "kind": "role",
+      "title": "Assistant Secretary, Pensions, Disability and Caring",
+      "role_url": "https://www.gov.ie/en/department-of-social-protection/roles/assistant-secretary-pensions-disability-and-caring/"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Chief Appeals Officer (Principal)"
+    },
+    {
+      "kind": "role",
+      "title": "Chief Appeals Officer",
+      "role_url": "https://www.gov.ie/en/department-of-social-protection/roles/chief-appeals-officer/"
+    },
+    {
+      "kind": "direct_reports"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Social Welfare Appeals Office",
+      "role_url": "https://www.gov.ie/en/department-of-social-protection/roles/principal-officer-social-welfare-appeals-office/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Eastern Region",
+      "role_url": "https://www.gov.ie/en/department-of-social-protection/roles/principal-officer-eastern-region/"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Assistant Secretary, Operations Control"
+    },
+    {
+      "kind": "role",
+      "title": "Assistant Secretary, Operations Control",
+      "role_url": "https://www.gov.ie/en/department-of-social-protection/roles/assistant-secretary-operations-control/"
+    },
+    {
+      "kind": "direct_reports"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Control Policy/Debt Management",
+      "role_url": "https://www.gov.ie/en/department-of-social-protection/roles/assistant-secretary-control-policydebt-management/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Client Identity Services (CIS)",
+      "role_url": "https://www.gov.ie/en/department-of-social-protection/roles/principal-officer-client-identity-services-cis/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Special Investigation Unit",
+      "role_url": "https://www.gov.ie/en/department-of-social-protection/roles/principal-officer-special-investigation-unit/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, General Register Office Operations & Policy",
+      "role_url": "https://www.gov.ie/en/department-of-social-protection/roles/principal-officer-general-register-office-operations-policy/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Scope Operations",
+      "role_url": "https://www.gov.ie/en/department-of-social-protection/roles/principal-officer-scope-operations/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Data Protection",
+      "role_url": "https://www.gov.ie/en/department-of-social-protection/roles/principal-officer-data-protection/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Control Operations (incl PUP and ARP)",
+      "role_url": "https://www.gov.ie/en/department-of-social-protection/roles/principal-officer-control-operations/"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Assistant Secretary, Centralised Operations"
+    },
+    {
+      "kind": "role",
+      "title": "Assistant Secretary, Centralised Operations",
+      "role_url": "https://www.gov.ie/en/department-of-social-protection/roles/assistant-secretary-centralised-operations/"
+    },
+    {
+      "kind": "direct_reports"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Carers/DCA",
+      "role_url": "https://www.gov.ie/en/department-of-social-protection/roles/principal-officer-carersdca/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, R&I /Illness Benefit (incl MRAS)",
+      "role_url": "https://www.gov.ie/en/department-of-social-protection/roles/principal-officer-ri-illness-benefit-incl-mras/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, State Pensions",
+      "role_url": "https://www.gov.ie/en/department-of-social-protection/roles/state-pensions/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Bereaved Partner's/Guardians/HHB/BTSCFA/Fuel & Free Travel",
+      "role_url": "https://www.gov.ie/en/department-of-social-protection/roles/widows-pensionguardianshhbbtscfafuel-free-travel/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer for Child Benefit, Treatment Benefit, Working Family Payment, Maternity Benefit and CES",
+      "role_url": "https://www.gov.ie/en/department-of-social-protection/roles/principal-officer-for-child-benefit-treatment-benefit-working-family-payment-and-maternity-benefit/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, DA / IP",
+      "role_url": "https://www.gov.ie/en/department-of-social-protection/roles/principal-officer-da-ip-ri/"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Assistant Secretary, Regions"
+    },
+    {
+      "kind": "role",
+      "title": "Assistant Secretary, Regions",
+      "role_url": "https://www.gov.ie/en/department-of-social-protection/roles/assistant-secretary-regions/"
+    },
+    {
+      "kind": "direct_reports"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Eastern Region",
+      "role_url": "https://www.gov.ie/en/department-of-social-protection/roles/eastern-region/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, West/Midlands Region",
+      "role_url": "https://www.gov.ie/en/department-of-social-protection/roles/principal-officer-westmidlands-region/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Northern Region",
+      "role_url": "https://www.gov.ie/en/department-of-social-protection/roles/principal-officer-northern-region/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Southern Region",
+      "role_url": "https://www.gov.ie/en/department-of-social-protection/roles/principal-officer-southern-region/"
+    },
+    {
+      "kind": "role",
+      "title": "NPT/NICC",
+      "role_url": "https://www.gov.ie/en/department-of-social-protection/roles/npt/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Community Welfare Service",
+      "role_url": "https://www.gov.ie/en/department-of-social-protection/roles/principal-officer-community-welfare-service/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Intreo Management Support",
+      "role_url": "https://www.gov.ie/en/department-of-social-protection/roles/principal-officer-intreo-management-support/"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Chief Medical Officer, Medical Review and Assessment"
+    },
+    {
+      "kind": "role",
+      "title": "Chief Medical Officer, Medical Review and Assessment Section",
+      "role_url": "https://www.gov.ie/en/department-of-social-protection/roles/chief-medical-officer-medical-review-and-assessment-section/"
+    },
+    {
+      "kind": "direct_reports"
+    },
+    {
+      "kind": "role",
+      "title": "Deputy Chief Medical Officer, Medical Review and Assessment",
+      "role_url": "https://www.gov.ie/en/department-of-social-protection/roles/deputy-chief-medical-officer-medical-review-and-assessment/"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Head of Internal Audit (Principal)"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Head of Internal Audit",
+      "role_url": "https://www.gov.ie/en/department-of-social-protection/roles/principal-officer-head-of-internal-audit-acting/"
+    }
+  ],
+  "held_back": [
+    {
+      "reason": "no_role_title",
+      "role_url": null
+    }
+  ]
+}

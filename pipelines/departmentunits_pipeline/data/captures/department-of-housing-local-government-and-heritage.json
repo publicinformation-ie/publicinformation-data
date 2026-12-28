@@ -1,0 +1,686 @@
+{
+  "page_url": "https://www.gov.ie/en/department-of-housing-local-government-and-heritage/organisation-information/department-of-housing-local-government-and-heritage-who-does-what/",
+  "source_updated": "2026-11-03",
+  "retrieved": "2026-12-28",
+  "html_sha256": "e9c643c5a5e546466c9ab66749052a7d30556ee80a0072dc4cd17d66550da86a",
+  "blocks": [
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Secretary General"
+    },
+    {
+      "kind": "role",
+      "title": "Secretary General of the Department of Housing, Local Government and Heritage",
+      "role_url": "https://www.gov.ie/en/department-of-housing-local-government-and-heritage/roles/secretary-general-of-the-department-of-housing-local-government-and-heritage/"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Deputy Secretary General"
+    },
+    {
+      "kind": "role",
+      "title": "Deputy Secretary General",
+      "role_url": "https://www.gov.ie/en/department-of-housing-local-government-and-heritage/roles/deputy-secretary-general/"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Corporate Business and Support Division"
+    },
+    {
+      "kind": "heading",
+      "level": 3,
+      "text": "Assistant Secretary"
+    },
+    {
+      "kind": "role",
+      "title": "Assistant Secretary, Corporate and Business Support",
+      "role_url": "https://www.gov.ie/en/department-of-housing-local-government-and-heritage/roles/assistant-secretary-corporate-and-business-support/"
+    },
+    {
+      "kind": "direct_reports"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Communications Unit",
+      "role_url": "https://www.gov.ie/en/department-of-housing-local-government-and-heritage/roles/principal-officer-communications-unit/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Strategic & Business Support Unit",
+      "role_url": "https://www.gov.ie/en/department-of-housing-local-government-and-heritage/roles/principal-officer-strategic-and-business-support-unit/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Minister & Minister of State Offices & Secretary General's Office",
+      "role_url": "https://www.gov.ie/en/department-of-housing-local-government-and-heritage/roles/principal-officer-corporate-and-business-support/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Project Díon",
+      "role_url": "https://www.gov.ie/en/department-of-housing-local-government-and-heritage/roles/principal-officer-project-d%C3%ADon/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Internal Audit",
+      "role_url": "https://www.gov.ie/en/department-of-housing-local-government-and-heritage/roles/principal-officer-internal-audit/"
+    },
+    {
+      "kind": "role",
+      "title": "Chief Information Officer ICT, ICT PMO, DTU & SDAU",
+      "role_url": "https://www.gov.ie/en/department-of-housing-local-government-and-heritage/roles/chief-information-officer-and-head-of-operations/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, ICT",
+      "role_url": "https://www.gov.ie/en/department-of-housing-local-government-and-heritage/roles/principal-officer-ict/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Head ICT",
+      "role_url": "https://www.gov.ie/en/department-of-housing-local-government-and-heritage/roles/principal-officer-head-ict/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Statistics and Data Analytics Unit",
+      "role_url": "https://www.gov.ie/en/department-of-housing-local-government-and-heritage/roles/principal-officer-statistics-and-data-analytics-unit/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Digital Transformation",
+      "role_url": "https://www.gov.ie/en/department-of-housing-local-government-and-heritage/roles/principal-officer-digital-transformation/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, ICT Project Management Office",
+      "role_url": "https://www.gov.ie/en/department-of-housing-local-government-and-heritage/roles/principal-officer-ict-pmo/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Strategic HR & Information Management",
+      "role_url": "https://www.gov.ie/en/department-of-housing-local-government-and-heritage/roles/principal-officer-for-strategic-hr-information-management/"
+    },
+    {
+      "kind": "role",
+      "title": "Head of Legal Unit",
+      "role_url": "https://www.gov.ie/en/department-of-housing-local-government-and-heritage/roles/head-of-legal-unit/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Human Resources",
+      "role_url": "https://www.gov.ie/en/department-of-housing-local-government-and-heritage/roles/principal-officer-human-resources/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Departmental Finance & Accounts",
+      "role_url": "https://www.gov.ie/en/department-of-housing-local-government-and-heritage/roles/principal-officer-departmental-finance-and-accounts/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Facilities Management",
+      "role_url": "https://www.gov.ie/en/department-of-housing-local-government-and-heritage/roles/principal-officer-facilities-management/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, State Body Oversight & Governance Unit",
+      "role_url": "https://www.gov.ie/en/department-of-housing-local-government-and-heritage/roles/principal-officer/"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Social Housing Division"
+    },
+    {
+      "kind": "heading",
+      "level": 3,
+      "text": "Assistant Secretary"
+    },
+    {
+      "kind": "role",
+      "title": "Assistant Secretary, Social Housing Delivery",
+      "role_url": "https://www.gov.ie/en/department-of-housing-local-government-and-heritage/roles/acting-assistant-secretary-social-housing-delivery/"
+    },
+    {
+      "kind": "direct_reports"
+    },
+    {
+      "kind": "role",
+      "title": "Senior Advisor, Housing Advisory Unit",
+      "role_url": "https://www.gov.ie/en/department-of-housing-local-government-and-heritage/roles/senior-advisor-housing-advisory-unit/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, CALF & Social Housing Coordination",
+      "role_url": "https://www.gov.ie/en/department-of-housing-local-government-and-heritage/roles/principal-officer-calf-mtr-ha-acquisitions-programme/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Social Housing Capital Investment 1 and Stock Improvement",
+      "role_url": "https://www.gov.ie/en/department-of-housing-local-government-and-heritage/roles/principal-officer-social-housing-capital-investment-1/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Social Housing Capital Investment 2",
+      "role_url": "https://www.gov.ie/en/department-of-housing-local-government-and-heritage/roles/principal-officer-social-housing-capital-investment-2/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, SHCIP 3 & SHCEP",
+      "role_url": "https://www.gov.ie/en/department-of-housing-local-government-and-heritage/roles/principal-officer-leasing-and-ukraine-support-unit-2/"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Water and EU/International Affairs Division"
+    },
+    {
+      "kind": "heading",
+      "level": 3,
+      "text": "Assistant Secretary"
+    },
+    {
+      "kind": "role",
+      "title": "Assistant Secretary, Water",
+      "role_url": "https://www.gov.ie/en/department-of-housing-local-government-and-heritage/roles/assistant-secretary-water-2/"
+    },
+    {
+      "kind": "direct_reports"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Water Policy & Rural Water Programme",
+      "role_url": "https://www.gov.ie/en/department-of-housing-local-government-and-heritage/roles/principal-officer-water-policy-and-rural-water-programme/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Water Services Finance & Investment Unit",
+      "role_url": "https://www.gov.ie/en/department-of-housing-local-government-and-heritage/roles/principal-officer-water-services-finance-and-investment-unit/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Water Sector Governance",
+      "role_url": "https://www.gov.ie/en/department-of-housing-local-government-and-heritage/roles/principal-officer-water-services-governance/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Adviser, Water Advisory Unit",
+      "role_url": "https://www.gov.ie/en/department-of-housing-local-government-and-heritage/roles/senior-adviser-water/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Water Sector Policy",
+      "role_url": "https://www.gov.ie/en/department-of-housing-local-government-and-heritage/roles/principal-officer-water-sector-policy/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Water Advisory Unit",
+      "role_url": "https://www.gov.ie/ga/an-roinn-tith%C3%ADochta-rialtais-%C3%A1it%C3%BAil-agus-oidhreachta/roil/principal-officer-water-advisory-unit/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer EU & International Affairs",
+      "role_url": "https://www.gov.ie/en/department-of-housing-local-government-and-heritage/roles/principal-officer-eu-international-affairs/"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Housing Policy and Standards Division"
+    },
+    {
+      "kind": "heading",
+      "level": 3,
+      "text": "Assistant Secretary"
+    },
+    {
+      "kind": "role",
+      "title": "Assistant Secretary, Housing Policy and Standards Division",
+      "role_url": "https://www.gov.ie/en/department-of-housing-local-government-and-heritage/roles/assistant-secretary-housing-policy-and-standards-division/"
+    },
+    {
+      "kind": "direct_reports"
+    },
+    {
+      "kind": "role",
+      "title": "Senior Adviser, Housing Market Intelligence, Strategic Reform & Research",
+      "role_url": "https://www.gov.ie/en/department-of-housing-local-government-and-heritage/roles/senior-adviser-strategic-delivery-and-urban-advisory/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, AHB Policy & Regulation",
+      "role_url": "https://www.gov.ie/en/department-of-housing-local-government-and-heritage/roles/principal-officer-ahb-policy-and-regulation/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Housing Remediation Unit",
+      "role_url": "https://www.gov.ie/en/department-of-housing-local-government-and-heritage/roles/principal-officer-housing-remediation-unit/"
+    },
+    {
+      "kind": "role",
+      "title": "Senior Adviser, Climate & Construction Unit",
+      "role_url": "https://www.gov.ie/en/department-of-housing-local-government-and-heritage/roles/senior-adviser-climate-and-construction-unit/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Adviser, Building Standards Advisory Unit",
+      "role_url": "https://www.gov.ie/en/department-of-housing-local-government-and-heritage/roles/principal-advisor-housing-advisorsbuilding-standards/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Housing Coordination & EU Unit",
+      "role_url": "https://www.gov.ie/en/department-of-housing-local-government-and-heritage/roles/principal-officer-housing-for-all-strategy-and-programme-management-and-housing-co-ordination/"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Planning Division"
+    },
+    {
+      "kind": "heading",
+      "level": 3,
+      "text": "Assistant Secretary"
+    },
+    {
+      "kind": "role",
+      "title": "Assistant Secretary, Planning",
+      "role_url": "https://www.gov.ie/en/department-of-housing-local-government-and-heritage/roles/acting-assistant-secretary-planning/"
+    },
+    {
+      "kind": "direct_reports"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Planning Governance and Oversight",
+      "role_url": "https://www.gov.ie/en/department-of-housing-local-government-and-heritage/roles/principal-officer-planning-governance-and-oversight/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Climate & Environmental Planning Policy",
+      "role_url": "https://www.gov.ie/en/department-of-housing-local-government-and-heritage/roles/principal-officer-eu-and-international-planning-regulation/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Strategic Planning Performance & Innovation Unit",
+      "role_url": "https://www.gov.ie/en/department-of-housing-local-government-and-heritage/roles/principal-officer-strategic-performance-and-innovation-unit/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Adviser, National Strategic Planning",
+      "role_url": "https://www.gov.ie/en/department-of-housing-local-government-and-heritage/roles/principal-adviser-national-regional-and-urban-planning-policy/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Urban Regeneration and Development Fund Unit",
+      "role_url": "https://www.gov.ie/en/department-of-housing-local-government-and-heritage/roles/principal-officer-urban-regeneration-and-development-fund-unit/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Planning Legislation Reform",
+      "role_url": "https://www.gov.ie/en/department-of-housing-local-government-and-heritage/roles/principal-officer-planning-legislation-review-unit/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Accelerating Infrastructure Unit",
+      "role_url": "https://www.gov.ie/en/department-of-housing-local-government-and-heritage/roles/principal-officer-accelerating-infrastructure-unit/"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Affordable Housing Division"
+    },
+    {
+      "kind": "heading",
+      "level": 3,
+      "text": "Assistant Secretary"
+    },
+    {
+      "kind": "role",
+      "title": "Assistant Secretary, Affordable Housing",
+      "role_url": "https://www.gov.ie/en/department-of-housing-local-government-and-heritage/roles/assistant-secretary-affordable-housing/"
+    },
+    {
+      "kind": "direct_reports"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Vacant Homes unit",
+      "role_url": "https://www.gov.ie/en/department-of-housing-local-government-and-heritage/roles/principal-officer-vacant-homes-unit/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Local Authority Mortgage Lending",
+      "role_url": "https://www.gov.ie/en/department-of-housing-local-government-and-heritage/roles/principal-officer-strategic-policy-and-local-authority-mortgage-lending/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Affordable Housing Strategic Delivery & Co-ordination Unit",
+      "role_url": "https://www.gov.ie/en/department-of-housing-local-government-and-heritage/roles/principal-officer-affordable-housing-strategic-delivery-co-ordination-unit/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Cost Rental & Apartment Supply Support Schemes",
+      "role_url": "https://www.gov.ie/en/department-of-housing-local-government-and-heritage/roles/principal-officer-residential-viability-unit/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Housing Affordability & Cost Rental Policy",
+      "role_url": "https://www.gov.ie/en/department-of-housing-local-government-and-heritage/roles/principal-officer-affordability-policy-and-cost-rental/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Affordable Housing AHF & LDA Delivery",
+      "role_url": "https://www.gov.ie/en/department-of-housing-local-government-and-heritage/roles/principal-officer-affordable-housing-ahf-lda-delivery/"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Heritage Division"
+    },
+    {
+      "kind": "heading",
+      "level": 3,
+      "text": "Assistant Secretary"
+    },
+    {
+      "kind": "role",
+      "title": "Assistant Secretary, Heritage Division",
+      "role_url": "https://www.gov.ie/en/department-of-housing-local-government-and-heritage/roles/assistant-secretary-heritage-division/"
+    },
+    {
+      "kind": "direct_reports"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, National Monuments Service",
+      "role_url": "https://www.gov.ie/en/department-of-housing-local-government-and-heritage/roles/principal-officer-national-monuments-service/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, NPWS - Legislation & Ecological Guidance Directorate",
+      "role_url": "https://www.gov.ie/en/department-of-housing-local-government-and-heritage/roles/principal-officer-for-npws-engagement-corporate-and-specialist-supports-directorate/"
+    },
+    {
+      "kind": "role",
+      "title": "Chief Archaeologist, National Monuments Service",
+      "role_url": "https://www.gov.ie/en/department-of-housing-local-government-and-heritage/roles/chief-archaeologist-national-monuments-service/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, NPWS - Nature Conservation",
+      "role_url": "https://www.gov.ie/en/department-of-housing-local-government-and-heritage/roles/principal-officer-npws-nature-conservation/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, NPWS - Corporate Affairs",
+      "role_url": "https://www.gov.ie/en/department-of-housing-local-government-and-heritage/roles/principal-officer-for-npws-legislation-and-licensing/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, NPWS - Parks & Nature Reserves",
+      "role_url": "https://www.gov.ie/en/department-of-housing-local-government-and-heritage/roles/principal-officer-npws-parks-and-nature-reserves/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, NPWS - International & EU Affairs",
+      "role_url": "https://www.gov.ie/en/department-of-housing-local-government-and-heritage/roles/principal-officer-npws-international-and-eu-affairs/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, National Built Heritage Service",
+      "role_url": "https://www.gov.ie/en/department-of-housing-local-government-and-heritage/roles/principal-officer-national-built-heritage-architectural-policy-unit-vacancy/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, NPWS - Wildlife Enforcement & Nature Protection",
+      "role_url": "https://www.gov.ie/en/department-of-housing-local-government-and-heritage/roles/principal-officer-for-npws-wildlife-enforcement-and-nature-protection/"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Housing Activation Office"
+    },
+    {
+      "kind": "role",
+      "title": "Senior Advisor, Housing Activation Office",
+      "role_url": "https://www.gov.ie/en/department-of-housing-local-government-and-heritage/roles/senior-advisor-housing-activation-office/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Housing Finance & Delivery Coordination",
+      "role_url": "https://www.gov.ie/en/department-of-housing-local-government-and-heritage/roles/principal-officer-housing-finance-delivery-coordination-and-land/"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Homelessness, Rental and Social Inclusion Division"
+    },
+    {
+      "kind": "heading",
+      "level": 3,
+      "text": "Assistant Secretary"
+    },
+    {
+      "kind": "role",
+      "title": "Assistant Secretary, Homelessness, Rental & Social Inclusion",
+      "role_url": "https://www.gov.ie/en/department-of-housing-local-government-and-heritage/roles/assistant-secretary-homelessness-rental-and-social-inclusion/"
+    },
+    {
+      "kind": "direct_reports"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Social Housing Policy",
+      "role_url": "https://www.gov.ie/en/department-of-housing-local-government-and-heritage/roles/principal-officer-social-housing-policy/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, HAP & RAS Schemes",
+      "role_url": "https://www.gov.ie/en/department-of-housing-local-government-and-heritage/roles/principal-officer-hap-and-ras-schemes/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Rental Market",
+      "role_url": "https://www.gov.ie/en/department-of-housing-local-government-and-heritage/roles/principal-officer-rental-market/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Homelessness Funding",
+      "role_url": "https://www.gov.ie/en/department-of-housing-local-government-and-heritage/roles/principal-officer-homelessness-funding/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Homelessness Policy",
+      "role_url": "https://www.gov.ie/en/department-of-housing-local-government-and-heritage/roles/principal-officer-for-homelessness-policy-funding-and-delivery/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Social Inclusion Unit",
+      "role_url": "https://www.gov.ie/en/department-of-housing-local-government-and-heritage/roles/principal-officer-social-inclusion-unit/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Rental Standards & Governance",
+      "role_url": "https://www.gov.ie/en/department-of-housing-local-government-and-heritage/roles/principal-officer-rental-standards/"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Local Government Division"
+    },
+    {
+      "kind": "heading",
+      "level": 3,
+      "text": "Assistant Secretary"
+    },
+    {
+      "kind": "role",
+      "title": "Assistant Secretary, Local Government",
+      "role_url": "https://www.gov.ie/en/department-of-housing-local-government-and-heritage/roles/assistant-secretary-local-government/"
+    },
+    {
+      "kind": "direct_reports"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Fire Advisor, Fire Services & Emergency Management Directorate",
+      "role_url": "https://www.gov.ie/en/department-of-housing-local-government-and-heritage/roles/national-director-for-fire-and-emergency-management/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Franchise Unit",
+      "role_url": "https://www.gov.ie/en/department-of-housing-local-government-and-heritage/roles/principal-officer-franchise/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Local Government Finance Unit",
+      "role_url": "https://www.gov.ie/en/department-of-housing-local-government-and-heritage/roles/principal-officer-local-government-finance-unit/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, LG Governance and Elected Members",
+      "role_url": "https://www.gov.ie/en/department-of-housing-local-government-and-heritage/roles/principal-officer-lg-governance-and-elected-members/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Franchise (Electoral Registration Project)",
+      "role_url": "https://www.gov.ie/en/department-of-housing-local-government-and-heritage/roles/principal-officer-franchise-electoral-registration-project/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Local Government HR",
+      "role_url": "https://www.gov.ie/en/department-of-housing-local-government-and-heritage/roles/principal-officer-local-government-hr/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Local Government Structures & Modernisation",
+      "role_url": "https://www.gov.ie/en/department-of-housing-local-government-and-heritage/roles/principal-officer-local-government-structures-and-modernisation/"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Met Éireann"
+    },
+    {
+      "kind": "heading",
+      "level": 3,
+      "text": "Director"
+    },
+    {
+      "kind": "role",
+      "title": "Director, Met Éireann",
+      "role_url": "https://www.gov.ie/en/department-of-housing-local-government-and-heritage/roles/director-met-%C3%A9ireann/"
+    },
+    {
+      "kind": "direct_reports"
+    },
+    {
+      "kind": "role",
+      "title": "Senior Meteorologist, Climate Services Division",
+      "role_url": "https://www.gov.ie/en/department-of-housing-local-government-and-heritage/roles/senior-meteorologist-climate-services-division/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Business Continuity & Facilities Management",
+      "role_url": "https://www.gov.ie/en/department-of-housing-local-government-and-heritage/roles/principal-officer-business-continuity-and-facilities-management/"
+    },
+    {
+      "kind": "role",
+      "title": "Assistant Director, Met Éireann",
+      "role_url": "https://www.gov.ie/en/department-of-housing-local-government-and-heritage/roles/assistant-director-met-%C3%A9ireann/"
+    },
+    {
+      "kind": "role",
+      "title": "Acting Assistant Director/ Senior Meteorologist, Business Operations Division",
+      "role_url": "https://www.gov.ie/en/department-of-housing-local-government-and-heritage/roles/senior-meteorologist/"
+    },
+    {
+      "kind": "role",
+      "title": "Senior Meteorologist, Forecasting Division",
+      "role_url": "https://www.gov.ie/en/department-of-housing-local-government-and-heritage/roles/senior-meteorologist-forecasting-division/"
+    },
+    {
+      "kind": "role",
+      "title": "Senior Meteorologist, Observations Division",
+      "role_url": "https://www.gov.ie/en/department-of-housing-local-government-and-heritage/roles/senior-meteorologist-observations-division/"
+    },
+    {
+      "kind": "role",
+      "title": "Senior Meteorologist, Aviation Services Division",
+      "role_url": "https://www.gov.ie/en/department-of-housing-local-government-and-heritage/roles/senior-meteorologist-aviation-services-division/"
+    },
+    {
+      "kind": "role",
+      "title": "Senior Meteorologist, Research & Applications Division",
+      "role_url": "https://www.gov.ie/en/department-of-housing-local-government-and-heritage/roles/senior-meteorologist-research-and-applications-division/"
+    },
+    {
+      "kind": "role",
+      "title": "Chief Meteorologist, Flood Forecasting Division",
+      "role_url": "https://www.gov.ie/en/department-of-housing-local-government-and-heritage/roles/senior-meteorologist-flood-forecasting-division/"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Local Government Audit Service"
+    },
+    {
+      "kind": "heading",
+      "level": 3,
+      "text": "Director of Audit"
+    },
+    {
+      "kind": "role",
+      "title": "Director of Audit, Local Government Audit Service",
+      "role_url": "https://www.gov.ie/en/department-of-housing-local-government-and-heritage/roles/director-of-audit-local-government-audit-service/"
+    },
+    {
+      "kind": "direct_reports"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, National Oversight LG & Water",
+      "role_url": "https://www.gov.ie/en/department-of-housing-local-government-and-heritage/roles/principal-officer-national-oversight-lg-and-water/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Auditor, Local Government Audit Service",
+      "role_url": "https://www.gov.ie/en/department-of-housing-local-government-and-heritage/roles/principal-auditor-local-government-audit-service-4/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Auditor, Local Government Audit Service",
+      "role_url": "https://www.gov.ie/en/department-of-housing-local-government-and-heritage/roles/principal-auditor-local-government-audit-service-5/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Auditor, Local Government Audit Service",
+      "role_url": "https://www.gov.ie/en/department-of-housing-local-government-and-heritage/roles/principal-auditor-local-government-audit-service/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Auditor, Local Government Audit Service",
+      "role_url": "https://www.gov.ie/en/department-of-housing-local-government-and-heritage/roles/principal-auditor-local-government-audit-service-3/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Auditor, Local Government Audit Service",
+      "role_url": "https://www.gov.ie/en/department-of-housing-local-government-and-heritage/roles/principal-auditor-local-government-audit-service-2/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Auditor, Local Government Audit Service",
+      "role_url": "https://www.gov.ie/en/department-of-housing-local-government-and-heritage/roles/principal-auditor/"
+    }
+  ],
+  "held_back": [
+    {
+      "reason": "no_role_title",
+      "role_url": null
+    },
+    {
+      "reason": "no_role_title",
+      "role_url": null
+    }
+  ]
+}

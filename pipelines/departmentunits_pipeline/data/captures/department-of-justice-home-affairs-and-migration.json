@@ -1,0 +1,874 @@
+{
+  "page_url": "https://www.gov.ie/en/department-of-justice-home-affairs-and-migration/organisation-information/department-of-justice-home-affairs-and-migration-who-does-what/",
+  "source_updated": "2026-11-20",
+  "retrieved": "2026-12-28",
+  "html_sha256": "6d7eebc362446cb0055508a98cb8845dfb5f4b45dbb8a12baf715671e15c6535",
+  "blocks": [
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Secretary General"
+    },
+    {
+      "kind": "role",
+      "title": "Secretary General of the Department of Justice, Home Affairs and Migration",
+      "role_url": "https://www.gov.ie/en/department-of-justice-home-affairs-and-migration/roles/secretary-general-of-the-department-of-justice/"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Deputy Secretary, Civil Justice and Operations"
+    },
+    {
+      "kind": "role",
+      "title": "Deputy Secretary, Civil Justice and Operations",
+      "role_url": "https://www.gov.ie/en/department-of-justice-home-affairs-and-migration/roles/deputy-secretary-civil-justice/"
+    },
+    {
+      "kind": "direct_reports"
+    },
+    {
+      "kind": "role",
+      "title": "Head of Legislation for Civil Justice",
+      "role_url": "https://www.gov.ie/en/department-of-justice-home-affairs-and-migration/roles/head-of-legislation-for-civil-justice/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Legislation Division",
+      "role_url": "https://www.gov.ie/en/department-of-justice-home-affairs-and-migration/roles/principal-officer-legislation-division-2/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Strategic Migration Policy",
+      "role_url": "https://www.gov.ie/en/department-of-justice-home-affairs-and-migration/roles/principal-officer-strategic-migration-policy/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Legislation Division",
+      "role_url": "https://www.gov.ie/en/department-of-justice-home-affairs-and-migration/roles/principal-officer-legislation-division/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Migration and Protection Policy & Legislation",
+      "role_url": "https://www.gov.ie/en/department-of-justice-home-affairs-and-migration/roles/principal-officer-migration-and-protection-policy-legislation/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, EU International Law",
+      "role_url": "https://www.gov.ie/en/department-of-justice-home-affairs-and-migration/roles/principal-officer-eu-international-law/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, EU Migration and Pact Policy & Legislation",
+      "role_url": "https://www.gov.ie/en/department-of-justice-home-affairs-and-migration/roles/principal-officer-eu-migration-and-pact-policy-legislation/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Legislation Division",
+      "role_url": "https://www.gov.ie/en/department-of-justice-home-affairs-and-migration/roles/principal-officer-legislation-division/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Legislation Division",
+      "role_url": "https://www.gov.ie/en/department-of-justice-home-affairs-and-migration/roles/principal-officer-legislation-division/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer for Access to Justice, Regulation and Reform",
+      "role_url": "https://www.gov.ie/en/department-of-justice-home-affairs-and-migration/roles/principal-officer-for-access-to-justice-regulation-and-reform/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Migration Policy – EU, International and Temporary Protection",
+      "role_url": "https://www.gov.ie/en/department-of-justice-home-affairs-and-migration/roles/principal-officer-migration-policy-eu-international-and-temporary-protection/"
+    },
+    {
+      "kind": "role",
+      "title": "Acting Principal Officer, EU Migration Implementation",
+      "role_url": "https://www.gov.ie/en/department-of-justice-home-affairs-and-migration/roles/acting-principal-officer-eu-migration-implementation/"
+    },
+    {
+      "kind": "role",
+      "title": "Head of Civil Governance, Governance Division",
+      "role_url": "https://www.gov.ie/en/department-of-justice-home-affairs-and-migration/roles/head-of-civil-governance-governance-division/"
+    },
+    {
+      "kind": "role",
+      "title": "Acting Principal Officer, Pact Appeals Readiness",
+      "role_url": "https://www.gov.ie/en/department-of-justice-home-affairs-and-migration/roles/acting-principal-officer-pact-appeals-readiness/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Governance Division",
+      "role_url": "https://www.gov.ie/en/department-of-justice-home-affairs-and-migration/roles/principal-officer-governance-division/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Performance Division",
+      "role_url": "https://www.gov.ie/en/department-of-justice-home-affairs-and-migration/roles/principal-officer-performance-division/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Coroners Service Operations",
+      "role_url": "https://www.gov.ie/en/department-of-justice-home-affairs-and-migration/roles/principal-officer-coroners-service-operations/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Coroner's Human Resourcing and Staff Development Project",
+      "role_url": "https://www.gov.ie/en/department-of-justice-home-affairs-and-migration/roles/principal-officer-coroners-human-resourcing-and-staff-development-project/"
+    },
+    {
+      "kind": "role",
+      "title": "Head of Immigration Service Delivery",
+      "role_url": "https://www.gov.ie/en/department-of-justice-home-affairs-and-migration/roles/head-of-immigration-service-delivery/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Border Management Unit",
+      "role_url": "https://www.gov.ie/en/department-of-justice-home-affairs-and-migration/roles/principal-officer-boarder-management-unit/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Registration Office",
+      "role_url": "https://www.gov.ie/en/department-of-justice-home-affairs-and-migration/roles/principal-officer-registration-office/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Domestic Residence and Permissions",
+      "role_url": "https://www.gov.ie/en/department-of-justice-home-affairs-and-migration/roles/principal-officer-domestic-residence-and-permissions/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Visa Division",
+      "role_url": "https://www.gov.ie/en/department-of-justice-home-affairs-and-migration/roles/principal-officer-visa-division/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Citizenship Division",
+      "role_url": "https://www.gov.ie/en/department-of-justice-home-affairs-and-migration/roles/principal-officer-citizenship-division/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, EU Treaty Rights",
+      "role_url": "https://www.gov.ie/en/department-of-justice-home-affairs-and-migration/roles/principal-officer-eu-treaty-rights/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Repatriation",
+      "role_url": "https://www.gov.ie/en/department-of-justice-home-affairs-and-migration/roles/principal-officer-repatriation/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Border Strategy Division",
+      "role_url": "https://www.gov.ie/en/department-of-justice-home-affairs-and-migration/roles/principal-officer-border-management-unit/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Legal Services Support Unit",
+      "role_url": "https://www.gov.ie/en/department-of-justice-home-affairs-and-migration/roles/principal-officer-legal-services-support-unit/"
+    },
+    {
+      "kind": "role",
+      "title": "Director, International Protection Office",
+      "role_url": "https://www.gov.ie/en/department-of-justice-home-affairs-and-migration/roles/director-international-protection-office/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, EU Migration Implementation",
+      "role_url": "https://www.gov.ie/en/department-of-justice-home-affairs-and-migration/roles/principal-officer-eu-migration-implementation/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Immigration Protection Office",
+      "role_url": "https://www.gov.ie/en/department-of-justice-home-affairs-and-migration/roles/principal-officer-immigration-protection-office/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Ukraine Response Unit",
+      "role_url": "https://www.gov.ie/en/department-of-justice-home-affairs-and-migration/roles/principal-officer-ukraine-response-unit/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, International Protection Office",
+      "role_url": "https://www.gov.ie/en/department-of-justice-home-affairs-and-migration/roles/principal-officer-international-protection-office-3/"
+    },
+    {
+      "kind": "role",
+      "title": "Head of International Protection and Integration",
+      "role_url": "https://www.gov.ie/en/department-of-justice-home-affairs-and-migration/roles/head-of-international-protection-and-integration/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, International Protection Corporate Affairs",
+      "role_url": "https://www.gov.ie/en/department-of-justice-home-affairs-and-migration/roles/principle-officer-international-protection-corporate-affairs/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, International Protection Accommodation Services",
+      "role_url": "https://www.gov.ie/en/department-of-justice-home-affairs-and-migration/roles/principal-officer-international-protection-accommodation-services/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Estates & Construction Management",
+      "role_url": "https://www.gov.ie/en/department-of-justice-home-affairs-and-migration/roles/principal-officer-estates-construction-management/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer - Strategy & Transformation",
+      "role_url": "https://www.gov.ie/en/department-of-justice-home-affairs-and-migration/roles/principal-officer-strategy-transformation-unit/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, International Protection Procurement Services",
+      "role_url": "https://www.gov.ie/en/department-of-justice-home-affairs-and-migration/roles/principal-officer-international-protection-procurement-services/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, State Owned Internal Protection Accommodation",
+      "role_url": "https://www.gov.ie/en/department-of-justice-home-affairs-and-migration/roles/principal-officer-state-owned-internal-protection-accommodation/"
+    },
+    {
+      "kind": "role",
+      "title": "Head of Temporary Protection, Integration and Resettlement",
+      "role_url": "https://www.gov.ie/en/department-of-justice-home-affairs-and-migration/roles/head-of-ukraine-division/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Ukraine Transit Centre Operations, Contracts & Future Planning",
+      "role_url": "https://www.gov.ie/en/department-of-justice-home-affairs-and-migration/roles/principal-officer-ukraine-transit-centre-operations-contracts-future-planning/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Relocations, Outreach & Compliance",
+      "role_url": "https://www.gov.ie/en/department-of-justice-home-affairs-and-migration/roles/principal-officer-relocations-outreach-integration/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Irish Refugee Protection Programme",
+      "role_url": "https://www.gov.ie/en/department-of-justice-home-affairs-and-migration/roles/principal-officer-irish-refugee-protection-programme/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Funds Administration, Anti-Racism and Integration Policy",
+      "role_url": "https://www.gov.ie/en/department-of-justice-home-affairs-and-migration/roles/principal-officer-international-protection-accommodation-policy-and-anti-racism-policy/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Ukraine Corporate",
+      "role_url": "https://www.gov.ie/en/department-of-justice-home-affairs-and-migration/roles/principal-officer-ukraine-strategy-and-corporate/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Local Community Integration",
+      "role_url": "https://www.gov.ie/en/department-of-justice-home-affairs-and-migration/roles/principal-officer-local-community-integration/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Ukraine Strategy, Policy & Stakeholder Coordination",
+      "role_url": "https://www.gov.ie/en/department-of-justice-home-affairs-and-migration/roles/principal-officer-ukraine-strategy-policy-stakeholder-coordination/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Ukraine Accommodation Management",
+      "role_url": "https://www.gov.ie/en/department-of-justice-home-affairs-and-migration/roles/principal-officer-ukraine-accommodation-management/"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Finance"
+    },
+    {
+      "kind": "role",
+      "title": "Assistant Secretary, Finance",
+      "role_url": "https://www.gov.ie/en/department-of-justice-home-affairs-and-migration/roles/assistant-secretary-finance/"
+    },
+    {
+      "kind": "direct_reports"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Internal Audit",
+      "role_url": "https://www.gov.ie/en/department-of-justice-home-affairs-and-migration/roles/principal-officer-internal-audit/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Financial Shared Services Operations",
+      "role_url": "https://www.gov.ie/en/department-of-justice-home-affairs-and-migration/roles/principal-officer-financial-shared-services-operations/"
+    },
+    {
+      "kind": "role",
+      "title": "Senior Inspector Pesticides Control",
+      "role_url": "https://www.gov.ie/en/department-of-agriculture-food-and-the-marine/roles/senior-inspector-pesticides-control/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Finance and Procurement",
+      "role_url": "https://www.gov.ie/en/department-of-justice-home-affairs-and-migration/roles/principal-officer-finance-and-procurement/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Financial Management Unit",
+      "role_url": "https://www.gov.ie/en/department-of-justice-home-affairs-and-migration/roles/principal-officer-financial-management-unit/"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Head of Corporate"
+    },
+    {
+      "kind": "role",
+      "title": "Head of Corporate",
+      "role_url": "https://www.gov.ie/en/department-of-justice-home-affairs-and-migration/roles/head-of-corporate/"
+    },
+    {
+      "kind": "direct_reports"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Health and Safety",
+      "role_url": "https://www.gov.ie/en/department-of-justice-home-affairs-and-migration/roles/principal-officer-health-and-safety/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Human Resources",
+      "role_url": "https://www.gov.ie/en/department-of-justice-home-affairs-and-migration/roles/principal-officer-human-resources-2/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Research and Data Analytics",
+      "role_url": "https://www.gov.ie/en/department-of-justice-home-affairs-and-migration/roles/principal-officer-research-and-data-analytics/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Organisation Design and Development",
+      "role_url": "https://www.gov.ie/en/department-of-justice-home-affairs-and-migration/roles/principal-officer-organisation-design-and-development/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Corporate Facilities",
+      "role_url": "https://www.gov.ie/en/department-of-justice-home-affairs-and-migration/roles/principal-officer-corporate-facilities/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Business Continuity Management",
+      "role_url": "https://www.gov.ie/en/department-of-justice-home-affairs-and-migration/roles/principal-officer-business-continuity-management/"
+    },
+    {
+      "kind": "role",
+      "title": "Head of Legal Unit",
+      "role_url": "https://www.gov.ie/en/department-of-justice-home-affairs-and-migration/roles/head-of-legal-unit/"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Chief Information Officer, Change, Technology and Innovation"
+    },
+    {
+      "kind": "role",
+      "title": "Chief Information Officer",
+      "role_url": "https://www.gov.ie/en/department-of-justice-home-affairs-and-migration/roles/chief-information-officer/"
+    },
+    {
+      "kind": "direct_reports"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Research and Data Analytics",
+      "role_url": "https://www.gov.ie/en/department-of-justice-home-affairs-and-migration/roles/principal-officer-research-and-data-analytics/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Process and Service Design",
+      "role_url": "https://www.gov.ie/en/department-of-justice-home-affairs-and-migration/roles/principal-officer-process-and-service-design/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Information Management and Technology Operations",
+      "role_url": "https://www.gov.ie/en/department-of-justice-home-affairs-and-migration/roles/principal-officer-information-management-and-technology-operations/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Information Management and Technology Strategy and Architecture",
+      "role_url": "https://www.gov.ie/en/department-of-justice-home-affairs-and-migration/roles/principal-officer-information-management-and-technology-strategy-and-architecture/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Information Management and Technology Development",
+      "role_url": "https://www.gov.ie/en/department-of-justice-home-affairs-and-migration/roles/principal-officer-information-management-and-technology-development/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Project Management Office",
+      "role_url": "https://www.gov.ie/en/department-of-justice-home-affairs-and-migration/roles/principal-officer-project-management-office/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Project and Programme Management",
+      "role_url": "https://www.gov.ie/en/department-of-justice-home-affairs-and-migration/roles/principal-officer-project-and-programme-management/"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Head of Transparency"
+    },
+    {
+      "kind": "role",
+      "title": "Head of Transparency (acting)",
+      "role_url": "https://www.gov.ie/en/department-of-justice-home-affairs-and-migration/roles/head-of-transparency/"
+    },
+    {
+      "kind": "direct_reports"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Criminal Justice Content & Events",
+      "role_url": "https://www.gov.ie/en/department-of-justice-home-affairs-and-migration/roles/principal-officer-criminal-justice-content-events/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Criminal Justice Content & Events",
+      "role_url": "https://www.gov.ie/en/department-of-justice-home-affairs-and-migration/roles/principal-officer-criminal-justice-content-events/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Civil Justice Content and Events",
+      "role_url": "https://www.gov.ie/en/department-of-justice-home-affairs-and-migration/roles/principal-officer-civil-justice-content-and-events/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Civil Justice Content and Events",
+      "role_url": "https://www.gov.ie/en/department-of-justice-home-affairs-and-migration/roles/principal-officer-civil-justice-content-and-events/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer for Corporate Content and Coordination, Knowledge and Standards",
+      "role_url": "https://www.gov.ie/en/department-of-justice-home-affairs-and-migration/roles/principal-officer-for-corporate-content-and-coordination-knowledge-and-standards/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Knowledge Management and Data Protection (acting)",
+      "role_url": "https://www.gov.ie/en/department-of-justice-home-affairs-and-migration/roles/principal-officer-knowledge-management-and-data-protection/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer for Communications, Engagement and Events",
+      "role_url": "https://www.gov.ie/en/department-of-justice-home-affairs-and-migration/roles/principal-officer-for-communications-engagement-and-events/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, International Protection Transparency and Community Engagement",
+      "role_url": "https://www.gov.ie/en/department-of-justice-home-affairs-and-migration/roles/principal-officer-international-protection-transparency-and-community-engagment/"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Head of European Affairs"
+    },
+    {
+      "kind": "role",
+      "title": "Deputy Secretary, Civil Justice and Operations",
+      "role_url": "https://www.gov.ie/en/department-of-justice-home-affairs-and-migration/roles/deputy-secretary-civil-justice/"
+    },
+    {
+      "kind": "direct_reports"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, European Affairs",
+      "role_url": "https://www.gov.ie/en/department-of-justice-home-affairs-and-migration/roles/principal-officer-european-affairs/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Justice and Home Affairs Counsellor (London)",
+      "role_url": "https://www.gov.ie/en/department-of-justice-home-affairs-and-migration/roles/principal-officer-justice-and-home-affairs-counsellor-london/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Permanent Representation (Brussels)",
+      "role_url": "https://www.gov.ie/en/department-of-justice-home-affairs-and-migration/roles/principal-officer-permanent-representation-brussels/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Permanent Representation (Brussels)",
+      "role_url": "https://www.gov.ie/en/department-of-justice-home-affairs-and-migration/roles/principal-officer-permanent-representation-brussels/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Permanent Representation",
+      "role_url": "https://www.gov.ie/en/department-of-justice-home-affairs-and-migration/roles/principal-officer-permanent-representation/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Permanent Representation",
+      "role_url": "https://www.gov.ie/en/department-of-justice-home-affairs-and-migration/roles/principal-officer-permanent-representation/"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Deputy Secretary, Criminal Justice"
+    },
+    {
+      "kind": "role",
+      "title": "Deputy Secretary, Criminal Justice",
+      "role_url": "https://www.gov.ie/en/department-of-justice-home-affairs-and-migration/roles/deputy-secretary-criminal-justice/"
+    },
+    {
+      "kind": "direct_reports"
+    },
+    {
+      "kind": "role",
+      "title": "Head of Service Delivery",
+      "role_url": "https://www.gov.ie/en/department-of-justice-home-affairs-and-migration/roles/head-of-service-delivery/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Anti-Money Laundering Compliance and Criminal Injuries Compensation Tribunal",
+      "role_url": "https://www.gov.ie/en/department-of-justice-home-affairs-and-migration/roles/principal-officer-anti-money-laundering-compliance-and-criminal-injuries-compensation-tribunal/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Firearms and Explosives Licensing",
+      "role_url": "https://www.gov.ie/en/department-of-justice-home-affairs-and-migration/roles/principal-officer-firearms-and-explosives-licensing/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Criminal Justice Cooperation and Prisoner/Central Mental Hospital Reviews",
+      "role_url": "https://www.gov.ie/en/department-of-justice-home-affairs-and-migration/roles/principal-officer-criminal-justice-cooperation-and-prisonercentral-mental-hospital-reviews/"
+    },
+    {
+      "kind": "role",
+      "title": "Head of Governance for Criminal Justice (temporary)",
+      "role_url": "https://www.gov.ie/en/department-of-justice-home-affairs-and-migration/roles/head-of-governance-for-criminal-justice-2/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Governance Division",
+      "role_url": "https://www.gov.ie/en/department-of-justice-home-affairs-and-migration/roles/principal-officer-governance-division/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Irish Passenger Information Unit",
+      "role_url": "https://www.gov.ie/en/department-of-justice-home-affairs-and-migration/roles/principal-officer-irish-passenger-information-unit/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Garda Performance and Compliance",
+      "role_url": "https://www.gov.ie/en/department-of-justice-home-affairs-and-migration/roles/principal-officer-garda-performance-and-compliance/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Financial and Capital Resources",
+      "role_url": "https://www.gov.ie/en/department-of-justice-home-affairs-and-migration/roles/principal-officer-financial-and-capital-resources/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Human Resources and Appointments",
+      "role_url": "https://www.gov.ie/en/department-of-justice-home-affairs-and-migration/roles/principal-officer-human-resources-and-appointments/"
+    },
+    {
+      "kind": "role",
+      "title": "Head of Legislation for Criminal Justice",
+      "role_url": "https://www.gov.ie/en/department-of-justice-home-affairs-and-migration/roles/head-of-legislation-for-criminal-justice/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Legislation",
+      "role_url": "https://www.gov.ie/en/department-of-justice-home-affairs-and-migration/roles/principal-officer-legislation/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Legislation Division",
+      "role_url": "https://www.gov.ie/en/department-of-justice-home-affairs-and-migration/roles/principal-officer-legislation-division-2/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Legislation Division",
+      "role_url": "https://www.gov.ie/en/department-of-justice-home-affairs-and-migration/roles/principal-officer-legislation-division-2/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Legislation Division",
+      "role_url": "https://www.gov.ie/en/department-of-justice-home-affairs-and-migration/roles/principal-officer-legislation-division-2/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Legislation Division",
+      "role_url": "https://www.gov.ie/en/department-of-justice-home-affairs-and-migration/roles/principal-officer-legislation-division-2/"
+    },
+    {
+      "kind": "role",
+      "title": "Head of Policy for Criminal Justice",
+      "role_url": "https://www.gov.ie/en/department-of-justice-home-affairs-and-migration/roles/head-of-policy-for-criminal-justice/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, PSCS Bill Implementation",
+      "role_url": "https://www.gov.ie/en/department-of-justice-home-affairs-and-migration/roles/principal-officer-pscs-bill-implementation/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, E-evidence",
+      "role_url": "https://www.gov.ie/en/department-of-justice-home-affairs-and-migration/roles/principal-officer-e-evidence/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer for Economics, Transnational and Organised Crime Policy",
+      "role_url": "https://www.gov.ie/en/department-of-justice-home-affairs-and-migration/roles/principal-officer-for-economics-transnational-and-organised-crime-policy/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Policy Division",
+      "role_url": "https://www.gov.ie/en/department-of-justice-home-affairs-and-migration/roles/principal-officer-policy-division/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Penal and Policing Policy",
+      "role_url": "https://www.gov.ie/en/department-of-justice-home-affairs-and-migration/roles/principal-officer-penal-and-policing-policy/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer , Strategic Policy, Planning and Research",
+      "role_url": "https://www.gov.ie/en/department-of-justice-home-affairs-and-migration/roles/principal-officer-strategic-policy-planning-and-research/"
+    },
+    {
+      "kind": "role",
+      "title": "PO, Youth Justice and Online Child Protection Policy",
+      "role_url": "https://www.gov.ie/en/department-of-justice-home-affairs-and-migration/roles/po-youth-justice-and-online-child-protection-policy/"
+    },
+    {
+      "kind": "role",
+      "title": "Assistant Secretary, Security and Northern Ireland",
+      "role_url": "https://www.gov.ie/en/department-of-justice-home-affairs-and-migration/roles/assistant-secretary-security-and-northern-ireland/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Lawful Interception Powers",
+      "role_url": "https://www.gov.ie/en/department-of-justice-home-affairs-and-migration/roles/principal-officer-lawful-interception-powers/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Operations & Northern Ireland",
+      "role_url": "https://www.gov.ie/en/department-of-justice-home-affairs-and-migration/roles/principal-officer-security-and-northern-ireland/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Threat, Risk & International Policy",
+      "role_url": "https://www.gov.ie/en/department-of-justice-home-affairs-and-migration/roles/principal-officer-threat-risk-international-policy/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Cyber Security Policy",
+      "role_url": "https://www.gov.ie/en/department-of-justice-home-affairs-and-migration/roles/principal-officer-cyber-security-policy/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Major Projects/ National Security Authority",
+      "role_url": "https://www.gov.ie/en/department-of-justice-home-affairs-and-migration/roles/principal-officer-major-projects-national-security-authority/"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Agencies"
+    },
+    {
+      "kind": "heading",
+      "level": 4,
+      "text": "Office of the State Pathologist"
+    },
+    {
+      "kind": "role",
+      "title": "State Pathologist",
+      "role_url": "https://www.gov.ie/en/department-of-justice-home-affairs-and-migration/roles/state-pathologist/"
+    },
+    {
+      "kind": "heading",
+      "level": 4,
+      "text": "The Probation Service"
+    },
+    {
+      "kind": "role",
+      "title": "Director, The Probation Service",
+      "role_url": "https://www.gov.ie/en/department-of-justice-home-affairs-and-migration/roles/director-the-probation-service/"
+    },
+    {
+      "kind": "role",
+      "title": "Deputy Director, The Probation Service",
+      "role_url": "https://www.gov.ie/en/department-of-justice-home-affairs-and-migration/roles/deputy-director-the-probation-service/"
+    },
+    {
+      "kind": "role",
+      "title": "Deputy Director, The Probation Service",
+      "role_url": "https://www.gov.ie/en/department-of-justice-home-affairs-and-migration/roles/deputy-director-the-probation-service/"
+    },
+    {
+      "kind": "role",
+      "title": "Deputy Director, The Probation Service",
+      "role_url": "https://www.gov.ie/en/department-of-justice-home-affairs-and-migration/roles/deputy-director-the-probation-service/"
+    },
+    {
+      "kind": "role",
+      "title": "Corporate Affairs",
+      "role_url": "https://www.gov.ie/en/department-of-justice-home-affairs-and-migration/roles/corporate-affairs/"
+    },
+    {
+      "kind": "heading",
+      "level": 4,
+      "text": "Irish Prison Service"
+    },
+    {
+      "kind": "role",
+      "title": "Director General of the Irish Prison Service",
+      "role_url": "https://www.gov.ie/en/department-of-justice-home-affairs-and-migration/roles/director-general-of-the-irish-prison-service/"
+    },
+    {
+      "kind": "role",
+      "title": "Director, Care and Rehabilitation Directorate",
+      "role_url": "https://www.gov.ie/en/department-of-justice-home-affairs-and-migration/roles/director-care-and-rehabilitation-directorate/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Care and Rehabilitation",
+      "role_url": "https://www.gov.ie/en/department-of-justice-home-affairs-and-migration/roles/principal-officer-care-and-rehabilitation-directorate-2/"
+    },
+    {
+      "kind": "role",
+      "title": "Head of Prisoner Services",
+      "role_url": "https://www.gov.ie/en/department-of-justice-home-affairs-and-migration/roles/head-of-prisoner-services/"
+    },
+    {
+      "kind": "role",
+      "title": "Head of Psychology",
+      "role_url": "https://www.gov.ie/en/department-of-justice-home-affairs-and-migration/roles/head-of-psychology/"
+    },
+    {
+      "kind": "role",
+      "title": "Executive Clinical Lead (acting)",
+      "role_url": "https://www.gov.ie/en/department-of-justice-home-affairs-and-migration/roles/executive-clinical-lead-acting/"
+    },
+    {
+      "kind": "role",
+      "title": "Director, Finance and Estates Directorate",
+      "role_url": "https://www.gov.ie/en/department-of-justice-home-affairs-and-migration/roles/director-finance-and-estates-directorate/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Finance and Estates",
+      "role_url": "https://www.gov.ie/en/department-of-justice-home-affairs-and-migration/roles/principal-officer-finance-and-estates-directorate-3/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Finance and Estates",
+      "role_url": "https://www.gov.ie/en/department-of-justice-home-affairs-and-migration/roles/principal-officer-finance-and-estates-directorate-3/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Finance and Estates",
+      "role_url": "https://www.gov.ie/en/department-of-justice-home-affairs-and-migration/roles/principal-officer-finance-and-estates-directorate-3/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Finance and Estates",
+      "role_url": "https://www.gov.ie/en/department-of-justice-home-affairs-and-migration/roles/principal-officer-finance-and-estates-directorate-3/"
+    },
+    {
+      "kind": "role",
+      "title": "Director, Custody Security and Operations Directorate",
+      "role_url": "https://www.gov.ie/en/department-of-justice-home-affairs-and-migration/roles/director-custody-security-and-operations-directorate/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Custody Security and Operations",
+      "role_url": "https://www.gov.ie/en/department-of-justice-home-affairs-and-migration/roles/principal-officer-custody-security-and-operations-directorate/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Custody Security and Operations",
+      "role_url": "https://www.gov.ie/en/department-of-justice-home-affairs-and-migration/roles/principal-officer-custody-security-and-operations-directorate/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Custody Security and Operations",
+      "role_url": "https://www.gov.ie/en/department-of-justice-home-affairs-and-migration/roles/principal-officer-custody-security-and-operations-directorate/"
+    },
+    {
+      "kind": "role",
+      "title": "Director, Human Resources Directorate",
+      "role_url": "https://www.gov.ie/en/department-of-justice-home-affairs-and-migration/roles/director-human-resources-directorate/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Human Resources Directorate",
+      "role_url": "https://www.gov.ie/en/department-of-justice-home-affairs-and-migration/roles/principal-officer-human-resources-directorate-3/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Human Resources Directorate",
+      "role_url": "https://www.gov.ie/en/department-of-justice-home-affairs-and-migration/roles/principal-officer-human-resources-directorate-4/"
+    },
+    {
+      "kind": "role",
+      "title": "Director, Corporate Services Directorate",
+      "role_url": "https://www.gov.ie/en/department-of-justice-home-affairs-and-migration/roles/director-corporate-services-directorate/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Legal and Professional Standards Unit",
+      "role_url": "https://www.gov.ie/en/department-of-justice-home-affairs-and-migration/roles/principal-officer-legal-and-professional-standards-unit-2/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Corporate Services",
+      "role_url": "https://www.gov.ie/en/department-of-justice-home-affairs-and-migration/roles/principal-officer-corporate-services-directorate-3/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Corporate Services",
+      "role_url": "https://www.gov.ie/en/department-of-justice-home-affairs-and-migration/roles/principal-officer-corporate-services-directorate-3/"
+    },
+    {
+      "kind": "heading",
+      "level": 4,
+      "text": "Forensic Science Ireland"
+    },
+    {
+      "kind": "role",
+      "title": "Director General of Forensic Science Ireland",
+      "role_url": "https://www.gov.ie/en/department-of-justice-home-affairs-and-migration/roles/acting-director-general-of-forensic-science-ireland/"
+    },
+    {
+      "kind": "role",
+      "title": "Director of Physical Analysis",
+      "role_url": "https://www.gov.ie/en/department-of-justice-home-affairs-and-migration/roles/director-of-physical-analysis/"
+    },
+    {
+      "kind": "role",
+      "title": "Director of Chemical Analysis",
+      "role_url": "https://www.gov.ie/en/department-of-justice-home-affairs-and-migration/roles/director-of-chemical-analysis-forensic-science-ireland/"
+    },
+    {
+      "kind": "role",
+      "title": "Director of DNA & Biological Sciences",
+      "role_url": "https://www.gov.ie/en/department-of-justice-home-affairs-and-migration/roles/director-of-dna-biological-sciences/"
+    },
+    {
+      "kind": "role",
+      "title": "Director of Science and Development",
+      "role_url": "https://www.gov.ie/en/department-of-justice-home-affairs-and-migration/roles/head-of-science-and-development-forensic-science-ireland/"
+    },
+    {
+      "kind": "role",
+      "title": "Director of Corporate Services",
+      "role_url": "https://www.gov.ie/en/department-of-justice-home-affairs-and-migration/roles/director-of-corporate-services/"
+    }
+  ],
+  "held_back": [
+    {
+      "reason": "no_role_title",
+      "role_url": null
+    },
+    {
+      "reason": "no_role_title",
+      "role_url": null
+    }
+  ]
+}

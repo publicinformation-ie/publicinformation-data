@@ -1,0 +1,569 @@
+{
+  "page_url": "https://www.gov.ie/en/department-of-agriculture-food-and-the-marine/organisation-information/department-of-agriculture-food-and-the-marine-who-does-what/",
+  "source_updated": "2026-11-05",
+  "retrieved": "2026-12-28",
+  "html_sha256": "133e47c07d4df42c647c2dcecb742385145eae03279da0d0a39b4b65a9060e37",
+  "blocks": [
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Secretary General"
+    },
+    {
+      "kind": "role",
+      "title": "Secretary General",
+      "role_url": "https://www.gov.ie/en/department-of-agriculture-food-and-the-marine/roles/secretary-general/"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Assistant Secretary, Seafood & Marine"
+    },
+    {
+      "kind": "role",
+      "title": "Assistant Secretary, Seafood and Marine",
+      "role_url": "https://www.gov.ie/en/department-of-agriculture-food-and-the-marine/roles/assistant-secretary-seafood-and-marine/"
+    },
+    {
+      "kind": "direct_reports"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer Marine Engineering",
+      "role_url": "https://www.gov.ie/en/department-of-agriculture-food-and-the-marine/roles/principal-officer-marine-engineering/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer Inshore and Seafood, Climate & Environmental Divisions",
+      "role_url": "https://www.gov.ie/en/department-of-agriculture-food-and-the-marine/roles/principal-officer-inshore-and-seafood-climate-environmental-divisions/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Sea Fisheries Policy and Management",
+      "role_url": "https://www.gov.ie/en/department-of-agriculture-food-and-the-marine/roles/principal-officer-sea-fisheries-policy-and-management/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer Marine Programmes Division",
+      "role_url": "https://www.gov.ie/en/department-of-agriculture-food-and-the-marine/roles/principal-officer-marine-programmes-division/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer Aquaculture and Foreshore Management",
+      "role_url": "https://www.gov.ie/en/department-of-agriculture-food-and-the-marine/roles/principal-officer-aquaculture-and-foreshore-management/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer Sea Fisheries Administration Division",
+      "role_url": "https://www.gov.ie/en/department-of-agriculture-food-and-the-marine/roles/principal-officer-sea-fisheries-administration-division/"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Chief Veterinary Officer, One Health, One Welfare"
+    },
+    {
+      "kind": "role",
+      "title": "Chief Veterinary Officer",
+      "role_url": "https://www.gov.ie/en/department-of-agriculture-food-and-the-marine/roles/chief-veterinary-officer/"
+    },
+    {
+      "kind": "direct_reports"
+    },
+    {
+      "kind": "role",
+      "title": "Director",
+      "role_url": "https://www.gov.ie/en/department-of-agriculture-food-and-the-marine/roles/director/"
+    },
+    {
+      "kind": "role",
+      "title": "Deputy Chief Veterinary Officer One Health, One Welfare",
+      "role_url": "https://www.gov.ie/en/department-of-agriculture-food-and-the-marine/roles/deputy-chief-veterinary-officer-one-health-one-welfare/"
+    },
+    {
+      "kind": "role",
+      "title": "Deputy Chief Veterinary Officer One Health, One Welfare",
+      "role_url": "https://www.gov.ie/en/department-of-agriculture-food-and-the-marine/roles/deputy-chief-veterinary-officer-one-health-one-welfare/"
+    },
+    {
+      "kind": "role",
+      "title": "Senior Superintendent Veterinary Inspector, One Health One Welfare Operations North East",
+      "role_url": "https://www.gov.ie/en/department-of-agriculture-food-and-the-marine/roles/senior-superintendent-veterinary-inspector-one-health-one-welfare-operations-north-east/"
+    },
+    {
+      "kind": "role",
+      "title": "Senior Superintendent Veterinary Inspector, One Health One Welfare Operations North West",
+      "role_url": "https://www.gov.ie/en/department-of-agriculture-food-and-the-marine/roles/senior-superintendent-veterinary-inspector-one-health-one-welfare-operations-north-west/"
+    },
+    {
+      "kind": "role",
+      "title": "Senior Superintending Veterinary Inspector, One Health One Welfare Operations South West",
+      "role_url": "https://www.gov.ie/en/department-of-agriculture-food-and-the-marine/roles/senior-superintending-veterinary-inspector-one-health-one-welfare-operations-south-west/"
+    },
+    {
+      "kind": "role",
+      "title": "Senior Superintending Veterinary Inspector, One Health One Welfare Operations South East",
+      "role_url": "https://www.gov.ie/en/department-of-agriculture-food-and-the-marine/roles/senior-superintending-veterinary-inspector-one-health-one-welfare-operations-south-east/"
+    },
+    {
+      "kind": "role",
+      "title": "Senior Superintending Veterinary Inspector, Import Controls Operations",
+      "role_url": "https://www.gov.ie/en/department-of-agriculture-food-and-the-marine/roles/senior-superintending-veterinary-inspector-import-controls-operations/"
+    },
+    {
+      "kind": "role",
+      "title": "Senior Superintendent Veterinary Inspector, Veterinary Medicines, AMR, ABPs & TSEs (VMAAT)",
+      "role_url": "https://www.gov.ie/en/department-of-agriculture-food-and-the-marine/roles/senior-superintendent-veterinary-inspector-veterinary-medicines-amr-abps-tses-vmaat/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, ERAD Division and Veterinary Medicines",
+      "role_url": "https://www.gov.ie/en/department-of-agriculture-food-and-the-marine/roles/principal-officer-erad-division-and-veterinary-medicines/"
+    },
+    {
+      "kind": "role",
+      "title": "Senior Superintending Veterinary Inspector, Ruminant Animal Health",
+      "role_url": "https://www.gov.ie/en/department-of-agriculture-food-and-the-marine/roles/senior-superintending-veterinary-inspector-ruminant-animal-health/"
+    },
+    {
+      "kind": "role",
+      "title": "Senior Superintending Veterinary Inspector, Veterinary Public Health, Pig and Poultry Health Policy",
+      "role_url": "https://www.gov.ie/en/department-of-agriculture-food-and-the-marine/roles/senior-superintending-veterinary-inspector-veterinary-public-health-pig-and-poultry-health-policy/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Business Systems Co-Ordination and Development",
+      "role_url": "https://www.gov.ie/en/department-of-agriculture-food-and-the-marine/roles/principal-officer-business-systems-co-ordination-and-development/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Animal Identification and Movement (AIM)",
+      "role_url": "https://www.gov.ie/en/department-of-agriculture-food-and-the-marine/roles/principal-officer-animal-identification-and-movement-aim/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer Animal Welfare Division",
+      "role_url": "https://www.gov.ie/en/department-of-agriculture-food-and-the-marine/roles/principal-officer-animal-welfare-division/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Milk and Meat Hygiene and Animal By-Products",
+      "role_url": "https://www.gov.ie/en/department-of-agriculture-food-and-the-marine/roles/principal-officer-milk-and-meat-hygiene-and-animal-by-products/"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Chief Inspector, Environment"
+    },
+    {
+      "kind": "role",
+      "title": "Chief Inspector, Agriculture",
+      "role_url": "https://www.gov.ie/en/department-of-agriculture-food-and-the-marine/roles/chief-inspector-agriculture/"
+    },
+    {
+      "kind": "direct_reports"
+    },
+    {
+      "kind": "role",
+      "title": "Deputy Chief Inspector Food and Feed Safety, Crop Policy and Plant Health Division",
+      "role_url": "https://www.gov.ie/en/department-of-agriculture-food-and-the-marine/roles/deputy-chief-inspector-food-and-feed-safety-crop-policy-and-plant-health-division/"
+    },
+    {
+      "kind": "role",
+      "title": "Senior Inspector Pesticides Control",
+      "role_url": "https://www.gov.ie/en/department-of-agriculture-food-and-the-marine/roles/senior-inspector-pesticides-control/"
+    },
+    {
+      "kind": "role",
+      "title": "Senior Inspector Plant Health & Horticulture",
+      "role_url": "https://www.gov.ie/en/department-of-agriculture-food-and-the-marine/roles/senior-inspector-plant-health-horticulture/"
+    },
+    {
+      "kind": "role",
+      "title": "Senior Inspector Crop Policy, Evaluation and Certification",
+      "role_url": "https://www.gov.ie/en/department-of-agriculture-food-and-the-marine/roles/senior-inspector-crop-policy-evaluation-and-certification/"
+    },
+    {
+      "kind": "role",
+      "title": "Senior Inspector Pesticides Registration Division",
+      "role_url": "https://www.gov.ie/en/department-of-agriculture-food-and-the-marine/roles/senior-inspector-pesticides-registration-division/"
+    },
+    {
+      "kind": "role",
+      "title": "Senior Inspector Integrated Controls Division",
+      "role_url": "https://www.gov.ie/en/department-of-agriculture-food-and-the-marine/roles/senior-inspector-integrated-controls-division/"
+    },
+    {
+      "kind": "role",
+      "title": "Senior Inspector Water and Air Quality",
+      "role_url": "https://www.gov.ie/en/department-of-agriculture-food-and-the-marine/roles/senior-inspector-water-and-air-quality/"
+    },
+    {
+      "kind": "role",
+      "title": "Senior Inspector Research, Food and Codex Coordination",
+      "role_url": "https://www.gov.ie/en/department-of-agriculture-food-and-the-marine/roles/senior-inspector-research-food-and-codex-coordination/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer Feedstuffs, Fertilisers, Grain and Poultry Division",
+      "role_url": "https://www.gov.ie/en/department-of-agriculture-food-and-the-marine/roles/principal-officer-feedstuffs-fertilisers-grain-and-poultry-division/"
+    },
+    {
+      "kind": "role",
+      "title": "Senior Inspector Climate Change and Bio-Energy Policy",
+      "role_url": "https://www.gov.ie/en/department-of-agriculture-food-and-the-marine/roles/principal-officer-climate-change-and-bio-energy-policy/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer Nature and Land",
+      "role_url": "https://www.gov.ie/en/department-of-agriculture-food-and-the-marine/roles/principal-officer-nature-and-land/"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Chief Financial Officer, Governance"
+    },
+    {
+      "kind": "role",
+      "title": "Chief Financial Officer",
+      "role_url": "https://www.gov.ie/en/department-of-agriculture-food-and-the-marine/roles/chief-financial-officer/"
+    },
+    {
+      "kind": "direct_reports"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer: Horse and Greyhound Racing, Teagasc",
+      "role_url": "https://www.gov.ie/en/department-of-agriculture-food-and-the-marine/roles/principal-officer-horse-and-greyhound-racing-teagasc/"
+    },
+    {
+      "kind": "role",
+      "title": "Senior Inspector, Internal Audit Group",
+      "role_url": "https://www.gov.ie/en/department-of-agriculture-food-and-the-marine/roles/senior-inspector-internal-audit-group/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer Agriculture Appeals",
+      "role_url": "https://www.gov.ie/en/department-of-agriculture-food-and-the-marine/roles/principal-officer-agriculture-appeals/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer Accounts",
+      "role_url": "https://www.gov.ie/en/department-of-agriculture-food-and-the-marine/roles/principal-officer-accounts/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer Finance Division and Central Procurement Development",
+      "role_url": "https://www.gov.ie/en/department-of-agriculture-food-and-the-marine/roles/principal-officer-finance-division-and-central-procurement-development/"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Assistant Secretary, Direct Payments Division"
+    },
+    {
+      "kind": "role",
+      "title": "Assistant Secretary, Direct Payments Division",
+      "role_url": "https://www.gov.ie/en/department-of-agriculture-food-and-the-marine/roles/assistant-secretary-direct-payments-division/"
+    },
+    {
+      "kind": "direct_reports"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer Direct Payments - Beef, Sheep and Eco Scheme",
+      "role_url": "https://www.gov.ie/en/department-of-agriculture-food-and-the-marine/roles/principal-officer-direct-payments-division/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer Direct Payments - Area Based Schemes",
+      "role_url": "https://www.gov.ie/en/department-of-agriculture-food-and-the-marine/roles/principal-land-eligibility-and-audits/"
+    },
+    {
+      "kind": "role",
+      "title": "Senior Inspector, Direct Payment Integrated Controls",
+      "role_url": "https://www.gov.ie/en/department-of-agriculture-food-and-the-marine/roles/senior-inspector-direct-payment-integrated-controls/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer CAP Entitlements and Financial Controls",
+      "role_url": "https://www.gov.ie/en/department-of-agriculture-food-and-the-marine/roles/principal-officer-cap-entitlements-and-financial-controls/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer Area Monitoring and Land Systems",
+      "role_url": "https://www.gov.ie/en/department-of-agriculture-food-and-the-marine/roles/principal-officer-area-monitoring-and-land-systems/"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Assistant Secretary, Agri-Environment, Rural Development and Forestry"
+    },
+    {
+      "kind": "role",
+      "title": "Assistant Secretary, Agri-Environment, Rural Development and Forestry",
+      "role_url": "https://www.gov.ie/en/department-of-agriculture-food-and-the-marine/roles/assistant-secretary-rural-development/"
+    },
+    {
+      "kind": "direct_reports"
+    },
+    {
+      "kind": "role",
+      "title": "Director of Forestry Plant Health and Horticulture",
+      "role_url": "https://www.gov.ie/en/department-of-agriculture-food-and-the-marine/roles/director-of-forestry-plant-health-and-horticulture/"
+    },
+    {
+      "kind": "role",
+      "title": "Senior Inspector Forest Sector Development",
+      "role_url": "https://www.gov.ie/en/department-of-agriculture-food-and-the-marine/roles/senior-inspector-forest-sector-development/"
+    },
+    {
+      "kind": "role",
+      "title": "Senior Inspector Forest Service Inspectorate",
+      "role_url": "https://www.gov.ie/en/department-of-agriculture-food-and-the-marine/roles/senior-inspector-forest-service-inspectorate/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer Forestry Service",
+      "role_url": "https://www.gov.ie/en/department-of-agriculture-food-and-the-marine/roles/principal-officer-forestry-service/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer Agricultural Environment and Structures",
+      "role_url": "https://www.gov.ie/en/department-of-agriculture-food-and-the-marine/roles/principal-officer-agricultural-environment-and-structures/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer TAMS, Pillar II Governance and Audits",
+      "role_url": "https://www.gov.ie/en/department-of-agriculture-food-and-the-marine/roles/principal-officer-tams-pillar-ii-governance-and-audits/"
+    },
+    {
+      "kind": "role",
+      "title": "Senior Inspector Agriculture and Environment",
+      "role_url": "https://www.gov.ie/en/department-of-agriculture-food-and-the-marine/roles/principal-officer-agri-environment-on-farm-investment/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Locally Led and Organics",
+      "role_url": "https://www.gov.ie/en/department-of-agriculture-food-and-the-marine/roles/principal-officer-locally-led/"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Assistant Secretary General, HR and Corporate Affairs"
+    },
+    {
+      "kind": "role",
+      "title": "Head of HR and Corporate Affairs",
+      "role_url": "https://www.gov.ie/en/department-of-agriculture-food-and-the-marine/roles/head-of-hr-and-corporate-affairs/"
+    },
+    {
+      "kind": "direct_reports"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer Investigations Division",
+      "role_url": "https://www.gov.ie/en/department-of-agriculture-food-and-the-marine/roles/senior-inspector-investigations-division/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer Services, Health and Safety Division",
+      "role_url": "https://www.gov.ie/en/department-of-agriculture-food-and-the-marine/roles/principal-officer-services-health-and-safety-management-services/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer Human Resources Operations and Employee Relations",
+      "role_url": "https://www.gov.ie/en/department-of-agriculture-food-and-the-marine/roles/principal-officer-human-resources-division/"
+    },
+    {
+      "kind": "role",
+      "title": "Acting Principal Officer, Head of Communications & Corporate Affairs",
+      "role_url": "https://www.gov.ie/en/department-of-agriculture-food-and-the-marine/roles/principal-officer-head-of-communications/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer Strategic Human Resources",
+      "role_url": "https://www.gov.ie/en/department-of-agriculture-food-and-the-marine/roles/principal-officer-strategic-human-resources/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer Legal Services Division",
+      "role_url": "https://www.gov.ie/en/department-of-agriculture-food-and-the-marine/roles/principal-officer-legal-services-division/"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Chief Information Officer and Head of Operations, Information Management and Technology"
+    },
+    {
+      "kind": "role",
+      "title": "Chief Information Officer",
+      "role_url": "https://www.gov.ie/en/department-of-agriculture-food-and-the-marine/roles/chief-information-officer/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Information Security",
+      "role_url": "https://www.gov.ie/en/department-of-agriculture-food-and-the-marine/roles/principal-officer-head-of-information-security/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Data Management & Analytics",
+      "role_url": "https://www.gov.ie/en/department-of-agriculture-food-and-the-marine/roles/principal-officer-head-of-the-data-management-analytics-division/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Animal, Finance, Fisheries and Food Safety (AFFF) IMT Division",
+      "role_url": "https://www.gov.ie/en/department-of-agriculture-food-and-the-marine/roles/principal-officer-animal-finance-fisheries-and-food-safety-afff-imt-division/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, IMT Service Delivery",
+      "role_url": "https://www.gov.ie/en/department-of-agriculture-food-and-the-marine/roles/principal-officer-imt-service-delivery/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer IMT Operations and End User Services",
+      "role_url": "https://www.gov.ie/en/department-of-agriculture-food-and-the-marine/roles/principal-officer-operations-and-end-user-services/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer IMT Direct Payments, Forestry and CRM",
+      "role_url": "https://www.gov.ie/en/department-of-agriculture-food-and-the-marine/roles/principal-officer-imt-direct-payments-forestry-and-crm/"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Assistant Secretary, Agri-Food Sectoral Policy and Strategy Development"
+    },
+    {
+      "kind": "role",
+      "title": "Assistant Secretary General for Agri-Food, Sectoral Policy and Strategy Development",
+      "role_url": "https://www.gov.ie/en/department-of-agriculture-food-and-the-marine/roles/assistant-secretary-general-for-agri-food-sectoral-policy-and-strategy-development/"
+    },
+    {
+      "kind": "direct_reports"
+    },
+    {
+      "kind": "role",
+      "title": "Chief Economist, Economics and Planning",
+      "role_url": "https://www.gov.ie/en/department-of-agriculture-food-and-the-marine/roles/chief-economist-economics-and-planning/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Sustainable Food Systems",
+      "role_url": "https://www.gov.ie/en/department-of-agriculture-food-and-the-marine/roles/principal-officer-sustainable-food-systems/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Meat and Milk Policy",
+      "role_url": "https://www.gov.ie/en/department-of-agriculture-food-and-the-marine/roles/principal-officer-meat-and-milk-policy/"
+    },
+    {
+      "kind": "role",
+      "title": "Senior Inspector, Dairy Controls and Certification",
+      "role_url": "https://www.gov.ie/en/department-of-agriculture-food-and-the-marine/roles/senior-inspector-dairy-controls-and-certification/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Food Industry Development",
+      "role_url": "https://www.gov.ie/en/department-of-agriculture-food-and-the-marine/roles/principal-officer-food-industry-development/"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Head of Laboratories, One Health"
+    },
+    {
+      "kind": "role",
+      "title": "Head of Legislation, One Health",
+      "role_url": "https://www.gov.ie/en/department-of-agriculture-food-and-the-marine/roles/head-of-legislation-one-health/"
+    },
+    {
+      "kind": "direct_reports"
+    },
+    {
+      "kind": "role",
+      "title": "Deputy Head of Laboratories Backweston",
+      "role_url": "https://www.gov.ie/en/department-of-agriculture-food-and-the-marine/roles/deputy-head-of-laboratories-backweston/"
+    },
+    {
+      "kind": "role",
+      "title": "Superintending Senior Research Officer, Regional Veterinary Labs and Blood Testing Labs",
+      "role_url": "https://www.gov.ie/en/department-of-agriculture-food-and-the-marine/roles/superintending-senior-research-officer-regional-veterinary-labs-and-blood-testing-labs/"
+    },
+    {
+      "kind": "role",
+      "title": "Senior Inspector, Food Chemistry",
+      "role_url": "https://www.gov.ie/en/department-of-agriculture-food-and-the-marine/roles/senior-inspector-food-chemistry/"
+    },
+    {
+      "kind": "role",
+      "title": "Superintending Senior Research Officer, Food Microbiology",
+      "role_url": "https://www.gov.ie/en/department-of-agriculture-food-and-the-marine/roles/superintending-senior-research-officer-food-microbiology/"
+    },
+    {
+      "kind": "role",
+      "title": "Senior Inspector, Plant Science",
+      "role_url": "https://www.gov.ie/en/department-of-agriculture-food-and-the-marine/roles/senior-inspector-plant-science/"
+    },
+    {
+      "kind": "role",
+      "title": "Superintending Senior Research Officer, Pathology Division",
+      "role_url": "https://www.gov.ie/en/department-of-agriculture-food-and-the-marine/roles/superintending-senior-research-officer-pathology-division/"
+    },
+    {
+      "kind": "role",
+      "title": "Superintending Senior Research Officer, Virology",
+      "role_url": "https://www.gov.ie/en/department-of-agriculture-food-and-the-marine/roles/superintending-senior-research-officer-virology/"
+    },
+    {
+      "kind": "role",
+      "title": "Senior Superintending Veterinary Inspector, Business Modernisation and Change Management",
+      "role_url": "https://www.gov.ie/en/department-of-agriculture-food-and-the-marine/roles/senior-superintending-veterinary-inspector-business-modernisation-and-change-management/"
+    },
+    {
+      "kind": "role",
+      "title": "Superintending Senior Research Officer, Bacteriology and Parasitology",
+      "role_url": "https://www.gov.ie/en/department-of-agriculture-food-and-the-marine/roles/superintending-senior-research-officer-bacteriology-and-parasitology/"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Assistant Secretary General, EU/UK and International Affairs"
+    },
+    {
+      "kind": "role",
+      "title": "Assistant Secretary General, EU/UK and International Affairs",
+      "role_url": "https://www.gov.ie/en/department-of-agriculture-food-and-the-marine/roles/assistant-secretary-general-euuk-and-international-affairs/"
+    },
+    {
+      "kind": "direct_reports"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, UK and International Trade",
+      "role_url": "https://www.gov.ie/en/department-of-agriculture-food-and-the-marine/roles/principal-officer-uk-and-international-trade/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Permanent Representation Brussels",
+      "role_url": "https://www.gov.ie/en/department-of-agriculture-food-and-the-marine/roles/principal-officer-permanent-representation-brussels/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, EU/Rural Development Programme Division",
+      "role_url": "https://www.gov.ie/en/department-of-agriculture-food-and-the-marine/roles/principal-officer-eurural-development-programme-division/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, CAP Strategic Plan Division",
+      "role_url": "https://www.gov.ie/en/department-of-agriculture-food-and-the-marine/roles/principal-officer-cap-strategic-plan-division/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, London Embassy",
+      "role_url": "https://www.gov.ie/en/department-of-agriculture-food-and-the-marine/roles/principal-officer-london-embassy/"
+    }
+  ],
+  "held_back": []
+}

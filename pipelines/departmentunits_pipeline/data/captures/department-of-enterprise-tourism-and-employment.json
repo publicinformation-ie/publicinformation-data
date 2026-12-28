@@ -1,0 +1,459 @@
+{
+  "page_url": "https://www.gov.ie/en/department-of-enterprise-tourism-and-employment/organisation-information/department-of-enterprise-tourism-and-employment-who-does-what/",
+  "source_updated": "2026-12-07",
+  "retrieved": "2026-12-28",
+  "html_sha256": "853d72f1139435717295a0249d338f4fd1ec54899ec4b96bdeb93351737a845d",
+  "blocks": [
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Secretary General"
+    },
+    {
+      "kind": "role",
+      "title": "Secretary General of the Department of Enterprise, Trade and Employment",
+      "role_url": "https://www.gov.ie/en/department-of-enterprise-tourism-and-employment/roles/secretary-general-of-the-department-of-enterprise-trade-and-employment/"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Assistant Secretary, Corporate Services Division"
+    },
+    {
+      "kind": "role",
+      "title": "Assistant Secretary, Corporate Services Division",
+      "role_url": "https://www.gov.ie/en/department-of-enterprise-tourism-and-employment/roles/assistant-secretary-corporate-services-division-2/"
+    },
+    {
+      "kind": "direct_reports"
+    },
+    {
+      "kind": "role",
+      "title": "Head of Human Resources, Corporate Services Division",
+      "role_url": "https://www.gov.ie/en/department-of-enterprise-tourism-and-employment/roles/head-of-human-resources-corporate-services-division/"
+    },
+    {
+      "kind": "role",
+      "title": "Head of Corporate Communications, Corporate Services Division",
+      "role_url": "https://www.gov.ie/en/department-of-enterprise-tourism-and-employment/roles/head-of-corporate-communications-corporate-services-division/"
+    },
+    {
+      "kind": "role",
+      "title": "Head of Management and Business Support Unit",
+      "role_url": "https://www.gov.ie/en/department-of-enterprise-tourism-and-employment/roles/head-of-management-and-business-support-unit/"
+    },
+    {
+      "kind": "role",
+      "title": "Head of ICT, Corporate Services Division",
+      "role_url": "https://www.gov.ie/en/department-of-enterprise-tourism-and-employment/roles/head-of-ict-corporate-services-division/"
+    },
+    {
+      "kind": "role",
+      "title": "Head of Finance, Corporate Services Division",
+      "role_url": "https://www.gov.ie/en/department-of-enterprise-tourism-and-employment/roles/head-of-finance-corporate-services-division/"
+    },
+    {
+      "kind": "role",
+      "title": "Head of Legal Unit, Corporate Services Division",
+      "role_url": "https://www.gov.ie/en/department-of-enterprise-tourism-and-employment/roles/head-of-legal-unit-corporate-services-division/"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Assistant Secretary, EU and Trade Regulation Division"
+    },
+    {
+      "kind": "role",
+      "title": "Assistant Secretary, EU and Trade Regulation Division",
+      "role_url": "https://www.gov.ie/en/department-of-enterprise-tourism-and-employment/roles/assistant-secretary-trade-division/"
+    },
+    {
+      "kind": "direct_reports"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, EU and Trade Regulation Division",
+      "role_url": "https://www.gov.ie/en/department-of-enterprise-tourism-and-employment/roles/principal-officer-trade-division/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, EU and Trade Regulation Division",
+      "role_url": "https://www.gov.ie/en/department-of-enterprise-tourism-and-employment/roles/principal-officer-trade-division/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, EU and Trade Regulation Division",
+      "role_url": "https://www.gov.ie/en/department-of-enterprise-tourism-and-employment/roles/principal-officer-trade-division/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, EU and Trade Regulation Division",
+      "role_url": "https://www.gov.ie/en/department-of-enterprise-tourism-and-employment/roles/principal-officer-trade-division/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, EU and Trade Regulation Division",
+      "role_url": "https://www.gov.ie/en/department-of-enterprise-tourism-and-employment/roles/principal-officer-trade-division/"
+    },
+    {
+      "kind": "role",
+      "title": "Counsellor (PO) at the Permanent Representation of Ireland to the European Union in Brussels",
+      "role_url": "https://www.gov.ie/en/department-of-enterprise-tourism-and-employment/roles/counsellor-po-at-the-permanent-representation-of-ireland-to-the-european-union-in-brussels/"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Assistant Secretary, Digital Division"
+    },
+    {
+      "kind": "role",
+      "title": "Assistant Secretary, Digital Division",
+      "role_url": "https://www.gov.ie/en/department-of-enterprise-tourism-and-employment/roles/assistant-secretary-digital-eu-and-climate-division/"
+    },
+    {
+      "kind": "direct_reports"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Digital Division",
+      "role_url": "https://www.gov.ie/en/department-of-enterprise-tourism-and-employment/roles/principal-officer-digital-division/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Digital Division",
+      "role_url": "https://www.gov.ie/en/department-of-enterprise-tourism-and-employment/roles/principal-officer-digital-division/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Digital Division",
+      "role_url": "https://www.gov.ie/en/department-of-enterprise-tourism-and-employment/roles/principal-officer-digital-division/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Digital Division",
+      "role_url": "https://www.gov.ie/en/department-of-enterprise-tourism-and-employment/roles/principal-officer-digital-division/"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Assistant Secretary, Commerce, Consumer and Competition Division"
+    },
+    {
+      "kind": "role",
+      "title": "Assistant Secretary, Commerce, Consumer and Competition Division",
+      "role_url": "https://www.gov.ie/en/department-of-enterprise-tourism-and-employment/roles/assistant-secretary-commerce-consumer-and-competition-division/"
+    },
+    {
+      "kind": "direct_reports"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Commerce, Consumer and Competition Division",
+      "role_url": "https://www.gov.ie/en/department-of-enterprise-tourism-and-employment/roles/principal-officer-commerce-consumer-and-competition-division-2/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Commerce, Consumer and Competition Division",
+      "role_url": "https://www.gov.ie/en/department-of-enterprise-tourism-and-employment/roles/principal-officer-commerce-consumer-and-competition-division/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Commerce, Consumer and Competition Division",
+      "role_url": "https://www.gov.ie/en/department-of-enterprise-tourism-and-employment/roles/principal-officer-commerce-consumer-and-competition-division/"
+    },
+    {
+      "kind": "role",
+      "title": "Head of Internal Audit (Principal), Commerce, Consumer and Competition Division",
+      "role_url": "https://www.gov.ie/en/department-of-enterprise-tourism-and-employment/roles/head-of-internal-audit-principal-commerce-consumer-and-competition-division/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Commerce, Consumer and Competition Division",
+      "role_url": "https://www.gov.ie/en/department-of-enterprise-tourism-and-employment/roles/principal-officer-commerce-consumer-and-competition-division/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Commerce, Consumer and Competition Division",
+      "role_url": "https://www.gov.ie/en/department-of-enterprise-tourism-and-employment/roles/principal-officer-commerce-consumer-and-competition-division-2/"
+    },
+    {
+      "kind": "role",
+      "title": "PO - Legal Advisor to Commerce, Consumer & Competition Division",
+      "role_url": "https://www.gov.ie/en/department-of-enterprise-tourism-and-employment/roles/po-legal-advisor-to-commerce-consumer-competition-division/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Companies Registration Office",
+      "role_url": "https://www.gov.ie/en/department-of-enterprise-tourism-and-employment/roles/principal-officer-companies-registration-office/"
+    },
+    {
+      "kind": "role",
+      "title": "Legal Advisor, Companies Registration Office",
+      "role_url": "https://www.gov.ie/en/department-of-enterprise-tourism-and-employment/roles/legal-advisor-companies-registration-office/"
+    },
+    {
+      "kind": "role",
+      "title": "Legal Advisor, Companies Registration Office",
+      "role_url": "https://www.gov.ie/en/department-of-enterprise-tourism-and-employment/roles/legal-advisor-companies-registration-office/"
+    },
+    {
+      "kind": "role",
+      "title": "Legal Advisor, Companies Registration Office",
+      "role_url": "https://www.gov.ie/en/department-of-enterprise-tourism-and-employment/roles/legal-advisor-companies-registration-office/"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Assistant Secretary, Irish Enterprise Division"
+    },
+    {
+      "kind": "role",
+      "title": "Assistant Secretary, Irish Enterprise Division",
+      "role_url": "https://www.gov.ie/en/department-of-enterprise-tourism-and-employment/roles/assistant-secretary-indigenous-enterprise-division/"
+    },
+    {
+      "kind": "direct_reports"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Irish Enterprise Division",
+      "role_url": "https://www.gov.ie/en/department-of-enterprise-tourism-and-employment/roles/principal-officer-indigenous-enterprise-division/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Irish Enterprise Division",
+      "role_url": "https://www.gov.ie/en/department-of-enterprise-tourism-and-employment/roles/principal-officer-indigenous-enterprise-division/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Irish Enterprise Division",
+      "role_url": "https://www.gov.ie/en/department-of-enterprise-tourism-and-employment/roles/principal-officer-indigenous-enterprise-division/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Irish Enterprise Division",
+      "role_url": "https://www.gov.ie/en/department-of-enterprise-tourism-and-employment/roles/principal-officer-indigenous-enterprise-division/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Irish Enterprise Division",
+      "role_url": "https://www.gov.ie/en/department-of-enterprise-tourism-and-employment/roles/principal-officer-indigenous-enterprise-division/"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Assistant Secretary, Innovation and Investment Division"
+    },
+    {
+      "kind": "role",
+      "title": "Assistant Secretary, Innovation and Investment Division",
+      "role_url": "https://www.gov.ie/en/department-of-enterprise-tourism-and-employment/roles/assistant-secretary-innovation-and-investment-division/"
+    },
+    {
+      "kind": "direct_reports"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Innovation and Investment Division",
+      "role_url": "https://www.gov.ie/en/department-of-enterprise-tourism-and-employment/roles/principal-officer-innovation-and-investment-division/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Innovation and Investment Division",
+      "role_url": "https://www.gov.ie/en/department-of-enterprise-tourism-and-employment/roles/principal-officer-innovation-and-investment-division/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Innovation and Investment Division",
+      "role_url": "https://www.gov.ie/en/department-of-enterprise-tourism-and-employment/roles/principal-officer-innovation-and-investment-division/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Innovation and Investment Division",
+      "role_url": "https://www.gov.ie/en/department-of-enterprise-tourism-and-employment/roles/principal-officer-innovation-and-investment-division/"
+    },
+    {
+      "kind": "role",
+      "title": "Controller of Intellectual Property, Intellectual Property Office of Ireland",
+      "role_url": "https://www.gov.ie/en/department-of-enterprise-tourism-and-employment/roles/controller-of-intellectual-property-intellectual-property-office-of-ireland/"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Assistant Secretary, Economic & Climate Division"
+    },
+    {
+      "kind": "role",
+      "title": "Assistant Secretary, Economic & Climate Division",
+      "role_url": "https://www.gov.ie/en/department-of-enterprise-tourism-and-employment/roles/assistant-secretary-enterprise-strategy-competitiveness-and-evaluation-division/"
+    },
+    {
+      "kind": "direct_reports"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Economic & Climate Division",
+      "role_url": "https://www.gov.ie/en/department-of-enterprise-tourism-and-employment/roles/principal-officer-enterprise-strategy-competitiveness-and-evaluation-division/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Economic & Climate Division",
+      "role_url": "https://www.gov.ie/en/department-of-enterprise-tourism-and-employment/roles/principal-officer-enterprise-strategy-competitiveness-and-evaluation-division/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Economic & Climate Division",
+      "role_url": "https://www.gov.ie/en/department-of-enterprise-tourism-and-employment/roles/principal-officer-enterprise-strategy-competitiveness-and-evaluation-division/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Economic & Climate Division",
+      "role_url": "https://www.gov.ie/en/department-of-enterprise-tourism-and-employment/roles/principal-officer-enterprise-strategy-competitiveness-and-evaluation-division/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Economic & Climate Division",
+      "role_url": "https://www.gov.ie/en/department-of-enterprise-tourism-and-employment/roles/principal-officer-enterprise-strategy-competitiveness-and-evaluation-division/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Economic & Climate Division",
+      "role_url": "https://www.gov.ie/en/department-of-enterprise-tourism-and-employment/roles/principal-officer-enterprise-strategy-competitiveness-and-evaluation-division/"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Assistant Secretary, Workplace Regulation and Economic Migration"
+    },
+    {
+      "kind": "role",
+      "title": "Assistant Secretary, Workplace Regulation and Economic Migration Division",
+      "role_url": "https://www.gov.ie/en/department-of-enterprise-tourism-and-employment/roles/assistant-secretary-workplace-regulation-and-economic-migration-division/"
+    },
+    {
+      "kind": "direct_reports"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Workplace Regulation & Economic Migration Division",
+      "role_url": "https://www.gov.ie/en/department-of-enterprise-tourism-and-employment/roles/principal-officer-workplace-regulation-economic-migration-division/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Workplace Regulation & Economic Migration Division",
+      "role_url": "https://www.gov.ie/en/department-of-enterprise-tourism-and-employment/roles/principal-officer-workplace-regulation-economic-migration-division/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Workplace Regulation & Economic Migration Division",
+      "role_url": "https://www.gov.ie/en/department-of-enterprise-tourism-and-employment/roles/principal-officer-workplace-regulation-economic-migration-division/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Workplace Regulation & Economic Migration Division",
+      "role_url": "https://www.gov.ie/en/department-of-enterprise-tourism-and-employment/roles/principal-officer-workplace-regulation-economic-migration-division/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Workplace Regulation & Economic Migration Division",
+      "role_url": "https://www.gov.ie/en/department-of-enterprise-tourism-and-employment/roles/principal-officer-workplace-regulation-economic-migration-division/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Workplace Regulation & Economic Migration Division",
+      "role_url": "https://www.gov.ie/en/department-of-enterprise-tourism-and-employment/roles/principal-officer-workplace-regulation-economic-migration-division/"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Assistant Secretary, Tourism & Trade Development Division"
+    },
+    {
+      "kind": "role",
+      "title": "Assistant Secretary, Tourism & Trade Development Division",
+      "role_url": "https://www.gov.ie/en/department-of-enterprise-tourism-and-employment/roles/assistant-secretary-tourism-division/"
+    },
+    {
+      "kind": "direct_reports"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Tourism & Trade Development Division",
+      "role_url": "https://www.gov.ie/en/department-of-enterprise-tourism-and-employment/roles/principal-officer-tourism-division/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Tourism & Trade Development Division",
+      "role_url": "https://www.gov.ie/en/department-of-enterprise-tourism-and-employment/roles/principal-officer-tourism-division/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Tourism & Trade Development Division",
+      "role_url": "https://www.gov.ie/en/department-of-enterprise-tourism-and-employment/roles/principal-officer-tourism-division/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Tourism & Trade Development Division",
+      "role_url": "https://www.gov.ie/en/department-of-enterprise-tourism-and-employment/roles/principal-officer-tourism-division/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Tourism & Trade Development Division",
+      "role_url": "https://www.gov.ie/en/department-of-enterprise-tourism-and-employment/roles/principal-officer-tourism-division/"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Chairman, Labour Court"
+    },
+    {
+      "kind": "role",
+      "title": "Chairman, The Labour Court",
+      "role_url": "https://www.gov.ie/en/department-of-enterprise-tourism-and-employment/roles/chairman-the-labour-court/"
+    },
+    {
+      "kind": "role",
+      "title": "Registrar, The Labour Court",
+      "role_url": "https://www.gov.ie/en/department-of-enterprise-tourism-and-employment/roles/registrar-labour-court/"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Director General, Workplace Relations Commission"
+    },
+    {
+      "kind": "role",
+      "title": "Director General, Workplace Relations Commission",
+      "role_url": "https://www.gov.ie/en/department-of-enterprise-tourism-and-employment/roles/director-general-workplace-relations-commission/"
+    },
+    {
+      "kind": "direct_reports"
+    },
+    {
+      "kind": "role",
+      "title": "Deputy Director of Conciliation, Advisory and Mediation Services at the WRC",
+      "role_url": "https://www.gov.ie/en/department-of-enterprise-tourism-and-employment/roles/deputy-director-of-conciliation-advisory-and-mediation-services-at-the-wrc/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Workplace Relations Commission",
+      "role_url": "https://www.gov.ie/en/department-of-enterprise-tourism-and-employment/roles/principal-officer-workplace-relations-commission-division/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Workplace Relations Commission",
+      "role_url": "https://www.gov.ie/en/department-of-enterprise-tourism-and-employment/roles/principal-officer-workplace-relations-commission-division/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Workplace Relations Commission",
+      "role_url": "https://www.gov.ie/en/department-of-enterprise-tourism-and-employment/roles/principal-officer-workplace-relations-commission-division/"
+    },
+    {
+      "kind": "role",
+      "title": "Legal Services Directorate, Workplace Relations Commission",
+      "role_url": "https://www.gov.ie/en/department-of-enterprise-tourism-and-employment/roles/legal-services-directorate-workplace-relations-commission/"
+    }
+  ],
+  "held_back": []
+}

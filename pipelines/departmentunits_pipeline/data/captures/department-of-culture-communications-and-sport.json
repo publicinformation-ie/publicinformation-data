@@ -1,0 +1,284 @@
+{
+  "page_url": "https://www.gov.ie/en/department-of-culture-communications-and-sport/organisation-information/department-of-culture-communications-and-sport-who-does-what/",
+  "source_updated": "2026-11-11",
+  "retrieved": "2026-12-28",
+  "html_sha256": "fab2cf28ead5207b5c571c3c8651c997c9a1153bf59536677fe460f03ec379e4",
+  "blocks": [
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Secretary General"
+    },
+    {
+      "kind": "role",
+      "title": "Secretary General of the Department of Culture, Communications and Sport",
+      "role_url": "https://www.gov.ie/en/department-of-culture-communications-and-sport/roles/secretary-general-of-the-department-of-tourism-culture-arts-gaeltacht-sport-and-media/"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Assistant Secretary, Sports"
+    },
+    {
+      "kind": "role",
+      "title": "Assistant Secretary with responsibility for the Sports Division",
+      "role_url": "https://www.gov.ie/en/department-of-culture-communications-and-sport/roles/assistant-secretary-general-with-responsibility-for-the-tourism-and-sport-divisions/"
+    },
+    {
+      "kind": "direct_reports"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Sports Projects Delivery Unit",
+      "role_url": "https://www.gov.ie/en/department-of-culture-communications-and-sport/roles/principal-officer-sports-policy-and-national-sports-campus-unit/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Sports Policy Unit",
+      "role_url": "https://www.gov.ie/en/department-of-culture-communications-and-sport/roles/head-of-business-for-national-sports-policy-2018-2027/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Sports Capital Programmes",
+      "role_url": "https://www.gov.ie/en/department-of-culture-communications-and-sport/roles/principal-officer-sports-capital-programmes/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Major Events Unit",
+      "role_url": "https://www.gov.ie/en/department-of-culture-communications-and-sport/roles/principal-officer-major-events-unit/"
+    },
+    {
+      "kind": "role",
+      "title": "Ryder Cup 2027 Project Director (Government of Ireland)",
+      "role_url": "https://www.gov.ie/en/department-of-culture-communications-and-sport/roles/ryder-cup-2027-project-director-government-of-ireland/"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Assistant Secretary, Culture Division"
+    },
+    {
+      "kind": "role",
+      "title": "Assistant Secretary with responsibility for the Culture Division",
+      "role_url": "https://www.gov.ie/en/department-of-culture-communications-and-sport/roles/assistant-secretary-general-with-responsibility-for-the-culture-division/"
+    },
+    {
+      "kind": "direct_reports"
+    },
+    {
+      "kind": "role",
+      "title": "Director, National Archives",
+      "role_url": "https://www.gov.ie/en/department-of-culture-communications-and-sport/roles/director-national-archives/"
+    },
+    {
+      "kind": "role",
+      "title": "Director, Creative Ireland Programme",
+      "role_url": "https://www.gov.ie/en/department-of-culture-communications-and-sport/roles/director-creative-ireland-programme/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Creative Ireland Programme",
+      "role_url": "https://www.gov.ie/en/department-of-culture-communications-and-sport/roles/principal-officer-creative-ireland-programme/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer Culture Ireland and Cultural Supports",
+      "role_url": "https://www.gov.ie/en/department-of-culture-communications-and-sport/roles/principal-officer-culture-ireland-and-cultural-supports/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Arts Policy Unit",
+      "role_url": "https://www.gov.ie/en/department-of-culture-communications-and-sport/roles/principal-officer-arts-policy-unit/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Commemorations Unit and the Night-Time Economy Unit",
+      "role_url": "https://www.gov.ie/en/department-of-culture-communications-and-sport/roles/principal-officer-culture-ireland-showcasing-commemorations-unit-and-the-night-time-economy-unit/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Cultural Institutions",
+      "role_url": "https://www.gov.ie/en/department-of-culture-communications-and-sport/roles/principal-officer-cultural-institutions-and-commemorations/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Cultural Schemes",
+      "role_url": "https://www.gov.ie/en/department-of-culture-communications-and-sport/roles/principal-officer-cultural-schemes/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Screen and International Culture Policy",
+      "role_url": "https://www.gov.ie/en/department-of-culture-communications-and-sport/roles/principal-officer-arts-film-investment/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Arts and Culture Capital Investment Unit",
+      "role_url": "https://www.gov.ie/en/department-of-culture-communications-and-sport/roles/principal-officer-arts-and-culture-capital-investment-unit/"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Assistant Secretary, Corporate Affairs"
+    },
+    {
+      "kind": "role",
+      "title": "Assistant Secretary with responsibility for the Corporate Affairs Division",
+      "role_url": "https://www.gov.ie/en/department-of-culture-communications-and-sport/roles/assistant-secretary-general-with-responsibility-for-the-corporate-affairs-division/"
+    },
+    {
+      "kind": "direct_reports"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Corporate Governance & Services",
+      "role_url": "https://www.gov.ie/en/department-of-culture-communications-and-sport/roles/principal-officer-corporate-governance/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Human Resources, Training and Development",
+      "role_url": "https://www.gov.ie/en/department-of-culture-communications-and-sport/roles/principal-officer-human-resources-training-and-development/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, State Body Governance",
+      "role_url": "https://www.gov.ie/en/department-of-culture-communications-and-sport/roles/principal-officer-finance-state-body-governance/"
+    },
+    {
+      "kind": "role",
+      "title": "Counsellor (PO EU Permanent Representation) - Culture, Telecoms, Postal, Media and Sport",
+      "role_url": "https://www.gov.ie/en/department-of-culture-communications-and-sport/roles/counsellor-po-eu-permanent-representation-culture-telecoms-postal-media-and-sport/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Corporate Communications",
+      "role_url": "https://www.gov.ie/en/department-of-culture-communications-and-sport/roles/principal-officer-corporate-communications/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Strategic Policy Unit",
+      "role_url": "https://www.gov.ie/en/department-of-culture-communications-and-sport/roles/principal-officer-strategic-policy-unit/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Finance Unit",
+      "role_url": "https://www.gov.ie/en/department-of-culture-communications-and-sport/roles/principal-officer-finance-unit/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, ICT",
+      "role_url": "https://www.gov.ie/en/department-of-culture-communications-and-sport/roles/principal-officer-ict/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Culture Policy",
+      "role_url": "https://www.gov.ie/en/department-of-culture-communications-and-sport/roles/principal-officer-culture-policy/"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Assistant Secretary, Broadcasting and Media Division"
+    },
+    {
+      "kind": "role",
+      "title": "Assistant Secretary, Broadcasting and Media",
+      "role_url": "https://www.gov.ie/en/department-of-culture-communications-and-sport/roles/assistant-secretary-media-and-broadcasting-division/"
+    },
+    {
+      "kind": "direct_reports"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Digital Policy and Media Plurality",
+      "role_url": "https://www.gov.ie/en/department-of-culture-communications-and-sport/roles/principal-officer-digital-policy-and-media-plurality/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Media Policy and Regulation",
+      "role_url": "https://www.gov.ie/en/department-of-culture-communications-and-sport/roles/principal-officer-media-policy/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, EU Presidency and Media Regulation",
+      "role_url": "https://www.gov.ie/en/department-of-culture-communications-and-sport/roles/principal-officer-eu-presidency-and-media-regulation/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, PSM Governance and Policy",
+      "role_url": "https://www.gov.ie/en/department-of-culture-communications-and-sport/roles/principal-officer-psm-governance-and-policy/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, PSM Financing and Performance",
+      "role_url": "https://www.gov.ie/en/department-of-culture-communications-and-sport/roles/principal-officer-psm-financing-and-performance/"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Assistant Secretary, Communications Division"
+    },
+    {
+      "kind": "role",
+      "title": "Assistant Secretary, Communications Division",
+      "role_url": "https://www.gov.ie/en/department-of-culture-communications-and-sport/roles/assistant-secretary-communications-sector/"
+    },
+    {
+      "kind": "direct_reports"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Digital Innovation and Eircodes",
+      "role_url": "https://www.gov.ie/en/department-of-culture-communications-and-sport/roles/principal-officer-digital-innovation-and-eircodes/"
+    },
+    {
+      "kind": "role",
+      "title": "Director, Digital Connectivity Office",
+      "role_url": "https://www.gov.ie/en/department-of-culture-communications-and-sport/roles/acting-director-digital-connectivity-office/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Electronic Communications Policy and Regulation",
+      "role_url": "https://www.gov.ie/en/department-of-culture-communications-and-sport/roles/principal-officer-electronic-communications-policy-and-regulation/"
+    },
+    {
+      "kind": "role",
+      "title": "Chief Technology Officer, Strategy Development and Business Management Division",
+      "role_url": "https://www.gov.ie/en/department-of-culture-communications-and-sport/roles/chief-technology-officer-strategy-development-and-business-management-division/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, GSM Legal Cases Unit",
+      "role_url": "https://www.gov.ie/en/department-of-culture-communications-and-sport/roles/principal-officer-gsm-legal-cases-unit/"
+    },
+    {
+      "kind": "role",
+      "title": "Head of Postal, Internet and Emergency Planning Unit",
+      "role_url": "https://www.gov.ie/en/department-of-culture-communications-and-sport/roles/head-of-postal-internet-and-emergency-planning-unit/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Digital Connectivity Office, Network Operations and Market Development",
+      "role_url": "https://www.gov.ie/en/department-of-culture-communications-and-sport/roles/principal-officer-digital-connectivity-office-network-operations-and-market-development/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Strategic Communications, Operations and Stakeholder Engagement",
+      "role_url": "https://www.gov.ie/en/department-of-culture-communications-and-sport/roles/strategic-communications-operations-and-stakeholder-engagement/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Contract Compliance & Governance, Digital Connectivity Office",
+      "role_url": "https://www.gov.ie/en/department-of-culture-communications-and-sport/roles/contract-compliance-governance-digital-connectivity-office/"
+    },
+    {
+      "kind": "role",
+      "title": "Financial and Commercial Lead for the Digital Connectivity Office",
+      "role_url": ""
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, EU Digital Frameworks and Policy Unit",
+      "role_url": "https://www.gov.ie/en/department-of-culture-communications-and-sport/roles/acting-principal-officer-eu-digital-frameworks-unit/"
+    }
+  ],
+  "held_back": []
+}

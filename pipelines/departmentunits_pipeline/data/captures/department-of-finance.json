@@ -1,0 +1,331 @@
+{
+  "page_url": "https://www.gov.ie/en/department-of-finance/organisation-information/department-of-finance-who-does-what/",
+  "source_updated": "2026-08-24",
+  "retrieved": "2026-12-28",
+  "html_sha256": "3440b88da8e6e88eaeb92609b6c0078d8c95de92b9ff41c4f3669bf3518800ee",
+  "blocks": [
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Secretary General"
+    },
+    {
+      "kind": "role",
+      "title": "Secretary General of the Department of Finance",
+      "role_url": "https://www.gov.ie/en/department-of-finance/roles/secretary-general-of-the-department-of-finance/"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Head of Unit, Shareholding and Financial Advisory Division"
+    },
+    {
+      "kind": "role",
+      "title": "Head of the Shareholding and Financial Advisory Division",
+      "role_url": "https://www.gov.ie/en/department-of-finance/roles/head-of-the-shareholding-and-financial-advisory-division/"
+    },
+    {
+      "kind": "direct_reports"
+    },
+    {
+      "kind": "role",
+      "title": "Specialist, Shareholding and Financial Advisory Division",
+      "role_url": "https://www.gov.ie/en/department-of-finance/roles/specialist-shareholding-and-financial-advisory-division/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Shareholding and Financial Advisory Division",
+      "role_url": "https://www.gov.ie/en/department-of-finance/roles/principal-officer-shareholding-and-financial-advisory-division/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Shareholding and Financial Advisory Division",
+      "role_url": "https://www.gov.ie/en/department-of-finance/roles/principal-officer-shareholding-and-financial-advisory-division/"
+    },
+    {
+      "kind": "role",
+      "title": "Deputy Head of Unit, Shareholding and Financial Advisory Division",
+      "role_url": "https://www.gov.ie/en/department-of-finance/roles/deputy-head-of-unit-shareholding-and-financial-advisory-division/"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Assistant Secretary, Domestic and Indirect Tax policy"
+    },
+    {
+      "kind": "role",
+      "title": "Assistant Secretary General with responsibility for Domestic and Indirect Tax policy",
+      "role_url": "https://www.gov.ie/en/department-of-finance/roles/assistant-secretary-general-with-responsibility-for-domestic-and-indirect-tax-policy/"
+    },
+    {
+      "kind": "direct_reports"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Tax Division",
+      "role_url": "https://www.gov.ie/en/department-of-finance/roles/principal-officer-tax-division/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Tax Division",
+      "role_url": "https://www.gov.ie/en/department-of-finance/roles/principal-officer-tax-division/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Tax Division",
+      "role_url": "https://www.gov.ie/en/department-of-finance/roles/principal-officer-tax-division/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Tax Division",
+      "role_url": "https://www.gov.ie/en/department-of-finance/roles/principal-officer-tax-division/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Tax Division",
+      "role_url": "https://www.gov.ie/en/department-of-finance/roles/principal-officer-tax-division/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Tax Division",
+      "role_url": "https://www.gov.ie/en/department-of-finance/roles/principal-officer-tax-division/"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Assistant Secretary, Business and International Tax policy"
+    },
+    {
+      "kind": "role",
+      "title": "Assistant Secretary with responsibility for Business and International Tax policy",
+      "role_url": "https://www.gov.ie/en/department-of-finance/roles/assistant-secretary-with-responsibility-for-business-and-international-tax-policy/"
+    },
+    {
+      "kind": "direct_reports"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Tax Division",
+      "role_url": "https://www.gov.ie/en/department-of-finance/roles/principal-officer-tax-division/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Tax Division",
+      "role_url": "https://www.gov.ie/en/department-of-finance/roles/principal-officer-tax-division/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Tax Division",
+      "role_url": "https://www.gov.ie/en/department-of-finance/roles/principal-officer-tax-division/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Tax Division",
+      "role_url": "https://www.gov.ie/en/department-of-finance/roles/principal-officer-tax-division/"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Assistant Secretary, Banking Division"
+    },
+    {
+      "kind": "role",
+      "title": "Assistant Secretary General with responsibility for Banking",
+      "role_url": "https://www.gov.ie/en/department-of-finance/roles/assistant-secretary-general-with-responsibility-for-banking/"
+    },
+    {
+      "kind": "direct_reports"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Banking Division",
+      "role_url": "https://www.gov.ie/en/department-of-finance/roles/principal-officer-banking-division/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Banking Division",
+      "role_url": "https://www.gov.ie/en/department-of-finance/roles/principal-officer-banking-division/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Banking Division",
+      "role_url": "https://www.gov.ie/en/department-of-finance/roles/principal-officer-banking-division/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Banking Division",
+      "role_url": "https://www.gov.ie/en/department-of-finance/roles/principal-officer-banking-division/"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Chief Economist, Economic Division"
+    },
+    {
+      "kind": "role",
+      "title": "Chief Economist, Economic Division",
+      "role_url": "https://www.gov.ie/en/department-of-finance/roles/chief-economist-economic-division/"
+    },
+    {
+      "kind": "direct_reports"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Economic Division",
+      "role_url": "https://www.gov.ie/en/department-of-finance/roles/principal-officer-economic-division/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Strategic Economic Development Division",
+      "role_url": "https://www.gov.ie/en/department-of-finance/roles/principal-officer-strategic-economic-development-division/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Strategic Economic Development Division",
+      "role_url": "https://www.gov.ie/en/department-of-finance/roles/principal-officer-strategic-economic-development-division/"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Assistant Secretary, Financial Services Division"
+    },
+    {
+      "kind": "role",
+      "title": "Assistant Secretary General with responsibility for the Financial Services Division",
+      "role_url": "https://www.gov.ie/en/department-of-finance/roles/assistant-secretary-general-with-responsibility-for-the-financial-services-division/"
+    },
+    {
+      "kind": "direct_reports"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Funds, Markets and Securities",
+      "role_url": "https://www.gov.ie/en/department-of-finance/roles/principal-officer-funds-markets-and-securities/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, International Financial Services Strategy",
+      "role_url": "https://www.gov.ie/en/department-of-finance/roles/principal-officer-international-financial-services-strategy/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Funds, Insurance Markets & Pensions Division",
+      "role_url": "https://www.gov.ie/en/department-of-finance/roles/principal-officer-funds-insurance-markets-pensions-division/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Strategic Economic Development Division",
+      "role_url": "https://www.gov.ie/en/department-of-finance/roles/principal-officer-strategic-economic-development-division/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Insurance and Pensions Policy",
+      "role_url": "https://www.gov.ie/en/department-of-finance/roles/principal-officer-insurance-and-pensions-policy/"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Director, International Finance"
+    },
+    {
+      "kind": "role",
+      "title": "Head of the International Finance Division",
+      "role_url": "https://www.gov.ie/en/department-of-finance/roles/head-of-the-international-finance-division/"
+    },
+    {
+      "kind": "direct_reports"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, International Finance",
+      "role_url": "https://www.gov.ie/en/department-of-finance/roles/principal-officer-international-finance/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, International Finance",
+      "role_url": "https://www.gov.ie/en/department-of-finance/roles/principal-officer-international-finance/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Anti-Money Laundering Unit",
+      "role_url": "https://www.gov.ie/en/department-of-finance/roles/principal-officer-anti-money-laundering-unit/"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Assistant Secretary, Corporate Services"
+    },
+    {
+      "kind": "role",
+      "title": "Assistant Secretary General with responsibility for the Corporate Services Division",
+      "role_url": "https://www.gov.ie/en/department-of-finance/roles/assistant-secretary-general-with-responsibility-for-the-corporate-services-division/"
+    },
+    {
+      "kind": "direct_reports"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Communications Unit",
+      "role_url": "https://www.gov.ie/en/department-of-finance/roles/principal-officer-communications-unit/"
+    },
+    {
+      "kind": "role",
+      "title": "Head of Human Resources",
+      "role_url": "https://www.gov.ie/en/department-of-finance/roles/head-of-human-resources/"
+    },
+    {
+      "kind": "role",
+      "title": "Chief Legal Officer, Legal Unit",
+      "role_url": "https://www.gov.ie/en/department-of-finance/roles/chief-legal-officer-legal-unit/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Corporate Services Division",
+      "role_url": "https://www.gov.ie/en/department-of-finance/roles/principal-officer-corporate-services-division/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Corporate Services Division",
+      "role_url": "https://www.gov.ie/en/department-of-finance/roles/principal-officer-corporate-services-division/"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Assistant Secretary, EU and International Division"
+    },
+    {
+      "kind": "role",
+      "title": "Assistant Secretary General with responsibility for International and EU Division",
+      "role_url": "https://www.gov.ie/en/department-of-finance/roles/assistant-secretary-general-with-responsibility-for-international-and-eu-division/"
+    },
+    {
+      "kind": "direct_reports"
+    },
+    {
+      "kind": "role",
+      "title": "Counsellor, EU & International Division",
+      "role_url": "https://www.gov.ie/en/department-of-finance/roles/counsellor-eu-international-division/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, EU & International Division",
+      "role_url": "https://www.gov.ie/en/department-of-finance/roles/principal-officer-eu-international-division/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, EU & International Division",
+      "role_url": "https://www.gov.ie/en/department-of-finance/roles/principal-officer-eu-international-division/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, EU & International Division",
+      "role_url": "https://www.gov.ie/en/department-of-finance/roles/principal-officer-eu-international-division/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, EU and International Division",
+      "role_url": "https://www.gov.ie/en/department-of-finance/roles/principal-officer-eu-and-international-division/"
+    }
+  ],
+  "held_back": []
+}
