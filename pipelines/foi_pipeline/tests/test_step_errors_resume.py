@@ -134,3 +134,16 @@ def test_retry_leaves_no_partial_files_and_keeps_its_errors(tmp_path, requests_m
     assert list(tmp_path.glob("*.ndjson")) == []
     errors = json.loads((tmp_path / "errors.json").read_text())
     assert [e["error_type"] for e in errors] == ["FoiPageNotFound"]
+
+
+def test_retry_refuses_while_a_run_is_unfinished(tmp_path, requests_mock):
+    write_json(tmp_path / "input.json", {"results": []})
+    write_json(tmp_path / "output.json", {"metadata": {}, "results": []})
+    write_json(tmp_path / "errors.json", [{"context": {"public_body_id": 1}}])
+    (tmp_path / "output.partial.ndjson").write_text("{}\n")
+    before = (tmp_path / "output.json").read_bytes()
+    with pytest.raises(SystemExit) as stop:
+        foi_step.retry(tmp_path / "input.json", tmp_path / "output.json", tmp_path)
+    assert stop.value.code != 0
+    assert (tmp_path / "output.json").read_bytes() == before
+    assert read_json(tmp_path / "errors.json") == [{"context": {"public_body_id": 1}}]

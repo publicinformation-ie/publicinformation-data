@@ -124,4 +124,4 @@ pipelines/departmentunits_pipeline/data/html/
 
 # Partial files of a running or interrupted pipeline step (unredacted source text)
 **/*.partial.ndjson
-**/*.partial.stale.ndjson
+**/*.partial.stale-*.ndjson

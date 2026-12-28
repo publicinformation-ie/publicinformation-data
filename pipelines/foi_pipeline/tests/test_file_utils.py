@@ -810,8 +810,8 @@ class TestIncrementalWriterJournal:
         out = self._interrupted(tmp_path)
         w = IncrementalWriter(out, "s", input_path=self._input(tmp_path, "new input"))
         assert w.processed_keys == {1}
-        stale = tmp_path / "output.partial.stale.ndjson"
-        assert read_journal(stale)[1] == [{"public_body_id": 2}]
+        stale = tmp_path / "output.partial.stale-1.ndjson"
+        assert read_journal(stale)[1] == [{"records": [{"public_body_id": 2}]}]
 
     def test_changed_input_after_forced_run_ignores_old_output(self, tmp_path):
         out = self._interrupted(tmp_path, force=True)
@@ -1096,7 +1096,8 @@ class TestErrorJournal:
         append_error(tmp_path, {**_error("visible"), "context": {"name": "SECRET"}})
         w.append([])
         err = capsys.readouterr().err
-        assert "Boom: visible" in err and "SECRET" not in err
+        assert "Boom: see" in err
+        assert "visible" not in err and "SECRET" not in err
 
 
 def _run_script(script, *args):

@@ -11,6 +11,7 @@ from bs4 import BeautifulSoup
 from lib.cli_utils import add_common_args, filter_by_public_body
 from lib.file_utils import append_error, read_json, write_json, write_status, IncrementalWriter
 from lib.http_utils import fetch, is_safe_url, validate_url_or_raise
+from lib.step_journal import partial_path
 
 STEP_NAME = "find_foi_pages"
 FOI_KEYWORDS = ["foi", "freedom of information", "freedom-of-information", "freedom_of_information"]
@@ -172,6 +173,11 @@ def process(input_data, step_dir, writer, verbose=False):
 def retry(input_path, output_path, step_dir):
     """Re-process bodies listed in errors.json and merge into existing output.json."""
     errors_path = Path(step_dir) / "errors.json"
+
+    # The retry would replace output.json and errors.json under the unfinished run.
+    if partial_path(output_path).exists():
+        sys.exit(f"Error: {partial_path(output_path)} is from an interrupted run. "
+                 f"Finish it, or run --force, before --retry.")
 
     if not errors_path.exists():
         print("No errors to retry")

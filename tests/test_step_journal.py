@@ -1,3 +1,4 @@
+import hashlib
 import io
 from pathlib import Path
 
@@ -15,10 +16,10 @@ def test_partial_path():
 def test_fingerprint(tmp_path):
     f = tmp_path / "in.json"
     f.write_text("abc")
-    assert fingerprint(f) == [3, f.stat().st_mtime_ns]
+    assert fingerprint(f) == hashlib.sha256(b"abc").hexdigest()
     assert fingerprint(None) is None
     assert fingerprint(tmp_path / "missing") is None
-    # A directory's mtime changes whenever a step creates a file in it.
+    # A directory has no content to hash.
     assert fingerprint(tmp_path) is None
 
 
@@ -61,14 +62,16 @@ def test_awkward_strings_round_trip(tmp_path):
     assert read_journal(path)[1] == [record]
 
 
-def test_progress_limits_errors_and_omits_context():
+def test_progress_shows_error_types_and_counts_only():
     stream = io.StringIO()
-    progress = Progress(stream)
+    progress = Progress(stream, interval=0)
     for i in range(7):
-        progress.error({"error_type": "Boom", "error_message": f"message-{i}",
+        progress.error({"error_type": "Boom", "error_message": f"CELL-TEXT-{i}",
                         "context": {"name": "SECRET"}})
+    progress.error({"error_type": "Bang", "error_message": "CELL-TEXT"})
     lines = stream.getvalue().splitlines()
-    assert [line for line in lines if "message-" in line] == [
-        f"Boom: message-{i}" for i in range(5)]
-    assert len([line for line in lines if "errors.partial.ndjson" in line]) == 1
-    assert "SECRET" not in stream.getvalue()
+    assert [line for line in lines if line.startswith(("Boom", "Bang"))] == [
+        "Boom: see errors.partial.ndjson, then errors.json",
+        "Bang: see errors.partial.ndjson, then errors.json"]
+    assert "8 error(s)" in lines[-1]
+    assert "CELL-TEXT" not in stream.getvalue() and "SECRET" not in stream.getvalue()

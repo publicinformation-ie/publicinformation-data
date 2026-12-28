@@ -1,27 +1,38 @@
 """Append-only partial files and progress output for a running pipeline step.
 
-A journal is NDJSON: a header object, then one object per line. Each append is
-flushed to the operating system, so it survives a killed process (it is not
-forced to disk). A last line without a newline is half-written and is ignored.
+A journal is NDJSON: a header object, then one object per line. A step's append
+is one line, so it is kept or lost as a whole. Each line is handed to the
+operating system at once, so it survives a killed process (it is not forced to
+disk). A last line without a newline is half-written and is ignored.
 Journals can hold unredacted source text: they are gitignored, and their
 contents are never printed.
 """
+import hashlib
 import json
 import os
+import re
 import tempfile
 import time
 from collections import Counter
 from pathlib import Path
 
-ERROR_PRINT_LIMIT = 5
 ERRORS_PARTIAL = "errors.partial.ndjson"
-# Control lines in the errors journal; every other line is an error.
+# Lines of the errors journal: {"errors": [...]} or one of these.
 RESUMED = {"__resumed__": True}
 FOLDED = {"__folded__": True}
-# Control lines in an output journal; every other line is a record.
+# Lines of an output journal: one per append, {"records": [...], "replaced":
+# [keys removed and appended again], "dirty": [body IDs]} with empty entries
+# left out, or one of these.
 EVICTED = "__evicted_body_ids__"  # bodies evicted after construction
-REPLACED = "__replaced_keys__"    # keys the step removed, then appended again
-FINALIZING = {"__finalizing__": True}  # output.json is about to be written
+FINALIZING = "__finalizing__"     # sha256 of the output.json about to be written
+
+_STRING = rb'"(?:[^"\\]|\\.)*"'
+_SCALAR = rb'(?:' + _STRING + rb'|[-+.0-9eE]+|true|false|null)'
+# completed_at in a "metadata" object that opens the file, after plain values only.
+_COMPLETED_AT = re.compile(
+    rb'\s*\{\s*"metadata"\s*:\s*\{\s*'
+    rb'(?:(?!"completed_at")' + _STRING + rb'\s*:\s*' + _SCALAR + rb'\s*,\s*)*'
+    rb'"completed_at"\s*:\s*(' + _STRING + rb')')
 
 
 def partial_path(output_path: Path) -> Path:
@@ -29,13 +40,45 @@ def partial_path(output_path: Path) -> Path:
     return output_path.with_name(f"{output_path.stem}.partial.ndjson")
 
 
-def fingerprint(path: Path | None) -> list[int] | None:
-    """[size, mtime_ns] of a file. None for no path, a missing file or a
-    directory (whose mtime changes when a step creates a file in it)."""
+def stale_paths(output_path: Path) -> list[Path]:
+    output_path = Path(output_path)
+    return list(output_path.parent.glob(f"{output_path.stem}.partial.stale-*.ndjson"))
+
+
+def next_stale_path(output_path: Path) -> Path:
+    output_path = Path(output_path)
+    number = 1
+    while True:
+        path = output_path.with_name(f"{output_path.stem}.partial.stale-{number}.ndjson")
+        if not path.exists():
+            return path
+        number += 1
+
+
+def file_hash(path: Path | None) -> str | None:
+    """sha256 of a file's bytes. None for no path, a missing file or a
+    directory."""
     if path is None or not Path(path).is_file():
         return None
-    stat = Path(path).stat()
-    return [stat.st_size, stat.st_mtime_ns]
+    with open(path, "rb") as f:
+        return hashlib.file_digest(f, "sha256").hexdigest()
+
+
+def fingerprint(path: Path | None) -> str | None:
+    """file_hash, except that the value of a leading metadata.completed_at is
+    left out, so an identical upstream rerun gives the same fingerprint."""
+    if path is None or not Path(path).is_file():
+        return None
+    digest = hashlib.sha256()
+    with open(path, "rb") as f:
+        head = f.read(65536)
+        match = _COMPLETED_AT.match(head)
+        if match:
+            head = head[:match.start(1)] + head[match.end(1):]
+        digest.update(head)
+        while chunk := f.read(1 << 20):
+            digest.update(chunk)
+    return digest.hexdigest()
 
 
 def _lines(records: list[dict]) -> str:
@@ -56,7 +99,7 @@ def _drop_incomplete_line(path: Path) -> None:
 class Journal:
     def __init__(self, path: Path):
         self.path = Path(path)
-        self._file = open(self.path, "a", encoding="utf-8", newline="")
+        self._file = open(self.path, "ab", buffering=0)
 
     @classmethod
     def create(cls, path: Path, header: dict) -> "Journal":
@@ -75,9 +118,20 @@ class Journal:
         return cls(path)
 
     def append(self, records: list[dict]) -> None:
-        if records:
-            self._file.write(_lines(records))
-            self._file.flush()
+        """One line per record. A failed write leaves the journal as it was."""
+        if not records:
+            return
+        data = memoryview(_lines(records).encode("utf-8"))
+        start = os.fstat(self._file.fileno()).st_size
+        try:
+            while data:
+                data = data[self._file.write(data):]
+        except BaseException:
+            try:
+                os.ftruncate(self._file.fileno(), start)
+            except OSError:
+                self._file.close()  # nothing may follow a torn line
+            raise
 
     def close(self) -> None:
         self._file.close()
@@ -102,25 +156,28 @@ def read_journal(path: Path) -> tuple[dict, list[dict]]:
     return parsed[0], parsed[1:]
 
 
-def replay(entries: list[dict], key_field: str) -> tuple[list[dict], set, set]:
-    """(records, evicted body IDs, replaced keys) of an output journal. A
-    control line also drops the records journalled before it."""
+def replay(entries: list[dict], key_field: str) -> tuple[list[dict], set, set, set]:
+    """(records, evicted body IDs, replaced keys, dirty body IDs) of an output
+    journal. Evicted bodies and replaced keys also drop the records journalled
+    before them."""
     records: list[dict] = []
     bodies: set = set()
     keys: set = set()
+    dirty: set = set()
     for entry in entries:
         if EVICTED in entry:
             gone = set(entry[EVICTED])
             bodies |= gone
             records = [r for r in records if r.get("public_body_id") not in gone]
-        elif REPLACED in entry:
-            gone = set(entry[REPLACED])
-            keys |= gone
-            records = [r for r in records
-                       if not (key_field in r and r[key_field] in gone)]
-        elif entry != FINALIZING:
-            records.append(entry)
-    return records, bodies, keys
+        elif FINALIZING not in entry:
+            gone = set(entry.get("replaced", ()))
+            if gone:
+                keys |= gone
+                records = [r for r in records
+                           if not (key_field in r and r[key_field] in gone)]
+            records.extend(entry.get("records", ()))
+            dirty.update(entry.get("dirty", ()))
+    return records, bodies, keys, dirty
 
 
 def _key(error: dict, ignore: tuple = ()) -> str:
@@ -145,12 +202,13 @@ def unfolded_errors(entries: list[dict], existing: list) -> list[dict]:
         elif entry == RESUMED:
             repeatable = Counter(all_kept)
         else:
-            key = _key(entry, ignore=("timestamp",))
-            if repeatable[key]:
-                repeatable[key] -= 1
-                continue
-            kept.append(entry)
-            all_kept[key] += 1
+            for error in entry["errors"]:
+                key = _key(error, ignore=("timestamp",))
+                if repeatable[key]:
+                    repeatable[key] -= 1
+                    continue
+                kept.append(error)
+                all_kept[key] += 1
     written = Counter(_key(e) for e in existing if isinstance(e, dict))
     remaining = []
     for error in kept[:before_fold]:
@@ -171,13 +229,13 @@ def read_errors_since(path: Path, offset: int) -> tuple[list[dict], int]:
         chunk = f.read()
     end = chunk.rfind(b"\n") + 1
     entries = [json.loads(line) for line in chunk[:end].split(b"\n")[:-1]]
-    return [e for e in entries if e not in (RESUMED, FOLDED)], offset + end
+    return [e for entry in entries for e in entry.get("errors", ())], offset + end
 
 
 class Progress:
     """Items done and errors so far, on one stream. Updated in place in a
-    terminal, every `interval` seconds otherwise. Error context is never
-    printed."""
+    terminal, every `interval` seconds otherwise. Of an error only its type is
+    printed: messages and context can quote source text."""
 
     def __init__(self, stream, interval: float = 10.0):
         self.stream = stream
@@ -208,16 +266,10 @@ class Progress:
         self._errors += 1
         kind = str(error.get("error_type"))
         self._by_type[kind] += 1
-        seen = self._by_type[kind]
-        if seen > ERROR_PRINT_LIMIT + 1:
-            return
-        if seen > ERROR_PRINT_LIMIT:
-            line = f"{kind}: more in errors.partial.ndjson, then errors.json"
-        else:
-            message = " ".join(str(error.get("error_message")).split())
-            line = f"{kind}: {message[:200]}"
-        clear = "\r\x1b[K" if self.tty else ""
-        self.stream.write(f"{clear}{line}\n")
+        if self._by_type[kind] == 1:
+            clear = "\r\x1b[K" if self.tty else ""
+            self.stream.write(
+                f"{clear}{kind}: see errors.partial.ndjson, then errors.json\n")
         self._show()
 
     def done(self) -> None:

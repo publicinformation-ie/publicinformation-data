@@ -2,6 +2,7 @@ import atexit
 import contextlib
 import fcntl
 import functools
+import hashlib
 import json
 import jsonschema
 import os
@@ -12,10 +13,10 @@ from datetime import datetime, timezone
 from pathlib import Path
 from urllib.parse import urlparse
 
-from lib.step_journal import (ERRORS_PARTIAL, EVICTED, FINALIZING, FOLDED, REPLACED,
-                              RESUMED, Journal, Progress, fingerprint, partial_path,
-                              read_errors_since, read_journal, replay,
-                              unfolded_errors)
+from lib.step_journal import (ERRORS_PARTIAL, EVICTED, FINALIZING, FOLDED, RESUMED,
+                              Journal, Progress, file_hash, fingerprint,
+                              next_stale_path, partial_path, read_errors_since,
+                              read_journal, replay, stale_paths, unfolded_errors)
 
 _append_error_locks: dict[str, threading.Lock] = {}
 _append_error_locks_meta = threading.Lock()
@@ -50,12 +51,23 @@ def read_json(path):
         return json.load(f)
 
 
+class _Encoded(str):
+    """JSON text that is already serialised as write_json would."""
+
+
+def _encode(data) -> _Encoded:
+    return _Encoded(json.dumps(data, indent=2, ensure_ascii=False))
+
+
 def write_json(path, data):
     path = Path(path)
     fd, tmp_path = tempfile.mkstemp(dir=str(path.parent), suffix=".tmp")
     try:
         with os.fdopen(fd, "w", encoding="utf-8") as f:
-            json.dump(data, f, indent=2, ensure_ascii=False)
+            if isinstance(data, _Encoded):
+                f.write(data)
+            else:
+                json.dump(data, f, indent=2, ensure_ascii=False)
         os.replace(tmp_path, str(path))
     except Exception:
         try:
@@ -79,6 +91,16 @@ def read_dirty_ids(path) -> set[int]:
             or not all(isinstance(x, int) and not isinstance(x, bool) for x in data)):
         raise ValueError(f"Invalid dirty IDs file {path}: expected a JSON list of integers")
     return set(data)
+
+
+def _scope_message(partial: Path, scope: list) -> str:
+    body, key = scope
+    flags = [f"--public-body {body}"] if body is not None else []
+    flags += [f"--doc {key}"] if key is not None else []
+    how = f"with {' '.join(flags)}" if flags else "without --public-body/--doc"
+    return (f"{partial} is from an interrupted run of a different scope. Finish "
+            f"that run first ({how}), or run --force without --public-body/--doc "
+            f"to redo everything.")
 
 
 class IncrementalWriter:
@@ -105,14 +127,20 @@ class IncrementalWriter:
     consumer (the next step, via upstream_dirty_path). Two readers of one file
     means the first to finalize drains it for both.
 
-    append() writes each record once, to <output stem>.partial.ndjson;
-    output.json is written only by finalize(). A later, unforced run with the
-    same input file and scope continues that partial file: previous output
-    minus what was evicted or removed by the step, plus the journalled
-    records. It does not evict again (a changed upstream always means a
-    changed input fingerprint). If finalize() got as far as writing
-    output.json, that file is the whole result and the records are not
-    replayed.
+    append() adds one line to <output stem>.partial.ndjson, holding its records
+    and the dirty IDs added since the last one; output.json is written only by
+    finalize(). A later, unforced run with the same input content and scope
+    continues that partial file: previous output minus what was evicted or
+    removed by the step, plus the journalled records. It does not evict again
+    (a changed upstream always means a changed input fingerprint). It needs
+    output.json to be as the interrupted run found it, or as its finalize()
+    wrote it, in which case that file is the whole result; anything else
+    stops the run. An unscoped forced run does not read output.json.
+
+    With a partial file present, --force starts again in the same scope and is
+    refused in another; an unscoped --force is always allowed and sets the file
+    aside, as does a changed input. A finalize() of an unscoped forced run
+    removes those stale files.
 
     Errors logged while the writer is open are journalled; finalize(),
     discard(), flush_errors() and interpreter exit write them to errors.json.
@@ -137,27 +165,43 @@ class IncrementalWriter:
         partial = partial_path(self.output_path)
         input_fingerprint = fingerprint(Path(input_path) if input_path else None)
         scope = [target_public_body, target_key]
+        self._unscoped = scope == [None, None]
         # An unscoped forced run starts from nothing; a scoped one keeps the
         # other records of the existing output.
-        base_empty = force and target_public_body is None and target_key is None
-        header, journalled, stale = None, [], False
+        base_empty = force and self._unscoped
+        header, journalled = None, []
+        # A partial file to set aside, and why.
+        stale_reason = None
+        output_hash = file_hash(self.output_path)
         complete = False  # output.json already holds the whole result
-        if not force and partial.exists():
-            header, journalled = read_journal(partial)
-            if header["scope"] != scope:
-                raise ValueError(
-                    f"{partial} is from an interrupted run of a different scope "
-                    f"[public_body, key]={header['scope']}. Finish that run, or "
-                    f"pass --force to discard it."
-                )
-            base_empty = header["base"] == "empty"
-            if header["input"] != input_fingerprint:
-                header, journalled, stale = None, [], True
+        if partial.exists():
+            if base_empty:
+                stale_reason = "Forced run"
+            else:
+                header, journalled = read_journal(partial)
+                if header["scope"] != scope:
+                    raise ValueError(_scope_message(partial, header["scope"]))
+                if force:
+                    header, journalled = None, []  # same scope: start again
+                else:
+                    base_empty = header["base"] == "empty"
+                    if header["input"] != input_fingerprint:
+                        header, journalled = None, []
+                        stale_reason = "Input changed since the interrupted run"
         resuming = header is not None
         self.resumed = resuming
-        output_fingerprint = fingerprint(self.output_path)
-        if header is not None and FINALIZING in journalled:
-            complete = output_fingerprint != header["output"]
+        # True if this run descends from an unscoped forced one.
+        self._forced = base_empty
+        if header is not None:
+            self._forced = self._forced or header["forced"]
+            last = journalled[-1] if journalled else {}
+            complete = output_hash is not None and last.get(FINALIZING) == output_hash
+            if not (complete or base_empty or output_hash == header["output"]):
+                raise ValueError(
+                    f"{self.output_path} has changed or gone since the interrupted "
+                    f"run recorded in {partial}. Restore it, or run --force without "
+                    f"--public-body/--doc to redo everything."
+                )
         if complete:
             base_empty = False
 
@@ -204,8 +248,9 @@ class IncrementalWriter:
             # Restore what the interrupted run evicted and took responsibility for.
             self._consumed_upstream_ids = set(header["consumed_body_ids"])
             self._restored_dirty_ids = set(header["dirty_body_ids"])
-            journal_records, late_evictions, replaced = replay(journalled, key_field)
-            self._restored_dirty_ids |= late_evictions
+            journal_records, late_evictions, replaced, dirty = replay(
+                journalled, key_field)
+            self._restored_dirty_ids |= late_evictions | dirty
             if complete:
                 journal_records = []
             else:
@@ -252,11 +297,11 @@ class IncrementalWriter:
                   f"record(s) from {partial.name}")
 
         # Nothing on disk changes until everything above has succeeded.
-        if stale:
-            os.replace(partial, partial.with_name(
-                f"{self.output_path.stem}.partial.stale.ndjson"))
-            print(f"Input changed since the interrupted run: starting again. "
-                  f"Its records are kept in {self.output_path.stem}.partial.stale.ndjson")
+        if stale_reason:
+            stale = next_stale_path(self.output_path)
+            os.replace(partial, stale)
+            print(f"{stale_reason}: starting again. The interrupted run's records "
+                  f"are kept in {stale.name}")
         errors_partial = self.output_path.parent / ERRORS_PARTIAL
         if base_empty and not resuming:
             # An unscoped forced run redoes everything: old errors go.
@@ -286,14 +331,19 @@ class IncrementalWriter:
                 "version": 1,
                 "step": step_name,
                 "input": input_fingerprint,
-                "output": output_fingerprint,
+                "output": output_hash,
                 "scope": scope,
                 "base": "empty" if base_empty else "output",
+                "forced": self._forced,
                 "evicted_body_ids": sorted(evicted),
                 "dirty_body_ids": sorted(self.dirty_body_ids | self._restored_dirty_ids),
                 "consumed_body_ids": sorted(self._consumed_upstream_ids),
                 "override_keys": sorted(self._override_keys, key=str),
             })
+        # IDs a resume would restore from the journal.
+        self._journalled_dirty = set(self._restored_dirty_ids)
+        if not (resuming and not complete):
+            self._journalled_dirty |= self.dirty_body_ids
         self._progress = Progress(sys.stderr)
         self._items_done = 0
         # Keys with records, so append() can tell the step removed them.
@@ -394,7 +444,12 @@ class IncrementalWriter:
         assert self._journal is not None
         keys = {item[self.key_field] for item in items if self.key_field in item}
         removed = sorted((keys & self._held_keys) - self.processed_keys, key=str)
-        self._journal.append(([{REPLACED: removed}] if removed else []) + items)
+        dirty = sorted(self.dirty_body_ids - self._journalled_dirty)
+        entry = {name: value for name, value in (
+            ("records", items), ("replaced", removed), ("dirty", dirty)) if value}
+        if entry:
+            self._journal.append([entry])
+        self._journalled_dirty.update(dirty)
         self.results.extend(items)
         self.processed_keys |= keys
         self._held_keys |= keys
@@ -444,8 +499,10 @@ class IncrementalWriter:
         if self.record_completed_at:
             metadata["completed_at"] = datetime.now(timezone.utc).isoformat()
         assert self._journal is not None
-        self._journal.append([FINALIZING])
-        write_json(self.output_path, {"metadata": metadata, "results": self.results})
+        text = _encode({"metadata": metadata, "results": self.results})
+        self._journal.append(
+            [{FINALIZING: hashlib.sha256(text.encode("utf-8")).hexdigest()}])
+        write_json(self.output_path, text)
         write_json(own_path, sorted(previous_own | self.dirty_body_ids | self._consumed_upstream_ids))
         up = self._upstream_dirty_path
         if self._upstream_dirty_ids and up is not None:
@@ -462,6 +519,9 @@ class IncrementalWriter:
                 f"process.py --from {self.step_name} --stop-on-error"
             )
         self._close_journals()
+        if self._forced and self._unscoped:  # everything was redone
+            for stale in stale_paths(self.output_path):
+                stale.unlink(missing_ok=True)
         self._progress.done()
         print()
         return len(self.results)
@@ -553,7 +613,7 @@ def _add_errors(step_dir, errors):
     with _errors_file_lock(errors_path):
         if partial.exists():
             journal = Journal.reopen(partial)
-            journal.append(errors)
+            journal.append([{"errors": errors}])
             journal.close()
         else:
             write_json(errors_path, _read_errors(errors_path) + errors)
