@@ -2,7 +2,8 @@
 
 Usage: uv run python scripts/pipeline_status.py [--pipeline NAME] [--json]
 
-Never imports or runs a step. Only stats output.json; reads pipeline.json,
+Never imports or runs a step. Only stats output.json and its partial file
+(present while a step is unfinished); reads pipeline.json,
 pipeline-status.json and errors.json.
 """
 from __future__ import annotations
@@ -140,6 +141,8 @@ def read_steps(repo_root: Path, pipeline_dir: Path, config: dict) -> list[StepIn
         upstream = name.startswith("/")
         if upstream:
             state = "upstream"
+        elif out.with_name("output.partial.ndjson").exists():
+            state = "partial"  # interrupted (or running now)
         elif not out.exists():
             state = "never"
         else:
@@ -179,7 +182,8 @@ def run_window(steps: list[StepInfo], from_step: str | None = None) -> list[str]
     for i, s in enumerate(steps):
         if i < start or s.state == "upstream":
             continue
-        if s.name == from_step or s.state in ("never", "stale", "always") or s.input in will_run:
+        if (s.name == from_step or s.state in ("never", "stale", "partial", "always")
+                or s.input in will_run):
             will_run.add(s.name)
     return [s.name for s in steps if s.name in will_run]
 
@@ -230,6 +234,32 @@ def suggest_commands(
     return [Command(f"{base} --to {before}", []), Command(base, paid_in, slow_in)]
 
 
+def recovery_commands(dir_name: str, steps: list[StepInfo], name: str) -> list[Command]:
+    """Finish an interrupted step without --force, so its finished items are
+    kept, then force the later steps: a forced upstream run marks nothing
+    dirty, so unforced they would skip every item and keep old results."""
+    base = f"uv run python pipelines/{dir_name}/process.py pipelines/{dir_name} --stop-on-error"
+
+    def command(flags: str, window: list[str]) -> Command:
+        in_window = set(window)
+        return Command(
+            f"{base} {flags}",
+            [s.name for s in steps if s.name in in_window and s.paid],
+            [s.name for s in steps if s.name in in_window and s.slow],
+        )
+
+    commands = [command(f"--from {name} --to {name}", [name])]
+    rest = steps_after(steps, name)
+    if rest:
+        commands.append(command(f"--from {rest[0]} --force", rest))
+    return commands
+
+
+def steps_after(steps: list[StepInfo], name: str) -> list[str]:
+    names = [s.name for s in steps]
+    return [s.name for s in steps[names.index(name) + 1:] if s.state != "upstream"]
+
+
 @dataclass
 class PipelineReport:
     dir_name: str
@@ -271,7 +301,8 @@ def build_report(repo_root: Path, pipeline_dir: Path) -> PipelineReport:
     commands: list[Command] = []
     volume = None
     note = None
-    run_start = next((s.name for s in steps if s.state in ("never", "stale")), None)
+    first = next((s for s in steps if s.state in ("never", "stale", "partial")), None)
+    run_start = first.name if first is not None else None
     code_from = next((s.name for s in steps if s.state == "code"), None)
 
     blocker = next(
@@ -280,6 +311,11 @@ def build_report(repo_root: Path, pipeline_dir: Path) -> PipelineReport:
     )
     if blocker is not None:
         status, blocked_by = "blocked", Path(blocker.name).parts[2]
+    elif first is not None and first.state == "partial":
+        status = "needs_run"
+        window = [first.name, *steps_after(steps, first.name)]
+        volume = input_volume(run_start)
+        commands = recovery_commands(dir_name, steps, first.name)
     elif run_start is not None:
         status = "needs_run"
         window = run_window(steps)

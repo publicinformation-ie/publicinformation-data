@@ -592,3 +592,13 @@ def test_to_includes_always_run_step_in_window(tmp_path):
         main()
         assert mock_run.call_count == 1
         assert "step_a" in mock_run.call_args[0][0][1]
+
+
+def test_is_stale_with_a_partial_file(tmp_path):
+    prev = tmp_path / "prev.json"
+    prev.write_text("{}")
+    step_out = tmp_path / "output.json"
+    step_out.write_text("{}")
+    (tmp_path / "output.partial.ndjson").write_text("{}\n")
+    assert is_stale(step_out, prev_out=prev) is True
+    assert is_stale(step_out, prev_out=None) is True

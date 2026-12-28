@@ -5,9 +5,12 @@ import subprocess
 import sys
 from pathlib import Path
 
+from lib.step_journal import partial_path
+
 
 def is_stale(step_out, prev_out):
-    if not step_out.exists():
+    # A partial file means an interrupted run: never "up to date".
+    if not step_out.exists() or partial_path(step_out).exists():
         return True
     if prev_out is not None and prev_out.exists():
         return prev_out.stat().st_mtime > step_out.stat().st_mtime

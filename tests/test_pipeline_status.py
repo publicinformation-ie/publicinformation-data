@@ -490,3 +490,56 @@ def test_load_config_rejects_bad_slow_steps(tmp_path, slow):
     p = make_pipeline(tmp_path, "x_pipeline", {"steps": ["a"], "slow_steps": slow})
     with pytest.raises(PipelineDataError):
         load_config(p)
+
+
+# ---------- interrupted steps ----------
+
+def interrupt(p: Path, name: str) -> None:
+    d = step_dir(p, name)
+    d.mkdir(parents=True, exist_ok=True)
+    (d / "output.partial.ndjson").write_text("{}\n")
+
+
+def test_partial_state_beats_ok_and_never(tmp_path):
+    p = make_pipeline(tmp_path, "x_pipeline", {"steps": ["a", "b", "c"]})
+    write_output(tmp_path, step_dir(p, "a"), T0)
+    write_output(tmp_path, step_dir(p, "b"), T0 + 10)
+    interrupt(p, "b")
+    interrupt(p, "c")
+    assert [s.state for s in states(tmp_path, p)] == ["ok", "partial", "partial"]
+
+
+def test_partial_step_is_finished_first_then_the_rest_forced(tmp_path, capsys):
+    p = build(
+        tmp_path, list("abcd"),
+        {"a": T0, "b": T0 + 10, "c": T0 + 20, "d": T0 + 30},
+        paid_steps={"b": ["llm"], "d": ["apify"]},
+    )
+    interrupt(p, "b")
+    r = build_report(tmp_path, p)
+    assert r.status == "needs_run"
+    assert r.run_start == "b"
+    assert r.window == ["b", "c", "d"]
+    assert r.commands == [
+        Command(BASE + " --from b --to b", ["b"]),
+        Command(BASE + " --from c --force", ["d"]),
+    ]
+    main(["--pipeline", "x"], repo_root=tmp_path)
+    out = capsys.readouterr().out
+    assert "--from b --to b  # PAID: b (llm)" in out
+    assert "--from c --force  # PAID: d (apify)" in out
+
+
+def test_partial_last_step_has_one_command(tmp_path):
+    p = build(tmp_path, list("ab"), {"a": T0, "b": T0 + 10})
+    interrupt(p, "b")
+    assert build_report(tmp_path, p).commands == [Command(BASE + " --from b --to b", [])]
+
+
+def test_never_run_step_before_a_partial_one_runs_from_there(tmp_path):
+    p = build(tmp_path, list("abc"), {"b": T0 + 10, "c": T0 + 20})
+    interrupt(p, "c")
+    r = build_report(tmp_path, p)
+    assert r.run_start == "a"
+    assert r.window == ["a", "b", "c"]
+    assert r.commands == [Command(BASE, [])]
