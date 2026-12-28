@@ -141,3 +141,13 @@ def test_departments_register_is_complete():
     for r in rows:
         # gov.ie paths keep older names for some departments, so not the slug.
         assert r["page_url"].startswith("https://www.gov.ie/en/department-of-")
+
+
+def test_one_holder_with_two_posts_gives_two_roles():
+    second = ROLE_URL.replace("banking-division", "legal")
+    card = bio("Test Person", "Principal Officer, Banking").replace(
+        "</a></div></div></div>",
+        f'</a><br/><a href="{second}">Principal Officer, Legal</a></div></div></div>')
+    c = capture_department_page(page("<h2>Banking</h2>" + card), URL, "2026-12-28")
+    assert [(b["title"], b["role_url"]) for b in c["blocks"] if b["kind"] == "role"] == [
+        ("Principal Officer, Banking", ROLE_URL), ("Principal Officer, Legal", second)]

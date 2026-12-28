@@ -1,0 +1,29 @@
+[
+  {
+    "role_url": "https://www.gov.ie/en/department-of-agriculture-food-and-the-marine/roles/chief-financial-officer/",
+    "title": "Chief Financial Officer",
+    "source_updated": "2023-03-01",
+    "retrieved": "2026-12-28",
+    "html_sha256": "e7508cc26618e0c32ce463cc68c26f3916e093ab06ed20d9f82f064efaa1854f",
+    "sentences": [],
+    "held_back": []
+  },
+  {
+    "role_url": "https://www.gov.ie/en/department-of-agriculture-food-and-the-marine/roles/principal-officer-horse-and-greyhound-racing-teagasc/",
+    "title": "Principal Officer: Horse and Greyhound Racing, Teagasc",
+    "source_updated": "2025-12-18",
+    "retrieved": "2026-12-28",
+    "html_sha256": "ac8310555945d300238b6f4c3d1c66f1eb0c1b9d1c77b811f902f244bd6ee249",
+    "sentences": [],
+    "held_back": []
+  },
+  {
+    "role_url": "https://www.gov.ie/en/department-of-agriculture-food-and-the-marine/roles/principal-officer-tams-pillar-ii-governance-and-audits/",
+    "title": "Principal Officer TAMS, Pillar II Governance and Audits",
+    "source_updated": "2025-12-18",
+    "retrieved": "2026-12-28",
+    "html_sha256": "783187ce4c8e5bf05c139536cf8a3d9bcfdde32484b13dc7ae475d618ee69d97",
+    "sentences": [],
+    "held_back": []
+  }
+]

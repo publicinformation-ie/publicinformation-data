@@ -104,16 +104,15 @@ def capture_department_page(html: str, page_url: str, retrieved: str) -> dict:
         classes = element.get("class") or []
         if "bio-block-container" in classes:
             role = element.select_one(".bio-block-role")
-            link = role.find("a", href=True) if role else None
-            if link is None or not _text(link):
+            posted = [(_text(a), urljoin(SITE, a["href"])) for a in role.find_all("a", href=True)] if role else []
+            posted = [(title, url) for title, url in posted if title]
+            if not posted:
                 held_back.append({"reason": "no_role_title", "role_url": None})
-                continue
-            url = urljoin(SITE, link["href"])
-            title = _text(link)
-            if _names_official(title, names):
-                held_back.append({"reason": "names_official", "role_url": url})
-            else:
-                blocks.append({"kind": "role", "title": title, "role_url": url})
+            for title, url in posted:  # one holder can have several posts
+                if _names_official(title, names):
+                    held_back.append({"reason": "names_official", "role_url": url})
+                else:
+                    blocks.append({"kind": "role", "title": title, "role_url": url})
             continue
         if element.find_parent(class_="bio-block-container"):
             continue

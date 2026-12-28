@@ -1,4 +1,170 @@
 {
-  "roles": {},
-  "units": {}
+  "roles": {
+    "https://www.gov.ie/en/department-of-agriculture-food-and-the-marine/roles/director/|Director": {
+      "exclude": "a post; the page names no unit for it"
+    },
+    "https://www.gov.ie/en/department-of-culture-communications-and-sport/roles/counsellor-po-eu-permanent-representation-culture-telecoms-postal-media-and-sport/|Counsellor (PO EU Permanent Representation) - Culture, Telecoms, Postal, Media and Sport": {
+      "unit_name": "Culture, Telecoms, Postal, Media and Sport (EU Permanent Representation)",
+      "parent": "Corporate Affairs"
+    },
+    "https://www.gov.ie/en/department-of-education/roles/acting-evaluation-support-and-research-unit/|(Acting) Assistant Chief Inspector": {
+      "exclude": "a post; the page names no unit for it"
+    },
+    "https://www.gov.ie/en/department-of-education/roles/assistant-chief-inspector-education-inspectorate/|Assistant Chief Inspector": {
+      "exclude": "a post; the page names no unit for it"
+    },
+    "https://www.gov.ie/en/department-of-education/roles/chief-quality-officer/|Chief Quality Officer": {
+      "exclude": "a post; the page names no unit for it"
+    },
+    "https://www.gov.ie/en/department-of-education/roles/deputy-chief-inspector-education-inspectorate-2/|Deputy Chief Inspector": {
+      "exclude": "a post; the page names no unit for it"
+    },
+    "https://www.gov.ie/en/department-of-education/roles/principal-officer-corporate-services/|Principal Officer, Corporate Services": {
+      "unit_name": "Corporate Services (Finance, Corporate Services, Communications and Parents and Learners)",
+      "parent": "Finance, Corporate Services, Communications and Parents and Learners"
+    },
+    "https://www.gov.ie/en/department-of-education/roles/special-education-forward-planning-and-special-schools/|Special Education, Forward Planning and Special Schools": {
+      "unit_name": "Special Education, Forward Planning and Special Schools",
+      "parent": "Special Education, NEPS, Residential Institutions and Commission of Investigation"
+    },
+    "https://www.gov.ie/en/department-of-education/roles/special-education-operations-governance-and-litigation/|Special Education Operations, Governance and Litigation": {
+      "unit_name": "Special Education Operations, Governance and Litigation",
+      "parent": "Special Education, NEPS, Residential Institutions and Commission of Investigation"
+    },
+    "https://www.gov.ie/en/department-of-education/roles/special-education-sna-workforce-development-unit/|Special Education SNA Workforce Development Unit": {
+      "unit_name": "Special Education SNA Workforce Development Unit",
+      "parent": "Special Education, NEPS, Residential Institutions and Commission of Investigation"
+    },
+    "https://www.gov.ie/en/department-of-enterprise-tourism-and-employment/roles/legal-services-directorate-workplace-relations-commission/|Legal Services Directorate, Workplace Relations Commission": {
+      "unit_name": "Legal Services Directorate",
+      "parent": "Workplace Relations Commission"
+    },
+    "https://www.gov.ie/en/department-of-foreign-affairs/roles/counsellor/|Counsellor": {
+      "exclude": "a post; the page names no unit for it"
+    },
+    "https://www.gov.ie/en/department-of-further-and-higher-education-research-innovation-and-science/roles/chief-operating-officer/|Chief Operating Officer": {
+      "exclude": "a post; the page names no unit for it"
+    },
+    "https://www.gov.ie/en/department-of-health/roles/chief-bioethics-officer/|Health Ethics Officer": {
+      "exclude": "a post; the page names no unit for it"
+    },
+    "https://www.gov.ie/en/department-of-health/roles/chief-dental-officer/|Chief Dental Officer": {
+      "exclude": "a post; the page names no unit for it"
+    },
+    "https://www.gov.ie/en/department-of-health/roles/deputy-chief-medical-officer-3/|Deputy Chief Medical Officer": {
+      "exclude": "a post; the page names no unit for it"
+    },
+    "https://www.gov.ie/en/department-of-health/roles/deputy-chief-medical-officer-4/|Deputy Chief Medical Officer": {
+      "exclude": "a post; the page names no unit for it"
+    },
+    "https://www.gov.ie/en/department-of-justice-home-affairs-and-migration/roles/corporate-affairs/|Corporate Affairs": {
+      "unit_name": "Corporate Affairs",
+      "parent": "The Probation Service"
+    },
+    "https://www.gov.ie/en/department-of-justice-home-affairs-and-migration/roles/director-of-corporate-services/|Director of Corporate Services": {
+      "unit_name": "Corporate Services (Forensic Science Ireland)",
+      "parent": "Forensic Science Ireland"
+    },
+    "https://www.gov.ie/en/department-of-justice-home-affairs-and-migration/roles/executive-clinical-lead-acting/|Executive Clinical Lead (acting)": {
+      "exclude": "a post; the page names no unit for it"
+    },
+    "https://www.gov.ie/en/department-of-justice-home-affairs-and-migration/roles/principal-officer-corporate-services-directorate-3/|Principal Officer, Corporate Services": {
+      "unit_name": "Corporate Services (Irish Prison Service)",
+      "parent": "Irish Prison Service"
+    },
+    "https://www.gov.ie/en/department-of-social-protection/roles/child-benefit-and-family-care-payments-mat-patparentaldcacarerstb/|Child Benefit and Family Care Payments (Mat/ Pat/Parental/DCA/Carers/TB)": {
+      "unit_name": "Child Benefit and Family Care Payments (Mat/ Pat/Parental/DCA/Carers/TB)",
+      "parent": "Jobseeker and Employment Services"
+    },
+    "https://www.gov.ie/en/department-of-social-protection/roles/crs-modernisation-and-reporting/|CRS Modernisation and Reporting": {
+      "unit_name": "CRS Modernisation and Reporting",
+      "parent": "Information Services"
+    },
+    "https://www.gov.ie/en/department-of-social-protection/roles/data-analytics-research-development/|Data Analytics Research & Development": {
+      "unit_name": "Data Analytics Research & Development",
+      "parent": "Budget and Finance"
+    },
+    "https://www.gov.ie/en/department-of-social-protection/roles/disability-payments-policy-incl-ib-and-oib/|Disability Payments Policy incl IB and OIB": {
+      "unit_name": "Disability Payments Policy incl IB and OIB",
+      "parent": "Pensions, Disability and Caring"
+    },
+    "https://www.gov.ie/en/department-of-social-protection/roles/eu/|EU": {
+      "unit_name": "EU",
+      "parent": "International"
+    },
+    "https://www.gov.ie/en/department-of-social-protection/roles/financial-management-shared-services/|Financial Management Shared Services": {
+      "unit_name": "Financial Management Shared Services",
+      "parent": "Budget and Finance"
+    },
+    "https://www.gov.ie/en/department-of-social-protection/roles/information-and-cyber-security-unit/|Information and Cyber Security Unit": {
+      "unit_name": "Information and Cyber Security Unit",
+      "parent": "Information Services"
+    },
+    "https://www.gov.ie/en/department-of-social-protection/roles/is-infrastructure-operations/|IS Infrastructure & Operations": {
+      "unit_name": "IS Infrastructure & Operations",
+      "parent": "Information Services"
+    },
+    "https://www.gov.ie/en/department-of-social-protection/roles/it-operations-governance-and-business-modernisation/|IT Operations, Governance and Business Modernisation": {
+      "unit_name": "IT Operations, Governance and Business Modernisation",
+      "parent": "Information Services"
+    },
+    "https://www.gov.ie/en/department-of-social-protection/roles/labour-market-and-employment-services-policy/|Labour Market and Employment Services Policy": {
+      "unit_name": "Labour Market and Employment Services Policy",
+      "parent": "Jobseeker and Employment Services"
+    },
+    "https://www.gov.ie/en/department-of-social-protection/roles/legislationplanning-sec-foiministers-office/|Legislation/Planning Sec/ FOI/Minister’s Office": {
+      "unit_name": "Legislation/Planning Sec/ FOI/Minister’s Office",
+      "parent": "Budget and Finance"
+    },
+    "https://www.gov.ie/en/department-of-social-protection/roles/npt/|NPT/NICC": {
+      "unit_name": "NPT/NICC",
+      "parent": "Regions"
+    },
+    "https://www.gov.ie/en/department-of-social-protection/roles/org-development-and-design-odd/|Org Development and Design (ODD)": {
+      "unit_name": "Org Development and Design (ODD)",
+      "parent": "Human Resources"
+    },
+    "https://www.gov.ie/en/department-of-social-protection/roles/short-term-schemes/|Short Term Schemes": {
+      "unit_name": "Short Term Schemes",
+      "parent": "Information Services"
+    },
+    "https://www.gov.ie/en/department-of-social-protection/roles/social-welfare-policy-social-inclusion/|Social Welfare Policy / Social Inclusion": {
+      "unit_name": "Social Welfare Policy / Social Inclusion",
+      "parent": "Budget and Finance"
+    },
+    "https://www.gov.ie/en/department-of-social-protection/roles/stats-and-business-intelligence/|Stats and Business Intelligence": {
+      "unit_name": "Stats and Business Intelligence",
+      "parent": "Budget and Finance"
+    },
+    "https://www.gov.ie/en/department-of-social-protection/roles/work-force-planning/|Work Force Planning": {
+      "unit_name": "Work Force Planning",
+      "parent": "Human Resources"
+    }
+  },
+  "units": {
+    "1203/eu-and-international-division": {
+      "rename": "EU and International Division"
+    },
+    "1204/ireland-united-kingdom-and-americas-division": {
+      "rename": "Ireland, United Kingdom and Americas Division"
+    },
+    "1201/neps-national-educational-psychological-service": {
+      "rename": "NEPS, National Educational Psychological Service"
+    },
+    "1208/the-probation-service": {
+      "rename": "Probation Service"
+    },
+    "1203/tax-division": {
+      "multi_parent_confirmed": true
+    },
+    "1203/strategic-economic-development-division": {
+      "multi_parent_confirmed": true
+    },
+    "1208/governance-division": {
+      "multi_parent_confirmed": true
+    },
+    "1208/research-and-data-analytics": {
+      "multi_parent_confirmed": true
+    }
+  }
 }

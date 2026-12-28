@@ -1,0 +1,22 @@
+[
+  {
+    "role_url": "https://www.gov.ie/en/department-of-defence/roles/assistant-secretary-of-emergency-operations-and-infrastructure-oversight/",
+    "title": "Assistant Secretary in Emergency, Operations and Infrastructure Oversight",
+    "source_updated": "2026-10-21",
+    "retrieved": "2026-12-28",
+    "html_sha256": "248c008bd8b17072bf983047da805a87851062e72871bb2031f518392d051a87",
+    "sentences": [],
+    "held_back": []
+  },
+  {
+    "role_url": "https://www.gov.ie/en/department-of-defence/roles/principal-officer-external-oversight-body/",
+    "title": "Principal Officer, External Oversight Body",
+    "source_updated": "2025-04-12",
+    "retrieved": "2026-12-28",
+    "html_sha256": "0ff5b7b3a00830bd27ea74b295af7bfc69ce4338a3c4a409328d67ed811d1997",
+    "sentences": [
+      "External Oversight Body Information"
+    ],
+    "held_back": []
+  }
+]

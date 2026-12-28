@@ -255,6 +255,11 @@
       "role_url": "https://www.gov.ie/en/department-of-social-protection/roles/principal-officer-disability-and-carers-policy/"
     },
     {
+      "kind": "role",
+      "title": "Disability Payments Policy incl IB and OIB",
+      "role_url": "https://www.gov.ie/en/department-of-social-protection/roles/disability-payments-policy-incl-ib-and-oib/"
+    },
+    {
       "kind": "heading",
       "level": 2,
       "text": "Assistant Secretary, International"

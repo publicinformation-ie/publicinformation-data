@@ -23,9 +23,14 @@ _REMIT_SUBJECT = re.compile(r"\b(?:state bod(?:y|ies)|state boards?|agenc(?:y|ie
 _STRENGTH = {"names": 0, "oversees": 1, "same_as": 2}
 
 
+def _quotes(text):
+    """Pages and the body register differ in apostrophe style."""
+    return text.replace("\u2019", "'")
+
+
 def _plain(name):
     """A body or unit name without a leading 'The' or bracketed suffix."""
-    text = " ".join(re.sub(r"\([^)]*\)", " ", name).split())
+    text = " ".join(re.sub(r"\([^)]*\)", " ", _quotes(name)).split())
     return text[4:] if text.lower().startswith("the ") else text
 
 
@@ -50,7 +55,7 @@ def _mentions(text, matchers):
     """[(name, ids)] found in text; a name inside a longer match is not counted."""
     found, taken = [], []
     for pattern, name, ids in matchers:
-        for match in pattern.finditer(text):
+        for match in pattern.finditer(_quotes(text)):
             start, end = match.span()
             if any(start < e and s < end for s, e in taken):
                 continue

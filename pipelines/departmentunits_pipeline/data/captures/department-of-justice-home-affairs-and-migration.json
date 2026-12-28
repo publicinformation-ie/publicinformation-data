@@ -25,12 +25,22 @@
       "role_url": "https://www.gov.ie/en/department-of-justice-home-affairs-and-migration/roles/deputy-secretary-civil-justice/"
     },
     {
+      "kind": "role",
+      "title": "Head of European Affairs",
+      "role_url": "https://www.gov.ie/en/department-of-justice-home-affairs-and-migration/roles/head-of-european-affairs/"
+    },
+    {
       "kind": "direct_reports"
     },
     {
       "kind": "role",
       "title": "Head of Legislation for Civil Justice",
       "role_url": "https://www.gov.ie/en/department-of-justice-home-affairs-and-migration/roles/head-of-legislation-for-civil-justice/"
+    },
+    {
+      "kind": "role",
+      "title": "Head of Policy for Civil Justice",
+      "role_url": "https://www.gov.ie/en/department-of-justice-home-affairs-and-migration/roles/head-of-policy-for-civil-justice/"
     },
     {
       "kind": "role",
@@ -194,6 +204,11 @@
     },
     {
       "kind": "role",
+      "title": "Principal Officer, International Protection Office",
+      "role_url": "https://www.gov.ie/en/department-of-justice-home-affairs-and-migration/roles/principal-officer-international-protection-office-3/"
+    },
+    {
+      "kind": "role",
       "title": "Head of International Protection and Integration",
       "role_url": "https://www.gov.ie/en/department-of-justice-home-affairs-and-migration/roles/head-of-international-protection-and-integration/"
     },
@@ -236,6 +251,11 @@
       "kind": "role",
       "title": "Principal Officer, Ukraine Transit Centre Operations, Contracts & Future Planning",
       "role_url": "https://www.gov.ie/en/department-of-justice-home-affairs-and-migration/roles/principal-officer-ukraine-transit-centre-operations-contracts-future-planning/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Financial Oversight & P2P Operations",
+      "role_url": "https://www.gov.ie/en/department-of-justice-home-affairs-and-migration/roles/principal-officer-ukraine-finance-cost-recovery/"
     },
     {
       "kind": "role",
@@ -470,6 +490,11 @@
       "role_url": "https://www.gov.ie/en/department-of-justice-home-affairs-and-migration/roles/deputy-secretary-civil-justice/"
     },
     {
+      "kind": "role",
+      "title": "Head of European Affairs",
+      "role_url": "https://www.gov.ie/en/department-of-justice-home-affairs-and-migration/roles/head-of-european-affairs/"
+    },
+    {
       "kind": "direct_reports"
     },
     {
@@ -529,6 +554,11 @@
       "kind": "role",
       "title": "Principal Officer, Firearms and Explosives Licensing",
       "role_url": "https://www.gov.ie/en/department-of-justice-home-affairs-and-migration/roles/principal-officer-firearms-and-explosives-licensing/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Criminal Legal Aid",
+      "role_url": "https://www.gov.ie/en/department-of-justice-home-affairs-and-migration/roles/principal-officer-legal-aid/"
     },
     {
       "kind": "role",
@@ -814,6 +844,11 @@
       "kind": "role",
       "title": "Principal Officer, Legal and Professional Standards Unit",
       "role_url": "https://www.gov.ie/en/department-of-justice-home-affairs-and-migration/roles/principal-officer-legal-and-professional-standards-unit-2/"
+    },
+    {
+      "kind": "role",
+      "title": "Principal Officer, Corporate Services",
+      "role_url": "https://www.gov.ie/en/department-of-justice-home-affairs-and-migration/roles/principal-officer-corporate-services-directorate-3/"
     },
     {
       "kind": "role",

@@ -78,3 +78,9 @@ def test_ambiguous_name_is_an_error_not_a_proposal(short, bodies):
     name = "EPA Liaison" if short else "Pobal Liaison"
     p, errors = propose([unit(name)], bodies, short, {})
     assert p == [] and [e["error_type"] for e in errors] == ["ambiguous_short_name"]
+
+
+def test_apostrophe_style_does_not_hide_a_body():
+    bodies = BODIES + [body(20, "Ombudsman for Children’s Office", 1)]
+    p, _ = propose([unit("Ombudsman for Children's Office Liaison")], bodies, SHORT, {})
+    assert links(p) == [(20, "names")]

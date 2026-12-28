@@ -1,0 +1,74 @@
+[
+  {
+    "role_url": "https://www.gov.ie/en/department-of-education/roles/principal-officer-etb-financialadministrative-personnel/",
+    "title": "Principal Officer, ETB Finance and Governance",
+    "source_updated": "2026-02-24",
+    "retrieved": "2026-12-28",
+    "html_sha256": "bdfcb682bdb7b15a604f33e846c0b1bca2844ec7c5f82c04378db9d0042e8815",
+    "sentences": [],
+    "held_back": []
+  },
+  {
+    "role_url": "https://www.gov.ie/en/department-of-education/roles/principal-officer-governance-and-risk/",
+    "title": "Principal Officer, Sectoral Governance and Risk",
+    "source_updated": "2026-02-24",
+    "retrieved": "2026-12-28",
+    "html_sha256": "e98faacf2f5f61d347d3b6f86f477912b5411eda3948e2d92eef791795e731b3",
+    "sentences": [],
+    "held_back": []
+  },
+  {
+    "role_url": "https://www.gov.ie/en/department-of-education/roles/principal-officer-initial-teacher-education-and-teaching-council/",
+    "title": "Principal Officer, Initial Teacher Education and Teaching Council",
+    "source_updated": "2026-10-12",
+    "retrieved": "2026-12-28",
+    "html_sha256": "97d8cd29b180ba0f28b58cfcd52f478830bf5252ef15b4e344f56e8405ad7170",
+    "sentences": [],
+    "held_back": []
+  },
+  {
+    "role_url": "https://www.gov.ie/en/department-of-education/roles/principal-officer-school-transport-governance-and-reform/",
+    "title": "Principal Officer, School Transport Governance and Reform",
+    "source_updated": "2026-01-29",
+    "retrieved": "2026-12-28",
+    "html_sha256": "b5669f447c33b9c44065be3e1c7aba9b7614a3cfdecf4d0346bc43eeee261fcf",
+    "sentences": [],
+    "held_back": []
+  },
+  {
+    "role_url": "https://www.gov.ie/en/department-of-education/roles/principal-officer-shared-services-implementation-unit-and-procurement/",
+    "title": "Principal Officer, Education Procurement Oversight",
+    "source_updated": "2026-10-12",
+    "retrieved": "2026-12-28",
+    "html_sha256": "67ae92ede8ab8738af7250e3a4ea9ccca96822d07374c8362162e399da30a515",
+    "sentences": [],
+    "held_back": []
+  },
+  {
+    "role_url": "https://www.gov.ie/en/department-of-education/roles/principal-officer-teacher-allocations-and-school-governance-policy-unit/",
+    "title": "Principal Officer, School Governance",
+    "source_updated": "2026-02-24",
+    "retrieved": "2026-12-28",
+    "html_sha256": "f4138f281b6bb9236698d7dcf12b3ff54e7f3d2f624d56b4d9e75ed0a7f6cd96",
+    "sentences": [],
+    "held_back": []
+  },
+  {
+    "role_url": "https://www.gov.ie/en/department-of-education/roles/principal-officer-youth-operations-finance-and-governance/",
+    "title": "Principal Officer, Youth Operations, Finance and Governance",
+    "source_updated": "2026-02-24",
+    "retrieved": "2026-12-28",
+    "html_sha256": "d4813c34037d4f3165c215965b2c08a9d5c0f12d60e0f9d1a8dde5e435f0408f",
+    "sentences": [],
+    "held_back": []
+  },
+  {
+    "role_url": "https://www.gov.ie/en/department-of-education/roles/special-education-operations-governance-and-litigation/",
+    "title": "Special Education Operations, Governance and Litigation",
+    "source_updated": "2025-04-12",
+    "retrieved": "2026-12-28",
+    "html_sha256": "87dba3326254d1ad11a835c4a90241b4e191f352985f665eb7d1a73748a9cc9a",
+    "sentences": [],
+    "held_back": []
+  }
+]

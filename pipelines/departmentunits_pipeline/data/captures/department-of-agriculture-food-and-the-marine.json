@@ -479,6 +479,11 @@
       "role_url": "https://www.gov.ie/en/department-of-agriculture-food-and-the-marine/roles/head-of-legislation-one-health/"
     },
     {
+      "kind": "role",
+      "title": "Head of Laboratories, One Health",
+      "role_url": "https://www.gov.ie/en/department-of-agriculture-food-and-the-marine/roles/head-of-laboratories-one-health/"
+    },
+    {
       "kind": "direct_reports"
     },
     {

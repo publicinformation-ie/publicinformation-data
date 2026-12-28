@@ -1,0 +1,29 @@
+[
+  {
+    "role_url": "https://www.gov.ie/en/department-of-enterprise-tourism-and-employment/roles/controller-of-intellectual-property-intellectual-property-office-of-ireland/",
+    "title": "Controller of Intellectual Property, Intellectual Property Office of Ireland",
+    "source_updated": "2023-04-12",
+    "retrieved": "2026-12-28",
+    "html_sha256": "c2146c805bd449746bad79028763f062fe58436404ed18ebbdf82d581fecf0e2",
+    "sentences": [],
+    "held_back": []
+  },
+  {
+    "role_url": "https://www.gov.ie/en/department-of-enterprise-tourism-and-employment/roles/director-general-workplace-relations-commission/",
+    "title": "Director General, Workplace Relations Commission",
+    "source_updated": "2025-04-11",
+    "retrieved": "2026-12-28",
+    "html_sha256": "2c28b29897d9465abef8a560cda6d46226207d18ab5cabde9a8c250343394a04",
+    "sentences": [],
+    "held_back": []
+  },
+  {
+    "role_url": "https://www.gov.ie/en/department-of-enterprise-tourism-and-employment/roles/principal-officer-workplace-relations-commission-division/",
+    "title": "Principal Officer, Workplace Relations Commission",
+    "source_updated": "2025-10-22",
+    "retrieved": "2026-12-28",
+    "html_sha256": "cab09fcf8bdeeb3f1c7781837670782e729761dffb384698cc01e991cafed729",
+    "sentences": [],
+    "held_back": []
+  }
+]
