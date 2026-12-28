@@ -10,10 +10,18 @@
 
 **Spec:** `openspec/changes/append-only-step-writer/design.md`
 
+## Changes after review
+
+`design.md` is current. Where the tasks below differ from it, the review replaced them: one
+journal line per append (`{"records", "replaced", "dirty"}`), sha256 content fingerprints
+instead of size and modified time, the scope rules for `--force`, error types only in
+progress output, and recovery commands built from the partial file's header. Tests:
+`test_writer_crash_safety.py` and the seeded `test_writer_random_crashes.py`.
+
 ## Global Constraints
 
 - Final `output.json` and `errors.json`: same path, structure, indent and record order as today.
-- Partial names: `<output stem>.partial.ndjson`, `errors.partial.ndjson`; stale copy `<output stem>.partial.stale.ndjson`. All gitignored.
+- Partial names: `<output stem>.partial.ndjson`, `errors.partial.ndjson`; stale copies `<output stem>.partial.stale-<n>.ndjson`. All gitignored.
 - No new dependencies. No network or paid step is run for this work.
 - Existing tests may gain a `finalize()` call or an `input_path`; their expected values do not change.
 - Work only in this worktree; the main checkout is in use by another session.

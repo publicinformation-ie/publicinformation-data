@@ -4,7 +4,9 @@ from pathlib import Path
 
 import pytest
 
+from lib.file_utils import IncrementalWriter
 from scripts.pipeline_status import (
+    interrupted_run,
     Command,
     PipelineReport,
     main,
@@ -585,3 +587,14 @@ def test_unreadable_partial_header_suggests_nothing(tmp_path, capsys, first_line
     assert "unreadable" in r.note and "b" in r.note
     main([], repo_root=tmp_path)
     assert "unreadable" in capsys.readouterr().out
+
+
+@pytest.mark.parametrize("kwargs,expected", [
+    ({}, ("", False)),
+    ({"force": True}, ("", True)),
+    ({"force": True, "target_public_body": 42}, (" --public-body 42", False)),
+    ({"force": True, "target_key": "a-plan.2026"}, (" --doc a-plan.2026", False)),
+])
+def test_interrupted_run_reads_the_writers_own_header(tmp_path, kwargs, expected):
+    IncrementalWriter(tmp_path / "output.json", "s", **kwargs)
+    assert interrupted_run(tmp_path / "output.json") == expected

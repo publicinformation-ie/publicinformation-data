@@ -117,27 +117,28 @@ PYTHONPATH=".:../../src" python steps/<step>/process.py \
 
 ## Interrupted runs and resuming
 
-While a step runs, its folder holds `output.partial.ndjson` (one line per record) and `errors.partial.ndjson`; `normalize_disclosure_cells` also has `changes.partial.ndjson`. `output.json` is written once, at the end. The partial files are gitignored and can hold unredacted source text. To watch a step:
+While a step runs, its folder holds `output.partial.ndjson` (one line per append) and `errors.partial.ndjson`; `normalize_disclosure_cells` also has `changes.partial.ndjson`. `output.json` is written once, at the end. The partial files are gitignored and can hold unredacted source text. To watch a step:
 
 ```bash
 tail -f steps/<step>/errors.partial.ndjson
 ```
 
-The step also prints one progress line (items done, errors so far) and the first few errors of each type, without their context, to stderr.
+The step also prints one progress line (items done, errors so far) to stderr, and each error type once. Messages and context are not printed: they can quote source text.
 
-**Recovering.** A step with a partial file is never "up to date", and `scripts/pipeline_status.py` shows it as `partial`. Finish it without `--force`, then force the later steps:
+**Recovering.** A step with a partial file is never "up to date", and `scripts/pipeline_status.py` shows it as `partial` and prints the commands. Finish the step without `--force`, then run the later ones:
 
 ```bash
 uv run python process.py --from <step> --to <step> --stop-on-error
-uv run python process.py --from <next step> --force --stop-on-error   # omit if <step> is last
+uv run python process.py --from <next step> --stop-on-error   # omit if <step> is last
 ```
 
-Do not run straight through without `--force`: a forced upstream run marks nothing dirty, so later steps would treat every item as done and keep old results. Check for paid steps before the second command.
+Add the interrupted run's `--public-body` or `--doc` to both. Add `--force` to the second command if the interrupted run was an unscoped forced one (it marks nothing dirty, so later steps would keep old results), and always with `--doc`. Check for paid steps first.
 
 - Resuming keeps items finished by the old code. After fixing a bug that affects finished items, use `--force`.
-- `--force` discards a partial file, including paid results in it.
-- If the input has changed, the step starts again and keeps the old file as `output.partial.stale.ndjson`.
-- A partial file from a `--public-body` or `--doc` run must be finished with the same scope, or discarded with `--force`.
+- `--force` starts again, losing the partial file's progress, including paid results. An unscoped one sets the file aside as `output.partial.stale-<n>.ndjson` until it finishes successfully. A scoped one is refused if the partial file has another scope.
+- If the input content has changed, the step starts again and sets the old file aside in the same way.
+- If `output.json` was changed or removed since the crash, the step stops: restore it, or use an unscoped `--force`.
+- `find_foi_pages --retry` refuses to run while that step has a partial file.
 - `errors.json` is complete after a crash or an error exit. After `SIGKILL` or `SIGTERM` the errors are still in `errors.partial.ndjson` and are added when the step is finished. A step that prunes or retries from `errors.json` can leave a stale entry until the next run.
 
 ## Python Environment

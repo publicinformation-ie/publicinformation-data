@@ -32,7 +32,7 @@ cd pipelines/foi_pipeline && uv run python process.py --force --stop-on-error
 - `--public-body <id>` scopes a run to one body; `--doc <slug>` scopes the document pipeline to one document.
 - **document_pipeline: `--doc` must be paired with `--force`** — the staleness check is mtime-based and doesn't know about per-document freshness, so a scoped run without `--force` may skip everything as "up to date".
 
-**Interrupted steps.** A step writes `output.partial.ndjson` as it runs and `output.json` once at the end. An ordinary run resumes it; `--force` discards it. After a forced run is interrupted, finish the step with `--from <step> --to <step>` (no `--force`), then run `--from <next step> --force`; `scripts/pipeline_status.py` prints both. Details: [Interrupted runs and resuming](pipelines/foi_pipeline/AGENTS.md#interrupted-runs-and-resuming).
+**Interrupted steps.** A step writes `output.partial.ndjson` as it runs and `output.json` once at the end. An ordinary run resumes it; `--force` discards it. Finish an interrupted step with `--from <step> --to <step>` (no `--force`), then run the later steps; after an unscoped forced run, or with `--doc`, force them. `scripts/pipeline_status.py` prints both commands. Details: [Interrupted runs and resuming](pipelines/foi_pipeline/AGENTS.md#interrupted-runs-and-resuming).
 
 ## Step Sequences
 

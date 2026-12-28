@@ -13,6 +13,7 @@ Use `IncrementalWriter` and always pass `input_path`, the file the step reads (`
 - Pass `target_public_body` / `target_key` if the step is scoped. An unscoped `--force` writer clears `errors.json`.
 - Log errors with `append_error` / `append_errors` as they happen, before saving the item's record, so a resume neither loses nor repeats them.
 - Call `writer.flush_errors()` before exiting on purpose without `finalize()`, and `writer.discard()` for a temporary writer.
+- An item is done once a record with its key is appended: give each item's append at least one keyed record.
 - To replace a record, remove it from `writer.results` and its key from `writer.processed_keys` before appending.
 
 See [Interrupted runs and resuming](../AGENTS.md#interrupted-runs-and-resuming).
