@@ -56,9 +56,11 @@
 
 **Interfaces, produces:** `IncrementalWriter(..., input_path=None)`; `append(items)` and `finalize() -> int` as before; new `discard() -> None`.
 
-Header: `{"version": 1, "step", "input": fingerprint, "scope": [target_public_body, target_key], "base": "empty" | "output", "evicted_body_ids": [...], "dirty_body_ids": [...]}`
+Header: `{"version": 1, "step", "input": fingerprint, "output": fingerprint, "scope": [target_public_body, target_key], "base": "empty" | "output", "evicted_body_ids", "dirty_body_ids", "consumed_body_ids", "override_keys"}`
 
-Resume state: base records (none if `"empty"`), minus evicted bodies and the target key, minus any base record whose key is in the journal, plus the journal records. Restore the dirty IDs. Do not evict again: a dirty upstream always has a new fingerprint.
+Control lines: evicted bodies (evictions after construction), replaced keys (a key with records that the step removed from `processed_keys` before appending it) and `finalizing` (just before `output.json` is written). The first two also drop journal records written before them.
+
+Resume state: base records (none if `"empty"`), minus evicted bodies, the target key and replaced keys, plus the journal records. Restore the dirty IDs. Do not evict again: a dirty upstream always has a new fingerprint. If there is a `finalizing` line and `output.json`'s fingerprint differs from the header's, load `output.json` whole, ignore the journal records and start a new journal.
 
 - [ ] **Step 1: Failing tests**
   - 100 appends call `write_json` for `output.json` once in total, and total journal bytes are under twice the records' size
@@ -77,7 +79,7 @@ Resume state: base records (none if `"empty"`), minus evicted bodies and the tar
 
 **Files:** Modify `src/lib/file_utils.py` (`append_error`, `append_errors`, `finalize`); Test `test_file_utils.py`
 
-**Rule:** if `errors.partial.ndjson` exists in the step folder, append to it under the existing lock; otherwise rewrite `errors.json` as today. The constructor creates it; `finalize()` and `discard()` fold it into `errors.json` and delete it.
+**Rule:** if `errors.partial.ndjson` exists in the step folder, append to it under the existing lock; otherwise rewrite `errors.json` as today. The constructor creates it; `finalize()` and `discard()` fold it into `errors.json` and delete it. `flush_errors()` folds and keeps both partial files; call it before a deliberate error exit (`publish_bundles` guard, `find_local_authorities`). Each open writer registers an `atexit` hook that does the same.
 
 - [ ] **Step 1: Failing tests**
   - 100 errors with an open writer: `errors.json` written once, all 100 present in order
@@ -105,7 +107,7 @@ Resume state: base records (none if `"empty"`), minus evicted bodies and the tar
 
 **Files:** Modify `src/lib/pipeline_runner.py` (`is_stale`), `scripts/pipeline_status.py` (`read_steps`); Test their existing test files
 
-- [ ] **Step 1: Failing tests:** `is_stale` is True for an output newer than its input with a partial file beside it; `read_steps` gives state `partial`, and the suggested command resumes from that step without `--force`
+- [ ] **Step 1: Failing tests:** `is_stale` is True for an output newer than its input with a partial file beside it; `read_steps` gives state `partial`, and the suggested commands are `--from <step> --to <step>` without `--force`, then `--from <next step> --force` (omitted when the partial step is last), paid steps labelled
 - [ ] **Step 2:** Run; expect failures. **Step 3:** Implement. **Step 4:** Run; expect pass
 - [ ] **Step 5:** Commit `fix(runner): never skip an interrupted step`
 

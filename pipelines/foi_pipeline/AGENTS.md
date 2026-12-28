@@ -115,6 +115,31 @@ PYTHONPATH=".:../../src" python steps/<step>/process.py \
   --force
 ```
 
+## Interrupted runs and resuming
+
+While a step runs, its folder holds `output.partial.ndjson` (one line per record) and `errors.partial.ndjson`; `normalize_disclosure_cells` also has `changes.partial.ndjson`. `output.json` is written once, at the end. The partial files are gitignored and can hold unredacted source text. To watch a step:
+
+```bash
+tail -f steps/<step>/errors.partial.ndjson
+```
+
+The step also prints one progress line (items done, errors so far) and the first few errors of each type, without their context, to stderr.
+
+**Recovering.** A step with a partial file is never "up to date", and `scripts/pipeline_status.py` shows it as `partial`. Finish it without `--force`, then force the later steps:
+
+```bash
+uv run python process.py --from <step> --to <step> --stop-on-error
+uv run python process.py --from <next step> --force --stop-on-error   # omit if <step> is last
+```
+
+Do not run straight through without `--force`: a forced upstream run marks nothing dirty, so later steps would treat every item as done and keep old results. Check for paid steps before the second command.
+
+- Resuming keeps items finished by the old code. After fixing a bug that affects finished items, use `--force`.
+- `--force` discards a partial file, including paid results in it.
+- If the input has changed, the step starts again and keeps the old file as `output.partial.stale.ndjson`.
+- A partial file from a `--public-body` or `--doc` run must be finished with the same scope, or discarded with `--force`.
+- `errors.json` is complete after a crash or an error exit. After `SIGKILL` or `SIGTERM` the errors are still in `errors.partial.ndjson` and are added when the step is finished. A step that prunes or retries from `errors.json` can leave a stale entry until the next run.
+
 ## Python Environment
 
 The project uses `uv` for dependency management. From the `foi_pipeline` directory:

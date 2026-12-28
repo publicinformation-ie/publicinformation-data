@@ -42,7 +42,10 @@ so they survive a killed process. They are not forced to disk, so a power cut ca
 the last few.
 
 **Finish.** `finalize()` writes `output.json` and `errors.json` atomically, then deletes
-the partial files.
+the partial files. It adds a `finalizing` line to the journal just before writing
+`output.json`, whose size and modified time the header recorded. If a rerun finds that line
+and the file has changed, the file is the complete result: it is loaded whole, the
+journalled records are ignored and the dirty IDs are still passed on.
 
 **Resume.** An ordinary run that finds a partial file continues it when the input file is
 unchanged (same size and modified time) and the scope is the same.
@@ -54,22 +57,42 @@ unchanged (same size and modified time) and the scope is the same.
 | Input changed | Start again; the old partial file is kept as `output.partial.stale.ndjson` |
 | Different `--public-body` or `--doc` | Stop, saying to finish the earlier run or pass `--force` |
 
+A resume starts from the previous records, minus those evicted, those of a scoped `--doc`
+and those the step had removed, plus the journalled records. A record counts as removed
+when `append()` sees a key that has records but is no longer in `processed_keys`; it writes
+a line saying so. Several steps add records page by page under one body, so journalled
+records must not replace others of the same key.
+
 If the interrupted run was forced, starting again after an input change also ignores the
 old `output.json`; otherwise its records would look already processed. A half-written last
-line is dropped; any other unreadable line stops the run.
+line is dropped; any other unreadable line stops the run. A directory given as input is not
+fingerprinted, so steps that read some other file pass that file.
 
 **Staleness.** A step with a partial file is never "up to date", in `process.py` or in
 `scripts/pipeline_status.py`, which shows it as `partial`. Until now a crashed step left a
 half-finished `output.json` that could be skipped as current.
+
+**Recovery.** A forced upstream run marks nothing dirty, so finishing a step and carrying
+on unforced would leave later steps with old results. For a `partial` step the status tool
+suggests two commands: `--from <step> --to <step>` without `--force`, then
+`--from <next step> --force`. A resume keeps items finished by the old code: after fixing a
+bug that affects them, use `--force`.
 
 **Progress.** One line on stderr with items done and errors so far: updated in place in a
 terminal, every 10 seconds otherwise. Each error prints as its type and message, up to 5
 per type per run, then a pointer to the errors file. Context is not printed.
 
 **Errors.** `append_error` and `append_errors` add lines while the step has an open partial
-file, including from worker processes, and behave as today otherwise. On an unscoped
+file, including from worker processes, and behave as today otherwise. They reach
+`errors.json` at `finalize()`, `discard()` or `flush_errors()` (for a step about to exit on
+purpose), and from an exit hook after any other exception or `sys.exit`. A killed process
+(`SIGKILL`, `SIGTERM`) leaves them in the partial file for the resume. On an unscoped
 `--force`, the writer clears old errors. Three steps never did, so their counts are
 inflated: `extract_disclosures_normalize_rows` holds 8,058 entries, 1,103 distinct.
+
+A step that reads `errors.json` mid-run does not see journalled errors, and one that prunes
+it can have a pruned error added back after a resume. Such a stale entry lasts until the
+next run; no work is skipped or lost, so nothing more is done about it.
 
 **Also included.** `normalize_disclosure_cells` stops rewriting its 12 MB `changes.json`
 per item. Header and status normalisation are cached (idea from
@@ -87,3 +110,5 @@ sides of a comparison have this change.
 - The stale partial file is kept rather than deleted, because it may hold paid results.
 - A scope mismatch stops rather than discards, for the same reason.
 - Clearing old errors on `--force`, and the 5-per-type print limit.
+- A step that accepts `--public-body` but does not pass it to its writer counts as
+  unscoped.
