@@ -45,3 +45,18 @@ class TestNormalizeHeader:
     def test_trailing_punctuation(self):
         assert normalize_header("Decision:") == "decision"
         assert normalize_header("Decision .") == "decision"
+
+
+def test_normalize_header_leaves_non_strings_unchanged():
+    cell = ["a", "b"]
+    assert normalize_header(cell) is cell
+    assert normalize_header(None) is None
+    assert normalize_header(3) == 3
+
+
+def test_canonicalize_status_returns_none_for_non_strings():
+    from lib.status_map import canonicalize_status
+    assert canonicalize_status(["Granted"]) is None
+    assert canonicalize_status({"a": 1}) is None
+    assert canonicalize_status(None) is None
+    assert canonicalize_status(3) is None
