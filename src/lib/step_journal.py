@@ -18,6 +18,10 @@ ERRORS_PARTIAL = "errors.partial.ndjson"
 # Control lines in the errors journal; every other line is an error.
 RESUMED = {"__resumed__": True}
 FOLDED = {"__folded__": True}
+# Control lines in an output journal; every other line is a record.
+EVICTED = "__evicted_body_ids__"  # bodies evicted after construction
+REPLACED = "__replaced_keys__"    # keys the step removed, then appended again
+FINALIZING = {"__finalizing__": True}  # output.json is about to be written
 
 
 def partial_path(output_path: Path) -> Path:
@@ -96,6 +100,27 @@ def read_journal(path: Path) -> tuple[dict, list[dict]]:
     if not parsed:
         raise ValueError(f"Unreadable journal {path}: line 1")
     return parsed[0], parsed[1:]
+
+
+def replay(entries: list[dict], key_field: str) -> tuple[list[dict], set, set]:
+    """(records, evicted body IDs, replaced keys) of an output journal. A
+    control line also drops the records journalled before it."""
+    records: list[dict] = []
+    bodies: set = set()
+    keys: set = set()
+    for entry in entries:
+        if EVICTED in entry:
+            gone = set(entry[EVICTED])
+            bodies |= gone
+            records = [r for r in records if r.get("public_body_id") not in gone]
+        elif REPLACED in entry:
+            gone = set(entry[REPLACED])
+            keys |= gone
+            records = [r for r in records
+                       if not (key_field in r and r[key_field] in gone)]
+        elif entry != FINALIZING:
+            records.append(entry)
+    return records, bodies, keys
 
 
 def _key(error: dict, ignore: tuple = ()) -> str:

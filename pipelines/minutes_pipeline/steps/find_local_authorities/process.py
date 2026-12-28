@@ -69,6 +69,7 @@ def process(input_data, authorities_path, writer, step_dir, verbose=False,
         print(f"Fatal: authority name '{name}' not found in CSO output", file=sys.stderr)
 
     if unmatched:
+        writer.flush_errors()
         sys.exit(1)
 
     # Replace-if-changed: a re-run (e.g. after CSO website fixes) must update

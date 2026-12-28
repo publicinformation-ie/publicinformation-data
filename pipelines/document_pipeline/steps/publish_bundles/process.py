@@ -1367,6 +1367,7 @@ def process(records, fetched_by_doc, structures_by_doc, assemble_dir,
         write_json(errors_path,
                    retained_errors(previous_errors, input_keys, replaced))
         append_errors(step_dir, guard_errors)
+        writer.flush_errors()
         raise PublishGuardError(guard_errors)
 
     documents = records
@@ -1524,6 +1525,7 @@ def process(records, fetched_by_doc, structures_by_doc, assemble_dir,
     backstop = check_index()
     if backstop:
         append_errors(step_dir, backstop)
+        writer.flush_errors()
         raise PublishGuardError(backstop)
 
     _write_index_json(writer.results, public_root, wanted, checks_by_doc or {},
