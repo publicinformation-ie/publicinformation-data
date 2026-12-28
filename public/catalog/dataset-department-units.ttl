@@ -1,0 +1,74 @@
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix vcard: <http://www.w3.org/2006/vcard/ns#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+
+<https://data.publicinformation.ie/dataset/department-units>
+    a dcat:Dataset ;
+    dct:title "Irish Government Department Units and Their Links to Public Bodies"@en ;
+    dct:description "Divisions and units listed for the 18 Irish government departments on their gov.ie Who Does What pages, and the links from units to public bodies that could be evidenced from those pages and role descriptions. A unit is part of its department; a link to a body is not ownership. 'none_found' means the sources checked show no link, not that none exists."@en ;
+    dct:publisher <https://www.publicinformation.ie/> ;
+    dct:creator <https://www.publicinformation.ie/> ;
+    dct:issued "2026-12-28"^^xsd:date ;
+    dct:modified "2026-12-28"^^xsd:date ;
+    owl:versionInfo "1.0.0" ;
+    dct:language <http://publications.europa.eu/resource/authority/language/ENG> ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcat:keyword "government departments", "organisation structure", "divisions", "oversight", "agencies", "Ireland"@en ;
+    dcat:theme <http://data.europa.eu/m8g/GOVERNMENT> ;
+    dcat:contactPoint [
+        a vcard:Organization ;
+        vcard:fn "PublicInformation.ie" ;
+        vcard:hasEmail <mailto:dave@publicinformation.ie> ;
+    ] ;
+    dct:relation <https://data.publicinformation.ie/dataset/public-bodies> ;
+
+    dcat:distribution [
+        a dcat:Distribution ;
+        dct:title "Department Units (JSON-LD, latest)"@en ;
+        dct:format <http://publications.europa.eu/resource/authority/file-type/JSON> ;
+        dcat:accessURL <https://data.publicinformation.ie/latest/department-units/department-units.jsonld> ;
+        dcat:downloadURL <https://data.publicinformation.ie/v1.0.0/department-units/department-units.jsonld> ;
+        dct:conformsTo <https://data.publicinformation.ie/schemas/department-units.schema.json> ;
+        dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+        dcat:mediaType "application/ld+json" ;
+    ] ;
+
+    dcat:distribution [
+        a dcat:Distribution ;
+        dct:title "Department Units (CSV, latest)"@en ;
+        dct:format <http://publications.europa.eu/resource/authority/file-type/CSV> ;
+        dcat:accessURL <https://data.publicinformation.ie/latest/department-units/units.csv> ;
+        dcat:downloadURL <https://data.publicinformation.ie/v1.0.0/department-units/units.csv> ;
+        dct:conformsTo <http://www.w3.org/ns/csvw> ;
+        dct:conformsTo <https://data.publicinformation.ie/v1.0.0/department-units/units.csv-metadata.json> ;
+        dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+        dcat:mediaType "text/csv" ;
+    ] ;
+
+    dcat:distribution [
+        a dcat:Distribution ;
+        dct:title "Department Unit to Public Body Links (CSV, latest)"@en ;
+        dct:format <http://publications.europa.eu/resource/authority/file-type/CSV> ;
+        dcat:accessURL <https://data.publicinformation.ie/latest/department-units/unit-body-links.csv> ;
+        dcat:downloadURL <https://data.publicinformation.ie/v1.0.0/department-units/unit-body-links.csv> ;
+        dct:conformsTo <http://www.w3.org/ns/csvw> ;
+        dct:conformsTo <https://data.publicinformation.ie/v1.0.0/department-units/unit-body-links.csv-metadata.json> ;
+        dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+        dcat:mediaType "text/csv" ;
+    ] .
+
+<https://data.publicinformation.ie/dataset/department-units>
+    prov:wasGeneratedBy [
+        a prov:Activity ;
+        prov:startedAtTime "2026-12-28T00:00:00Z"^^xsd:dateTime ;
+        prov:wasAssociatedWith [
+            a prov:Agent ;
+            prov:actedOnBehalfOf <https://www.publicinformation.ie/> ;
+            foaf:name "PublicInformation.ie Pipeline" ;
+            foaf:homepage <https://github.com/publicinformation-ie/publicinformation-data> ;
+        ] ;
+    ] .
