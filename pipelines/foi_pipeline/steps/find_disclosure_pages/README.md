@@ -4,12 +4,14 @@ Locates the FOI disclosure log page for each public body — the page that lists
 
 ## What it does
 
-For each body, tries two strategies in order:
+For each body, tries these strategies in order:
 
 1. **Domain-specific logic** (`domains.py`) — for gov.ie bodies, uses a single batched Apify `google-search-scraper` run to find disclosure log pages via search (`APIFY_TOKEN` required). Non-gov.ie domains return `None` immediately and fall through to crawl.
 2. **Crawl fallback** — fetches the FOI page, tokenizes every link's href and anchor text, and scores each candidate against a tiered vocabulary. Returns the highest-scoring link above a threshold (score ≥ 40). Tier scores: `disclosure`+`log` → 100, `foi`+`log` → 90, `foi`+`decision` → 80, `published`+`foi` → 70, `disclosure` alone → 40. Token-splitting (not substring matching) prevents false positives: `log` in `login`, `blog`, `logo`, `technology`, `geology` is never triggered. Negative tokens (`protected`, `scheme`, `form`, `login`, `guide`, `how`, `make`, etc.) immediately disqualify a link regardless of other tokens.
 
-If neither strategy finds a distinct disclosure page, the FOI page URL itself is used as the disclosure page (common when a body publishes its log directly on the FOI page).
+3. **Publication-scheme check** — `scheme` vetoes a link, but some bodies keep the log under `/publication-scheme/`. When the result so far is not high confidence, links that say "disclosure log" and were vetoed only for `scheme` are checked. One is used only if its page links files named as disclosure logs, and never if the page already chosen links log-like files. Logs published as HTML tables are not accepted. A failed check keeps the chosen page and is written to `errors.json`.
+
+If no strategy finds a distinct disclosure page, the FOI page URL itself is used as the disclosure page (common when a body publishes its log directly on the FOI page).
 
 Supports **incremental resumption** and propagates upstream `dirty_ids` to invalidate stale downstream results when a body's FOI page changes.
 
