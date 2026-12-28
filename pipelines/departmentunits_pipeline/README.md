@@ -18,7 +18,11 @@ Then reduce them to the committed, name-free JSON:
 
 Re-capturing `roles` rewrites a department's file from the pages present, so keep every
 saved page for that department. Pages not yet saved are listed in
-`openspec/changes/add-department-units-dataset/role-pages-not-saved.md`.
+[role-pages-not-saved.md](role-pages-not-saved.md).
+
+The saved pages exist only on the machine that saved them, so keep a copy outside any
+temporary worktree. gov.ie answered HTTP 405 after about 40 role pages in one batch;
+save the rest from a browser.
 
 ## Run
 
@@ -35,3 +39,17 @@ saved page for that department. Pages not yet saved are listed in
 
 A new or changed proposal shows up as `undecided_proposal` in `apply_links/errors.json`.
 A decision whose proposal has disappeared stops the run.
+
+## Open items (after release 1.0.0, 2026-12-28)
+
+- 40 role pages are not saved, so links are thin for Health, Housing, Justice, Public
+  Expenditure and Transport.
+- "Pesticides Control" is listed under both Agriculture and Justice. It is published as
+  the pages show it; the publisher has been asked.
+- Unsettled items are in `steps/resolve_units/errors.json` after a run: titles naming no
+  clear unit, and two units listed under two divisions.
+- Some similar names are kept as separate units because the pages do not settle them,
+  e.g. "Legislation" and "Legislation Division" (Justice).
+- A second round could search reviews and oversight agreements for links.
+
+Design and plan: `openspec/changes/archive/2026-12-28-add-department-units-dataset/`.

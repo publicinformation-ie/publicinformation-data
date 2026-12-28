@@ -401,3 +401,11 @@ Review aid for the Climate Action Plan legacy action curation. Reads the derived
 ```bash
 uv run python scripts/legacy_successor_candidates.py --output docs/analysis/2026-12-cap-legacy-successor-candidates.md
 ```
+
+## capture_department_units.py, transform_department_units.py, report_department_units.py
+
+The `department-units` dataset. `capture_department_units.py departments|roles --retrieved DATE`
+reduces saved gov.ie pages to committed JSON without officials' names;
+`transform_department_units.py` publishes; `report_department_units.py [--department SLUG] [--json]`
+lists each department's units, links and bodies with no unit. See
+[pipelines/departmentunits_pipeline/README.md](../pipelines/departmentunits_pipeline/README.md).
