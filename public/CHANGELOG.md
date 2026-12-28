@@ -21,6 +21,7 @@ Content change. No `owl:versionInfo` change. The dataset now holds 75,551 record
 ### Removed
 - Three rows that were not requests of their own: a repeated entry, an empty row and a loose line of text.
 - Personal details (dates of birth) that public bodies left in two published requests. The requests are still listed.
+- Names, phone numbers and an address that requesters gave in five published requests. The requests are still listed.
 
 ## [foi-disclosures 1.0.0] - 2026-12-27 (missing FOI logs)
 
