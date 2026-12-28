@@ -69,9 +69,9 @@ Reviews, annual reports and oversight agreements were not searched.
   Legislation Division (Justice) and Pensions, Disability and Caring (Social Protection).
 - Where two different units in a department had the same name, we added a label in
   brackets to tell them apart.
-- The pages themselves have mistakes we have not corrected. For example, "Pesticides
-  Control" is listed under both Agriculture and Justice with the same role page; the
-  Justice listing looks like an error.
+- We publish what each page says, even where it looks odd. For example, "Pesticides
+  Control" is listed under both Agriculture and Justice with the same role page. We
+  have raised this with the publisher.
 - Only the 18 departments are covered, not other offices with "Who Does What" pages.
 
 No officials' names, photographs or biography links are published.
