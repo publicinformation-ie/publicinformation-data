@@ -497,7 +497,8 @@ def test_load_config_rejects_bad_slow_steps(tmp_path, slow):
 def interrupt(p: Path, name: str) -> None:
     d = step_dir(p, name)
     d.mkdir(parents=True, exist_ok=True)
-    (d / "output.partial.ndjson").write_text("{}\n")
+    (d / "output.partial.ndjson").write_text(
+        '{"scope": [null, null], "base": "empty", "forced": true}\n')
 
 
 def test_partial_state_beats_ok_and_never(tmp_path):
@@ -544,3 +545,43 @@ def test_partial_step_takes_priority_over_an_earlier_one(tmp_path):
     assert r.run_start == "c"
     assert r.window == ["c"]
     assert r.commands == [Command(BASE + " --from c --to c", [])]
+
+
+def header(p: Path, name: str, scope, base="output", forced=False) -> None:
+    d = step_dir(p, name)
+    d.mkdir(parents=True, exist_ok=True)
+    (d / "output.partial.ndjson").write_text(json.dumps(
+        {"version": 1, "scope": scope, "base": base, "forced": forced}) + "\nnot read\n")
+
+
+def recovery(tmp_path, scope, **kwargs):
+    p = build(tmp_path, list("abc"), {"a": T0, "b": T0 + 10, "c": T0 + 20},
+              paid_steps={"c": ["llm"]})
+    header(p, "b", scope, **kwargs)
+    return [(c.command.removeprefix(BASE), c.paid_steps)
+            for c in build_report(tmp_path, p).commands]
+
+
+@pytest.mark.parametrize("scope,kwargs,finish,rest", [
+    ([None, None], {}, "", " --from c"),
+    ([None, None], {"base": "empty", "forced": True}, "", " --from c --force"),
+    ([None, None], {"forced": True}, "", " --from c --force"),
+    ([42, None], {}, " --public-body 42", " --from c --public-body 42"),
+    ([None, "a-plan"], {}, " --doc a-plan", " --from c --force --doc a-plan"),
+])
+def test_recovery_follows_the_interrupted_run(tmp_path, scope, kwargs, finish, rest):
+    assert recovery(tmp_path, scope, **kwargs) == [
+        (" --from b --to b" + finish, []), (rest, ["c"])]
+
+
+@pytest.mark.parametrize("first_line", ["not json\n", "{}\n", "", '{"scope": 1}\n'])
+def test_unreadable_partial_header_suggests_nothing(tmp_path, capsys, first_line):
+    p = build(tmp_path, list("ab"), {"a": T0, "b": T0 + 10}, paid_steps={"b": ["llm"]})
+    interrupt(p, "b")
+    (step_dir(p, "b") / "output.partial.ndjson").write_text(first_line)
+    r = build_report(tmp_path, p)
+    assert r.status == "needs_run"
+    assert r.commands == []
+    assert "unreadable" in r.note and "b" in r.note
+    main([], repo_root=tmp_path)
+    assert "unreadable" in capsys.readouterr().out

@@ -10,6 +10,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import re
 import sys
 from dataclasses import dataclass, field
 from datetime import datetime
@@ -234,10 +235,32 @@ def suggest_commands(
     return [Command(f"{base} --to {before}", []), Command(base, paid_in, slow_in)]
 
 
-def recovery_commands(dir_name: str, steps: list[StepInfo], name: str) -> list[Command]:
+def interrupted_run(output: Path) -> tuple[str, bool] | None:
+    """(scope flags, whether it was an unscoped forced run) from the header of a
+    partial file; None if unreadable. Only the first line is read."""
+    try:
+        with open(output.with_name("output.partial.ndjson"), "rb") as f:
+            header = json.loads(f.readline())
+        body, key = header["scope"]
+        forced = header["base"] == "empty" or header.get("forced") is True
+    except (OSError, ValueError, KeyError, TypeError):
+        return None
+    if body is not None and type(body) is not int:
+        return None
+    if key is not None and not (isinstance(key, str) and re.fullmatch(r"[\w.-]+", key)):
+        return None
+    flags = "" if body is None else f" --public-body {body}"
+    if key is not None:
+        flags += f" --doc {key}"
+    return flags, forced
+
+
+def recovery_commands(dir_name: str, steps: list[StepInfo], name: str,
+                      scope: str, forced: bool) -> list[Command]:
     """Finish an interrupted step without --force, so its finished items are
-    kept, then force the later steps: a forced upstream run marks nothing
-    dirty, so unforced they would skip every item and keep old results."""
+    kept, then run the later steps. After an unscoped forced run they are forced
+    too: it marks nothing dirty, so unforced they would keep old results. A
+    --doc run always needs --force downstream."""
     base = f"uv run python pipelines/{dir_name}/process.py pipelines/{dir_name} --stop-on-error"
 
     def command(flags: str, window: list[str]) -> Command:
@@ -248,10 +271,11 @@ def recovery_commands(dir_name: str, steps: list[StepInfo], name: str) -> list[C
             [s.name for s in steps if s.name in in_window and s.slow],
         )
 
-    commands = [command(f"--from {name} --to {name}", [name])]
+    commands = [command(f"--from {name} --to {name}{scope}", [name])]
     rest = steps_after(steps, name)
     if rest:
-        commands.append(command(f"--from {rest[0]} --force", rest))
+        force = " --force" if forced or "--doc" in scope else ""
+        commands.append(command(f"--from {rest[0]}{force}{scope}", rest))
     return commands
 
 
@@ -318,7 +342,13 @@ def build_report(repo_root: Path, pipeline_dir: Path) -> PipelineReport:
         status = "needs_run"
         window = [first.name, *steps_after(steps, first.name)]
         volume = input_volume(run_start)
-        commands = recovery_commands(dir_name, steps, first.name)
+        interrupted = interrupted_run(first.output)
+        if interrupted is None:
+            note = (f"{first.name}: unreadable header in output.partial.ndjson, so no "
+                    f"command is suggested. See \"Interrupted runs and resuming\" in "
+                    f"pipelines/foi_pipeline/AGENTS.md.")
+        else:
+            commands = recovery_commands(dir_name, steps, first.name, *interrupted)
     elif run_start is not None:
         status = "needs_run"
         window = run_window(steps)
