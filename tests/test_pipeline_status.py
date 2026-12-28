@@ -536,10 +536,11 @@ def test_partial_last_step_has_one_command(tmp_path):
     assert build_report(tmp_path, p).commands == [Command(BASE + " --from b --to b", [])]
 
 
-def test_never_run_step_before_a_partial_one_runs_from_there(tmp_path):
-    p = build(tmp_path, list("abc"), {"b": T0 + 10, "c": T0 + 20})
+def test_partial_step_takes_priority_over_an_earlier_one(tmp_path):
+    # The normal command would run on through the partial step without --force.
+    p = build(tmp_path, list("abc"), {"a": T0 + 20, "b": T0 + 10, "c": T0 + 30})
     interrupt(p, "c")
     r = build_report(tmp_path, p)
-    assert r.run_start == "a"
-    assert r.window == ["a", "b", "c"]
-    assert r.commands == [Command(BASE, [])]
+    assert r.run_start == "c"
+    assert r.window == ["c"]
+    assert r.commands == [Command(BASE + " --from c --to c", [])]

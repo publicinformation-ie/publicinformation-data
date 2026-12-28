@@ -301,7 +301,10 @@ def build_report(repo_root: Path, pipeline_dir: Path) -> PipelineReport:
     commands: list[Command] = []
     volume = None
     note = None
-    first = next((s for s in steps if s.state in ("never", "stale", "partial")), None)
+    # An interrupted step comes first, even after an earlier stale one: the
+    # ordinary command would run on through it without forcing the later steps.
+    first = next((s for s in steps if s.state == "partial"),
+                 next((s for s in steps if s.state in ("never", "stale")), None))
     run_start = first.name if first is not None else None
     code_from = next((s.name for s in steps if s.state == "code"), None)
 
