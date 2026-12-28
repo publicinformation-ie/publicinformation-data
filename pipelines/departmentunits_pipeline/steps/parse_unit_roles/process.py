@@ -2,7 +2,7 @@
 """Split each captured role title into grade and unit, under its page heading.
 
 Reads the committed captures in data/captures/. grades.json is the reviewed list
-of job grades; a title whose grade is not in it goes to errors.json.
+of job grades; a title whose grade is not in it is passed on as unresolved.
 """
 import argparse
 import re
@@ -10,7 +10,7 @@ import sys
 from datetime import datetime, timezone
 from pathlib import Path
 
-from lib.file_utils import append_errors, errors_outside_bodies, read_json, write_json, write_status
+from lib.file_utils import read_json, write_json, write_status
 
 STEP_NAME = "parse_unit_roles"
 
@@ -187,11 +187,10 @@ def main():
         print(f"Fatal: {e}", file=sys.stderr)
         sys.exit(1)
 
-    errors_path = step_dir / "errors.json"
-    kept = [] if args.public_body is None else errors_outside_bodies(errors_path, {args.public_body})
-    if errors_path.exists():
-        errors_path.unlink()
-    append_errors(step_dir, kept + errors)
+    # Not errors.json: override.json settles most of these, and resolve_units
+    # logs the ones it does not.
+    if args.public_body is None:
+        (step_dir / "errors.json").unlink(missing_ok=True)
     write_json(output_path, {
         "metadata": {"step": STEP_NAME, "completed_at": datetime.now(timezone.utc).isoformat()},
         "roles": roles,

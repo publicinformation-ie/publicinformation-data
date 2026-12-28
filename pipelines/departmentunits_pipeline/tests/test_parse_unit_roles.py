@@ -137,3 +137,16 @@ def test_every_role_is_accounted_for():
                     role("Principal Officer, Animals"))
     roles, errors = parse_department(mixed, 1, GRADES)
     assert len(roles) + len(errors) == sum(b["kind"] == "role" for b in mixed["blocks"])
+
+
+def test_unparsed_roles_are_passed_on_not_logged_as_errors(tmp_path, monkeypatch):
+    """resolve_units logs what no override settles; logging here would count them twice."""
+    from steps.parse_unit_roles import process
+
+    logged = []
+    monkeypatch.setattr(process, "append_errors", lambda step_dir, errors: logged.extend(errors), raising=False)
+    monkeypatch.setattr(process, "write_status", lambda *a: None)
+    monkeypatch.setattr("sys.argv", ["process.py", "--output", str(tmp_path / "output.json"), "--force"])
+    process.main()
+    assert logged == []
+    assert json.loads((tmp_path / "output.json").read_text())["unresolved"]

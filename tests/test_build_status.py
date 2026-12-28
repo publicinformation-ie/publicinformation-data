@@ -286,7 +286,7 @@ def test_load_specs_rejects_missing_held_and_missing_coverage(tmp_path):
 
 def test_shipped_specs_all_load_and_every_dataset_has_coverage():
     specs = load_specs(REPO / "scripts/status_datasets.yml")
-    assert len(specs) == 15 and all(s.coverage and s.coverage.unit for s in specs)
+    assert len(specs) == 16 and all(s.coverage and s.coverage.unit for s in specs)
     assert all((s.coverage.denominator is None) == bool(s.coverage.null_reason) for s in specs)
 
 

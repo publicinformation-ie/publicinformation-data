@@ -33,7 +33,7 @@ REQUIRED_FIELDS = {"foi-disclosures": ["decision_status", "requester_type", "kno
 PRIMARY_FILE = {
     "motions": "motions.csv", "active-travel-allocations": "active-travel-allocations.csv",
     "foi-disclosures": "bodies/*.ndjson", "public-bodies": "public-bodies.csv", "public-body-actions": "actions.csv",
-    "spc-meetings": "meetings.csv", "staff-numbers": "staff-numbers.csv", "transport-raci": "rows.csv",
+    "spc-meetings": "meetings.csv", "department-units": "units.csv", "staff-numbers": "staff-numbers.csv", "transport-raci": "rows.csv",
 }
 
 

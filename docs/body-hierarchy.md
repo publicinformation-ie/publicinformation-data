@@ -11,6 +11,18 @@ Córas Iompair Éireann (`coras-iompair-eireann`) is the parent of Irish Rail (`
 
 Local authorities and government departments (49 bodies in total, e.g. Carlow County Council, `department-of-defence`) have `government_department_id` equal to their own `@id`. This is expected and is not a cycle.
 
+## Department units are a third thing
+
+The `department-units` dataset adds units inside government departments. Keep these apart:
+
+| Relationship | Meaning | Where it lives |
+|---|---|---|
+| Unit is part of a department or division | Internal structure. The unit has no separate existence | `department-units`: `department`, `parent_units` |
+| Child body is owned by a parent body | Corporate ownership | `public-bodies`: `parent_id` |
+| Unit relates to a body | Oversight or contact across an organisational boundary. Not ownership | `department-units`: `unit-body-links.csv` |
+
+`parent_id` and `government_department_id` are never read as, or written from, unit data.
+
 ## Audit
 
 ```bash

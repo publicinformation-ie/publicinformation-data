@@ -160,6 +160,22 @@ datasets:
       withheld: {null_reason: "the pipeline keeps withheld rows only in outputs that are not committed"}
     known_limitations:
       - {title: "Dataset README", url: "https://data.publicinformation.ie/latest/lobbying-ie-links/README.md"}
+  - id: department-units
+    title: "Department units"
+    page_url: null
+    pipelines: ["departmentunits_pipeline"]
+    files:
+      - "latest/department-units/*"
+    records: "latest/department-units/units.csv"
+    date_field: "retrieved"
+    body_field: "department"
+    coverage:
+      unit: "government department"
+      null_reason: "the source pages have no fixed count of units to compare against"
+      held: {null_reason: "roles held for review are listed in pipeline errors that are not committed"}
+      withheld: {zero_reason: "units are published with their link status; unconfirmed links are not rows"}
+    known_limitations:
+      - {title: "Dataset README", url: "https://data.publicinformation.ie/latest/department-units/README.md"}
   # Curated for now: staffnumbers_pipeline has never been run on the publishing machine.
   # Restore pipelines: ["staffnumbers_pipeline"] after running it.
   - id: staff-numbers

@@ -104,7 +104,7 @@ def capture_department_page(html: str, page_url: str, retrieved: str) -> dict:
         classes = element.get("class") or []
         if "bio-block-container" in classes:
             role = element.select_one(".bio-block-role")
-            posted = [(_text(a), urljoin(SITE, a["href"])) for a in role.find_all("a", href=True)] if role else []
+            posted = [(_text(a), urljoin(SITE, str(a["href"]))) for a in role.find_all("a", href=True)] if role else []
             posted = [(title, url) for title, url in posted if title]
             if not posted:
                 held_back.append({"reason": "no_role_title", "role_url": None})

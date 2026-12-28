@@ -86,6 +86,8 @@ jobs:
         run: uv run pytest pipelines/councillors_pipeline/tests -q
       - name: Policy library pipeline tests
         run: uv run pytest pipelines/policy_library_pipeline/tests -q
+      - name: Department units pipeline tests
+        run: uv run pytest pipelines/departmentunits_pipeline/tests -q
       - name: Root tests
         run: uv run pytest tests -q
       - name: Type check
