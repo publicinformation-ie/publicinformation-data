@@ -5,12 +5,13 @@ import sys
 import time
 from datetime import datetime, timezone
 from pathlib import Path
-from urllib.parse import urljoin, urldefrag, urlparse
+from urllib.parse import unquote, urljoin, urldefrag, urlparse
 
 from bs4 import BeautifulSoup
 
 from lib.apify_search import batch_search
 from lib.cli_utils import add_common_args, filter_by_public_body
+from lib.disclosure_link_utils import find_file_links
 from lib.file_utils import append_error, read_json, write_json, write_status, IncrementalWriter
 from lib.http_utils import fetch, is_safe_url, validate_url_or_raise
 from steps.find_disclosure_pages.domains import find_disclosure_page as domain_find, _gov_ie_query
@@ -77,6 +78,9 @@ def _score_link(tokens):
     return 0
 
 
+_DOC_EXTS = (".pdf", ".docx", ".xlsx", ".xls", ".odt", ".doc")
+
+
 def find_disclosure_link(html, base_url):
     """Return (best_url, score) for the highest-scoring disclosure-log link on
     the page, or None if nothing scores at or above ACCEPT_THRESHOLD.
@@ -88,7 +92,6 @@ def find_disclosure_link(html, base_url):
     soup = BeautifulSoup(html, "html.parser")
     best = None
     best_score = 0
-    _DOC_EXTS = (".pdf", ".docx", ".xlsx", ".xls", ".odt", ".doc")
     for link in soup.find_all("a", href=True):
         href = str(link["href"])
         if "/ga/" in href:  # Irish-language mirror pages
@@ -107,6 +110,68 @@ def find_disclosure_link(html, base_url):
         best, best_score = full_url, sc
     if best is not None and best_score >= ACCEPT_THRESHOLD:
         return best, best_score
+    return None
+
+
+# Words that mark a file name or link text as possibly part of a disclosure log.
+# Deliberately broad: it only decides whether to leave the current page alone.
+_LOG_FILE_WORDS = _DISCLOSURE | _LOG | _DECISION | _REQUEST | {"foi", "freedom"}
+MAX_SCHEME_CANDIDATES = 3
+
+
+def find_scheme_log_links(html, base_url):
+    """Return links that say "disclosure log" but that _score_link vetoes only
+    because of "scheme", e.g. /publication-scheme/foi-disclosure-log.
+
+    These are candidates, not matches: the caller must check the destination.
+    """
+    base = urldefrag(base_url)[0]
+    urls = []
+    for link in BeautifulSoup(html, "html.parser").find_all("a", href=True):
+        href = str(link["href"])
+        if "/ga/" in href:  # Irish-language mirror pages
+            continue
+        if Path(urlparse(href).path).suffix.lower() in _DOC_EXTS:
+            continue
+        tokens = _tokenize(href, link.get_text(" ", strip=True))
+        if not (tokens & _DISCLOSURE and tokens & _LOG):
+            continue
+        if tokens & NEGATIVE_TOKENS != {"scheme"}:
+            continue
+        full_url = urldefrag(urljoin(base_url, href))[0]
+        if full_url == base or full_url in urls or not is_safe_url(full_url):
+            continue
+        urls.append(full_url)
+    return urls[:MAX_SCHEME_CANDIDATES]
+
+
+def _file_tokens(file_link):
+    name = unquote(Path(urlparse(file_link["file_url"]).path).name)
+    return _tokenize(name, file_link["link_text"])
+
+
+def find_scheme_log_page(html, base_url, current_url):
+    """Return a publication-scheme log page that should replace current_url, or None.
+
+    Never replaces a page that already links log-like files, and only accepts a
+    destination that links files named as disclosure logs.
+    """
+    candidates = [u for u in find_scheme_log_links(html, base_url) if u != current_url]
+    if not candidates:
+        return None
+
+    if current_url != base_url:
+        html = fetch("GET", current_url, allow_redirects=True).text
+    if any(_file_tokens(f) & _LOG_FILE_WORDS for f in find_file_links(html, current_url)):
+        return None
+
+    for candidate in candidates:
+        response = fetch("GET", candidate, allow_redirects=True)
+        if not response.ok:
+            continue
+        if any(_score_link(_file_tokens(f)) >= ACCEPT_THRESHOLD
+               for f in find_file_links(response.text, candidate)):
+            return candidate
     return None
 
 
@@ -168,6 +233,25 @@ def process(input_data, step_dir, writer, verbose=False):
                 disclosure_url = url
                 method = "foi_page_fallback"
                 confidence = "none"
+
+            # 4. Weak or no result: try log links vetoed only for "scheme"
+            if confidence != "high":
+                try:
+                    scheme_url = find_scheme_log_page(response.text, url, disclosure_url)
+                except Exception as e:
+                    # Keep the page already chosen; log the failed check for review
+                    scheme_url = None
+                    append_error(step_dir, {
+                        "step": STEP_NAME,
+                        "timestamp": datetime.now(timezone.utc).isoformat(),
+                        "error_type": type(e).__name__,
+                        "error_message": f"Publication-scheme log check failed: {e}",
+                        "context": {"url": url, "public_body_id": body_id, "name": name},
+                    })
+                if scheme_url:
+                    disclosure_url = scheme_url
+                    method = "crawl"
+                    confidence = "high"
 
             validate_url_or_raise(disclosure_url, context=f"disclosure_url_{body_id}")
             writer.append([{
