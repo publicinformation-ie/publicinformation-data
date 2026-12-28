@@ -314,5 +314,13 @@
     "disclosure_page_url": "https://www.cnam.ie/governance/freedom-of-information/",
     "source_method": "manual",
     "overridden": true
+  },
+  {
+    "public_body_id": 1349,
+    "name": "Gas Networks Ireland",
+    "foi_page_url": "https://www.gasnetworks.ie/about/freedom-of-information",
+    "disclosure_page_url": "https://www.gasnetworks.ie/about/model-publication-scheme/disclosure-log",
+    "source_method": "manual",
+    "overridden": true
   }
 ]
