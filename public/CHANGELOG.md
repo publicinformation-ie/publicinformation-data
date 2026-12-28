@@ -13,6 +13,14 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 ### Known gaps
 - 40 role pages were not saved because gov.ie refused further requests, mostly in Health, Housing, Justice, Public Expenditure and Transport.
 
+## [foi-disclosures 1.0.0] - 2026-12-28 (logs kept under a publication scheme)
+
+Content change. No `owl:versionInfo` change. The dataset now holds 75,841 records.
+
+### Added
+- 185 requests from the Residential Tenancies Board, from its 2022 to Quarter 3 2026 logs.
+- 105 requests from Kilkenny County Council, from its 2021 log.
+
 ## [foi-disclosures 1.0.0] - 2026-12-27 (recovered FOI logs)
 
 Content change. No `owl:versionInfo` change. The dataset now holds 75,551 records.

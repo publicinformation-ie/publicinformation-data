@@ -1,7 +1,7 @@
 {
   "metadata": {
     "step": "fingerprint_disclosure_pages",
-    "completed_at": "2026-12-27T14:40:21.673900+00:00"
+    "completed_at": "2026-12-28T10:43:00.100487+00:00"
   },
   "results": [
     {
@@ -196,7 +196,7 @@
     {
       "public_body_id": 1349,
       "name": "Gas Networks Ireland",
-      "disclosure_page_url": "https://www.gasnetworks.ie/about/freedom-of-information",
+      "disclosure_page_url": "https://www.gasnetworks.ie/about/model-publication-scheme/disclosure-log",
       "page_hash": "sha256-e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "file_count": 0
     },
@@ -462,9 +462,9 @@
     {
       "public_body_id": 1662,
       "name": "Residential Tenancies Board (RTB)",
-      "disclosure_page_url": "https://rtb.ie/about/foi-publication-scheme/",
-      "page_hash": "sha256-6496ecd45f601382dce609a0fd0fec0a3188bfa024a607d7f1e06bd645386d53",
-      "file_count": 7
+      "disclosure_page_url": "https://rtb.ie/about/foi-publication-scheme/foi-disclosure-logs/",
+      "page_hash": "sha256-7a1850902483baf3b2c5079fc390d7cb864d40b7f52bdd348b450d28eb276467",
+      "file_count": 23
     },
     {
       "public_body_id": 1674,
@@ -1386,9 +1386,9 @@
     {
       "public_body_id": 1461,
       "name": "Kilkenny County Council",
-      "disclosure_page_url": "https://www.kilkennycoco.ie/eng/your_council/disclosure-of-donations-expenditure/",
-      "page_hash": "sha256-e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "file_count": 0
+      "disclosure_page_url": "https://www.kilkennycoco.ie/eng/your_council/freedom_of_information/freedom-of-information-requests/freedom-of-information-disclosure-log.html",
+      "page_hash": "sha256-5cecaa6ce186aeea6ad47c14ffe467dc38dfd2f1b6c9a7d56778f6a9b9cb6eac",
+      "file_count": 2
     },
     {
       "public_body_id": 1741,

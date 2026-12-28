@@ -1,7 +1,7 @@
 {
   "metadata": {
     "step": "export_status",
-    "completed_at": "2026-12-27T23:46:49.341353+00:00"
+    "completed_at": "2026-12-28T10:48:37.882000+00:00"
   },
   "public_bodies": [
     {
@@ -3019,8 +3019,9 @@
           "status": "success"
         },
         "disclosures_page": {
-          "url": "https://www.gasnetworks.ie/about/freedom-of-information",
-          "status": "success"
+          "url": "https://www.gasnetworks.ie/about/model-publication-scheme/disclosure-log",
+          "status": "success",
+          "verified": true
         },
         "disclosure_files": {
           "total": 0,
@@ -4253,19 +4254,20 @@
           "verified": true
         },
         "disclosures_page": {
-          "url": "https://www.kilkennycoco.ie/eng/your_council/disclosure-of-donations-expenditure/",
-          "status": "success"
+          "url": "https://www.kilkennycoco.ie/eng/your_council/freedom_of_information/freedom-of-information-requests/freedom-of-information-disclosure-log.html",
+          "status": "success",
+          "verified": true
         },
         "disclosure_files": {
-          "total": 0,
-          "valid": 0,
+          "total": 2,
+          "valid": 2,
           "failed": 0,
-          "status": "failed"
+          "status": "success"
         },
         "foi_requests": {
-          "valid": 0,
+          "valid": 105,
           "errors": 0,
-          "status": "failed"
+          "status": "success"
         }
       },
       "public_body_name": "Kilkenny County Council",
@@ -6551,19 +6553,19 @@
           "status": "success"
         },
         "disclosures_page": {
-          "url": "https://rtb.ie/about/foi-publication-scheme/",
+          "url": "https://rtb.ie/about/foi-publication-scheme/foi-disclosure-logs/",
           "status": "success"
         },
         "disclosure_files": {
-          "total": 7,
-          "valid": 0,
+          "total": 23,
+          "valid": 16,
           "failed": 0,
           "status": "success"
         },
         "foi_requests": {
-          "valid": 0,
+          "valid": 185,
           "errors": 0,
-          "status": "failed"
+          "status": "success"
         }
       },
       "public_body_name": "Residential Tenancies Board (RTB)",
