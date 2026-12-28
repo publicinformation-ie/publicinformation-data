@@ -32,4 +32,5 @@ def test_is_date_non_dates_unchanged(text):
 
 def test_day_and_month_without_a_year_is_a_date():
     """Transport Q2 2018 prints "04-Apr"; it is not a reference."""
+    from lib.value_kinds import cell_kinds
     assert "date" in cell_kinds("04-Jan")
