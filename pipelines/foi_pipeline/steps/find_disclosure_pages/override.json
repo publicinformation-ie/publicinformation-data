@@ -322,5 +322,13 @@
     "disclosure_page_url": "https://www.gasnetworks.ie/about/model-publication-scheme/disclosure-log",
     "source_method": "manual",
     "overridden": true
+  },
+  {
+    "public_body_id": 1461,
+    "name": "Kilkenny County Council",
+    "foi_page_url": "https://www.kilkennycoco.ie/eng/services/freedom-of-information/",
+    "disclosure_page_url": "https://www.kilkennycoco.ie/eng/your_council/freedom_of_information/freedom-of-information-requests/freedom-of-information-disclosure-log.html",
+    "source_method": "manual",
+    "overridden": true
   }
 ]
