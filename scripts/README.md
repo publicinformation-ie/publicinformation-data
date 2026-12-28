@@ -402,6 +402,55 @@ Review aid for the Climate Action Plan legacy action curation. Reads the derived
 uv run python scripts/legacy_successor_candidates.py --output docs/analysis/2026-12-cap-legacy-successor-candidates.md
 ```
 
+## compare_foi_rows.py
+
+Compares two folders of per-body FOI files (`<public_body_id>.ndjson`) by `row_id`. Added rows are listed per file. Exits 1 when a row changed or disappeared, and 2 when a folder is missing, empty or repeats a `row_id`.
+
+### Usage
+
+```bash
+old=$(mktemp -d)
+git archive main public/latest/foi-disclosures/bodies | tar -x -C "$old"
+uv run python scripts/compare_foi_rows.py "$old/public/latest/foi-disclosures/bodies" public/latest/foi-disclosures/bodies
+```
+
+## replay_foi_rows.py
+
+Row replay. Takes the committed `transform_disclosure_files` output and runs `assess_table_structure` to `extract_disclosures_deduplicate` with two versions of the code in temporary directories, writes the per-body files each would publish, and compares them byte for byte. The checkout is not written to and nothing uses the network. Each step runs as the pipeline runs it, with `--force`. Exit 0 when identical, 1 when not. A run takes about a minute and a half.
+
+### Usage
+
+```bash
+uv run python scripts/replay_foi_rows.py                      # origin/main against the working tree
+uv run python scripts/replay_foi_rows.py --new origin/main    # old against old
+```
+
+`--old`, `--new` and `--input-ref` take any git ref (`--new worktree` is the default); `--work DIR` keeps the run, including `run.log`, in a new folder.
+
+## replay_foi_discovery.py
+
+Discovery replay. Runs old and new `fingerprint_disclosure_pages` and `find_disclosure_files` on the same saved page bytes and compares records, hashes and errors for every body that `html_logs.json` does not list to extract. `--save` fetches (plain GETs, no paid calls) only the pages the folder does not have. Keep that folder outside the repository. Exit 0 when identical, 1 when not, 2 when a page was never saved.
+
+### Usage
+
+```bash
+uv run python scripts/replay_foi_discovery.py --pages /path/to/pages --save   # first time
+uv run python scripts/replay_foi_discovery.py --pages /path/to/pages
+uv run python scripts/replay_foi_discovery.py --pages /path/to/pages --html-logs full_list.json --save
+```
+
+## find_html_logs.py
+
+Survey for FOI disclosure logs published as HTML tables. `find_disclosure_files` reports candidates from the start page it already fetches (`html_candidates.json`); this looks wider, following year and FOI links up to two clicks from each disclosure page on the same site, 18 pages per body at most. Bodies already in `find_disclosure_files/html_logs.json` are left out unless named with `--public-body`. Plain GETs, no paid calls, nothing written.
+
+```bash
+uv run python scripts/find_html_logs.py
+uv run python scripts/find_html_logs.py --public-body 1643
+uv run python scripts/find_html_logs.py --saved pipelines/foi_pipeline/steps/find_foi_email_pages/eval/fixtures
+```
+
+Each line of the report is one page with a log table (`tables`, and `rows` read from them; a page that would be held shows 0 rows). Check a page by hand before adding its body to the list.
+
 ## capture_department_units.py, transform_department_units.py, report_department_units.py
 
 The `department-units` dataset. `capture_department_units.py departments|roles --retrieved DATE`

@@ -89,6 +89,12 @@ Prefer `header_overrides.json` in `extract_disclosures_normalize_header`, which 
 
 `redactions.json` lists fields that hold a personal name, keyed by `row_id`. The field is emptied and flagged in `known_issues`. Never write the name in that file.
 
+HTML log rows can also arrive with `[name removed]` inside the description: `transform_disclosure_files` applies the body's `redactions` from `html_logs.json`. This step leaves that text as it is. It likewise sees the canonical status where the body's `decisions` named a wording.
+
+An entry for a row from a web page also records `"file_url"` (the page URL). If it matches no row of that page, the step stops: the page no longer gives the row that id, and the name would otherwise be published. A `--public-body` run checks only that body's pages.
+
+A web page row's `row_id` comes from `row_keys` (the request), not its position. The step stops if `row_keys` and `rows` differ in length.
+
 ## Notable files
 
 - `column_map.py` — the synonym dictionary and `canonicalize_headers()` function.

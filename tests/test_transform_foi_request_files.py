@@ -71,6 +71,27 @@ def test_build_record_unknown_public_body_id_raises():
         build_record(file_record, body_slug_lookup={})
 
 
+def _file_record(file_type, document_url="https://example.ie/foi-log/2026"):
+    return {
+        "public_body_id": 1104,
+        "document_url": document_url,
+        "source_page_url": "https://example.ie/foi-log",
+        "file_type": file_type,
+    }
+
+
+def test_build_record_html_log_page():
+    """A log that is a table on a web page: document_url is the page."""
+    record = build_record(_file_record("html"), {1104: "central-bank-of-ireland"})
+    assert record["file_type"] == "html"
+    assert record["document_url"] == "https://example.ie/foi-log/2026"
+
+
+def test_build_record_file_type_outside_schema_enum_raises():
+    with pytest.raises(ValueError, match="file_type 'docx'"):
+        build_record(_file_record("docx"), {1104: "central-bank-of-ireland"})
+
+
 SAMPLE_RECORDS = [
     {
         "@id": f"{BASE_URI}/foi-request-file/aaaaaaaaaaaa",

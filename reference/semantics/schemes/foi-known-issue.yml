@@ -13,13 +13,16 @@ scheme:
     raw_value} objects; that mismatch is documented in the bindings and is not fixed here.
   license: "https://creativecommons.org/licenses/by/4.0/"
   steward: "PublicInformation.ie"
-  version: "1.0.0"
+  version: "1.1.0"
   issued: "2026-12-17"
   status: active
   changelog:
     - version: "1.0.0"
       date: "2026-12-17"
       note: "First release: four issue types seen in published rows."
+    - version: "1.1.0"
+      date: "2026-12-28"
+      note: "Added HtmlDecisionWithheld, for requests read from a table on a web page."
 concepts:
   - notation: UnrecognizedRequesterType
     label: "Unrecognized requester type"
@@ -31,6 +34,11 @@ concepts:
     status: active
     definition: "The decision cell held text that the pipeline's status map does not recognise; the raw text is kept in the entry's raw_value and also stays in `decision_status`, which then holds a value that is not a canonical decision status."
     scope_note: "Occurs on the field decision_status."
+  - notation: HtmlDecisionWithheld
+    label: "Decision withheld (web page log)"
+    status: active
+    definition: "The request was read from a table on a public body's web page, and its decision cell held text that the pipeline's status map does not recognise. The text is not published, because it can name people: `decision_status` is blank and the entry has no raw_value."
+    scope_note: "Occurs on the field decision_status, in rows whose file_type is html."
   - notation: UnparseableDate
     label: "Unparseable date"
     status: active

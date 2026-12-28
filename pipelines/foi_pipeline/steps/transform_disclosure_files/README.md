@@ -20,6 +20,79 @@ Warnings are appended to `errors.json` (not fatal) when:
 
 Supports **incremental resumption** keyed on `file_url` and propagates upstream `dirty_ids`.
 
+## Web pages (`file_type: "html"`)
+
+Bodies listed in `find_disclosure_files/html_logs.json` publish their log as HTML tables. `html_pages.py` reads each page from the copy `find_disclosure_files` saved in `verify_disclosure_files/cache/`; nothing is downloaded here. All log tables on a page become one record:
+
+| Field | Description |
+|---|---|
+| `rows` | One header row, then the request rows, sorted by key. `sheet_name` is `null`. |
+| `row_keys` | Parallel to `rows` (`null` for the header). `row_id` is derived from the page URL and this key, never from position. |
+| `held` | `true` when the record was kept from the previous run (see below). |
+| `removed_row_keys` | Keys released through `removed_rows`. |
+
+A requester value is stored only if the whole of it is known categories (every part of a `/` value) or it is in the body's `requester_keep`; anything else is stored as `[name removed]`, before keys are computed. Names in descriptions are handled by `redactions` (below). A request already published from another page of the body is left out of the new page (`DuplicateAcrossHtmlPages`): same reference, date received and description.
+
+A previous record whose page is missing from the input is kept (`HtmlLogPageMissing`) unless the URL is in `retired_pages`.
+
+**Body wordings.** A decision cell listed in the body's `decisions` is replaced by its status before anything else reads it, so the page's wording is not kept for that row. Only a whole cell matches (case and spacing ignored). List a wording only when it states a decision: a date, a "sent" note or a section number does not. The setting is per body, so it changes no other body's rows.
+
+A decision that `canonicalize_status` cannot map is not stored: it can name people. The row is kept with an empty decision, its key is listed in the record's `withheld_decision_keys` (canonicalize then adds `decision_status` to the row's `known_issues`), and `HtmlDecisionWithheld` gives the key, reference and page, without the text. Check the live page, add any legitimate wording to the body's `decisions`, and rerun the body. Keys are computed from the stored row, so changing withheld text changes no key. If the mapper or `decisions` learns a wording used by one of several rows that share a reference, date and description, that row's key changes and the page is held: link the keys in `row_aliases`.
+
+### Names in descriptions
+
+The body's `redactions` in `html_logs.json` remove names from a description before it is stored, without writing the name anywhere:
+
+```json
+{"page_url": "https://…", "row_key": "ref:2021-7", "text_sha256": "<64 hex>",
+ "spans": [[20, 35]], "reason": "name of an office holder"}
+```
+
+Take `page_url` and `row_key` from the record in `output.json`. `text_sha256` is the SHA-256 of `" ".join(description.split())` as the step would store it without the entry, and `spans` are half-open character ranges into that string, in order and not overlapping. Each span becomes `[name removed]`. Never write the name in `reason`. Then rerun the body (the command under "Held pages"); editing the list alone does not rerun anything.
+
+- One span over the whole text withholds the description: it is stored as `[withheld]`. Use this when the text identifies someone without a name.
+- Rows are keyed before the name is removed, so adding an entry changes no `row_key` or `row_id`. The record's `redactions` marks the rows it was applied to.
+- The page is **held** when an entry's `row_key` is not on its page, the hash does not match, a span does not fit, one row has two entries, its `page_url` is no page of the body (all the body's pages are held), or two different rows of a page would become identical (deduplication would drop one).
+- A held or missing page keeps its stored record, with the listed spans removed from it. Where the stored text is not the text the entry was made from, the whole description becomes `[name removed]` (`HtmlRedactionWithheldCell`). Where the stored record has no row with that key, it cannot be searched: `HtmlRedactionNotInStoredRecord` asks you to check it, for example for an earlier wording under an old key.
+- The same text on another row or page of the body is redacted too. So is a repeat of a redacted request that differs only in case or invisible characters (`HtmlRedactionFromRepeat`). Pages are compared on the text from before redaction.
+- For a body with any entry, `errors.json` carries no description or row content.
+- Remove an entry when its row is removed (`removed_rows`), or the page will be held.
+
+The hash and, for `content` rows, the `row_key` and `row_id` are derived from the unredacted text. Someone who has the published row can test a guessed name against them.
+
+### Held pages
+
+A page is **held** when an update would lose a published row, or the page cannot be read safely (no saved copy, no log table, merged cells, two columns claiming one field). The previous record is written back unchanged with `held: true`, so nothing published changes and no new row is added. This also applies to forced runs, which compare with the committed `output.json`. A page with nothing published yet gives no record.
+
+To review a held page:
+
+1. Find its `HtmlLogHeld` entry in `errors.json`. `reason` says why. `missing` lists published rows the page no longer holds and `new` lists rows it holds instead, each with its `key`, reference, date received and description.
+2. Open the page and decide what happened.
+3. Record the decision in the body's entry in `find_disclosure_files/html_logs.json`:
+
+   | What happened | Setting |
+   |---|---|
+   | A row was edited and is the same request | `"row_aliases": {"<new key>": "<old key>"}`. The row keeps its id with the new text. Keep the entry while the page shows that text. If it is edited again, replace the entry: the old key stays the same. |
+   | The body removed a row | `"removed_rows": ["<old key>"]` |
+   | A column means something else | `"columns": {"<heading>": "<field or null>"}` |
+   | The page itself is gone for good | `"retired_pages": ["<url>"]` (this drops its rows; run from `find_disclosure_files`) |
+
+4. Run the body again:
+
+   ```bash
+   cd pipelines/foi_pipeline
+   uv run python process.py --from transform_disclosure_files \
+     --to extract_disclosures_deduplicate --public-body <id> --stop-on-error
+   ```
+
+   This reads the saved copy. If the reason was `CachedPageMissing`, or the page has changed since, use `--from find_disclosure_files` to fetch it again. Neither command makes a paid call.
+
+Setting a listed body to `ignore` drops its page records the next time this step runs for it, but steps after this one keep their rows until they are rebuilt without `--public-body` (`--from assess_table_structure --to extract_disclosures_deduplicate --force`).
+
+An alias or removal that matches no row is logged (`HtmlRowAliasUnmatched`, `HtmlRemovedRowUnmatched`). Earlier HTML errors of a body are replaced each time it is read, so a released page stops reporting.
+
+Because keys are computed after requester, email and address redaction (not after `redactions`), adding a name or address to `lib/redact_emails.py` or `lib/redact_personal.py` that occurs in a published HTML row changes that row's key (or its text) and can hold the page; link the two keys with `row_aliases`.
+
 ## Input
 
 `find_disclosure_files/output.json`
@@ -40,6 +113,7 @@ Supports **incremental resumption** keyed on `file_url` and propagates upstream 
 
 ## Notable files
 
+- `html_pages.py` — the web page branch.
 - `errors.json` — download failures, multi-sheet/table warnings, and cell serialisation warnings.
 
 ## Testing

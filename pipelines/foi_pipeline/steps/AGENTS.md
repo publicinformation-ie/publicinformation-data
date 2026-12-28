@@ -11,6 +11,8 @@ When a step transforms or canonicalizes record data: **if a value cannot be reas
 Use `IncrementalWriter` and always pass `input_path`, the file the step reads (`args.input`, or the real source file if `--input` is only a folder; `None` for a temporary writer). Without it an interrupted run is resumed even after the input has changed. `tests/test_step_writer_usage.py` enforces this.
 
 - Pass `target_public_body` / `target_key` if the step is scoped. An unscoped `--force` writer clears `errors.json`.
+- To have a body processed again on the next ordinary run, call `keep_pending(body_id)` before saving its records: `append()` also saves the ID, so it survives a crash.
+- Write any extra output file before the `append()` it belongs to. A resumed run does not read finished items again.
 - Log errors with `append_error` / `append_errors` as they happen, before saving the item's record, so a resume neither loses nor repeats them.
 - Call `writer.flush_errors()` before exiting on purpose without `finalize()`, and `writer.discard()` for a temporary writer.
 - An item is done once a record with its key is appended: give each item's append at least one keyed record.

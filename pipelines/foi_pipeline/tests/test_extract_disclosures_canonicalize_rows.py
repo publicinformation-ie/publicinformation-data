@@ -547,3 +547,36 @@ def test_scoped_run_keeps_other_bodies_errors(tmp_path, monkeypatch):
     _proc.main()
     errors = _read_json(tmp_path / "errors.json")
     assert sorted(e["context"]["file_url"] for e in errors) == ["a", "new"]
+
+
+# ── HTML rows are published by id: a bad decision cell never drops one ────────
+
+
+@pytest.mark.parametrize("cell,error_type", [
+    ("12/03/2021", "StatusValueIsDate"),
+    ("Requester Type", "StatusValueIsRequesterType"),
+    ("Date Received", "StatusValueIsColumnHeader"),
+])
+def test_html_row_with_contaminated_status_is_kept_and_emptied(cell, error_type):
+    record = _make_record(file_type="html", decision_status=cell)
+    results, errors = [], []
+    process_records({"results": [record]}, results, errors)
+    assert [r["decision_status"] for r in results] == [None]
+    assert results[0]["known_issues"] == [{"field": "decision_status", "issue_type": error_type}]
+    assert errors[0]["error_type"] == error_type
+    assert errors[0]["context"]["raw_status"] == cell
+
+
+def test_html_row_known_issues_never_hold_the_cell_text():
+    record = _make_record(file_type="html", decision_status="sent to J 1/2", requester_type="my neighbour")
+    results, errors = [], []
+    process_records({"results": [record]}, results, errors)
+    assert len(results[0]["known_issues"]) == 2
+    assert not any("raw_value" in issue for issue in results[0]["known_issues"])
+
+
+@pytest.mark.parametrize("cell", ["12/03/2021", "Requester Type", "Date Received"])
+def test_other_file_types_still_drop_a_contaminated_row(cell):
+    results, errors = [], []
+    process_records({"results": [_make_record(file_type="pdf", decision_status=cell)]}, results, errors)
+    assert results == [] and len(errors) == 1

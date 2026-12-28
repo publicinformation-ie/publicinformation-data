@@ -12,6 +12,7 @@ For each record:
 3. Attempts to map the status to a canonical value using the synonym lookup
 4. If recognized, updates `decision_status` to the canonical value
 5. If unrecognized, logs an error to `errors.json` and passes the record through unchanged
+6. If the cell is only a date, a requester type heading or a column header, logs an error and drops the record. An HTML record is kept with an empty `decision_status`, and its `known_issues` entries carry no cell text
 
 The step supports `--public-body` scoping via Shape b (merge-back) pattern: it filters input to the target body, processes it, then merges the results back into existing output.
 
@@ -40,7 +41,7 @@ The step supports `--public-body` scoping via Shape b (merge-back) pattern: it f
 
 The `output.json` metadata includes:
 - `total_records_input`: Number of input records processed
-- `total_records_output`: Number of output records (same as input, records are never dropped)
+- `total_records_output`: Number of output records (input less the non-HTML records dropped as contaminated)
 - `total_records_normalized`: Number of records with successfully normalized status
 - `total_records_unrecognized`: Number of records with unrecognized status (written to errors.json)
 - `canonical_status_distribution`: Count of each canonical status in output

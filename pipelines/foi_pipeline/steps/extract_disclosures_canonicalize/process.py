@@ -10,6 +10,7 @@ from lib.cli_utils import add_common_args, filter_by_public_body, merge_replacin
 from lib.file_utils import read_json, write_json, write_status
 from lib.redact_emails import redact_emails
 from lib.redact_personal import redact_personal
+from lib.html_log_tables import html_row_id
 from lib.column_map import (
     CANONICAL_COLUMNS,
     REQUIRED_COLUMNS,
@@ -163,7 +164,11 @@ def _row_id(item: dict, index: int) -> str:
 
     A row must never take over an id that belonged to another request, so one that
     lands on such an id gets an id of its own.
+
+    An HTML row's id comes from the request, not its position.
     """
+    if item.get("file_type") == "html":
+        return html_row_id(item["file_url"], item["row_keys"][index])
     row_id = _positional_row_id(item, index)
     published = _PUBLISHED_ROW_IDS.get(item["file_url"])
     if not published:
@@ -252,6 +257,22 @@ def _redact(record: dict) -> None:
             "raw_value": "[personal name redacted]"})
 
 
+def check_redactions(records: list, input_urls: set | None) -> None:
+    """Raise if a redaction recorded for an HTML page matches none of its rows.
+
+    Such entries carry file_url. ``input_urls`` limits the check to the pages of
+    a scoped run; None checks every entry.
+    """
+    published = {(r["file_url"], r["row_id"]) for r in records}
+    unmatched = [
+        f"{row_id} ({entry['file_url']})" for row_id, entry in _REDACTIONS.items()
+        if "file_url" in entry and (input_urls is None or entry["file_url"] in input_urls)
+        and (entry["file_url"], row_id) not in published
+    ]
+    if unmatched:
+        raise ValueError(f"redactions.json entries match no row: {', '.join(unmatched)}")
+
+
 def _column_rank(rows: list, header_row_idx: int, col_idx: int, field: str) -> tuple:
     """Order columns that claim the same field: usable values first, then distinct values.
 
@@ -333,6 +354,13 @@ def canonicalize_file(item, column_swaps=None, column_mappings=None):
 
     Returns (results, errors, header_rows_dropped).
     """
+    if item.get("file_type") == "html" and item.get("rows") is not None:
+        keys = item.get("row_keys")
+        if keys is None or len(keys) != len(item["rows"]):
+            raise ValueError(
+                f"{item['file_url']}: row_keys ({'none' if keys is None else len(keys)}) "
+                f"do not match rows ({len(item['rows'])}); rerun from transform_disclosure_files")
+
     # Check for manual column mapping override
     file_url = item.get("file_url")
     if column_mappings and file_url in column_mappings:
@@ -528,6 +556,11 @@ def canonicalize_file(item, column_swaps=None, column_mappings=None):
 
         record["row_id"] = _row_id(item, original_row_index)
         record["known_issues"] = list(date_known_issues.get(str(original_row_index), []))
+        # The transform step emptied this decision; no cell text travels with it
+        if item.get("withheld_decision_keys") and \
+                item["row_keys"][original_row_index] in item["withheld_decision_keys"]:
+            record["known_issues"].append(
+                {"field": "decision_status", "issue_type": "HtmlDecisionWithheld"})
         errors.extend(_finish_dates(record, meta, original_row_index))
         _redact(record)
         if missing_columns:
@@ -576,6 +609,12 @@ def main():
     column_swaps = load_column_swaps(step_dir)
     column_mappings = _load_column_mappings(step_dir)
     header_rows_dropped = process(input_data, results, errors, column_swaps=column_swaps, column_mappings=column_mappings, verbose=args.verbose)
+    try:
+        check_redactions(results, None if args.public_body is None
+                         else {i.get("file_url") for i in input_data.get("results", [])})
+    except ValueError as e:
+        print(f"Fatal: {e}", file=sys.stderr)
+        sys.exit(1)
 
     if args.public_body is not None and output_path.exists():
         existing = read_json(output_path).get("results", [])

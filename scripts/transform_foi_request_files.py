@@ -18,11 +18,13 @@ PUBLIC_DIR = Path(__file__).resolve().parents[1] / "public"
 DISCLOSURE_FILES_PATH = "public/disclosure-files.json"
 PIPELINE_DATA_PATH = "public/pipeline-data.json"
 SLUG_SEED_PATH = "pipelines/foi_pipeline/steps/db_upload/slug_seed.json"
-OUTPUT_DIR = "public/v1.1.0/foi-request-files"
+OUTPUT_DIR = "public/v1.2.0/foi-request-files"
 LATEST_DIR = "public/latest/foi-request-files"
 JSONLD_OUTPUT_PATH = f"{OUTPUT_DIR}/foi-request-files.jsonld"
 CSV_OUTPUT_PATH = f"{OUTPUT_DIR}/foi-request-files.csv"
 TTL_PATH = "public/catalog/dataset-foi-request-files.ttl"
+SCHEMA_PATH = PUBLIC_DIR / "schemas" / "foi-request-files.schema.json"
+FILE_TYPES = json.loads(SCHEMA_PATH.read_text())["properties"]["file_type"]["enum"]
 
 
 def hash_document_id(document_url):
@@ -39,8 +41,14 @@ def build_record(file_record, body_slug_lookup):
 
     Raises for an unresolvable public_body_id rather than guessing or
     dropping the relationship silently — a broken public_body URI would
-    be a fabricated link, worse than a loud failure.
+    be a fabricated link, worse than a loud failure. Raises too for a
+    file_type the published schema does not allow.
     """
+    if file_record["file_type"] not in FILE_TYPES:
+        raise ValueError(
+            f"file_type {file_record['file_type']!r} is not in the enum of "
+            f"{SCHEMA_PATH.name}: {file_record['document_url']}"
+        )
     body_id = file_record["public_body_id"]
     try:
         slug = body_slug_lookup[body_id]

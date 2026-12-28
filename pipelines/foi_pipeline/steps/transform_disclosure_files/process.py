@@ -19,15 +19,15 @@ from typing import Literal
 
 from lib.cli_utils import add_common_args, filter_by_public_body
 from lib.file_utils import append_error, read_json, write_json, write_status, IncrementalWriter
+from lib.html_log_tables import load_pipeline_html_logs
 from lib.http_utils import fetch
 from lib.redact_emails import redact_emails
 from lib.redact_personal import redact_personal
 from lib.requester_type_map import canonicalize_requester_type
+from steps.transform_disclosure_files.html_pages import NAME_PLACEHOLDER, drops_all_pages, html_records
 from steps.transform_disclosure_files.mistral_ocr import call_mistral_ocr, markdown_to_pages
 
 STEP_NAME = "transform_disclosure_files"
-
-NAME_PLACEHOLDER = "[name removed]"
 
 # {file_url: {"column": index, "keep": [cells]}} for logs whose requester column
 # names people. The names themselves are not listed: every cell in that column
@@ -963,7 +963,8 @@ def _make_executor(workers, processes):
 
 
 def process(input_data, step_dir, writer, verbose=False, workers=8, mistral_workers=2,
-            allow_paid_ocr=False, processes=0):
+            allow_paid_ocr=False, processes=0, html_logs=None, previous=()):
+    """``previous`` is this step's last committed records, read before the writer evicts any."""
     errors_path = Path(step_dir) / "errors.json"
     if not errors_path.exists():
         write_json(errors_path, [])
@@ -995,9 +996,12 @@ def process(input_data, step_dir, writer, verbose=False, workers=8, mistral_work
     if rejected or unverified:
         print(f"Verification status: {status_counts}")
 
+    # Web pages are read from their saved copies, below; nothing is downloaded for them
+    pages = [item for item in input_data["results"] if item.get("file_type") == "html"]
     eligible = [
         item for item in input_data["results"]
-        if item.get("verification_status") not in ("rejected", "unverified")
+        if item.get("file_type") != "html"
+        and item.get("verification_status") not in ("rejected", "unverified")
     ]
     if rejected:
         print(f"Skipping {rejected} rejected item(s)")
@@ -1010,7 +1014,11 @@ def process(input_data, step_dir, writer, verbose=False, workers=8, mistral_work
         if not writer.is_processed(item["file_url"])
     ]
 
+    page_records = html_records(pages, list(previous), html_logs or {}, cache.cache_dir,
+                                Path(step_dir), writer)
     if not items_to_process:
+        if page_records:
+            writer.append(page_records)
         return
 
     # Threads by default; --processes N for CPU-bound (cached) runs. Worker
@@ -1038,7 +1046,8 @@ def process(input_data, step_dir, writer, verbose=False, workers=8, mistral_work
         if not result_list and mark_processed:
             writer.processed_keys.add(file_url)
 
-    writer.append(all_results)
+    # One append, so an interrupted run never writes the output without its pages
+    writer.append(all_results + page_records)
 
     if verbose:
         print(".", end="", flush=True)
@@ -1084,11 +1093,15 @@ def main():
         print(f"Fatal: could not read input: {e}", file=sys.stderr)
         sys.exit(1)
     input_data = filter_by_public_body(input_data, args.public_body)
+    html_logs = load_pipeline_html_logs(step_dir.parent)
+    previous = read_json(output_path).get("results", []) if output_path.exists() else []
+    previous = filter_by_public_body({"results": previous}, args.public_body)["results"]
     if args.public_body is not None and not (
         input_data.get("results") or input_data.get("public_bodies")
-    ):
+    ) and not drops_all_pages(previous, html_logs, args.public_body):
         print(f"No input record for public_body_id={args.public_body}", file=sys.stderr)
         sys.exit(0)
+
 
     writer = IncrementalWriter(
         output_path, STEP_NAME, key_field="file_url", force=args.force,
@@ -1103,7 +1116,8 @@ def main():
         print(f"Resuming: {len(writer.processed_keys)} already done, skipping...")
 
     process(input_data, step_dir, writer, verbose=args.verbose, workers=args.workers, mistral_workers=args.mistral_workers,
-            allow_paid_ocr=args.allow_paid_ocr, processes=args.processes)
+            allow_paid_ocr=args.allow_paid_ocr, processes=args.processes,
+            html_logs=html_logs, previous=previous)
     count = writer.finalize()
     write_status(step_dir, count)
     if args.verbose:

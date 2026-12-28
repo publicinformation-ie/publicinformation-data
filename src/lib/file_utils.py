@@ -120,7 +120,8 @@ class IncrementalWriter:
 
     After finalize(): own dirty file = previous_own | dirty_body_ids | consumed
     (accumulates; written first). Upstream file = U - consumed, rewritten only
-    if U was non-empty and the path is not the own dirty file. Never removes
+    if U was non-empty and the path is not the own dirty file. IDs passed to
+    keep_pending() stay in (or are added to) that file. Never removes
     IDs that were not in U. Corrupt dirty files raise ValueError.
 
     Single-consumer invariant: each dirty_ids.json is drained by exactly one
@@ -128,7 +129,7 @@ class IncrementalWriter:
     means the first to finalize drains it for both.
 
     append() adds one line to <output stem>.partial.ndjson, holding its records
-    and the dirty IDs added since the last one; output.json is written only by
+    and the dirty and pending IDs added since the last one; output.json is written only by
     finalize(). A later, unforced run with the same input content and scope
     continues that partial file: previous output minus what was evicted or
     removed by the step, plus the journalled records. It does not evict again
@@ -158,6 +159,7 @@ class IncrementalWriter:
         self.results = []
         self.processed_keys = set()
         self.dirty_body_ids = set()
+        self._pending_body_ids = set()
         self._force = force
         self._journal: Journal | None = None
         self._override_keys: set = set()
@@ -248,6 +250,9 @@ class IncrementalWriter:
             # Restore what the interrupted run evicted and took responsibility for.
             self._consumed_upstream_ids = set(header["consumed_body_ids"])
             self._restored_dirty_ids = set(header["dirty_body_ids"])
+            self._pending_body_ids = set(header.get("pending_body_ids", ()))
+            for entry in journalled:
+                self._pending_body_ids.update(entry.get("pending", ()))
             journal_records, late_evictions, replaced, dirty = replay(
                 journalled, key_field)
             self._restored_dirty_ids |= late_evictions | dirty
@@ -339,11 +344,13 @@ class IncrementalWriter:
                 "dirty_body_ids": sorted(self.dirty_body_ids | self._restored_dirty_ids),
                 "consumed_body_ids": sorted(self._consumed_upstream_ids),
                 "override_keys": sorted(self._override_keys, key=str),
+                "pending_body_ids": sorted(self._pending_body_ids),
             })
         # IDs a resume would restore from the journal.
         self._journalled_dirty = set(self._restored_dirty_ids)
         if not (resuming and not complete):
             self._journalled_dirty |= self.dirty_body_ids
+        self._journalled_pending = set(self._pending_body_ids)
         self._progress = Progress(sys.stderr)
         self._items_done = 0
         # Keys with records, so append() can tell the step removed them.
@@ -445,11 +452,14 @@ class IncrementalWriter:
         keys = {item[self.key_field] for item in items if self.key_field in item}
         removed = sorted((keys & self._held_keys) - self.processed_keys, key=str)
         dirty = sorted(self.dirty_body_ids - self._journalled_dirty)
+        pending = sorted(self._pending_body_ids - self._journalled_pending)
         entry = {name: value for name, value in (
-            ("records", items), ("replaced", removed), ("dirty", dirty)) if value}
+            ("records", items), ("replaced", removed), ("dirty", dirty),
+            ("pending", pending)) if value}
         if entry:
             self._journal.append([entry])
         self._journalled_dirty.update(dirty)
+        self._journalled_pending.update(pending)
         self.results.extend(items)
         self.processed_keys |= keys
         self._held_keys |= keys
@@ -487,6 +497,15 @@ class IncrementalWriter:
         (self.output_path.parent / ERRORS_PARTIAL).unlink(missing_ok=True)
         atexit.unregister(self._exit_hook)
 
+    def keep_pending(self, body_id):
+        """Leave body_id in the upstream dirty file so the next ordinary run
+        processes it again. What this run wrote for it still cascades.
+
+        Call it before the append() of the body's records: that line saves the
+        ID too. An ID added after the last append() is lost in a crash, and a
+        resumed run would then skip the body as done."""
+        self._pending_body_ids.add(body_id)
+
     def finalize(self) -> int:
         # Single-consumer invariant: each dirty_ids.json is drained by exactly
         # one consumer (the next step, via --input). If two steps read the same
@@ -500,16 +519,21 @@ class IncrementalWriter:
             metadata["completed_at"] = datetime.now(timezone.utc).isoformat()
         assert self._journal is not None
         text = _encode({"metadata": metadata, "results": self.results})
+        late = sorted(self._pending_body_ids - self._journalled_pending)
+        if late:  # added since the last append()
+            self._journal.append([{"pending": late}])
+            self._journalled_pending.update(late)
         self._journal.append(
             [{FINALIZING: hashlib.sha256(text.encode("utf-8")).hexdigest()}])
         write_json(self.output_path, text)
         write_json(own_path, sorted(previous_own | self.dirty_body_ids | self._consumed_upstream_ids))
         up = self._upstream_dirty_path
-        if self._upstream_dirty_ids and up is not None:
+        if (self._upstream_dirty_ids or self._pending_body_ids) and up is not None:
             if up.resolve() == own_path.resolve():
                 print("Dirty: upstream file is this step's own file; not consuming")
             else:
-                write_json(up, sorted(self._upstream_dirty_ids - self._consumed_upstream_ids))
+                write_json(up, sorted((self._upstream_dirty_ids - self._consumed_upstream_ids)
+                                      | self._pending_body_ids))
         if self.deferred_dirty_body_ids:
             ids = sorted(self.deferred_dirty_body_ids)
             print(

@@ -104,3 +104,7 @@ The continuation-row logic lives in `src/lib/table_utils.py` (`normalize_header_
 Published `row_id`s depend on a row's position in its file. When a better extraction adds rows to a log that is already published, list the positions of the added rows here (positions in this step's output rows, by `file_url`). `extract_disclosures_canonicalize` then gives the added rows ids of their own and leaves every other row's id unchanged. This also protects `redactions.json`, which is keyed by `row_id`.
 
 After re-extracting a log, compare ids with the published data before publishing.
+
+## Web pages
+
+Web page records (`file_type: "html"`) pass through unchanged: their header is already exact.

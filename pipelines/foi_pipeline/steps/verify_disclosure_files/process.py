@@ -17,6 +17,7 @@ from pathlib import Path
 
 from lib.cli_utils import add_common_args, filter_by_public_body
 from lib.file_utils import append_error, read_json, write_json, write_status, IncrementalWriter
+from lib.html_log_tables import listed_entry, load_pipeline_html_logs
 from lib.http_utils import fetch
 
 STEP_NAME = "verify_disclosure_files"
@@ -340,13 +341,46 @@ def _sync_exclusions(writer, exclusions, input_urls, public_body=None):
                 print(f"WARNING: excluded_files.json lists a URL not in the input: {url}")
 
 
-def _verify_one(item, cache, step_dir, exclusions=None):
+def _log(step_dir, error_type, message, item):
+    append_error(step_dir, {
+        "step": STEP_NAME,
+        "timestamp": datetime.datetime.now(datetime.timezone.utc).isoformat(),
+        "error_type": error_type,
+        "error_message": message,
+        "context": {"file_url": item["file_url"], "public_body_id": item.get("public_body_id")},
+    })
+
+
+def _verify_listed(item, step_dir, entry, before):
+    """The record for a page, or for a file the list keeps out; None to verify as usual."""
+    if item["file_type"] == "html":
+        if entry:
+            return {**item, "verification_status": "verified", "verification_signal": "html_listed"}
+        _log(step_dir, "HtmlLogNotListed", "Page record of a body not on the HTML log list", item)
+        return {**item, "verification_status": "unverified",
+                "verification_signal": "html_log_not_listed"}
+    if not entry or entry.get("linked_files", "hold") == "extract":
+        return None
+    if (before and before.get("verification_status") == "rejected"
+            and before.get("verification_signal") != EXCLUSION_SIGNAL):
+        return {**item, "verification_status": "rejected",
+                "verification_signal": before.get("verification_signal")}
+    _log(step_dir, "HtmlLogLinkedFile",
+         "File linked from a body read from HTML; not extracted, needs review", item)
+    return {**item, "verification_status": "unverified", "verification_signal": "html_log_listed"}
+
+
+def _verify_one(item, cache, step_dir, exclusions=None, entry=None, before=None):
     """Download and verify a single file. Returns None on download failure, result record on success."""
     file_url = item["file_url"]
     file_type = item["file_type"]
 
     if exclusions and file_url in exclusions:
         return {**item, "verification_status": "rejected", "verification_signal": EXCLUSION_SIGNAL}
+
+    listed = _verify_listed(item, step_dir, entry, before)
+    if listed:
+        return listed
 
     try:
         cached_path = cache.get_file_path(file_url, step_dir)
@@ -392,7 +426,9 @@ def _verify_one(item, cache, step_dir, exclusions=None):
         return {**item, "verification_status": "unverified", "verification_signal": None}
 
 
-def process(input_data, step_dir, writer, verbose=False, max_workers=4, public_body=None):
+def process(input_data, step_dir, writer, verbose=False, max_workers=4, public_body=None,
+            html_logs=None, previous=()):
+    """``previous`` is this step's last records, read before the writer evicts any."""
     errors_path = Path(step_dir) / "errors.json"
     if not errors_path.exists():
         write_json(errors_path, [])
@@ -411,9 +447,13 @@ def process(input_data, step_dir, writer, verbose=False, max_workers=4, public_b
     if not pending:
         return
 
+    before = {r["file_url"]: r for r in previous}
     results = []
     with ThreadPoolExecutor(max_workers=max_workers) as executor:
-        futures = {executor.submit(_verify_one, item, cache, step_dir, exclusions): item for item in pending}
+        futures = {executor.submit(
+            _verify_one, item, cache, step_dir, exclusions,
+            listed_entry(html_logs, item.get("public_body_id")), before.get(item["file_url"]),
+        ): item for item in pending}
         for future in as_completed(futures):
             result = future.result()
             if result is not None:
@@ -447,6 +487,9 @@ def main():
         print(f"No input record for public_body_id={args.public_body}", file=sys.stderr)
         sys.exit(0)
 
+    html_logs = load_pipeline_html_logs(step_dir.parent)
+    previous = read_json(output_path).get("results", []) if output_path.exists() else []
+
     writer = IncrementalWriter(
         output_path, STEP_NAME, key_field="file_url", force=args.force,
         override_path=override_path,
@@ -459,7 +502,7 @@ def main():
         print(f"Resuming: {len(writer.processed_keys)} already done, skipping...")
 
     process(input_data, step_dir, writer, verbose=args.verbose, max_workers=args.workers,
-            public_body=args.public_body)
+            public_body=args.public_body, html_logs=html_logs, previous=previous)
     count = writer.finalize()
     write_status(step_dir, count)
     if args.verbose:

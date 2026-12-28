@@ -79,7 +79,9 @@ def process(input_data, step_dir, writer, verbose=False):
         rows = item.get("rows")
         header_row_idx = item.get("header_row_idx")
 
-        if rows is None or header_row_idx is None:
+        # An HTML header is already exact: repair could merge a sparse first row
+        # into it, or rename a "Date" the body's settings have decided
+        if rows is None or header_row_idx is None or item.get("file_type") == "html":
             writer.append([{**item}])
             if verbose:
                 print(".", end="", flush=True)

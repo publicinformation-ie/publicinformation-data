@@ -330,5 +330,37 @@
     "disclosure_page_url": "https://www.kilkennycoco.ie/eng/your_council/freedom_of_information/freedom-of-information-requests/freedom-of-information-disclosure-log.html",
     "source_method": "manual",
     "overridden": true
+  },
+  {
+    "public_body_id": 1238,
+    "name": "Dublin City University",
+    "foi_page_url": "https://www.dcu.ie/foi",
+    "disclosure_page_url": "https://www.dcu.ie/foi/freedom-information-disclosure-logs",
+    "source_method": "manual",
+    "overridden": true
+  },
+  {
+    "public_body_id": 1152,
+    "name": "Commission for Railway Regulation",
+    "foi_page_url": "https://crr.ie/corporate-governance",
+    "disclosure_page_url": "https://crr.ie/corporate-governance",
+    "source_method": "manual",
+    "overridden": true
+  },
+  {
+    "public_body_id": 1469,
+    "name": "Laois and Offaly Education and Training Board",
+    "foi_page_url": "https://loetb.ie/organisation-support-development/corporate-services/freedom-of-information/how-to-make-an-foi-request/",
+    "disclosure_page_url": "https://loetb.ie/organisation-support-development/corporate-services/freedom-of-information/foi-publication-scheme/foi-disclosure-log/",
+    "source_method": "manual",
+    "overridden": true
+  },
+  {
+    "public_body_id": 1643,
+    "name": "Pre-Hospital Emergency Care Council (PHECC)",
+    "foi_page_url": "https://phecc.ie/freedom-of-information-foi-publication-scheme/",
+    "disclosure_page_url": "https://phecc.ie/freedom-of-information-foi-publication-scheme/",
+    "source_method": "manual",
+    "overridden": true
   }
 ]

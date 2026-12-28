@@ -197,6 +197,8 @@ def split_file(item: dict) -> tuple:
     header_row_idx = item.get("header_row_idx")
     if rows is None or header_row_idx is None or header_row_idx >= len(rows):
         return item, []
+    if item.get("file_type") == "html":
+        return item, []  # each HTML cell sits under the column the page gave it
 
     original = item
     item, errors = split_joined_columns(item)
