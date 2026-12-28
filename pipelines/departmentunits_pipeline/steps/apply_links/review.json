@@ -3,178 +3,178 @@
     "1196/horse-and-greyhound-racing-teagasc|1774|names": {
       "decision": "accept",
       "reason": "The source names the body without saying what the relationship is.",
-      "confirmed_by_user": false
+      "confirmed_by_user": true
     },
     "1197/child-policy-and-tusla-governance-division|1112|oversees": {
       "decision": "accept",
       "reason": "The source says the unit has governance or oversight of the body.",
-      "confirmed_by_user": false
+      "confirmed_by_user": true
     },
     "1197/child-policy-and-tusla-governance-division|1589|oversees": {
       "decision": "accept",
       "reason": "The source says the unit has governance or oversight of the body.",
-      "confirmed_by_user": false
+      "confirmed_by_user": true
     },
     "1197/child-policy-and-tusla-governance-division|general_remit": {
       "decision": "reject",
       "reason": "Generic management wording in a role description; it does not say the unit covers the department's agencies.",
-      "confirmed_by_user": false
+      "confirmed_by_user": true
     },
     "1197/corporate-governance-and-strategic-coordination-unit|1611|oversees": {
       "decision": "accept",
       "reason": "The source says the unit has governance or oversight of the body.",
-      "confirmed_by_user": false
+      "confirmed_by_user": true
     },
     "1197/department-learning-and-development-external-hr-governance|1004|oversees": {
       "decision": "accept",
       "reason": "The source says HR oversight and control; it is limited to HR.",
-      "confirmed_by_user": false
+      "confirmed_by_user": true
     },
     "1197/department-learning-and-development-external-hr-governance|1112|oversees": {
       "decision": "accept",
       "reason": "The source says HR oversight and control; it is limited to HR.",
-      "confirmed_by_user": false
+      "confirmed_by_user": true
     },
     "1197/department-learning-and-development-external-hr-governance|1589|oversees": {
       "decision": "accept",
       "reason": "The source says HR oversight and control; it is limited to HR.",
-      "confirmed_by_user": false
+      "confirmed_by_user": true
     },
     "1197/disability-governance-and-performance|1394|oversees": {
       "decision": "accept",
       "reason": "The source says the unit has governance or oversight of the body.",
-      "confirmed_by_user": false
+      "confirmed_by_user": true
     },
     "1197/guardian-ad-litem-national-service|1364|same_as": {
       "decision": "accept",
       "reason": "The listed unit is that body.",
-      "confirmed_by_user": false
+      "confirmed_by_user": true
     },
     "1197/tusla-governance-and-performance-oversight-unit|1112|oversees": {
       "decision": "accept",
       "reason": "The source says the unit has governance or oversight of the body.",
-      "confirmed_by_user": false
+      "confirmed_by_user": true
     },
     "1198/air-noise-and-epa-licencing|1263|oversees": {
       "decision": "accept",
       "link_type": "names",
       "reason": "The sentence gives policy duties of a section with EPA in its name; it does not say it oversees the EPA.",
-      "confirmed_by_user": false
+      "confirmed_by_user": true
     },
     "1198/corporate-governance-non-commercial|general_remit": {
       "decision": "accept",
       "reason": "The wording says the unit covers the department's State bodies in general.",
-      "confirmed_by_user": false
+      "confirmed_by_user": true
     },
     "1199/psm-governance-and-policy|1148|oversees": {
       "decision": "accept",
       "reason": "The source says the unit has governance or oversight of the body.",
-      "confirmed_by_user": false
+      "confirmed_by_user": true
     },
     "1199/psm-governance-and-policy|1655|oversees": {
       "decision": "accept",
       "reason": "The source says the unit has governance or oversight of the body.",
-      "confirmed_by_user": false
+      "confirmed_by_user": true
     },
     "1199/psm-governance-and-policy|1777|oversees": {
       "decision": "accept",
       "reason": "The source says the unit has governance or oversight of the body.",
-      "confirmed_by_user": false
+      "confirmed_by_user": true
     },
     "1199/state-body-governance|general_remit": {
       "decision": "accept",
       "reason": "The wording says the unit covers the department's State bodies in general.",
-      "confirmed_by_user": false
+      "confirmed_by_user": true
     },
     "1201/initial-teacher-education-and-teaching-council|1809|names": {
       "decision": "accept",
       "reason": "The source names the body without saying what the relationship is.",
-      "confirmed_by_user": false
+      "confirmed_by_user": true
     },
     "1202/intellectual-property-intellectual-property-office-of-ireland|1423|names": {
       "decision": "accept",
       "reason": "The source names the body without saying what the relationship is.",
-      "confirmed_by_user": false
+      "confirmed_by_user": true
     },
     "1202/workplace-relations-commission|1880|same_as": {
       "decision": "accept",
       "reason": "The listed unit is that body.",
-      "confirmed_by_user": false
+      "confirmed_by_user": true
     },
     "1203/shareholding-and-financial-advisory-division|1432|names": {
       "decision": "accept",
       "reason": "The source names the body without saying what the relationship is.",
-      "confirmed_by_user": false
+      "confirmed_by_user": true
     },
     "1203/shareholding-and-financial-advisory-division|1544|names": {
       "decision": "accept",
       "reason": "The source names the body without saying what the relationship is.",
-      "confirmed_by_user": false
+      "confirmed_by_user": true
     },
     "1207/affordable-housing-ahf-and-lda-delivery|1791|names": {
       "decision": "accept",
       "reason": "The source names the body without saying what the relationship is.",
-      "confirmed_by_user": false
+      "confirmed_by_user": true
     },
     "1207/state-body-oversight-and-governance-unit|general_remit": {
       "decision": "accept",
       "reason": "The wording says the unit covers the department's State bodies in general.",
-      "confirmed_by_user": false
+      "confirmed_by_user": true
     },
     "1208/anti-money-laundering-compliance-and-criminal-injuries-compensation-tribunal|1181|names": {
       "decision": "accept",
       "reason": "The source names the body without saying what the relationship is.",
-      "confirmed_by_user": false
+      "confirmed_by_user": true
     },
     "1208/corporate-services-forensic-science-ireland|1309|names": {
       "decision": "reject",
       "reason": "The body name is the bracketed label we added to tell two units apart, not a quote from the page.",
-      "confirmed_by_user": false
+      "confirmed_by_user": true
     },
     "1208/corporate-services-irish-prison-service|1442|names": {
       "decision": "reject",
       "reason": "The body name is the bracketed label we added to tell two units apart, not a quote from the page.",
-      "confirmed_by_user": false
+      "confirmed_by_user": true
     },
     "1208/forensic-science-ireland|1309|same_as": {
       "decision": "accept",
       "reason": "The listed unit is that body.",
-      "confirmed_by_user": false
+      "confirmed_by_user": true
     },
     "1208/irish-prison-service|1442|same_as": {
       "decision": "accept",
       "reason": "The listed unit is that body.",
-      "confirmed_by_user": false
+      "confirmed_by_user": true
     },
     "1208/office-of-the-state-pathologist|1609|same_as": {
       "decision": "accept",
       "reason": "The listed unit is that body.",
-      "confirmed_by_user": false
+      "confirmed_by_user": true
     },
     "1208/probation-service|1647|same_as": {
       "decision": "accept",
       "reason": "The listed unit is that body.",
-      "confirmed_by_user": false
+      "confirmed_by_user": true
     },
     "1209/office-of-government-procurement-ogp|1593|same_as": {
       "decision": "accept",
       "reason": "The listed unit is that body.",
-      "confirmed_by_user": false
+      "confirmed_by_user": true
     },
     "1209/office-of-the-government-chief-information-officer-ogcio|1600|same_as": {
       "decision": "accept",
       "reason": "The listed unit is that body.",
-      "confirmed_by_user": false
+      "confirmed_by_user": true
     },
     "1209/public-procurement-policy-service-delivery-and-digitilisation-office-of-government-procurement-ogp|1593|names": {
       "decision": "accept",
       "reason": "The source names the body without saying what the relationship is.",
-      "confirmed_by_user": false
+      "confirmed_by_user": true
     },
     "1211/communications-and-press-office-incl-cib|1121|names": {
       "decision": "accept",
       "reason": "The source names the body without saying what the relationship is.",
-      "confirmed_by_user": false
+      "confirmed_by_user": true
     }
   },
   "manual_links": []
