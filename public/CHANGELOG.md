@@ -7,7 +7,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 ## [department-units 1.0.0] - 2026-12-28
 
 ### Added
-- A new dataset, `department-units`: 942 units of the 18 government departments as listed on gov.ie, and 29 links from units to public bodies, each with a quote and source. Three units have a general remit over their department's State bodies. A unit with `none_found` means the sources checked show no link, not that none exists.
+- A new dataset, `department-units`: 942 units of the 18 government departments as listed on gov.ie, and 30 links from units to public bodies, each with a quote and source. Three units have a general remit over their department's State bodies. A unit with `none_found` means the sources checked show no link, not that none exists.
 - A new pipeline, `pipelines/departmentunits_pipeline/`, with four steps and reviewed `override.json` and `review.json` files.
 
 ### Known gaps

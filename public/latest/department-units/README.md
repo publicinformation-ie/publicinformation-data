@@ -11,7 +11,7 @@ last-updated date. Departments reorganise often; this is not a history.
 | File | What it holds |
 |---|---|
 | [units.csv](https://data.publicinformation.ie/latest/department-units/units.csv) | 942 units: name, department, division above it, link status, source |
-| [unit-body-links.csv](https://data.publicinformation.ie/latest/department-units/unit-body-links.csv) | 29 links from a unit to a public body, each with a quote |
+| [unit-body-links.csv](https://data.publicinformation.ie/latest/department-units/unit-body-links.csv) | 30 links from a unit to a public body, each with a quote |
 | [department-units.jsonld](https://data.publicinformation.ie/latest/department-units/department-units.jsonld) | Both tables as Linked Data |
 
 Column definitions: [units](https://data.publicinformation.ie/latest/department-units/units.csv-metadata.json), [links](https://data.publicinformation.ie/latest/department-units/unit-body-links.csv-metadata.json).
