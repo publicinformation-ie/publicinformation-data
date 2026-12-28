@@ -6,7 +6,9 @@ still structurally unreliable is emptied (rows -> []) and flagged, so malformed
 tables never reach downstream status/decision parsing. xlsx/xls are scored for
 information only and never emptied. PDFs with a manual column_mappings.json
 override are gated like any other, but scored with the override's own
-column_mapping as the role map (instead of the header row).
+column_mapping as the role map (instead of the header row). A PDF whose printed
+header is replaced by header_overrides.json is scored with the replacement, the
+header its records are published from.
 """
 import argparse
 import json
@@ -15,9 +17,10 @@ from dataclasses import asdict
 from pathlib import Path
 
 from lib.cli_utils import add_common_args, filter_by_public_body
+from lib.column_map import canonicalize_header
 from lib.file_utils import IncrementalWriter, append_errors, read_json, write_json, write_status
 from lib.value_kinds import ROLE_KIND
-from lib.table_structure import DEFAULT_THRESHOLDS, StructureScore, failed_checks, passes, score_table, unswap_decision_cells
+from lib.table_structure import DEFAULT_THRESHOLDS, StructureScore, failed_checks, passes, score_table, unswap_cells
 
 STEP_NAME = "assess_table_structure"
 ERROR_MESSAGE = "no extractor produced a structurally reliable table"
@@ -36,6 +39,25 @@ def _load_override_role_maps(step_dir) -> dict[str, dict[int, str]]:
     for url, entry in json.loads(path.read_text()).items():
         out[url] = {int(i): role for i, role in entry.get("column_mapping", {}).items()
                     if isinstance(role, str) and role in ROLE_KIND}
+    return out
+
+
+def _load_header_role_maps(step_dir) -> dict[str, dict[int, str]]:
+    """file_url -> {column index: role} for each 'replace' entry in
+    extract_disclosures_normalize_header/header_overrides.json.
+
+    An 'insert' entry is left out: that table has no header row, so its first
+    row is a request and the scorer already leaves its roles unmeasured."""
+    if step_dir is None:
+        return {}
+    path = Path(step_dir).parent / "extract_disclosures_normalize_header" / "header_overrides.json"
+    if not path.exists():
+        return {}
+    out = {}
+    for url, entry in json.loads(path.read_text()).items():
+        if entry["action"] == "replace":
+            roles = ((i, canonicalize_header(h)) for i, h in enumerate(entry["headers"]))
+            out[url] = {i: role for i, role in roles if role in ROLE_KIND}
     return out
 
 
@@ -82,6 +104,7 @@ def _rebuild_errors(step_dir, results):
 
 def process(input_data, writer, step_dir=None, verbose=False):
     override_maps = _load_override_role_maps(step_dir)
+    role_maps = {**_load_header_role_maps(step_dir), **override_maps}
     for item in input_data["results"]:
         file_url = item["file_url"]
         if writer.is_processed(file_url):
@@ -94,10 +117,10 @@ def process(input_data, writer, step_dir=None, verbose=False):
 
         swapped = []
         if item.get("file_type") == "pdf" and file_url not in override_maps:
-            fixed = unswap_decision_cells(rows)
+            fixed = unswap_cells(rows)
             swapped = [i for i, (old, new) in enumerate(zip(rows, fixed)) if old != new]
             rows = fixed
-        score = score_table(rows, role_map=override_maps.get(file_url))
+        score = score_table(rows, role_map=role_maps.get(file_url))
         out = {**item, "rows": rows, "table_structure": asdict(score)}
         if swapped:
             out["swapped_decision_rows"] = swapped

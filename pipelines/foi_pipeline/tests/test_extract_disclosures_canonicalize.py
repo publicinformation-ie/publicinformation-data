@@ -1651,3 +1651,29 @@ def test_row_holding_only_a_stray_mark_in_the_reference_cell_is_not_a_record():
 ])
 def test_canonicalize_headers_seen_in_department_logs(header, expected):
     assert canonicalize_header(header) == expected
+
+
+def test_is_repeated_header_row_false_when_one_column_name_repeats():
+    # 'No' is also short for 'Number'. An Coimisiún Pleanála ends most rows 'No', 'No'
+    # (no review, no appeal), and 183 of its requests were dropped as headers.
+    row = ["765", None, "N/A", "Housing units granted", "Non-personal", "Part-Grant", None, "No", "No"]
+    assert _is_repeated_header_row(row) is False
+
+
+def test_is_repeated_header_row_false_for_a_row_with_a_full_date():
+    row = ["FOI-131-2023", "Category", "28/06/23", "NON PERS", "OTHERS", "Decision"]
+    assert _is_repeated_header_row(row) is False
+
+
+def test_moved_rows_keep_their_published_ids(monkeypatch):
+    from lib.column_map import compute_row_id
+    from steps.extract_disclosures_canonicalize import process
+    url = "https://example.ie/log.pdf"
+    at = [compute_row_id(url, i) for i in range(6)]
+    # The request at row 3 was published as row 4, and old row 2 is gone.
+    monkeypatch.setattr(process, "_PUBLISHED_ROW_IDS", {url: {"moved": {at[3]: at[4]}, "retired": [at[2]]}})
+    ids = [process._row_id({"file_url": url}, i) for i in range(1, 6)]
+    assert ids[0] == at[1] and ids[2] == at[4] and ids[4] == at[5]
+    assert ids[1] == compute_row_id(url, "recovered:2")  # not the retired id
+    assert ids[3] == compute_row_id(url, "recovered:4")  # not the moved request's id
+    assert len(set(ids)) == 5

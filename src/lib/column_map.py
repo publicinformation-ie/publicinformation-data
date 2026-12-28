@@ -3,6 +3,8 @@ import re
 from typing import Optional
 from lib.text_utils import normalize_header
 
+_FULL_DATE_CELL = re.compile(r"\d{4}-\d{2}-\d{2}|\d{1,2}[/.-]\d{1,2}[/.-](\d{4}|\d{2})")
+
 CANONICAL_COLUMNS: list[str] = [
     'foi_reference_id',
     'date_received',
@@ -408,8 +410,15 @@ def canonicalize_header(header: str | None) -> Optional[str]:
 
 
 def is_repeated_header_row(row: list, threshold: int = 2) -> bool:
-    """True if 2+ raw cells are known column headers: a header reprinted at a page break."""
-    return sum(1 for cell in row if cell and canonicalize_header(str(cell)) is not None) >= threshold
+    """True if raw cells name 2+ different columns: a header reprinted at a page break.
+
+    One name twice is not enough ('No' | 'No' answers two questions; it does not
+    head two reference columns), and a header never holds a full date.
+    """
+    cells = [str(cell) for cell in row if cell]
+    if any(_FULL_DATE_CELL.fullmatch(cell.strip()) for cell in cells):
+        return False
+    return len({canonicalize_header(cell) for cell in cells} - {None}) >= threshold
 
 
 def canonicalize_headers(headers: list[str]) -> dict[str, Optional[str]]:

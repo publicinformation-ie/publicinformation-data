@@ -153,9 +153,32 @@ def _apply_manual_mapping(item: dict, mapping: dict) -> tuple[list, list, int]:
     return results, errors, header_rows_dropped
 
 
+# {file_url: {"moved": {id by position: published id}, "retired": [published ids]}} for
+# files whose rows moved when they were read again. See the README.
+_PUBLISHED_ROW_IDS = read_json(Path(__file__).parent / "published_row_ids.json")
+
+
 def _row_id(item: dict, index: int) -> str:
-    """Id for one row. Rows recovered later get ids of their own, so the rows
-    that were already published keep the ids they have."""
+    """Id for one row, keeping the id it was first published under.
+
+    A row must never take over an id that belonged to another request, so one that
+    lands on such an id gets an id of its own.
+    """
+    row_id = _positional_row_id(item, index)
+    published = _PUBLISHED_ROW_IDS.get(item["file_url"])
+    if not published:
+        return row_id
+    moved = published["moved"]
+    if row_id in moved:
+        return moved[row_id]
+    if row_id in moved.values() or row_id in published["retired"]:
+        return compute_row_id(item["file_url"], f"recovered:{index}")
+    return row_id
+
+
+def _positional_row_id(item: dict, index: int) -> str:
+    """Id from the row's position. Rows recovered later get ids of their own, so
+    the rows that were already published keep the ids they have."""
     recovered = item.get("recovered_row_indexes") or []
     if index in recovered:
         return compute_row_id(item["file_url"], f"recovered:{index}")

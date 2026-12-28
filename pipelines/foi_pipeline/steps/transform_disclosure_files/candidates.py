@@ -161,7 +161,7 @@ def _mistral_cache(file_bytes: bytes, file_url: str, ocr_cache_dir: Path) -> Can
 # A request reference as the first thing on a line starts a new row.
 _ROW_START = re.compile(
     r"^(To be assigned|FOI/\d{7}|FOI/Req/\d\d/\d+|FOI-\d+-\d{4}|FOI/\d{4}/\d+|AIE-\d+-\d+-\d{4}|FOI[-/ ]?\d{2,4}[-/]\d+"
-    r"|\d\d-\s?\d{3,4}|\d\d/\d{3,4}|\d{4}[-/]\d{4}|\d{4}$|\d\d-$)(?=\s|$)")
+    r"|FOI \d{4} ?[-–] ?\d{4}|\d\d-\s?\d{3,4}|\d\d/\d{3,4}|\d{4}[-/]\d{4}|\d{4}$|\d\d-$)(?=\s|$)")
 _PAGE_NUMBER = re.compile(r"Page \d+ of \d+")
 _TITLE_ZONE = 120
 _MARGIN = 45  # running heads and page numbers sit within this of the page edge
@@ -211,7 +211,7 @@ def header_position(file_bytes: bytes, headers: list[str],
                 if start and not wrapped:
                     # Text of the next column can begin left of where it should.
                     rest = cells[0][start.end():].strip()
-                    cells[0] = re.sub(r"-\s+", "-", start.group(0))
+                    cells[0] = re.sub(r"(?<! )-\s+", "-", start.group(0))
                     cells[1] = f"{rest} {cells[1]}".strip()
                     rows.append(cells)
                 elif len(rows) > 1:

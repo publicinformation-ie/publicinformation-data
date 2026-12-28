@@ -206,7 +206,7 @@ def test_override_with_a_combined_column_does_not_crash_the_gate(tmp_path):
 
 
 def test_swapped_decision_and_date_cells_are_put_back():
-    from lib.table_structure import unswap_decision_cells
+    from lib.table_structure import unswap_cells
 
     header = ["FOI Req No", "Date Received", "Decision Date", "Decision"]
     rows = [
@@ -217,18 +217,18 @@ def test_swapped_decision_and_date_cells_are_put_back():
         ["F-4", "04/07/2025", "Refused", "Refused"],
     ]
 
-    assert unswap_decision_cells(rows) == [
+    assert unswap_cells(rows) == [
         header, rows[1], ["F-2", "02/07/2025", "16/07/2025", "Refused"], rows[3], rows[4]]
 
 
 def test_a_bare_year_in_the_status_column_is_not_swapped():
-    from lib.table_structure import unswap_decision_cells
+    from lib.table_structure import unswap_cells
 
     rows = [["FOI Req No", "Date Received", "Decision Date", "Decision"],
             ["F-1", "01/07/2025", "Refused", "2019"],
             ["F-2", "01/07/2025", "Refused", "July 2019"]]
 
-    assert unswap_decision_cells(rows) == rows
+    assert unswap_cells(rows) == rows
 
 
 def test_swapped_cells_are_logged(tmp_path):
@@ -240,3 +240,63 @@ def test_swapped_cells_are_logged(tmp_path):
     (error,) = json.loads((tmp_path / "errors.json").read_text())
     assert error["error_type"] == "SwappedDecisionCells"
     assert error["context"] == {"public_body_id": 1, "file_url": "u", "row_indices": [2, 5]}
+
+
+def _run_with_header_overrides(tmp_path, records, overrides):
+    norm = tmp_path / "extract_disclosures_normalize_header"
+    norm.mkdir(exist_ok=True)
+    (norm / "header_overrides.json").write_text(json.dumps(overrides))
+    step_dir = tmp_path / "assess_table_structure"
+    step_dir.mkdir(exist_ok=True)
+    writer = IncrementalWriter(step_dir / "output.json", STEP_NAME, key_field="file_url", force=True)
+    process({"results": records}, writer, step_dir=step_dir)
+    writer.finalize()
+    return json.loads((step_dir / "output.json").read_text())["results"]
+
+
+# The due-date column has no header of its own, so it inherits 'Type of Requester'
+# from the merged cell on its left (Galway County Council Q1 2026).
+MERGED_HEADER_ROWS = [
+    ["Date Received", "Ref", "Details", "Type of Requester", None, "Decision Category", "Decision Date"]
+] + [["06/01/2026", f"14{i:03d}", "Planning", "Other", "04/02/2026", "Part Grant", "07/01/2026"]
+     for i in range(20)]
+MERGED_HEADER_NAMES = ["Date Received", "Reference Number", "Description", "Requester Type",
+                       "Date Due", "Decision", "Decision Date"]
+
+
+def test_replaced_header_names_the_columns_for_the_gate(tmp_path):
+    rec = _rec("u", "pdf", MERGED_HEADER_ROWS)
+    assert _run_with_header_overrides(tmp_path, [rec], {})[0]["rows"] == []
+    out = _run_with_header_overrides(
+        tmp_path, [rec], {"u": {"action": "replace", "headers": MERGED_HEADER_NAMES, "reason": "r"}})
+    assert out[0]["rows"] == MERGED_HEADER_ROWS
+    assert "table_structure_unreliable" not in out[0]
+
+
+def test_replaced_header_still_gates_a_shifted_table(tmp_path):
+    shifted = [MERGED_HEADER_NAMES[1:4] + ["Date Received", "Date Due", "Decision", "Decision Date"],
+               *MERGED_HEADER_ROWS[1:]]
+    out = _run_with_header_overrides(
+        tmp_path, [_rec("u", "pdf", shifted)],
+        {"u": {"action": "replace", "headers": shifted[0], "reason": "r"}})
+    assert out[0]["rows"] == []
+
+
+def test_inserted_header_does_not_supply_roles(tmp_path):
+    """A headerless table is scored as before: its first row is data, not a header."""
+    rows = MERGED_HEADER_ROWS[1:]
+    out = _run_with_header_overrides(
+        tmp_path, [_rec("u", "pdf", rows)],
+        {"u": {"action": "insert", "headers": MERGED_HEADER_NAMES, "reason": "r"}})
+    assert out[0]["table_structure"]["roles_unmapped"] is True
+
+
+def test_column_mapping_wins_over_a_replaced_header(tmp_path):
+    canon = tmp_path / "extract_disclosures_canonicalize"
+    canon.mkdir()
+    (canon / "column_mappings.json").write_text(json.dumps(
+        {"u": {"column_mapping": {"0": "date_received", "1": "foi_reference_id", "3": "requester_type"}}}))
+    out = _run_with_header_overrides(
+        tmp_path, [_rec("u", "pdf", MERGED_HEADER_ROWS)],
+        {"u": {"action": "replace", "headers": ["Requester Type"] * 7, "reason": "r"}})
+    assert out[0]["rows"] == MERGED_HEADER_ROWS

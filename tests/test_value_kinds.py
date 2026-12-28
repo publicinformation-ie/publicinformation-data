@@ -12,7 +12,7 @@ def test_is_date_accepts_d_mon_yy(text):
 
 
 @pytest.mark.parametrize("text", [
-    "2 7 - J a n -20", "Jan-18", "-Jan-18", "04-January-18", "04-Jan",
+    "2 7 - J a n -20", "Jan-18", "-Jan-18", "04-January-18", 
 ])
 def test_is_date_rejects_garbled_or_incomplete(text):
     assert not _is_date(text)
@@ -28,3 +28,9 @@ def test_is_date_existing_formats_unchanged(text):
 @pytest.mark.parametrize("text", ["Granted", "FOI/2018/12", "hello world"])
 def test_is_date_non_dates_unchanged(text):
     assert not _is_date(text)
+
+
+def test_day_and_month_without_a_year_is_a_date():
+    """Transport Q2 2018 prints "04-Apr"; it is not a reference."""
+    from lib.value_kinds import cell_kinds
+    assert "date" in cell_kinds("04-Jan")

@@ -73,11 +73,17 @@ _JOINED_COLUMNS = {
 }
 
 # Canonical names for date columns — split detection applies only to these.
+# 44287 is 1 April 2021 in a spreadsheet.
+_DAY_NUMBER_RE = re.compile(r"4\d{4}")
 _DATE_CANONICALS = frozenset({"date_received", "decision_date"})
 
 
 def _column_has_embedded_refids(rows: list, col_idx: int, header_row_idx: int) -> bool:
     """Return True if any data-row cell in this column is a pure FOI reference ID."""
+    cells = [str(r[col_idx]).strip() for r in rows[header_row_idx + 1:]
+             if r and col_idx < len(r) and r[col_idx]]
+    if cells and all(_DAY_NUMBER_RE.fullmatch(c) for c in cells):
+        return False  # spreadsheet dates, read by extract_disclosures_normalize_rows
     for row in rows[header_row_idx + 1:]:
         if not row or col_idx >= len(row):
             continue

@@ -9,6 +9,7 @@ from lib.table_structure import (
     passes,
     score_table,
     StructureScore,
+    unswap_cells,
 )
 from steps.transform_disclosure_files.eval.evaluate import has_newline_split_row
 
@@ -360,8 +361,9 @@ def test_composite_unchanged():
         'qqi_2026_trailing_optional': 1.0,
         'repeated_header_every_page_2023': 0.764705882353,
         'rte_2018_p1_override_rows': 1.0,
-        'rte_2018_shifted': 0.842936288089,
-        'rte_q4_2019_split_words': 0.206611570248,
+        # A misaligned table: dates under other headings now count against it.
+        'rte_2018_shifted': 0.8335180055401662,
+        'rte_q4_2019_split_words': 0.1983471074380165,
         'stvincents_2018_brand': 1.0,
         'wicklow_2023_continuations': 0.977142857143,
     }
@@ -434,3 +436,46 @@ def test_reference_printed_with_spaces_is_not_a_date():
 
     for ref in ("0266- 2026", "17 - 093"):
         assert foreign_kind(ref, "foi_reference_id") is None, ref
+
+
+def test_value_opening_with_na_is_not_a_broken_word():
+    """Cork County prints 'Client' beside 'n/a personal'."""
+    rows = clean_rows()
+    for row in rows[1:12]:
+        row[2], row[3] = "Client", "n/a personal"
+    assert score_table(rows).cross_cell_split_rate == 0.0
+
+
+def test_reprinted_header_in_other_words_is_not_contamination():
+    """RTÉ Q4 2018 reprints its header on each page with small differences."""
+    rows = clean_rows()
+    for at in (5, 10, 15):
+        rows.insert(at, ["Ref No.", "Date received", "Summary of Request", "Requestor", "Decision"])
+    assert score_table(rows).worst_role_contamination == 0.0
+
+
+def test_date_and_reference_printed_in_each_others_column_are_put_back():
+    """Trinity College 2017: the two columns change places after the first page."""
+    header = ["Date Request was Received", "Our Ref", "Summary", "Requester", "Decision"]
+    good = ["6 January 2017", "TCD/0793/FOI", "All records", "Journalist", "Granted"]
+    swapped = ["TCD/0803/FOI", "9 February 2017", "All records", "Journalist", "Granted"]
+    assert unswap_cells([header, good, swapped]) == [
+        header, good, ["9 February 2017", "TCD/0803/FOI", "All records", "Journalist", "Granted"]]
+
+
+@pytest.mark.parametrize("row", [
+    ["TCD/0803/FOI", "TCD/0804/FOI", "Records", "Other", "Granted"],
+    ["", "9 February 2017", "Records", "Other", "Granted"],
+    ["04-Apr", "9 February 2017", "Records", "Other", "Granted"],
+])
+def test_date_and_reference_left_alone_unless_both_are_certain(row):
+    header = ["Date Request was Received", "Our Ref", "Summary", "Requester", "Decision"]
+    assert unswap_cells([header, row]) == [header, row]
+
+
+def test_dates_printed_with_dots_and_slashes_are_one_type():
+    """Department of Defence 2020 changes from 29/06/2020 to 06.07.2020 half way."""
+    rows = clean_rows()
+    for row in rows[1:11]:
+        row[1] = row[1].replace("/", ".")
+    assert score_table(rows).column_type_purity == 1.0

@@ -233,5 +233,156 @@
       "3": "decision_status",
       "4": "decision_date"
     }
-  }
+  },
+  "https://assets.gov.ie/static/documents/foi-disclosure-log-2022-q3.pdf": {
+    "source_method": "manual",
+    "overridden": true,
+    "pdf_extractor": "mistral_cache",
+    "column_mapping": {
+      "0": [
+        "date_received",
+        "foi_reference_id"
+      ],
+      "1": "requester_type",
+      "2": "request_description",
+      "3": "decision_status",
+      "4": "decision_date"
+    }
+  },
+  "https://assets.gov.ie/static/documents/foi-disclosure-log-2022-q4.pdf": {
+    "source_method": "manual",
+    "overridden": true,
+    "pdf_extractor": "mistral_cache",
+    "column_mapping": {
+      "0": [
+        "date_received",
+        "foi_reference_id"
+      ],
+      "1": "requester_type",
+      "2": "request_description",
+      "3": "decision_status",
+      "4": "decision_date"
+    }
+  },
+  "https://assets.gov.ie/static/documents/foi-disclosure-log-2023-q1.pdf": {
+    "source_method": "manual",
+    "overridden": true,
+    "pdf_extractor": "mistral_cache",
+    "column_mapping": {
+      "0": [
+        "date_received",
+        "foi_reference_id"
+      ],
+      "1": "requester_type",
+      "2": "request_description",
+      "3": "decision_status",
+      "4": "decision_date"
+    }
+  },
+  "https://assets.gov.ie/static/documents/foi-disclosure-log-2023-q3.pdf": {
+    "source_method": "manual",
+    "overridden": true,
+    "pdf_extractor": "mistral_cache",
+    "column_mapping": {
+      "0": [
+        "date_received",
+        "foi_reference_id"
+      ],
+      "1": "requester_type",
+      "2": "request_description",
+      "3": "decision_status",
+      "4": "decision_date"
+    }
+  },
+  "https://assets.gov.ie/static/documents/foi-disclosure-log-2024-q1.pdf": {
+    "source_method": "manual",
+    "overridden": true,
+    "pdf_extractor": "mistral_cache",
+    "column_mapping": {
+      "0": [
+        "date_received",
+        "foi_reference_id"
+      ],
+      "1": "requester_type",
+      "2": "request_description",
+      "3": "decision_status",
+      "4": "decision_date"
+    }
+  },
+  "https://assets.gov.ie/static/documents/foi-disclosure-log-2024-q2.pdf": {
+    "source_method": "manual",
+    "overridden": true,
+    "pdf_extractor": "mistral_cache",
+    "column_mapping": {
+      "0": [
+        "date_received",
+        "foi_reference_id"
+      ],
+      "1": "requester_type",
+      "2": "request_description",
+      "3": "decision_status",
+      "4": "decision_date"
+    }
+  },
+  "https://assets.gov.ie/static/documents/foi-disclosure-log-2024-q3.pdf": {
+    "source_method": "manual",
+    "overridden": true,
+    "pdf_extractor": "mistral_cache",
+    "column_mapping": {
+      "0": [
+        "date_received",
+        "foi_reference_id"
+      ],
+      "1": "requester_type",
+      "2": "request_description",
+      "3": "decision_status",
+      "4": "decision_date"
+    }
+  },
+  "https://assets.gov.ie/static/documents/20250530_-_2024_Q4_Disclosure_Log.pdf": {
+    "source_method": "manual",
+    "overridden": true,
+    "pdf_extractor": "mistral_cache",
+    "column_mapping": {
+      "0": [
+        "date_received",
+        "foi_reference_id"
+      ],
+      "1": "requester_type",
+      "2": "request_description",
+      "3": "decision_status",
+      "4": "decision_date"
+    }
+  },
+  "https://assets.gov.ie/static/documents/530a1a03/FOI_Disclosure_Log_2025-Q4.pdf": {
+    "source_method": "manual",
+    "overridden": true,
+    "pdf_extractor": "pdfplumber",
+    "column_mapping": {
+      "1": [
+        "date_received",
+        "foi_reference_id"
+      ],
+      "2": "requester_type",
+      "3": "request_description",
+      "4": "decision_status",
+      "5": "decision_date"
+    }
+  },
+  "https://assets.gov.ie/static/documents/foi-disclosure-log-2015.pdf": {
+    "source_method": "manual",
+    "overridden": true,
+    "pdf_extractor": "pdfplumber",
+    "column_mapping": {
+      "1": [
+        "date_received",
+        "foi_reference_id"
+      ],
+      "2": "requester_type",
+      "3": "request_description",
+      "4": "decision_status",
+      "5": "decision_date"
+    }
+  },
+  "https://www.comreg.ie/media/2016/03/Disclosure-Log-2015-Publication-1.pdf": {"source_method": "manual", "overridden": true, "pdf_extractor": "camelot_lattice", "column_mapping": {"1": ["foi_reference_id", "requester_type"], "2": "request_description", "3": "decision_status", "4": "decision_date"}}
 }

@@ -3,7 +3,7 @@
 import argparse
 import re
 import sys
-from datetime import datetime, timezone
+from datetime import datetime, timezone, timedelta
 from pathlib import Path
 from typing import Optional
 
@@ -27,7 +27,7 @@ _DATE_PATTERNS = [
     
     # Short year formats: DD-Mon-YY, DD-Mon-YYYY, or DD-Mon- YY (stray space before year,
     # seen in Louth/Limerick PDF extraction)
-    (re.compile(r'^(\d{1,2})-(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)[-\s]+(\d{2,4})$', re.IGNORECASE), True),
+    (re.compile(r'^(\d{1,2})-(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sept?|Oct|Nov|Dec)[-\s]+(\d{2,4})$', re.IGNORECASE), True),
     
     # DD.MM.YYYY or D.M.YYYY
     (re.compile(r'^(\d{1,2})\.(\d{1,2})\.(\d{2,4})$'), False),
@@ -351,6 +351,52 @@ def _return_status_to_its_column(row: list, date_col: int, status_col: Optional[
         row[status_col], row[date_col] = m.groups()
 
 
+_SLASH_DATE_RE = re.compile(r'\s*(\d{1,2})/(\d{1,2})/(\d{4}|\d{2})(?!\d)')
+_MIN_MONTH_FIRST = 3
+_DAY_NUMBER_RE = re.compile(r'4\d{4}')
+_DAY_NUMBER_EPOCH = datetime(1899, 12, 30)
+
+
+def _date_cells(rows: list, header_row_idx: int, col: int) -> list[str]:
+    return [str(r[col]).strip() for r in rows[header_row_idx + 1:]
+            if r and col < len(r) and r[col] not in (None, "") and not is_repeated_header_row(r)]
+
+
+def _month_first_year_lengths(cells: list[str]) -> set[int]:
+    """The kinds of date (2 or 4-digit year) a file's own dates show to be month first.
+
+    One file can hold both orders: Bord Iascaigh Mhara 2023 has 28/02/2023 and 8/21/23.
+
+    '2/28/2019' can only be 28 February. Several such dates and none that can only
+    be day first settle how the file's ambiguous dates ('1/2/2019') are read.
+    """
+    dates = [m for m in map(_SLASH_DATE_RE.match, cells) if m]
+    out = set()
+    for length in (2, 4):
+        pairs = [(int(m[1]), int(m[2])) for m in dates if len(m[3]) == length]
+        if (sum(second > 12 for _, second in pairs) >= _MIN_MONTH_FIRST
+                and not any(first > 12 for first, _ in pairs)):
+            out.add(length)
+    return out
+
+
+def _day_first(value, month_first: set[int]):
+    """Rewrite a month-first date day first, the order normalize_date_value reads."""
+    m = _SLASH_DATE_RE.match(value) if isinstance(value, str) else None
+    if not m or len(m[3]) not in month_first:
+        return value
+    return f"{m[2]}/{m[1]}/{m[3]}{value[m.end():]}"
+
+
+def _is_day_number_column(cells: list[str]) -> bool:
+    """True when a column holds only spreadsheet day numbers (44287 is 1 April 2021)."""
+    return len(cells) >= 3 and all(_DAY_NUMBER_RE.fullmatch(c) for c in cells)
+
+
+def _from_day_number(value: str) -> str:
+    return (_DAY_NUMBER_EPOCH + timedelta(days=int(value))).strftime('%Y-%m-%d')
+
+
 def is_personal_placeholder(row: list) -> bool:
     """True for 'Request | For | Personal | Information' printed across the columns."""
     return " ".join(str(c).strip() for c in row if c).lower().endswith("request for personal information")
@@ -400,6 +446,10 @@ def process_file(item: dict, step_dir: Path, verbose: bool = False) -> tuple[dic
     status_cols = [i for i, h in enumerate(headers) if canonicalize_header(h) == "decision_status"]
     status_col = status_cols[0] if len(status_cols) == 1 else None
 
+    cells = {c: _date_cells(rows, header_row_idx, c) for c in date_col_indices}
+    month_first = _month_first_year_lengths([v for column in cells.values() for v in column])
+    day_numbers = {c for c, column in cells.items() if _is_day_number_column(column)}
+
     # Process each data row (rows after header_row_idx)
     new_rows = list(rows)
     date_known_issues: dict[str, list[dict]] = {}
@@ -418,7 +468,11 @@ def process_file(item: dict, step_dir: Path, verbose: bool = False) -> tuple[dic
                 header_name = headers[col_idx] if col_idx < len(headers) else str(col_idx)
                 canonical_col = canonicalize_header(header_name)
                 
-                normalized = normalize_date_value(cell_value)
+                if col_idx in day_numbers and cell_value not in (None, ""):
+                    normalized = _from_day_number(str(cell_value).strip())
+                else:
+                    normalized = normalize_date_value(
+                        _day_first(cell_value, month_first))
                 
                 cell_str = str(cell_value).strip() if cell_value is not None else ""
                 if normalized is None and cell_str and cell_str.lower() not in SKIP_DATE_VALUES \

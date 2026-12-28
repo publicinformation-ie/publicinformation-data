@@ -25,9 +25,18 @@ _NUMERIC_DATE_RE = re.compile(r"^(\d{1,2})[/.-](\d{1,2})[/.-](\d{2}|\d{4})$")
 # extract_disclosures_normalize_rows/process.py (src/lib cannot import from
 # pipelines/). A parity test keeps the two in sync.
 _D_MON_YY_RE = re.compile(
-    r'^(\d{1,2})-(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)[-\s]+(\d{2,4})$',
+    r'^(\d{1,2})-(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sept?|Oct|Nov|Dec)[-\s]+(\d{2,4})$',
     re.IGNORECASE,
 )
+# "04-Apr": a day and month whose year the log leaves out.
+_D_MON_RE = re.compile(
+    r'^\d{1,2}-(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sept?|Oct|Nov|Dec)$', re.IGNORECASE)
+# A date behind the word that says what happened then: "Sent 23/01/2023".
+_LABELLED_DATE_RE = re.compile(r"^(?:sent|issued)\s+(?=\d)", re.IGNORECASE)
+# "31st January 2024 Requesting ...": a written date opening a merged cell.
+_LEADING_WRITTEN_DATE_RE = re.compile(
+    r"^\d{1,2}(?:st|nd|rd|th)?\s+(?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)[a-z]*\s+\d{4}\b",
+    re.IGNORECASE)
 # Two numbers around a spaced hyphen: "0266- 2026", "17 - 093". Not a date.
 _SPACED_REF_RE = re.compile(r"^\d{2,4}(\s+-\s*|-\s+)\d{2,4}$")
 _DIGITS_RE = re.compile(r"^\d+\.?$")
@@ -48,18 +57,22 @@ def _is_numeric_date(text: str) -> bool:
     m = _NUMERIC_DATE_RE.match(text)
     if not m:
         return False
-    day, month = int(m.group(1)), int(m.group(2))
-    return 1 <= day <= 31 and 1 <= month <= 12
+    # Some logs print the month first (2/28/2019); the normalizer works out which.
+    first, second = int(m.group(1)), int(m.group(2))
+    return 1 <= min(first, second) <= 12 and 1 <= max(first, second) <= 31
 
 
 def _is_date(text: str) -> bool:
     from lib.date_parse import parse_date
 
     def one(t: str) -> bool:
-        return (_is_numeric_date(t) or bool(_D_MON_YY_RE.match(t))
-                or parse_date(t) is not None)
+        if _is_numeric_date(t) or _D_MON_YY_RE.match(t):
+            return True
+        # "Ongoing" is a deadline to parse_date, but here it is an outcome.
+        return (parse_date(t) or {}).get("precision") not in (None, "ongoing", "annual")
 
-    if one(text):
+    text = _LABELLED_DATE_RE.sub("", text)
+    if one(text) or _D_MON_RE.match(text) or _LEADING_WRITTEN_DATE_RE.match(text):
         return True
     tokens = text.split()
     return len(tokens) >= 2 and one(tokens[0])

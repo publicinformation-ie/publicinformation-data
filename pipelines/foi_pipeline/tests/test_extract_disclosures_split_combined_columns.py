@@ -330,3 +330,11 @@ def test_decision_date_and_category_column_is_split():
         ["R1", "06/07/2021", "Business/Interest Group", "Granted"],
     ]
     assert errors == []
+
+
+def test_column_of_spreadsheet_dates_is_not_split():
+    """Department of Education Q2 2021 prints 44287 for 1 April 2021."""
+    from steps.extract_disclosures_split_combined_columns.process import _column_has_embedded_refids
+    rows = [["Ref", "Decision Date"], ["A1", "44287"], ["Title", None], ["A2", "44301"]]
+    assert not _column_has_embedded_refids(rows, 1, 0)
+    assert _column_has_embedded_refids(rows + [["A3", "12/04/2021"]], 1, 0)

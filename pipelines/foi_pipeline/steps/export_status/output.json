@@ -1,7 +1,7 @@
 {
   "metadata": {
     "step": "export_status",
-    "completed_at": "2026-12-27T20:03:30.630503+00:00"
+    "completed_at": "2026-12-27T23:46:49.341353+00:00"
   },
   "public_bodies": [
     {
@@ -137,7 +137,7 @@
           "status": "success"
         },
         "foi_requests": {
-          "valid": 517,
+          "valid": 712,
           "errors": 0,
           "status": "success"
         }
@@ -383,7 +383,7 @@
           "status": "success"
         },
         "foi_requests": {
-          "valid": 182,
+          "valid": 203,
           "errors": 0,
           "status": "success"
         }
@@ -419,7 +419,7 @@
           "status": "success"
         },
         "foi_requests": {
-          "valid": 73,
+          "valid": 89,
           "errors": 0,
           "status": "success"
         }
@@ -986,7 +986,7 @@
           "status": "success"
         },
         "foi_requests": {
-          "valid": 192,
+          "valid": 209,
           "errors": 0,
           "status": "success"
         }
@@ -1057,7 +1057,7 @@
           "status": "success"
         },
         "foi_requests": {
-          "valid": 221,
+          "valid": 293,
           "errors": 0,
           "status": "success"
         }
@@ -1235,7 +1235,7 @@
           "status": "success"
         },
         "foi_requests": {
-          "valid": 1320,
+          "valid": 1735,
           "errors": 0,
           "status": "success"
         }
@@ -1377,9 +1377,9 @@
           "status": "success"
         },
         "foi_requests": {
-          "valid": 0,
+          "valid": 20,
           "errors": 0,
-          "status": "failed"
+          "status": "success"
         }
       },
       "public_body_name": "Crawford Art Gallery",
@@ -1664,7 +1664,7 @@
           "status": "success"
         },
         "foi_requests": {
-          "valid": 884,
+          "valid": 959,
           "errors": 0,
           "status": "success"
         }
@@ -1701,7 +1701,7 @@
           "status": "success"
         },
         "foi_requests": {
-          "valid": 2147,
+          "valid": 2268,
           "errors": 0,
           "status": "success"
         }
@@ -2066,7 +2066,7 @@
           "status": "success"
         },
         "foi_requests": {
-          "valid": 1421,
+          "valid": 1870,
           "errors": 0,
           "status": "success"
         }
@@ -3099,7 +3099,7 @@
           "status": "success"
         },
         "foi_requests": {
-          "valid": 29,
+          "valid": 30,
           "errors": 0,
           "status": "success"
         }
@@ -4510,7 +4510,7 @@
           "status": "success"
         },
         "foi_requests": {
-          "valid": 1597,
+          "valid": 1598,
           "errors": 0,
           "status": "success"
         }
@@ -4797,7 +4797,7 @@
           "status": "success"
         },
         "foi_requests": {
-          "valid": 1133,
+          "valid": 1138,
           "errors": 0,
           "status": "success"
         }
@@ -5465,7 +5465,7 @@
           "status": "success"
         },
         "foi_requests": {
-          "valid": 101,
+          "valid": 100,
           "errors": 0,
           "status": "success"
         }
@@ -6455,7 +6455,7 @@
           "status": "success"
         },
         "foi_requests": {
-          "valid": 1765,
+          "valid": 1849,
           "errors": 0,
           "status": "success"
         }
@@ -6490,7 +6490,7 @@
           "status": "success"
         },
         "foi_requests": {
-          "valid": 97,
+          "valid": 96,
           "errors": 0,
           "status": "success"
         }
@@ -8360,7 +8360,7 @@
           "status": "success"
         },
         "foi_requests": {
-          "valid": 19,
+          "valid": 25,
           "errors": 0,
           "status": "success"
         }
@@ -9209,7 +9209,7 @@
           "status": "success"
         },
         "foi_requests": {
-          "valid": 64,
+          "valid": 115,
           "errors": 0,
           "status": "success"
         }
@@ -9596,7 +9596,7 @@
           "status": "failed"
         },
         "foi_requests": {
-          "valid": 1190,
+          "valid": 1392,
           "errors": 0,
           "status": "success"
         }
