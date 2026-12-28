@@ -120,7 +120,7 @@ def transform_to_jsonld(units, links):
             "du": f"{BASE_URI}/ns/du#",
             "org": "http://www.w3.org/ns/org#",
             "dct": "http://purl.org/dc/terms/",
-            "department": {"@id": "du:department", "@type": "@id"},
+            "department": {"@id": "org:unitOf", "@type": "@id"},
             "parent_units": {"@id": "org:unitOf", "@type": "@id"},
             "body_link_status": "du:bodyLinkStatus",
             "general_remit_evidence": "du:generalRemitEvidence",

@@ -16,6 +16,9 @@ last-updated date. Departments reorganise often; this is not a history.
 
 Column definitions: [units](https://data.publicinformation.ie/latest/department-units/units.csv-metadata.json), [links](https://data.publicinformation.ie/latest/department-units/unit-body-links.csv-metadata.json).
 
+In the JSON-LD, a unit is `org:unitOf` both its department and any division above it
+(W3C Organization Ontology). The department is the one that is a public body.
+
 ## Three relationships that are not the same
 
 | Relationship | Meaning | Where it is |
