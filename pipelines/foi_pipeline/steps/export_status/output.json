@@ -1,7 +1,7 @@
 {
   "metadata": {
     "step": "export_status",
-    "completed_at": "2026-12-28T10:48:37.882000+00:00"
+    "completed_at": "2026-12-28T22:17:27.542426+00:00"
   },
   "public_bodies": [
     {
@@ -1013,18 +1013,19 @@
         },
         "disclosures_page": {
           "url": "https://crr.ie/corporate-governance",
-          "status": "success"
+          "status": "success",
+          "verified": true
         },
         "disclosure_files": {
-          "total": 0,
-          "valid": 0,
+          "total": 1,
+          "valid": 1,
           "failed": 0,
-          "status": "failed"
+          "status": "success"
         },
         "foi_requests": {
-          "valid": 0,
+          "valid": 44,
           "errors": 0,
-          "status": "failed"
+          "status": "success"
         }
       },
       "public_body_name": "Commission for Railway Regulation",
@@ -1087,15 +1088,15 @@
           "verified": true
         },
         "disclosure_files": {
-          "total": 0,
-          "valid": 0,
+          "total": 11,
+          "valid": 11,
           "failed": 0,
-          "status": "failed"
+          "status": "success"
         },
         "foi_requests": {
-          "valid": 0,
+          "valid": 183,
           "errors": 0,
-          "status": "failed"
+          "status": "success"
         }
       },
       "public_body_name": "Competition and Consumer Protection Commission",
@@ -2345,18 +2346,19 @@
         },
         "disclosures_page": {
           "url": "https://www.dcu.ie/foi/freedom-information-disclosure-logs",
-          "status": "success"
+          "status": "success",
+          "verified": true
         },
         "disclosure_files": {
-          "total": 0,
-          "valid": 0,
+          "total": 1,
+          "valid": 1,
           "failed": 0,
-          "status": "failed"
+          "status": "success"
         },
         "foi_requests": {
-          "valid": 0,
+          "valid": 247,
           "errors": 0,
-          "status": "failed"
+          "status": "success"
         }
       },
       "public_body_name": "Dublin City University",
@@ -2847,15 +2849,15 @@
           "verified": true
         },
         "disclosure_files": {
-          "total": 8,
-          "valid": 0,
+          "total": 9,
+          "valid": 1,
           "failed": 0,
           "status": "success"
         },
         "foi_requests": {
-          "valid": 0,
+          "valid": 49,
           "errors": 0,
-          "status": "failed"
+          "status": "success"
         }
       },
       "public_body_name": "Fiosrú - Oifig an Ombudsman Póilíneachta.",
@@ -3024,15 +3026,15 @@
           "verified": true
         },
         "disclosure_files": {
-          "total": 0,
-          "valid": 0,
+          "total": 1,
+          "valid": 1,
           "failed": 0,
-          "status": "failed"
+          "status": "success"
         },
         "foi_requests": {
-          "valid": 0,
+          "valid": 143,
           "errors": 0,
-          "status": "failed"
+          "status": "success"
         }
       },
       "public_body_name": "Gas Networks Ireland",
@@ -4291,19 +4293,20 @@
           "verified": true
         },
         "disclosures_page": {
-          "url": "https://loetb.ie/organisation-support-development/corporate-services/freedom-of-information/how-to-make-an-foi-request/",
-          "status": "success"
+          "url": "https://loetb.ie/organisation-support-development/corporate-services/freedom-of-information/foi-publication-scheme/foi-disclosure-log/",
+          "status": "success",
+          "verified": true
         },
         "disclosure_files": {
-          "total": 0,
-          "valid": 0,
+          "total": 1,
+          "valid": 1,
           "failed": 0,
-          "status": "failed"
+          "status": "success"
         },
         "foi_requests": {
-          "valid": 0,
+          "valid": 62,
           "errors": 0,
-          "status": "failed"
+          "status": "success"
         }
       },
       "public_body_name": "Laois and Offaly Education and Training Board",
@@ -6270,18 +6273,19 @@
         },
         "disclosures_page": {
           "url": "https://phecc.ie/freedom-of-information-foi-publication-scheme/",
-          "status": "success"
+          "status": "success",
+          "verified": true
         },
         "disclosure_files": {
-          "total": 1,
-          "valid": 0,
+          "total": 2,
+          "valid": 1,
           "failed": 0,
           "status": "success"
         },
         "foi_requests": {
-          "valid": 0,
+          "valid": 19,
           "errors": 0,
-          "status": "failed"
+          "status": "success"
         }
       },
       "public_body_name": "Pre-Hospital Emergency Care Council (PHECC)",
@@ -7579,15 +7583,15 @@
           "verified": true
         },
         "disclosure_files": {
-          "total": 0,
-          "valid": 0,
+          "total": 9,
+          "valid": 9,
           "failed": 0,
-          "status": "failed"
+          "status": "success"
         },
         "foi_requests": {
-          "valid": 0,
+          "valid": 100,
           "errors": 0,
-          "status": "failed"
+          "status": "success"
         }
       },
       "public_body_name": "The Data Protection Commission (DPC)",

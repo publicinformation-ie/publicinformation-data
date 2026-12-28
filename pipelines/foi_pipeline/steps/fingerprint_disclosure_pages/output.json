@@ -1,7 +1,7 @@
 {
   "metadata": {
     "step": "fingerprint_disclosure_pages",
-    "completed_at": "2026-12-28T10:43:00.100487+00:00"
+    "completed_at": "2026-12-28T22:12:07.345808+00:00"
   },
   "results": [
     {
@@ -141,7 +141,7 @@
       "public_body_id": 1238,
       "name": "Dublin City University",
       "disclosure_page_url": "https://www.dcu.ie/foi/freedom-information-disclosure-logs",
-      "page_hash": "sha256-e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "page_hash": "sha256-919c58ce5c076b66b4f997f84e25cfef30ac7848ab41634543b39b07b5feb486",
       "file_count": 0
     },
     {
@@ -197,7 +197,7 @@
       "public_body_id": 1349,
       "name": "Gas Networks Ireland",
       "disclosure_page_url": "https://www.gasnetworks.ie/about/model-publication-scheme/disclosure-log",
-      "page_hash": "sha256-e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "page_hash": "sha256-48f54fe006d1c1da37bcc64959b5bb06c5e9c248b17c0136bfd3919352d4413d",
       "file_count": 0
     },
     {
@@ -442,7 +442,7 @@
       "public_body_id": 1643,
       "name": "Pre-Hospital Emergency Care Council (PHECC)",
       "disclosure_page_url": "https://phecc.ie/freedom-of-information-foi-publication-scheme/",
-      "page_hash": "sha256-74ea69a28d93f2c1bb278805f33492a30904821c6bab2cbc918c0514c200354e",
+      "page_hash": "sha256-310a562e741b7c29ccafd8e12403992b7554001addc75b131e4f8ab7dd7737c1",
       "file_count": 1
     },
     {
@@ -1044,7 +1044,7 @@
       "public_body_id": 1156,
       "name": "Competition and Consumer Protection Commission",
       "disclosure_page_url": "https://www.ccpc.ie/about-us/corporate-information/governance/freedom-of-information",
-      "page_hash": "sha256-e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "page_hash": "sha256-37454a21139e6f35984b3650754abd3a6cc3d45d59fdfd3f53e026098f8b75f5",
       "file_count": 0
     },
     {
@@ -1093,7 +1093,7 @@
       "public_body_id": 1782,
       "name": "The Data Protection Commission (DPC)",
       "disclosure_page_url": "https://www.dataprotection.ie/en/about/corporate-governance/freedom-information/freedom-information-disclosure-log",
-      "page_hash": "sha256-e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "page_hash": "sha256-3f94d45fba1cdcfaf62e9ab0861ce752a5990951f57ea0f15637b50f01e13b02",
       "file_count": 0
     },
     {
@@ -1142,7 +1142,7 @@
       "public_body_id": 1298,
       "name": "Fiosrú - Oifig an Ombudsman Póilíneachta.",
       "disclosure_page_url": "https://www.fiosru.ie/compliance/publication-scheme/",
-      "page_hash": "sha256-1e97255a0fc613c0e191688769cfc5a3f627a13c7a61dc7c0989eaf3ab34d917",
+      "page_hash": "sha256-ffeef50aa58d8011152525e9eb4bb4896541cd9f05d0ebd9c4d2acc0efeaf56e",
       "file_count": 8
     },
     {
@@ -1450,7 +1450,7 @@
       "public_body_id": 1152,
       "name": "Commission for Railway Regulation",
       "disclosure_page_url": "https://crr.ie/corporate-governance",
-      "page_hash": "sha256-e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "page_hash": "sha256-90995615facb285bf924e641f0a12d4ab4d49b38342f6735720614d1083a0999",
       "file_count": 0
     },
     {
@@ -1533,8 +1533,8 @@
     {
       "public_body_id": 1469,
       "name": "Laois and Offaly Education and Training Board",
-      "disclosure_page_url": "https://loetb.ie/organisation-support-development/corporate-services/freedom-of-information/how-to-make-an-foi-request/",
-      "page_hash": "sha256-e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "disclosure_page_url": "https://loetb.ie/organisation-support-development/corporate-services/freedom-of-information/foi-publication-scheme/foi-disclosure-log/",
+      "page_hash": "sha256-b56b0b0dd547b66b9d805d0d154e85a6a33ee2dcc2387da70a2fc0760cc3626e",
       "file_count": 0
     },
     {

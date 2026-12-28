@@ -14,7 +14,7 @@
     dct:creator <https://www.publicinformation.ie/> ;
     dct:issued "2026-07-10"^^xsd:date ;
     dct:modified "2026-12-28"^^xsd:date ;
-    owl:versionInfo "1.0.0" ;
+    owl:versionInfo "1.1.0" ;
     dct:language <http://publications.europa.eu/resource/authority/language/ENG> ;
     dct:license <https://creativecommons.org/licenses/by/4.0/> ;
     dcat:keyword "FOI", "disclosure log", "Ireland", "government", "open data"@en ;

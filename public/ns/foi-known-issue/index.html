@@ -19,7 +19,7 @@
 <body>
 <h1>FOI known-issue type</h1>
 <p class="lead">The `issue_type` values in the `known_issues` entries of published FOI disclosure rows. Each entry is an extraction-confidence signal recorded where the pipeline could not map a cell to a canonical value or date; an empty list means none were flagged, not that the row is verified. The published schema declares `known_issues` as strings while the per-body files hold {field, issue_type, raw_value} objects; that mismatch is documented in the bindings and is not fixed here.</p>
-<p>Version 1.0.0 (active); steward: PublicInformation.ie; 4 terms. Every term has the URI <code>https://data.publicinformation.ie/ns/foi-known-issue#&lt;notation&gt;</code>.</p>
+<p>Version 1.1.0 (active); steward: PublicInformation.ie; 5 terms. Every term has the URI <code>https://data.publicinformation.ie/ns/foi-known-issue#&lt;notation&gt;</code>.</p>
 <h2>Downloads</h2>
 <ul>
   <li><a href="../../vocabularies/foi-known-issue.json">JSON</a></li>
@@ -38,6 +38,12 @@
 <h3>Unrecognized decision status <code>UnrecognizedDecisionStatus</code></h3>
 <p>The decision cell held text that the pipeline&#x27;s status map does not recognise; the raw text is kept in the entry&#x27;s raw_value and also stays in `decision_status`, which then holds a value that is not a canonical decision status.</p>
 <p><strong>Scope:</strong> Occurs on the field decision_status.</p>
+<p><strong>Status:</strong> active</p>
+</section>
+<section class="concept" id="HtmlDecisionWithheld">
+<h3>Decision withheld (web page log) <code>HtmlDecisionWithheld</code></h3>
+<p>The request was read from a table on a public body&#x27;s web page, and its decision cell held text that the pipeline&#x27;s status map does not recognise. The text is not published, because it can name people: `decision_status` is blank and the entry has no raw_value.</p>
+<p><strong>Scope:</strong> Occurs on the field decision_status, in rows whose file_type is html.</p>
 <p><strong>Status:</strong> active</p>
 </section>
 <section class="concept" id="UnparseableDate">
