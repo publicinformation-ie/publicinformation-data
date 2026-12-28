@@ -121,3 +121,7 @@ pipelines/document_pipeline/node_modules/
 pipelines/policy_library_pipeline/steps/fetch_listings/cache/
 pipelines/policy_library_pipeline/steps/export_inventory/*.json
 pipelines/departmentunits_pipeline/data/html/
+
+# Partial files of a running or interrupted pipeline step (unredacted source text)
+**/*.partial.ndjson
+**/*.partial.stale.ndjson
