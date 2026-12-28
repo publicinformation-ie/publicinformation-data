@@ -134,7 +134,7 @@ def main():
 
     writer = IncrementalWriter(output_path, STEP_NAME, force=args.force,
                                override_path=override_path,
-                               target_public_body=args.public_body)
+                               target_public_body=args.public_body, input_path=args.input)
 
     evict_failed_bodies(writer, step_dir / "errors.json", override_path)
 

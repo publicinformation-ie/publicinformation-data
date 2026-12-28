@@ -161,7 +161,8 @@ def main():
         sys.exit(1)
     input_data = filter_by_public_body(input_data, args.public_body)
     writer = IncrementalWriter(output_path, STEP_NAME, force=args.force,
-                               override_path=step_dir / "override.json")
+                               override_path=step_dir / "override.json",
+        input_path=args.input)
     if writer.processed_keys:
         print(f"Resuming: {len(writer.processed_keys)} already done, skipping...")
     process(input_data, step_dir, writer, api_key=api_key, delay=args.delay, verbose=args.verbose)

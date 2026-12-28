@@ -6,6 +6,7 @@ from pathlib import Path
 
 from lib.cli_utils import add_common_args, filter_by_public_body
 from lib.file_utils import read_json, write_json, write_status, IncrementalWriter
+from lib.step_journal import Journal, read_journal
 from lib.text_utils import normalize_cell
 
 STEP_NAME = "normalize_disclosure_cells"
@@ -55,15 +56,28 @@ def _normalize_cell(file_type, value):
 def process(input_data, step_dir, writer, force=False, verbose=False):
     changes_path = Path(step_dir) / "changes.json"
 
+    # changes.json is written at the end; until then new entries are journalled.
+    partial = Path(step_dir) / "changes.partial.ndjson"
+    new_changes = []
+    if writer.resumed and partial.exists():
+        # A file that was not saved is normalised, and logged, again.
+        new_changes = [c for c in read_journal(partial)[1]
+                       if c["file_url"] in writer.processed_keys]
+
+    changes = None
     if not force and changes_path.exists():
         try:
             changes = read_json(changes_path)
         except Exception:
-            changes = []
-    else:
+            pass
+    if changes is None:
         changes = []
-
-    write_json(changes_path, changes)
+        write_json(changes_path, changes)
+    # Dying just after the final write leaves the entries in both places.
+    if new_changes and changes[-len(new_changes):] == new_changes:
+        new_changes = []
+    journal = Journal.create(partial, {"version": 1, "step": STEP_NAME})
+    journal.append(new_changes)
 
     for item in input_data["results"]:
         file_url = item["file_url"]
@@ -80,13 +94,14 @@ def process(input_data, step_dir, writer, force=False, verbose=False):
             continue
 
         normalized_rows = []
+        file_changes = []
         for row_idx, row in enumerate(rows):
             normalized_row = []
             for col_idx, cell in enumerate(row):
                 normalized, rules = _normalize_cell(file_type, cell)
                 normalized_row.append(normalized)
                 if rules:
-                    changes.append({
+                    file_changes.append({
                         "file_url": file_url,
                         "file_type": file_type,
                         "row_idx": row_idx,
@@ -97,11 +112,16 @@ def process(input_data, step_dir, writer, force=False, verbose=False):
                     })
             normalized_rows.append(normalized_row)
 
-        write_json(changes_path, changes)
+        journal.append(file_changes)
+        new_changes.extend(file_changes)
         writer.append([{**item, "rows": normalized_rows}])
 
         if verbose:
             print(".", end="", flush=True)
+
+    journal.close()
+    write_json(changes_path, changes + new_changes)
+    partial.unlink()
 
 
 def main():
@@ -132,6 +152,7 @@ def main():
         override_path=override_path,
         upstream_dirty_path=Path(args.input).parent / "dirty_ids.json",
         target_public_body=args.public_body,
+        input_path=args.input,
     )
 
     if writer.processed_keys:

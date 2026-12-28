@@ -578,7 +578,7 @@ def main():
     # the other documents' records.
     writer = IncrementalWriter(output_path, STEP_NAME, key_field="doc_slug",
                                force=True if args.doc is None else args.force,
-                               target_key=args.doc)
+                               target_key=args.doc, input_path=args.input)
     process(annex_records, meta, input_path.parent, step_dir, writer,
             doc_slug=args.doc, verbose=args.verbose)
     count = writer.finalize()

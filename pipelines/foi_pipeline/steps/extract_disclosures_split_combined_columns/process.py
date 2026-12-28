@@ -13,7 +13,7 @@ import sys
 from pathlib import Path
 
 from lib.cli_utils import add_common_args, filter_by_public_body
-from lib.file_utils import read_json, write_json, write_status, IncrementalWriter
+from lib.file_utils import append_errors, read_json, write_json, write_status, IncrementalWriter
 from lib.column_map import COMBINED_DATE_HEADERS, is_repeated_header_row
 from lib.requester_type_map import canonicalize_requester_type
 from lib.text_utils import normalize_header
@@ -265,6 +265,22 @@ def split_file(item: dict) -> tuple:
     return {**item, "rows": new_rows}, []
 
 
+def process(input_data, step_dir, writer) -> int:
+    """Split every unprocessed file. Returns the number of files changed."""
+    write_json(Path(step_dir) / "errors.json", [])
+    splits_count = 0
+    for item in input_data.get("results", []):
+        if writer.is_processed(item.get("file_url")):
+            continue
+        updated_item, errors = split_file(item)
+        if updated_item is not item:
+            splits_count += 1
+        # Before the record: an unsaved file is redone and logs them again.
+        append_errors(step_dir, errors, sanitize=False)
+        writer.append([updated_item])
+    return splits_count
+
+
 def main():
     parser = argparse.ArgumentParser(
         description="Split combined date+description columns into two separate columns"
@@ -289,25 +305,14 @@ def main():
         override_path=override_path,
         upstream_dirty_path=Path(args.input).parent / "dirty_ids.json",
         target_public_body=args.public_body,
+        input_path=args.input,
     )
 
     if writer.processed_keys:
         print(f"Resuming: {len(writer.processed_keys)} already done, skipping...")
 
-    splits_count = 0
-    errors = []
-    for item in input_data.get("results", []):
-        file_url = item.get("file_url")
-        if writer.is_processed(file_url):
-            continue
-        updated_item, file_errors = split_file(item)
-        errors.extend(file_errors)
-        if updated_item is not item:
-            splits_count += 1
-        writer.append([updated_item])
-
+    splits_count = process(input_data, step_dir, writer)
     count = writer.finalize()
-    write_json(step_dir / "errors.json", errors)
     write_status(step_dir, count)
 
     if args.verbose:

@@ -159,6 +159,7 @@ def test_evict_thin_output_records(tmp_path, make_writer):
     assert [r["file_url"] for r in evicted] == [thin["file_url"]]
     assert thin["file_url"] not in writer.processed_keys
     assert good["file_url"] in writer.processed_keys
+    writer.finalize()
     out = read_json(tmp_path / "output.json")
     assert [r["file_url"] for r in out["results"]] == [good["file_url"]]
 

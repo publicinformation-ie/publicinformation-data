@@ -452,6 +452,7 @@ def main():
         override_path=override_path,
         upstream_dirty_path=Path(args.input).parent / "dirty_ids.json",
         target_public_body=args.public_body,
+        input_path=args.input,
     )
 
     if writer.processed_keys:

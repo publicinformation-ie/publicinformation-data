@@ -8,7 +8,7 @@ from pathlib import Path
 from lib.cli_utils import add_common_args, filter_by_public_body
 from lib.table_utils import normalize_header_row  # used below; also imported from here by tests and experiments
 from lib.column_map import canonicalize_header
-from lib.file_utils import read_json, write_json, write_status, IncrementalWriter
+from lib.file_utils import append_errors, read_json, write_json, write_status, IncrementalWriter
 
 STEP_NAME = "extract_disclosures_normalize_header"
 
@@ -65,8 +65,7 @@ def mark_recovered_rows(item: dict, indexes: list[int]) -> dict:
 
 def process(input_data, step_dir, writer, verbose=False):
     errors_path = Path(step_dir) / "errors.json"
-    errors = []
-    write_json(errors_path, errors)
+    write_json(errors_path, [])
     overrides_path = Path(step_dir) / "header_overrides.json"
     overrides = read_json(overrides_path) if overrides_path.exists() else {}
     recovered_path = Path(step_dir) / "recovered_rows.json"
@@ -86,6 +85,7 @@ def process(input_data, step_dir, writer, verbose=False):
                 print(".", end="", flush=True)
             continue
 
+        errors = []
         override = overrides.get(file_url)
         # A headerless table must not go through header repair: its first rows are data.
         if not (override and override["action"] == "insert"):
@@ -101,12 +101,12 @@ def process(input_data, step_dir, writer, verbose=False):
                 errors.append(error)
         if file_url in recovered:
             item = mark_recovered_rows(item, recovered[file_url])
+        # Before the record: an unsaved file is redone and logs them again.
+        append_errors(step_dir, errors, sanitize=False)
         writer.append([item])
 
         if verbose:
             print(".", end="", flush=True)
-
-    write_json(errors_path, errors)
 
 
 _DATE_RE = re.compile(r"\s*\d{1,4}[-/. ]\w+[-/. ]\d{2,4}")
@@ -179,6 +179,7 @@ def main():
         override_path=override_path,
         upstream_dirty_path=Path(args.input).parent / "dirty_ids.json",
         target_public_body=args.public_body,
+        input_path=args.input,
     )
 
     if writer.processed_keys:

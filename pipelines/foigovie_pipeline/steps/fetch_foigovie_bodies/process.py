@@ -175,7 +175,7 @@ def main():
     entries = fetch_directory()
 
     writer = IncrementalWriter(output_path, STEP_NAME, key_field="foigovie_slug",
-                               force=args.force)
+                               force=args.force, input_path=args.input)
     if writer.processed_keys:
         print(f"Resuming: {len(writer.processed_keys)} already done, skipping...")
 

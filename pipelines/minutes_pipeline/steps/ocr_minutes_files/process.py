@@ -218,8 +218,6 @@ def _evict_thin_output_records(writer):
     thin_keys = {r["file_url"] for r in thin if "file_url" in r}
     writer.results = [r for r in writer.results if r.get("file_url") not in thin_keys]
     writer.processed_keys -= thin_keys
-    write_json(writer.output_path,
-               {"metadata": {"step": STEP_NAME}, "results": writer.results})
     return thin
 
 
@@ -244,7 +242,7 @@ def main():
 
     writer = IncrementalWriter(output_path, STEP_NAME, key_field="file_url", force=args.force,
                                upstream_dirty_path=Path(args.input).parent / "dirty_ids.json",
-                               target_public_body=args.public_body)
+                               target_public_body=args.public_body, input_path=args.input)
 
     if args.force:
         # Clean slate: previously quarantined urls get a fresh OCR attempt.

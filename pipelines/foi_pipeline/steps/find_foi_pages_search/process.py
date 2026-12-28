@@ -132,6 +132,7 @@ def main():
         force=args.force,
         override_path=override_path,
         target_public_body=args.public_body,
+        input_path=args.input,
     )
 
     if writer.processed_keys:

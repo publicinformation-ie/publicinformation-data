@@ -29,7 +29,7 @@ import hashlib
 from datetime import datetime, timezone
 from pathlib import Path
 
-from documents import load_documents
+from documents import DOCUMENTS_PATH, load_documents
 from lib.cli_utils import add_doc_arg
 from lib.file_utils import (IncrementalWriter, append_error, read_json, retained_errors,
                             write_json, write_status)
@@ -208,7 +208,8 @@ def main():
     documents = load_documents()
 
     writer = IncrementalWriter(output_path, STEP_NAME, key_field="doc_slug",
-                               force=args.force, target_key=args.doc)
+                               force=args.force, target_key=args.doc,
+        input_path=DOCUMENTS_PATH)
     process(documents, step_dir, writer, verbose=args.verbose, doc_slug=args.doc)
     count = writer.finalize()
     write_status(step_dir, count)

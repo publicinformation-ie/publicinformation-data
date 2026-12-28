@@ -154,6 +154,7 @@ class IncrementalWriter:
             if header["input"] != input_fingerprint:
                 header, journalled, stale = None, [], True
         resuming = header is not None
+        self.resumed = resuming
         output_fingerprint = fingerprint(self.output_path)
         if header is not None and FINALIZING in journalled:
             complete = output_fingerprint != header["output"]
@@ -589,11 +590,14 @@ def append_error(step_dir, error_dict):
     _add_errors(step_dir, [_sanitize_error(error_dict)])
 
 
-def append_errors(step_dir, error_list):
-    """Batch-append multiple errors in a single read/write cycle."""
+def append_errors(step_dir, error_list, sanitize=True):
+    """Batch-append multiple errors in a single read/write cycle. Pass
+    sanitize=False to keep each error exactly as given."""
     if not error_list:
         return
-    _add_errors(step_dir, [_sanitize_error(e) for e in error_list])
+    if sanitize:
+        error_list = [_sanitize_error(e) for e in error_list]
+    _add_errors(step_dir, list(error_list))
 
 
 def errors_outside_bodies(errors_path, body_ids):

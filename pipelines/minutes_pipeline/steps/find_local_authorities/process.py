@@ -97,17 +97,14 @@ def main():
 
     # First step (no --input from an upstream step): the runner passes its own
     # step_dir as --input; load the CSO output and committed list from there.
-    input_path = Path(args.input)
-    if input_path.is_dir():
-        cso_out = read_json(
-            step_dir.parent.parent.parent
-            / "cso_pipeline/steps/resolve_website_urls/output.json"
-        )
-    else:
-        cso_out = read_json(args.input)
+    source = Path(args.input)
+    if source.is_dir():
+        source = (step_dir.parent.parent.parent
+                  / "cso_pipeline/steps/resolve_website_urls/output.json")
+    cso_out = read_json(source)
 
     writer = IncrementalWriter(output_path, STEP_NAME, force=args.force,
-                               target_public_body=args.public_body)
+                               target_public_body=args.public_body, input_path=source)
 
     process(cso_out, step_dir / "local_authorities.json", writer, step_dir=step_dir,
             verbose=args.verbose, public_body=args.public_body)

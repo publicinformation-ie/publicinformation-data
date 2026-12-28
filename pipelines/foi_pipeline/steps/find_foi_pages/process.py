@@ -193,13 +193,16 @@ def retry(input_path, output_path, step_dir):
 
     # Process retry subset using a temporary writer
     tmp_output = output_path.with_suffix(".retry.tmp.json")
+    retry_writer = None
     try:
         override_path = Path(step_dir) / "override.json"
         retry_writer = IncrementalWriter(tmp_output, STEP_NAME, force=True,
-                                         override_path=override_path)
+                                         override_path=override_path, input_path=None)
         process(retry_input, step_dir, retry_writer)
         new_results = retry_writer.results
     finally:
+        if retry_writer is not None:
+            retry_writer.discard()  # keeps its errors, drops its partial files
         if tmp_output.exists():
             tmp_output.unlink()
 
@@ -264,7 +267,7 @@ def main():
 
     writer = IncrementalWriter(output_path, STEP_NAME, force=args.force,
                                override_path=override_path,
-                               target_public_body=args.public_body)
+                               target_public_body=args.public_body, input_path=args.input)
 
     if writer.processed_keys:
         print(f"Resuming: {len(writer.processed_keys)} already done, skipping...")
