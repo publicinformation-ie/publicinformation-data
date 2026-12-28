@@ -151,3 +151,19 @@ def test_one_holder_with_two_posts_gives_two_roles():
     c = capture_department_page(page("<h2>Banking</h2>" + card), URL, "2026-12-28")
     assert [(b["title"], b["role_url"]) for b in c["blocks"] if b["kind"] == "role"] == [
         ("Principal Officer, Banking", ROLE_URL), ("Principal Officer, Legal", second)]
+
+
+@pytest.mark.parametrize("slug", ["test-person", "principal-officer-test-person"])
+def test_role_url_naming_an_official_is_withheld(slug):
+    url = f"https://www.gov.ie/en/x/roles/{slug}/"
+    c = capture_department_page(page("<h2>Banking</h2>" + bio("Test Person", "Principal Officer, Banking", url)),
+                                URL, "2026-12-28")
+    assert c["blocks"][-1] == {"kind": "role", "title": "Principal Officer, Banking", "role_url": ""}
+    assert "test-person" not in json.dumps(c)
+
+
+def test_accented_holder_name_is_found_in_a_url():
+    url = "https://www.gov.ie/en/x/roles/sean-o-test/"
+    c = capture_department_page(page("<h2>Banking</h2>" + bio("Seán Ó Test", "Principal Officer, Banking", url)),
+                                URL, "2026-12-28")
+    assert c["blocks"][-1]["role_url"] == ""

@@ -6,6 +6,7 @@ Anything that names an official is held back and counted, never written.
 import hashlib
 import json
 import re
+import unicodedata
 from urllib.parse import urljoin
 
 from bs4 import BeautifulSoup, Tag
@@ -76,6 +77,18 @@ def _names_official(text, names, parts=False):
     )
 
 
+def _fold(text):
+    ascii_text = unicodedata.normalize("NFKD", text).encode("ascii", "ignore").decode()
+    return re.sub(r"[^a-z0-9]+", "-", ascii_text.lower()).strip("-")
+
+
+def _public_url(url, names):
+    """The URL, or "" when its path spells out an official's name."""
+    path = f"-{_fold(url)}-"
+    named = any(f"-{_fold(n)}-" in path for n in names if "-" in _fold(n))
+    return "" if named else url
+
+
 def _envelope(html, url_key, url, soup, retrieved):
     return {
         url_key: url,
@@ -104,7 +117,7 @@ def capture_department_page(html: str, page_url: str, retrieved: str) -> dict:
         classes = element.get("class") or []
         if "bio-block-container" in classes:
             role = element.select_one(".bio-block-role")
-            posted = [(_text(a), urljoin(SITE, str(a["href"]))) for a in role.find_all("a", href=True)] if role else []
+            posted = [(_text(a), _public_url(urljoin(SITE, str(a["href"])), names)) for a in role.find_all("a", href=True)] if role else []
             posted = [(title, url) for title, url in posted if title]
             if not posted:
                 held_back.append({"reason": "no_role_title", "role_url": None})
@@ -152,6 +165,7 @@ def capture_role_page(html: str, role_url: str, retrieved: str, terms: list[str]
     names = _official_names(soup)
     title = _text(heading)
     sentences, held_back = [], []
+    role_url = _public_url(role_url, names)
     if _names_official(title, names):
         title = ""
         held_back.append({"reason": "names_official"})
@@ -169,7 +183,7 @@ def capture_role_page(html: str, role_url: str, retrieved: str, terms: list[str]
                     sentences.append(sentence)
 
     return {
-        "role_url": capture["role_url"], "title": title,
+        "role_url": role_url, "title": title,
         "source_updated": capture["source_updated"], "retrieved": retrieved,
         "html_sha256": capture["html_sha256"],
         "sentences": sentences, "held_back": held_back,

@@ -10,7 +10,7 @@ last-updated date. Departments reorganise often; this is not a history.
 
 | File | What it holds |
 |---|---|
-| [units.csv](units.csv) | 949 units: name, department, division above it, link status, source |
+| [units.csv](units.csv) | 942 units: name, department, division above it, link status, source |
 | [unit-body-links.csv](unit-body-links.csv) | 29 links from a unit to a public body, each with a quote |
 | [department-units.jsonld](department-units.jsonld) | Both tables as Linked Data |
 
@@ -66,6 +66,9 @@ Reviews, annual reports and oversight agreements were not searched.
   Legislation Division (Justice) and Pensions, Disability and Caring (Social Protection).
 - Where two different units in a department had the same name, we added a label in
   brackets to tell them apart.
+- The pages themselves have mistakes we have not corrected. For example, "Pesticides
+  Control" is listed under both Agriculture and Justice with the same role page; the
+  Justice listing looks like an error.
 - Only the 18 departments are covered, not other offices with "Who Does What" pages.
 
 No officials' names, photographs or biography links are published.

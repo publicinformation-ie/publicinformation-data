@@ -9,6 +9,7 @@ A unit is a department plus a name. override.json holds reviewed decisions:
 import argparse
 import re
 import sys
+import unicodedata
 from datetime import datetime, timezone
 from pathlib import Path
 
@@ -19,7 +20,8 @@ STEP_NAME = "resolve_units"
 
 
 def unit_slug(name: str) -> str:
-    text = name.replace("/", " ").replace("&", " and ")
+    text = unicodedata.normalize("NFKD", name).encode("ascii", "ignore").decode()
+    text = text.replace("/", " ").replace("&", " and ")
     return re.sub(r"-{2,}", "-", slugify(text))
 
 
@@ -149,6 +151,18 @@ def resolve(roles: list, sections: list, unresolved: list, overrides: dict) -> t
                                  public_body_id=unit["department_id"], unit_key=key,
                                  parents=unit["parent_keys"]))
     result = list(units.values())
+    by_url = {}
+    for unit in result:
+        for url in unit["role_urls"]:
+            by_url.setdefault(url, []).append(unit)
+    reported = set()
+    for url, holders in by_url.items():
+        keys = tuple(sorted(u["unit_key"] for u in holders))
+        if len(keys) > 1 and keys not in reported:
+            reported.add(keys)
+            errors.append(_error("role_in_two_units", "one role page is listed for two units; merge them "
+                                 "in override.json if they are one unit",
+                                 public_body_id=holders[0]["department_id"], unit_keys=list(keys), role_url=url))
     _check_cycles(result)
     return result, errors
 

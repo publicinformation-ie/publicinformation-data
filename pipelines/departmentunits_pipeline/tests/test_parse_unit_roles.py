@@ -150,3 +150,40 @@ def test_unparsed_roles_are_passed_on_not_logged_as_errors(tmp_path, monkeypatch
     process.main()
     assert logged == []
     assert json.loads((tmp_path / "output.json").read_text())["unresolved"]
+
+
+@pytest.mark.parametrize("title,expected", [
+    ("Deputy Head of Unit, Shareholding Division", ("Deputy Head of Unit", "Shareholding Division")),
+    ("Principal Officer Principal Officer, Child Protection", ("Principal Officer", "Child Protection")),
+    ("Principal Officer, Head ICT", ("Principal Officer", "ICT")),
+    ("Principal Officer, Head of Human Resources", ("Principal Officer", "Human Resources")),
+])
+def test_grades_are_not_left_in_unit_names(title, expected):
+    assert split_title(title, GRADES) == expected
+
+
+def test_second_post_above_the_marker_keeps_its_own_unit():
+    c = capture(heading("Head of Laboratories, One Health"), role("Head of Legislation, One Health"),
+                role("Head of Laboratories, One Health"), MARK, role("Principal Officer, Virology"))
+    roles, errors = parse_department(c, 1, GRADES)
+    assert errors == []
+    assert positions(roles)[:2] == [("report", "Legislation, One Health", "Laboratories, One Health"),
+                                    ("head", "Laboratories, One Health", "Laboratories, One Health")]
+
+
+def test_a_shared_holders_post_from_another_section_gains_no_parent():
+    c = capture(heading("Deputy Secretary, Civil Justice"), role("Deputy Secretary, Civil Justice"),
+                role("Head of European Affairs"), MARK, role("Principal Officer, Courts"),
+                heading("Head of European Affairs"), role("Deputy Secretary, Civil Justice"),
+                role("Head of European Affairs"), MARK, role("Principal Officer, EU"))
+    roles, _ = parse_department(c, 1, GRADES)
+    heads = [(r["position"], r["unit_name"], r["section"]) for r in roles if r["position"] != "report"]
+    assert heads == [("head", "Civil Justice", "Civil Justice"), ("head", "European Affairs", "European Affairs"),
+                     ("head", "Civil Justice", "Civil Justice"), ("head", "European Affairs", "European Affairs")]
+
+
+def test_unmarked_list_first_post_with_its_own_unit_is_not_swallowed():
+    c = capture(heading("Office of Procurement"), role("Assistant Secretary, Sourcing, Office of Procurement"),
+                role("Principal Officer, Policy"))
+    roles, _ = parse_department(c, 1, GRADES)
+    assert positions(roles)[0] == ("report", "Sourcing, Office of Procurement", "Office of Procurement")

@@ -46,13 +46,42 @@ def split_title(title: str, grades: list[str]) -> tuple[str | None, str | None]:
             join = _JOIN.match(rest)
             if join is None:
                 continue
-            unit = rest[join.end():].strip().rstrip(".").strip()
+            unit = _bare_unit(rest[join.end():].strip().rstrip(".").strip(), ordered)
             if unit.lower().startswith("the "):
                 unit = unit[4:]
             if not unit or unit.startswith(("and ", "&", "/")):
                 return None, None
             return grade, unit
     return None, None
+
+
+def _bare_unit(unit, ordered):
+    """Drop a grade the page repeats inside the unit ("Head of Human Resources")."""
+    for grade in ordered:
+        if grade not in ("Principal Officer", "Head of Unit", "Head"):
+            continue
+        match = re.match(rf"{grade}(?: of)?\s*[,:–-]?\s+(?=\S)", unit, re.IGNORECASE)
+        if match:
+            return _bare_unit(unit[match.end():], ordered)
+    return unit
+
+
+def _primary_posts(blocks, grades):
+    """For each post listed above a "direct reports" marker, the index of the post
+    that heads that list: the one named like the heading, else the first."""
+    primary, above, section = {}, [], None
+    for index, block in enumerate(blocks):
+        if block["kind"] == "heading" and block["level"] in (2, 4):
+            grade, unit = split_title(block["text"], grades)
+            section, above = (unit if grade else block["text"]), []
+        elif block["kind"] == "role":
+            above.append((index, split_title(block["title"], grades)[1]))
+        elif block["kind"] == "direct_reports" and above:
+            named = [i for i, unit in above if unit and section and unit.casefold() == section.casefold()]
+            for i, _ in above:
+                primary[i] = named[0] if named else above[0][0]
+            above = []
+    return primary
 
 
 def _is_top(grade, unit):
@@ -69,6 +98,11 @@ def parse_department(capture: dict, department_id: int, grades: list[str]) -> tu
                                    "source_url": capture["page_url"], **context}})
 
     blocks = capture["blocks"]
+    primary = _primary_posts(blocks, grades)
+    own_sections = {(unit if grade else text).casefold()
+                    for b in blocks if b["kind"] == "heading" and b["level"] == 2
+                    for text in [b["text"]] for grade, unit in [split_title(text, grades)]
+                    if unit or not grade}
     section, heading_text, group, nested = "", "", None, False
     marked, after_marker, first_in_section = False, False, True
     for index, block in enumerate(blocks):
@@ -103,10 +137,19 @@ def parse_department(capture: dict, department_id: int, grades: list[str]) -> tu
         if nested:
             error("nested_heading", title=title, role_url=block["role_url"], heading=heading_text)
             continue
+        own = None  # a second post above the marker may belong elsewhere
         if marked:
             head = not after_marker
-        else:  # no marker: a senior first post heads the section
+            if head and primary.get(index, index) != index and unit and section \
+                    and unit.casefold() != section.casefold():
+                if unit.casefold() in own_sections:
+                    own = unit
+                else:
+                    head = False
+        else:  # no marker: a senior first post heads the section, unless it names a part of it
             head = first and grade is not None and grade != "Principal Officer"
+            if head and unit and section and unit != section and section.casefold() in unit.casefold():
+                head = False
 
         if _is_top(grade, unit) or (head and section == ""):
             position, unit_name = "department", None
@@ -114,7 +157,7 @@ def parse_department(capture: dict, department_id: int, grades: list[str]) -> tu
             if section is None:
                 error("heading_names_no_unit", title=title, role_url=block["role_url"], heading=heading_text)
                 continue
-            position, unit_name = "head", section
+            position, unit_name = "head", own or section
         else:
             if unit is None:
                 error("unknown_grade" if grade is None else "no_unit_in_title",
@@ -124,7 +167,7 @@ def parse_department(capture: dict, department_id: int, grades: list[str]) -> tu
 
         roles.append({
             "department_id": department_id, "role_key": f"{department_id}:{index}",
-            "title": title, "grade": grade, "unit_name": unit_name, "section": section or "",
+            "title": title, "grade": grade, "unit_name": unit_name, "section": own or section or "",
             "heading": heading_text, "position": position, "role_url": block["role_url"],
             "source_url": capture["page_url"], "source_updated": capture["source_updated"],
             "retrieved": capture["retrieved"],

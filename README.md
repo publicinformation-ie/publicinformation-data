@@ -42,7 +42,7 @@ Start at [`public/README.md`](public/README.md) — the data hub, with one entry
 | datacatalogue.gov.ie Links | v1.0.0 | 76 | [`public/latest/datacatalogue-gov-ie-links/README.md`](public/latest/datacatalogue-gov-ie-links/README.md) |
 | lobbying.ie Links | v1.0.0 | 121 | [`public/latest/lobbying-ie-links/README.md`](public/latest/lobbying-ie-links/README.md) |
 | Consultation Feeds | v1.0.0 | 26 | [`public/latest/consultation-feeds/README.md`](public/latest/consultation-feeds/README.md) |
-| Department Units | v1.0.0 | 949 | [`public/latest/department-units/README.md`](public/latest/department-units/README.md) |
+| Department Units | v1.0.0 | 942 | [`public/latest/department-units/README.md`](public/latest/department-units/README.md) |
 | Staff Numbers | v1.0.0 | 220 | [`public/latest/staff-numbers/README.md`](public/latest/staff-numbers/README.md) |
 | Public Body Actions | v3.5.0 | 1,169 | [`public/latest/public-body-actions/README.md`](public/latest/public-body-actions/README.md) |
 | Motions | v3.1.0 | 53,866 | [`public/latest/motions/README.md`](public/latest/motions/README.md) |

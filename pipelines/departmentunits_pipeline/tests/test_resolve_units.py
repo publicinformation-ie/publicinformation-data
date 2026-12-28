@@ -112,3 +112,13 @@ def test_stale_override_is_fatal(overrides):
 def test_unknown_override_parent_is_fatal():
     with pytest.raises(ValueError, match="parent"):
         resolve([], [], [error("A")], {"roles": {"e|A": {"unit_name": "A", "parent": "Nope"}}, "units": {}})
+
+
+def test_accents_are_transliterated_in_identifiers():
+    assert unit_slug("Met Éireann") == "met-eireann"
+
+
+def test_one_role_page_in_two_units_is_reported():
+    _, errors = resolve([role("Service Development"), role("Service Development and SWA")], [], [], EMPTY)
+    assert [(e["error_type"], e["context"]["unit_keys"]) for e in errors] == [
+        ("role_in_two_units", ["1/service-development", "1/service-development-and-swa"])]

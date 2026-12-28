@@ -139,6 +139,9 @@
     "https://www.gov.ie/en/department-of-social-protection/roles/work-force-planning/|Work Force Planning": {
       "unit_name": "Work Force Planning",
       "parent": "Human Resources"
+    },
+    "https://www.gov.ie/en/department-of-enterprise-tourism-and-employment/roles/po-legal-advisor-to-commerce-consumer-competition-division/|PO - Legal Advisor to Commerce, Consumer & Competition Division": {
+      "exclude": "a legal adviser post, not a unit"
     }
   },
   "units": {
@@ -165,6 +168,21 @@
     },
     "1208/research-and-data-analytics": {
       "multi_parent_confirmed": true
+    },
+    "1211/jobseekers-and-employment-services": {
+      "merge_into": "1211/jobseeker-and-employment-services"
+    },
+    "1211/service-development-and-swa": {
+      "merge_into": "1211/service-development"
+    },
+    "1211/medical-review-and-assessment-section": {
+      "merge_into": "1211/medical-review-and-assessment"
+    },
+    "1201/national-educational-psychological-service": {
+      "merge_into": "1201/neps-national-educational-psychological-service"
+    },
+    "1204/development-cooperation-and-africa-divison": {
+      "merge_into": "1204/development-cooperation-and-africa-division"
     }
   }
 }

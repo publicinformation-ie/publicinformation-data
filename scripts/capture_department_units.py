@@ -76,9 +76,13 @@ def capture_roles(retrieved):
             html = page.read_text(encoding="utf-8")
             url = canonical_url(html, page)
             # Agency role pages sit under other organisations' paths, so check the listing.
+            result = capture_role_page(html, url, retrieved, terms)
+            if not result["role_url"]:
+                print(f"skipped a page whose address names its holder: {folder.name}")
+                continue
             if url not in listed:
                 raise CaptureError(f"{page} ({url}) is not listed by {folder.name}")
-            results.append(capture_role_page(html, url, retrieved, terms))
+            results.append(result)
         write_json(DATA / "role_pages" / f"{folder.name}.json", sorted(results, key=lambda r: r["role_url"]))
         print(folder.name, len(results))
 

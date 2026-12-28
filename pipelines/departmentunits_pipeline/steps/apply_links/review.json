@@ -175,6 +175,11 @@
       "decision": "accept",
       "reason": "The source names the body without saying what the relationship is.",
       "confirmed_by_user": true
+    },
+    "1209/sourcing-and-professional-practice-office-of-government-procurement-ogp|1593|names": {
+      "decision": "accept",
+      "reason": "The source names the body without saying what the relationship is.",
+      "confirmed_by_user": false
     }
   },
   "manual_links": []
