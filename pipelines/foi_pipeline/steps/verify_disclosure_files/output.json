@@ -1,7 +1,7 @@
 {
   "metadata": {
     "step": "verify_disclosure_files",
-    "completed_at": "2026-12-28T10:42:49.068314+00:00"
+    "completed_at": "2026-12-28T22:12:11.161842+00:00"
   },
   "results": [
     {
@@ -793,86 +793,6 @@
       "link_text": "2018",
       "verification_status": "verified",
       "verification_signal": "decision, foi"
-    },
-    {
-      "public_body_id": 1298,
-      "name": "Fiosrú - Oifig an Ombudsman Póilíneachta.",
-      "disclosure_page_url": "https://www.fiosru.ie/compliance/publication-scheme/",
-      "file_url": "https://www.fiosru.ie/media/bdtgh2nf/incidents-of-death-and-serious-harm-2024.pdf",
-      "file_type": "pdf",
-      "link_text": "here",
-      "verification_status": "rejected",
-      "verification_signal": null
-    },
-    {
-      "public_body_id": 1298,
-      "name": "Fiosrú - Oifig an Ombudsman Póilíneachta.",
-      "disclosure_page_url": "https://www.fiosru.ie/compliance/publication-scheme/",
-      "file_url": "https://www.fiosru.ie/media/hklfhddx/foi-003-24.pdf",
-      "file_type": "pdf",
-      "link_text": "View",
-      "verification_status": "rejected",
-      "verification_signal": null
-    },
-    {
-      "public_body_id": 1298,
-      "name": "Fiosrú - Oifig an Ombudsman Póilíneachta.",
-      "disclosure_page_url": "https://www.fiosru.ie/compliance/publication-scheme/",
-      "file_url": "https://www.fiosru.ie/media/vyvekvip/foi-011-24.pdf",
-      "file_type": "pdf",
-      "link_text": "View",
-      "verification_status": "rejected",
-      "verification_signal": null
-    },
-    {
-      "public_body_id": 1298,
-      "name": "Fiosrú - Oifig an Ombudsman Póilíneachta.",
-      "disclosure_page_url": "https://www.fiosru.ie/compliance/publication-scheme/",
-      "file_url": "https://www.fiosru.ie/media/oukaayqx/foi-004-24.pdf",
-      "file_type": "pdf",
-      "link_text": "View",
-      "verification_status": "rejected",
-      "verification_signal": "manual_exclusion"
-    },
-    {
-      "public_body_id": 1298,
-      "name": "Fiosrú - Oifig an Ombudsman Póilíneachta.",
-      "disclosure_page_url": "https://www.fiosru.ie/compliance/publication-scheme/",
-      "file_url": "https://www.fiosru.ie/media/2x0p5hpn/foi-015-24.pdf",
-      "file_type": "pdf",
-      "link_text": "View",
-      "verification_status": "rejected",
-      "verification_signal": null
-    },
-    {
-      "public_body_id": 1298,
-      "name": "Fiosrú - Oifig an Ombudsman Póilíneachta.",
-      "disclosure_page_url": "https://www.fiosru.ie/compliance/publication-scheme/",
-      "file_url": "https://www.fiosru.ie/media/c5qlm00q/foi-021-24.pdf",
-      "file_type": "pdf",
-      "link_text": "View",
-      "verification_status": "rejected",
-      "verification_signal": null
-    },
-    {
-      "public_body_id": 1298,
-      "name": "Fiosrú - Oifig an Ombudsman Póilíneachta.",
-      "disclosure_page_url": "https://www.fiosru.ie/compliance/publication-scheme/",
-      "file_url": "https://www.fiosru.ie/media/u5toqmkh/foi-031-24.pdf",
-      "file_type": "pdf",
-      "link_text": "View",
-      "verification_status": "rejected",
-      "verification_signal": null
-    },
-    {
-      "public_body_id": 1298,
-      "name": "Fiosrú - Oifig an Ombudsman Póilíneachta.",
-      "disclosure_page_url": "https://www.fiosru.ie/compliance/publication-scheme/",
-      "file_url": "https://www.fiosru.ie/media/10znwk1b/foi-047-24.pdf",
-      "file_type": "pdf",
-      "link_text": "View",
-      "verification_status": "rejected",
-      "verification_signal": null
     },
     {
       "public_body_id": 1202,
@@ -4261,16 +4181,6 @@
       "file_url": "https://tus.ie/app/uploads/ProfessionalServices/FOI/AccessInfoEnvir/Website-wording.pdf",
       "file_type": "pdf",
       "link_text": "Access to Information on the Environment (AIE)",
-      "verification_status": "rejected",
-      "verification_signal": null
-    },
-    {
-      "public_body_id": 1643,
-      "name": "Pre-Hospital Emergency Care Council (PHECC)",
-      "disclosure_page_url": "https://phecc.ie/freedom-of-information-foi-publication-scheme/",
-      "file_url": "https://healthservice.hse.ie/documents/5925/August_2025_Pay_Scales_Version_2.pdf",
-      "file_type": "pdf",
-      "link_text": "pay scale",
       "verification_status": "rejected",
       "verification_signal": null
     },
@@ -23205,6 +23115,356 @@
       "link_text": "Freedom of Information Disclosure Log 2021",
       "verification_status": "verified",
       "verification_signal": "freedom of information disclosure"
+    },
+    {
+      "public_body_id": 1643,
+      "name": "Pre-Hospital Emergency Care Council (PHECC)",
+      "disclosure_page_url": "https://phecc.ie/freedom-of-information-foi-publication-scheme/",
+      "file_url": "https://healthservice.hse.ie/documents/5925/August_2025_Pay_Scales_Version_2.pdf",
+      "file_type": "pdf",
+      "link_text": "pay scale",
+      "verification_status": "rejected",
+      "verification_signal": null
+    },
+    {
+      "public_body_id": 1643,
+      "name": "Pre-Hospital Emergency Care Council (PHECC)",
+      "disclosure_page_url": "https://phecc.ie/freedom-of-information-foi-publication-scheme/",
+      "file_url": "https://phecc.ie/freedom-of-information-foi-publication-scheme/",
+      "file_type": "html",
+      "link_text": "",
+      "verification_status": "verified",
+      "verification_signal": "html_listed"
+    },
+    {
+      "public_body_id": 1238,
+      "name": "Dublin City University",
+      "disclosure_page_url": "https://www.dcu.ie/foi/freedom-information-disclosure-logs",
+      "file_url": "https://www.dcu.ie/foi/freedom-information-disclosure-logs",
+      "file_type": "html",
+      "link_text": "",
+      "verification_status": "verified",
+      "verification_signal": "html_listed"
+    },
+    {
+      "public_body_id": 1152,
+      "name": "Commission for Railway Regulation",
+      "disclosure_page_url": "https://crr.ie/corporate-governance",
+      "file_url": "https://crr.ie/corporate-governance",
+      "file_type": "html",
+      "link_text": "",
+      "verification_status": "verified",
+      "verification_signal": "html_listed"
+    },
+    {
+      "public_body_id": 1469,
+      "name": "Laois and Offaly Education and Training Board",
+      "disclosure_page_url": "https://loetb.ie/organisation-support-development/corporate-services/freedom-of-information/foi-publication-scheme/foi-disclosure-log/",
+      "file_url": "https://loetb.ie/organisation-support-development/corporate-services/freedom-of-information/foi-publication-scheme/foi-disclosure-log/",
+      "file_type": "html",
+      "link_text": "",
+      "verification_status": "verified",
+      "verification_signal": "html_listed"
+    },
+    {
+      "public_body_id": 1156,
+      "name": "Competition and Consumer Protection Commission",
+      "disclosure_page_url": "https://www.ccpc.ie/about-us/corporate-information/governance/freedom-of-information",
+      "file_url": "https://www.ccpc.ie/about-us/corporate-information/governance/freedom-of-information/foi-disclosure-log-2019",
+      "file_type": "html",
+      "link_text": "FOI disclosure log 2019",
+      "verification_status": "verified",
+      "verification_signal": "html_listed"
+    },
+    {
+      "public_body_id": 1156,
+      "name": "Competition and Consumer Protection Commission",
+      "disclosure_page_url": "https://www.ccpc.ie/about-us/corporate-information/governance/freedom-of-information",
+      "file_url": "https://www.ccpc.ie/about-us/corporate-information/governance/freedom-of-information/foi-disclosure-log-2016",
+      "file_type": "html",
+      "link_text": "FOI disclosure log 2016",
+      "verification_status": "verified",
+      "verification_signal": "html_listed"
+    },
+    {
+      "public_body_id": 1156,
+      "name": "Competition and Consumer Protection Commission",
+      "disclosure_page_url": "https://www.ccpc.ie/about-us/corporate-information/governance/freedom-of-information",
+      "file_url": "https://www.ccpc.ie/about-us/corporate-information/governance/freedom-of-information/foi-disclosure-log-2024",
+      "file_type": "html",
+      "link_text": "FOI disclosure log 2024",
+      "verification_status": "verified",
+      "verification_signal": "html_listed"
+    },
+    {
+      "public_body_id": 1156,
+      "name": "Competition and Consumer Protection Commission",
+      "disclosure_page_url": "https://www.ccpc.ie/about-us/corporate-information/governance/freedom-of-information",
+      "file_url": "https://www.ccpc.ie/about-us/corporate-information/governance/freedom-of-information/foi-disclosure-log-2023",
+      "file_type": "html",
+      "link_text": "FOI disclosure log 2023",
+      "verification_status": "verified",
+      "verification_signal": "html_listed"
+    },
+    {
+      "public_body_id": 1156,
+      "name": "Competition and Consumer Protection Commission",
+      "disclosure_page_url": "https://www.ccpc.ie/about-us/corporate-information/governance/freedom-of-information",
+      "file_url": "https://www.ccpc.ie/about-us/corporate-information/governance/freedom-of-information/foi-disclosure-log-2022",
+      "file_type": "html",
+      "link_text": "FOI disclosure log 2022",
+      "verification_status": "verified",
+      "verification_signal": "html_listed"
+    },
+    {
+      "public_body_id": 1156,
+      "name": "Competition and Consumer Protection Commission",
+      "disclosure_page_url": "https://www.ccpc.ie/about-us/corporate-information/governance/freedom-of-information",
+      "file_url": "https://www.ccpc.ie/about-us/corporate-information/governance/freedom-of-information/foi-disclosure-log-2025",
+      "file_type": "html",
+      "link_text": "FOI disclosure log 2025",
+      "verification_status": "verified",
+      "verification_signal": "html_listed"
+    },
+    {
+      "public_body_id": 1156,
+      "name": "Competition and Consumer Protection Commission",
+      "disclosure_page_url": "https://www.ccpc.ie/about-us/corporate-information/governance/freedom-of-information",
+      "file_url": "https://www.ccpc.ie/about-us/corporate-information/governance/freedom-of-information/foi-disclosure-log-2018",
+      "file_type": "html",
+      "link_text": "FOI disclosure log 2018",
+      "verification_status": "verified",
+      "verification_signal": "html_listed"
+    },
+    {
+      "public_body_id": 1156,
+      "name": "Competition and Consumer Protection Commission",
+      "disclosure_page_url": "https://www.ccpc.ie/about-us/corporate-information/governance/freedom-of-information",
+      "file_url": "https://www.ccpc.ie/about-us/corporate-information/governance/freedom-of-information/foi-disclosure-log-2020",
+      "file_type": "html",
+      "link_text": "FOI disclosure log 2020",
+      "verification_status": "verified",
+      "verification_signal": "html_listed"
+    },
+    {
+      "public_body_id": 1156,
+      "name": "Competition and Consumer Protection Commission",
+      "disclosure_page_url": "https://www.ccpc.ie/about-us/corporate-information/governance/freedom-of-information",
+      "file_url": "https://www.ccpc.ie/about-us/corporate-information/governance/freedom-of-information/foi-disclosure-log-2017",
+      "file_type": "html",
+      "link_text": "FOI disclosure log 2017",
+      "verification_status": "verified",
+      "verification_signal": "html_listed"
+    },
+    {
+      "public_body_id": 1156,
+      "name": "Competition and Consumer Protection Commission",
+      "disclosure_page_url": "https://www.ccpc.ie/about-us/corporate-information/governance/freedom-of-information",
+      "file_url": "https://www.ccpc.ie/about-us/corporate-information/governance/freedom-of-information/foi-disclosure-log-2021",
+      "file_type": "html",
+      "link_text": "FOI disclosure log 2021",
+      "verification_status": "verified",
+      "verification_signal": "html_listed"
+    },
+    {
+      "public_body_id": 1156,
+      "name": "Competition and Consumer Protection Commission",
+      "disclosure_page_url": "https://www.ccpc.ie/about-us/corporate-information/governance/freedom-of-information",
+      "file_url": "https://www.ccpc.ie/about-us/corporate-information/governance/freedom-of-information/foi-disclosure-log-2026-q1",
+      "file_type": "html",
+      "link_text": "FOI disclosure log 2026 Q1/Q2/Q3",
+      "verification_status": "verified",
+      "verification_signal": "html_listed"
+    },
+    {
+      "public_body_id": 1782,
+      "name": "The Data Protection Commission (DPC)",
+      "disclosure_page_url": "https://www.dataprotection.ie/en/about/corporate-governance/freedom-information/freedom-information-disclosure-log",
+      "file_url": "https://www.dataprotection.ie/en/corporate-governance/freedom-information-disclosure-log-2024",
+      "file_type": "html",
+      "link_text": "2024",
+      "verification_status": "verified",
+      "verification_signal": "html_listed"
+    },
+    {
+      "public_body_id": 1782,
+      "name": "The Data Protection Commission (DPC)",
+      "disclosure_page_url": "https://www.dataprotection.ie/en/about/corporate-governance/freedom-information/freedom-information-disclosure-log",
+      "file_url": "https://www.dataprotection.ie/en/about/corporate-governance/freedom-information/freedom-information-disclosure-log/2017",
+      "file_type": "html",
+      "link_text": "2017",
+      "verification_status": "verified",
+      "verification_signal": "html_listed"
+    },
+    {
+      "public_body_id": 1782,
+      "name": "The Data Protection Commission (DPC)",
+      "disclosure_page_url": "https://www.dataprotection.ie/en/about/corporate-governance/freedom-information/freedom-information-disclosure-log",
+      "file_url": "https://www.dataprotection.ie/en/about/corporate-governance/freedom-information/freedom-information-disclosure-log/2019",
+      "file_type": "html",
+      "link_text": "2019",
+      "verification_status": "verified",
+      "verification_signal": "html_listed"
+    },
+    {
+      "public_body_id": 1782,
+      "name": "The Data Protection Commission (DPC)",
+      "disclosure_page_url": "https://www.dataprotection.ie/en/about/corporate-governance/freedom-information/freedom-information-disclosure-log",
+      "file_url": "https://www.dataprotection.ie/en/freedom-information-disclosure-log-2020",
+      "file_type": "html",
+      "link_text": "2020",
+      "verification_status": "verified",
+      "verification_signal": "html_listed"
+    },
+    {
+      "public_body_id": 1782,
+      "name": "The Data Protection Commission (DPC)",
+      "disclosure_page_url": "https://www.dataprotection.ie/en/about/corporate-governance/freedom-information/freedom-information-disclosure-log",
+      "file_url": "https://www.dataprotection.ie/en/corporate-governance/freedom-information-disclosure-log-2025",
+      "file_type": "html",
+      "link_text": "2025",
+      "verification_status": "verified",
+      "verification_signal": "html_listed"
+    },
+    {
+      "public_body_id": 1782,
+      "name": "The Data Protection Commission (DPC)",
+      "disclosure_page_url": "https://www.dataprotection.ie/en/about/corporate-governance/freedom-information/freedom-information-disclosure-log",
+      "file_url": "https://www.dataprotection.ie/en/about/corporate-governance/freedom-information/freedom-information-disclosure-log/2018",
+      "file_type": "html",
+      "link_text": "2018",
+      "verification_status": "verified",
+      "verification_signal": "html_listed"
+    },
+    {
+      "public_body_id": 1782,
+      "name": "The Data Protection Commission (DPC)",
+      "disclosure_page_url": "https://www.dataprotection.ie/en/about/corporate-governance/freedom-information/freedom-information-disclosure-log",
+      "file_url": "https://www.dataprotection.ie/en/freedom-information-disclosure-log-2021",
+      "file_type": "html",
+      "link_text": "2021",
+      "verification_status": "verified",
+      "verification_signal": "html_listed"
+    },
+    {
+      "public_body_id": 1782,
+      "name": "The Data Protection Commission (DPC)",
+      "disclosure_page_url": "https://www.dataprotection.ie/en/about/corporate-governance/freedom-information/freedom-information-disclosure-log",
+      "file_url": "https://www.dataprotection.ie/en/freedom-information-disclosure-log-2023",
+      "file_type": "html",
+      "link_text": "2023",
+      "verification_status": "verified",
+      "verification_signal": "html_listed"
+    },
+    {
+      "public_body_id": 1782,
+      "name": "The Data Protection Commission (DPC)",
+      "disclosure_page_url": "https://www.dataprotection.ie/en/about/corporate-governance/freedom-information/freedom-information-disclosure-log",
+      "file_url": "https://www.dataprotection.ie/en/freedom-information-disclosure-log-2022",
+      "file_type": "html",
+      "link_text": "2022",
+      "verification_status": "verified",
+      "verification_signal": "html_listed"
+    },
+    {
+      "public_body_id": 1298,
+      "name": "Fiosrú - Oifig an Ombudsman Póilíneachta.",
+      "disclosure_page_url": "https://www.fiosru.ie/compliance/publication-scheme/",
+      "file_url": "https://www.fiosru.ie/media/vyvekvip/foi-011-24.pdf",
+      "file_type": "pdf",
+      "link_text": "View",
+      "verification_status": "rejected",
+      "verification_signal": null
+    },
+    {
+      "public_body_id": 1298,
+      "name": "Fiosrú - Oifig an Ombudsman Póilíneachta.",
+      "disclosure_page_url": "https://www.fiosru.ie/compliance/publication-scheme/",
+      "file_url": "https://www.fiosru.ie/media/bdtgh2nf/incidents-of-death-and-serious-harm-2024.pdf",
+      "file_type": "pdf",
+      "link_text": "here",
+      "verification_status": "rejected",
+      "verification_signal": null
+    },
+    {
+      "public_body_id": 1298,
+      "name": "Fiosrú - Oifig an Ombudsman Póilíneachta.",
+      "disclosure_page_url": "https://www.fiosru.ie/compliance/publication-scheme/",
+      "file_url": "https://www.fiosru.ie/media/oukaayqx/foi-004-24.pdf",
+      "file_type": "pdf",
+      "link_text": "View",
+      "verification_status": "rejected",
+      "verification_signal": "manual_exclusion"
+    },
+    {
+      "public_body_id": 1298,
+      "name": "Fiosrú - Oifig an Ombudsman Póilíneachta.",
+      "disclosure_page_url": "https://www.fiosru.ie/compliance/publication-scheme/",
+      "file_url": "https://www.fiosru.ie/media/2x0p5hpn/foi-015-24.pdf",
+      "file_type": "pdf",
+      "link_text": "View",
+      "verification_status": "rejected",
+      "verification_signal": null
+    },
+    {
+      "public_body_id": 1298,
+      "name": "Fiosrú - Oifig an Ombudsman Póilíneachta.",
+      "disclosure_page_url": "https://www.fiosru.ie/compliance/publication-scheme/",
+      "file_url": "https://www.fiosru.ie/media/c5qlm00q/foi-021-24.pdf",
+      "file_type": "pdf",
+      "link_text": "View",
+      "verification_status": "rejected",
+      "verification_signal": null
+    },
+    {
+      "public_body_id": 1298,
+      "name": "Fiosrú - Oifig an Ombudsman Póilíneachta.",
+      "disclosure_page_url": "https://www.fiosru.ie/compliance/publication-scheme/",
+      "file_url": "https://www.fiosru.ie/media/hklfhddx/foi-003-24.pdf",
+      "file_type": "pdf",
+      "link_text": "View",
+      "verification_status": "rejected",
+      "verification_signal": null
+    },
+    {
+      "public_body_id": 1298,
+      "name": "Fiosrú - Oifig an Ombudsman Póilíneachta.",
+      "disclosure_page_url": "https://www.fiosru.ie/compliance/publication-scheme/",
+      "file_url": "https://www.fiosru.ie/media/u5toqmkh/foi-031-24.pdf",
+      "file_type": "pdf",
+      "link_text": "View",
+      "verification_status": "rejected",
+      "verification_signal": null
+    },
+    {
+      "public_body_id": 1298,
+      "name": "Fiosrú - Oifig an Ombudsman Póilíneachta.",
+      "disclosure_page_url": "https://www.fiosru.ie/compliance/publication-scheme/",
+      "file_url": "https://www.fiosru.ie/compliance/publication-scheme/foi-disclosure-log-2024/",
+      "file_type": "html",
+      "link_text": "FOI Disclosure Log 2024",
+      "verification_status": "verified",
+      "verification_signal": "html_listed"
+    },
+    {
+      "public_body_id": 1298,
+      "name": "Fiosrú - Oifig an Ombudsman Póilíneachta.",
+      "disclosure_page_url": "https://www.fiosru.ie/compliance/publication-scheme/",
+      "file_url": "https://www.fiosru.ie/media/10znwk1b/foi-047-24.pdf",
+      "file_type": "pdf",
+      "link_text": "View",
+      "verification_status": "rejected",
+      "verification_signal": null
+    },
+    {
+      "public_body_id": 1349,
+      "name": "Gas Networks Ireland",
+      "disclosure_page_url": "https://www.gasnetworks.ie/about/model-publication-scheme/disclosure-log",
+      "file_url": "https://www.gasnetworks.ie/about/model-publication-scheme/disclosure-log",
+      "file_type": "html",
+      "link_text": "",
+      "verification_status": "verified",
+      "verification_signal": "html_listed"
     }
   ]
 }

@@ -8,7 +8,7 @@ Individual Freedom of Information request records extracted from disclosure log 
 
 ## Versioning
 
-**The version number is the schema version; each release adds a build.** `1.0.0` (`owl:versionInfo`, the root `"version"` of the JSON-LD) changes only when field names, types or vocabularies change. Data refreshes within a schema version are published as **builds**, identified by the UTC release date.
+**The version number is the schema version; each release adds a build.** `1.1.0` (`owl:versionInfo`, the root `"version"` of the JSON-LD) changes only when field names, types or vocabularies change. Data refreshes within a schema version are published as **builds**, identified by the UTC release date.
 
 - **Latest:** `https://data.publicinformation.ie/latest/foi-disclosures/` always serves the current build. These URLs are unchanged.
 - **Immutable releases:** `https://releases.publicinformation.ie/foi-disclosures/v<schema>/<build>/` (for example `.../v1.0.0/20261113/`) holds `foi-disclosures.json`, `.csv`, `.jsonld`, `.xlsx`, `manifest.json` and `SHA256SUMS`. A release folder is never overwritten. Releases are tagged `foi-disclosures-v<schema>+<YYYYMMDD>` in git. (The earlier `foi-disclosures-v1.0.0` tag predates this scheme and has no release folder.)
@@ -26,12 +26,12 @@ Each FOI disclosure record contains:
 
 | Property | Type | Description | Required |
 |----------|------|--------------|----------|
-| `@id` | URI | Persistent URI for the disclosure record, derived from a hash of `file_url` and the record's position within that file | Yes |
+| `@id` | URI | Persistent URI for the disclosure record, derived from the record's `row_id` (see [Record identity](#record-identity)) | Yes |
 | `@type` | String | Entity type (`foi:FoiDisclosure`) | Yes |
 | `public_body` | URI | The `@id` of the public body this disclosure belongs to, from the [Public Bodies dataset](https://data.publicinformation.ie/latest/public-bodies/public-bodies.jsonld) | Yes |
 | `name` | String | Public body name as it appears in the source disclosure log | Yes |
-| `file_url` | URI | URL of the source disclosure log file this row was extracted from | Yes |
-| `file_type` | String | `pdf`, `xlsx`, or `xls` | Yes |
+| `file_url` | URI | URL of the source disclosure log file this row was extracted from. For `html` rows, the URL of the web page that holds the request, without a fragment | Yes |
+| `file_type` | String | `pdf`, `xlsx`, `xls`, or `html` (a table on a web page; added in 1.1.0) | Yes |
 | `foi_reference_id` | String | The public body's own reference number for this request, if published | No |
 | `decision_date` | Date | Date the FOI decision was made | No |
 | `date_received` | Date | Date the FOI request was received | No |
@@ -42,6 +42,15 @@ Each FOI disclosure record contains:
 | `request_description` | String | Free-text description of what was requested | No |
 | `known_issues` | Array of String | Per-record extraction confidence signals; empty array means none were flagged | Yes |
 | `missing_columns` | Array of String | Names of fields the source file did not provide a value for at all | Yes |
+
+### Record identity
+
+Each record has a `row_id` (published in the per-body NDJSON files), and its `@id` is a hash of it.
+
+- **`pdf`, `xlsx`, `xls`:** `row_id` is derived from `file_url` and the record's position within that file.
+- **`html`:** `row_id` is derived from `file_url` and the request itself: its reference number, or its date received and description. It does not change when the body adds rows or moves them on the page. A body that rewords a request with no reference, or moves it to a new page, is reviewed before the record changes.
+
+A body's log may be split over several pages, one per year for example. Each record's `file_url` is the page it is on.
 
 Optional fields are omitted entirely (not `null`) when absent in JSON-LD; the CSV emits an empty string cell for the same case. `known_issues`/`missing_columns` flatten to `|`-delimited strings in CSV.
 
@@ -61,7 +70,7 @@ Every record's `public_body` field is the exact same URI published as `@id` in t
 
 ## Provenance
 
-Disclosure log files are discovered via the [FOI Request Files dataset](../foi-request-files/README.md)'s crawl, then processed through OCR/extraction, canonicalization, and deduplication pipeline steps to produce one row per individual FOI request found inside each file.
+Disclosure logs are files, or tables on a web page (`file_type` `html`). They are discovered via the [FOI Request Files dataset](../foi-request-files/README.md)'s crawl, then processed through OCR/extraction, canonicalization, and deduplication pipeline steps to produce one row per individual FOI request found inside each file.
 
 ## Usage
 

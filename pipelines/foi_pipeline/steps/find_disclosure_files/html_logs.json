@@ -1,0 +1,220 @@
+{
+  "1349": {
+    "action": "extract",
+    "page_url": "https://www.gasnetworks.ie/about/model-publication-scheme/disclosure-log",
+    "identity": "reference",
+    "columns": {
+      "Status": null,
+      "Request Outcome": "decision_status",
+      "Date": "decision_date",
+      "Target Completion Date": null,
+      "Clock Started": null,
+      "FOI Type": null
+    },
+    "decisions": {
+      "Rejected": "Refused"
+    }
+  },
+  "1156": {
+    "action": "extract",
+    "page_url": "https://www.ccpc.ie/about-us/corporate-information/governance/freedom-of-information",
+    "year_page_pattern": "/foi-disclosure-log-",
+    "identity": "content",
+    "redactions": [
+      {
+        "page_url": "https://www.ccpc.ie/about-us/corporate-information/governance/freedom-of-information/foi-disclosure-log-2026-q1",
+        "row_key": "content:247990c723921e14",
+        "text_sha256": "1064d12b4ae230b8c56b4a3a7ee3f749591c197d26df53f7bad8cf7511759ca8",
+        "reason": "names of two individuals issued compliance notices",
+        "spans": [[118, 132], [137, 152]]
+      },
+      {
+        "page_url": "https://www.ccpc.ie/about-us/corporate-information/governance/freedom-of-information/foi-disclosure-log-2026-q1",
+        "row_key": "content:c0942c3d96666dcc",
+        "text_sha256": "f42177a3db41d1ba8f8c403a1539e38cb4b4c4abf0364e2d69b060b4685d4ebe",
+        "reason": "name of a government minister (joined to the next word on the page)",
+        "spans": [[46, 57]]
+      },
+      {
+        "page_url": "https://www.ccpc.ie/about-us/corporate-information/governance/freedom-of-information/foi-disclosure-log-2025",
+        "row_key": "content:b58da7f20c0f47ee",
+        "text_sha256": "890d2e697bad2fd1c6cb5ee15d08f408a3ca0df33341f09159b88698bc94fe4b",
+        "reason": "name and alternative name of an individual complained about, and trading and programme names that identify them",
+        "spans": [[95, 105], [121, 134], [136, 151], [154, 168], [169, 196]]
+      },
+      {
+        "page_url": "https://www.ccpc.ie/about-us/corporate-information/governance/freedom-of-information/foi-disclosure-log-2025",
+        "row_key": "content:fa91493676f06ff0",
+        "text_sha256": "c4ea0103391ec1492e0e22212df8151da8def592946f3c7b4c7dbad6a93c157f",
+        "reason": "name of an individual issued a compliance notice",
+        "spans": [[35, 51], [144, 160]]
+      },
+      {
+        "page_url": "https://www.ccpc.ie/about-us/corporate-information/governance/freedom-of-information/foi-disclosure-log-2023",
+        "row_key": "content:ab14031f41a3e8a5",
+        "text_sha256": "f3e8a94ddb0f84686a8ac35485043dd0b9ce846b84fddac6111295cb98879a1e",
+        "reason": "name of a performer",
+        "spans": [[107, 119]]
+      },
+      {
+        "page_url": "https://www.ccpc.ie/about-us/corporate-information/governance/freedom-of-information/foi-disclosure-log-2021",
+        "row_key": "content:cc107700004b525c",
+        "text_sha256": "64385192fd9f892c4de21aadff416abdce3d9253c1112fec34985b0aaba8cb3d",
+        "reason": "names of lawyers, academics and company staff",
+        "spans": [[45, 57], [70, 83], [215, 232], [243, 256]]
+      },
+      {
+        "page_url": "https://www.ccpc.ie/about-us/corporate-information/governance/freedom-of-information/foi-disclosure-log-2020",
+        "row_key": "content:b285b2b8cc71f6fa",
+        "text_sha256": "89319972c4e2efc34266caebbfabc4835e647b6fe6c4d4751f8b2cbeb50bd653",
+        "reason": "names of a chairperson and a minister",
+        "spans": [[35, 48], [127, 144]]
+      }
+    ]
+  },
+  "1497": {
+    "action": "ignore",
+    "reason": "Same requests as the linked PDFs."
+  },
+  "1238": {
+    "action": "extract",
+    "page_url": "https://www.dcu.ie/foi/freedom-information-disclosure-logs",
+    "identity": "reference",
+    "decisions": {
+      "Partial": "Part-Granted",
+      "Partial (s15)": "Part-Granted",
+      "Partially, some records were not availale for the time period requested.": "Part-Granted",
+      "full": "Granted",
+      "full 16 Mar 21": "Granted",
+      "24 may 21 full": "Granted",
+      "full 24/05 2021": "Granted",
+      "full 9th July": "Granted",
+      "full sent 20 Sept": "Granted",
+      "Answered outside the FOI Act": "Handled outside of FOI"
+    },
+    "redactions": [
+      {
+        "page_url": "https://www.dcu.ie/foi/freedom-information-disclosure-logs",
+        "row_key": "ref:2021-56",
+        "text_sha256": "4347c1392b746eabb2173b8d0d956f37e0f0ddd2e464a1cf49974e310c34c829",
+        "reason": "names of a politician and a church leader",
+        "spans": [[189, 206], [292, 306]]
+      },
+      {
+        "page_url": "https://www.dcu.ie/foi/freedom-information-disclosure-logs",
+        "row_key": "ref:2021-57",
+        "text_sha256": "db2bd9e0b65da1fd5d767b08a9e917b3af6b48bd106de0779d1a9dcfa6691d14",
+        "reason": "names of two government office holders",
+        "spans": [[66, 80], [130, 136]]
+      },
+      {
+        "page_url": "https://www.dcu.ie/foi/freedom-information-disclosure-logs",
+        "row_key": "ref:2021-7",
+        "text_sha256": "622597091bf68dd73d2d91b1958db1bfee9feadbc03a2b801671bc6a56b62eea",
+        "reason": "name of a university office holder",
+        "spans": [[20, 35], [277, 292], [334, 349], [583, 598], [821, 836], [1117, 1132], [1379, 1394], [1454, 1469], [2215, 2230]]
+      },
+      {
+        "page_url": "https://www.dcu.ie/foi/freedom-information-disclosure-logs",
+        "row_key": "ref:2022-35",
+        "text_sha256": "2df5c32311197fda2417505aaeeda26c7f08fff1809ea3d63c480dc17a9a5789",
+        "reason": "name of a university staff member",
+        "spans": [[63, 77]]
+      },
+      {
+        "page_url": "https://www.dcu.ie/foi/freedom-information-disclosure-logs",
+        "row_key": "ref:2022-39",
+        "text_sha256": "070176699f0cf97651c437c0af5a715402edcbb8b4aa9e4be1b94f58b0289a61",
+        "reason": "name of a councillor",
+        "spans": [[631, 640]]
+      },
+      {
+        "page_url": "https://www.dcu.ie/foi/freedom-information-disclosure-logs",
+        "row_key": "ref:2023.07",
+        "text_sha256": "4ffc5f14aa4b7cd609f91fe81c8a106d7fc42509591047e8467c710e1035f10d",
+        "reason": "name of a former politician",
+        "spans": [[20, 32]]
+      },
+      {
+        "page_url": "https://www.dcu.ie/foi/freedom-information-disclosure-logs",
+        "row_key": "ref:2023.15",
+        "text_sha256": "825830eb1c3f06aaff0f4d318d38386b5f414cc52b4876bbb2ec047e78ddbec6",
+        "reason": "name of a government minister",
+        "spans": [[122, 134]]
+      }
+    ]
+  },
+  "1782": {
+    "action": "extract",
+    "page_url": "https://www.dataprotection.ie/en/about/corporate-governance/freedom-information/freedom-information-disclosure-log",
+    "identity": "content",
+    "year_page_pattern": "freedom-information-disclosure-log[-/]20",
+    "redactions": [
+      {
+        "page_url": "https://www.dataprotection.ie/en/about/corporate-governance/freedom-information/freedom-information-disclosure-log/2017",
+        "row_key": "content:4a2fbf7694046e60",
+        "text_sha256": "4c0f640a57d35ab774f56a990b65db6304be3525b04956c76e6b0cc774fcac75",
+        "reason": "name of a government minister",
+        "spans": [[87, 105]]
+      },
+      {
+        "page_url": "https://www.dataprotection.ie/en/about/corporate-governance/freedom-information/freedom-information-disclosure-log/2017",
+        "row_key": "content:b328095cc6f27bf4",
+        "text_sha256": "bfdda83e8cf8669b0dc723aae32a6e7e2198f0427cc8c03501b1d46ba6494bf1",
+        "reason": "name of a litigant, used as a court case label",
+        "spans": [[192, 203], [335, 346], [478, 489]]
+      },
+      {
+        "page_url": "https://www.dataprotection.ie/en/about/corporate-governance/freedom-information/freedom-information-disclosure-log/2017",
+        "row_key": "content:de7c3acfae4774c4",
+        "text_sha256": "05e80aa4f688cfbe8f4fdc5208c4686d591fb0c81fe531eb8f2e798822793988",
+        "reason": "surname of a commissioner",
+        "spans": [[33, 38]]
+      }
+    ]
+  },
+  "1469": {
+    "action": "extract",
+    "page_url": "https://loetb.ie/organisation-support-development/corporate-services/freedom-of-information/foi-publication-scheme/foi-disclosure-log/",
+    "identity": "reference",
+    "columns": {
+      "Granted / Refused": "decision_status"
+    }
+  },
+  "1298": {
+    "action": "extract",
+    "page_url": "https://www.fiosru.ie/compliance/publication-scheme/",
+    "identity": "reference",
+    "year_page_pattern": "/foi-disclosure-log-"
+  },
+  "1152": {
+    "action": "extract",
+    "page_url": "https://crr.ie/corporate-governance",
+    "identity": "reference",
+    "decisions": {
+      "Record does not exist": "Refused",
+      "Records do not exist": "Refused"
+    },
+    "redactions": [
+      {
+        "page_url": "https://crr.ie/corporate-governance",
+        "row_key": "ref:foi180727",
+        "text_sha256": "73140964d8f48325ccf387c09b9ffc49d9f1fb173c47fe96e4d341161f64fb90",
+        "reason": "whole description withheld: the place, date and train number identify a private property owner and an accident",
+        "spans": [[0, 164]]
+      },
+      {
+        "page_url": "https://crr.ie/corporate-governance",
+        "row_key": "ref:foi250407",
+        "text_sha256": "54787fde260b9c9b208873ce86b9f1d21b9a57edcea9cd84732f5a2873a39aef",
+        "reason": "whole description withheld: the requester's own accident",
+        "spans": [[0, 122]]
+      }
+    ]
+  },
+  "1643": {
+    "action": "extract",
+    "page_url": "https://phecc.ie/freedom-of-information-foi-publication-scheme/",
+    "identity": "content"
+  }
+}

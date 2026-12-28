@@ -11,9 +11,9 @@
     dct:license <https://creativecommons.org/licenses/by/4.0/> ;
     dct:creator "PublicInformation.ie" ;
     dct:issued "2026-12-17"^^xsd:date ;
-    owl:versionInfo "1.0.0" ;
+    owl:versionInfo "1.1.0" ;
     pi:status "active" ;
-    skos:hasTopConcept <https://data.publicinformation.ie/ns/foi-known-issue#UnrecognizedRequesterType>, <https://data.publicinformation.ie/ns/foi-known-issue#UnrecognizedDecisionStatus>, <https://data.publicinformation.ie/ns/foi-known-issue#UnparseableDate>, <https://data.publicinformation.ie/ns/foi-known-issue#TextInDateColumn> .
+    skos:hasTopConcept <https://data.publicinformation.ie/ns/foi-known-issue#UnrecognizedRequesterType>, <https://data.publicinformation.ie/ns/foi-known-issue#UnrecognizedDecisionStatus>, <https://data.publicinformation.ie/ns/foi-known-issue#HtmlDecisionWithheld>, <https://data.publicinformation.ie/ns/foi-known-issue#UnparseableDate>, <https://data.publicinformation.ie/ns/foi-known-issue#TextInDateColumn> .
 
 <https://data.publicinformation.ie/ns/foi-known-issue#UnrecognizedRequesterType>
     a skos:Concept ;
@@ -30,6 +30,15 @@
     skos:prefLabel "Unrecognized decision status"@en ;
     skos:definition "The decision cell held text that the pipeline's status map does not recognise; the raw text is kept in the entry's raw_value and also stays in `decision_status`, which then holds a value that is not a canonical decision status."@en ;
     skos:scopeNote "Occurs on the field decision_status."@en ;
+    pi:status "active" ;
+    skos:inScheme <https://data.publicinformation.ie/ns/foi-known-issue> .
+
+<https://data.publicinformation.ie/ns/foi-known-issue#HtmlDecisionWithheld>
+    a skos:Concept ;
+    skos:notation "HtmlDecisionWithheld" ;
+    skos:prefLabel "Decision withheld (web page log)"@en ;
+    skos:definition "The request was read from a table on a public body's web page, and its decision cell held text that the pipeline's status map does not recognise. The text is not published, because it can name people: `decision_status` is blank and the entry has no raw_value."@en ;
+    skos:scopeNote "Occurs on the field decision_status, in rows whose file_type is html."@en ;
     pi:status "active" ;
     skos:inScheme <https://data.publicinformation.ie/ns/foi-known-issue> .
 

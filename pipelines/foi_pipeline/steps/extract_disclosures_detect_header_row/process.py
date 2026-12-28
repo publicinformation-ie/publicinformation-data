@@ -26,7 +26,8 @@ def process(input_data, step_dir, writer, verbose=False):
                 print(".", end="", flush=True)
             continue
 
-        header_row_idx = detect_header_row(rows)
+        # The HTML extractor writes the header first; there is nothing to detect
+        header_row_idx = 0 if item.get("file_type") == "html" else detect_header_row(rows)
         writer.append([{**item, "header_row_idx": header_row_idx}])
         if verbose:
             print(".", end="", flush=True)

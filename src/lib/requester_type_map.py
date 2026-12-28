@@ -196,11 +196,32 @@ def canonicalize_requester_type(value: str | None) -> Optional[str]:
     return result
 
 
+def is_wholly_requester_type(value: str | None) -> bool:
+    """True only if nothing in ``value`` is left over once known categories are read.
+
+    Unlike ``canonicalize_requester_type``, one known half of 'A / B' is not
+    enough: 'Journalist / Joe Bloggs' is False. For deciding whether a value may
+    be stored at all, where the other half could be a person's name.
+    """
+    if not value or not isinstance(value, str):
+        return False
+    text = strip_value_punctuation(value)
+    key = _lookup_key(text)
+    if key in _LOOKUP or _REQUEST_KIND_SUFFIX.sub('', key) in _LOOKUP:
+        return True
+    return '/' in key and all(
+        _REQUEST_KIND_SUFFIX.sub('', part.strip()) in _LOOKUP for part in key.split('/'))
+
+
+def _lookup_key(value: str) -> str:
+    decomposed = unicodedata.normalize('NFKD', value.strip().lower())
+    return ''.join(c for c in decomposed if unicodedata.category(c) != 'Mn')
+
+
 def _canonicalize_requester_type_once(value: str | None) -> Optional[str]:
     if not value or not isinstance(value, str) or not value.strip():
         return None
-    decomposed = unicodedata.normalize('NFKD', value.strip().lower())
-    key = ''.join(c for c in decomposed if unicodedata.category(c) != 'Mn')
+    key = _lookup_key(value)
     if key in _LOOKUP:
         return _LOOKUP[key]
     requester = _REQUEST_KIND_SUFFIX.sub('', key)

@@ -11,8 +11,8 @@
     dct:publisher <https://www.publicinformation.ie/> ;
     dct:creator <https://www.publicinformation.ie/> ;
     dct:issued "2026-12-17"^^xsd:date ;
-    dct:modified "2026-12-17"^^xsd:date ;
-    owl:versionInfo "1.0.0" ;
+    dct:modified "2026-12-28"^^xsd:date ;
+    owl:versionInfo "1.1.0" ;
     dct:language <http://publications.europa.eu/resource/authority/language/ENG> ;
     dct:license <https://creativecommons.org/licenses/by/4.0/> ;
     dct:conformsTo <http://www.w3.org/2004/02/skos/core#> ;

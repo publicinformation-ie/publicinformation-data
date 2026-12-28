@@ -25,3 +25,7 @@ Supports **incremental resumption** keyed on `file_url` and propagates upstream 
 ## Notable files
 
 - `errors.json` — initialised to empty on each run (this step does not currently generate errors).
+
+## Web pages
+
+Web page records (`file_type: "html"`) always have their header in row 0, so nothing is detected.

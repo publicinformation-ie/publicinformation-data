@@ -37,6 +37,13 @@ def _classify_unrecognized(raw_status: str) -> str:
     return 'UnrecognizedDecisionStatus'
 
 
+def _known_issue(field, issue_type, raw_value, is_html):
+    issue = {"field": field, "issue_type": issue_type}
+    if not is_html:
+        issue["raw_value"] = raw_value
+    return issue
+
+
 def process_records(input_data, results_out, errors_out, verbose=False):
     """Process input records, normalizing decision_status values.
     
@@ -49,6 +56,10 @@ def process_records(input_data, results_out, errors_out, verbose=False):
     for record in input_data.get("results", []):
         # Copy once at top of loop to avoid mutating input
         record = dict(record)
+        # An HTML row is published under its own id, after the transform's hold
+        # check, so it is never dropped here. Its known_issues are published
+        # with it and so carry no cell text.
+        is_html = record.get("file_type") == "html"
 
         # Normalise requester_type
         raw_requester_type = record.get("requester_type")
@@ -72,11 +83,8 @@ def process_records(input_data, results_out, errors_out, verbose=False):
                             "raw_requester_type": raw_requester_type,
                         },
                     })
-                    record.setdefault("known_issues", []).append({
-                        "field": "requester_type",
-                        "issue_type": "UnrecognizedRequesterType",
-                        "raw_value": raw_requester_type,
-                    })
+                    record["known_issues"] = [*record.get("known_issues", []), _known_issue(
+                        "requester_type", "UnrecognizedRequesterType", raw_requester_type, is_html)]
                     # Leave record["requester_type"] unchanged
 
         raw_status = record.get("decision_status")
@@ -118,16 +126,15 @@ def process_records(input_data, results_out, errors_out, verbose=False):
                     "raw_status": raw_status,
                 }
             })
-            record.setdefault("known_issues", []).append({
-                "field": "decision_status",
-                "issue_type": error_type,
-                "raw_value": raw_status,
-            })
-            # Confirmed contamination: drop the record entirely
+            record["known_issues"] = [*record.get("known_issues", []), _known_issue(
+                "decision_status", error_type, raw_status, is_html)]
+            # Confirmed contamination: drop the record, or for HTML only the value
             if error_type in ("StatusValueIsDate", "StatusValueIsRequesterType", "StatusValueIsColumnHeader"):
-                if verbose:
-                    print("X", end="", flush=True)
-                continue
+                if not is_html:
+                    if verbose:
+                        print("X", end="", flush=True)
+                    continue
+                record["decision_status"] = None
             # Merely unrecognized: pass through with original status
             results_out.append(record)
         

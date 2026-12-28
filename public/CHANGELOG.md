@@ -4,6 +4,34 @@ All notable changes to the Public Bodies dataset will be documented in this file
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
+## [foi-request-files 1.2.0] - 2026-12-28
+
+Additive change: `owl:versionInfo` is now 1.2.0. No field is added or removed. The catalog record, which still said 1.0.0 and pointed at the `v1.0.0/` files, now points at `v1.2.0/`.
+
+### Added
+- `file_type` value `html`. An `html` record is a log published as a table on a web page instead of as a file, so its `document_url` is that page (which may be the same as `source_page_url`). There are 26, from eight public bodies.
+
+### Changed
+- The data was rebuilt from the current list of source files, which had moved on since the files were last built: 966 other files added, 416 no longer listed and 8 with a new `source_page_url`. The dataset now holds 2,174 records for 2,168 distinct files: six National Gallery of Ireland files are each listed twice, with the same `id`.
+
+### Known gaps
+- 55 of the files no longer listed are still the source of published `foi-disclosures` records.
+
+## [foi-disclosures 1.1.0] - 2026-12-28 (logs published as web pages)
+
+Additive change: `owl:versionInfo` is now 1.1.0. No field is added or removed. The dataset now holds 76,688 records from 134 public bodies.
+
+### Added
+- 847 requests from eight public bodies that publish their log as a web page: Dublin City University (247), the Competition and Consumer Protection Commission (183), Gas Networks Ireland (143), the Data Protection Commission (100), Laois and Offaly Education and Training Board (62), Fiosrú (49), the Commission for Railway Regulation (44) and the Pre-Hospital Emergency Care Council (19).
+- `file_type` value `html`, for requests read from a table on a public body's web page. Their `file_url` is the page, and their `row_id` comes from the page URL and the request, not from the row's position.
+
+### Changed
+- A requester value on an `html` row that is not a recognised category is withheld, so that a name is never published.
+- A decision on an `html` row that is not a recognised status is withheld, because it can name people. The row has an empty `decision_status`, and `known_issues` has an entry of the new type `HtmlDecisionWithheld`, added to the `foi-known-issue` vocabulary (1.1.0). 68 records are affected, mostly Dublin City University (42) and Competition and Consumer Protection Commission (25).
+- Names of people are removed from the descriptions of 17 of these records, shown as `[name removed]`. Two more descriptions identify someone without a name and are withheld in full, shown as `[withheld]`.
+
+Existing records and their ids are unchanged.
+
 ## [department-units 1.0.0] - 2026-12-28 (department link)
 
 Correction made on the day of first release. No `owl:versionInfo` change.

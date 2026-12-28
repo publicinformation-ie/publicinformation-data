@@ -162,6 +162,14 @@ The `extract_disclosures_canonicalize` step additionally supports **file-level c
 
 For the full documentation sync workflow, see [steps/AGENTS.md](steps/AGENTS.md).
 
+## HTML disclosure logs
+
+Some bodies publish their log as tables on a web page. Only bodies listed in `steps/find_disclosure_files/html_logs.json`, keyed by `public_body_id`, are read this way; rows get `file_type` `html` and the page URL as `file_url`. An entry is `"action": "extract"` (with `page_url`, `identity` and optional settings) or `"action": "ignore"` (with a `reason`). The settings are described in `steps/find_disclosure_files/README.md`. A body whose `disclosure_page_url` must not drift also has a `find_disclosure_pages` override, because row ids depend on the URL.
+
+- **Holds.** When an update would lose a published row, or a page cannot be read safely, `transform_disclosure_files` keeps the previous record (`held: true`) and logs `HtmlLogHeld`. A held page gets no new rows until someone reviews it: see "Held pages" in `steps/transform_disclosure_files/README.md`.
+- **Candidates.** `steps/find_disclosure_files/html_candidates.json` lists unlisted bodies whose disclosure page holds a log-like table. Review them and add each to the list as `extract` or `ignore`. `scripts/find_html_logs.py` does a wider survey on demand.
+- **Names.** A requester value that is not wholly a known category is stored as `[name removed]`. Read a new body's rows for names in descriptions before publishing, and remove them with `redactions` in `html_logs.json`.
+
 ## Scoping to One Public Body
 
 The `--public-body <ID>` flag reprocesses only that body end-to-end, leaving others unchanged:

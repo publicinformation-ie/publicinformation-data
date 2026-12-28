@@ -48,7 +48,7 @@ bindings:
      caveat: "Canonical outcomes as bodies report them after mapping; Unknown is a status value, not a missing one, and a blank decision_status is bound to missingness unknown. A row whose text could not be mapped keeps that raw text and carries an UnrecognizedDecisionStatus entry in known_issues: such values are not concepts of the scheme."}
   - {dataset: foi-disclosures, field: decision_status, value: "", match: close, target: {concept: "missingness:unknown"},
      evidence: "public/latest/foi-disclosures/README.md says an absent optional field is an empty cell and does not say the field is inapplicable in any case",
-     caveat: "A blank decision_status often carries an UnrecognizedDecisionStatus entry in known_issues."}
+     caveat: "A blank decision_status often carries an UnrecognizedDecisionStatus or HtmlDecisionWithheld entry in known_issues."}
   - {dataset: foi-disclosures, field: requester_type, match: scheme, target: {scheme: foi-requester-type},
      evidence: "src/lib/requester_type_map.py canonical requester types",
      caveat: "Source categories overlap (for example Journalist and Media); do not sum them as disjoint groups. A row whose text could not be mapped keeps that raw text and carries an UnrecognizedRequesterType entry in known_issues: such values are not concepts of the scheme."}

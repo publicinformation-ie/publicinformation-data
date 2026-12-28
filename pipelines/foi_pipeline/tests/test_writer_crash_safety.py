@@ -236,3 +236,71 @@ def test_dirty_ids_added_by_the_step_survive_a_crash(tmp_path):
     w.append([])
     _writer(tmp_path).finalize()
     assert read_json(tmp_path / "dirty_ids.json") == [5, 6]
+
+
+# keep_pending()
+
+def _pending_run(tmp_path, dirty=(1, 2)):
+    """A step folder and an upstream dirty file, and a writer factory for them."""
+    folder = tmp_path / "step"
+    folder.mkdir()
+    upstream = tmp_path / "dirty_ids.json"
+    write_json(upstream, list(dirty))
+    return folder, upstream, lambda: _writer(folder, upstream_dirty_path=upstream)
+
+
+def test_a_pending_id_survives_a_crash(tmp_path):
+    folder, upstream, open_writer = _pending_run(tmp_path)
+    w = open_writer()
+    w.keep_pending(1)
+    w.append([{"public_body_id": 1}])
+
+    resumed = open_writer()  # no finalize(): the first run crashed
+    assert resumed.is_processed(1)
+    resumed.append([{"public_body_id": 2}])
+    resumed.finalize()
+    assert read_json(upstream) == [1]
+
+
+def test_a_pending_id_survives_two_crashes_and_an_empty_append(tmp_path):
+    folder, upstream, open_writer = _pending_run(tmp_path, dirty=())
+    w = open_writer()
+    w.keep_pending(3)
+    w.append([])
+    open_writer().append([{"public_body_id": 2}])
+    open_writer().finalize()
+    assert read_json(upstream) == [3]
+
+
+@pytest.mark.parametrize("fail_on", ["output.json", "dirty_ids.json"])
+def test_a_pending_id_survives_a_crash_inside_finalize(tmp_path, monkeypatch, fail_on):
+    """Including an ID added after the last append()."""
+    from lib import file_utils
+    folder, upstream, open_writer = _pending_run(tmp_path)
+    w = open_writer()
+    w.append([{"public_body_id": 1}])
+    w.keep_pending(1)
+    real = file_utils.write_json
+
+    def crash(path, data):
+        if path == folder / fail_on:
+            raise KeyboardInterrupt
+        real(path, data)
+
+    monkeypatch.setattr(file_utils, "write_json", crash)
+    with pytest.raises(KeyboardInterrupt):
+        w.finalize()
+    monkeypatch.setattr(file_utils, "write_json", real)
+    open_writer()  # interrupted again, straight after resuming
+    open_writer().finalize()
+    assert read_json(upstream) == [1]
+
+
+def test_an_id_added_after_the_last_append_is_lost_in_a_crash(tmp_path):
+    """Why a step must call keep_pending() before it appends the body's records."""
+    folder, upstream, open_writer = _pending_run(tmp_path)
+    w = open_writer()
+    w.append([{"public_body_id": 1}])
+    w.keep_pending(1)
+    open_writer().finalize()
+    assert read_json(upstream) == []

@@ -17,7 +17,7 @@ LATEST_DIR = "public/latest/foi-disclosures"
 JSONLD_OUTPUT_PATH = f"{LATEST_DIR}/foi-disclosures.jsonld"
 CSV_OUTPUT_PATH = f"{LATEST_DIR}/foi-disclosures.csv"
 XLSX_OUTPUT_PATH = f"{LATEST_DIR}/foi-disclosures.xlsx"
-DATASET_VERSION = "1.0.0"
+DATASET_VERSION = "1.1.0"
 TTL_PATH = "public/catalog/dataset-foi-disclosures.ttl"
 
 # Present (possibly null) on every disclosure record; None is omitted from

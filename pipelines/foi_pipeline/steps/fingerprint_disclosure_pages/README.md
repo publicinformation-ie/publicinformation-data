@@ -14,6 +14,12 @@ For each body:
 
 Fetch errors here are frequently `BotChallengeError` (WAF/bot-protection challenge, see `src/lib/http_utils.py`) rather than real network failures. A body stuck behind a WAF is invisible to this step forever — it will never produce a hash change, so `find_disclosure_files` will never be told to re-crawl it. For bodies in that state, see `find_disclosure_files/override.json`, which supplies a manually curated file list instead.
 
+## Bodies listed in `html_logs.json`
+
+For a body that `find_disclosure_files/html_logs.json` says to extract, the hash also covers the text of every log table on the start page and its year pages, so a new row triggers a re-run and a changed script or banner does not. All other bodies are hashed exactly as above.
+
+A listed start page that cannot be read (not a 200 HTML response) keeps the previous hash. A year page that cannot be read is logged and marked unavailable in the hash, so the body's other pages are still watched.
+
 ## Input
 
 `find_disclosure_pages/output.json`
