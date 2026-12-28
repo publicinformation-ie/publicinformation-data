@@ -101,8 +101,44 @@ def _redact_address(match: re.Match) -> str:
     return match[0]
 
 
+DETAILS_PLACEHOLDER = "[personal details removed]"
+NAME_PLACEHOLDER = "[name removed]"
+PHONE_PLACEHOLDER = "[phone number removed]"
+
+# Requesters who wrote their own name ("I, <first> <last>, wish to ...") or mobile
+# number in the request. Hashes of the lower-case name and of the digits.
+REQUESTER_NAME_HASHES = frozenset({
+    "6b46a64db44902d7ab2be8e3dbe60a805f509ba51514e513543b0dc7793a3960",
+    "ea57ddaa6366d3e9e83b2f3857a04268cbb8ef5d2bd8f5def58d843caba8c0f6",
+})
+REQUESTER_PHONE_HASHES = frozenset({
+    "c6f63638fa0d698b7182096a23f4c2e7a7e2fc11755b230867e83879869c3cee",
+})
+_SELF_NAMED = re.compile(rf"\b(I,?{_GAP})([A-Z][a-z]+{_GAP}[A-Z][a-z]+)\b")
+_MOBILE = re.compile(rf"\b08\d(?:-|{_GAP})\d{{3}}(?:-|{_GAP})\d{{4}}\b")
+# The contact block of an Irish-language request form: surname, first name, address, phone.
+_IRISH_FORM = re.compile(
+    rf"(Sloinne:{_GAP}).{{1,300}}?Uimhir{_GAP}fhóin:{_GAP}(?:\d{_GAP}){{9}}\d", re.DOTALL)
+
+
+def _redact_self_named(match: re.Match) -> str:
+    name = " ".join(re.sub(r"\\n", " ", match[2]).split()).lower()
+    listed = hashlib.sha256(name.encode()).hexdigest() in REQUESTER_NAME_HASHES
+    return match[1] + NAME_PLACEHOLDER if listed else match[0]
+
+
+def _redact_mobile(match: re.Match) -> str:
+    digits = re.sub(r"\D", "", match[0])
+    listed = hashlib.sha256(digits.encode()).hexdigest() in REQUESTER_PHONE_HASHES
+    return PHONE_PLACEHOLDER if listed else match[0]
+
+
 def redact_emails(text: str) -> str:
-    """Replace every listed email or home address in ``text`` with a placeholder."""
+    """Replace every listed email, home address, requester name or phone number, and the
+    contact block of an Irish-language request form, with a placeholder."""
+    if "Sloinne:" in text:
+        text = _IRISH_FORM.sub(lambda m: m[1] + DETAILS_PLACEHOLDER, text)
+    text = _MOBILE.sub(_redact_mobile, _SELF_NAMED.sub(_redact_self_named, text))
     if "Sli" in text:
         text = _HOME_ADDRESS.sub(_redact_address, text)
     if "@" not in text:
