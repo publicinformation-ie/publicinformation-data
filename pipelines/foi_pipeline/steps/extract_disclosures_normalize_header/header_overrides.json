@@ -1139,5 +1139,151 @@
   "https://www.cityofdublinetb.ie/media/City-of-Dublin-FOI-Disclosure-Log-2023-(1).pdf": {"action": "replace", "headers": ["Quarter", "No.", "Date received", "Response due", "Type of Requester", "Request", "Decision", "Response Issued"], "reason": "The description column is headed 'Re' (checked 2026-12-27)."},
   "https://www.cityofdublinetb.ie/media/City-of-Dublin-FOI-Disclosure-Log-Q3-Q4-2022.pdf": {"action": "replace", "headers": ["Quarter", "No.", "Date received", "Response due", "Type of Requester", "Request", "Decision", "Response Issued"], "reason": "The description column is headed 'Re' (checked 2026-12-27)."},
   "https://www.cityofdublinetb.ie/media/Disclosure-Log-2021.pdf": {"action": "replace", "headers": ["Quarter", "No.", "Date received", "Response due", "Type of Requester", "Request", "Decision", "Response Issued"], "reason": "The description column is headed 'Re' (checked 2026-12-27)."},
-  "https://www.cityofdublinetb.ie/media/Disclosure-Log-2022-Q1-and-Q2.pdf": {"action": "replace", "headers": ["Quarter", "No.", "Date received", "Response due", "Type of Requester", "Request", "Decision", "Response Issued"], "reason": "The description column is headed 'Re' (checked 2026-12-27)."}
+  "https://www.cityofdublinetb.ie/media/Disclosure-Log-2022-Q1-and-Q2.pdf": {"action": "replace", "headers": ["Quarter", "No.", "Date received", "Response due", "Type of Requester", "Request", "Decision", "Response Issued"], "reason": "The description column is headed 'Re' (checked 2026-12-27)."},
+  "https://rtb.ie/wp-content/uploads/2025/07/Freedom-of-Information-Disclosure-Log-Q2-2025.pdf": {
+    "action": "replace",
+    "headers": [
+      "Reference Number",
+      "Date Received",
+      "Request Details",
+      "Decision"
+    ],
+    "reason": "The reference column is headed 'Record Number' or 'Record No.' and the decision heading lists its possible values (checked 2026-12-28)."
+  },
+  "https://rtb.ie/wp-content/uploads/2025/05/Freedom_of_Information_Disclosure_Log_Q1_2025.pdf": {
+    "action": "replace",
+    "headers": [
+      "Reference Number",
+      "Date Received",
+      "Request Details",
+      "Decision"
+    ],
+    "reason": "The reference column is headed 'Record Number' or 'Record No.' and the decision heading lists its possible values (checked 2026-12-28)."
+  },
+  "https://rtb.ie/wp-content/uploads/2025/10/FOI-Disclosure-Log-Q3-2025-.pdf": {
+    "action": "replace",
+    "headers": [
+      "Reference Number",
+      "Date Received",
+      "Request Details",
+      "Decision"
+    ],
+    "reason": "The reference column is headed 'Record Number' or 'Record No.' and the decision heading lists its possible values (checked 2026-12-28)."
+  },
+  "https://rtb.ie/wp-content/uploads/2025/05/Freedom_of_Information_Disclosure_Log_Q1_2024.pdf": {
+    "action": "replace",
+    "headers": [
+      "Reference Number",
+      "Date Received",
+      "Request Details",
+      "Decision"
+    ],
+    "reason": "The reference column is headed 'Record Number' or 'Record No.' and the decision heading lists its possible values (checked 2026-12-28)."
+  },
+  "https://rtb.ie/wp-content/uploads/2025/05/Freedom_of_Information_Disclosure_Log_Q3_2024.pdf": {
+    "action": "replace",
+    "headers": [
+      "Reference Number",
+      "Date Received",
+      "Request Details",
+      "Decision"
+    ],
+    "reason": "The reference column is headed 'Record Number' or 'Record No.' and the decision heading lists its possible values (checked 2026-12-28)."
+  },
+  "https://rtb.ie/wp-content/uploads/2025/05/Freedom_of_Information_Disclosure_Log_Q2_2024.pdf": {
+    "action": "replace",
+    "headers": [
+      "Reference Number",
+      "Date Received",
+      "Request Details",
+      "Decision"
+    ],
+    "reason": "The reference column is headed 'Record Number' or 'Record No.' and the decision heading lists its possible values (checked 2026-12-28)."
+  },
+  "https://rtb.ie/wp-content/uploads/2025/05/Freedom_of_Information_Disclosure_Log_Q4_2024.pdf": {
+    "action": "replace",
+    "headers": [
+      "Reference Number",
+      "Date Received",
+      "Request Details",
+      "Decision"
+    ],
+    "reason": "The reference column is headed 'Record Number' or 'Record No.' and the decision heading lists its possible values (checked 2026-12-28)."
+  },
+  "https://rtb.ie/wp-content/uploads/2025/05/FOI_Disclosure_Log_Q1_2023_PDF.pdf": {
+    "action": "replace",
+    "headers": [
+      "Reference Number",
+      "Date Received",
+      "Request Details",
+      "Decision"
+    ],
+    "reason": "The reference column is headed 'Record Number' or 'Record No.' and the decision heading lists its possible values (checked 2026-12-28)."
+  },
+  "https://rtb.ie/wp-content/uploads/2025/05/FOI_Disclosure_Log_Q3_2023_PDF.pdf": {
+    "action": "replace",
+    "headers": [
+      "Reference Number",
+      "Date Received",
+      "Request Details",
+      "Decision"
+    ],
+    "reason": "The reference column is headed 'Record Number' or 'Record No.' and the decision heading lists its possible values (checked 2026-12-28)."
+  },
+  "https://rtb.ie/wp-content/uploads/2025/05/FOI_Disclosure_Log_Q2_2023_PDF.pdf": {
+    "action": "replace",
+    "headers": [
+      "Reference Number",
+      "Date Received",
+      "Request Details",
+      "Decision"
+    ],
+    "reason": "The reference column is headed 'Record Number' or 'Record No.' and the decision heading lists its possible values (checked 2026-12-28)."
+  },
+  "https://rtb.ie/wp-content/uploads/2025/05/FOI_Disclosure_Log_Q4_2023_PDF.pdf": {
+    "action": "replace",
+    "headers": [
+      "Reference Number",
+      "Date Received",
+      "Request Details",
+      "Decision"
+    ],
+    "reason": "The reference column is headed 'Record Number' or 'Record No.' and the decision heading lists its possible values (checked 2026-12-28)."
+  },
+  "https://rtb.ie/wp-content/uploads/2025/05/FOI_Disclosure_Log_2022.pdf": {
+    "action": "replace",
+    "headers": [
+      "Reference Number",
+      "Date Received",
+      "Request Details",
+      "Decision"
+    ],
+    "reason": "The reference column is headed 'Record Number' or 'Record No.' and the decision heading lists its possible values (checked 2026-12-28)."
+  },
+  "https://www.kilkennycoco.ie/eng/your_council/freedom_of_information/freedom-of-information-requests/freedom-of-information-disclosure-log.pdf": {
+    "action": "replace",
+    "headers": [
+      "Reference Number",
+      "Date Received",
+      "Non Personal/Mixed",
+      "Request Category",
+      "Subject Matter",
+      "Decision Date",
+      "Decision"
+    ],
+    "reason": "The reference column is headed 'File No.' and the decision date 'Date Decision Issued to Applicant' (checked 2026-12-28)."
+  },
+  "https://www.kilkennycoco.ie/eng/your_council/freedom_of_information/freedom-of-information-requests/foi-disclosure-log-20211.pdf": {
+    "action": "replace",
+    "headers": [
+      "Reference Number",
+      "Date Received",
+      "Non Personal/Mixed",
+      "Request Category",
+      "Subject Matter",
+      "Decision Date",
+      "Decision"
+    ],
+    "reason": "The reference column is headed 'File No.' and the decision date 'Date Decision Issued to Applicant' (checked 2026-12-28)."
+  }
 }

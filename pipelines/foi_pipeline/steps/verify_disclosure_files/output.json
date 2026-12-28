@@ -1,7 +1,7 @@
 {
   "metadata": {
     "step": "verify_disclosure_files",
-    "completed_at": "2026-12-27T18:47:12.012353+00:00"
+    "completed_at": "2026-12-28T10:42:49.068314+00:00"
   },
   "results": [
     {
@@ -4221,76 +4221,6 @@
       "file_url": "https://publicjobs.ie/documents/CivilServiceCompetencyFrameworkModel.pdf",
       "file_type": "pdf",
       "link_text": "Competency Model Framework.",
-      "verification_status": "rejected",
-      "verification_signal": null
-    },
-    {
-      "public_body_id": 1662,
-      "name": "Residential Tenancies Board (RTB)",
-      "disclosure_page_url": "https://rtb.ie/about/foi-publication-scheme/",
-      "file_url": "https://rtb.ie/wp-content/uploads/2026/02/New-Rental-Rules-Landlord-Overview.pdf",
-      "file_type": "pdf",
-      "link_text": "New Rental Rules – Landlord Overview",
-      "verification_status": "rejected",
-      "verification_signal": null
-    },
-    {
-      "public_body_id": 1662,
-      "name": "Residential Tenancies Board (RTB)",
-      "disclosure_page_url": "https://rtb.ie/about/foi-publication-scheme/",
-      "file_url": "https://rtb.ie/wp-content/uploads/2026/02/New-Rental-Rules-Landlord-Overview-Gaeilge.pdf",
-      "file_type": "pdf",
-      "link_text": "Rialacha Nua Cíosa – Forbhreathnú do Thiarnaí Talún",
-      "verification_status": "rejected",
-      "verification_signal": null
-    },
-    {
-      "public_body_id": 1662,
-      "name": "Residential Tenancies Board (RTB)",
-      "disclosure_page_url": "https://rtb.ie/about/foi-publication-scheme/",
-      "file_url": "https://rtb.ie/wp-content/uploads/2026/02/New-Rental-Rules-Tenant-Overview.pdf",
-      "file_type": "pdf",
-      "link_text": "New Rental Rules – Tenant Overview",
-      "verification_status": "rejected",
-      "verification_signal": null
-    },
-    {
-      "public_body_id": 1662,
-      "name": "Residential Tenancies Board (RTB)",
-      "disclosure_page_url": "https://rtb.ie/about/foi-publication-scheme/",
-      "file_url": "https://rtb.ie/wp-content/uploads/2026/02/New-Rental-Rules-Tenant-Overview-Gaeilge.pdf",
-      "file_type": "pdf",
-      "link_text": "Rialacha Nua Cíosa – Forbhreathnú do Thionóntaí",
-      "verification_status": "rejected",
-      "verification_signal": null
-    },
-    {
-      "public_body_id": 1662,
-      "name": "Residential Tenancies Board (RTB)",
-      "disclosure_page_url": "https://rtb.ie/about/foi-publication-scheme/",
-      "file_url": "https://rtb.ie/wp-content/uploads/2026/02/New-Rental-Rules-Tenant-Overview-Chinese.pdf",
-      "file_type": "pdf",
-      "link_text": "新的租房规定— 租客需知",
-      "verification_status": "rejected",
-      "verification_signal": null
-    },
-    {
-      "public_body_id": 1662,
-      "name": "Residential Tenancies Board (RTB)",
-      "disclosure_page_url": "https://rtb.ie/about/foi-publication-scheme/",
-      "file_url": "https://rtb.ie/wp-content/uploads/2026/02/New-Rental-Rules-Tenant-Overview-Espanol.pdf",
-      "file_type": "pdf",
-      "link_text": "Nuevo reglamento de alquileres – Resumen para inquilinos",
-      "verification_status": "rejected",
-      "verification_signal": null
-    },
-    {
-      "public_body_id": 1662,
-      "name": "Residential Tenancies Board (RTB)",
-      "disclosure_page_url": "https://rtb.ie/about/foi-publication-scheme/",
-      "file_url": "https://rtb.ie/wp-content/uploads/2026/02/New-Rental-Rules-Tenant-Overview-Portugues.pdf",
-      "file_type": "pdf",
-      "link_text": "Novas Regras de Aluguel para Inquilinos",
       "verification_status": "rejected",
       "verification_signal": null
     },
@@ -23025,6 +22955,256 @@
       "source_method": "manual",
       "verification_status": "verified",
       "verification_signal": "url:foilog"
+    },
+    {
+      "public_body_id": 1662,
+      "name": "Residential Tenancies Board (RTB)",
+      "disclosure_page_url": "https://rtb.ie/about/foi-publication-scheme/foi-disclosure-logs/",
+      "file_url": "https://rtb.ie/wp-content/uploads/2026/11/FOI-Disclosure-Log-Q3-2026.pdf",
+      "file_type": "pdf",
+      "link_text": "FOI Disclosure Log Q3 2026",
+      "verification_status": "verified",
+      "verification_signal": "freedom of information disclosure"
+    },
+    {
+      "public_body_id": 1662,
+      "name": "Residential Tenancies Board (RTB)",
+      "disclosure_page_url": "https://rtb.ie/about/foi-publication-scheme/foi-disclosure-logs/",
+      "file_url": "https://rtb.ie/wp-content/uploads/2026/07/FOI-Disclosure-Log-Q2-2026.pdf",
+      "file_type": "pdf",
+      "link_text": "FOI Disclosure Log Q2 2026",
+      "verification_status": "verified",
+      "verification_signal": "freedom of information disclosure"
+    },
+    {
+      "public_body_id": 1662,
+      "name": "Residential Tenancies Board (RTB)",
+      "disclosure_page_url": "https://rtb.ie/about/foi-publication-scheme/foi-disclosure-logs/",
+      "file_url": "https://rtb.ie/wp-content/uploads/2025/07/Freedom-of-Information-Disclosure-Log-Q2-2025.pdf",
+      "file_type": "pdf",
+      "link_text": "FOI Disclosure Log Q2 2025",
+      "verification_status": "verified",
+      "verification_signal": "freedom of information disclosure"
+    },
+    {
+      "public_body_id": 1662,
+      "name": "Residential Tenancies Board (RTB)",
+      "disclosure_page_url": "https://rtb.ie/about/foi-publication-scheme/foi-disclosure-logs/",
+      "file_url": "https://rtb.ie/wp-content/uploads/2025/05/Freedom_of_Information_Disclosure_Log_Q1_2025.pdf",
+      "file_type": "pdf",
+      "link_text": "FOI Disclosure Log Q1 2025",
+      "verification_status": "verified",
+      "verification_signal": "freedom of information disclosure"
+    },
+    {
+      "public_body_id": 1662,
+      "name": "Residential Tenancies Board (RTB)",
+      "disclosure_page_url": "https://rtb.ie/about/foi-publication-scheme/foi-disclosure-logs/",
+      "file_url": "https://rtb.ie/wp-content/uploads/2026/04/FOI-Disclosure-Log-Q1-2026-1.pdf",
+      "file_type": "pdf",
+      "link_text": "FOI Disclosure Log Q1 2026",
+      "verification_status": "verified",
+      "verification_signal": "freedom of information disclosure"
+    },
+    {
+      "public_body_id": 1662,
+      "name": "Residential Tenancies Board (RTB)",
+      "disclosure_page_url": "https://rtb.ie/about/foi-publication-scheme/foi-disclosure-logs/",
+      "file_url": "https://rtb.ie/wp-content/uploads/2025/10/FOI-Disclosure-Log-Q3-2025-.pdf",
+      "file_type": "pdf",
+      "link_text": "FOI Disclosure Log Q3 2025",
+      "verification_status": "verified",
+      "verification_signal": "freedom of information disclosure"
+    },
+    {
+      "public_body_id": 1662,
+      "name": "Residential Tenancies Board (RTB)",
+      "disclosure_page_url": "https://rtb.ie/about/foi-publication-scheme/foi-disclosure-logs/",
+      "file_url": "https://rtb.ie/wp-content/uploads/2026/02/Disclosure-Log-Q4-2025.pdf",
+      "file_type": "pdf",
+      "link_text": "FOI Disclosure Log Q4 2025",
+      "verification_status": "verified",
+      "verification_signal": "disclosure log"
+    },
+    {
+      "public_body_id": 1662,
+      "name": "Residential Tenancies Board (RTB)",
+      "disclosure_page_url": "https://rtb.ie/about/foi-publication-scheme/foi-disclosure-logs/",
+      "file_url": "https://rtb.ie/wp-content/uploads/2025/05/Freedom_of_Information_Disclosure_Log_Q1_2024.pdf",
+      "file_type": "pdf",
+      "link_text": "FOI Disclosure Log Q1 2024",
+      "verification_status": "verified",
+      "verification_signal": "freedom of information disclosure"
+    },
+    {
+      "public_body_id": 1662,
+      "name": "Residential Tenancies Board (RTB)",
+      "disclosure_page_url": "https://rtb.ie/about/foi-publication-scheme/foi-disclosure-logs/",
+      "file_url": "https://rtb.ie/wp-content/uploads/2025/05/Freedom_of_Information_Disclosure_Log_Q3_2024.pdf",
+      "file_type": "pdf",
+      "link_text": "FOI Disclosure Log Q3 2024",
+      "verification_status": "verified",
+      "verification_signal": "freedom of information disclosure"
+    },
+    {
+      "public_body_id": 1662,
+      "name": "Residential Tenancies Board (RTB)",
+      "disclosure_page_url": "https://rtb.ie/about/foi-publication-scheme/foi-disclosure-logs/",
+      "file_url": "https://rtb.ie/wp-content/uploads/2025/05/Freedom_of_Information_Disclosure_Log_Q2_2024.pdf",
+      "file_type": "pdf",
+      "link_text": "FOI Disclosure Log Q2 2024",
+      "verification_status": "verified",
+      "verification_signal": "freedom of information disclosure"
+    },
+    {
+      "public_body_id": 1662,
+      "name": "Residential Tenancies Board (RTB)",
+      "disclosure_page_url": "https://rtb.ie/about/foi-publication-scheme/foi-disclosure-logs/",
+      "file_url": "https://rtb.ie/wp-content/uploads/2025/05/Freedom_of_Information_Disclosure_Log_Q4_2024.pdf",
+      "file_type": "pdf",
+      "link_text": "FOI Disclosure Log Q4 2024",
+      "verification_status": "verified",
+      "verification_signal": "freedom of information disclosure"
+    },
+    {
+      "public_body_id": 1662,
+      "name": "Residential Tenancies Board (RTB)",
+      "disclosure_page_url": "https://rtb.ie/about/foi-publication-scheme/foi-disclosure-logs/",
+      "file_url": "https://rtb.ie/wp-content/uploads/2025/05/FOI_Disclosure_Log_Q1_2023_PDF.pdf",
+      "file_type": "pdf",
+      "link_text": "FOI Disclosure Log Q1 2023",
+      "verification_status": "verified",
+      "verification_signal": "freedom of information disclosure"
+    },
+    {
+      "public_body_id": 1662,
+      "name": "Residential Tenancies Board (RTB)",
+      "disclosure_page_url": "https://rtb.ie/about/foi-publication-scheme/foi-disclosure-logs/",
+      "file_url": "https://rtb.ie/wp-content/uploads/2025/05/FOI_Disclosure_Log_Q3_2023_PDF.pdf",
+      "file_type": "pdf",
+      "link_text": "FOI Disclosure Log Q3 2023",
+      "verification_status": "verified",
+      "verification_signal": "freedom of information disclosure"
+    },
+    {
+      "public_body_id": 1662,
+      "name": "Residential Tenancies Board (RTB)",
+      "disclosure_page_url": "https://rtb.ie/about/foi-publication-scheme/foi-disclosure-logs/",
+      "file_url": "https://rtb.ie/wp-content/uploads/2025/05/FOI_Disclosure_Log_Q2_2023_PDF.pdf",
+      "file_type": "pdf",
+      "link_text": "FOI Disclosure Log Q2 2023",
+      "verification_status": "verified",
+      "verification_signal": "freedom of information disclosure"
+    },
+    {
+      "public_body_id": 1662,
+      "name": "Residential Tenancies Board (RTB)",
+      "disclosure_page_url": "https://rtb.ie/about/foi-publication-scheme/foi-disclosure-logs/",
+      "file_url": "https://rtb.ie/wp-content/uploads/2025/05/FOI_Disclosure_Log_Q4_2023_PDF.pdf",
+      "file_type": "pdf",
+      "link_text": "FOI Disclosure Log Q4 2023",
+      "verification_status": "verified",
+      "verification_signal": "freedom of information disclosure"
+    },
+    {
+      "public_body_id": 1662,
+      "name": "Residential Tenancies Board (RTB)",
+      "disclosure_page_url": "https://rtb.ie/about/foi-publication-scheme/foi-disclosure-logs/",
+      "file_url": "https://rtb.ie/wp-content/uploads/2026/02/New-Rental-Rules-Landlord-Overview.pdf",
+      "file_type": "pdf",
+      "link_text": "New Rental Rules – Landlord Overview",
+      "verification_status": "rejected",
+      "verification_signal": null
+    },
+    {
+      "public_body_id": 1662,
+      "name": "Residential Tenancies Board (RTB)",
+      "disclosure_page_url": "https://rtb.ie/about/foi-publication-scheme/foi-disclosure-logs/",
+      "file_url": "https://rtb.ie/wp-content/uploads/2026/02/New-Rental-Rules-Landlord-Overview-Gaeilge.pdf",
+      "file_type": "pdf",
+      "link_text": "Rialacha Nua Cíosa – Forbhreathnú do Thiarnaí Talún",
+      "verification_status": "rejected",
+      "verification_signal": null
+    },
+    {
+      "public_body_id": 1662,
+      "name": "Residential Tenancies Board (RTB)",
+      "disclosure_page_url": "https://rtb.ie/about/foi-publication-scheme/foi-disclosure-logs/",
+      "file_url": "https://rtb.ie/wp-content/uploads/2026/02/New-Rental-Rules-Tenant-Overview-Gaeilge.pdf",
+      "file_type": "pdf",
+      "link_text": "Rialacha Nua Cíosa – Forbhreathnú do Thionóntaí",
+      "verification_status": "rejected",
+      "verification_signal": null
+    },
+    {
+      "public_body_id": 1662,
+      "name": "Residential Tenancies Board (RTB)",
+      "disclosure_page_url": "https://rtb.ie/about/foi-publication-scheme/foi-disclosure-logs/",
+      "file_url": "https://rtb.ie/wp-content/uploads/2026/02/New-Rental-Rules-Tenant-Overview.pdf",
+      "file_type": "pdf",
+      "link_text": "New Rental Rules – Tenant Overview",
+      "verification_status": "rejected",
+      "verification_signal": null
+    },
+    {
+      "public_body_id": 1662,
+      "name": "Residential Tenancies Board (RTB)",
+      "disclosure_page_url": "https://rtb.ie/about/foi-publication-scheme/foi-disclosure-logs/",
+      "file_url": "https://rtb.ie/wp-content/uploads/2026/02/New-Rental-Rules-Tenant-Overview-Chinese.pdf",
+      "file_type": "pdf",
+      "link_text": "新的租房规定— 租客需知",
+      "verification_status": "rejected",
+      "verification_signal": null
+    },
+    {
+      "public_body_id": 1662,
+      "name": "Residential Tenancies Board (RTB)",
+      "disclosure_page_url": "https://rtb.ie/about/foi-publication-scheme/foi-disclosure-logs/",
+      "file_url": "https://rtb.ie/wp-content/uploads/2026/02/New-Rental-Rules-Tenant-Overview-Espanol.pdf",
+      "file_type": "pdf",
+      "link_text": "Nuevo reglamento de alquileres – Resumen para inquilinos",
+      "verification_status": "rejected",
+      "verification_signal": null
+    },
+    {
+      "public_body_id": 1662,
+      "name": "Residential Tenancies Board (RTB)",
+      "disclosure_page_url": "https://rtb.ie/about/foi-publication-scheme/foi-disclosure-logs/",
+      "file_url": "https://rtb.ie/wp-content/uploads/2026/02/New-Rental-Rules-Tenant-Overview-Portugues.pdf",
+      "file_type": "pdf",
+      "link_text": "Novas Regras de Aluguel para Inquilinos",
+      "verification_status": "rejected",
+      "verification_signal": null
+    },
+    {
+      "public_body_id": 1662,
+      "name": "Residential Tenancies Board (RTB)",
+      "disclosure_page_url": "https://rtb.ie/about/foi-publication-scheme/foi-disclosure-logs/",
+      "file_url": "https://rtb.ie/wp-content/uploads/2025/05/FOI_Disclosure_Log_2022.pdf",
+      "file_type": "pdf",
+      "link_text": "FOI Disclosure Log for 2022",
+      "verification_status": "verified",
+      "verification_signal": "disclosure log"
+    },
+    {
+      "public_body_id": 1461,
+      "name": "Kilkenny County Council",
+      "disclosure_page_url": "https://www.kilkennycoco.ie/eng/your_council/freedom_of_information/freedom-of-information-requests/freedom-of-information-disclosure-log.html",
+      "file_url": "https://www.kilkennycoco.ie/eng/your_council/freedom_of_information/freedom-of-information-requests/freedom-of-information-disclosure-log.pdf",
+      "file_type": "pdf",
+      "link_text": "",
+      "verification_status": "verified",
+      "verification_signal": "freedom of information disclosure"
+    },
+    {
+      "public_body_id": 1461,
+      "name": "Kilkenny County Council",
+      "disclosure_page_url": "https://www.kilkennycoco.ie/eng/your_council/freedom_of_information/freedom-of-information-requests/freedom-of-information-disclosure-log.html",
+      "file_url": "https://www.kilkennycoco.ie/eng/your_council/freedom_of_information/freedom-of-information-requests/foi-disclosure-log-20211.pdf",
+      "file_type": "pdf",
+      "link_text": "Freedom of Information Disclosure Log 2021",
+      "verification_status": "verified",
+      "verification_signal": "freedom of information disclosure"
     }
   ]
 }
