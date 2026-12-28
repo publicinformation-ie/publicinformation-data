@@ -304,7 +304,7 @@ Also test: undecided proposal gives error `undecided_proposal`; rejected and con
 
 - Unit URI: `{BASE_URI}/department-unit/<department body slug>/<unit_slug>`.
 - Link URI: `{BASE_URI}/department-unit-link/<department body slug>/<unit_slug>/<body slug>/<link_type with - for _>`.
-- JSON-LD: units are `org:OrganizationalUnit`. `department` maps to `du:department`, `parent_units` to `org:unitOf` as an array, links are `du:UnitBodyLink` in namespace `{BASE_URI}/ns/du#`. `org:subOrganizationOf` is not used.
+- JSON-LD: units are `org:OrganizationalUnit`. `department` maps to `org:unitOf` (corrected from `du:department` to match the design), `parent_units` to `org:unitOf` as an array, links are `du:UnitBodyLink` in namespace `{BASE_URI}/ns/du#`. `org:subOrganizationOf` is not used.
 - CSV joins `parent_units` with `|`; the CSVW column declares `"separator": "|"`.
 
 - [ ] **Step 1: Write failing tests:** exact URIs for "Finance & Facilities Division" (`.../finance-and-facilities-division`) and one link; two parents joined with `|` in CSV and as a list in JSON-LD; unknown body, unknown parent and duplicate `@id` each raise `ValueError`; `body_link_status` that disagrees with the links raises; every record validates against the schema; `"subOrganizationOf" not in json.dumps(jsonld)`; `"/biographies/"` in any value raises.

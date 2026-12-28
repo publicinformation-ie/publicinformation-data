@@ -61,6 +61,7 @@ def test_fields_and_schema():
         jsonschema.validate(record, SCHEMA)
     jsonld = transform_to_jsonld(units, links)
     assert jsonld["@context"]["parent_units"]["@id"] == "org:unitOf"
+    assert jsonld["@context"]["department"] == {"@id": "org:unitOf", "@type": "@id"}
     assert "subOrganizationOf" not in json.dumps(jsonld)
 
 

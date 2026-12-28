@@ -4,6 +4,13 @@ All notable changes to the Public Bodies dataset will be documented in this file
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
+## [department-units 1.0.0] - 2026-12-28 (department link)
+
+Correction made on the day of first release. No `owl:versionInfo` change.
+
+### Fixed
+- In the JSON-LD, a unit is now linked to its department with `org:unitOf`, as designed, instead of `du:department`. CSV files and field names are unchanged.
+
 ## [department-units 1.0.0] - 2026-12-28
 
 ### Added
