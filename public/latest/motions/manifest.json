@@ -1,5 +1,5 @@
 {
-  "total_motions": 53866,
+  "total_motions": 53912,
   "total_bodies": 27,
   "total_municipal_districts": 20,
   "files": [
@@ -8,8 +8,8 @@
       "public_body": "https://data.publicinformation.ie/body/carlow-county-council",
       "path": "bodies/carlow-county-council.csv",
       "url": "https://data.publicinformation.ie/latest/motions/bodies/carlow-county-council.csv",
-      "row_count": 136,
-      "sha256": "dd18fe9266fd1f64a896e3f81b63d6ec037f29fbe45bb085ca78c13fa33d280c"
+      "row_count": 182,
+      "sha256": "6c656e9bb21ada9f1a3442efc9abf643652c9397eba52b46d5e434ec9c1df849"
     },
     {
       "kind": "body",
@@ -224,8 +224,8 @@
       "public_body": "https://data.publicinformation.ie/body/carlow-county-council",
       "path": "districts/carlow-county-council/carlow.csv",
       "url": "https://data.publicinformation.ie/latest/motions/districts/carlow-county-council/carlow.csv",
-      "row_count": 9,
-      "sha256": "11ad865bd3b7309b017f135e7db4a257b95247109950c92be9dc172738541aaf",
+      "row_count": 14,
+      "sha256": "7f97c1ce9e9d878b81a19e559b92c5bae20b5d3f25f6e77c888330a4f18ad191",
       "municipal_district": "Carlow"
     },
     {
@@ -233,8 +233,8 @@
       "public_body": "https://data.publicinformation.ie/body/carlow-county-council",
       "path": "districts/carlow-county-council/muinebheag.csv",
       "url": "https://data.publicinformation.ie/latest/motions/districts/carlow-county-council/muinebheag.csv",
-      "row_count": 15,
-      "sha256": "831bb386e4568516205413e71a05996e36a848683daa34680b7b2c541a50dfe4",
+      "row_count": 16,
+      "sha256": "0be49d0f6175b44d2d261deb875922c7175b091dc3078ffa3c86d7c5d55a3499",
       "municipal_district": "Muinebheag"
     },
     {
@@ -242,8 +242,8 @@
       "public_body": "https://data.publicinformation.ie/body/carlow-county-council",
       "path": "districts/carlow-county-council/tullow.csv",
       "url": "https://data.publicinformation.ie/latest/motions/districts/carlow-county-council/tullow.csv",
-      "row_count": 11,
-      "sha256": "2fda27b7bbd39e95ea4422425c4a603589448b1dc26e6d5b7109083929fd01ec",
+      "row_count": 14,
+      "sha256": "383197b4dc1d8ab6ced89e319d90ee737fc8fdf38875f44d6424237bde16633d",
       "municipal_district": "Tullow"
     },
     {

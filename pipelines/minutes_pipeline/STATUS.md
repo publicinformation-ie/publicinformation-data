@@ -27,7 +27,7 @@ meeting calendars is part of the archive-discovery work (GAP-12/13).
 
 | Authority | Motions | Published range | Verdict |
 |---|---:|---|---|
-| Carlow | 129 | 2026-04-01 – 2026-10-28 | Shallow — 2026 only (GAP-12) |
+| Carlow | 183 | 2026-01-12 – 2026-11-18 | 2026 only; every 2026 minutes file found is published, some motions held, some meetings have no posted minutes (GAP-12, GAP-15) |
 | Cavan | 548 | 2016-02-29 – 2026-06-08 | Sparse 2016–2023, then full (GAP-13) |
 | Clare | 1,171 | 2023-01-09 – 2026-10-12 | Shallow — from 2023 (GAP-12) |
 | Cork City | 7,277 | 2014-01-13 – 2026-10-12 | Covered |
@@ -41,7 +41,7 @@ meeting calendars is part of the archive-discovery work (GAP-12/13).
 | Kerry | 2,717 | 2022-01-17 – 2026-10-19 | Shallow — from 2022 (GAP-12) |
 | Kildare | 1,951 | 2019-01-28 – 2025-12-15 | **Stale** — no 2026 (GAP-10) |
 | Kilkenny | 1,169 | 2014-01-20 – 2026-10-19 | **2015 & 2017 missing** (GAP-08) |
-| Laois | 326 | 2026-04-15 – 2026-11-09 | Shallow — 2026 only (GAP-12) |
+| Laois | 454 | 2026-04-15 – 2026-11-30 | **Jan–Mar 2026 posted but not collected**: robots.txt (GAP-12); identical-text motions missing (GAP-17) |
 | Leitrim | 0 | — | **Absent** — bot challenge (GAP-04) |
 | Limerick | 759 | 2023-09-25 – 2026-11-09 | Shallow — from Sep 2023 (GAP-12) |
 | Longford | 253 | 2025-01-15 – 2026-10-19 | Shallow — from 2025 (GAP-12); Dec 2025 file failed extraction (GAP-11) |
@@ -190,11 +190,35 @@ Single file (`minutes-december-meeting-of-longford-county-council.pdf`,
 
 ### GAP-12 Shallow bodies — pinned page carries only recent years
 
-Carlow, Cork County, Galway County, Laois (2026 only — 9–18 distinct files each);
+Carlow, Cork County, Galway County, Laois (2026 only);
 Longford, Roscommon (from 2025); Donegal (from Jun 2024); Clare, Limerick (from 2023);
 Kerry (from 2022). For each, either the council only posts recent minutes on that page
 or an archive page exists unpinned. Discovery work: find archive/year pages or confirm
 none exist (then shallow is the source's limit, and this gap closes as "confirmed").
+
+**Cause for Carlow and Laois (2026-12-29): the meetings list is paginated.** The pinned
+page shows only the newest meetings and older ones move to `?page=1`, `?page=2` and so
+on. Nothing was removed. Check the other shallow bodies for the same thing first.
+
+*Carlow.* Fixed with a `walk` in `find_meeting_minutes_pages/override.json`, limited to
+2026 onwards. Eight files (January to March 2026) were collected and extracted. Earlier
+years are on later pages and are not collected. No minutes were posted on 2026-12-29 for:
+Carlow district 25 June (annual and ordinary), September and December; Tullow district
+6 May (joint with Enniscorthy), 16 July, September, October and 17 December; Muinebheag
+district 2 December. Not confirmed as held: Muinebheag special 27 April; a budget meeting
+of an unnamed body 27 October; Carlow district October and November; Tullow 19 November;
+full council 14 December (agenda posted).
+
+*Laois.* Twelve files (January to March 2026, full council and all three districts) are on
+the council's website and are not collected. `laois.ie/robots.txt` disallows `/*?*` (so
+the later pages) for every crawler, and disallows AI agents, Claude included, from the whole
+site. Do not add a `walk` for Laois or fetch it with an AI agent unless the council
+agrees. The route is a manual download by the maintainer. The collector does not read
+robots.txt, so whether it should fetch `laois.ie/meetings` at all needs a decision.
+No minutes were listed on the first page on 2026-12-29 for: Portlaoise 17 June ordinary meeting (the council's
+link holds the annual meeting's file) and 21 October; the three districts in November and
+December; full council 14 December. It is not confirmed that Borris-in-Ossory-Mountmellick
+met in December.
 
 ### GAP-13 Sparse early years — verify against meeting calendars
 
@@ -221,6 +245,16 @@ found itself, which is why published ranges reach Oct/Nov 2026). A fresh
 (never re-run already-extracted files without cause), then the §2 downstream+assembly
 path, is the standing refresh procedure.
 
+### GAP-17 Motions with identical text are dropped without an error
+
+`canonicalize_motions` keeps one motion per distinct text in a meeting. Minutes that use
+one sentence for several decisions lose the rest, and nothing is logged. Found on
+2026-12-29: Laois 25 May 2026 (45 extracted, 23 published), Laois 9 June 2026 special
+meeting (50 extracted, 29 published), Carlow district 29 January 2026 (Community service
+plan 2026) and Carlow full council 9 February 2026 (training and conference approvals).
+Other bodies were not checked. The fix needs a rule that separates a real repeat from a
+second decision, and wording that says what each decision was about.
+
 ## 4. GAP-15 Held motions queue — extracted but deliberately unpublished
 
 Per the data principle (never guess a date, name or status), the following are held
@@ -245,6 +279,34 @@ From the 2026-12-14 downstream run:
 - Export hold-back (`held_back.json`) — Dublin City body (4 canonical motions,
   GAP-01); 11 Wicklow transcript files (190 canonical motions) duplicating meetings
   whose official minutes are published.
+
+From the 2026-12-29 Carlow run, 14 motions are left out of `public/motions/carlow.json`
+because their text is only procedure, or does not name the decision. Their files are now
+published, so `keep_published_motions` will not add them and does not list them; this
+table is the record. To release one, add it to `public/motions/carlow.json` with reviewed
+text and the id below. The subject column is what the minutes show around the motion.
+
+| Held motion | Subject in the minutes |
+|---|---|
+| `carlow/2026-01-12/m008` | Training and conference approvals |
+| `carlow/2026-02-09/m011` | Climate Action Plan implementation report 2025 |
+| `carlow/2026-03-09/m012` | Training and conference approvals |
+| `carlow/tullow/2026-02-19/m002` | Cúirt Place, Hacketstown ("that the proposal be approved") |
+| `carlow/muinebheag/2026-01-28/m002` | Follows the Town Centre First Plan item; motion not stated |
+| `carlow/muinebheag/2026-01-28/m003` | Economic Development service plan 2026 |
+| `carlow/muinebheag/2026-01-28/m004` | Community service plan 2026; extracted as `carried_as_amended`, which the minutes do not support |
+| `carlow/muinebheag/2026-01-28/m005` | Follows the Roads service plan; motion not stated |
+| `carlow/carlow/2026-01-29/m002` | Section 183 disposal, 8 Castle Hill |
+| `carlow/carlow/2026-01-29/m003` | Section 183 lease, O'Brien Road |
+| `carlow/carlow/2026-03-26/m002` | Section 183 disposal, 9 Brown Street |
+| `carlow/carlow/2026-03-26/m003` | Pride of Place grants 2026 |
+| `carlow/carlow/2026-03-26/m004` | Follows the Mobility Hubs Part 8 update; motion not stated |
+| `carlow/carlow/2026-03-26/m005` | Follows the Stapletstown Road properties update; motion not stated |
+
+Not extracted: an amendment by Cllr Andy Gladney, with no seconder, at Muinebheag on
+28 January 2026 (St. Patrick's Day Parade allocation). Already published and needing a
+correction: `carlow/muinebheag/2026-10-28/m003` and `m004`, whose text is only the
+proposer and seconder lines (`m004` follows the Section 183 item on lands at McGrath Hall).
 
 Also carried over: `extract_motions` errors — Kildare 9 Dec 2022 CDP special meeting
 skipped (GAP-10), Longford Dec 2025 file error (GAP-11). And live Kilkenny LCDC

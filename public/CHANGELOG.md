@@ -4,6 +4,13 @@ All notable changes to the Public Bodies dataset will be documented in this file
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
+## [motions 3.1.0] - 2026-12-29 (Carlow January to March 2026 minutes)
+
+Content change. `owl:versionInfo` stays 3.1.0: no schema change.
+
+### Added
+- 46 motions from eight Carlow County Council minutes files, January to March 2026, not published before (53,866 -> 53,912). No published motion is removed or changed. 15 more motions from these files are held for review, because their text does not say what was decided. Their numbers are left unused, so some meetings have gaps in the `motion_id` sequence.
+
 ## [public-bodies 2.1.0] - 2026-12-29
 
 Additive change: `owl:versionInfo` is now 2.1.0. The `v2.0.0/` files are unchanged.
