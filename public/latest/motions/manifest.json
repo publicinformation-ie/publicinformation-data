@@ -1,5 +1,5 @@
 {
-  "total_motions": 53912,
+  "total_motions": 54086,
   "total_bodies": 27,
   "total_municipal_districts": 20,
   "files": [
@@ -96,8 +96,8 @@
       "public_body": "https://data.publicinformation.ie/body/laois-county-council",
       "path": "bodies/laois-county-council.csv",
       "url": "https://data.publicinformation.ie/latest/motions/bodies/laois-county-council.csv",
-      "row_count": 454,
-      "sha256": "f5cee7852a23aa739a85a5e80e7d9812a5aface04b73b9300ed33d1e60e9ffc9"
+      "row_count": 628,
+      "sha256": "50cdfad5c184adfcc17ba11912daf9d94f4856fe821a8665ca12213ec88de8c8"
     },
     {
       "kind": "body",
@@ -260,8 +260,8 @@
       "public_body": "https://data.publicinformation.ie/body/laois-county-council",
       "path": "districts/laois-county-council/borris-in-ossory-mountmellick.csv",
       "url": "https://data.publicinformation.ie/latest/motions/districts/laois-county-council/borris-in-ossory-mountmellick.csv",
-      "row_count": 122,
-      "sha256": "5a3ca13aaebe65daaf5ba3ccf74d087fb2d4936d5be611d65d5afd6c6d0a7b05",
+      "row_count": 176,
+      "sha256": "5d742c604df25b56dc9bfd8dc56aa6b1ee5736151e85fcbfab09204e5ba4baf0",
       "municipal_district": "Borris-in-Ossory-Mountmellick"
     },
     {
@@ -269,8 +269,8 @@
       "public_body": "https://data.publicinformation.ie/body/laois-county-council",
       "path": "districts/laois-county-council/graiguecullen-portarlington.csv",
       "url": "https://data.publicinformation.ie/latest/motions/districts/laois-county-council/graiguecullen-portarlington.csv",
-      "row_count": 89,
-      "sha256": "9bdf7e47076e28e86030fb50f5dc121c61e77abd7a1bbccc8b618d944d8a57af",
+      "row_count": 147,
+      "sha256": "48123f8a11a706288100d56fe87def0bf15569a9cdb771a4d43931703418febd",
       "municipal_district": "Graiguecullen-Portarlington"
     },
     {
@@ -278,8 +278,8 @@
       "public_body": "https://data.publicinformation.ie/body/laois-county-council",
       "path": "districts/laois-county-council/portlaoise.csv",
       "url": "https://data.publicinformation.ie/latest/motions/districts/laois-county-council/portlaoise.csv",
-      "row_count": 70,
-      "sha256": "d81252bcfebc201f5b7a701e4d8cf903ae62572ef6d20968527914c05a513e2d",
+      "row_count": 90,
+      "sha256": "c9cc933aa7928edf56119b71bc65ed5e5bcfedb385a1ff9d13b894fbb068d1ea",
       "municipal_district": "Portlaoise"
     },
     {

@@ -4,12 +4,13 @@ All notable changes to the Public Bodies dataset will be documented in this file
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
-## [motions 3.1.0] - 2026-12-29 (Carlow January to March 2026 minutes)
+## [motions 3.1.0] - 2026-12-29 (Carlow and Laois January to March 2026 minutes)
 
 Content change. `owl:versionInfo` stays 3.1.0: no schema change.
 
 ### Added
-- 46 motions from eight Carlow County Council minutes files, January to March 2026, not published before (53,866 -> 53,912). No published motion is removed or changed. 15 more motions from these files are held for review, because their text does not say what was decided. Their numbers are left unused, so some meetings have gaps in the `motion_id` sequence.
+- 46 motions from eight Carlow County Council minutes files, January to March 2026, not published before (53,866 -> 54,086, with the Laois motions below). No published motion is removed or changed. 15 more motions from these files are held for review, because their text does not say what was decided. Their numbers are left unused, so some meetings have gaps in the `motion_id` sequence.
+- 174 motions from ten Laois County Council minutes files, January to March 2026. 17 more are held for review: the text does not say what was decided, the minutes state no outcome, or a name is unclear. Portlaoise district has no February or March 2026 motions, because the files the council posted for those months are the 2025 minutes.
 
 ## [public-bodies 2.1.0] - 2026-12-29
 
