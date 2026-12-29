@@ -4,6 +4,15 @@ All notable changes to the Public Bodies dataset will be documented in this file
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
+## [motions 3.1.0] - 2026-12-29 (Tipperary budget meeting of 27 November 2026)
+
+Content change. `owl:versionInfo` stays 3.1.0: no schema change.
+
+### Added
+- Three motions from the Tipperary County Council budget meeting of 27 November 2026 (54,162 -> 54,165). The minutes were held because the year in the file name (the 2027 budget) did not match the meeting date. A fourth motion, `tipperary/2026-11-27/m003`, is held for review: it is the formal wording of the decision in `m002`. Its number is left unused.
+
+Tipperary 2026 is not complete: some council and district meetings are not held, and there is nothing for the Carrick-on-Suir, Thurles or Tipperary-Cahir-Cashel districts.
+
 ## [motions 3.1.0] - 2026-12-29 (Westmeath repeated motions)
 
 Content change. `owl:versionInfo` stays 3.1.0: no schema change.
