@@ -65,6 +65,7 @@ PYTHONPATH=".:../../src" python steps/export_status/process.py \
 18. `extract_disclosures_canonicalize` - Maps columns to canonical fields
 19. `extract_disclosures_canonicalize_rows` - Normalizes decision_status field values to canonical statuses
 20. `extract_disclosures_deduplicate` - Removes duplicate FOI records
+20a. `fill_foi_emails` - Fills missing FOI emails from foi.gov.ie and overrides (no network)
 21. `export_status` - Fan-in merge of all step outputs (website data source)
 22. `generate_topics` - Groups FOI records into topics
 23. `db_upload` - Populates the libSQL database
@@ -79,7 +80,7 @@ find_public_bodies -> find_public_bodies_subject_to_foi -> resolve_website_urls 
     -> extract_disclosures_detect_header_row -> extract_disclosures_normalize_header
     -> extract_disclosures_normalize_rows -> extract_disclosures_canonicalize
     -> extract_disclosures_canonicalize_rows -> extract_disclosures_deduplicate
-    -> export_status -> generate_topics -> db_upload -> libSQL database
+    -> fill_foi_emails -> export_status -> generate_topics -> db_upload -> libSQL database
 ```
 
 ## Running the Pipeline

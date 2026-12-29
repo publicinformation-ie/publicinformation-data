@@ -98,6 +98,8 @@ Each merger function updates specific status fields for public bodies:
 | find_foi_pages | merge_find_foi_pages | status.foi_page.url, status.foi_page.status |
 | check_foi_pages | merge_check_foi_pages | status.foi_page.status (refines find_foi_pages) |
 | get_foi_emails | merge_get_foi_emails | status.foi_email.email, status.foi_email.status |
+| find_foi_email_pages | merge_find_foi_email_pages | status.foi_email (high-confidence finds only) |
+| fill_foi_emails | merge_fill_foi_emails | status.foi_email.email/status/source_url (bodies with none; overrides replace) |
 | find_disclosure_pages | merge_find_disclosure_pages | status.disclosures_page.url, status.disclosures_page.status |
 | find_disclosure_files | merge_find_disclosure_files | status.disclosure_files.total/valid/failed/status |
 | transform_disclosure_files | merge_transform_disclosure_files | status.disclosure_files.valid (overrides find count with actual transform count) |

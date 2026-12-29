@@ -33,6 +33,10 @@ On a full (unscoped) run it also regenerates the public-bodies catalog via
 `--public-body` runs skip this: their merge holds one body, and publishing it
 would blank every other body's crawl columns.
 
+## FOI email precedence
+
+`get_foi_emails`, then high-confidence `find_foi_email_pages` finds, then `fill_foi_emails`. The last fills bodies with no published email from foi.gov.ie, and its overrides replace a scraped email. Its records add `source_url` to the `foi_email` status (in `pipeline-data.json`, not the public-bodies CSV/JSON); only overrides are `verified`. Withdrawn values still win.
+
 ## Orphan guard
 
 Disclosure-step records naming a `public_body_id` that is not a canonical body

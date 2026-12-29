@@ -98,6 +98,49 @@ def merge_find_foi_email_pages(body_map, step_data):
             body_map[bid]["status"]["foi_email"]["verified"] = True
 
 
+def merge_fill_foi_emails(body_map, step_data):
+    """Overlay fill_foi_emails (foi.gov.ie addresses and overrides).
+
+    Only an override replaces an email already there: the step's output can be
+    older than the scrape it was compared with.
+    """
+    for r in step_data["results"]:
+        bid = r["public_body_id"]
+        if bid not in body_map:
+            continue
+        current = body_map[bid]["status"]["foi_email"]
+        overridden = bool(r.get("overridden"))
+        if not overridden and current.get("status") == "success" and current.get("email"):
+            continue
+        body_map[bid]["status"]["foi_email"] = {
+            "email": r["foi_email"], "status": "success", "source_url": r["source_url"],
+            **({"verified": True} if overridden else {}),
+        }
+
+
+def drop_withdrawn_email(body, withdrawn):
+    email = body["status"]["foi_email"]["email"]
+    if email and email.casefold() in {value.casefold() for value in withdrawn}:
+        body["status"]["foi_email"] = {"email": None, "status": "failed", "verified": False}
+
+
+def published_foi_emails(body_ids, get_results, page_results, withdrawn):
+    """public_body_id -> the scraped FOI email the export would publish."""
+    body_map = {
+        bid: {"status": {"foi_email": {"email": None, "status": "not_attempted"}}}
+        for bid in body_ids
+    }
+    merge_get_foi_emails(body_map, {"results": get_results})
+    merge_find_foi_email_pages(body_map, {"results": page_results})
+    published = {}
+    for bid, body in body_map.items():
+        drop_withdrawn_email(body, withdrawn)
+        email = body["status"]["foi_email"]
+        if email["status"] == "success" and email["email"]:
+            published[bid] = email["email"]
+    return published
+
+
 def merge_find_disclosure_pages(body_map, step_data):
     for r in step_data["results"]:
         bid = r["public_body_id"]
@@ -156,6 +199,7 @@ STEP_MERGERS = {
     "check_foi_pages": merge_check_foi_pages,
     "get_foi_emails": merge_get_foi_emails,
     "find_foi_email_pages": merge_find_foi_email_pages,
+    "fill_foi_emails": merge_fill_foi_emails,
     "find_disclosure_pages": merge_find_disclosure_pages,
     "find_disclosure_files": merge_find_disclosure_files,
     "transform_disclosure_files": merge_transform_disclosure_files,
@@ -362,6 +406,10 @@ def merge(steps_dir, pipeline_steps, target_public_body=None, coverage=None,
         if step_name == "find_disclosure_files":
             step_data = {**step_data, "results": [
                 r for r in step_data["results"] if r["file_url"] not in withdrawn]}
+        if step_name == "fill_foi_emails":
+            # A withdrawn scraped email must not stop the directory filling in.
+            for body in body_map.values():
+                drop_withdrawn_email(body, withdrawn)
         merger(body_map, step_data)
         if coverage is not None and step_name in PER_BODY_STEPS:
             covered_ids = {
@@ -402,8 +450,7 @@ def merge(steps_dir, pipeline_steps, target_public_body=None, coverage=None,
         for field in ("foi_page", "disclosures_page"):
             if body["status"][field]["url"] in withdrawn:
                 body["status"][field] = {"url": None, "status": "failed", "verified": False}
-        if body["status"]["foi_email"]["email"] in withdrawn:
-            body["status"]["foi_email"] = {"email": None, "status": "failed", "verified": False}
+        drop_withdrawn_email(body, withdrawn)
 
     return list(body_map.values())
 
