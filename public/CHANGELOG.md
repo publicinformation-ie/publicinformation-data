@@ -4,6 +4,15 @@ All notable changes to the Public Bodies dataset will be documented in this file
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
+## [public-bodies and foi-request-files] - 2026-12-29 (Outlook Safelinks URLs)
+
+Data fix, no version change. A link copied from an email through Outlook Safelinks is no longer treated as a valid URL.
+
+### Fixed
+- Galway City Council: `foi_page_url` is now the council's freedom of information page.
+- Donegal County Council and the Institute of Public Administration: `foi_page_url` is empty and `foi_page_status` is `failed`, because no valid page is known.
+- Institute of Public Administration: `disclosures_page_url` is empty, and two files found through the Safelinks page (both Transport for Ireland maps) are no longer listed in `foi-request-files` (2,172 records).
+
 ## [foi-request-files 1.2.0] - 2026-12-28
 
 Additive change: `owl:versionInfo` is now 1.2.0. No field is added or removed. The catalog record, which still said 1.0.0 and pointed at the `v1.0.0/` files, now points at `v1.2.0/`.

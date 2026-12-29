@@ -104,3 +104,21 @@ def test_fetch_raises_on_azure_waf_js_challenge(requests_mock):
     )
     with pytest.raises(BotChallengeError, match="Azure WAF"):
         fetch("GET", "https://councilmeetings.dublincity.ie/")
+
+
+@pytest.mark.parametrize("url", [
+    "https://eur04.safelinks.protection.outlook.com/?url=https%3A%2F%2Fexample.ie%2Ffoi",
+    "https://EUR02.SafeLinks.Protection.Outlook.com/wp-content/uploads/map.pdf",
+])
+def test_safelinks_urls_are_invalid(url):
+    from lib.http_utils import is_safe_url
+    assert is_safe_url(url) is False
+
+
+@pytest.mark.parametrize("url", [
+    "https://example.ie/economic-outlook.pdf",
+    "https://example.ie/safelinks-guidance",
+])
+def test_outlook_or_safelinks_in_a_path_stays_valid(url):
+    from lib.http_utils import is_safe_url
+    assert is_safe_url(url) is True

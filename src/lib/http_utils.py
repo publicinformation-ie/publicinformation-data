@@ -46,6 +46,7 @@ def is_safe_url(url):
     - Non-http/https schemes
     - Private/loopback/link-local IP addresses (RFC 1918, 169.254.x.x, ::1, etc.)
     - Known internal hostnames (localhost, metadata.google.internal)
+    - Outlook Safelinks redirects, which are copied from an email, not a site
 
     Any public-routable hostname is allowed — no domain allowlist required.
     """
@@ -65,6 +66,9 @@ def is_safe_url(url):
         return False
 
     if host in _BLOCKED_HOSTNAMES:
+        return False
+
+    if 'safelinks' in host and 'outlook' in host:
         return False
 
     # If the host is a literal IP address, reject private/reserved ranges.

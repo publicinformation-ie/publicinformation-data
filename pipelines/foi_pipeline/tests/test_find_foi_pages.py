@@ -423,3 +423,9 @@ def test_public_body_scoped_leaves_others_untouched(requests_mock, tmp_path, mon
     assert results[1003]["marker"] == "keep-1003"
     assert "marker" not in results[1002] or results[1002]["marker"] != "old-1002"
     assert _read_json(tmp_path / "dirty_ids.json") == [1002]
+
+
+def test_safelinks_link_is_skipped_for_the_next_foi_link():
+    html = ('<a href="https://eur04.safelinks.protection.outlook.com/?url=x">FOI</a>'
+            '<a href="/foi/">Freedom of Information</a>')
+    assert find_foi_link_on_page(html, "https://example.ie/") == "https://example.ie/foi/"

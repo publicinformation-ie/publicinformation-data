@@ -54,7 +54,9 @@ def find_foi_link_on_page(html, base_url):
         href_lower = href.lower()
         text = link.get_text(strip=True).lower()
         if any(kw in href_lower or kw in text for kw in FOI_KEYWORDS):
-            return urljoin(base_url, href)
+            full_url = urljoin(base_url, href)
+            if is_safe_url(full_url):
+                return full_url
     
     return None
 
