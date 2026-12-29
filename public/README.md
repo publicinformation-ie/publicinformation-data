@@ -58,6 +58,6 @@ provenance rather than everyday use:
 ## `latest/` vs versioned snapshots
 
 `latest/<dataset>/` always points at the newest release — use it for a stable
-URL that never breaks. A versioned path like `v2.0.0/public-bodies/` is a
+URL that never breaks. A versioned path like `v2.1.0/public-bodies/` is a
 pinned reference — use it when you need to guarantee you're always reading
 exactly the same bytes, regardless of future releases.

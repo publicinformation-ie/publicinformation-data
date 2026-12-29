@@ -29,7 +29,7 @@ a per-body file was added, changed or removed.
 
 On a full (unscoped) run it also regenerates the public-bodies catalog via
 `publish_public_artifacts()` → `src/lib/publish_public_bodies.py`, writing
-`public/v2.0.0/public-bodies/` and `public/latest/public-bodies/`. Scoped
+`public/v2.1.0/public-bodies/` and `public/latest/public-bodies/`. Scoped
 `--public-body` runs skip this: their merge holds one body, and publishing it
 would blank every other body's crawl columns.
 

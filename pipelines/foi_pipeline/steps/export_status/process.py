@@ -381,7 +381,7 @@ def build_foi_forms(repo_root):
 
 
 def publish_public_artifacts(repo_root, bodies, scoped=False):
-    """Regenerate the public-bodies catalog (public/v2.0.0 + public/latest) from
+    """Regenerate the public-bodies catalog (public/v2.1.0 + public/latest) from
     the bodies this run just merged, so the published dataset cannot drift out
     of step with pipeline-data.json.
 

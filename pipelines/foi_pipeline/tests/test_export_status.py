@@ -1249,7 +1249,7 @@ def test_format_coverage_summary_sorts_steps():
 # ---------------------------------------------------------------------------
 
 def test_publish_public_artifacts_regenerates_the_catalog(monkeypatch, tmp_path):
-    """export_status must regenerate public/latest + public/v2.0.0 public-bodies
+    """export_status must regenerate public/latest + public/v2.1.0 public-bodies
     from the same bodies it publishes, otherwise the published dataset drifts
     out of step with pipeline-data.json."""
     import steps.export_status.process as proc

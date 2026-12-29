@@ -3,7 +3,7 @@
 Moved out of scripts/transform_public_bodies.py so the FOI pipeline's
 export_status step can regenerate the catalog on every run, instead of relying
 on a manually-invoked standalone script that goes stale. The module owns the
-same output contract as the former script: writes public/v2.0.0/public-bodies/
+same output contract as the former script: writes public/v2.1.0/public-bodies/
 (CSV + JSON-LD), copies it to public/latest/public-bodies/, and stamps
 dct:modified in public/catalog/dataset-public-bodies.ttl via
 stamp_if_changed() (only when content actually changes).
@@ -25,7 +25,7 @@ FIND_PUBLIC_BODIES_PATH = "pipelines/foi_pipeline/steps/find_public_bodies/outpu
 INCLUSIONS_PATH = "pipelines/foi_pipeline/steps/find_public_bodies_subject_to_foi/inclusions.json"
 SLUG_SEED_PATH = "pipelines/foi_pipeline/steps/db_upload/slug_seed.json"
 CSO_PATH = "pipelines/cso_pipeline/steps/resolve_website_urls/output.json"
-OUTPUT_DIR = "public/v2.0.0/public-bodies"
+OUTPUT_DIR = "public/v2.1.0/public-bodies"
 LATEST_DIR = "public/latest/public-bodies"
 JSONLD_OUTPUT_PATH = f"{OUTPUT_DIR}/public-bodies.jsonld"
 CSV_OUTPUT_PATH = f"{OUTPUT_DIR}/public-bodies.csv"
