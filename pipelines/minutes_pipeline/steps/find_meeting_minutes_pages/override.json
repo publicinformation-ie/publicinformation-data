@@ -355,5 +355,38 @@
     "minutes_page_url": "https://www.offaly.ie/council-meetings-minutes-publication/",
     "source_method": "manual",
     "overridden": true
+  },
+  {
+    "public_body_id": 1590,
+    "municipal_district": "Edenderry",
+    "minutes_page_url": "https://www.offaly.ie/edenderry-district-meetings-minutes/",
+    "source_method": "manual",
+    "overridden": true
+  },
+  {
+    "public_body_id": 1590,
+    "municipal_district": "Birr",
+    "minutes_page_url": "https://www.offaly.ie/birr-district-meetings-minutes/",
+    "source_method": "manual",
+    "overridden": true,
+    "walk": {
+      "detail_url": "/birr-district-meetings-minutes/#maincontent$",
+      "detail_text": "^Skip to main content$",
+      "document_url": "/Birr-MD/[^/]*20(2[6-9]|[3-9]\\d)[^/]*\\.docx?$",
+      "max_listing_pages": 1
+    }
+  },
+  {
+    "public_body_id": 1590,
+    "municipal_district": "Tullamore",
+    "minutes_page_url": "https://www.offaly.ie/tullamore-district-meetings-minutes/",
+    "source_method": "manual",
+    "overridden": true,
+    "walk": {
+      "detail_url": "/tullamore-district-meetings-minutes/#maincontent$",
+      "detail_text": "^Skip to main content$",
+      "document_url": "/tmd-[a-z-]*minutes-[a-z]+-?20(2[6-9]|[3-9]\\d)/$",
+      "max_listing_pages": 1
+    }
   }
 ]

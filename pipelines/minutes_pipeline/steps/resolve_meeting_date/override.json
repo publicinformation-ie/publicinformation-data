@@ -201,5 +201,19 @@
     "reason": "heading says the annual general meeting was held on Monday 30th June 2025, and 30 June 2025 was a Monday; the link text's 2026 is wrong",
     "source_method": "manual",
     "overridden": true
+  },
+  {
+    "file_url": "https://www.offaly.ie/tmd-monthly-meeting-minutes-january-2026/",
+    "meeting_date": "2026-01-08",
+    "reason": "heading says Thursday 13th November 2025, but the file adopts the 11 December 2025 minutes, is posted as January 2026, and the February 2026 minutes adopt the minutes of 8 January 2026",
+    "source_method": "manual",
+    "overridden": true
+  },
+  {
+    "file_url": "https://www.offaly.ie/tmd-monthly-meeting-minutes-april-2026/",
+    "meeting_date": "2026-04-09",
+    "reason": "heading says Thursday 9th April 2025, but that was a Wednesday; the file adopts the 19 March 2026 minutes and the May 2026 minutes adopt those of 9 April 2026",
+    "source_method": "manual",
+    "overridden": true
   }
 ]
