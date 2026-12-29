@@ -81,11 +81,22 @@ def process(input_data, step_dir, writer, verbose=False):
     errors_path = Path(step_dir) / "errors.json"
     write_json(errors_path, [])
 
-    reachable = [r for r in input_data["results"] if r["is_reachable"]]
-
-    for body in reachable:
+    for body in input_data["results"]:
         body_id = body["public_body_id"]
         if writer.is_processed(body_id):
+            continue
+        if not body["is_reachable"]:
+            url = body.get("official_website_url")
+            name = body.get("name", "")
+            append_error(step_dir, {
+                "step": STEP_NAME,
+                "timestamp": datetime.now(timezone.utc).isoformat(),
+                "error_type": "WebsiteUnreachable" if url else "WebsiteMissing",
+                "error_message": (f"Website unreachable for {name} ({url})" if url
+                                  else f"No website URL for {name}"),
+                "context": {"url": url, "website_url": url, "public_body_id": body_id, "name": name},
+            })
+            writer.append([])
             continue
         url = body["official_website_url"]
         name = body.get("name", "")
@@ -110,7 +121,7 @@ def process(input_data, step_dir, writer, verbose=False):
                     "timestamp": datetime.now(timezone.utc).isoformat(),
                     "error_type": "FoiPageNotFound",
                     "error_message": f"No FOI page found via crawl for {name} ({url})",
-                    "context": {"url": url, "public_body_id": body_id, "name": name},
+                    "context": {"url": url, "website_url": url, "public_body_id": body_id, "name": name},
                 })
                 writer.append([])
                 continue
@@ -123,7 +134,7 @@ def process(input_data, step_dir, writer, verbose=False):
                     "timestamp": datetime.now(timezone.utc).isoformat(),
                     "error_type": "BlocklistedFoiPageUrl",
                     "error_message": f"FOI page URL is blocklisted for {name}: {foi_url}",
-                    "context": {"url": url, "public_body_id": body_id, "name": name, "foi_page_url": foi_url},
+                    "context": {"url": url, "website_url": url, "public_body_id": body_id, "name": name, "foi_page_url": foi_url},
                 })
                 writer.append([])
                 continue
@@ -141,7 +152,7 @@ def process(input_data, step_dir, writer, verbose=False):
                 "timestamp": datetime.now(timezone.utc).isoformat(),
                 "error_type": type(e).__name__,
                 "error_message": str(e),
-                "context": {"url": url, "public_body_id": body_id, "name": name},
+                "context": {"url": url, "website_url": url, "public_body_id": body_id, "name": name},
             })
             writer.append([])
         if verbose:
@@ -164,6 +175,7 @@ def process(input_data, step_dir, writer, verbose=False):
                 "error_message": f"foi_page_url appears for multiple bodies: {r['foi_page_url']}",
                 "context": {
                     "url": r.get("official_website_url", ""),
+                    "website_url": r.get("official_website_url", ""),
                     "public_body_id": r["public_body_id"],
                     "name": r.get("name", ""),
                     "foi_page_url": r["foi_page_url"],
@@ -232,6 +244,7 @@ def retry(input_path, output_path, step_dir):
                 "error_message": f"foi_page_url appears for multiple bodies: {r['foi_page_url']}",
                 "context": {
                     "url": r.get("official_website_url", ""),
+                    "website_url": r.get("official_website_url", ""),
                     "public_body_id": r["public_body_id"],
                     "name": r.get("name", ""),
                     "foi_page_url": r["foi_page_url"],
