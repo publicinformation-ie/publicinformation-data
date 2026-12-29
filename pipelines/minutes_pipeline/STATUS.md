@@ -41,7 +41,7 @@ meeting calendars is part of the archive-discovery work (GAP-12/13).
 | Kerry | 2,717 | 2022-01-17 – 2026-10-19 | Shallow — from 2022 (GAP-12) |
 | Kildare | 1,951 | 2019-01-28 – 2025-12-15 | **Stale** — no 2026 (GAP-10) |
 | Kilkenny | 1,169 | 2014-01-20 – 2026-10-19 | **2015 & 2017 missing** (GAP-08) |
-| Laois | 454 | 2026-04-15 – 2026-11-30 | **Jan–Mar 2026 posted but not collected**: robots.txt (GAP-12); identical-text motions missing (GAP-17) |
+| Laois | 628 | 2026-01-14 – 2026-11-30 | 2026 only; some meetings have no posted minutes, Portlaoise February and March included (GAP-12); some motions held (GAP-15); identical-text motions missing (GAP-17) |
 | Leitrim | 0 | — | **Absent** — bot challenge (GAP-04) |
 | Limerick | 759 | 2023-09-25 – 2026-11-09 | Shallow — from Sep 2023 (GAP-12) |
 | Longford | 253 | 2025-01-15 – 2026-10-19 | Shallow — from 2025 (GAP-12); Dec 2025 file failed extraction (GAP-11) |
@@ -209,18 +209,25 @@ district 2 December. Not confirmed as held: Muinebheag special 27 April; a budge
 of an unnamed body 27 October; Carlow district October and November; Tullow 19 November;
 full council 14 December (agenda posted).
 
-*Laois.* Twelve files (January to March 2026, full council and all three districts) were
-posted and are not collected. Ten were seen on the council's list on 2026-12-29. Two
-(Graiguecullen-Portarlington 17 February, full council 23 February) were found only
-through web search, and whether they are still online was not checked. `laois.ie/robots.txt` disallows `/*?*` (so
-the later pages) for every crawler, and disallows AI agents, Claude included, from the whole
-site. Do not add a `walk` for Laois or fetch it with an AI agent unless the council
-agrees. The route is a manual download by the maintainer. The collector does not read
-robots.txt, so whether it should fetch `laois.ie/meetings` at all needs a decision.
-No minutes were listed on the first page on 2026-12-29 for: Portlaoise 17 June ordinary meeting (the council's
-link holds the annual meeting's file) and 21 October; the three districts in November and
-December; full council 14 December. Not confirmed as held: Borris-in-Ossory-Mountmellick in
-December, and a Portlaoise budget meeting scheduled for 21 October.
+*Laois.* Twelve files for January to March 2026 had moved to later pages.
+`laois.ie/robots.txt` disallows `/*?*` (so the later pages) for every crawler, and
+disallows AI agents, Claude included, from the whole site. Do not add a `walk` for Laois or
+fetch it with an AI agent unless the council agrees. The maintainer downloaded the files
+by hand on 2026-12-29; ten were ingested through the PDF cache and published. A new crawl
+will not find them again, and `keep_published_motions` keeps their motions. The collector
+does not read robots.txt, so whether it should fetch `laois.ie/meetings` at all needs a
+decision.
+
+The other two files are the wrong documents. The links for the Portlaoise district
+minutes of February and March 2026 open the minutes of 19 February 2025 and 19 March 2025.
+Both URLs are in `held_back.json`. The 2026 meetings (18 February and 23 March) have no
+posted minutes.
+
+No minutes were listed on the first page on 2026-12-29 for: Portlaoise 17 June ordinary
+meeting (the council's link holds the annual meeting's file) and 21 October; the three
+districts in November and December; full council 14 December. Not confirmed as held:
+Borris-in-Ossory-Mountmellick in December, and a Portlaoise budget meeting scheduled for
+21 October.
 
 ### GAP-13 Sparse early years — verify against meeting calendars
 
@@ -314,6 +321,25 @@ Section 183 items are notices of matters that go to the full council for approva
 text must say so. Already published and needing a
 correction: `carlow/muinebheag/2026-10-28/m003` and `m004`, whose text is only the
 proposer and seconder lines (`m004` follows the Section 183 item on lands at McGrath Hall).
+
+From the 2026-12-29 Laois run, 17 motions are left out of `public/motions/laois.json`, in
+the same way as the Carlow ones.
+
+| Held motion | Reason |
+|---|---|
+| `laois/2026-01-26/m004` | Text does not name the decision: Part VIII, Rathdowney Town Square public realm scheme |
+| `laois/2026-01-26/m005` | Text does not name the decision: Part VIII, housing at the former Maryborough School site, Portlaoise |
+| `laois/2026-01-26/m018` | Text does not name the decision: draft Library Development Plan 2025–2029 |
+| `laois/2026-02-23/m002` | Seconder unclear: the minutes say "Councillor James Kelly Bracken" |
+| `laois/2026-02-23/m004` | Text does not name the decision: County Laois Road Safety Plan 2026–2030 |
+| `laois/2026-02-23/m006` | Text does not name the decision: taking notice of motion 14/2026 early |
+| `laois/2026-02-23/m008` to `m016` | Notices of motion 9 to 13 and 15 to 18 of 2026: extracted as `carried`, but the minutes state no outcome |
+| `laois/2026-03-30/m006` | Text does not name the decision: policy for Motorhome Aires |
+| `laois/2026-03-30/m008` | Text does not name the decision: training and conferences |
+
+Already published and inconsistent with this: `laois/2026-06-29/m016` and `m017` are
+`carried` where the minutes say only that correspondence would issue, while
+`laois/2026-11-30/m019` and `m020` are `not_recorded` for the same words.
 
 Also carried over: `extract_motions` errors — Kildare 9 Dec 2022 CDP special meeting
 skipped (GAP-10), Longford Dec 2025 file error (GAP-11). And live Kilkenny LCDC
