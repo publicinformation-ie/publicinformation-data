@@ -1,5 +1,5 @@
 {
-  "total_motions": 54162,
+  "total_motions": 54165,
   "total_bodies": 27,
   "total_municipal_districts": 22,
   "files": [
@@ -184,8 +184,8 @@
       "public_body": "https://data.publicinformation.ie/body/tipperary-county-council",
       "path": "bodies/tipperary-county-council.csv",
       "url": "https://data.publicinformation.ie/latest/motions/bodies/tipperary-county-council.csv",
-      "row_count": 2011,
-      "sha256": "1750cc2ac56ef6c52fe56e75fd4ddc28f54d448da5d95652e4230ab6eab4c46b"
+      "row_count": 2015,
+      "sha256": "936d1aa8026cc93b6730786d3e329052827d874e5e65768c3ed0ffe2130cc4fa"
     },
     {
       "kind": "body",

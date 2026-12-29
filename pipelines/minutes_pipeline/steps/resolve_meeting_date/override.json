@@ -215,5 +215,12 @@
     "reason": "heading says Thursday 9th April 2025, but that was a Wednesday; the file adopts the 19 March 2026 minutes and the May 2026 minutes adopt those of 9 April 2026",
     "source_method": "manual",
     "overridden": true
+  },
+  {
+    "file_url": "https://www.tipperarycoco.ie/sites/default/files/2026-12/Budget%202027%20Meeting%20Minutes.pdf",
+    "meeting_date": "2026-11-27",
+    "reason": "heading says 27th November 2026; the 2027 in the file name and link text is the budget year, not the meeting year",
+    "source_method": "manual",
+    "overridden": true
   }
 ]
