@@ -209,7 +209,9 @@ district 2 December. Not confirmed as held: Muinebheag special 27 April; a budge
 of an unnamed body 27 October; Carlow district October and November; Tullow 19 November;
 full council 14 December (agenda posted).
 
-*Laois.* Twelve files for January to March 2026 had moved to later pages.
+*Laois.* Twelve files for January to March 2026 were not collected. Ten were on later pages.
+The other two (full council and Graiguecullen-Portarlington, February) were on none of the
+pages read and were found through web search.
 `laois.ie/robots.txt` disallows `/*?*` (so the later pages) for every crawler, and
 disallows AI agents, Claude included, from the whole site. Do not add a `walk` for Laois or
 fetch it with an AI agent unless the council agrees. The maintainer downloaded the files
@@ -336,6 +338,13 @@ the same way as the Carlow ones.
 | `laois/2026-02-23/m008` to `m016` | Notices of motion 9 to 13 and 15 to 18 of 2026: extracted as `carried`, but the minutes state no outcome |
 | `laois/2026-03-30/m006` | Text does not name the decision: policy for Motorhome Aires |
 | `laois/2026-03-30/m008` | Text does not name the decision: training and conferences |
+
+The statuses of notices 9 to 13 and 15 to 18 need one ruling: `not_recorded` is what the
+other Laois motions with no stated outcome have, and would release all nine.
+
+Not extracted: a proposal by Cllr Paddy Buggy at Portlaoise district on 21 January 2026
+(item 4) naming two members for a delegation to Transport Infrastructure Ireland. The
+minutes give no seconder or outcome.
 
 Already published and inconsistent with this: `laois/2026-06-29/m016` and `m017` are
 `carried` where the minutes say only that correspondence would issue, while
