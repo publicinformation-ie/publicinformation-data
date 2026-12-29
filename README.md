@@ -45,7 +45,7 @@ Start at [`public/README.md`](public/README.md) — the data hub, with one entry
 | Department Units | v1.0.0 | 942 | [`public/latest/department-units/README.md`](public/latest/department-units/README.md) |
 | Staff Numbers | v1.0.0 | 220 | [`public/latest/staff-numbers/README.md`](public/latest/staff-numbers/README.md) |
 | Public Body Actions | v3.5.0 | 1,169 | [`public/latest/public-body-actions/README.md`](public/latest/public-body-actions/README.md) |
-| Motions | v3.1.0 | 54,095 | [`public/latest/motions/README.md`](public/latest/motions/README.md) |
+| Motions | v3.1.0 | 54,169 | [`public/latest/motions/README.md`](public/latest/motions/README.md) |
 | Active Travel Allocations | v1.0.0 | 6,122 | [`public/latest/active-travel-allocations/README.md`](public/latest/active-travel-allocations/README.md) |
 | SPC Meetings | v2.0.0 | 17 | [`public/latest/spc-meetings/README.md`](public/latest/spc-meetings/README.md) |
 | Transport RACI | v0.17.0 | 613 | [`public/latest/transport-raci/README.md`](public/latest/transport-raci/README.md) |

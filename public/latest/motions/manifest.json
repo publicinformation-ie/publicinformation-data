@@ -1,7 +1,7 @@
 {
-  "total_motions": 54095,
+  "total_motions": 54169,
   "total_bodies": 27,
-  "total_municipal_districts": 20,
+  "total_municipal_districts": 22,
   "files": [
     {
       "kind": "body",
@@ -152,8 +152,8 @@
       "public_body": "https://data.publicinformation.ie/body/offaly-county-council",
       "path": "bodies/offaly-county-council.csv",
       "url": "https://data.publicinformation.ie/latest/motions/bodies/offaly-county-council.csv",
-      "row_count": 428,
-      "sha256": "87e4728e48e1fc3c60b4aee769f523df4a95fa55af48ba73b65e39342db93259"
+      "row_count": 502,
+      "sha256": "58c50bf2255fb2553315c5fafff6ea28e16b6d519995f70ae4069743986dcee0"
     },
     {
       "kind": "body",
@@ -366,11 +366,29 @@
     {
       "kind": "municipal_district",
       "public_body": "https://data.publicinformation.ie/body/offaly-county-council",
+      "path": "districts/offaly-county-council/birr.csv",
+      "url": "https://data.publicinformation.ie/latest/motions/districts/offaly-county-council/birr.csv",
+      "row_count": 21,
+      "sha256": "b027616b1921af73a4589b2ae9ce1767ee2afbb41aa14efc4bf995fbb05854ed",
+      "municipal_district": "Birr"
+    },
+    {
+      "kind": "municipal_district",
+      "public_body": "https://data.publicinformation.ie/body/offaly-county-council",
       "path": "districts/offaly-county-council/edenderry.csv",
       "url": "https://data.publicinformation.ie/latest/motions/districts/offaly-county-council/edenderry.csv",
-      "row_count": 66,
-      "sha256": "49394c77a1f46a41a8952df260cc4ac1b24b783224b56a781110b33ece425ef1",
+      "row_count": 80,
+      "sha256": "3a2f30547387b9be58c35d18fef086fdd9c315f18a549830538d7bc27950e2a8",
       "municipal_district": "Edenderry"
+    },
+    {
+      "kind": "municipal_district",
+      "public_body": "https://data.publicinformation.ie/body/offaly-county-council",
+      "path": "districts/offaly-county-council/tullamore.csv",
+      "url": "https://data.publicinformation.ie/latest/motions/districts/offaly-county-council/tullamore.csv",
+      "row_count": 17,
+      "sha256": "5e1cab80a78d694600707b84b5d08f4574ed8b5a643f2e740be9f0f57fc8be40",
+      "municipal_district": "Tullamore"
     },
     {
       "kind": "municipal_district",
