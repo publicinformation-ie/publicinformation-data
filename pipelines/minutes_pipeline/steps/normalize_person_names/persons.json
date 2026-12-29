@@ -7346,11 +7346,13 @@
   "public_body_slug": "laois",
   "key": "paschal mcevoy",
   "display": "Paschal McEvoy",
-  "merged_from": [],
+  "merged_from": [
+   "pascal mcevoy"
+  ],
   "count": 47,
   "councillor_id": "laois/paschal-mcevoy",
   "source_method": "manual",
-  "reason": "roster (contactyourtd.ie, unofficial, list dated 2026-10-21): sole current laois councillor matching 'paschal mcevoy' is Paschal McEvoy"
+  "reason": "roster (contactyourtd.ie, unofficial, list dated 2026-10-21): sole current laois councillor matching 'paschal mcevoy' is Paschal McEvoy; 'Pascal McEvoy' is a misspelling in the Graiguecullen-Portarlington minutes of 18 March 2026, whose attendance list has Paschal McEvoy as the only McEvoy"
  },
  {
   "public_body_slug": "laois",
