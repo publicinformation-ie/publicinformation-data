@@ -1,7 +1,7 @@
 {
   "metadata": {
     "step": "get_foi_emails",
-    "completed_at": "2026-11-12T13:35:10.306225+00:00"
+    "completed_at": "2026-12-29T09:01:51.030691+00:00"
   },
   "results": [
     {
@@ -264,14 +264,6 @@
       "email_status": "found"
     },
     {
-      "public_body_id": 1394,
-      "name": "Health Service Executive",
-      "foi_page_url": "https://www.hse.ie/freedom-of-information-foi-requests/",
-      "foi_email": "corporatefoirequests@hse.ie",
-      "email_status": "found",
-      "overridden": true
-    },
-    {
       "public_body_id": 1400,
       "name": "Higher Education Authority (HEA)",
       "foi_page_url": "https://hea.ie/freedom-of-information/",
@@ -291,13 +283,6 @@
       "foi_page_url": "https://www.gov.ie/en/insolvency-service-of-ireland/organisation-information/freedom-of-information/",
       "foi_email": "foi@isi.gov.ie",
       "email_status": "found"
-    },
-    {
-      "public_body_id": 1422,
-      "name": "Institute of Public Administration",
-      "foi_page_url": "https://eur02.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.transportforireland.ie%2Fplan-a-journey%2F&data=05%7C02%7CCTarleton%40ipa.ie%7C9e572f51ce3c41a915fd08deb105643a%7C1676e523fbb642ff84b98db5dc1f0c85%7C0%7C0%7C639142833890318618%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=v6%2Fo3MLFR31grC3wEMjZktonX5bHCO470to0iTrRQgI%3D&reserved=0",
-      "foi_email": null,
-      "email_status": "not_found"
     },
     {
       "public_body_id": 1435,
@@ -724,13 +709,6 @@
       "name": "Enable Ireland",
       "foi_page_url": "https://enableireland.ie/freedom-of-information",
       "foi_email": "foi@enableireland.iefax",
-      "email_status": "found"
-    },
-    {
-      "public_body_id": 1340,
-      "name": "Galway City Council",
-      "foi_page_url": "https://www.galwaycity.ie/services/your-council/your-council-services/freedom-of-information-foi-act-2014",
-      "foi_email": "foi@galwaycity.ie",
       "email_status": "found"
     },
     {
@@ -1221,6 +1199,13 @@
       "email_status": "found"
     },
     {
+      "public_body_id": 1340,
+      "name": "Galway City Council",
+      "foi_page_url": "https://www.galwaycity.ie/services/your-council/your-council-services/freedom-of-information-foi-act-2014",
+      "foi_email": "foi@galwaycity.ie",
+      "email_status": "found"
+    },
+    {
       "public_body_id": 1198,
       "name": "Department of Climate, Energy and the Environment",
       "foi_page_url": "https://www.gov.ie/en/department-of-climate-energy-and-the-environment/organisation-information/freedom-of-information-foi/",
@@ -1683,6 +1668,21 @@
       "foi_email": "foi@housingagency.ie",
       "email_status": "found",
       "overridden": true
+    },
+    {
+      "public_body_id": 1394,
+      "name": "Health Service Executive",
+      "foi_page_url": "https://www.hse.ie/freedom-of-information-foi-requests/",
+      "foi_email": "corporatefoirequests@hse.ie",
+      "email_status": "found",
+      "overridden": true
+    },
+    {
+      "public_body_id": 1422,
+      "name": "Institute of Public Administration",
+      "foi_page_url": "https://www.ipa.ie/freedom-of-information/",
+      "foi_email": "foi@ipa.ie",
+      "email_status": "found"
     }
   ]
 }

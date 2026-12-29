@@ -11305,6 +11305,13 @@
     "date_added": null
   },
   {
+    "public_body_id": 1349,
+    "document_url": "https://www.gasnetworks.ie/about/model-publication-scheme/disclosure-log",
+    "source_page_url": "https://www.gasnetworks.ie/about/model-publication-scheme/disclosure-log",
+    "file_type": "html",
+    "date_added": null
+  },
+  {
     "public_body_id": 1198,
     "document_url": "https://assets.gov.ie/static/documents/5ea732d5/AIE_Disclosure_Log_Q1_and_Q2_2026.pdf",
     "source_page_url": "https://www.gov.ie/en/department-of-climate-energy-and-the-environment/publications/published-foi-requests/",
@@ -15197,10 +15204,10 @@
     "date_added": null
   },
   {
-    "public_body_id": 1349,
-    "document_url": "https://www.gasnetworks.ie/about/model-publication-scheme/disclosure-log",
-    "source_page_url": "https://www.gasnetworks.ie/about/model-publication-scheme/disclosure-log",
-    "file_type": "html",
+    "public_body_id": 1422,
+    "document_url": "https://www.ipa.ie/app/uploads/2025/07/Disclosure-log-2025.pdf",
+    "source_page_url": "https://www.ipa.ie/foi-disclosure-log/",
+    "file_type": "pdf",
     "date_added": null
   }
 ]

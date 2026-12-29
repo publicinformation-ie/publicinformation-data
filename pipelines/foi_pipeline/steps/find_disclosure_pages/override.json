@@ -362,5 +362,21 @@
     "disclosure_page_url": "https://phecc.ie/freedom-of-information-foi-publication-scheme/",
     "source_method": "manual",
     "overridden": true
+  },
+  {
+    "public_body_id": 1340,
+    "name": "Galway City Council",
+    "foi_page_url": "https://www.galwaycity.ie/services/your-council/your-council-services/freedom-of-information-foi-act-2014",
+    "disclosure_page_url": "https://www.galwaycity.ie/services/your-council/your-council-services/freedom-of-information-foi-act-2014",
+    "source_method": "manual",
+    "overridden": true
+  },
+  {
+    "public_body_id": 1422,
+    "name": "Institute of Public Administration",
+    "foi_page_url": "https://www.ipa.ie/freedom-of-information/",
+    "disclosure_page_url": "https://www.ipa.ie/foi-disclosure-log/",
+    "source_method": "manual",
+    "overridden": true
   }
 ]

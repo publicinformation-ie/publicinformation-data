@@ -1,7 +1,7 @@
 {
   "metadata": {
     "step": "check_foi_pages",
-    "completed_at": "2026-11-12T12:28:32.193809+00:00"
+    "completed_at": "2026-12-29T09:01:50.825797+00:00"
   },
   "results": [
     {
@@ -360,16 +360,6 @@
       "checked_at": "2026-07-03T09:59:14.819904+00:00"
     },
     {
-      "public_body_id": 1227,
-      "name": "Donegal County Council",
-      "official_website_url": "https://www.donegalcoco.ie/",
-      "foi_page_url": "https://eur04.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.donegalcoco.ie%2Fen%2Fservices%2Froads%2Freport-it%2Fpublic-lighting%2F%23&data=05%7C02%7Cpearley%40donegalcoco.ie%7C60080161b77b4005645a08dd1443dae5%7C0f6dd92f401a42d4acd99578b5b96c42%7C0%7C0%7C638689003859112106%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=T6Oo6q0NXxU0dp2VmgZgYSlsXFemNjhRsdR8PtTEDmQ%3D&reserved=0",
-      "source_method": "crawl",
-      "is_reachable": true,
-      "http_status": 200,
-      "checked_at": "2026-07-03T09:59:15.284189+00:00"
-    },
-    {
       "public_body_id": 1235,
       "name": "Dublin City Council",
       "official_website_url": "https://www.dublincity.ie/",
@@ -599,16 +589,6 @@
       "is_reachable": true,
       "http_status": 200,
       "checked_at": "2026-07-03T09:59:28.227325+00:00"
-    },
-    {
-      "public_body_id": 1422,
-      "name": "Institute of Public Administration",
-      "official_website_url": "https://www.ipa.ie/",
-      "foi_page_url": "https://eur02.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.transportforireland.ie%2Fplan-a-journey%2F&data=05%7C02%7CCTarleton%40ipa.ie%7C9e572f51ce3c41a915fd08deb105643a%7C1676e523fbb642ff84b98db5dc1f0c85%7C0%7C0%7C639142833890318618%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=v6%2Fo3MLFR31grC3wEMjZktonX5bHCO470to0iTrRQgI%3D&reserved=0",
-      "source_method": "crawl",
-      "is_reachable": true,
-      "http_status": 200,
-      "checked_at": "2026-07-03T09:59:32.062745+00:00"
     },
     {
       "public_body_id": 1433,
@@ -1491,16 +1471,6 @@
       "checked_at": "2026-07-03T10:00:40.348855+00:00"
     },
     {
-      "public_body_id": 1340,
-      "name": "Galway City Council",
-      "official_website_url": "www.galwaycity.ie",
-      "foi_page_url": "https://www.galwaycity.ie/services/your-council/your-council-services/freedom-of-information-foi-act-2014",
-      "source_method": "apify",
-      "is_reachable": true,
-      "http_status": 200,
-      "checked_at": "2026-07-03T10:00:40.643704+00:00"
-    },
-    {
       "public_body_id": 1392,
       "name": "Health Products Regulatory Authority (HPRA)",
       "official_website_url": "www.hpra.ie",
@@ -2300,6 +2270,39 @@
       "is_reachable": false,
       "http_status": null,
       "checked_at": "2026-11-12T12:28:32.191004+00:00"
+    },
+    {
+      "public_body_id": 1227,
+      "name": "Donegal County Council",
+      "official_website_url": "https://www.donegalcoco.ie/",
+      "foi_page_url": "https://www.donegalcoco.ie/en/services/corporate/freedom-of-information",
+      "source_method": "manual",
+      "overridden": true,
+      "is_reachable": true,
+      "http_status": 200,
+      "checked_at": "2026-12-29T09:01:48.496819+00:00"
+    },
+    {
+      "public_body_id": 1340,
+      "name": "Galway City Council",
+      "official_website_url": "https://www.galwaycity.ie/",
+      "foi_page_url": "https://www.galwaycity.ie/services/your-council/your-council-services/freedom-of-information-foi-act-2014",
+      "source_method": "manual",
+      "overridden": true,
+      "is_reachable": true,
+      "http_status": 200,
+      "checked_at": "2026-12-29T09:01:49.596441+00:00"
+    },
+    {
+      "public_body_id": 1422,
+      "name": "Institute of Public Administration",
+      "official_website_url": "https://www.ipa.ie/",
+      "foi_page_url": "https://www.ipa.ie/freedom-of-information/",
+      "source_method": "manual",
+      "overridden": true,
+      "is_reachable": true,
+      "http_status": 200,
+      "checked_at": "2026-12-29T09:01:50.825370+00:00"
     }
   ]
 }
