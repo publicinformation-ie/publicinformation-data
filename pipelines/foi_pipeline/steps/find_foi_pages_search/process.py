@@ -96,32 +96,47 @@ def _log(step_dir, error_type, message, context):
     })
 
 
-def _drop_off_site_results(step_dir, writer):
+def current_sites(bodies, validated) -> dict:
+    """public_body_id -> the website the body has now: a hand-set one in
+    validate_websites, else the body list's, else the validated one."""
+    sites = {}
+    for records in (validated, bodies, [r for r in validated if r.get("overridden")]):
+        for r in records:
+            if r.get("official_website_url"):
+                sites[r["public_body_id"]] = r["official_website_url"]
+    return sites
+
+
+def _drop_off_site_results(step_dir, writer, sites):
     """Remove search results cached before results had to be on the body's own
     site. Their bodies are searched again if the crawl still finds nothing."""
     for r in list(writer.results):
         if r.get("source_method") != "apify" or r.get("overridden"):
             continue
-        site = r.get("official_website_url") or ""
+        current = sites.get(r["public_body_id"])
+        site = current or r.get("official_website_url") or ""
         if "://" not in site:
             site = f"https://{site}"
         if _on_own_site(r["foi_page_url"], site):
+            if current:
+                r["official_website_url"] = current
             continue
         writer.results.remove(r)
         writer.processed_keys.discard(r["public_body_id"])
         _log(step_dir, "OffHostResult",
              f"Cached search result is not on the body's own site: {r['foi_page_url']}",
              {"public_body_id": r["public_body_id"], "name": r.get("name", ""),
-              "website_url": r.get("official_website_url"), "foi_page_url": r["foi_page_url"]})
+              "website_url": site, "foi_page_url": r["foi_page_url"]})
 
 
-def process(input_data, step_dir, writer, crawl_errors=None, verbose=False):
+def process(input_data, step_dir, writer, crawl_errors=None, verbose=False,
+            current_sites=None):
     if crawl_errors is None:
         crawl_errors = []
 
     errors_path = Path(step_dir) / "errors.json"
     write_json(errors_path, [])
-    _drop_off_site_results(step_dir, writer)
+    _drop_off_site_results(step_dir, writer, current_sites or {})
 
     for body in input_data.get("results", []):
         body_id = body["public_body_id"]
@@ -206,7 +221,16 @@ def main():
     if writer.processed_keys:
         print(f"Resuming: {len(writer.processed_keys)} already done, skipping...")
 
-    process(input_data, step_dir, writer, crawl_errors=crawl_errors, verbose=args.verbose)
+    def read_records(step, key):
+        path = step_dir.parent / step / "output.json"
+        return read_json(path).get(key, []) if path.exists() else []
+
+    sites = current_sites(
+        read_records("find_public_bodies_subject_to_foi", "public_bodies"),
+        read_records("validate_websites", "results"))
+
+    process(input_data, step_dir, writer, crawl_errors=crawl_errors, verbose=args.verbose,
+            current_sites=sites)
     count = writer.finalize()
     write_status(step_dir, count)
     print(f"Wrote {count} records to {output_path}")

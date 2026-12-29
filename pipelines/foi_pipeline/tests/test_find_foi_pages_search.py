@@ -242,3 +242,45 @@ def test_cached_off_host_search_result_is_dropped(tmp_path, monkeypatch, make_wr
     assert writer.results == []
     errors = json.loads((tmp_path / "errors.json").read_text())
     assert errors[0]["error_type"] == "OffHostResult"
+
+
+def _cached_run(tmp_path, monkeypatch, make_writer, cached, current_sites):
+    write_json(tmp_path / "output.json", {"results": [cached]})
+    monkeypatch.setattr("steps.find_foi_pages_search.process.batch_search",
+                        lambda q, api_token=None: {})
+    writer = make_writer(STEP, force=False)
+    process({"results": []}, tmp_path, writer, crawl_errors=[], current_sites=current_sites)
+    writer.finalize()
+    return writer.results
+
+
+AUDIT = {"public_body_id": 1157, "name": "C&AG", "official_website_url": "www.cao.ie",
+         "foi_page_url": "https://www.audit.gov.ie/en/foi/", "source_method": "apify"}
+
+
+def test_cached_result_is_judged_against_the_current_website(tmp_path, monkeypatch, make_writer):
+    got = _cached_run(tmp_path, monkeypatch, make_writer, AUDIT, {1157: "https://audit.gov.ie"})
+    assert [r["official_website_url"] for r in got] == ["https://audit.gov.ie"]
+
+
+def test_cached_result_off_the_current_website_is_dropped(tmp_path, monkeypatch, make_writer):
+    cached = {**AUDIT, "official_website_url": "https://audit.gov.ie"}
+    assert _cached_run(tmp_path, monkeypatch, make_writer, cached, {1157: "https://new.ie/"}) == []
+
+
+@pytest.mark.parametrize("sites", [{}, {1157: None}])
+def test_cached_website_is_the_fallback(sites, tmp_path, monkeypatch, make_writer):
+    cached = {**AUDIT, "official_website_url": "audit.gov.ie"}
+    assert _cached_run(tmp_path, monkeypatch, make_writer, cached, sites) == [cached]
+
+
+def test_current_sites_prefers_manual_then_body_list_then_validated():
+    from steps.find_foi_pages_search.process import current_sites
+    validated = [{"public_body_id": 1, "official_website_url": "https://old.ie/"},
+                 {"public_body_id": 2, "official_website_url": "https://manual.ie/", "overridden": True},
+                 {"public_body_id": 3, "official_website_url": "https://only.ie/"}]
+    bodies = [{"public_body_id": 1, "official_website_url": "https://new.ie/"},
+              {"public_body_id": 2, "official_website_url": "https://listed.ie/"},
+              {"public_body_id": 3, "official_website_url": None}]
+    assert current_sites(bodies, validated) == {
+        1: "https://new.ie/", 2: "https://manual.ie/", 3: "https://only.ie/"}
