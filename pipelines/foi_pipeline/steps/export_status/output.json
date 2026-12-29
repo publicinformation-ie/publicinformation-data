@@ -1,7 +1,7 @@
 {
   "metadata": {
     "step": "export_status",
-    "completed_at": "2026-12-29T09:02:02.947036+00:00"
+    "completed_at": "2026-12-29T09:23:18.931963+00:00"
   },
   "public_bodies": [
     {
@@ -3596,14 +3596,14 @@
         },
         "disclosure_files": {
           "total": 1,
-          "valid": 0,
+          "valid": 1,
           "failed": 0,
           "status": "success"
         },
         "foi_requests": {
-          "valid": 0,
+          "valid": 3,
           "errors": 0,
-          "status": "failed"
+          "status": "success"
         }
       },
       "public_body_name": "Institute of Public Administration",

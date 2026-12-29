@@ -167,6 +167,8 @@ class Tree:
         config = json.loads((self.pipeline / "pipeline.json").read_text())["steps"]
         for step in config[config.index("transform_disclosure_files"):]:
             (self.steps / step / "output.json").unlink(missing_ok=True)
+        # Real manual records would join the fixture rows
+        (self.steps / "transform_disclosure_files" / "override.json").unlink(missing_ok=True)
         (self.steps / "find_disclosure_files" / "html_logs.json").write_text(
             json.dumps({str(k): v for k, v in ENTRIES.items()}))
         cache = self.steps / "verify_disclosure_files" / "cache"

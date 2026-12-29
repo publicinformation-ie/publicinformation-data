@@ -1225989,6 +1225989,42 @@
       "withheld_decision_keys": [
         "ref:foi_2025_024"
       ]
+    },
+    {
+      "public_body_id": 1422,
+      "name": "Institute of Public Administration",
+      "disclosure_page_url": "https://www.ipa.ie/foi-disclosure-log/",
+      "file_url": "https://www.ipa.ie/app/uploads/2025/07/Disclosure-log-2025.pdf",
+      "file_type": "pdf",
+      "sheet_name": "page 1",
+      "rows": [
+        [
+          "Ref",
+          "Description",
+          "Category of requester",
+          "Outcome"
+        ],
+        [
+          "P001/2025",
+          "Details relating to all funding provided to date for courses for the former NSAI and OPW chairman, [name removed]\nAll correspondence between the IPA and department of public expenditure relating to the procurement of new office space from 2022 to date",
+          "Journalist",
+          "Refused"
+        ],
+        [
+          "P002/2025",
+          "the names of training modules / courses developed or procured by the Data Protection Commissioner and the dates they were uploaded onto the OneLearning Data Protection Commissioner sub-domain between the dates of 1 January 2022 until 26 March 2025.",
+          "Individual",
+          "Granted"
+        ],
+        [
+          "P003/2025",
+          "1. All papers, documents and records relating to the decision not to publish Ireland – A Directory 2025;\n1. Management accounts covering the publication of Ireland – A Directory for the years a. 2019; b. 2020; c. 2023; d. 2024.",
+          "Individual",
+          "Granted"
+        ]
+      ],
+      "source_method": "manual",
+      "overridden": true
     }
   ]
 }
