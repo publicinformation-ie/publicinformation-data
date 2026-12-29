@@ -4,6 +4,15 @@ All notable changes to the Public Bodies dataset will be documented in this file
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
+## [motions 3.1.0] - 2026-12-29 (Westmeath repeated motions)
+
+Content change. `owl:versionInfo` stays 3.1.0: no schema change.
+
+### Fixed
+- Seven Westmeath council motions were published twice, once from the signed and once from the unsigned copy of the same minutes. The copies from the signed files are removed (54,169 -> 54,162): `westmeath/2026-06-29/m017`, `m018`, `m019`, `m020` (they repeat `m004` to `m007`) and `westmeath/2026-07-27/m020`, `m025`, `m028` (they repeat `m001`, `m014` and `m018`). The removed ids are not used again.
+
+Westmeath 2026 is not complete: none of the Mullingar-Kinnegad district minutes, only September to November for Athlone-Moate, and not the annual, special or budget council meetings.
+
 ## [motions 3.1.0] - 2026-12-29 (Offaly 2026 minutes)
 
 Content change. `owl:versionInfo` stays 3.1.0: no schema change.

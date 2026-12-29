@@ -1,5 +1,5 @@
 {
-  "total_motions": 54169,
+  "total_motions": 54162,
   "total_bodies": 27,
   "total_municipal_districts": 22,
   "files": [
@@ -200,8 +200,8 @@
       "public_body": "https://data.publicinformation.ie/body/westmeath-county-council",
       "path": "bodies/westmeath-county-council.csv",
       "url": "https://data.publicinformation.ie/latest/motions/bodies/westmeath-county-council.csv",
-      "row_count": 1082,
-      "sha256": "1ac15fd4756bd97020689dbd3c1c5f193825c106bb1dc273c5e1d83472a79fc0"
+      "row_count": 1075,
+      "sha256": "2417c09e78c9c8dc3ef3aded1691d1cf9ff319bdb932bb4bd589f81b3bc1436c"
     },
     {
       "kind": "body",

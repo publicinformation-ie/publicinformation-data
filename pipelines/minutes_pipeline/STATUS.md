@@ -1,7 +1,7 @@
 # Minutes Pipeline — Coverage Status and Gap Register
 
 **Last updated:** 2026-12-29
-**Published dataset:** 54,169 motions, 27 of 31 local authorities (`public/latest/motions/manifest.json`)
+**Published dataset:** 54,162 motions, 27 of 31 local authorities (`public/latest/motions/manifest.json`)
 
 This document is the single register of where minutes/motions coverage is incomplete.
 It is the foundation for a series of OpenSpec changes (proposed breakdown in
@@ -55,7 +55,7 @@ meeting calendars is part of the archive-discovery work (GAP-12/13).
 | South Dublin | 2,936 | 2006-12-11 – 2026-10-12 | Covered, minus 34 dead early files (GAP-09) |
 | Tipperary | 2,009 | 2015-02-12 – 2026-09-14 | Covered |
 | Waterford | 1,086 | 2019-01-10 – 2026-09-10 | Covered |
-| Westmeath | 1,082 | 2016-01-25 – 2026-11-30 | Covered (2022 dip: 15 motions) |
+| Westmeath | 1,075 | 2016-01-25 – 2026-11-30 | **2026 incomplete**: no Mullingar-Kinnegad minutes, Athlone-Moate September–November only, three full council meetings missing (GAP-18); 2022 dip: 15 motions |
 | Wexford | 3,726 | 2008-01-14 – 2026-10-12 | Covered |
 | Wicklow | 1,603 | 2019-11-04 – 2026-07-06 | Published, collection blocked; no 2020 (GAP-06) |
 
@@ -309,6 +309,39 @@ meeting (50 extracted, 29 published), Carlow district 29 January 2026 (Community
 plan 2026) and Carlow full council 9 February 2026 (training and conference approvals).
 Other bodies were not checked. The fix needs a rule that separates a real repeat from a
 second decision, and wording that says what each decision was about.
+
+### GAP-18 Westmeath 2026 — posted minutes not collected, blocked by robots.txt
+
+The council's `robots.txt` disallows `/en/media`, where its minutes PDFs are (read
+29 December 2026). No minutes were downloaded for this review. The collector already holds
+files from that path, and the published Westmeath motions come from them. **Whether to keep
+using and publishing them, or to collect more, is a decision for the maintainer.**
+
+The council listed 39 meetings for 2026. It listed no August meetings. 13 have published
+motions: the monthly council meetings from January to November (10) and Athlone-Moate on
+7 September, 5 October and 2 November.
+
+Minutes posted but not collected (22):
+
+- Full council: 29 June (annual), 25 November (special), 30 November (budget).
+- Athlone-Moate: 12 January, 9 February, 2 March, 13 April, 11 May, 8 June (two meetings),
+  6 July.
+- Mullingar-Kinnegad: every meeting from January to November: 12 January, 9 February,
+  9 March, 13 April, 11 May, 8 June (two meetings), 13 July, 14 September, 12 October,
+  9 November.
+
+Minutes not posted (4): Athlone-Moate 14 September (special) and 7 December,
+Mullingar-Kinnegad 7 December, full council 14 December.
+
+Collector limit: the `walk.file_text` filter for Westmeath in
+`steps/find_meeting_minutes_pages/override.json` rejects links marked `MKMD`, `MDMK` or
+`MDAM`, and links that do not say "monthly meeting". A new run would not pick up those
+files. The config is unchanged.
+
+The signed copies of the 29 June and 27 July council minutes are held back
+(`steps/export_motions/held_back.json`): the seven motions published from them repeated
+motions from the unsigned copies. The other 2026 meetings each have motions from one file
+only.
 
 ## 4. GAP-15 Held motions queue — extracted but deliberately unpublished
 

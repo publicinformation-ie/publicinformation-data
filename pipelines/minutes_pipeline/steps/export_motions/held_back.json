@@ -57,6 +57,21 @@
     "https://laois.ie/sites/default/files/2026-04/Minutes%20Portlaoise%20MD%20March%202026.pdf": {
       "name": "Laois: Portlaoise MD minutes uploaded as March 2026",
       "reason": "the file holds the meeting of 19 March 2025: the council uploaded the wrong year, so it must not be published as 2026; held back 2026-12-29"
+    },
+    "https://www.westmeathcoco.ie/en/media/SignedMinutesJuneMonthlyMeeting.pdf": {
+      "reason": "Signed copy of the Westmeath 29 June 2026 minutes. Its motions that were published repeat motions published from the unsigned copy (MinutesMonthlyMeeting…2026.pdf), which stay."
+    },
+    "https://www.westmeathcoco.ie/en/media/SignedMinutesJulyMonthlyMeeting.pdf": {
+      "reason": "Signed copy of the Westmeath 27 July 2026 minutes. Its motions that were published repeat motions published from the unsigned copy (MinutesMonthlyMeeting…2026.pdf), which stay."
     }
+  },
+  "retired_motion_ids": {
+    "westmeath/2026-06-29/m017": "Repeated westmeath/2026-06-29/m004. Removed 29 December 2026.",
+    "westmeath/2026-06-29/m018": "Repeated westmeath/2026-06-29/m005. Removed 29 December 2026.",
+    "westmeath/2026-06-29/m019": "Repeated westmeath/2026-06-29/m006. Removed 29 December 2026.",
+    "westmeath/2026-06-29/m020": "Repeated westmeath/2026-06-29/m007. Removed 29 December 2026.",
+    "westmeath/2026-07-27/m020": "Repeated westmeath/2026-07-27/m001. Removed 29 December 2026.",
+    "westmeath/2026-07-27/m025": "Repeated westmeath/2026-07-27/m014. Removed 29 December 2026.",
+    "westmeath/2026-07-27/m028": "Repeated westmeath/2026-07-27/m018. Removed 29 December 2026."
   }
 }

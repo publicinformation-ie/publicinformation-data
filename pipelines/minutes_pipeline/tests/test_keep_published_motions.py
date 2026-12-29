@@ -104,6 +104,13 @@ def test_held_back_file_is_not_added_and_cannot_block_the_real_minutes():
     assert meta["left_out"] == {"HeldBack": 1}
 
 
+def test_retired_id_is_not_used_again():
+    published = [motion(1)]
+    new = motion(1, url="https://x.ie/b.pdf", text="That a footpath be built at the school")
+    records, _, _ = keep_published(published, [new], {}, [], ({}, {}), ["kerry/2024-07-08/m004"])
+    assert records[-1]["motion_id"] == "kerry/2024-07-08/m005"
+
+
 def test_similar_needs_more_than_seventy_percent_overlap():
     assert similar({"a", "b", "c", "d"}, {"a", "b", "c", "d"})
     assert not similar({"a", "b", "c", "d"}, {"a", "b", "x", "y"})
