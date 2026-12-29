@@ -27,7 +27,7 @@ meeting calendars is part of the archive-discovery work (GAP-12/13).
 
 | Authority | Motions | Published range | Verdict |
 |---|---:|---|---|
-| Carlow | 183 | 2026-01-12 – 2026-11-18 | 2026 only; every 2026 minutes file found is published, some motions held, some meetings have no posted minutes (GAP-12, GAP-15) |
+| Carlow | 182 | 2026-01-12 – 2026-11-18 | 2026 only; every 2026 minutes file found is published, some motions held, some meetings have no posted minutes (GAP-12, GAP-15) |
 | Cavan | 548 | 2016-02-29 – 2026-06-08 | Sparse 2016–2023, then full (GAP-13) |
 | Clare | 1,171 | 2023-01-09 – 2026-10-12 | Shallow — from 2023 (GAP-12) |
 | Cork City | 7,277 | 2014-01-13 – 2026-10-12 | Covered |
@@ -209,16 +209,18 @@ district 2 December. Not confirmed as held: Muinebheag special 27 April; a budge
 of an unnamed body 27 October; Carlow district October and November; Tullow 19 November;
 full council 14 December (agenda posted).
 
-*Laois.* Twelve files (January to March 2026, full council and all three districts) are on
-the council's website and are not collected. `laois.ie/robots.txt` disallows `/*?*` (so
+*Laois.* Twelve files (January to March 2026, full council and all three districts) were
+posted and are not collected. Ten were seen on the council's list on 2026-12-29. Two
+(Graiguecullen-Portarlington 17 February, full council 23 February) were found only
+through web search, and whether they are still online was not checked. `laois.ie/robots.txt` disallows `/*?*` (so
 the later pages) for every crawler, and disallows AI agents, Claude included, from the whole
 site. Do not add a `walk` for Laois or fetch it with an AI agent unless the council
 agrees. The route is a manual download by the maintainer. The collector does not read
 robots.txt, so whether it should fetch `laois.ie/meetings` at all needs a decision.
 No minutes were listed on the first page on 2026-12-29 for: Portlaoise 17 June ordinary meeting (the council's
 link holds the annual meeting's file) and 21 October; the three districts in November and
-December; full council 14 December. It is not confirmed that Borris-in-Ossory-Mountmellick
-met in December.
+December; full council 14 December. Not confirmed as held: Borris-in-Ossory-Mountmellick in
+December, and a Portlaoise budget meeting scheduled for 21 October.
 
 ### GAP-13 Sparse early years — verify against meeting calendars
 
@@ -280,7 +282,7 @@ From the 2026-12-14 downstream run:
   GAP-01); 11 Wicklow transcript files (190 canonical motions) duplicating meetings
   whose official minutes are published.
 
-From the 2026-12-29 Carlow run, 14 motions are left out of `public/motions/carlow.json`
+From the 2026-12-29 Carlow run, 15 motions are left out of `public/motions/carlow.json`
 because their text is only procedure, or does not name the decision. Their files are now
 published, so `keep_published_motions` will not add them and does not list them; this
 table is the record. To release one, add it to `public/motions/carlow.json` with reviewed
@@ -298,13 +300,18 @@ text and the id below. The subject column is what the minutes show around the mo
 | `carlow/muinebheag/2026-01-28/m005` | Follows the Roads service plan; motion not stated |
 | `carlow/carlow/2026-01-29/m002` | Section 183 disposal, 8 Castle Hill |
 | `carlow/carlow/2026-01-29/m003` | Section 183 lease, O'Brien Road |
+| `carlow/carlow/2026-02-26/m002` | Economic Development service plan 2026; the text says only "The Annual Service Plan 2026" |
 | `carlow/carlow/2026-03-26/m002` | Section 183 disposal, 9 Brown Street |
 | `carlow/carlow/2026-03-26/m003` | Pride of Place grants 2026 |
 | `carlow/carlow/2026-03-26/m004` | Follows the Mobility Hubs Part 8 update; motion not stated |
 | `carlow/carlow/2026-03-26/m005` | Follows the Stapletstown Road properties update; motion not stated |
 
 Not extracted: an amendment by Cllr Andy Gladney, with no seconder, at Muinebheag on
-28 January 2026 (St. Patrick's Day Parade allocation). Already published and needing a
+28 January 2026 (St. Patrick's Day Parade allocation). Correctly not published: the notice
+of motion by Cllr B. Ward on women and girls in Afghanistan, full council 9 March 2026
+(item 6.4), which was not heard because the councillor was absent. The three held district
+Section 183 items are notices of matters that go to the full council for approval; released
+text must say so. Already published and needing a
 correction: `carlow/muinebheag/2026-10-28/m003` and `m004`, whose text is only the
 proposer and seconder lines (`m004` follows the Section 183 item on lands at McGrath Hall).
 
