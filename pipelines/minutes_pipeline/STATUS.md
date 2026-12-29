@@ -37,7 +37,7 @@ meeting calendars is part of the archive-discovery work (GAP-12/13).
 | Dún Laoghaire‑Rathdown | 0 | — | **Absent** — SharePoint, needs download (GAP-02) |
 | Fingal | 0 | — | **Absent** — page found, zero files (GAP-03) |
 | Galway City | 1,865 | 2014-04-28 – 2026-10-12 | **2022 missing**; 2023–24 thin (GAP-07) |
-| Galway County | 133 | 2026-01-12 – 2026-10-19 | Shallow — 2026 only (GAP-12) |
+| Galway County | 153 | 2026-01-12 – 2026-11-23 | **2026 incomplete**: nothing for four of five districts, nothing for Loughrea after 13 April (GAP-20); shallow — 2026 only (GAP-12) |
 | Kerry | 2,717 | 2022-01-17 – 2026-10-19 | Shallow — from 2022 (GAP-12) |
 | Kildare | 1,951 | 2019-01-28 – 2025-12-15 | **Stale** — no 2026 (GAP-10) |
 | Kilkenny | 1,169 | 2014-01-20 – 2026-10-19 | **2015 & 2017 missing** (GAP-08) |
@@ -370,6 +370,29 @@ districts.
 The 27 November budget meeting was held back until 29 December 2026 by a false date
 conflict (the "2027" in the file name is the budget year). Its date is now set in
 `resolve_meeting_date/override.json`.
+
+### GAP-20 Galway County 2026 — not collected, blocked by robots.txt
+
+`galway.ie`'s `robots.txt` disallows `ClaudeBot`, `anthropic-ai` and `Claude-Web` from the
+whole site (read 29 December 2026; `Claude-User` is not named). Nothing else was fetched,
+and no page listing minutes was inspected.
+
+The council's full meeting minutes name five municipal districts: Athenry-Oranmore,
+Ballinasloe, Conamara, Loughrea and Tuam.
+
+Published for 2026:
+
+- Full council: 27 April, 25 May, 19 June (annual), 22 June, 27 July, 28 September,
+  19 October, 23 November.
+- Loughrea: 12 January, 9 February, 9 March, 31 March (special), 13 April.
+- Strategic Policy Committees: 26 March, 23 April, 28 May, 15 June, 17 June, 9 September,
+  16 September.
+
+Not held: nothing for the Athenry-Oranmore, Ballinasloe, Conamara or Tuam districts, and
+nothing for Loughrea after 13 April. Full council meetings known from held minutes but not
+held: the January meeting (date not known here) and 23 March. The budget meeting of
+27 November and the meeting of 14 December are not confirmed as held. Whether any of these
+minutes are posted is unknown.
 
 ## 4. GAP-15 Held motions queue — extracted but deliberately unpublished
 
