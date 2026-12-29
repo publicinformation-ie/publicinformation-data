@@ -9,7 +9,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 Content change. `owl:versionInfo` stays 3.1.0: no schema change.
 
 ### Added
-- 74 motions from 21 Offaly County Council minutes files not published before (54,095 -> 54,169): full council 20 July and 16 November 2026, Birr and Tullamore municipal districts January to June 2026, and Edenderry municipal district June (annual meeting) to November 2026. No published motion is changed or removed. 5 more motions from these files are held for review, because their text does not say what was decided. Their numbers are left unused, so some meetings have gaps in the `motion_id` sequence.
+- 74 motions from 21 Offaly County Council minutes files not published before (54,095 -> 54,169): full council 20 July and 16 November 2026, Birr and Tullamore municipal districts January to June 2026, and Edenderry municipal district June (annual meeting) to November 2026. No published motion is changed or removed. 9 more motions from these files are held for review: the text does not say what was decided, or it repeats another motion. Their numbers are left unused, so some meetings have gaps in the `motion_id` sequence.
 
 Offaly 2026 is not complete: no Birr minutes after 8 June and no Tullamore minutes after 11 June were listed on 29 December 2026, and the minutes of the full council meeting of 14 December and the Edenderry meeting of 9 December were not posted.
 
