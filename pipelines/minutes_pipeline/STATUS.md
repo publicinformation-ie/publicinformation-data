@@ -1,7 +1,7 @@
 # Minutes Pipeline — Coverage Status and Gap Register
 
 **Last updated:** 2026-12-29
-**Published dataset:** 54,166 motions, 27 of 31 local authorities (`public/latest/motions/manifest.json`)
+**Published dataset:** 54,162 motions, 27 of 31 local authorities (`public/latest/motions/manifest.json`)
 
 This document is the single register of where minutes/motions coverage is incomplete.
 It is the foundation for a series of OpenSpec changes (proposed breakdown in
@@ -49,7 +49,7 @@ meeting calendars is part of the archive-discovery work (GAP-12/13).
 | Mayo | 3,163 | 2013-09-09 – 2026-11-09 | Covered (early years sparse) |
 | Meath | 5,272 | 2009-01-12 – 2026-11-23 | Covered |
 | Monaghan | 443 | 2025-01-06 – 2026-07-20 | Published, collection blocked (GAP-05) |
-| Offaly | 506 | 2017-06-19 – 2026-11-16 | **2026 incomplete**: no Birr or Tullamore minutes posted after June; some motions held (GAP-15); spelling variants of names unlinked (GAP-12); sparse 2017–2023 (GAP-13) |
+| Offaly | 502 | 2017-06-19 – 2026-11-16 | **2026 incomplete**: no Birr or Tullamore minutes posted after June; some motions held (GAP-15); spelling variants of names unlinked (GAP-12); sparse 2017–2023 (GAP-13) |
 | Roscommon | 219 | 2025-04-28 – 2026-10-19 | Shallow — from 2025 (GAP-12) |
 | Sligo | 11,593 | 2002-01-14 – 2026-11-16 | Covered — deepest archive |
 | South Dublin | 2,936 | 2006-12-11 – 2026-10-12 | Covered, minus 34 dead early files (GAP-09) |
@@ -257,8 +257,18 @@ Thursday 19 March, and the Edenderry annual meeting heading says Thursday for We
 10 June. The Tullamore June minutes adopt minutes of "7 June 2026", apparently 7 May;
 the motion text keeps the council's words.
 
-One proposal was not extracted: the suspension of Standing Orders for a minute's silence
-at Tullamore on 7 May (proposed by Cllr O. Bryant, seconded by Cllr N. Feighery).
+Two proposals were found that were not extracted (the minutes were not checked line by line
+for others):
+
+- Tullamore, 7 May: the suspension of Standing Orders for a minute's silence (proposed by
+  Cllr O. Bryant, seconded by Cllr N. Feighery).
+- Tullamore annual meeting, 11 June: Cllr N. Feighery was proposed for Leas-Chathaoirleach
+  by Cllr D. Harvey and seconded by Cllr S. O'Brien, and declined the position.
+
+**Caution for `offaly/2026-07-20/m002`** (Ballincor Wind Farm): the motion text says the
+members adopted the Chief Executive's Report, then names a "10 year planning permission".
+It reads like support for permission. It is not: the report recommended that permission be
+refused, and the minutes say the members supported that recommendation.
 
 Names: the district and new council minutes mostly give initials or surnames, which are
 left as written and have no councillor id (as in earlier Offaly motions such as
@@ -405,7 +415,7 @@ the same way as the Carlow ones.
 | `laois/2026-03-30/m006` | Text does not name the decision: policy for Motorhome Aires |
 | `laois/2026-03-30/m008` | Text does not name the decision: training and conferences |
 
-From the 2026-12-29 Offaly run, 5 motions are left out of `public/motions/offaly.json`, in
+From the 2026-12-29 Offaly run and its review, 9 motions are left out of `public/motions/offaly.json`, in
 the same way. Some earlier Offaly Edenderry motions already published have the same
 "the following details were accepted:" wording (January to June 2026 and 2025), so grant
 approvals are counted for those months and not for July to November.
@@ -417,6 +427,10 @@ approvals are counted for those months and not for July to November.
 | `offaly/edenderry/2026-09-09/m002` | "the following details were accepted:": three GMA applications (Cllr Quinn, Cllr Cribbin) |
 | `offaly/edenderry/2026-10-13/m002` | "the following details were accepted:": one GMA application (Cllr McDonnell, Cllr Quinn) |
 | `offaly/edenderry/2026-11-11/m002` | "the following details were accepted:": eleven GMA applications (Cllr Murray Smale, Cllr Cribbin) |
+| `offaly/2026-07-20/m011` | The same decision as `m012`: the resolution put by the Cathaoirleach, then one proposal (Cllr Ormond, seconded Cllr S. Murray) and one roll call |
+| `offaly/tullamore/2026-04-09/m001` | Text ends at "the following minutes were adopted:" with no list |
+| `offaly/tullamore/2026-06-11/m002` | "Cllr. D. Harvey was nominated and agreed": does not say for what |
+| `offaly/tullamore/2026-06-11/m003` | "Cllr. A. Masterson was nominated and agreed": does not say for what |
 
 The same run set five motions from `carried` to `not_recorded` before first publication,
 because the minutes record a proposer and seconder but no outcome:
