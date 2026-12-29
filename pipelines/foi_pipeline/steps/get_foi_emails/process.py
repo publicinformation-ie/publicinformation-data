@@ -31,6 +31,25 @@ _BLOCK_TAGS = (
 )
 
 
+_CF_LINK = "/cdn-cgi/l/email-protection#"
+_HEX_BYTES = re.compile(r"(?:[0-9a-fA-F]{2}){2,}")
+
+
+def _decode_cfemail(encoded):
+    """Decode a Cloudflare-obfuscated address (browsers show it as plain text):
+    hex bytes, the first being the XOR key for the rest. None unless the value
+    is well-formed and decodes to exactly one address."""
+    if not _HEX_BYTES.fullmatch(encoded):
+        return None
+    key, *data = bytes.fromhex(encoded)
+    try:
+        addr = bytes(b ^ key for b in data).decode("utf-8")
+    except UnicodeDecodeError:
+        return None
+    addr = addr.split("?")[0]
+    return addr.lower() if EMAIL_PATTERN.fullmatch(addr) else None
+
+
 def extract_emails(html):
     soup = BeautifulSoup(html, "html.parser")
     emails = set()
@@ -40,6 +59,11 @@ def extract_emails(html):
             addr = href[7:].split("?")[0].strip().lower()
             if addr:
                 emails.add(addr)
+        if _CF_LINK in href:
+            emails.add(_decode_cfemail(href.split(_CF_LINK, 1)[1]))
+    for element in soup.find_all(attrs={"data-cfemail": True}):
+        emails.add(_decode_cfemail(str(element["data-cfemail"])))
+    emails.discard(None)
     for tag in soup.find_all(_BLOCK_TAGS):
         tag.insert_before("\n")
         tag.insert_after("\n")
