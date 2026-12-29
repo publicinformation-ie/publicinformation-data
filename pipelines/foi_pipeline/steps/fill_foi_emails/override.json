@@ -152,5 +152,12 @@
     "foi_email": "support@irishmanuscripts.ie",
     "source_url": "https://www.irishmanuscripts.ie/contact-us/",
     "reason": "General enquiries address, the only shared address on its site; no FOI mailbox is published. Chosen by the owner."
+  },
+  {
+    "public_body_id": 1421,
+    "name": "Institute of Art, Design and Technology (IADT) Dun Laoghaire",
+    "foi_email": "foi@iadt.ie",
+    "source_url": "https://foi.gov.ie/foi_units/dun-laoghaire-institute-art-design-technology/",
+    "reason": "The FOI page's markup joins the word 'copied' to its general address, so the scraped value is unusable; foi.gov.ie lists an FOI mailbox."
   }
 ]

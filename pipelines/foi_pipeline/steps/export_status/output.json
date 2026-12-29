@@ -1,7 +1,7 @@
 {
   "metadata": {
     "step": "export_status",
-    "completed_at": "2026-12-29T09:23:18.931963+00:00"
+    "completed_at": "2026-12-29T10:24:50.421438+00:00"
   },
   "public_bodies": [
     {
@@ -13,7 +13,7 @@
         },
         "foi_page": {
           "url": null,
-          "status": "success"
+          "status": "not_attempted"
         },
         "foi_email": {
           "email": "foi@abilitywest.ie",
@@ -88,8 +88,9 @@
           "status": "success"
         },
         "foi_email": {
-          "email": null,
-          "status": "failed"
+          "email": "foi@cogg.ie",
+          "status": "success",
+          "source_url": "https://foi.gov.ie/foi_units/an-chomhairle-um-oideachas-g-g/"
         },
         "disclosures_page": {
           "url": "https://www.instagram.com/p/DZeqmPjDJan/",
@@ -124,7 +125,8 @@
         },
         "foi_email": {
           "email": "foi@pleanala.ie",
-          "status": "success"
+          "status": "success",
+          "source_url": "https://www.pleanala.ie/en-ie/freedom-of-information-(foi)"
         },
         "disclosures_page": {
           "url": "https://www.pleanala.ie/en-ie/freedom-of-information-(foi)/freedom-of-information-(foi)-disclosure-log",
@@ -160,7 +162,8 @@
         },
         "foi_email": {
           "email": "foi@garda.ie",
-          "status": "success"
+          "status": "success",
+          "source_url": "https://www.garda.ie/en/information-centre/freedom-of-information/"
         },
         "disclosures_page": {
           "url": "https://www.garda.ie/en/information-centre/freedom-of-information/",
@@ -229,8 +232,9 @@
           "status": "not_attempted"
         },
         "foi_email": {
-          "email": null,
-          "status": "not_attempted"
+          "email": "foi@ahbregulator.ie",
+          "status": "success",
+          "source_url": "https://foi.gov.ie/foi_units/approved-housing-bodies-regulatory-authority-ahbra/"
         },
         "disclosures_page": {
           "url": null,
@@ -265,7 +269,8 @@
         },
         "foi_email": {
           "email": "foi@atu.ie",
-          "status": "success"
+          "status": "success",
+          "source_url": "https://www.atu.ie/freedom-of-information"
         },
         "disclosures_page": {
           "url": "https://www.atu.ie/freedom-of-information/freedom-of-information-disclosure-log/",
@@ -299,8 +304,10 @@
           "status": "not_attempted"
         },
         "foi_email": {
-          "email": null,
-          "status": "not_attempted"
+          "email": "Avista.FOI@avistaclg.ie",
+          "status": "success",
+          "source_url": "https://www.avista.ie/freedom-of-information",
+          "verified": true
         },
         "disclosures_page": {
           "url": null,
@@ -335,7 +342,8 @@
         },
         "foi_email": {
           "email": "foi@beaumont.ie",
-          "status": "success"
+          "status": "success",
+          "source_url": "https://www.beaumont.ie/pages/health-A-Z/freedom-information-accessing-your-data"
         },
         "disclosures_page": {
           "url": "https://www.beaumont.ie/pages/health-A-Z/freedom-information-accessing-your-data",
@@ -370,7 +378,8 @@
         },
         "foi_email": {
           "email": "foi@bordbia.ie",
-          "status": "success"
+          "status": "success",
+          "source_url": "https://www.bordbia.ie/about/governance/corporate-governance/foi-info/"
         },
         "disclosures_page": {
           "url": "https://www.bordbia.ie/about/governance/corporate-governance/foi-disclosure-log/",
@@ -440,8 +449,10 @@
           "status": "not_attempted"
         },
         "foi_email": {
-          "email": null,
-          "status": "not_attempted"
+          "email": "gina.magliocco@corlann.ie",
+          "status": "success",
+          "source_url": "https://corlann.ie/freedom-of-information/",
+          "verified": true
         },
         "disclosures_page": {
           "url": null,
@@ -476,7 +487,8 @@
         },
         "foi_email": {
           "email": "foi@cmetb.ie",
-          "status": "success"
+          "status": "success",
+          "source_url": "https://www.cmetb.ie/freedom-of-information/"
         },
         "disclosures_page": {
           "url": "https://www.cmetb.ie/freedom-of-information/",
@@ -511,7 +523,8 @@
         },
         "foi_email": {
           "email": "foioff@cavancoco.ie",
-          "status": "success"
+          "status": "success",
+          "source_url": "https://www.cavancoco.ie/services/corporate-governance/freedom-of-information/"
         },
         "disclosures_page": {
           "url": "https://www.cavancoco.ie/services/corporate-governance/freedom-of-information/foi-disclosure-logs/",
@@ -582,8 +595,9 @@
           "status": "not_attempted"
         },
         "foi_email": {
-          "email": null,
-          "status": "not_attempted"
+          "email": "foi@crc.ie",
+          "status": "success",
+          "source_url": "https://foi.gov.ie/foi_units/central-remedial-clinic/"
         },
         "disclosures_page": {
           "url": null,
@@ -618,7 +632,8 @@
         },
         "foi_email": {
           "email": "information@cso.ie",
-          "status": "success"
+          "status": "success",
+          "source_url": "https://www.cso.ie/en/freedomofinformation/"
         },
         "disclosures_page": {
           "url": "https://www.cso.ie/en/freedomofinformation/",
@@ -652,8 +667,9 @@
           "status": "success"
         },
         "foi_email": {
-          "email": null,
-          "status": "failed"
+          "email": "foi@charitiesregulator.ie",
+          "status": "success",
+          "source_url": "https://foi.gov.ie/foi_units/charities-regulatory-authority/"
         },
         "disclosures_page": {
           "url": "https://www.charitiesregulator.ie/en/freedom-of-information/foi-disclosure-log",
@@ -683,12 +699,13 @@
           "status": "success"
         },
         "foi_page": {
-          "url": null,
+          "url": "https://www.cheeverstown.ie/foi-cheeverstown",
           "status": "success"
         },
         "foi_email": {
           "email": "foi@cheeverstown.ie",
-          "status": "success"
+          "status": "success",
+          "source_url": "https://www.cheeverstown.ie/foi-cheeverstown"
         },
         "disclosures_page": {
           "url": "https://www.cheeverstown.ie/foi-cheeverstown",
@@ -722,8 +739,9 @@
           "status": "success"
         },
         "foi_email": {
-          "email": null,
-          "status": "failed"
+          "email": "foi@cbl.ie",
+          "status": "success",
+          "source_url": "https://foi.gov.ie/foi_units/chester-beatty-library-2/"
         },
         "disclosures_page": {
           "url": "https://chesterbeatty.ie/about/freedom-of-information/",
@@ -758,7 +776,8 @@
         },
         "foi_email": {
           "email": "cssofoirequest@csso.gov.ie",
-          "status": "success"
+          "status": "success",
+          "source_url": "https://www.gov.ie/en/chief-state-solicitors-office/organisation-information/freedom-of-information/"
         },
         "disclosures_page": {
           "url": "https://www.gov.ie/en/chief-state-solicitors-office/organisation-information/freedom-of-information/",
@@ -828,8 +847,10 @@
           "status": "not_attempted"
         },
         "foi_email": {
-          "email": null,
-          "status": "not_attempted"
+          "email": "foi@childrenshealthireland.ie",
+          "status": "success",
+          "source_url": "https://childrenshealthireland.ie/policies-statements/healthcare-record-personal-data-requests/",
+          "verified": true
         },
         "disclosures_page": {
           "url": null,
@@ -863,8 +884,10 @@
           "status": "not_attempted"
         },
         "foi_email": {
-          "email": null,
-          "status": "not_attempted"
+          "email": "corporate.liaison@childrenshealthireland.ie",
+          "status": "success",
+          "source_url": "https://newchildrenshospital.ie/freedom-of-information/",
+          "verified": true
         },
         "disclosures_page": {
           "url": null,
@@ -899,7 +922,8 @@
         },
         "foi_email": {
           "email": "foioff@clarecoco.ie",
-          "status": "success"
+          "status": "success",
+          "source_url": "https://www.clarecoco.ie/council/governance-and-compliance/freedom-information/freedom-information"
         },
         "disclosures_page": {
           "url": "https://www.clarecoco.ie/council/governance-and-compliance/freedom-information/publication-scheme/foi-disclosure-log-and-other-information-be-published-routinely",
@@ -973,7 +997,8 @@
         },
         "foi_email": {
           "email": "foi@comreg.ie",
-          "status": "success"
+          "status": "success",
+          "source_url": "https://www.comreg.ie/about/foi-aie-info/"
         },
         "disclosures_page": {
           "url": "https://www.comreg.ie/about/foi-aie-info/foi-disclosure-log-and-other-information-to-be-published-routinely/",
@@ -1045,7 +1070,8 @@
         },
         "foi_email": {
           "email": "foi@cru.ie",
-          "status": "success"
+          "status": "success",
+          "source_url": "https://www.cru.ie/freedom-of-information/"
         },
         "disclosures_page": {
           "url": "https://www.cru.ie/freedom-of-information/",
@@ -1079,8 +1105,9 @@
           "status": "success"
         },
         "foi_email": {
-          "email": "foi@ccpc.iepublication",
-          "status": "success"
+          "email": "foi@ccpc.ie",
+          "status": "success",
+          "source_url": "https://www.ccpc.ie/about-us/corporate-information/governance/freedom-of-information"
         },
         "disclosures_page": {
           "url": "https://www.ccpc.ie/about-us/corporate-information/governance/freedom-of-information",
@@ -1112,11 +1139,12 @@
         },
         "foi_page": {
           "url": null,
-          "status": "success"
+          "status": "not_attempted"
         },
         "foi_email": {
-          "email": "hnyicb.foi@nhs.net",
-          "status": "success"
+          "email": "foi@coombe.ie",
+          "status": "success",
+          "source_url": "https://foi.gov.ie/foi_units/coombe-women-infants-university-hospital/"
         },
         "disclosures_page": {
           "url": "https://humberandnorthyorkshire.icb.nhs.uk/foi/",
@@ -1150,8 +1178,10 @@
           "status": "not_attempted"
         },
         "foi_email": {
-          "email": null,
-          "status": "not_attempted"
+          "email": "CareyN@horizonscork.ie",
+          "status": "success",
+          "source_url": "https://www.horizonscork.ie/about/governance-and-leadership/freedom-of-information/",
+          "verified": true
         },
         "disclosures_page": {
           "url": null,
@@ -1223,7 +1253,8 @@
         },
         "foi_email": {
           "email": "foi@corkcoco.ie",
-          "status": "success"
+          "status": "success",
+          "source_url": "https://www.corkcoco.ie/en/council/data-protection-and-freedom-of-information/freedom-of-information-foi"
         },
         "disclosures_page": {
           "url": "https://www.corkcoco.ie/en/council/data-protection-and-freedom-of-information/freedom-of-information-foi",
@@ -1258,7 +1289,8 @@
         },
         "foi_email": {
           "email": "foi@corketb.ie",
-          "status": "success"
+          "status": "success",
+          "source_url": "https://www.corketb.ie/access-to-information/freedom-of-information/"
         },
         "disclosures_page": {
           "url": "https://www.corketb.ie/access-to-information/freedom-of-information/",
@@ -1293,7 +1325,8 @@
         },
         "foi_email": {
           "email": "foi.cea@cea.gov.ie",
-          "status": "success"
+          "status": "success",
+          "source_url": "https://cea.gov.ie/Freedom-of-Information"
         },
         "disclosures_page": {
           "url": "https://cea.gov.ie/en-ie/Freedom-of-Information/FOI-Logs",
@@ -1328,7 +1361,8 @@
         },
         "foi_email": {
           "email": "foi@courts.ie",
-          "status": "success"
+          "status": "success",
+          "source_url": "https://www.courts.ie/organisation-information/contact-the-freedom-of-information-unit"
         },
         "disclosures_page": {
           "url": "https://www.courts.ie/organisation-information/foi-disclosure-log",
@@ -1360,7 +1394,7 @@
         },
         "foi_page": {
           "url": null,
-          "status": "success"
+          "status": "not_attempted"
         },
         "foi_email": {
           "email": "foi@crawfordartgallery.ie",
@@ -1399,8 +1433,9 @@
           "status": "not_attempted"
         },
         "foi_email": {
-          "email": null,
-          "status": "not_attempted"
+          "email": "criminalinjuries@justice.ie",
+          "status": "success",
+          "source_url": "https://foi.gov.ie/foi_units/criminal-injuries-comp-tribunal/"
         },
         "disclosures_page": {
           "url": null,
@@ -1434,8 +1469,9 @@
           "status": "success"
         },
         "foi_email": {
-          "email": null,
-          "status": "failed"
+          "email": "info@dentalcouncil.ie",
+          "status": "success",
+          "source_url": "https://foi.gov.ie/foi_units/dental-council/"
         },
         "disclosures_page": {
           "url": "https://www.dentalcouncil.ie/wp-content/uploads/2022/08/Freedom-of-Information.pdf",
@@ -1470,7 +1506,8 @@
         },
         "foi_email": {
           "email": "foi@dentalhealth.ie",
-          "status": "success"
+          "status": "success",
+          "source_url": "https://www.dentalhealth.ie/foi/"
         },
         "disclosures_page": {
           "url": "https://www.dentalhealth.ie/foi/",
@@ -1506,7 +1543,8 @@
         },
         "foi_email": {
           "email": "freedomofinformation@agriculture.gov.ie",
-          "status": "success"
+          "status": "success",
+          "source_url": "https://www.gov.ie/en/department-of-agriculture-food-and-the-marine/organisation-information/freedom-of-information-foi/"
         },
         "disclosures_page": {
           "url": "https://www.gov.ie/en/department-of-agriculture-food-and-the-marine/collections/freedom-of-information-disclosure-logs/",
@@ -1542,7 +1580,8 @@
         },
         "foi_email": {
           "email": "foiequality@dcde.gov.ie",
-          "status": "success"
+          "status": "success",
+          "source_url": "https://www.gov.ie/en/department-of-children-disability-and-equality/organisation-information/freedom-of-information-foi/"
         },
         "disclosures_page": {
           "url": "https://www.gov.ie/en/department-of-children-disability-and-equality/collections/quarterly-foi-log/",
@@ -1615,7 +1654,8 @@
         },
         "foi_email": {
           "email": "foi@ccs.gov.ie",
-          "status": "success"
+          "status": "success",
+          "source_url": "https://www.gov.ie/en/department-of-culture-communications-and-sport/organisation-information/freedom-of-information-foi/"
         },
         "disclosures_page": {
           "url": "https://www.gov.ie/en/department-of-culture-communications-and-sport/publications/foi-logs/",
@@ -1724,7 +1764,8 @@
         },
         "foi_email": {
           "email": "info@enterprise.gov.ie",
-          "status": "success"
+          "status": "success",
+          "source_url": "https://enterprise.gov.ie/en/contact-us/make-an-foi-request/"
         },
         "disclosures_page": {
           "url": "https://enterprise.gov.ie/en/who-we-are/corporate-information/freedom-of-information/foi-log/",
@@ -1832,9 +1873,9 @@
           "status": "success"
         },
         "foi_email": {
-          "email": null,
-          "status": "failed",
-          "verified": true
+          "email": "foi@dfheris.gov.ie",
+          "status": "success",
+          "source_url": "https://foi.gov.ie/foi_units/department-of-further-higher-education-research-innovation-science/"
         },
         "disclosures_page": {
           "url": "https://media.researchireland.ie/wp-content/uploads/2026/02/FOI-Disclosure-Log-2025.ods",
@@ -1942,7 +1983,8 @@
         },
         "foi_email": {
           "email": "foi@justice.ie",
-          "status": "success"
+          "status": "success",
+          "source_url": "https://www.gov.ie/en/department-of-justice-home-affairs-and-migration/services/make-an-foi-request-to-the-department-of-justice/"
         },
         "disclosures_page": {
           "url": "https://www.gov.ie/en/department-of-justice-home-affairs-and-migration/collections/foi-disclosure-logs/",
@@ -2054,7 +2096,8 @@
         },
         "foi_email": {
           "email": "foi@welfare.ie",
-          "status": "success"
+          "status": "success",
+          "source_url": "https://www.gov.ie/en/department-of-social-protection/services/freedom-of-information-requests-for-the-department/"
         },
         "disclosures_page": {
           "url": "https://www.gov.ie/en/department-of-social-protection/collections/foi-disclosure-log/",
@@ -2089,7 +2132,8 @@
         },
         "foi_email": {
           "email": "foi@taoiseach.gov.ie",
-          "status": "success"
+          "status": "success",
+          "source_url": "https://www.gov.ie/en/department-of-the-taoiseach/organisation-information/freedom-of-information-foi/"
         },
         "disclosures_page": {
           "url": "https://www.gov.ie/en/department-of-the-taoiseach/collections/foi-disclosure-logs/",
@@ -2162,7 +2206,8 @@
         },
         "foi_email": {
           "email": "info@thedigitalhub.com",
-          "status": "success"
+          "status": "success",
+          "source_url": "https://www.thedigitalhub.com"
         },
         "disclosures_page": {
           "url": "https://thedigitalhub.com/publications/",
@@ -2236,7 +2281,8 @@
         },
         "foi_email": {
           "email": "foi@donegaletb.ie",
-          "status": "success"
+          "status": "success",
+          "source_url": "https://www.donegaletb.ie/donegal-etb/freedom-of-information/"
         },
         "disclosures_page": {
           "url": "https://www.donegaletb.ie/donegal-etb/publications-resources/",
@@ -2271,7 +2317,8 @@
         },
         "foi_email": {
           "email": "foi@ddletb.ie",
-          "status": "success"
+          "status": "success",
+          "source_url": "https://www.ddletb.ie/corporate/corporate-about-us/access-to-information/"
         },
         "disclosures_page": {
           "url": "https://www.ddletb.ie/corporate/corporate-about-us/access-to-information/",
@@ -2343,7 +2390,8 @@
         },
         "foi_email": {
           "email": "foi@dcu.ie",
-          "status": "success"
+          "status": "success",
+          "source_url": "https://www.dcu.ie/foi/foi-unit-contact-details"
         },
         "disclosures_page": {
           "url": "https://www.dcu.ie/foi/freedom-information-disclosure-logs",
@@ -2450,7 +2498,8 @@
         },
         "foi_email": {
           "email": "info@dlrcoco.ie",
-          "status": "success"
+          "status": "success",
+          "source_url": "https://www.dlrcoco.ie/gdpr-foi"
         },
         "disclosures_page": {
           "url": "https://www.dlrcoco.ie/council-democracy/governance/freedom-information-1",
@@ -2522,7 +2571,8 @@
         },
         "foi_email": {
           "email": "foi@erc.ie",
-          "status": "success"
+          "status": "success",
+          "source_url": "https://www.erc.ie/freedom-of-information/"
         },
         "disclosures_page": {
           "url": "https://www.erc.ie/freedom-of-information/",
@@ -2557,7 +2607,8 @@
         },
         "foi_email": {
           "email": "foi@eirgrid.com",
-          "status": "success"
+          "status": "success",
+          "source_url": "https://www.eirgrid.ie/freedom-information-foi"
         },
         "disclosures_page": {
           "url": "https://www.eirgrid.ie/freedom-information-foi",
@@ -2591,8 +2642,9 @@
           "status": "success"
         },
         "foi_email": {
-          "email": "foi@enableireland.iefax",
-          "status": "success"
+          "email": "foi@enableireland.ie",
+          "status": "success",
+          "source_url": "https://enableireland.ie/freedom-of-information"
         },
         "disclosures_page": {
           "url": "https://enableireland.ie/freedom-of-information",
@@ -2664,7 +2716,8 @@
         },
         "foi_email": {
           "email": "foi@epa.ie",
-          "status": "success"
+          "status": "success",
+          "source_url": "https://www.epa.ie/who-we-are/access-to-information/freedom-of-information/"
         },
         "disclosures_page": {
           "url": "https://www.epa.ie/who-we-are/access-to-information/freedom-of-information/",
@@ -2698,8 +2751,9 @@
           "status": "success"
         },
         "foi_email": {
-          "email": "d18xn80emailfoi@esbnetworks.ie",
-          "status": "success"
+          "email": "foi@esbnetworks.ie",
+          "status": "success",
+          "source_url": "https://www.esbnetworks.ie/about-us/company/freedom-of-information"
         },
         "disclosures_page": {
           "url": "https://www.esbnetworks.ie/about-us/company/freedom-of-information",
@@ -2770,7 +2824,8 @@
         },
         "foi_email": {
           "email": "foi@fspo.ie",
-          "status": "success"
+          "status": "success",
+          "source_url": "https://www.fspo.ie/governance/freedom-of-information.asp"
         },
         "disclosures_page": {
           "url": "https://www.fspo.ie/governance/freedom-of-information.asp",
@@ -2842,7 +2897,8 @@
         },
         "foi_email": {
           "email": "foi@fiosru.ie",
-          "status": "success"
+          "status": "success",
+          "source_url": "https://www.fiosru.ie/compliance/freedom-of-information/"
         },
         "disclosures_page": {
           "url": "https://www.fiosru.ie/compliance/publication-scheme/",
@@ -2878,7 +2934,8 @@
         },
         "foi_email": {
           "email": "foi@screenireland.ie",
-          "status": "success"
+          "status": "success",
+          "source_url": "https://www.screenireland.ie/about/freedom-of-information"
         },
         "disclosures_page": {
           "url": "https://www.screenireland.ie/about/freedom-of-information",
@@ -2913,7 +2970,8 @@
         },
         "foi_email": {
           "email": "foi@fsai.ie",
-          "status": "success"
+          "status": "success",
+          "source_url": "https://www.fsai.ie/freedom-of-information"
         },
         "disclosures_page": {
           "url": "https://www.fsai.ie/freedom-of-information",
@@ -2985,7 +3043,8 @@
         },
         "foi_email": {
           "email": "foi@galwaycity.ie",
-          "status": "success"
+          "status": "success",
+          "source_url": "https://www.galwaycity.ie/services/your-council/your-council-services/freedom-of-information-foi-act-2014"
         },
         "disclosures_page": {
           "url": "https://www.galwaycity.ie/services/your-council/your-council-services/freedom-of-information-foi-act-2014",
@@ -3021,7 +3080,8 @@
         },
         "foi_email": {
           "email": "foi@gasnetwork.ie",
-          "status": "success"
+          "status": "success",
+          "source_url": "https://www.gasnetworks.ie/about/freedom-of-information"
         },
         "disclosures_page": {
           "url": "https://www.gasnetworks.ie/about/model-publication-scheme/disclosure-log",
@@ -3057,7 +3117,8 @@
         },
         "foi_email": {
           "email": "communications@ggda.ie",
-          "status": "success"
+          "status": "success",
+          "source_url": "https://www.ggda.ie/who-we-are/corporate-governance/freedom-of-information/"
         },
         "disclosures_page": {
           "url": "https://www.ggda.ie/who-we-are/corporate-governance/freedom-of-information/",
@@ -3092,7 +3153,8 @@
         },
         "foi_email": {
           "email": "foi@coru.ie",
-          "status": "success"
+          "status": "success",
+          "source_url": "https://www.coru.ie/public-protection/freedom-of-information/"
         },
         "disclosures_page": {
           "url": "https://www.coru.ie/public-protection/freedom-of-information/",
@@ -3127,7 +3189,8 @@
         },
         "foi_email": {
           "email": "info@hiqa.ie",
-          "status": "success"
+          "status": "success",
+          "source_url": "https://www.hiqa.ie/about-us/freedom-of-information"
         },
         "disclosures_page": {
           "url": "https://www.hiqa.ie/about-us/freedom-of-information",
@@ -3161,8 +3224,9 @@
           "status": "success"
         },
         "foi_email": {
-          "email": null,
-          "status": "failed"
+          "email": "info@hia.ie",
+          "status": "success",
+          "source_url": "https://foi.gov.ie/foi_units/health-insurance-authority/"
         },
         "disclosures_page": {
           "url": "https://www.hia.ie/freedom-of-information",
@@ -3196,8 +3260,9 @@
           "status": "success"
         },
         "foi_email": {
-          "email": null,
-          "status": "failed"
+          "email": "foi@hpra.ie",
+          "status": "success",
+          "source_url": "https://foi.gov.ie/foi_units/health-products-regulatory-authority-hpra/"
         },
         "disclosures_page": {
           "url": "https://www.hpra.ie/transparency/foi-sh-page/foi-disclosure-log-and-miscellaneous-information",
@@ -3232,7 +3297,8 @@
         },
         "foi_email": {
           "email": "hrb@hrb.ie",
-          "status": "success"
+          "status": "success",
+          "source_url": "https://www.hrb.ie/freedom-of-information/"
         },
         "disclosures_page": {
           "url": "https://www.hrb.ie/freedom-of-information/",
@@ -3304,8 +3370,9 @@
           "status": "success"
         },
         "foi_email": {
-          "email": "foi@artscouncil.ie",
-          "status": "success"
+          "email": "mail@heritagecouncil.ie",
+          "status": "success",
+          "source_url": "https://www.heritagecouncil.ie/about/corporate-documents/foi-publication-scheme"
         },
         "disclosures_page": {
           "url": "https://artscouncil.ie/contact-us/freedom-of-information/",
@@ -3340,7 +3407,8 @@
         },
         "foi_email": {
           "email": "foi@hea.ie",
-          "status": "success"
+          "status": "success",
+          "source_url": "https://hea.ie/freedom-of-information/"
         },
         "disclosures_page": {
           "url": "https://hea.ie/freedom-of-information/",
@@ -3375,7 +3443,8 @@
         },
         "foi_email": {
           "email": "info@hbfi.ie",
-          "status": "success"
+          "status": "success",
+          "source_url": "https://www.hbfi.ie/freedom-of-information"
         },
         "disclosures_page": {
           "url": "https://www.hbfi.ie/freedom-of-information",
@@ -3445,8 +3514,10 @@
           "status": "failed"
         },
         "foi_email": {
-          "email": null,
-          "status": "not_attempted"
+          "email": "foi@hfa.ie",
+          "status": "success",
+          "source_url": "https://hfa.ie/hfa/Live/Release/WebSite/HomePage/foi2.html",
+          "verified": true
         },
         "disclosures_page": {
           "url": null,
@@ -3480,8 +3551,9 @@
           "status": "not_attempted"
         },
         "foi_email": {
-          "email": null,
-          "status": "not_attempted"
+          "email": "foiunit@ida.ie",
+          "status": "success",
+          "source_url": "https://foi.gov.ie/foi_units/ida-ireland/"
         },
         "disclosures_page": {
           "url": null,
@@ -3516,7 +3588,8 @@
         },
         "foi_email": {
           "email": "foi@isi.gov.ie",
-          "status": "success"
+          "status": "success",
+          "source_url": "https://www.gov.ie/en/insolvency-service-of-ireland/organisation-information/freedom-of-information/"
         },
         "disclosures_page": {
           "url": "https://www.gov.ie/en/insolvency-service-of-ireland/organisation-information/freedom-of-information/",
@@ -3550,8 +3623,10 @@
           "status": "success"
         },
         "foi_email": {
-          "email": "info@iadt.iecopied",
-          "status": "success"
+          "email": "foi@iadt.ie",
+          "status": "success",
+          "source_url": "https://foi.gov.ie/foi_units/dun-laoghaire-institute-art-design-technology/",
+          "verified": true
         },
         "disclosures_page": {
           "url": "https://iadt.ie/about/your-rights-entitlements/freedom-of-information/",
@@ -3587,7 +3662,8 @@
         },
         "foi_email": {
           "email": "foi@ipa.ie",
-          "status": "success"
+          "status": "success",
+          "source_url": "https://www.ipa.ie/freedom-of-information/"
         },
         "disclosures_page": {
           "url": "https://www.ipa.ie/foi-disclosure-log/",
@@ -3622,8 +3698,9 @@
           "status": "not_attempted"
         },
         "foi_email": {
-          "email": null,
-          "status": "not_attempted"
+          "email": "ipinfo@ipoi.gov.ie",
+          "status": "success",
+          "source_url": "https://foi.gov.ie/foi_units/intellectual-property-office-of-ireland/"
         },
         "disclosures_page": {
           "url": null,
@@ -3657,8 +3734,10 @@
           "status": "not_attempted"
         },
         "foi_email": {
-          "email": null,
-          "status": "not_attempted"
+          "email": "FOIRequests@protectionappeals.ie",
+          "status": "success",
+          "source_url": "https://www.protectionappeals.ie/freedom-of-information/",
+          "verified": true
         },
         "disclosures_page": {
           "url": null,
@@ -3692,8 +3771,10 @@
           "status": "success"
         },
         "foi_email": {
-          "email": null,
-          "status": "failed"
+          "email": "trish.mcnally@ibts.ie",
+          "status": "success",
+          "source_url": "https://www.giveblood.ie/foi/",
+          "verified": true
         },
         "disclosures_page": {
           "url": "https://www.giveblood.ie/media/newsroom/foi/",
@@ -3728,7 +3809,8 @@
         },
         "foi_email": {
           "email": "info@ifco.gov.ie",
-          "status": "success"
+          "status": "success",
+          "source_url": "https://www.ifco.ie/en/IFCO/Pages/FOI"
         },
         "disclosures_page": {
           "url": "https://www.ifco.ie/en/IFCO/Pages/FOI",
@@ -3762,8 +3844,9 @@
           "status": "not_attempted"
         },
         "foi_email": {
-          "email": null,
-          "status": "not_attempted"
+          "email": "registrar@ifsat.ie",
+          "status": "success",
+          "source_url": "https://foi.gov.ie/foi_units/irish-financial-services-appeals-tribunal/"
         },
         "disclosures_page": {
           "url": null,
@@ -3798,7 +3881,8 @@
         },
         "foi_email": {
           "email": "foi@fiscalcouncil.ie",
-          "status": "success"
+          "status": "success",
+          "source_url": "https://www.fiscalcouncil.ie/?p=1920"
         },
         "disclosures_page": {
           "url": "https://www.fiscalcouncil.ie/?p=1920",
@@ -3833,7 +3917,8 @@
         },
         "foi_email": {
           "email": "foi@ihrec.ie",
-          "status": "success"
+          "status": "success",
+          "source_url": "https://www.ihrec.ie/about/corporate-services/freedom-of-information-publication-scheme"
         },
         "disclosures_page": {
           "url": "https://www.ihrec.ie/publications?keyword=&publicationType=51137&year=&page=1&sort=",
@@ -3864,12 +3949,13 @@
         },
         "foi_page": {
           "url": null,
-          "status": "success"
+          "status": "not_attempted"
         },
         "foi_email": {
-          "email": null,
-          "status": "failed",
-          "verified": false
+          "email": "support@irishmanuscripts.ie",
+          "status": "success",
+          "source_url": "https://www.irishmanuscripts.ie/contact-us/",
+          "verified": true
         },
         "disclosures_page": {
           "url": null,
@@ -3940,8 +4026,9 @@
           "status": "success"
         },
         "foi_email": {
-          "email": null,
-          "status": "failed"
+          "email": "datarequest@irishprisons.ie",
+          "status": "success",
+          "source_url": "https://foi.gov.ie/foi_units/irish-prison-service/"
         },
         "disclosures_page": {
           "url": "https://www.irishprisons.ie/information-centre/foi/",
@@ -3976,7 +4063,8 @@
         },
         "foi_email": {
           "email": "foi@irishrail.ie",
-          "status": "success"
+          "status": "success",
+          "source_url": "https://www.irishrail.ie/en-ie/about-us/company-information/freedom-of-information/request-records"
         },
         "disclosures_page": {
           "url": "https://www.irishrail.ie/en-ie/about-us/company-information/freedom-of-information/request-records",
@@ -4046,7 +4134,8 @@
         },
         "foi_email": {
           "email": "foi@kare.ie",
-          "status": "success"
+          "status": "success",
+          "source_url": "https://www.kare.ie/foi"
         },
         "disclosures_page": {
           "url": "https://www.kare.ie/foi-disclosures-log",
@@ -4081,7 +4170,8 @@
         },
         "foi_email": {
           "email": "info@kerrycoco.ie",
-          "status": "success"
+          "status": "success",
+          "source_url": "https://www.kerrycoco.ie/home3/freedom-of-information/"
         },
         "disclosures_page": {
           "url": "https://www.kerrycoco.ie/freedom-of-information-disclosure/",
@@ -4117,7 +4207,8 @@
         },
         "foi_email": {
           "email": "foi@kerryetb.ie",
-          "status": "success"
+          "status": "success",
+          "source_url": "https://www.kerryetb.ie/organisational-support-development/corporate-and-procurement/freedom-of-information/"
         },
         "disclosures_page": {
           "url": "https://www.kerryetb.ie/organisational-support-development/corporate-and-procurement/freedom-of-information/",
@@ -4152,7 +4243,8 @@
         },
         "foi_email": {
           "email": "foi@kwetb.ie",
-          "status": "success"
+          "status": "success",
+          "source_url": "https://kwetb.ie/about-us-2/access-to-information/freedom-of-information/"
         },
         "disclosures_page": {
           "url": "https://kwetb.ie/about-us-2/access-to-information/freedom-of-information/",
@@ -4187,7 +4279,8 @@
         },
         "foi_email": {
           "email": "foi@kildarecoco.ie",
-          "status": "success"
+          "status": "success",
+          "source_url": "https://kildarecoco.ie/YourCouncil/GovernanceandCompliance/FreedomofInformation/"
         },
         "disclosures_page": {
           "url": "https://kildarecoco.ie/YourCouncil/GovernanceandCompliance/FreedomofInformation/DisclosureLog/",
@@ -4222,7 +4315,8 @@
         },
         "foi_email": {
           "email": "foi@kcetb.ie",
-          "status": "success"
+          "status": "success",
+          "source_url": "https://kcetb.ie/en/corporate/freedom-of-information/"
         },
         "disclosures_page": {
           "url": "https://kcetb.ie/en/corporate/freedom-of-information/",
@@ -4331,7 +4425,8 @@
         },
         "foi_email": {
           "email": "info@lawreform.ie",
-          "status": "success"
+          "status": "success",
+          "source_url": "https://www.lawreform.ie/freedom-of-information-publication-scheme/"
         },
         "disclosures_page": {
           "url": "https://www.lawreform.ie/freedom-of-information-publication-scheme/",
@@ -4366,7 +4461,8 @@
         },
         "foi_email": {
           "email": "foi@leargas.ie",
-          "status": "success"
+          "status": "success",
+          "source_url": "http://www.leargas.ie/freedom-information/"
         },
         "disclosures_page": {
           "url": "http://www.leargas.ie/freedom-information/",
@@ -4400,8 +4496,9 @@
           "status": "success"
         },
         "foi_email": {
-          "email": "foi@legalaidboard.ieaddress",
-          "status": "success"
+          "email": "foi@legalaidboard.ie",
+          "status": "success",
+          "source_url": "https://www.legalaidboard.ie/about-the-legal-aid-board/organisational-governance-compliance/freedom-of-information-foi/"
         },
         "disclosures_page": {
           "url": "https://www.legalaidboard.ie/media/bxbn0eny/foi-disclosure-log.csv",
@@ -4435,8 +4532,9 @@
           "status": "success"
         },
         "foi_email": {
-          "email": "foi@leitrimcoco.ieindicate",
-          "status": "success"
+          "email": "foi@leitrimcoco.ie",
+          "status": "success",
+          "source_url": "https://www.leitrim.ie//!FJH44U"
         },
         "disclosures_page": {
           "url": "https://www.leitrim.ie/Council/Corporate-Governance/Freedom-of-Information/Disclosure-Log/",
@@ -4471,7 +4569,8 @@
         },
         "foi_email": {
           "email": "foi@lcetb.ie",
-          "status": "success"
+          "status": "success",
+          "source_url": "https://lcetb.ie/freedom-of-information/"
         },
         "disclosures_page": {
           "url": "https://lcetb.ie/freedom-of-information/",
@@ -4506,7 +4605,8 @@
         },
         "foi_email": {
           "email": "foi@limerick.ie",
-          "status": "success"
+          "status": "success",
+          "source_url": "https://www.limerick.ie/freedom-information"
         },
         "disclosures_page": {
           "url": "https://www.limerick.ie/council/services/your-council/freedom-of-information/miscellaneous-information-foi-publication",
@@ -4541,8 +4641,9 @@
           "status": "success"
         },
         "foi_email": {
-          "email": "foi@lgma.ie.provide",
-          "status": "success"
+          "email": "foi@lgma.ie",
+          "status": "success",
+          "source_url": "https://www.lgma.ie/en/about-us/access-to-information/"
         },
         "disclosures_page": {
           "url": "https://www.lgma.ie/en/about-us/access-to-information/",
@@ -4686,8 +4787,9 @@
           "status": "success"
         },
         "foi_email": {
-          "email": null,
-          "status": "failed"
+          "email": "foi@louthcoco.ie",
+          "status": "success",
+          "source_url": "https://foi.gov.ie/foi_units/louth-co-co/"
         },
         "disclosures_page": {
           "url": "https://www.louthcoco.ie/en/policy-and-redress/freedom-of-information/disclosure-logs/foi-disclosure-logs/",
@@ -4723,7 +4825,8 @@
         },
         "foi_email": {
           "email": "foi@marine.ie",
-          "status": "success"
+          "status": "success",
+          "source_url": "https://www.marine.ie/site-area/online-policies/freedom-information?language=ga&multilink=switch"
         },
         "disclosures_page": {
           "url": "https://www.marine.ie/site-area/online-policies/freedom-information?language=ga&multilink=switch",
@@ -4757,8 +4860,9 @@
           "status": "not_attempted"
         },
         "foi_email": {
-          "email": null,
-          "status": "not_attempted"
+          "email": "FOI@Mater.ie",
+          "status": "success",
+          "source_url": "https://foi.gov.ie/foi_units/mater-misericordiae-hospital/"
         },
         "disclosures_page": {
           "url": null,
@@ -4794,7 +4898,8 @@
         },
         "foi_email": {
           "email": "foi@mayococo.ie",
-          "status": "success"
+          "status": "success",
+          "source_url": "https://www.mayo.ie/en-ie/your-council/governance-and-democracy/freedom-of-information/how-to-make-a-request"
         },
         "disclosures_page": {
           "url": "https://www.mayo.ie/foidisclosurelogs",
@@ -4828,8 +4933,10 @@
           "status": "not_attempted"
         },
         "foi_email": {
-          "email": null,
-          "status": "not_attempted"
+          "email": "freedomofinformation@msletb.ie",
+          "status": "success",
+          "source_url": "https://msletb.ie/about-us/corporate/access-to-information/freedom-of-information/",
+          "verified": true
         },
         "disclosures_page": {
           "url": null,
@@ -4865,7 +4972,8 @@
         },
         "foi_email": {
           "email": "customerservice@meathcoco.ie",
-          "status": "success"
+          "status": "success",
+          "source_url": "https://www.meath.ie/council/your-council/your-data-and-access-to-information/freedom-of-information-publication-scheme"
         },
         "disclosures_page": {
           "url": "https://www.meath.ie/council/your-council/customer-service-and-communications/freedom-of-information",
@@ -4899,8 +5007,9 @@
           "status": "not_attempted"
         },
         "foi_email": {
-          "email": null,
-          "status": "not_attempted"
+          "email": "forensic.medicine@ucd.ie",
+          "status": "success",
+          "source_url": "https://foi.gov.ie/foi_units/medical-bureau-of-road-safety/"
         },
         "disclosures_page": {
           "url": null,
@@ -4935,7 +5044,8 @@
         },
         "foi_email": {
           "email": "dp@mcirl.ie",
-          "status": "success"
+          "status": "success",
+          "source_url": "https://www.medicalcouncil.ie/FOI-Data-Protection/"
         },
         "disclosures_page": {
           "url": "https://www.medicalcouncil.ie/FOI-Data-Protection/",
@@ -4969,8 +5079,9 @@
           "status": "not_attempted"
         },
         "foi_email": {
-          "email": null,
-          "status": "not_attempted"
+          "email": "dpfoi@mhcirl.ie",
+          "status": "success",
+          "source_url": "https://foi.gov.ie/foi_units/mental-health-commission/"
         },
         "disclosures_page": {
           "url": null,
@@ -5004,8 +5115,9 @@
           "status": "not_attempted"
         },
         "foi_email": {
-          "email": null,
-          "status": "not_attempted"
+          "email": "foi@muh.ie",
+          "status": "success",
+          "source_url": "https://foi.gov.ie/foi_units/mercy-university-hospital-cork/"
         },
         "disclosures_page": {
           "url": null,
@@ -5040,7 +5152,8 @@
         },
         "foi_email": {
           "email": "foi@mtu.ie",
-          "status": "success"
+          "status": "success",
+          "source_url": "https://www.mtu.ie/about-mtu/legal/freedom-of-information/"
         },
         "disclosures_page": {
           "url": "https://www.mtu.ie/about-mtu/legal/freedom-of-information/",
@@ -5075,7 +5188,8 @@
         },
         "foi_email": {
           "email": "foi@nama.ie",
-          "status": "success"
+          "status": "success",
+          "source_url": "https://www.nama.ie/freedom-of-information/contact-information"
         },
         "disclosures_page": {
           "url": "https://www.nama.ie/freedom-of-information/disclosure-log",
@@ -5110,7 +5224,8 @@
         },
         "foi_email": {
           "email": "information@ncad.ie",
-          "status": "success"
+          "status": "success",
+          "source_url": "https://www.ncad.ie/about/freedom-of-information"
         },
         "disclosures_page": {
           "url": "https://www.ncad.ie/about/freedom-of-information",
@@ -5141,11 +5256,12 @@
         },
         "foi_page": {
           "url": null,
-          "status": "success"
+          "status": "not_attempted"
         },
         "foi_email": {
-          "email": null,
-          "status": "failed"
+          "email": "info@nch.ie",
+          "status": "success",
+          "source_url": "https://foi.gov.ie/foi_units/the-national-concert-hall/"
         },
         "disclosures_page": {
           "url": "https://www.nationalgallery.ie/FOI",
@@ -5179,8 +5295,10 @@
           "status": "success"
         },
         "foi_email": {
-          "email": null,
-          "status": "failed"
+          "email": "foi@ncca.ie",
+          "status": "success",
+          "source_url": "https://ncca.ie/en/about-ncca/corporate-information/freedom-of-information/",
+          "verified": true
         },
         "disclosures_page": {
           "url": "https://ncca.ie/en/about-ncca/corporate-information/freedom-of-information/",
@@ -5215,7 +5333,8 @@
         },
         "foi_email": {
           "email": "foi@ncse.ie",
-          "status": "success"
+          "status": "success",
+          "source_url": "https://www.ncse.ie/ncse/foi-access-to-information/"
         },
         "disclosures_page": {
           "url": "https://www.ncse.ie/ncse/foi-access-to-information/",
@@ -5250,7 +5369,8 @@
         },
         "foi_email": {
           "email": "info@nda.ie",
-          "status": "success"
+          "status": "success",
+          "source_url": "https://nda.ie/publications/nda-freedom-of-information-disclosure-log"
         },
         "disclosures_page": {
           "url": "https://nda.ie/publications/nda-freedom-of-information-disclosure-log",
@@ -5357,7 +5477,8 @@
         },
         "foi_email": {
           "email": "foi@nmh.ie",
-          "status": "success"
+          "status": "success",
+          "source_url": "https://nmh.ie/patient-support-information/freedom-of-information/"
         },
         "disclosures_page": {
           "url": "https://nmh.ie/patient-support-information/freedom-of-information/",
@@ -5392,7 +5513,8 @@
         },
         "foi_email": {
           "email": "foi@museum.ie",
-          "status": "success"
+          "status": "success",
+          "source_url": "https://www.museum.ie/en-ie/press-and-media-information/foi"
         },
         "disclosures_page": {
           "url": "https://www.museum.ie/en-ie/press-and-media-information/foi",
@@ -5427,7 +5549,8 @@
         },
         "foi_email": {
           "email": "foi@nrh.ie",
-          "status": "success"
+          "status": "success",
+          "source_url": "https://www.nrh.ie/about-nrh/nrh-statement-purpose/departments/freedom-of-information/"
         },
         "disclosures_page": {
           "url": "https://www.nrh.ie/about-nrh/nrh-statement-purpose/departments/freedom-of-information/",
@@ -5462,7 +5585,8 @@
         },
         "foi_email": {
           "email": "foi@nsai.ie",
-          "status": "success"
+          "status": "success",
+          "source_url": "https://www.nsai.ie/about/access-to-information/"
         },
         "disclosures_page": {
           "url": "https://www.nsai.ie/about/access-to-information/",
@@ -5497,7 +5621,8 @@
         },
         "foi_email": {
           "email": "foi@nationaltransport.ie",
-          "status": "success"
+          "status": "success",
+          "source_url": "https://www.nationaltransport.ie/further-information/freedom-of-information/"
         },
         "disclosures_page": {
           "url": "https://www.nationaltransport.ie/further-information/freedom-of-information/",
@@ -5568,7 +5693,8 @@
         },
         "foi_email": {
           "email": "foi@ntpf.ie",
-          "status": "success"
+          "status": "success",
+          "source_url": "https://www.ntpf.ie/about-the-ntpf/freedom-of-information/"
         },
         "disclosures_page": {
           "url": "https://www.ntpf.ie/about-the-ntpf/freedom-of-information/",
@@ -5711,7 +5837,8 @@
         },
         "foi_email": {
           "email": "foi@nwra.ie",
-          "status": "success"
+          "status": "success",
+          "source_url": "https://www.nwra.ie/corporate-governance/freedom-of-information/"
         },
         "disclosures_page": {
           "url": "https://www.nwra.ie/corporate-governance/freedom-of-information/",
@@ -5774,15 +5901,16 @@
       "status": {
         "website_url": {
           "url": "https://www.gov.ie/en/office-of-public-works/?referer=https://www.opw.ie/",
-          "status": "failed"
+          "status": "success"
         },
         "foi_page": {
-          "url": null,
-          "status": "not_attempted"
+          "url": "https://www.gov.ie/en/office-of-public-works/organisation-information/freedom-of-information-foi/",
+          "status": "success"
         },
         "foi_email": {
-          "email": null,
-          "status": "not_attempted"
+          "email": "foiunit@opw.ie",
+          "status": "success",
+          "source_url": "https://www.gov.ie/en/office-of-public-works/organisation-information/freedom-of-information-foi/"
         },
         "disclosures_page": {
           "url": null,
@@ -5809,15 +5937,16 @@
       "status": {
         "website_url": {
           "url": "https://www.gov.ie/en/office-of-the-attorney-general/",
-          "status": "failed"
+          "status": "success"
         },
         "foi_page": {
-          "url": null,
-          "status": "not_attempted"
+          "url": "https://www.gov.ie/en/office-of-the-attorney-general/organisation-information/foiaiegdpr/",
+          "status": "success"
         },
         "foi_email": {
-          "email": null,
-          "status": "not_attempted"
+          "email": "foirequest@ag.irlgov.ie",
+          "status": "success",
+          "source_url": "https://foi.gov.ie/foi_units/office-of-the-attorney-general/"
         },
         "disclosures_page": {
           "url": null,
@@ -5852,7 +5981,8 @@
         },
         "foi_email": {
           "email": "info@cpsa.ie",
-          "status": "success"
+          "status": "success",
+          "source_url": "https://www.cpsa.ie/en/collection/2a201-freedom-of-information-act-2014"
         },
         "disclosures_page": {
           "url": "https://www.cpsa.ie/en/collection/2a201-freedom-of-information-act-2014",
@@ -5886,8 +6016,9 @@
           "status": "success"
         },
         "foi_email": {
-          "email": null,
-          "status": "failed"
+          "email": "info@ocei.ie",
+          "status": "success",
+          "source_url": "https://foi.gov.ie/foi_units/office-of-the-commissioner-for-environmental-information/"
         },
         "disclosures_page": {
           "url": "https://www.ocei.ie/en/organisation-information/269a9-foi-publication-scheme/",
@@ -5922,7 +6053,8 @@
         },
         "foi_email": {
           "email": "foi@dppireland.ie",
-          "status": "success"
+          "status": "success",
+          "source_url": "https://www.dppireland.ie/compliance/freedom-of-information/"
         },
         "disclosures_page": {
           "url": "https://www.dppireland.ie/compliance/freedom-of-information/",
@@ -5957,7 +6089,8 @@
         },
         "foi_email": {
           "email": "info@oic.ie",
-          "status": "success"
+          "status": "success",
+          "source_url": "https://www.oic.ie/en/collection/0fdbb-make-an-foi-request-to-oic"
         },
         "disclosures_page": {
           "url": "https://www.oic.ie/en/collection/8275b-foi-publication-scheme/#foi-disclosure-log-and-other-information-to-be-published-routinely",
@@ -6029,7 +6162,8 @@
         },
         "foi_email": {
           "email": "info@ombudsman.ie",
-          "status": "success"
+          "status": "success",
+          "source_url": "https://ombudsman.ie/en/collection/cc783-make-an-foi-request-to-this-office"
         },
         "disclosures_page": {
           "url": "https://ombudsman.ie/en/collection/cc783-make-an-foi-request-to-this-office",
@@ -6063,8 +6197,9 @@
           "status": "success"
         },
         "foi_email": {
-          "email": null,
-          "status": "failed"
+          "email": "foi@revenue.ie",
+          "status": "success",
+          "source_url": "https://foi.gov.ie/foi_units/revenue-commissioners/"
         },
         "disclosures_page": {
           "url": "https://www.revenue.ie/en/corporate/statutory-obligations/freedom-of-information/foi-in-revenue/can-you-appeal-an-foi-decision.aspx",
@@ -6099,7 +6234,8 @@
         },
         "foi_email": {
           "email": "eolas@coimisineir.ie",
-          "status": "success"
+          "status": "success",
+          "source_url": "https://www.coimisineir.ie/Foilseachain?lang=GA"
         },
         "disclosures_page": {
           "url": "https://www.coimisineir.ie/Foilseachain?lang=GA",
@@ -6134,7 +6270,8 @@
         },
         "foi_email": {
           "email": "foi@olh.ie",
-          "status": "success"
+          "status": "success",
+          "source_url": "https://olh.ie/freedom-of-information/"
         },
         "disclosures_page": {
           "url": "https://olh.ie/freedom-of-information/",
@@ -6168,8 +6305,9 @@
           "status": "not_attempted"
         },
         "foi_email": {
-          "email": null,
-          "status": "not_attempted"
+          "email": "foi@peamount.ie",
+          "status": "success",
+          "source_url": "https://foi.gov.ie/foi_units/peamount-healthcare/"
         },
         "disclosures_page": {
           "url": null,
@@ -6204,7 +6342,8 @@
         },
         "foi_email": {
           "email": "foi@psi.ie",
-          "status": "success"
+          "status": "success",
+          "source_url": "https://www.psi.ie/about-psi/governance/freedom-information"
         },
         "disclosures_page": {
           "url": "https://www.psi.ie/about-psi/governance/freedom-information",
@@ -6239,7 +6378,8 @@
         },
         "foi_email": {
           "email": "foi@pobal.ie",
-          "status": "success"
+          "status": "success",
+          "source_url": "https://www.pobal.ie/freedom-of-information/"
         },
         "disclosures_page": {
           "url": "https://www.pobal.ie/freedom-of-information/",
@@ -6274,7 +6414,8 @@
         },
         "foi_email": {
           "email": "foi@phecc.ie",
-          "status": "success"
+          "status": "success",
+          "source_url": "https://phecc.ie/freedom-of-information-foi-publication-scheme/"
         },
         "disclosures_page": {
           "url": "https://phecc.ie/freedom-of-information-foi-publication-scheme/",
@@ -6309,8 +6450,10 @@
           "status": "success"
         },
         "foi_email": {
-          "email": null,
-          "status": "failed"
+          "email": "DPComplianceUnit@probation.ie",
+          "status": "success",
+          "source_url": "https://www.probation.ie/en/PB/Pages/WP15000010",
+          "verified": true
         },
         "disclosures_page": {
           "url": "https://www.probation.ie/en/PB/Pages/WP15000010",
@@ -6380,8 +6523,9 @@
           "status": "success"
         },
         "foi_email": {
-          "email": null,
-          "status": "failed"
+          "email": "foi@publicjobs.ie",
+          "status": "success",
+          "source_url": "https://foi.gov.ie/foi_units/public-appointments-service/"
         },
         "disclosures_page": {
           "url": "https://publicjobs.ie/en/foi/disclosure",
@@ -6487,8 +6631,9 @@
           "status": "success"
         },
         "foi_email": {
-          "email": "foi@rnl.ieyour",
-          "status": "success"
+          "email": "foi@rnl.ie",
+          "status": "success",
+          "source_url": "https://www.rnl.ie/public-sector-info/freedom-of-information/"
         },
         "disclosures_page": {
           "url": "https://www.rnl.ie/public-sector-info/freedom-of-information/",
@@ -6559,7 +6704,8 @@
         },
         "foi_email": {
           "email": "customer.service@rtb.ie",
-          "status": "success"
+          "status": "success",
+          "source_url": "https://rtb.ie/about/foi-publication-scheme/"
         },
         "disclosures_page": {
           "url": "https://rtb.ie/about/foi-publication-scheme/foi-disclosure-logs/",
@@ -6631,7 +6777,8 @@
         },
         "foi_email": {
           "email": "foi@ria.ie",
-          "status": "success"
+          "status": "success",
+          "source_url": "https://www.ria.ie/freedom-of-information/"
         },
         "disclosures_page": {
           "url": "https://www.ria.ie/freedom-of-information/",
@@ -6701,7 +6848,8 @@
         },
         "foi_email": {
           "email": "info@smh.ie",
-          "status": "success"
+          "status": "success",
+          "source_url": "https://www.smh.ie/about/freedom-of-information/"
         },
         "disclosures_page": {
           "url": "https://www.smh.ie/about/freedom-of-information/",
@@ -6736,7 +6884,8 @@
         },
         "foi_email": {
           "email": "sfpafoi@sfpa.ie",
-          "status": "success"
+          "status": "success",
+          "source_url": "https://www.sfpa.ie/What-We-Do/Corporate-Affairs/Customer-Service/Freedom-of-Information"
         },
         "disclosures_page": {
           "url": "https://www.sfpa.ie/LinkClick.aspx?fileticket=Wf_ls8f4nI0%3d&portalid=0",
@@ -6771,7 +6920,8 @@
         },
         "foi_email": {
           "email": "foi@skillnetireland.ie",
-          "status": "success"
+          "status": "success",
+          "source_url": "https://www.skillnetireland.ie/access-to-information"
         },
         "disclosures_page": {
           "url": "https://www.skillnetireland.ie/access-to-information",
@@ -6807,7 +6957,8 @@
         },
         "foi_email": {
           "email": "info@sligococo.ie",
-          "status": "success"
+          "status": "success",
+          "source_url": "https://www.sligococo.ie/Policies/ModelPublicationScheme/"
         },
         "disclosures_page": {
           "url": "https://www.sligococo.ie/Policies/ModelPublicationScheme/",
@@ -6841,8 +6992,9 @@
           "status": "success"
         },
         "foi_email": {
-          "email": "foi@solas.iepublication",
-          "status": "success"
+          "email": "foi@solas.ie",
+          "status": "success",
+          "source_url": "https://www.solas.ie/freedom-of-information/"
         },
         "disclosures_page": {
           "url": "https://www.solas.ie/freedom-of-information/",
@@ -6877,8 +7029,9 @@
           "verified": true
         },
         "foi_email": {
-          "email": "foi@sdublincoco.iesummary",
-          "status": "success"
+          "email": "foi@sdublincoco.ie",
+          "status": "success",
+          "source_url": "https://www.sdcc.ie/en/services/our-council/access-to-information/freedom-of-information/"
         },
         "disclosures_page": {
           "url": "https://www.sdcc.ie/en/services/our-council/access-to-information/freedom-of-information/",
@@ -6947,8 +7100,9 @@
           "status": "success"
         },
         "foi_email": {
-          "email": null,
-          "status": "failed"
+          "email": "foi.officer@sivuh.ie",
+          "status": "success",
+          "source_url": "https://foi.gov.ie/foi_units/south-infirmaryvictoria-university-hospital-ltd-cork/"
         },
         "disclosures_page": {
           "url": "https://www.sivuh.ie/Departments/FreedomofInformation/FOIHomepage.html",
@@ -7018,8 +7172,9 @@
           "status": "not_attempted"
         },
         "foi_email": {
-          "email": null,
-          "status": "not_attempted"
+          "email": "RFI@slh.ie",
+          "status": "success",
+          "source_url": "https://foi.gov.ie/foi_units/st-lukes-radiation-oncology-centre/"
         },
         "disclosures_page": {
           "url": null,
@@ -7054,7 +7209,8 @@
         },
         "foi_email": {
           "email": "foi@sipo.ie",
-          "status": "success"
+          "status": "success",
+          "source_url": "https://www.sipo.ie/en/collection/e809e-freedom-of-information-foi"
         },
         "disclosures_page": {
           "url": "https://www.sipo.ie/en/collection/b2be9-foi-disclosure-log",
@@ -7121,11 +7277,12 @@
         },
         "foi_page": {
           "url": null,
-          "status": "success"
+          "status": "not_attempted"
         },
         "foi_email": {
-          "email": "foiarequests@dol.govfax",
-          "status": "success"
+          "email": "foi@statelab.ie",
+          "status": "success",
+          "source_url": "https://foi.gov.ie/foi_units/state-laboratory/"
         },
         "disclosures_page": {
           "url": "https://www.dol.gov/general/foia",
@@ -7159,8 +7316,9 @@
           "status": "success"
         },
         "foi_email": {
-          "email": "foi@stewartscare.ie.how",
-          "status": "success"
+          "email": "foi@stewartscare.ie",
+          "status": "success",
+          "source_url": "https://www.stewartscare.ie/about/governance/freedom-of-information/"
         },
         "disclosures_page": {
           "url": "https://www.stewartscare.ie/about/governance/freedom-of-information/foi-disclosure-log-and-other-information/",
@@ -7194,8 +7352,9 @@
           "status": "success"
         },
         "foi_email": {
-          "email": "foi@sbci.gov.ieyour",
-          "status": "success"
+          "email": "foi@sbci.gov.ie",
+          "status": "success",
+          "source_url": "https://www.sbci.gov.ie/information-access/freedom-of-information"
         },
         "disclosures_page": {
           "url": "https://www.sbci.gov.ie/information-access/freedom-of-information",
@@ -7229,8 +7388,9 @@
           "status": "not_attempted"
         },
         "foi_email": {
-          "email": null,
-          "status": "not_attempted"
+          "email": "foi@sunbeam.ie",
+          "status": "success",
+          "source_url": "https://foi.gov.ie/foi_units/sunbeam-house-services/"
         },
         "disclosures_page": {
           "url": null,
@@ -7264,8 +7424,9 @@
           "status": "not_attempted"
         },
         "foi_email": {
-          "email": null,
-          "status": "not_attempted"
+          "email": "FOI@seai.ie",
+          "status": "success",
+          "source_url": "https://foi.gov.ie/foi_units/sustainable-energy-authority-of-ireland/"
         },
         "disclosures_page": {
           "url": null,
@@ -7300,7 +7461,8 @@
         },
         "foi_email": {
           "email": "foi@tailte.ie",
-          "status": "success"
+          "status": "success",
+          "source_url": "https://tailte.ie/freedom-of-information/"
         },
         "disclosures_page": {
           "url": "https://tailte.ie/foi-disclosure-log/",
@@ -7334,8 +7496,9 @@
           "status": "not_attempted"
         },
         "foi_email": {
-          "email": null,
-          "status": "not_attempted"
+          "email": "ROI@tuh.ie",
+          "status": "success",
+          "source_url": "https://foi.gov.ie/foi_units/tallaght-university-hospital/"
         },
         "disclosures_page": {
           "url": null,
@@ -7369,8 +7532,9 @@
           "status": "success"
         },
         "foi_email": {
-          "email": null,
-          "status": "failed"
+          "email": "foi@taxappeals.ie",
+          "status": "success",
+          "source_url": "https://foi.gov.ie/foi_units/tax-appeals-commission/"
         },
         "disclosures_page": {
           "url": "https://www.taxappeals.ie/en/foi-decisions",
@@ -7405,7 +7569,8 @@
         },
         "foi_email": {
           "email": "info@teagasc.ie",
-          "status": "success"
+          "status": "success",
+          "source_url": "https://teagasc.ie/about/corporate-responsibility/freedom-of-information/"
         },
         "disclosures_page": {
           "url": "https://teagasc.ie/about/corporate-responsibility/freedom-of-information/",
@@ -7440,7 +7605,8 @@
         },
         "foi_email": {
           "email": "foi@tudublin.ie",
-          "status": "success"
+          "status": "success",
+          "source_url": "https://www.tudublin.ie/explore/governance-and-compliance/foi/"
         },
         "disclosures_page": {
           "url": "https://www.tudublin.ie/explore/governance-and-compliance/foi/foi-disclosure-log/",
@@ -7474,8 +7640,10 @@
           "status": "success"
         },
         "foi_email": {
-          "email": null,
-          "status": "failed"
+          "email": "datacompliance@tus.ie",
+          "status": "success",
+          "source_url": "https://tus.ie/privacy/freedom-of-information/",
+          "verified": true
         },
         "disclosures_page": {
           "url": "https://tus.ie/privacy/",
@@ -7510,7 +7678,8 @@
         },
         "foi_email": {
           "email": "asf@tg4.ie",
-          "status": "success"
+          "status": "success",
+          "source_url": "https://www.tg4.ie/en/corporate/freedom-of-information/"
         },
         "disclosures_page": {
           "url": "https://www.tg4.ie/en/corporate/freedom-of-information/",
@@ -7544,8 +7713,9 @@
           "status": "success"
         },
         "foi_email": {
-          "email": "foi@artscouncil.ieaddress",
-          "status": "success"
+          "email": "foi@artscouncil.ie",
+          "status": "success",
+          "source_url": "https://artscouncil.ie/contact-us/freedom-of-information/"
         },
         "disclosures_page": {
           "url": "https://artscouncil.ie/contact-us/freedom-of-information/",
@@ -7580,7 +7750,8 @@
         },
         "foi_email": {
           "email": "foi@dataprotection.ie",
-          "status": "success"
+          "status": "success",
+          "source_url": "https://www.dataprotection.ie/en/who-we-are/corporate-governance/freedom-information"
         },
         "disclosures_page": {
           "url": "https://www.dataprotection.ie/en/about/corporate-governance/freedom-information/freedom-information-disclosure-log",
@@ -7651,8 +7822,9 @@
           "status": "not_attempted"
         },
         "foi_email": {
-          "email": null,
-          "status": "not_attempted"
+          "email": "foi@irishnationalstud.ie",
+          "status": "success",
+          "source_url": "https://foi.gov.ie/foi_units/the-irish-national-stud-company-ltd/"
         },
         "disclosures_page": {
           "url": null,
@@ -7686,8 +7858,10 @@
           "status": "not_attempted"
         },
         "foi_email": {
-          "email": null,
-          "status": "not_attempted"
+          "email": "foi@nohc.ie",
+          "status": "success",
+          "source_url": "https://nohc.ie/patients/your-rights-explained/",
+          "verified": true
         },
         "disclosures_page": {
           "url": null,
@@ -7721,8 +7895,9 @@
           "status": "success"
         },
         "foi_email": {
-          "email": null,
-          "status": "failed"
+          "email": "foi@pensionsauthority.ie",
+          "status": "success",
+          "source_url": "https://foi.gov.ie/foi_units/pensions-authority/"
         },
         "disclosures_page": {
           "url": "https://pensionsauthority.ie/trustee-hub/disclosure_compliance/",
@@ -7793,7 +7968,8 @@
         },
         "foi_email": {
           "email": "foi@teachingcouncil.ie",
-          "status": "success"
+          "status": "success",
+          "source_url": "https://www.teachingcouncil.ie/corporate-customer-services/freedom-of-information/"
         },
         "disclosures_page": {
           "url": "https://www.teachingcouncil.ie/corporate-customer-services/freedom-of-information/",
@@ -7865,8 +8041,9 @@
           "status": "not_attempted"
         },
         "foi_email": {
-          "email": null,
-          "status": "not_attempted"
+          "email": "foi@tipperaryetb.ie",
+          "status": "success",
+          "source_url": "https://foi.gov.ie/foi_units/etb-tipperary/"
         },
         "disclosures_page": {
           "url": null,
@@ -7901,7 +8078,8 @@
         },
         "foi_email": {
           "email": "foi@tii.ie",
-          "status": "success"
+          "status": "success",
+          "source_url": "https://www.tii.ie/compliance/freedom-of-information/"
         },
         "disclosures_page": {
           "url": "https://www.tii.ie/compliance/freedom-of-information/",
@@ -7936,7 +8114,8 @@
         },
         "foi_email": {
           "email": "information.compliance@tcd.ie",
-          "status": "success"
+          "status": "success",
+          "source_url": "https://www.tcd.ie/infocompliance/foi/"
         },
         "disclosures_page": {
           "url": "https://www.tcd.ie/infocompliance/foi/disclosure/",
@@ -8007,7 +8186,8 @@
         },
         "foi_email": {
           "email": "foi@water.ie",
-          "status": "success"
+          "status": "success",
+          "source_url": "https://www.water.ie/about/freedom-of-information"
         },
         "disclosures_page": {
           "url": "https://www.water.ie/about/freedom-of-information",
@@ -8042,7 +8222,8 @@
         },
         "foi_email": {
           "email": "foi@ucc.ie",
-          "status": "success"
+          "status": "success",
+          "source_url": "https://www.ucc.ie/en/ocla/legal-infocomp/informationcompliance/freedom/foi/"
         },
         "disclosures_page": {
           "url": "https://www.ucc.ie/en/ocla/legal-infocomp/informationcompliance/freedom/foi/",
@@ -8077,7 +8258,8 @@
         },
         "foi_email": {
           "email": "foi@ucd.ie",
-          "status": "success"
+          "status": "success",
+          "source_url": "https://www.ucd.ie/foi/"
         },
         "disclosures_page": {
           "url": "https://www.ucd.ie/foi/freedomofinformation/foidisclosurelog/",
@@ -8112,7 +8294,8 @@
         },
         "foi_email": {
           "email": "foi@ul.ie",
-          "status": "success"
+          "status": "success",
+          "source_url": "https://www.ul.ie/corporatesecretary/information-and-compliance/freedom-information"
         },
         "disclosures_page": {
           "url": "https://www.ul.ie/corporatesecretary/information-and-compliance/freedom-information",
@@ -8147,7 +8330,8 @@
         },
         "foi_email": {
           "email": "info@valuationtribunal.ie",
-          "status": "success"
+          "status": "success",
+          "source_url": "https://www.valuationtribunal.ie/about-us/foi-psi-function/"
         },
         "disclosures_page": {
           "url": "https://www.valuationtribunal.ie/about-us/foi-psi-function/",
@@ -8178,11 +8362,13 @@
         },
         "foi_page": {
           "url": null,
-          "status": "not_attempted"
+          "status": "failed"
         },
         "foi_email": {
-          "email": null,
-          "status": "not_attempted"
+          "email": "foi@vci.ie",
+          "status": "success",
+          "source_url": "https://www.vci.ie/freedom-of-information/",
+          "verified": true
         },
         "disclosures_page": {
           "url": null,
@@ -8216,8 +8402,10 @@
           "status": "not_attempted"
         },
         "foi_email": {
-          "email": null,
-          "status": "not_attempted"
+          "email": "foiofficer@watersafety.ie",
+          "status": "success",
+          "source_url": "https://watersafety.ie/contact/",
+          "verified": true
         },
         "disclosures_page": {
           "url": null,
@@ -8252,7 +8440,8 @@
         },
         "foi_email": {
           "email": "foirequests@wwetb.ie",
-          "status": "success"
+          "status": "success",
+          "source_url": "https://www.wwetb.ie/about/organisation/compliance/access-to-personal-and-non-personal-information/freedom-of-information-act-foi/freedom-of-information-act/"
         },
         "disclosures_page": {
           "url": "https://www.wwetb.ie/about/organisation/compliance/access-to-personal-and-non-personal-information/freedom-of-information-act-foi/freedom-of-information-act/",
@@ -8288,7 +8477,8 @@
         },
         "foi_email": {
           "email": "contact@waterfordcouncil.ie",
-          "status": "success"
+          "status": "success",
+          "source_url": "https://www.waterfordcouncil.ie/departments/corporate/communications/foi.htm"
         },
         "disclosures_page": {
           "url": "https://waterfordcouncil.ie/openness-transparency/freedom-of-information/foi-disclosure-logs/",
@@ -8323,7 +8513,8 @@
         },
         "foi_email": {
           "email": "foiofficer@westerncare.com",
-          "status": "success"
+          "status": "success",
+          "source_url": "https://westerncare.com/freedom-of-information/"
         },
         "disclosures_page": {
           "url": "https://westerncare.com/freedom-of-information/",
@@ -8357,8 +8548,10 @@
           "status": "success"
         },
         "foi_email": {
-          "email": null,
-          "status": "failed"
+          "email": "FOI@wdc.ie",
+          "status": "success",
+          "source_url": "https://westerndevelopment.ie/wp-content/uploads/2021/08/4.WDC-FOI-Policy-CC-PC.pdf",
+          "verified": true
         },
         "disclosures_page": {
           "url": "https://westerndevelopment.ie/about/governance/freedom-of-information/",
@@ -8394,7 +8587,8 @@
         },
         "foi_email": {
           "email": "foi@westmeathcoco.ie",
-          "status": "success"
+          "status": "success",
+          "source_url": "http://www.westmeathcoco.ie/en/ourservices/yourcouncil/datatransparencyfreedomofinformation/freedomofinformation/"
         },
         "disclosures_page": {
           "url": "http://www.westmeathcoco.ie/en/ourservices/yourcouncil/datatransparencyfreedomofinformation/freedomofinformationfoiresponses/",
@@ -8469,7 +8663,8 @@
         },
         "foi_email": {
           "email": "foi@wicklowcoco.ie",
-          "status": "success"
+          "status": "success",
+          "source_url": "https://www.wicklow.ie/Living/Your-Council/Governance/Freedom-Of-Information/How-To-Make-An-FOI-Request"
         },
         "disclosures_page": {
           "url": "https://www.wicklow.ie/Living/Your-Council/Governance/About-Freedom-of-Information",
@@ -8504,8 +8699,9 @@
           "status": "not_attempted"
         },
         "foi_email": {
-          "email": null,
-          "status": "not_attempted"
+          "email": "FOI.WRC@workplacerelations.ie",
+          "status": "success",
+          "source_url": "https://foi.gov.ie/foi_units/workplace-relations-commission/"
         },
         "disclosures_page": {
           "url": null,
@@ -8539,8 +8735,9 @@
           "status": "success"
         },
         "foi_email": {
-          "email": null,
-          "status": "failed"
+          "email": "info@alab.ie",
+          "status": "success",
+          "source_url": "https://foi.gov.ie/foi_units/aquacultural-licencing-appeals-board/"
         },
         "disclosures_page": {
           "url": "https://www.alab.ie/informationrequests/foireturns/",
@@ -8576,7 +8773,8 @@
         },
         "foi_email": {
           "email": "info@carrigleaservices.com",
-          "status": "success"
+          "status": "success",
+          "source_url": "http://carrigleaservices.com/?page_id=262"
         },
         "disclosures_page": {
           "url": "http://carrigleaservices.com/?page_id=262",
@@ -8607,11 +8805,12 @@
         },
         "foi_page": {
           "url": null,
-          "status": "success"
+          "status": "not_attempted"
         },
         "foi_email": {
-          "email": "whh.foi@nhs.net",
-          "status": "success"
+          "email": "info@cheshire.ie",
+          "status": "success",
+          "source_url": "https://foi.gov.ie/foi_units/cheshire-ireland/"
         },
         "disclosures_page": {
           "url": "https://northcheshireandmersey.nhs.uk/about-us/freedom-of-information/",
@@ -8680,8 +8879,9 @@
           "status": "not_attempted"
         },
         "foi_email": {
-          "email": null,
-          "status": "not_attempted"
+          "email": "foi@ioh.ie",
+          "status": "success",
+          "source_url": "https://foi.gov.ie/foi_units/incorporated-orthopaedic-hospital-clontarf/"
         },
         "disclosures_page": {
           "url": null,
@@ -8715,8 +8915,9 @@
           "status": "not_attempted"
         },
         "foi_email": {
-          "email": null,
-          "status": "not_attempted"
+          "email": "foi@lph.ie",
+          "status": "success",
+          "source_url": "https://foi.gov.ie/foi_units/leopardstown-park-hospital/"
         },
         "disclosures_page": {
           "url": null,
@@ -8750,8 +8951,9 @@
           "status": "not_attempted"
         },
         "foi_email": {
-          "email": null,
-          "status": "not_attempted"
+          "email": "mhclrb_inbox@justice.ie",
+          "status": "success",
+          "source_url": "https://foi.gov.ie/foi_units/mental-health-criminal-law-review-board/"
         },
         "disclosures_page": {
           "url": null,
@@ -8785,8 +8987,10 @@
           "status": "success"
         },
         "foi_email": {
-          "email": null,
-          "status": "failed"
+          "email": "deborah.gleeson@muiriosa.ie",
+          "status": "success",
+          "source_url": "https://www.muiriosa.ie/making-an-foi-request/",
+          "verified": true
         },
         "disclosures_page": {
           "url": "https://www.muiriosa.ie/freedom-of-information/",
@@ -8820,8 +9024,10 @@
           "status": "not_attempted"
         },
         "foi_email": {
-          "email": null,
-          "status": "not_attempted"
+          "email": "info@nesc.ie",
+          "status": "success",
+          "source_url": "https://www.nesc.ie/compliance/freedom-of-information/",
+          "verified": true
         },
         "disclosures_page": {
           "url": null,
@@ -8855,8 +9061,9 @@
           "status": "success"
         },
         "foi_email": {
-          "email": null,
-          "status": "failed"
+          "email": "nma@nationalmilkagency.ie",
+          "status": "success",
+          "source_url": "https://foi.gov.ie/foi_units/the-national-milk-agency/"
         },
         "disclosures_page": {
           "url": "https://nationalmilkagency.ie/freedom-of-information/disclosure-log/",
@@ -8890,8 +9097,9 @@
           "status": "not_attempted"
         },
         "foi_email": {
-          "email": null,
-          "status": "not_attempted"
+          "email": "foi@nph.ie",
+          "status": "success",
+          "source_url": "https://foi.gov.ie/foi_units/national-paediatric-hospital-development-fund/"
         },
         "disclosures_page": {
           "url": null,
@@ -8953,15 +9161,16 @@
       "status": {
         "website_url": {
           "url": "https://www.gov.ie/en/department-of-justice-home-affairs-and-migration/publications/office-of-the-state-pathologist/",
-          "status": "failed"
+          "status": "success"
         },
         "foi_page": {
           "url": null,
           "status": "not_attempted"
         },
         "foi_email": {
-          "email": null,
-          "status": "not_attempted"
+          "email": "foi@justice.ie",
+          "status": "success",
+          "source_url": "https://foi.gov.ie/foi_units/state-pathologist/"
         },
         "disclosures_page": {
           "url": null,
@@ -8988,15 +9197,16 @@
       "status": {
         "website_url": {
           "url": "https://www.gov.ie/en/parole-board/",
-          "status": "failed"
+          "status": "success"
         },
         "foi_page": {
-          "url": null,
-          "status": "not_attempted"
+          "url": "https://www.gov.ie/en/parole-board/organisation-information/parole-board-freedom-of-information-publication-scheme/",
+          "status": "success"
         },
         "foi_email": {
-          "email": null,
-          "status": "not_attempted"
+          "email": "foi@paroleboard.gov.ie",
+          "status": "success",
+          "source_url": "https://www.gov.ie/en/parole-board/organisation-information/parole-board-freedom-of-information-publication-scheme/"
         },
         "disclosures_page": {
           "url": null,
@@ -9030,8 +9240,10 @@
           "status": "not_attempted"
         },
         "foi_email": {
-          "email": null,
-          "status": "not_attempted"
+          "email": "info@aurorakilkenny.ie",
+          "status": "success",
+          "source_url": "https://www.aurorakilkenny.ie/freedom-of-information/",
+          "verified": true
         },
         "disclosures_page": {
           "url": null,
@@ -9101,8 +9313,9 @@
           "status": "not_attempted"
         },
         "foi_email": {
-          "email": null,
-          "status": "not_attempted"
+          "email": "foi@rhd.ie",
+          "status": "success",
+          "source_url": "https://foi.gov.ie/foi_units/royal-hospital-donnybrook/"
         },
         "disclosures_page": {
           "url": null,
@@ -9136,8 +9349,10 @@
           "status": "success"
         },
         "foi_email": {
-          "email": null,
-          "status": "failed"
+          "email": "foi@camphill.ie",
+          "status": "success",
+          "source_url": "https://camphill.ie/contact/freedom-of-information/",
+          "verified": true
         },
         "disclosures_page": {
           "url": "https://employment.camphill.ie/contact/freedom-of-information/",
@@ -9172,7 +9387,8 @@
         },
         "foi_email": {
           "email": "foi@ciboard.ie",
-          "status": "success"
+          "status": "success",
+          "source_url": "https://www.citizensinformationboard.ie/en/freedom_of_information/"
         },
         "disclosures_page": {
           "url": "https://www.citizensinformationboard.ie/en/freedom_of_information/foi_disclosure_log_and_other_information_to_be_published_routinely",
@@ -9207,7 +9423,8 @@
         },
         "foi_email": {
           "email": "foi@cdetb.ie",
-          "status": "success"
+          "status": "success",
+          "source_url": "https://www.cityofdublinetb.ie/about-us/corporate-services/freedom-of-information/"
         },
         "disclosures_page": {
           "url": "https://www.cityofdublinetb.ie/about-us/corporate-services/freedom-of-information/",
@@ -9237,12 +9454,13 @@
           "status": "success"
         },
         "foi_page": {
-          "url": null,
-          "status": "failed"
+          "url": "https://childabusecommission.ie/?page_id=266",
+          "status": "success"
         },
         "foi_email": {
-          "email": null,
-          "status": "not_attempted"
+          "email": "foi@cica.ie",
+          "status": "success",
+          "source_url": "https://childabusecommission.ie/?page_id=266"
         },
         "disclosures_page": {
           "url": null,
@@ -9272,12 +9490,13 @@
           "status": "success"
         },
         "foi_page": {
-          "url": null,
+          "url": "https://audit.gov.ie/en/freedom-of-information/",
           "status": "success"
         },
         "foi_email": {
           "email": "foi@audit.gov.ie",
-          "status": "success"
+          "status": "success",
+          "source_url": "https://www.audit.gov.ie/en/freedom-of-information/"
         },
         "disclosures_page": {
           "url": "https://www.audit.gov.ie/en/freedom-of-information/foi-disclosure-log/",
@@ -9307,12 +9526,13 @@
           "status": "success"
         },
         "foi_page": {
-          "url": null,
+          "url": "https://www.fisheriesireland.ie/freedom-of-information-request",
           "status": "success"
         },
         "foi_email": {
           "email": "foi@fisheriesireland.ie",
-          "status": "success"
+          "status": "success",
+          "source_url": "https://www.fisheriesireland.ie/who-we-are/how-we-can-help/freedom-of-information"
         },
         "disclosures_page": {
           "url": "https://www.fisheriesireland.ie/who-we-are/how-we-can-help/freedom-of-information",
@@ -9347,7 +9567,8 @@
         },
         "foi_email": {
           "email": "foi.officer@grireland.ie",
-          "status": "success"
+          "status": "success",
+          "source_url": "https://www.grireland.ie/About-GRI/freedom-of-information/"
         },
         "disclosures_page": {
           "url": "https://www.grireland.ie/About-GRI/freedom-of-information-publication-scheme/",
@@ -9382,8 +9603,10 @@
           "status": "success"
         },
         "foi_email": {
-          "email": null,
-          "status": "failed"
+          "email": "yvonnelyons@svhf.ie",
+          "status": "success",
+          "source_url": "https://svhf.ie/freedom-of-information/",
+          "verified": true
         },
         "disclosures_page": {
           "url": "https://svhf.ie/freedom-of-information/",
@@ -9417,8 +9640,9 @@
           "status": "success"
         },
         "foi_email": {
-          "email": null,
-          "status": "failed"
+          "email": "policy@oco.ie",
+          "status": "success",
+          "source_url": "https://foi.gov.ie/foi_units/ombudsman-office-of-the-ombudsman-for-children/"
         },
         "disclosures_page": {
           "url": "https://www.oco.ie/library/oco-freedom-of-information-publication-scheme/",
@@ -9489,7 +9713,8 @@
         },
         "foi_email": {
           "email": "foi@svuh.ie",
-          "status": "success"
+          "status": "success",
+          "source_url": "https://www.stvincents.ie/contact-us/freedom-of-information/"
         },
         "disclosures_page": {
           "url": "https://www.stvincents.ie/contact-us/freedom-of-information/",
@@ -9523,8 +9748,9 @@
           "status": "not_attempted"
         },
         "foi_email": {
-          "email": null,
-          "status": "not_attempted"
+          "email": "stmhfoi@stmichaels.ie",
+          "status": "success",
+          "source_url": "https://foi.gov.ie/foi_units/st-michaels-hospital/"
         },
         "disclosures_page": {
           "url": null,
@@ -9551,15 +9777,17 @@
       "status": {
         "website_url": {
           "url": "https://carlow.ie/",
-          "status": "failed"
+          "status": "success"
         },
         "foi_page": {
-          "url": null,
-          "status": "not_attempted"
+          "url": "https://carlow.ie/governance-and-administration/statutory-access-information/freedom-information-request/freedom",
+          "status": "success",
+          "verified": true
         },
         "foi_email": {
-          "email": null,
-          "status": "not_attempted"
+          "email": "foi@carlowcoco.ie",
+          "status": "success",
+          "source_url": "https://carlow.ie/governance-and-administration/statutory-access-information/freedom-information-request/freedom"
         },
         "disclosures_page": {
           "url": null,
@@ -9586,15 +9814,16 @@
       "status": {
         "website_url": {
           "url": "https://www.galway.ie/",
-          "status": "failed"
+          "status": "success"
         },
         "foi_page": {
-          "url": null,
-          "status": "not_attempted"
+          "url": "https://www.galway.ie/en/governance-administration/governance/freedom-information",
+          "status": "success"
         },
         "foi_email": {
-          "email": null,
-          "status": "not_attempted"
+          "email": "foi@galwaycoco.ie",
+          "status": "success",
+          "source_url": "https://www.galway.ie/en/governance-administration/governance/freedom-information"
         },
         "disclosures_page": {
           "url": null,
@@ -9621,15 +9850,16 @@
       "status": {
         "website_url": {
           "url": "https://laois.ie/",
-          "status": "failed"
+          "status": "success"
         },
         "foi_page": {
           "url": null,
-          "status": "not_attempted"
+          "status": "success"
         },
         "foi_email": {
-          "email": null,
-          "status": "not_attempted"
+          "email": "foi@laoiscoco.ie",
+          "status": "success",
+          "source_url": "https://laois.ie/governance-and-administration/statutory-access-to-information/freedom-of-information-request"
         },
         "disclosures_page": {
           "url": "https://laois.ie/governance-and-administration/statutory-access-to-information/freedom-of-information-disclosure-log-publication",
@@ -9661,11 +9891,12 @@
         },
         "foi_page": {
           "url": null,
-          "status": "not_attempted"
+          "status": "failed"
         },
         "foi_email": {
-          "email": null,
-          "status": "not_attempted"
+          "email": "foi@monaghancoco.ie",
+          "status": "success",
+          "source_url": "https://foi.gov.ie/foi_units/monaghan-co-co/"
         },
         "disclosures_page": {
           "url": null,
@@ -9692,7 +9923,7 @@
       "status": {
         "website_url": {
           "url": "https://www.offaly.ie/",
-          "status": "failed"
+          "status": "success"
         },
         "foi_page": {
           "url": "https://www.offaly.ie/freedom-of-information-request/",
@@ -9738,7 +9969,8 @@
         },
         "foi_email": {
           "email": "foi@fsi.gov.ie",
-          "status": "success"
+          "status": "success",
+          "source_url": "https://forensicscience.ie/corporate-services/freedom-of-information/"
         },
         "disclosures_page": {
           "url": "https://forensicscience.ie/corporate-services/freedom-of-information/",
@@ -9770,11 +10002,12 @@
         },
         "foi_page": {
           "url": null,
-          "status": "not_attempted"
+          "status": "failed"
         },
         "foi_email": {
-          "email": null,
-          "status": "not_attempted"
+          "email": "foi@hsa.ie",
+          "status": "success",
+          "source_url": "https://foi.gov.ie/foi_units/health-safety-authority/"
         },
         "disclosures_page": {
           "url": "https://www.hsa.ie/freedom_of_information/freedom_of_information_publication_scheme/foi_disclosure_log_and_other_information_to_be_published_routinely/",
@@ -9807,11 +10040,12 @@
         },
         "foi_page": {
           "url": null,
-          "status": "not_attempted"
+          "status": "failed"
         },
         "foi_email": {
-          "email": null,
-          "status": "not_attempted"
+          "email": "foi@rsa.ie",
+          "status": "success",
+          "source_url": "https://foi.gov.ie/foi_units/road-safety-authority/"
         },
         "disclosures_page": {
           "url": null,
@@ -9845,8 +10079,9 @@
           "status": "not_attempted"
         },
         "foi_email": {
-          "email": null,
-          "status": "not_attempted"
+          "email": "foi@stjohnshospital.ie",
+          "status": "success",
+          "source_url": "https://foi.gov.ie/foi_units/st-johns-hospital/"
         },
         "disclosures_page": {
           "url": null,

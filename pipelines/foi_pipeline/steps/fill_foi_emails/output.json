@@ -1,7 +1,7 @@
 {
   "metadata": {
     "step": "fill_foi_emails",
-    "completed_at": "2026-12-29T10:00:08.207374+00:00"
+    "completed_at": "2026-12-29T10:24:37.975046+00:00"
   },
   "results": [
     {
@@ -27,6 +27,15 @@
       "email_status": "found",
       "source": "override",
       "source_url": "https://www.avista.ie/freedom-of-information",
+      "overridden": true
+    },
+    {
+      "public_body_id": 1068,
+      "name": "Brothers of Charity Services Ireland",
+      "foi_email": "gina.magliocco@corlann.ie",
+      "email_status": "found",
+      "source": "override",
+      "source_url": "https://corlann.ie/freedom-of-information/",
       "overridden": true
     },
     {
@@ -69,6 +78,23 @@
       "email_status": "found",
       "source": "override",
       "source_url": "https://newchildrenshospital.ie/freedom-of-information/",
+      "overridden": true
+    },
+    {
+      "public_body_id": 1159,
+      "name": "Coombe Women and Infants University Hospital",
+      "foi_email": "foi@coombe.ie",
+      "email_status": "found",
+      "source": "foi.gov.ie",
+      "source_url": "https://foi.gov.ie/foi_units/coombe-women-infants-university-hospital/"
+    },
+    {
+      "public_body_id": 1160,
+      "name": "Cope Foundation",
+      "foi_email": "CareyN@horizonscork.ie",
+      "email_status": "found",
+      "source": "override",
+      "source_url": "https://www.horizonscork.ie/about/governance-and-leadership/freedom-of-information/",
       "overridden": true
     },
     {
@@ -129,6 +155,15 @@
       "source_url": "https://foi.gov.ie/foi_units/ida-ireland/"
     },
     {
+      "public_body_id": 1421,
+      "name": "Institute of Art, Design and Technology (IADT) Dun Laoghaire",
+      "foi_email": "foi@iadt.ie",
+      "email_status": "found",
+      "source": "override",
+      "source_url": "https://foi.gov.ie/foi_units/dun-laoghaire-institute-art-design-technology/",
+      "overridden": true
+    },
+    {
       "public_body_id": 1423,
       "name": "Intellectual Property Office of Ireland (IPOI)",
       "foi_email": "ipinfo@ipoi.gov.ie",
@@ -146,12 +181,30 @@
       "overridden": true
     },
     {
+      "public_body_id": 1433,
+      "name": "Irish Blood Transfusion Service (IBTS)",
+      "foi_email": "trish.mcnally@ibts.ie",
+      "email_status": "found",
+      "source": "override",
+      "source_url": "https://www.giveblood.ie/foi/",
+      "overridden": true
+    },
+    {
       "public_body_id": 1436,
       "name": "Irish Financial Services Appeals Tribunal",
       "foi_email": "registrar@ifsat.ie",
       "email_status": "found",
       "source": "foi.gov.ie",
       "source_url": "https://foi.gov.ie/foi_units/irish-financial-services-appeals-tribunal/"
+    },
+    {
+      "public_body_id": 1439,
+      "name": "Irish Manuscripts Commission",
+      "foi_email": "support@irishmanuscripts.ie",
+      "email_status": "found",
+      "source": "override",
+      "source_url": "https://www.irishmanuscripts.ie/contact-us/",
+      "overridden": true
     },
     {
       "public_body_id": 1442,
@@ -228,14 +281,6 @@
       "overridden": true
     },
     {
-      "public_body_id": 1594,
-      "name": "Office of Public Works",
-      "foi_email": "foiunit@opw.ie",
-      "email_status": "found",
-      "source": "foi.gov.ie",
-      "source_url": "https://foi.gov.ie/foi_units/office-of-public-works/"
-    },
-    {
       "public_body_id": 1595,
       "name": "Office of the Attorney General",
       "foi_email": "foirequest@ag.irlgov.ie",
@@ -299,6 +344,14 @@
       "email_status": "found",
       "source": "foi.gov.ie",
       "source_url": "https://foi.gov.ie/foi_units/st-lukes-radiation-oncology-centre/"
+    },
+    {
+      "public_body_id": 1755,
+      "name": "State Laboratory",
+      "foi_email": "foi@statelab.ie",
+      "email_status": "found",
+      "source": "foi.gov.ie",
+      "source_url": "https://foi.gov.ie/foi_units/state-laboratory/"
     },
     {
       "public_body_id": 1762,
@@ -418,6 +471,14 @@
       "source_url": "https://foi.gov.ie/foi_units/aquacultural-licencing-appeals-board/"
     },
     {
+      "public_body_id": 1109,
+      "name": "Cheshire Foundation",
+      "foi_email": "info@cheshire.ie",
+      "email_status": "found",
+      "source": "foi.gov.ie",
+      "source_url": "https://foi.gov.ie/foi_units/cheshire-ireland/"
+    },
+    {
       "public_body_id": 1415,
       "name": "Incorporated Orthopaedic Hospital",
       "foi_email": "foi@ioh.ie",
@@ -440,6 +501,15 @@
       "email_status": "found",
       "source": "foi.gov.ie",
       "source_url": "https://foi.gov.ie/foi_units/mental-health-criminal-law-review-board/"
+    },
+    {
+      "public_body_id": 1538,
+      "name": "Muiriosa Foundation",
+      "foi_email": "deborah.gleeson@muiriosa.ie",
+      "email_status": "found",
+      "source": "override",
+      "source_url": "https://www.muiriosa.ie/making-an-foi-request/",
+      "overridden": true
     },
     {
       "public_body_id": 1556,
@@ -475,14 +545,6 @@
       "source_url": "https://foi.gov.ie/foi_units/state-pathologist/"
     },
     {
-      "public_body_id": 1622,
-      "name": "Parole Board",
-      "foi_email": "foi@paroleboard.gov.ie",
-      "email_status": "found",
-      "source": "foi.gov.ie",
-      "source_url": "https://foi.gov.ie/foi_units/parole-board/"
-    },
-    {
       "public_body_id": 1684,
       "name": "Saint Patrick's Centre (Kilkenny) T/A Aurora Enriching Lives Enriching Communities",
       "foi_email": "info@aurorakilkenny.ie",
@@ -509,12 +571,13 @@
       "overridden": true
     },
     {
-      "public_body_id": 1154,
-      "name": "Commission to Inquire into Child Abuse (CICA)",
-      "foi_email": "foi@cica.ie",
+      "public_body_id": 1746,
+      "name": "St Vincents Hospital Fairview",
+      "foi_email": "yvonnelyons@svhf.ie",
       "email_status": "found",
-      "source": "foi.gov.ie",
-      "source_url": "https://foi.gov.ie/foi_units/commission-to-inquire-into-child-abuse/"
+      "source": "override",
+      "source_url": "https://svhf.ie/freedom-of-information/",
+      "overridden": true
     },
     {
       "public_body_id": 1611,
@@ -531,30 +594,6 @@
       "email_status": "found",
       "source": "foi.gov.ie",
       "source_url": "https://foi.gov.ie/foi_units/st-michaels-hospital/"
-    },
-    {
-      "public_body_id": 1085,
-      "name": "Carlow County Council",
-      "foi_email": "foi@carlowcoco.ie",
-      "email_status": "found",
-      "source": "foi.gov.ie",
-      "source_url": "https://foi.gov.ie/foi_units/carlow-co-co/"
-    },
-    {
-      "public_body_id": 1342,
-      "name": "Galway County Council",
-      "foi_email": "foi@galwaycoco.ie",
-      "email_status": "found",
-      "source": "foi.gov.ie",
-      "source_url": "https://foi.gov.ie/foi_units/galway-co-co/"
-    },
-    {
-      "public_body_id": 1470,
-      "name": "Laois County Council",
-      "foi_email": "foi@laoiscoco.ie",
-      "email_status": "found",
-      "source": "foi.gov.ie",
-      "source_url": "https://foi.gov.ie/foi_units/laois-co-co/"
     },
     {
       "public_body_id": 1525,
