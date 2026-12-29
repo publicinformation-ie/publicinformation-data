@@ -21,16 +21,55 @@ FOI_PAGE_BLOCKLIST = {
 }
 
 
+def _site_url(context: dict) -> str | None:
+    """The body's website from a find_foi_pages error, or None if the error
+    does not identify it. `website_url` is the full URL; `url` is cut down to
+    its host by the error writer (older errors have nothing else). On gov.ie
+    the host alone does not say which pages are the body's."""
+    url = context.get("website_url") or context.get("url") or ""
+    if url.endswith("..."):  # truncated by the error writer
+        return None
+    if "://" not in url:
+        url = f"https://{url}"
+    try:
+        parsed = urlparse(url)
+    except ValueError:
+        return None
+    if not is_safe_url(url):
+        return None
+    if _host(url) == "gov.ie" and not parsed.path.strip("/"):
+        return None
+    return url
+
+
+def _host(url: str) -> str:
+    return (urlparse(url).hostname or "").removeprefix("www.")
+
+
+def _on_own_site(link: str, website_url: str) -> bool:
+    """True if link is on the body's host, ignoring "www.", or on a subdomain
+    either way. gov.ie is shared, so there the body's path must match too."""
+    site, found = _host(website_url), _host(link)
+    if not site or not found:
+        return False
+    if site == "gov.ie":
+        prefix = urlparse(website_url).path.rstrip("/")
+        path = urlparse(link).path
+        return found == site and (path == prefix or path.startswith(prefix + "/"))
+    if found == "gov.ie":
+        return False
+    return found == site or found.endswith("." + site) or site.endswith("." + found)
+
+
 def _build_query(website_url: str, name: str) -> str:
     domain = urlparse(website_url).netloc
     return f"site:{domain} {name} freedom of information"
 
 
-def _pick_foi_url(results: list, website_url: str) -> str | None:
-    parsed_site = urlparse(website_url)
-    is_gov_ie = parsed_site.netloc == "www.gov.ie"
-    path_prefix = parsed_site.path if is_gov_ie else None
-
+def _pick_foi_url(results: list, website_url: str) -> tuple[str | None, list[str]]:
+    """The first FOI-looking result on the body's own site, and the FOI-looking
+    results passed over because they are not on it."""
+    off_site = []
     for r in results:
         link = r.get("link", "")
         if not link:
@@ -39,12 +78,41 @@ def _pick_foi_url(results: list, website_url: str) -> str | None:
             validate_url_or_raise(link, context="apify_result")
         except ValueError:
             continue
-        parsed_link = urlparse(link)
-        if is_gov_ie and not parsed_link.path.startswith(path_prefix):
+        if not any(kw in urlparse(link).path.lower() for kw in FOI_URL_KEYWORDS):
             continue
-        if any(kw in parsed_link.path.lower() for kw in FOI_URL_KEYWORDS):
-            return link
-    return None
+        if _on_own_site(link, website_url):
+            return link, off_site
+        off_site.append(link)
+    return None, off_site
+
+
+def _log(step_dir, error_type, message, context):
+    append_error(step_dir, {
+        "step": STEP_NAME,
+        "timestamp": datetime.now(timezone.utc).isoformat(),
+        "error_type": error_type,
+        "error_message": message,
+        "context": context,
+    })
+
+
+def _drop_off_site_results(step_dir, writer):
+    """Remove search results cached before results had to be on the body's own
+    site. Their bodies are searched again if the crawl still finds nothing."""
+    for r in list(writer.results):
+        if r.get("source_method") != "apify" or r.get("overridden"):
+            continue
+        site = r.get("official_website_url") or ""
+        if "://" not in site:
+            site = f"https://{site}"
+        if _on_own_site(r["foi_page_url"], site):
+            continue
+        writer.results.remove(r)
+        writer.processed_keys.discard(r["public_body_id"])
+        _log(step_dir, "OffHostResult",
+             f"Cached search result is not on the body's own site: {r['foi_page_url']}",
+             {"public_body_id": r["public_body_id"], "name": r.get("name", ""),
+              "website_url": r.get("official_website_url"), "foi_page_url": r["foi_page_url"]})
 
 
 def process(input_data, step_dir, writer, crawl_errors=None, verbose=False):
@@ -53,6 +121,7 @@ def process(input_data, step_dir, writer, crawl_errors=None, verbose=False):
 
     errors_path = Path(step_dir) / "errors.json"
     write_json(errors_path, [])
+    _drop_off_site_results(step_dir, writer)
 
     for body in input_data.get("results", []):
         body_id = body["public_body_id"]
@@ -60,38 +129,37 @@ def process(input_data, step_dir, writer, crawl_errors=None, verbose=False):
             continue
         writer.append([body])
 
-    need_search = [
-        e for e in crawl_errors
-        if not writer.is_processed(e["context"]["public_body_id"])
-    ]
-    if not need_search:
-        return
-
     query_map = {}
-    for e in need_search:
+    for e in crawl_errors:
         ctx = e["context"]
-        query = _build_query(ctx["url"], ctx["name"])
-        query_map[query] = e
+        if writer.is_processed(ctx["public_body_id"]) or e.get("error_type") == "WebsiteMissing":
+            continue  # no website: no domain to search
+        url = _site_url(ctx)
+        if url is None:
+            _log(step_dir, "UnusableWebsiteUrl",
+                 f"Cannot tell which site belongs to {ctx['name']}; not searched", ctx)
+            continue
+        query_map[_build_query(url, ctx["name"])] = (ctx, url)
+
+    if not query_map:
+        return
 
     search_results = batch_search(list(query_map.keys()))
 
-    for query, e in query_map.items():
-        ctx = e["context"]
+    for query, (ctx, url) in query_map.items():
         body_id = ctx["public_body_id"]
         name = ctx["name"]
-        url = ctx["url"]
 
-        results = search_results.get(query, [])
-        foi_url = _pick_foi_url(results, url)
+        foi_url, off_site = _pick_foi_url(search_results.get(query, []), url)
 
+        if foi_url is None and off_site:
+            _log(step_dir, "OffHostResult",
+                 f"Search results for {name} are not on its own site ({url})",
+                 {**ctx, "rejected_urls": off_site})
+            continue
         if foi_url is None or foi_url in FOI_PAGE_BLOCKLIST:
-            append_error(step_dir, {
-                "step": STEP_NAME,
-                "timestamp": datetime.now(timezone.utc).isoformat(),
-                "error_type": "FoiPageNotFound",
-                "error_message": f"No FOI page found via Apify search for {name} ({url})",
-                "context": {"url": url, "public_body_id": body_id, "name": name},
-            })
+            _log(step_dir, "FoiPageNotFound",
+                 f"No FOI page found via Apify search for {name} ({url})", ctx)
             continue
 
         writer.append([{
