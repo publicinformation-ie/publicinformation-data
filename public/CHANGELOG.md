@@ -4,6 +4,13 @@ All notable changes to the Public Bodies dataset will be documented in this file
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
+## [foi-disclosures 1.1.0] - 2026-12-29 (text hidden in source PDFs)
+
+Content change. `owl:versionInfo` stays the same: no schema change.
+
+### Removed
+- Names in six requests that three public bodies had blacked out in their logs, but whose text was still in the PDF. Each is now `[name removed]`. The requests are still listed under the same `row_id`.
+
 ## [motions 3.1.0] - 2026-12-29 (Tipperary budget meeting of 27 November 2026)
 
 Content change. `owl:versionInfo` stays 3.1.0: no schema change.
