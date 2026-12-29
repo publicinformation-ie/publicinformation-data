@@ -1,5 +1,5 @@
 {
-  "total_motions": 54086,
+  "total_motions": 54095,
   "total_bodies": 27,
   "total_municipal_districts": 20,
   "files": [
@@ -96,8 +96,8 @@
       "public_body": "https://data.publicinformation.ie/body/laois-county-council",
       "path": "bodies/laois-county-council.csv",
       "url": "https://data.publicinformation.ie/latest/motions/bodies/laois-county-council.csv",
-      "row_count": 628,
-      "sha256": "9e595103a111dcbe08f0543d929902cf8cbcdc4a1c5b9d76ce58604ec76212ce"
+      "row_count": 637,
+      "sha256": "7d0ee1eb422a500b5212113ee429dd02084f4c15580e5ea8f8faea425488527b"
     },
     {
       "kind": "body",
