@@ -43,3 +43,7 @@ Supports **incremental resumption**.
 Block-level elements (`div`, `p`, `li`, `td`, `br`, ...) are separated before the page text is searched, so an address does not run into the next block (`foi@example.ieaddress`). Inline elements stay joined, because addresses are often split across them; text glued only by inline elements is therefore still possible. `find_foi_email_pages` uses the same function.
 
 Cloudflare-obfuscated addresses (`data-cfemail`, `/cdn-cgi/l/email-protection#…`), which browsers show as normal text, are decoded from the page as served. Malformed values are ignored. Nothing here gets past bot challenges or 403s.
+
+## Stale records
+
+An unscoped run drops a cached record, unless it is overridden, when the body's `foi_page_url` in the input has changed or the body has left the input. A changed page is then processed again.

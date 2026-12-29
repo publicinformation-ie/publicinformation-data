@@ -33,3 +33,7 @@ Supports **incremental resumption**.
 
 - `errors.json` — connection or timeout errors per body.
 - `output_schema.json` — JSON Schema for the output format.
+
+## Stale records
+
+An unscoped run drops a cached record, unless it is overridden, when the body's `foi_page_url` in the input has changed or the body has left the input. A changed page is then processed again.

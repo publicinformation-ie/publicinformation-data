@@ -164,6 +164,8 @@ def main():
                                override_path=override_path,
                                target_public_body=args.public_body, input_path=args.input)
 
+    writer.evict_changed_pages(input_data["results"])
+
     if writer.processed_keys:
         print(f"Resuming: {len(writer.processed_keys)} already done, skipping...")
 

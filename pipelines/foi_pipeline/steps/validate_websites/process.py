@@ -13,22 +13,10 @@ STEP_NAME = "validate_websites"
 
 def evict_outdated_records(writer, input_data):
     """Evict cached records that are not a finished result, so they are checked
-    again: the site was unreachable, or the input now gives another URL.
-    Overridden records stay as they are.
-
-    A resumed run evicts nothing: the interrupted run already did, and its
-    fresh records (which may be unreachable) must not be fetched twice."""
-    if writer.resumed:
-        return
+    again: the site was unreachable, or the input now gives another URL."""
     urls = {b["public_body_id"]: b.get("official_website_url") for b in input_data["results"]}
-    outdated = {
-        r["public_body_id"]
-        for r in writer.results
-        if not r.get("overridden")
-        and r["public_body_id"] in urls
-        and (not r.get("is_reachable") or r.get("official_website_url") != urls[r["public_body_id"]])
-    }
-    writer._evict_keys(outdated)
+    writer.evict_outdated(lambda r: r["public_body_id"] in urls and (
+        not r.get("is_reachable") or r.get("official_website_url") != urls[r["public_body_id"]]))
 
 
 def process(input_data, step_dir, writer, verbose=False):
