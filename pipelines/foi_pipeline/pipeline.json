@@ -25,13 +25,15 @@
     "extract_disclosures_canonicalize",
     "extract_disclosures_canonicalize_rows",
     "extract_disclosures_deduplicate",
+    "fill_foi_emails",
     "export_status",
     "generate_topics",
     "db_upload",
     "sync_backlog"
   ],
   "always_run": [
-    "fingerprint_disclosure_pages"
+    "fingerprint_disclosure_pages",
+    "fill_foi_emails"
   ],
   "paid_steps": {
     "find_foi_pages_search": [

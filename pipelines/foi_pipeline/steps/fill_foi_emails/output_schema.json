@@ -1,0 +1,30 @@
+{
+  "type": "object",
+  "required": ["metadata", "results"],
+  "properties": {
+    "metadata": {
+      "type": "object",
+      "required": ["step", "completed_at"],
+      "properties": {
+        "step": { "type": "string" },
+        "completed_at": { "type": "string", "format": "date-time" }
+      }
+    },
+    "results": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["public_body_id", "name", "foi_email", "email_status", "source", "source_url"],
+        "properties": {
+          "public_body_id": { "type": "integer" },
+          "name": { "type": "string" },
+          "foi_email": { "type": "string" },
+          "email_status": { "const": "found" },
+          "source": { "enum": ["override", "foi.gov.ie"] },
+          "source_url": { "type": "string" },
+          "overridden": { "type": "boolean" }
+        }
+      }
+    }
+  }
+}

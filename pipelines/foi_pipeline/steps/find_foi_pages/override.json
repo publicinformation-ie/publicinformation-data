@@ -174,5 +174,13 @@
     "foi_page_url": "https://www.ipa.ie/freedom-of-information/",
     "source_method": "manual",
     "overridden": true
+  },
+  {
+    "public_body_id": 1085,
+    "name": "Carlow County Council",
+    "official_website_url": "https://carlow.ie/",
+    "foi_page_url": "https://carlow.ie/governance-and-administration/statutory-access-information/freedom-information-request/freedom",
+    "source_method": "manual",
+    "overridden": true
   }
 ]

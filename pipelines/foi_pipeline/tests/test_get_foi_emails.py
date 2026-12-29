@@ -1,6 +1,6 @@
 import json
 import pytest
-from steps.get_foi_emails.process import process, STEP_NAME
+from steps.get_foi_emails.process import process, extract_emails, pick_foi_email, STEP_NAME
 
 INPUT = {
     "metadata": {"step": "check_foi_pages", "completed_at": "2026-05-04T00:00:00+00:00"},
@@ -150,3 +150,50 @@ def test_found_has_no_candidate_emails(requests_mock, tmp_path, make_writer):
     process(INPUT, tmp_path, writer)
     a = next(r for r in writer.results if r["public_body_id"] == 1001)
     assert "candidate_emails" not in a
+
+
+@pytest.mark.parametrize("html", [
+    "<div>foi@artscouncil.ie</div><div>address</div>",
+    "<p>foi@artscouncil.ie</p>address",
+    "foi@artscouncil.ie<br>address",
+    "<ul><li>foi@artscouncil.ie</li><li>address</li></ul>",
+    "<table><tr><td>Email</td><td>foi@artscouncil.ie</td><td>address</td></tr></table>",
+    "D18 XN80<p>foi@artscouncil.ie</p>",
+    "email<div>foi@artscouncil.ie</div>",
+])
+def test_block_elements_are_not_glued(html):
+    assert extract_emails(f"<html><body>{html}</body></html>") == ["foi@artscouncil.ie"]
+
+
+def test_address_split_by_inline_tags_is_kept():
+    html = "<p>foi<span>@</span><b>artscouncil</b>.ie</p>"
+    assert extract_emails(html) == ["foi@artscouncil.ie"]
+
+
+def _cfencode(text, key=0x42):
+    return f"{key:02x}" + "".join(f"{b ^ key:02x}" for b in text.encode())
+
+
+def test_cloudflare_data_cfemail_is_decoded():
+    html = f'<p><span class="__cf_email__" data-cfemail="{_cfencode("FOI@rhd.ie")}">[email&#160;protected]</span></p>'
+    assert extract_emails(html) == ["foi@rhd.ie"]
+
+
+def test_cloudflare_protection_link_is_decoded_without_query():
+    href = "/cdn-cgi/l/email-protection#" + _cfencode("foi@ncca.ie?subject=FOI request")
+    assert extract_emails(f'<a href="{href}">Email us</a>') == ["foi@ncca.ie"]
+
+
+def test_cloudflare_foi_address_is_preferred():
+    html = "".join(f'<span data-cfemail="{_cfencode(a)}"></span>' for a in ("info@ncca.ie", "foi@ncca.ie"))
+    assert pick_foi_email(extract_emails(html)) == ("foi@ncca.ie", "found")
+
+
+@pytest.mark.parametrize("value", [
+    "", "4", "42", "zz11", "422", _cfencode("foi@rhd.ie")[:-1],
+    _cfencode("not an address"), _cfencode("x foi@rhd.ie"), "42 2a 2b", "00ff",
+])
+def test_cloudflare_malformed_value_is_ignored(value):
+    html = (f'<span data-cfemail="{value}"></span>'
+            f'<a href="/cdn-cgi/l/email-protection#{value}">x</a>')
+    assert extract_emails(html) == []

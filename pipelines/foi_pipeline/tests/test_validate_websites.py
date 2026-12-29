@@ -125,3 +125,64 @@ def test_public_body_scoped_leaves_others_untouched(requests_mock, tmp_path, mon
     assert results[1003]["marker"] == "keep-1003"
     assert "marker" not in results[1002] or results[1002]["marker"] != "old-1002"
     assert _read_json(tmp_path / "dirty_ids.json") == [1002]
+
+
+def _cached(bid, url, reachable, **extra):
+    return {"public_body_id": bid, "name": "x", "official_website_url": url,
+            "is_reachable": reachable, "http_status": 200 if reachable else 404,
+            "checked_at": "2026-05-07T00:00:00+00:00", **extra}
+
+
+def _run_main(tmp_path, monkeypatch, cached, override=None):
+    out = tmp_path / "output.json"
+    _write_json(out, {"metadata": {"step": STEP_NAME}, "results": cached})
+    if override is not None:
+        _write_json(tmp_path / "override.json", override)
+    inp = tmp_path / "input.json"
+    _write_json(inp, INPUT)
+    monkeypatch.setattr(_proc, "__file__", str(tmp_path / "process.py"))
+    monkeypatch.setattr(_sys, "argv", ["process.py", "--input", str(inp), "--output", str(out)])
+    _proc.main()
+    return {r["public_body_id"]: r for r in _read_json(out)["results"]}
+
+
+def test_cached_unreachable_record_is_rechecked(requests_mock, tmp_path, monkeypatch):
+    requests_mock.get("https://dept-a.ie/", status_code=200)
+    got = _run_main(tmp_path, monkeypatch, [
+        _cached(1001, "https://dept-a.ie/", False),
+        _cached(1002, "https://dept-b.ie/", True),
+    ])
+    assert got[1001]["is_reachable"] is True
+    assert [r.url for r in requests_mock.request_history] == ["https://dept-a.ie/"]
+
+
+def test_cached_record_with_changed_url_is_rechecked(requests_mock, tmp_path, monkeypatch):
+    requests_mock.get("https://dept-a.ie/", status_code=200)
+    got = _run_main(tmp_path, monkeypatch, [
+        _cached(1001, "https://old-a.ie/", True),
+        _cached(1002, "https://dept-b.ie/", True),
+    ])
+    assert got[1001]["official_website_url"] == "https://dept-a.ie/"
+    assert len(requests_mock.request_history) == 1
+
+
+def test_overridden_record_is_not_rechecked(requests_mock, tmp_path, monkeypatch):
+    override = _cached(1001, "https://manual-a.ie/", False, overridden=True)
+    got = _run_main(tmp_path, monkeypatch, [override, _cached(1002, "https://dept-b.ie/", True)],
+                    override=[override])
+    assert got[1001] == override
+    assert requests_mock.request_history == []
+
+
+def test_resumed_run_does_not_recheck_records_it_already_checked(requests_mock, tmp_path, monkeypatch):
+    requests_mock.get("https://dept-a.ie/", status_code=404)
+    requests_mock.get("https://dept-b.ie/", exc=KeyboardInterrupt)
+    cached = [_cached(1001, "https://dept-a.ie/", False), _cached(1002, "https://dept-b.ie/", False)]
+    with pytest.raises(KeyboardInterrupt):
+        _run_main(tmp_path, monkeypatch, cached)
+    requests_mock.reset_mock()
+    requests_mock.get("https://dept-b.ie/", status_code=200)
+    _proc.main()
+    assert [r.url for r in requests_mock.request_history] == ["https://dept-b.ie/"]
+    got = {r["public_body_id"]: r for r in _read_json(tmp_path / "output.json")["results"]}
+    assert got[1001]["http_status"] == 404 and got[1002]["is_reachable"] is True

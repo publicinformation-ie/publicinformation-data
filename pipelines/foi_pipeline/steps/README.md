@@ -25,6 +25,7 @@ The authoritative step order is defined in [`../pipeline.json`](../pipeline.json
 | 16 | [`extract_disclosures_canonicalize`](extract_disclosures_canonicalize/) | Maps raw column headers to canonical field names and emits flat FOI request records. |
 | 17 | [`extract_disclosures_canonicalize_rows`](extract_disclosures_canonicalize_rows/) | Normalizes decision_status field values to a canonical set of seven status values. |
 | 18 | [`extract_disclosures_deduplicate`](extract_disclosures_deduplicate/) | Removes duplicate FOI records by treating `foi_reference_id` as a unique identifier per public body. |
+| 18a | [`fill_foi_emails`](fill_foi_emails/) | Fills missing FOI emails from foi.gov.ie's directory and hand-checked overrides (no network). |
 | 19 | [`export_status`](export_status/) | Fan-in step: merges all step outputs into a unified per-body status report and writes the public JSON files consumed by the website. |
 | 20 | [`generate_topics`](generate_topics/) | Matches canonical FOI records to keyword-defined topics and writes `public/topics.json`. |
 | 21 | [`db_upload`](db_upload/) | Clears the six pipeline-data tables in the libSQL database and re-populates them from all upstream step outputs. |

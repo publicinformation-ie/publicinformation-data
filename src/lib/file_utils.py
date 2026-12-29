@@ -383,6 +383,30 @@ class IncrementalWriter:
             f"{', '.join(str(k) for k in sorted(evicted_body_ids))}"
         )
 
+    def evict_outdated(self, is_outdated):
+        """Evict, and mark dirty, cached non-overridden records that
+        is_outdated() says no longer match the input, so they are redone or
+        dropped.
+
+        Does nothing on a scoped run (only its target may be evicted, which
+        __init__ did) or a resumed one (the interrupted run already did, and
+        its fresh records must not be redone)."""
+        if self.resumed or not self._unscoped:
+            return
+        self._evict_keys({
+            r["public_body_id"] for r in self.results
+            if not r.get("overridden")
+            and r["public_body_id"] not in self._override_keys
+            and is_outdated(r)
+        })
+
+    def evict_changed_pages(self, inputs, field="foi_page_url"):
+        """evict_outdated() for records whose page differs from the input's,
+        or whose body has left the input."""
+        pages = {r["public_body_id"]: r.get(field) for r in inputs}
+        self.evict_outdated(
+            lambda r: r["public_body_id"] not in pages or pages[r["public_body_id"]] != r.get(field))
+
     def _load_overrides(self, override_path):
         overrides = read_json(override_path)
 

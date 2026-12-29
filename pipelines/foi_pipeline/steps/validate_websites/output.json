@@ -1,7 +1,7 @@
 {
   "metadata": {
     "step": "validate_websites",
-    "completed_at": "2026-12-11T17:06:37.025071+00:00"
+    "completed_at": "2026-12-29T10:20:05.899665+00:00"
   },
   "results": [
     {
@@ -45,14 +45,6 @@
       "checked_at": "2026-07-03T09:53:21.917715+00:00"
     },
     {
-      "public_body_id": 1023,
-      "name": "Approved Housing Bodies Regulatory Authority (AHBRA)",
-      "official_website_url": null,
-      "is_reachable": false,
-      "http_status": null,
-      "checked_at": "2026-07-03T09:53:21.919093+00:00"
-    },
-    {
       "public_body_id": 1047,
       "name": "Beaumont Hospital",
       "official_website_url": "https://www.beaumont.ie/",
@@ -77,22 +69,6 @@
       "checked_at": "2026-07-03T09:53:23.557144+00:00"
     },
     {
-      "public_body_id": 1078,
-      "name": "Camphill Communities of Ireland",
-      "official_website_url": "https://employment.camphill.ie/",
-      "is_reachable": true,
-      "http_status": 200,
-      "checked_at": "2026-07-03T09:53:24.427002+00:00"
-    },
-    {
-      "public_body_id": 1085,
-      "name": "Carlow County Council",
-      "official_website_url": null,
-      "is_reachable": false,
-      "http_status": null,
-      "checked_at": "2026-07-03T09:53:24.429067+00:00"
-    },
-    {
       "public_body_id": 1094,
       "name": "Cavan County Council",
       "official_website_url": "https://www.cavancoco.ie/",
@@ -107,14 +83,6 @@
       "is_reachable": true,
       "http_status": 200,
       "checked_at": "2026-07-03T09:53:33.668576+00:00"
-    },
-    {
-      "public_body_id": 1105,
-      "name": "Central Remedial Clinic",
-      "official_website_url": null,
-      "is_reachable": false,
-      "http_status": null,
-      "checked_at": "2026-07-03T09:53:33.669666+00:00"
     },
     {
       "public_body_id": 1106,
@@ -189,28 +157,12 @@
       "checked_at": "2026-07-03T09:53:38.970568+00:00"
     },
     {
-      "public_body_id": 1154,
-      "name": "Commission to Inquire into Child Abuse (CICA)",
-      "official_website_url": "https://www.childabusecommission.com/",
-      "is_reachable": true,
-      "http_status": 200,
-      "checked_at": "2026-07-03T09:53:39.230910+00:00"
-    },
-    {
       "public_body_id": 1156,
       "name": "Competition and Consumer Protection Commission",
       "official_website_url": "https://www.ccpc.ie/",
       "is_reachable": true,
       "http_status": 200,
       "checked_at": "2026-07-03T09:53:39.337483+00:00"
-    },
-    {
-      "public_body_id": 1157,
-      "name": "Comptroller and Auditor General",
-      "official_website_url": "https://www.cao.ie/",
-      "is_reachable": true,
-      "http_status": 200,
-      "checked_at": "2026-07-03T09:53:39.379616+00:00"
     },
     {
       "public_body_id": 1159,
@@ -259,14 +211,6 @@
       "is_reachable": true,
       "http_status": 200,
       "checked_at": "2026-07-03T09:53:40.299772+00:00"
-    },
-    {
-      "public_body_id": 1181,
-      "name": "Criminal Injuries Compensation Tribunal",
-      "official_website_url": null,
-      "is_reachable": false,
-      "http_status": null,
-      "checked_at": "2026-07-03T09:53:40.301566+00:00"
     },
     {
       "public_body_id": 1194,
@@ -565,14 +509,6 @@
       "checked_at": "2026-07-03T09:53:49.564310+00:00"
     },
     {
-      "public_body_id": 1342,
-      "name": "Galway County Council",
-      "official_website_url": null,
-      "is_reachable": false,
-      "http_status": null,
-      "checked_at": "2026-07-03T09:53:49.567293+00:00"
-    },
-    {
       "public_body_id": 1349,
       "name": "Gas Networks Ireland",
       "official_website_url": "https://www.gasnetworks.ie/",
@@ -669,14 +605,6 @@
       "checked_at": "2026-07-03T09:53:52.257807+00:00"
     },
     {
-      "public_body_id": 1417,
-      "name": "Inland Fisheries Ireland",
-      "official_website_url": "https://fishinginireland.info/",
-      "is_reachable": true,
-      "http_status": 200,
-      "checked_at": "2026-07-03T09:53:52.495126+00:00"
-    },
-    {
       "public_body_id": 1420,
       "name": "Insolvency Service Ireland",
       "official_website_url": "https://www.gov.ie/en/insolvency-service-of-ireland/",
@@ -693,22 +621,6 @@
       "checked_at": "2026-07-03T09:53:52.611792+00:00"
     },
     {
-      "public_body_id": 1423,
-      "name": "Intellectual Property Office of Ireland (IPOI)",
-      "official_website_url": null,
-      "is_reachable": false,
-      "http_status": null,
-      "checked_at": "2026-07-03T09:53:52.613714+00:00"
-    },
-    {
-      "public_body_id": 1425,
-      "name": "International Protection Appeals Tribunal",
-      "official_website_url": null,
-      "is_reachable": false,
-      "http_status": null,
-      "checked_at": "2026-07-03T09:53:52.614982+00:00"
-    },
-    {
       "public_body_id": 1433,
       "name": "Irish Blood Transfusion Service (IBTS)",
       "official_website_url": "https://www.giveblood.ie/",
@@ -723,14 +635,6 @@
       "is_reachable": true,
       "http_status": 200,
       "checked_at": "2026-07-03T09:53:52.807642+00:00"
-    },
-    {
-      "public_body_id": 1436,
-      "name": "Irish Financial Services Appeals Tribunal",
-      "official_website_url": null,
-      "is_reachable": false,
-      "http_status": null,
-      "checked_at": "2026-07-03T09:53:52.809064+00:00"
     },
     {
       "public_body_id": 1437,
@@ -805,14 +709,6 @@
       "checked_at": "2026-07-03T09:53:54.099231+00:00"
     },
     {
-      "public_body_id": 1470,
-      "name": "Laois County Council",
-      "official_website_url": null,
-      "is_reachable": false,
-      "http_status": null,
-      "checked_at": "2026-07-03T09:53:54.100588+00:00"
-    },
-    {
       "public_body_id": 1471,
       "name": "Law Reform Commission",
       "official_website_url": "https://www.lawreform.ie/",
@@ -885,14 +781,6 @@
       "checked_at": "2026-07-03T09:54:05.427932+00:00"
     },
     {
-      "public_body_id": 1507,
-      "name": "Mater Misericordiae University Hospital",
-      "official_website_url": null,
-      "is_reachable": false,
-      "http_status": null,
-      "checked_at": "2026-07-03T09:54:05.429768+00:00"
-    },
-    {
       "public_body_id": 1508,
       "name": "Mayo County Council",
       "official_website_url": "https://www.mayo.ie/en-ie/home",
@@ -909,44 +797,12 @@
       "checked_at": "2026-07-03T09:54:06.118652+00:00"
     },
     {
-      "public_body_id": 1515,
-      "name": "Medical Bureau of Road Safety",
-      "official_website_url": null,
-      "is_reachable": false,
-      "http_status": null,
-      "checked_at": "2026-07-03T09:54:06.120535+00:00"
-    },
-    {
       "public_body_id": 1516,
       "name": "Medical Council",
       "official_website_url": "https://www.medicalcouncil.ie/",
       "is_reachable": true,
       "http_status": 200,
       "checked_at": "2026-07-03T09:54:06.562852+00:00"
-    },
-    {
-      "public_body_id": 1519,
-      "name": "Mental Health Commission",
-      "official_website_url": null,
-      "is_reachable": false,
-      "http_status": null,
-      "checked_at": "2026-07-03T09:54:06.566420+00:00"
-    },
-    {
-      "public_body_id": 1520,
-      "name": "Mercy University Hospital, Cork",
-      "official_website_url": null,
-      "is_reachable": false,
-      "http_status": null,
-      "checked_at": "2026-07-03T09:54:06.568242+00:00"
-    },
-    {
-      "public_body_id": 1525,
-      "name": "Monaghan County Council",
-      "official_website_url": null,
-      "is_reachable": false,
-      "http_status": null,
-      "checked_at": "2026-07-03T09:54:06.569981+00:00"
     },
     {
       "public_body_id": 1541,
@@ -1109,22 +965,6 @@
       "checked_at": "2026-07-03T09:54:11.622137+00:00"
     },
     {
-      "public_body_id": 1590,
-      "name": "Offaly County Council",
-      "official_website_url": null,
-      "is_reachable": false,
-      "http_status": null,
-      "checked_at": "2026-07-03T09:54:11.624704+00:00"
-    },
-    {
-      "public_body_id": 1594,
-      "name": "Office of Public Works",
-      "official_website_url": "https://www.gov.ie/en/office-of-public-works/?referer=https://www.opw.ie/",
-      "is_reachable": false,
-      "http_status": 405,
-      "checked_at": "2026-07-03T09:54:11.660899+00:00"
-    },
-    {
       "public_body_id": 1596,
       "name": "Office of the Commission for Public Service Appointments",
       "official_website_url": "https://www.cpsa.ie/en/",
@@ -1245,14 +1085,6 @@
       "checked_at": "2026-07-03T09:54:17.272825+00:00"
     },
     {
-      "public_body_id": 1679,
-      "name": "Rásaíocht Con Éireann",
-      "official_website_url": "https://equigeek.ie/",
-      "is_reachable": true,
-      "http_status": 200,
-      "checked_at": "2026-07-03T09:54:18.165701+00:00"
-    },
-    {
       "public_body_id": 1658,
       "name": "Regulator of the National Lottery",
       "official_website_url": "https://www.rnl.ie/",
@@ -1341,14 +1173,6 @@
       "checked_at": "2026-07-03T09:54:19.965772+00:00"
     },
     {
-      "public_body_id": 1735,
-      "name": "South East Technological University",
-      "official_website_url": null,
-      "is_reachable": false,
-      "http_status": null,
-      "checked_at": "2026-07-03T09:54:19.968147+00:00"
-    },
-    {
       "public_body_id": 1736,
       "name": "South Infirmary Victoria University Hospital",
       "official_website_url": "https://www.sivuh.ie/",
@@ -1413,36 +1237,12 @@
       "checked_at": "2026-07-03T09:54:20.759236+00:00"
     },
     {
-      "public_body_id": 1762,
-      "name": "Sunbeam House Services CLG",
-      "official_website_url": null,
-      "is_reachable": false,
-      "http_status": null,
-      "checked_at": "2026-07-03T09:54:20.761645+00:00"
-    },
-    {
-      "public_body_id": 1767,
-      "name": "Sustainable Energy Authority of Ireland (SEAI)",
-      "official_website_url": null,
-      "is_reachable": false,
-      "http_status": null,
-      "checked_at": "2026-07-03T09:54:20.763493+00:00"
-    },
-    {
       "public_body_id": 1771,
       "name": "Tailte Éireann",
       "official_website_url": "https://tailte.ie/",
       "is_reachable": true,
       "http_status": 200,
       "checked_at": "2026-07-03T09:54:20.894068+00:00"
-    },
-    {
-      "public_body_id": 1772,
-      "name": "Tallaght University Hospital",
-      "official_website_url": null,
-      "is_reachable": false,
-      "http_status": null,
-      "checked_at": "2026-07-03T09:54:20.897076+00:00"
     },
     {
       "public_body_id": 1773,
@@ -1483,14 +1283,6 @@
       "is_reachable": true,
       "http_status": 200,
       "checked_at": "2026-07-03T09:54:21.324769+00:00"
-    },
-    {
-      "public_body_id": 1789,
-      "name": "The Irish National Stud DAC",
-      "official_website_url": null,
-      "is_reachable": false,
-      "http_status": null,
-      "checked_at": "2026-07-03T09:54:21.326799+00:00"
     },
     {
       "public_body_id": 1798,
@@ -1573,14 +1365,6 @@
       "checked_at": "2026-07-03T09:54:21.969332+00:00"
     },
     {
-      "public_body_id": 1861,
-      "name": "Water Safety Ireland",
-      "official_website_url": null,
-      "is_reachable": false,
-      "http_status": null,
-      "checked_at": "2026-07-03T09:54:21.973064+00:00"
-    },
-    {
       "public_body_id": 1864,
       "name": "Waterford City and County Council",
       "official_website_url": "https://waterfordcouncil.ie/",
@@ -1629,44 +1413,12 @@
       "checked_at": "2026-07-03T09:54:30.355658+00:00"
     },
     {
-      "public_body_id": 1880,
-      "name": "Workplace Relations Commission (WRC)",
-      "official_website_url": null,
-      "is_reachable": false,
-      "http_status": null,
-      "checked_at": "2026-07-03T09:54:30.359507+00:00"
-    },
-    {
       "public_body_id": 1024,
       "name": "Aquaculture Licences Appeals Board",
       "official_website_url": "https://www.alab.ie/",
       "is_reachable": true,
       "http_status": 200,
       "checked_at": "2026-07-03T09:54:30.418993+00:00"
-    },
-    {
-      "public_body_id": 1415,
-      "name": "Incorporated Orthopaedic Hospital",
-      "official_website_url": null,
-      "is_reachable": false,
-      "http_status": null,
-      "checked_at": "2026-07-03T09:54:30.422638+00:00"
-    },
-    {
-      "public_body_id": 1480,
-      "name": "Leopardstown Park Hospital",
-      "official_website_url": null,
-      "is_reachable": false,
-      "http_status": null,
-      "checked_at": "2026-07-03T09:54:30.424264+00:00"
-    },
-    {
-      "public_body_id": 1518,
-      "name": "Mental Health (Criminal Law) Review Board",
-      "official_website_url": null,
-      "is_reachable": false,
-      "http_status": null,
-      "checked_at": "2026-07-03T09:54:30.425913+00:00"
     },
     {
       "public_body_id": 1538,
@@ -1677,28 +1429,12 @@
       "checked_at": "2026-07-03T09:54:31.450606+00:00"
     },
     {
-      "public_body_id": 1556,
-      "name": "National Economic and Social Development Office (NESDO)",
-      "official_website_url": null,
-      "is_reachable": false,
-      "http_status": null,
-      "checked_at": "2026-07-03T09:54:31.455719+00:00"
-    },
-    {
       "public_body_id": 1561,
       "name": "National Milk Agency",
       "official_website_url": "https://nationalmilkagency.ie/",
       "is_reachable": true,
       "http_status": 200,
       "checked_at": "2026-07-03T09:54:33.541188+00:00"
-    },
-    {
-      "public_body_id": 1565,
-      "name": "National Paediatric Hospital Development Board (NPHDB)",
-      "official_website_url": null,
-      "is_reachable": false,
-      "http_status": null,
-      "checked_at": "2026-07-03T09:54:33.545173+00:00"
     },
     {
       "public_body_id": 1607,
@@ -1709,22 +1445,6 @@
       "checked_at": "2026-07-03T09:54:34.044926+00:00"
     },
     {
-      "public_body_id": 1609,
-      "name": "Office of the State Pathologist",
-      "official_website_url": "https://www.gov.ie/en/department-of-justice-home-affairs-and-migration/publications/office-of-the-state-pathologist/",
-      "is_reachable": false,
-      "http_status": 405,
-      "checked_at": "2026-07-03T09:54:34.086687+00:00"
-    },
-    {
-      "public_body_id": 1622,
-      "name": "Parole Board",
-      "official_website_url": "https://www.gov.ie/en/parole-board/",
-      "is_reachable": false,
-      "http_status": 405,
-      "checked_at": "2026-07-03T09:54:34.496996+00:00"
-    },
-    {
       "public_body_id": 1770,
       "name": "Taighde Éireann (Research Ireland)",
       "official_website_url": "https://research.ie/",
@@ -1733,36 +1453,12 @@
       "checked_at": "2026-07-03T09:54:34.535270+00:00"
     },
     {
-      "public_body_id": 1807,
-      "name": "The Royal Hospital Donnybrook",
-      "official_website_url": null,
-      "is_reachable": false,
-      "http_status": null,
-      "checked_at": "2026-07-03T09:54:34.537761+00:00"
-    },
-    {
       "public_body_id": 1038,
       "name": "Atlantic Technological University",
       "official_website_url": "https://www.atu.ie/",
       "is_reachable": true,
       "http_status": 200,
       "checked_at": "2026-08-25T11:21:37.836843+00:00"
-    },
-    {
-      "public_body_id": 1039,
-      "name": "Avista CLG (Daughters of Charity Disability Support Services CLG)",
-      "official_website_url": null,
-      "is_reachable": false,
-      "http_status": null,
-      "checked_at": "2026-08-25T11:21:37.838871+00:00"
-    },
-    {
-      "public_body_id": 1068,
-      "name": "Brothers of Charity Services Ireland",
-      "official_website_url": null,
-      "is_reachable": false,
-      "http_status": null,
-      "checked_at": "2026-08-25T11:21:37.840118+00:00"
     },
     {
       "public_body_id": 1093,
@@ -1781,36 +1477,12 @@
       "checked_at": "2026-08-25T11:21:44.478077+00:00"
     },
     {
-      "public_body_id": 1114,
-      "name": "Children's Health Ireland at Crumlin",
-      "official_website_url": null,
-      "is_reachable": false,
-      "http_status": null,
-      "checked_at": "2026-08-25T11:21:44.482369+00:00"
-    },
-    {
-      "public_body_id": 1116,
-      "name": "Children's Health Ireland at Temple Street",
-      "official_website_url": null,
-      "is_reachable": false,
-      "http_status": null,
-      "checked_at": "2026-08-25T11:21:44.486138+00:00"
-    },
-    {
       "public_body_id": 1148,
       "name": "Coimisiún na Meán",
       "official_website_url": "https://www.cnam.ie/",
       "is_reachable": true,
       "http_status": 200,
       "checked_at": "2026-08-25T11:21:44.648785+00:00"
-    },
-    {
-      "public_body_id": 1160,
-      "name": "Cope Foundation",
-      "official_website_url": null,
-      "is_reachable": false,
-      "http_status": null,
-      "checked_at": "2026-08-25T11:21:44.652859+00:00"
     },
     {
       "public_body_id": 1164,
@@ -1949,14 +1621,6 @@
       "checked_at": "2026-08-25T11:21:49.571647+00:00"
     },
     {
-      "public_body_id": 1509,
-      "name": "Mayo, Sligo and Leitrim Education and Training Board",
-      "official_website_url": null,
-      "is_reachable": false,
-      "http_status": null,
-      "checked_at": "2026-08-25T11:21:49.577101+00:00"
-    },
-    {
       "public_body_id": 1587,
       "name": "Nursing and Midwifery Board of Ireland (NMBI)",
       "official_website_url": "https://www.nmbi.ie/Home",
@@ -1971,14 +1635,6 @@
       "is_reachable": true,
       "http_status": 200,
       "checked_at": "2026-08-25T11:21:49.987808+00:00"
-    },
-    {
-      "public_body_id": 1624,
-      "name": "Peamount Hospital",
-      "official_website_url": null,
-      "is_reachable": false,
-      "http_status": null,
-      "checked_at": "2026-08-25T11:21:49.993472+00:00"
     },
     {
       "public_body_id": 1629,
@@ -2005,14 +1661,6 @@
       "checked_at": "2026-08-25T11:21:50.288741+00:00"
     },
     {
-      "public_body_id": 1750,
-      "name": "St. Luke's Hospital, Rathgar",
-      "official_website_url": null,
-      "is_reachable": false,
-      "http_status": null,
-      "checked_at": "2026-08-25T11:21:50.291803+00:00"
-    },
-    {
       "public_body_id": 1777,
       "name": "Teilifís na Gaeilge - TG4",
       "official_website_url": "https://www.tg4.ie/",
@@ -2037,28 +1685,12 @@
       "checked_at": "2026-08-25T11:21:51.165817+00:00"
     },
     {
-      "public_body_id": 1797,
-      "name": "The National Orthopaedic Hospital Cappagh DAC",
-      "official_website_url": null,
-      "is_reachable": false,
-      "http_status": null,
-      "checked_at": "2026-08-25T11:21:51.169022+00:00"
-    },
-    {
       "public_body_id": 1806,
       "name": "The Rotunda Hospital, Dublin",
       "official_website_url": "https://rotunda.ie/",
       "is_reachable": true,
       "http_status": 200,
       "checked_at": "2026-08-25T11:21:51.282809+00:00"
-    },
-    {
-      "public_body_id": 1818,
-      "name": "Tipperary Education and Training Board",
-      "official_website_url": null,
-      "is_reachable": false,
-      "http_status": null,
-      "checked_at": "2026-08-25T11:21:51.286604+00:00"
     },
     {
       "public_body_id": 1846,
@@ -2091,22 +1723,6 @@
       "is_reachable": true,
       "http_status": 200,
       "checked_at": "2026-08-25T11:21:54.324891+00:00"
-    },
-    {
-      "public_body_id": 1684,
-      "name": "Saint Patrick's Centre (Kilkenny) T/A Aurora Enriching Lives Enriching Communities",
-      "official_website_url": null,
-      "is_reachable": false,
-      "http_status": null,
-      "checked_at": "2026-08-25T11:21:54.329560+00:00"
-    },
-    {
-      "public_body_id": 1751,
-      "name": "St. Michael’s Hospital, Dun Laoghaire",
-      "official_website_url": null,
-      "is_reachable": false,
-      "http_status": null,
-      "checked_at": "2026-08-25T11:21:54.333739+00:00"
     },
     {
       "public_body_id": 1121,
@@ -2149,36 +1765,12 @@
       "checked_at": "2026-10-18T16:30:38.464314+00:00"
     },
     {
-      "public_body_id": 1412,
-      "name": "IDA Ireland",
-      "official_website_url": "https://www.idaireland.com",
-      "is_reachable": false,
-      "http_status": null,
-      "checked_at": "2026-10-18T16:30:38.622483+00:00"
-    },
-    {
-      "public_body_id": 1595,
-      "name": "Office of the Attorney General",
-      "official_website_url": "https://www.gov.ie/en/office-of-the-attorney-general/",
-      "is_reachable": false,
-      "http_status": null,
-      "checked_at": "2026-10-18T16:30:38.762166+00:00"
-    },
-    {
       "public_body_id": 1753,
       "name": "Standards in Public Office Commission",
       "official_website_url": "https://www.sipo.ie/",
       "is_reachable": true,
       "http_status": 200,
       "checked_at": "2026-10-18T16:30:39.604774+00:00"
-    },
-    {
-      "public_body_id": 1847,
-      "name": "Veterinary Council of Ireland",
-      "official_website_url": "https://www.vci.ie/",
-      "is_reachable": false,
-      "http_status": null,
-      "checked_at": "2026-10-18T16:30:39.777682+00:00"
     },
     {
       "public_body_id": 1019,
@@ -2189,12 +1781,12 @@
       "checked_at": "2026-10-18T17:05:55.870790+00:00"
     },
     {
-      "public_body_id": 1149,
-      "name": "Comhlacht Formhaoirsithe Seachtrach Óglaigh na hÉireann (the External Oversight Body)",
-      "official_website_url": null,
-      "is_reachable": false,
-      "http_status": null,
-      "checked_at": "2026-10-18T17:05:58.289404+00:00"
+      "public_body_id": 1748,
+      "name": "St. John’s Hospital, Limerick",
+      "official_website_url": "https://www.stjohnshospital.ie/",
+      "is_reachable": true,
+      "http_status": 200,
+      "checked_at": "2026-12-11T17:06:37.017684+00:00"
     },
     {
       "public_body_id": 1210,
@@ -2224,12 +1816,420 @@
       "overridden": true
     },
     {
-      "public_body_id": 1748,
-      "name": "St. John’s Hospital, Limerick",
-      "official_website_url": "https://www.stjohnshospital.ie/",
+      "public_body_id": 1023,
+      "name": "Approved Housing Bodies Regulatory Authority (AHBRA)",
+      "official_website_url": null,
+      "is_reachable": false,
+      "http_status": null,
+      "checked_at": "2026-12-29T10:19:59.968714+00:00"
+    },
+    {
+      "public_body_id": 1039,
+      "name": "Avista CLG (Daughters of Charity Disability Support Services CLG)",
+      "official_website_url": null,
+      "is_reachable": false,
+      "http_status": null,
+      "checked_at": "2026-12-29T10:19:59.968994+00:00"
+    },
+    {
+      "public_body_id": 1068,
+      "name": "Brothers of Charity Services Ireland",
+      "official_website_url": null,
+      "is_reachable": false,
+      "http_status": null,
+      "checked_at": "2026-12-29T10:19:59.969217+00:00"
+    },
+    {
+      "public_body_id": 1105,
+      "name": "Central Remedial Clinic",
+      "official_website_url": null,
+      "is_reachable": false,
+      "http_status": null,
+      "checked_at": "2026-12-29T10:19:59.969432+00:00"
+    },
+    {
+      "public_body_id": 1114,
+      "name": "Children's Health Ireland at Crumlin",
+      "official_website_url": null,
+      "is_reachable": false,
+      "http_status": null,
+      "checked_at": "2026-12-29T10:19:59.969649+00:00"
+    },
+    {
+      "public_body_id": 1116,
+      "name": "Children's Health Ireland at Temple Street",
+      "official_website_url": null,
+      "is_reachable": false,
+      "http_status": null,
+      "checked_at": "2026-12-29T10:19:59.969865+00:00"
+    },
+    {
+      "public_body_id": 1160,
+      "name": "Cope Foundation",
+      "official_website_url": null,
+      "is_reachable": false,
+      "http_status": null,
+      "checked_at": "2026-12-29T10:19:59.970068+00:00"
+    },
+    {
+      "public_body_id": 1181,
+      "name": "Criminal Injuries Compensation Tribunal",
+      "official_website_url": null,
+      "is_reachable": false,
+      "http_status": null,
+      "checked_at": "2026-12-29T10:19:59.970276+00:00"
+    },
+    {
+      "public_body_id": 1412,
+      "name": "IDA Ireland",
+      "official_website_url": "https://www.idaireland.com",
+      "is_reachable": false,
+      "http_status": null,
+      "checked_at": "2026-12-29T10:20:00.024536+00:00"
+    },
+    {
+      "public_body_id": 1423,
+      "name": "Intellectual Property Office of Ireland (IPOI)",
+      "official_website_url": null,
+      "is_reachable": false,
+      "http_status": null,
+      "checked_at": "2026-12-29T10:20:00.024982+00:00"
+    },
+    {
+      "public_body_id": 1425,
+      "name": "International Protection Appeals Tribunal",
+      "official_website_url": null,
+      "is_reachable": false,
+      "http_status": null,
+      "checked_at": "2026-12-29T10:20:00.025221+00:00"
+    },
+    {
+      "public_body_id": 1436,
+      "name": "Irish Financial Services Appeals Tribunal",
+      "official_website_url": null,
+      "is_reachable": false,
+      "http_status": null,
+      "checked_at": "2026-12-29T10:20:00.025451+00:00"
+    },
+    {
+      "public_body_id": 1507,
+      "name": "Mater Misericordiae University Hospital",
+      "official_website_url": null,
+      "is_reachable": false,
+      "http_status": null,
+      "checked_at": "2026-12-29T10:20:00.025681+00:00"
+    },
+    {
+      "public_body_id": 1509,
+      "name": "Mayo, Sligo and Leitrim Education and Training Board",
+      "official_website_url": null,
+      "is_reachable": false,
+      "http_status": null,
+      "checked_at": "2026-12-29T10:20:00.025948+00:00"
+    },
+    {
+      "public_body_id": 1515,
+      "name": "Medical Bureau of Road Safety",
+      "official_website_url": null,
+      "is_reachable": false,
+      "http_status": null,
+      "checked_at": "2026-12-29T10:20:00.026146+00:00"
+    },
+    {
+      "public_body_id": 1519,
+      "name": "Mental Health Commission",
+      "official_website_url": null,
+      "is_reachable": false,
+      "http_status": null,
+      "checked_at": "2026-12-29T10:20:00.026370+00:00"
+    },
+    {
+      "public_body_id": 1520,
+      "name": "Mercy University Hospital, Cork",
+      "official_website_url": null,
+      "is_reachable": false,
+      "http_status": null,
+      "checked_at": "2026-12-29T10:20:00.026589+00:00"
+    },
+    {
+      "public_body_id": 1594,
+      "name": "Office of Public Works",
+      "official_website_url": "https://www.gov.ie/en/office-of-public-works/?referer=https://www.opw.ie/",
       "is_reachable": true,
       "http_status": 200,
-      "checked_at": "2026-12-11T17:06:37.017684+00:00"
+      "checked_at": "2026-12-29T10:20:00.079033+00:00"
+    },
+    {
+      "public_body_id": 1595,
+      "name": "Office of the Attorney General",
+      "official_website_url": "https://www.gov.ie/en/office-of-the-attorney-general/",
+      "is_reachable": true,
+      "http_status": 200,
+      "checked_at": "2026-12-29T10:20:00.491073+00:00"
+    },
+    {
+      "public_body_id": 1624,
+      "name": "Peamount Hospital",
+      "official_website_url": null,
+      "is_reachable": false,
+      "http_status": null,
+      "checked_at": "2026-12-29T10:20:00.492579+00:00"
+    },
+    {
+      "public_body_id": 1735,
+      "name": "South East Technological University",
+      "official_website_url": null,
+      "is_reachable": false,
+      "http_status": null,
+      "checked_at": "2026-12-29T10:20:00.496152+00:00"
+    },
+    {
+      "public_body_id": 1750,
+      "name": "St. Luke's Hospital, Rathgar",
+      "official_website_url": null,
+      "is_reachable": false,
+      "http_status": null,
+      "checked_at": "2026-12-29T10:20:00.496750+00:00"
+    },
+    {
+      "public_body_id": 1762,
+      "name": "Sunbeam House Services CLG",
+      "official_website_url": null,
+      "is_reachable": false,
+      "http_status": null,
+      "checked_at": "2026-12-29T10:20:00.497253+00:00"
+    },
+    {
+      "public_body_id": 1767,
+      "name": "Sustainable Energy Authority of Ireland (SEAI)",
+      "official_website_url": null,
+      "is_reachable": false,
+      "http_status": null,
+      "checked_at": "2026-12-29T10:20:00.497661+00:00"
+    },
+    {
+      "public_body_id": 1772,
+      "name": "Tallaght University Hospital",
+      "official_website_url": null,
+      "is_reachable": false,
+      "http_status": null,
+      "checked_at": "2026-12-29T10:20:00.498146+00:00"
+    },
+    {
+      "public_body_id": 1789,
+      "name": "The Irish National Stud DAC",
+      "official_website_url": null,
+      "is_reachable": false,
+      "http_status": null,
+      "checked_at": "2026-12-29T10:20:00.498576+00:00"
+    },
+    {
+      "public_body_id": 1797,
+      "name": "The National Orthopaedic Hospital Cappagh DAC",
+      "official_website_url": null,
+      "is_reachable": false,
+      "http_status": null,
+      "checked_at": "2026-12-29T10:20:00.498942+00:00"
+    },
+    {
+      "public_body_id": 1818,
+      "name": "Tipperary Education and Training Board",
+      "official_website_url": null,
+      "is_reachable": false,
+      "http_status": null,
+      "checked_at": "2026-12-29T10:20:00.499370+00:00"
+    },
+    {
+      "public_body_id": 1847,
+      "name": "Veterinary Council of Ireland",
+      "official_website_url": "https://www.vci.ie/",
+      "is_reachable": false,
+      "http_status": null,
+      "checked_at": "2026-12-29T10:20:00.609699+00:00"
+    },
+    {
+      "public_body_id": 1861,
+      "name": "Water Safety Ireland",
+      "official_website_url": null,
+      "is_reachable": false,
+      "http_status": null,
+      "checked_at": "2026-12-29T10:20:00.610055+00:00"
+    },
+    {
+      "public_body_id": 1880,
+      "name": "Workplace Relations Commission (WRC)",
+      "official_website_url": null,
+      "is_reachable": false,
+      "http_status": null,
+      "checked_at": "2026-12-29T10:20:00.610281+00:00"
+    },
+    {
+      "public_body_id": 1149,
+      "name": "Comhlacht Formhaoirsithe Seachtrach Óglaigh na hÉireann (the External Oversight Body)",
+      "official_website_url": null,
+      "is_reachable": false,
+      "http_status": null,
+      "checked_at": "2026-12-29T10:20:00.610530+00:00"
+    },
+    {
+      "public_body_id": 1415,
+      "name": "Incorporated Orthopaedic Hospital",
+      "official_website_url": null,
+      "is_reachable": false,
+      "http_status": null,
+      "checked_at": "2026-12-29T10:20:00.610736+00:00"
+    },
+    {
+      "public_body_id": 1480,
+      "name": "Leopardstown Park Hospital",
+      "official_website_url": null,
+      "is_reachable": false,
+      "http_status": null,
+      "checked_at": "2026-12-29T10:20:00.610952+00:00"
+    },
+    {
+      "public_body_id": 1518,
+      "name": "Mental Health (Criminal Law) Review Board",
+      "official_website_url": null,
+      "is_reachable": false,
+      "http_status": null,
+      "checked_at": "2026-12-29T10:20:00.611164+00:00"
+    },
+    {
+      "public_body_id": 1556,
+      "name": "National Economic and Social Development Office (NESDO)",
+      "official_website_url": null,
+      "is_reachable": false,
+      "http_status": null,
+      "checked_at": "2026-12-29T10:20:00.611401+00:00"
+    },
+    {
+      "public_body_id": 1565,
+      "name": "National Paediatric Hospital Development Board (NPHDB)",
+      "official_website_url": null,
+      "is_reachable": false,
+      "http_status": null,
+      "checked_at": "2026-12-29T10:20:00.611607+00:00"
+    },
+    {
+      "public_body_id": 1609,
+      "name": "Office of the State Pathologist",
+      "official_website_url": "https://www.gov.ie/en/department-of-justice-home-affairs-and-migration/publications/office-of-the-state-pathologist/",
+      "is_reachable": true,
+      "http_status": 200,
+      "checked_at": "2026-12-29T10:20:00.649917+00:00"
+    },
+    {
+      "public_body_id": 1622,
+      "name": "Parole Board",
+      "official_website_url": "https://www.gov.ie/en/parole-board/",
+      "is_reachable": true,
+      "http_status": 200,
+      "checked_at": "2026-12-29T10:20:01.056325+00:00"
+    },
+    {
+      "public_body_id": 1684,
+      "name": "Saint Patrick's Centre (Kilkenny) T/A Aurora Enriching Lives Enriching Communities",
+      "official_website_url": null,
+      "is_reachable": false,
+      "http_status": null,
+      "checked_at": "2026-12-29T10:20:01.056732+00:00"
+    },
+    {
+      "public_body_id": 1807,
+      "name": "The Royal Hospital Donnybrook",
+      "official_website_url": null,
+      "is_reachable": false,
+      "http_status": null,
+      "checked_at": "2026-12-29T10:20:01.059938+00:00"
+    },
+    {
+      "public_body_id": 1078,
+      "name": "Camphill Communities of Ireland",
+      "official_website_url": "https://camphill.ie",
+      "is_reachable": true,
+      "http_status": 200,
+      "checked_at": "2026-12-29T10:20:02.462758+00:00"
+    },
+    {
+      "public_body_id": 1154,
+      "name": "Commission to Inquire into Child Abuse (CICA)",
+      "official_website_url": "https://childabusecommission.ie/",
+      "is_reachable": true,
+      "http_status": 200,
+      "checked_at": "2026-12-29T10:20:03.551494+00:00"
+    },
+    {
+      "public_body_id": 1157,
+      "name": "Comptroller and Auditor General",
+      "official_website_url": "https://audit.gov.ie",
+      "is_reachable": true,
+      "http_status": 200,
+      "checked_at": "2026-12-29T10:20:03.690467+00:00"
+    },
+    {
+      "public_body_id": 1417,
+      "name": "Inland Fisheries Ireland",
+      "official_website_url": "https://www.fisheriesireland.ie",
+      "is_reachable": true,
+      "http_status": 200,
+      "checked_at": "2026-12-29T10:20:03.874879+00:00"
+    },
+    {
+      "public_body_id": 1679,
+      "name": "Rásaíocht Con Éireann",
+      "official_website_url": "https://www.grireland.ie",
+      "is_reachable": true,
+      "http_status": 200,
+      "checked_at": "2026-12-29T10:20:04.913615+00:00"
+    },
+    {
+      "public_body_id": 1751,
+      "name": "St. Michael’s Hospital, Dun Laoghaire",
+      "official_website_url": null,
+      "is_reachable": false,
+      "http_status": null,
+      "checked_at": "2026-12-29T10:20:04.914873+00:00"
+    },
+    {
+      "public_body_id": 1085,
+      "name": "Carlow County Council",
+      "official_website_url": "https://carlow.ie/",
+      "is_reachable": true,
+      "http_status": 200,
+      "checked_at": "2026-12-29T10:20:05.193084+00:00"
+    },
+    {
+      "public_body_id": 1342,
+      "name": "Galway County Council",
+      "official_website_url": "https://www.galway.ie/",
+      "is_reachable": true,
+      "http_status": 200,
+      "checked_at": "2026-12-29T10:20:05.300544+00:00"
+    },
+    {
+      "public_body_id": 1470,
+      "name": "Laois County Council",
+      "official_website_url": "https://laois.ie/",
+      "is_reachable": true,
+      "http_status": 200,
+      "checked_at": "2026-12-29T10:20:05.371381+00:00"
+    },
+    {
+      "public_body_id": 1525,
+      "name": "Monaghan County Council",
+      "official_website_url": "https://monaghan.ie/",
+      "is_reachable": false,
+      "http_status": null,
+      "checked_at": "2026-12-29T10:20:05.445423+00:00"
+    },
+    {
+      "public_body_id": 1590,
+      "name": "Offaly County Council",
+      "official_website_url": "https://www.offaly.ie/",
+      "is_reachable": true,
+      "http_status": 200,
+      "checked_at": "2026-12-29T10:20:05.895932+00:00"
     }
   ]
 }

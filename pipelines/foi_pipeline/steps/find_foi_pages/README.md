@@ -4,6 +4,8 @@ Locates the FOI (Freedom of Information) page for each reachable public body web
 
 ## What it does
 
+A body whose website is not reachable is not crawled and gets an error in `errors.json`: `WebsiteMissing` if it has no URL, `WebsiteUnreachable` otherwise (unless it already has a record, e.g. an override).
+
 For each reachable body:
 
 1. **Homepage crawl** — fetches the body's homepage and scans for links whose href or anchor text contains FOI keywords (`foi`, `freedom of information`, etc.). Also checks whether the homepage itself IS the FOI page (URL path contains an FOI keyword and body text mentions FOI).
@@ -19,7 +21,7 @@ Supports **incremental resumption** and **`--retry`** mode (re-processes only bo
 
 ## Input
 
-`validate_websites/output.json` (only `is_reachable: true` records are processed)
+`validate_websites/output.json` (only `is_reachable: true` records are crawled)
 
 ## Output
 
@@ -35,6 +37,6 @@ Supports **incremental resumption** and **`--retry`** mode (re-processes only bo
 
 ## Notable files
 
-- `errors.json` — bodies where no FOI page was found via crawl; consumed by `find_foi_pages_search`.
+- `errors.json` — bodies that were not crawled or where no FOI page was found; consumed by `find_foi_pages_search`. `context.website_url` is the full URL (`context.url` is cut down to the host).
 - `override.json` — manually verified FOI page URLs that take precedence over automated results.
 - `output_schema.json` — JSON Schema for the output format.

@@ -29,9 +29,13 @@ a per-body file was added, changed or removed.
 
 On a full (unscoped) run it also regenerates the public-bodies catalog via
 `publish_public_artifacts()` → `src/lib/publish_public_bodies.py`, writing
-`public/v2.0.0/public-bodies/` and `public/latest/public-bodies/`. Scoped
+`public/v2.1.0/public-bodies/` and `public/latest/public-bodies/`. Scoped
 `--public-body` runs skip this: their merge holds one body, and publishing it
 would blank every other body's crawl columns.
+
+## FOI email precedence
+
+`get_foi_emails`, then high-confidence `find_foi_email_pages` finds, then `fill_foi_emails`. The last fills bodies with no published email from foi.gov.ie, and its overrides replace a scraped email. Only its overrides are `verified`. The `foi_email` status carries `source_url`, the page the address was seen on, where known (`foi_email_source_url` in the public-bodies CSV): `fill_foi_emails`' own, else the `find_foi_email_pages` `source_page_url`, else the scraped `foi_page_url`. A hand-made record without an explicit `source_url` has none. Withdrawn values still win.
 
 ## Orphan guard
 

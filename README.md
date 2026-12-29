@@ -33,7 +33,7 @@ Start at [`public/README.md`](public/README.md) — the data hub, with one entry
 
 | Dataset | Version | Records | Docs |
 |---------|---------|---------|------|
-| Public Bodies | v2.0.0 | 883 | [`public/latest/public-bodies/README.md`](public/latest/public-bodies/README.md) |
+| Public Bodies | v2.1.0 | 883 | [`public/latest/public-bodies/README.md`](public/latest/public-bodies/README.md) |
 | FOI Disclosures | v1.1.0 | 76,691 | [`public/latest/foi-disclosures/README.md`](public/latest/foi-disclosures/README.md) |
 | FOI Request Files | v1.2.0 | 2,173 | [`public/latest/foi-request-files/README.md`](public/latest/foi-request-files/README.md) |
 | Who Does What | v1.0.0 | 27 | [`public/latest/who-does-what/README.md`](public/latest/who-does-what/README.md) |

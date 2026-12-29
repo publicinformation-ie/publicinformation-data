@@ -4,6 +4,14 @@ All notable changes to the Public Bodies dataset will be documented in this file
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
+## [public-bodies 2.1.0] - 2026-12-29
+
+Additive change: `owl:versionInfo` is now 2.1.0. The `v2.0.0/` files are unchanged.
+
+### Added
+- The page each FOI email address was seen on: `source_url` inside `foi_email` (JSON-LD and `pipeline-data.json`) and the CSV column `foi_email_source_url`, directly after `foi_email_verified`. It is absent where the page is not known. Consumers that read the CSV by column position need to allow for the new column.
+- FOI emails for bodies where the crawl found none, taken from foi.gov.ie, the Government's FOI directory, or checked by hand.
+
 ## [public-bodies, foi-request-files and foi-disclosures] - 2026-12-29 (Outlook Safelinks URLs)
 
 Data fix, no version change. A link copied from an email through Outlook Safelinks is no longer treated as a valid URL.

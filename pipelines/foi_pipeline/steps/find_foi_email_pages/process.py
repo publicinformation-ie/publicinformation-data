@@ -204,6 +204,8 @@ def main():
                                upstream_dirty_path=Path(args.input).parent / "dirty_ids.json",
                                target_public_body=args.public_body, input_path=args.input)
 
+    writer.evict_changed_pages(input_data["results"])
+
     if writer.processed_keys:
         print(f"Resuming: {len(writer.processed_keys)} already done, skipping...")
 

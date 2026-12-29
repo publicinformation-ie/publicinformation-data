@@ -139,7 +139,7 @@ Paid steps: `search_websites_apify` (apify), `search_websites_llm` (llm).
 
 Always-run steps: `fetch_status_annexes`, `check_companions`, `build_action_files`, `build_series_files`, `build_coverage`.
 
-### `foi_pipeline` (28 steps)
+### `foi_pipeline` (29 steps)
 
 | # | Step |
 |---:|---|
@@ -167,12 +167,13 @@ Always-run steps: `fetch_status_annexes`, `check_companions`, `build_action_file
 | 22 | `extract_disclosures_canonicalize` |
 | 23 | `extract_disclosures_canonicalize_rows` |
 | 24 | `extract_disclosures_deduplicate` |
-| 25 | `export_status` |
-| 26 | `generate_topics` |
-| 27 | `db_upload` |
-| 28 | `sync_backlog` |
+| 25 | `fill_foi_emails` |
+| 26 | `export_status` |
+| 27 | `generate_topics` |
+| 28 | `db_upload` |
+| 29 | `sync_backlog` |
 
-Always-run steps: `fingerprint_disclosure_pages`.
+Always-run steps: `fingerprint_disclosure_pages`, `fill_foi_emails`.
 
 Paid steps: `find_foi_pages_search` (apify), `find_disclosure_pages` (apify), `transform_disclosure_files` (llm).
 
@@ -336,7 +337,7 @@ Claude Code sessions have named agents in `.claude/agents/` (`explorer`, `implem
 
 ```
 pipelines/
-  foi_pipeline/        # Main FOI pipeline (27 steps) — deep-dive in pipelines/foi_pipeline/AGENTS.md
+  foi_pipeline/        # Main FOI pipeline (29 steps) — deep-dive in pipelines/foi_pipeline/AGENTS.md
   document_pipeline/   # PDF → per-section markdown + figures → local bundle output (not published)
   actions_pipeline/    # Cross-document action identity + relationships → public-body-actions
   activetravel_pipeline/  # NTA Active Travel grant allocation PDFs → active-travel-allocations

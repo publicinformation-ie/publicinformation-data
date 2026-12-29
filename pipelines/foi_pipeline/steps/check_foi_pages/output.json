@@ -1,7 +1,7 @@
 {
   "metadata": {
     "step": "check_foi_pages",
-    "completed_at": "2026-12-29T09:01:50.825797+00:00"
+    "completed_at": "2026-12-29T10:24:37.203996+00:00"
   },
   "results": [
     {
@@ -1271,16 +1271,6 @@
       "checked_at": "2026-07-03T09:59:57.080759+00:00"
     },
     {
-      "public_body_id": 1002,
-      "name": "Ability West",
-      "official_website_url": "www.abilitywest.ie",
-      "foi_page_url": "https://www.factchecking.ie/toolkit/foi-how-to",
-      "source_method": "apify",
-      "is_reachable": true,
-      "http_status": 200,
-      "checked_at": "2026-07-03T09:59:57.167552+00:00"
-    },
-    {
       "public_body_id": 1010,
       "name": "An Coimisiún Pleanála",
       "official_website_url": "www.pleanala.ie",
@@ -1321,26 +1311,6 @@
       "checked_at": "2026-07-03T10:00:00.521536+00:00"
     },
     {
-      "public_body_id": 1152,
-      "name": "Commission for Railway Regulation",
-      "official_website_url": "www.crr.ie",
-      "foi_page_url": "https://www.networkrail.co.uk/who-we-are/transparency-and-ethics/freedom-of-information-foi/",
-      "source_method": "apify",
-      "is_reachable": true,
-      "http_status": 200,
-      "checked_at": "2026-07-03T10:00:00.624021+00:00"
-    },
-    {
-      "public_body_id": 1154,
-      "name": "Commission to Inquire into Child Abuse (CICA)",
-      "official_website_url": "www.childabusecommission.com",
-      "foi_page_url": "https://insideinvestigator.org/foic-finds-request-for-oca-child-abuse-records-requires-research/",
-      "source_method": "apify",
-      "is_reachable": false,
-      "http_status": null,
-      "checked_at": "2026-07-03T10:00:00.751069+00:00"
-    },
-    {
       "public_body_id": 1157,
       "name": "Comptroller and Auditor General",
       "official_website_url": "www.cao.ie",
@@ -1349,26 +1319,6 @@
       "is_reachable": true,
       "http_status": 200,
       "checked_at": "2026-07-03T10:00:01.091601+00:00"
-    },
-    {
-      "public_body_id": 1159,
-      "name": "Coombe Women and Infants University Hospital",
-      "official_website_url": "www.coombe.ie",
-      "foi_page_url": "https://humberandnorthyorkshire.icb.nhs.uk/foi/",
-      "source_method": "apify",
-      "is_reachable": true,
-      "http_status": 200,
-      "checked_at": "2026-07-03T10:00:02.575840+00:00"
-    },
-    {
-      "public_body_id": 1177,
-      "name": "Crawford Art Gallery",
-      "official_website_url": "crawfordartgallery.ie",
-      "foi_page_url": "https://www.nationalgallery.ie/FOI",
-      "source_method": "apify",
-      "is_reachable": true,
-      "http_status": 200,
-      "checked_at": "2026-07-03T10:00:02.727056+00:00"
     },
     {
       "public_body_id": 1194,
@@ -1481,16 +1431,6 @@
       "checked_at": "2026-07-03T10:00:41.375928+00:00"
     },
     {
-      "public_body_id": 1397,
-      "name": "Heritage Council",
-      "official_website_url": "www.heritagecouncil.ie",
-      "foi_page_url": "https://artscouncil.ie/contact-us/freedom-of-information/",
-      "source_method": "apify",
-      "is_reachable": true,
-      "http_status": 200,
-      "checked_at": "2026-07-03T10:00:42.062297+00:00"
-    },
-    {
       "public_body_id": 1404,
       "name": "Horse Racing Ireland",
       "official_website_url": "www.hri.ie",
@@ -1509,16 +1449,6 @@
       "is_reachable": true,
       "http_status": 200,
       "checked_at": "2026-07-03T10:00:42.303655+00:00"
-    },
-    {
-      "public_body_id": 1439,
-      "name": "Irish Manuscripts Commission",
-      "official_website_url": "www.irishmanuscripts.ie",
-      "foi_page_url": "https://www.electoralcommission.ie/governance/foi-scheme/",
-      "source_method": "apify",
-      "is_reachable": true,
-      "http_status": 200,
-      "checked_at": "2026-07-03T10:00:42.391400+00:00"
     },
     {
       "public_body_id": 1440,
@@ -1621,16 +1551,6 @@
       "checked_at": "2026-07-03T10:00:51.146301+00:00"
     },
     {
-      "public_body_id": 1574,
-      "name": "National University of Ireland Galway",
-      "official_website_url": "www.universityofgalway.ie",
-      "foi_page_url": "https://publicinformation.ie/body/1574/foi/7",
-      "source_method": "apify",
-      "is_reachable": true,
-      "http_status": 200,
-      "checked_at": "2026-07-03T10:00:51.329371+00:00"
-    },
-    {
       "public_body_id": 1575,
       "name": "National University of Ireland Maynooth",
       "official_website_url": "www.maynoothuniversity.ie",
@@ -1689,16 +1609,6 @@
       "is_reachable": true,
       "http_status": 200,
       "checked_at": "2026-07-03T10:00:52.919592+00:00"
-    },
-    {
-      "public_body_id": 1755,
-      "name": "State Laboratory",
-      "official_website_url": "www.statelab.ie",
-      "foi_page_url": "https://www.dol.gov/general/foia",
-      "source_method": "apify",
-      "is_reachable": true,
-      "http_status": 200,
-      "checked_at": "2026-07-03T10:00:53.193901+00:00"
     },
     {
       "public_body_id": 1758,
@@ -1769,16 +1679,6 @@
       "is_reachable": true,
       "http_status": 200,
       "checked_at": "2026-07-14T12:11:41.741608+00:00"
-    },
-    {
-      "public_body_id": 1551,
-      "name": "National Concert Hall",
-      "official_website_url": "www.nch.ie",
-      "foi_page_url": "https://www.nationalgallery.ie/FOI",
-      "source_method": "apify",
-      "is_reachable": true,
-      "http_status": 200,
-      "checked_at": "2026-07-14T12:11:41.932638+00:00"
     },
     {
       "public_body_id": 1843,
@@ -2212,16 +2112,6 @@
       "checked_at": "2026-08-25T11:23:47.596592+00:00"
     },
     {
-      "public_body_id": 1109,
-      "name": "Cheshire Foundation",
-      "official_website_url": "www.cheshirefai.org",
-      "foi_page_url": "https://northcheshireandmersey.nhs.uk/about-us/freedom-of-information/",
-      "source_method": "apify",
-      "is_reachable": true,
-      "http_status": 200,
-      "checked_at": "2026-08-25T11:23:47.780229+00:00"
-    },
-    {
       "public_body_id": 1746,
       "name": "St Vincents Hospital Fairview",
       "official_website_url": "svhf.ie",
@@ -2250,16 +2140,6 @@
       "is_reachable": true,
       "http_status": 200,
       "checked_at": "2026-11-12T12:28:32.076577+00:00"
-    },
-    {
-      "public_body_id": 1148,
-      "name": "Coimisiún na Meán",
-      "official_website_url": "www.cnam.ie",
-      "foi_page_url": "https://www.gov.ie/en/department-of-finance/organisation-information/freedom-of-information-foi/",
-      "source_method": "apify",
-      "is_reachable": true,
-      "http_status": 200,
-      "checked_at": "2026-11-12T12:28:32.149642+00:00"
     },
     {
       "public_body_id": 1019,
@@ -2303,6 +2183,158 @@
       "is_reachable": true,
       "http_status": 200,
       "checked_at": "2026-12-29T09:01:50.825370+00:00"
+    },
+    {
+      "public_body_id": 1148,
+      "name": "Coimisiún na Meán",
+      "official_website_url": "https://www.cnam.ie/",
+      "foi_page_url": "https://www.cnam.ie/governance/freedom-of-information/",
+      "source_method": "manual",
+      "overridden": true,
+      "is_reachable": true,
+      "http_status": 200,
+      "checked_at": "2026-12-29T10:23:38.781776+00:00"
+    },
+    {
+      "public_body_id": 1594,
+      "name": "Office of Public Works",
+      "official_website_url": "https://www.gov.ie/en/office-of-public-works/?referer=https://www.opw.ie/",
+      "foi_page_url": "https://www.gov.ie/en/office-of-public-works/organisation-information/freedom-of-information-foi/",
+      "source_method": "crawl",
+      "is_reachable": true,
+      "http_status": 200,
+      "checked_at": "2026-12-29T10:23:38.959082+00:00"
+    },
+    {
+      "public_body_id": 1595,
+      "name": "Office of the Attorney General",
+      "official_website_url": "https://www.gov.ie/en/office-of-the-attorney-general/",
+      "foi_page_url": "https://www.gov.ie/en/office-of-the-attorney-general/organisation-information/foiaiegdpr/",
+      "source_method": "crawl",
+      "is_reachable": true,
+      "http_status": 200,
+      "checked_at": "2026-12-29T10:23:39.342302+00:00"
+    },
+    {
+      "public_body_id": 1622,
+      "name": "Parole Board",
+      "official_website_url": "https://www.gov.ie/en/parole-board/",
+      "foi_page_url": "https://www.gov.ie/en/parole-board/organisation-information/parole-board-freedom-of-information-publication-scheme/",
+      "source_method": "crawl",
+      "is_reachable": true,
+      "http_status": 200,
+      "checked_at": "2026-12-29T10:23:39.502441+00:00"
+    },
+    {
+      "public_body_id": 1154,
+      "name": "Commission to Inquire into Child Abuse (CICA)",
+      "official_website_url": "https://childabusecommission.ie/",
+      "foi_page_url": "https://childabusecommission.ie/?page_id=266",
+      "source_method": "crawl",
+      "is_reachable": true,
+      "http_status": 200,
+      "checked_at": "2026-12-29T10:23:39.648085+00:00"
+    },
+    {
+      "public_body_id": 1342,
+      "name": "Galway County Council",
+      "official_website_url": "https://www.galway.ie/",
+      "foi_page_url": "https://www.galway.ie/en/governance-administration/governance/freedom-information",
+      "source_method": "crawl",
+      "is_reachable": true,
+      "http_status": 200,
+      "checked_at": "2026-12-29T10:23:39.839600+00:00"
+    },
+    {
+      "public_body_id": 1152,
+      "name": "Commission for Railway Regulation",
+      "official_website_url": "https://www.crr.ie/",
+      "foi_page_url": "https://www.crr.ie/assets/files/pdf/foi180525.pdf",
+      "source_method": "apify",
+      "is_reachable": true,
+      "http_status": 200,
+      "checked_at": "2026-12-29T10:23:41.872476+00:00"
+    },
+    {
+      "public_body_id": 1397,
+      "name": "Heritage Council",
+      "official_website_url": "https://www.heritagecouncil.ie/",
+      "foi_page_url": "https://www.heritagecouncil.ie/about/corporate-documents/foi-publication-scheme",
+      "source_method": "apify",
+      "is_reachable": true,
+      "http_status": 200,
+      "checked_at": "2026-12-29T10:23:42.153979+00:00"
+    },
+    {
+      "public_body_id": 1574,
+      "name": "National University of Ireland Galway",
+      "official_website_url": "https://www.universityofgalway.ie/",
+      "foi_page_url": "https://www.universityofgalway.ie/foi/",
+      "source_method": "apify",
+      "is_reachable": true,
+      "http_status": 200,
+      "checked_at": "2026-12-29T10:23:42.235633+00:00"
+    },
+    {
+      "public_body_id": 1388,
+      "name": "Health and Safety Authority",
+      "official_website_url": "https://www.hsa.ie/",
+      "foi_page_url": "https://www.hsa.ie/eng/freedom_of_information/",
+      "source_method": "apify",
+      "is_reachable": false,
+      "http_status": null,
+      "checked_at": "2026-12-29T10:23:42.332034+00:00"
+    },
+    {
+      "public_body_id": 1667,
+      "name": "Road Safety Authority",
+      "official_website_url": "https://www.rsa.ie/",
+      "foi_page_url": "https://www.rsa.ie/about/freedom-of-information",
+      "source_method": "apify",
+      "is_reachable": false,
+      "http_status": null,
+      "checked_at": "2026-12-29T10:23:42.392061+00:00"
+    },
+    {
+      "public_body_id": 1847,
+      "name": "Veterinary Council of Ireland",
+      "official_website_url": "https://www.vci.ie/",
+      "foi_page_url": "https://www.vci.ie/freedom-of-information",
+      "source_method": "apify",
+      "is_reachable": false,
+      "http_status": null,
+      "checked_at": "2026-12-29T10:23:42.485835+00:00"
+    },
+    {
+      "public_body_id": 1470,
+      "name": "Laois County Council",
+      "official_website_url": "https://laois.ie/",
+      "foi_page_url": "https://laois.ie/governance-and-administration/statutory-access-to-information/freedom-of-information-request",
+      "source_method": "apify",
+      "is_reachable": true,
+      "http_status": 200,
+      "checked_at": "2026-12-29T10:23:42.556660+00:00"
+    },
+    {
+      "public_body_id": 1525,
+      "name": "Monaghan County Council",
+      "official_website_url": "https://monaghan.ie/",
+      "foi_page_url": "https://monaghan.ie/corporateservices/freedom-of-information/",
+      "source_method": "apify",
+      "is_reachable": false,
+      "http_status": null,
+      "checked_at": "2026-12-29T10:23:42.615064+00:00"
+    },
+    {
+      "public_body_id": 1085,
+      "name": "Carlow County Council",
+      "official_website_url": "https://carlow.ie/",
+      "foi_page_url": "https://carlow.ie/governance-and-administration/statutory-access-information/freedom-information-request/freedom",
+      "source_method": "manual",
+      "overridden": true,
+      "is_reachable": true,
+      "http_status": 200,
+      "checked_at": "2026-12-29T10:24:37.198921+00:00"
     }
   ]
 }

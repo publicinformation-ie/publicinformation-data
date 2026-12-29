@@ -1,7 +1,7 @@
 {
   "metadata": {
     "step": "find_foi_pages",
-    "completed_at": "2026-12-29T09:01:50.599743+00:00"
+    "completed_at": "2026-12-29T10:24:36.747716+00:00"
   },
   "results": [
     {
@@ -1083,6 +1083,62 @@
       "source_method": "crawl"
     },
     {
+      "public_body_id": 1108,
+      "name": "Cheeverstown House CLG",
+      "official_website_url": "https://www.cheeverstown.ie/",
+      "foi_page_url": "https://www.cheeverstown.ie/foi-cheeverstown",
+      "source_method": "crawl"
+    },
+    {
+      "public_body_id": 1594,
+      "name": "Office of Public Works",
+      "official_website_url": "https://www.gov.ie/en/office-of-public-works/?referer=https://www.opw.ie/",
+      "foi_page_url": "https://www.gov.ie/en/office-of-public-works/organisation-information/freedom-of-information-foi/",
+      "source_method": "crawl"
+    },
+    {
+      "public_body_id": 1595,
+      "name": "Office of the Attorney General",
+      "official_website_url": "https://www.gov.ie/en/office-of-the-attorney-general/",
+      "foi_page_url": "https://www.gov.ie/en/office-of-the-attorney-general/organisation-information/foiaiegdpr/",
+      "source_method": "crawl"
+    },
+    {
+      "public_body_id": 1622,
+      "name": "Parole Board",
+      "official_website_url": "https://www.gov.ie/en/parole-board/",
+      "foi_page_url": "https://www.gov.ie/en/parole-board/organisation-information/parole-board-freedom-of-information-publication-scheme/",
+      "source_method": "crawl"
+    },
+    {
+      "public_body_id": 1154,
+      "name": "Commission to Inquire into Child Abuse (CICA)",
+      "official_website_url": "https://childabusecommission.ie/",
+      "foi_page_url": "https://childabusecommission.ie/?page_id=266",
+      "source_method": "crawl"
+    },
+    {
+      "public_body_id": 1157,
+      "name": "Comptroller and Auditor General",
+      "official_website_url": "https://audit.gov.ie",
+      "foi_page_url": "https://audit.gov.ie/en/freedom-of-information/",
+      "source_method": "crawl"
+    },
+    {
+      "public_body_id": 1417,
+      "name": "Inland Fisheries Ireland",
+      "official_website_url": "https://www.fisheriesireland.ie",
+      "foi_page_url": "https://www.fisheriesireland.ie/freedom-of-information-request",
+      "source_method": "crawl"
+    },
+    {
+      "public_body_id": 1342,
+      "name": "Galway County Council",
+      "official_website_url": "https://www.galway.ie/",
+      "foi_page_url": "https://www.galway.ie/en/governance-administration/governance/freedom-information",
+      "source_method": "crawl"
+    },
+    {
       "public_body_id": 1213,
       "name": "Department of Transport",
       "official_website_url": "https://www.gov.ie/en/department-of-transport/",
@@ -1255,6 +1311,14 @@
       "name": "Institute of Public Administration",
       "official_website_url": "https://www.ipa.ie/",
       "foi_page_url": "https://www.ipa.ie/freedom-of-information/",
+      "source_method": "manual",
+      "overridden": true
+    },
+    {
+      "public_body_id": 1085,
+      "name": "Carlow County Council",
+      "official_website_url": "https://carlow.ie/",
+      "foi_page_url": "https://carlow.ie/governance-and-administration/statutory-access-information/freedom-information-request/freedom",
       "source_method": "manual",
       "overridden": true
     }

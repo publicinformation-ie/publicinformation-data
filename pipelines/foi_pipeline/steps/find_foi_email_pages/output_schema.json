@@ -23,6 +23,7 @@
           "email_status": { "enum": ["found", "not_found", "multiple_found", "invalid"] },
           "confidence": { "type": "string", "enum": ["high", "medium", "none"] },
           "source_page_url": { "type": "string" },
+          "source_url": { "type": "string" },
           "overridden": { "type": "boolean" }
         }
       }

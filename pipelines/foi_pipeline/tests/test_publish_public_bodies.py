@@ -424,7 +424,7 @@ def test_transform_to_csv_rows_includes_new_flat_columns():
         "is_financial", "aegis", "legal_entity_type",
         "website_url_url", "website_url_status", "website_url_verified",
         "foi_page_url", "foi_page_status", "foi_page_verified",
-        "foi_email_email", "foi_email_status", "foi_email_verified",
+        "foi_email_email", "foi_email_status", "foi_email_verified", "foi_email_source_url",
         "disclosures_page_url", "disclosures_page_status", "disclosures_page_verified",
         "disclosure_files_total", "disclosure_files_valid", "disclosure_files_failed", "disclosure_files_status",
         "foi_requests_valid", "foi_requests_errors", "foi_requests_status",

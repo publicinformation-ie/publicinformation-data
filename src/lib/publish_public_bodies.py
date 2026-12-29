@@ -3,7 +3,7 @@
 Moved out of scripts/transform_public_bodies.py so the FOI pipeline's
 export_status step can regenerate the catalog on every run, instead of relying
 on a manually-invoked standalone script that goes stale. The module owns the
-same output contract as the former script: writes public/v2.0.0/public-bodies/
+same output contract as the former script: writes public/v2.1.0/public-bodies/
 (CSV + JSON-LD), copies it to public/latest/public-bodies/, and stamps
 dct:modified in public/catalog/dataset-public-bodies.ttl via
 stamp_if_changed() (only when content actually changes).
@@ -25,7 +25,7 @@ FIND_PUBLIC_BODIES_PATH = "pipelines/foi_pipeline/steps/find_public_bodies/outpu
 INCLUSIONS_PATH = "pipelines/foi_pipeline/steps/find_public_bodies_subject_to_foi/inclusions.json"
 SLUG_SEED_PATH = "pipelines/foi_pipeline/steps/db_upload/slug_seed.json"
 CSO_PATH = "pipelines/cso_pipeline/steps/resolve_website_urls/output.json"
-OUTPUT_DIR = "public/v2.0.0/public-bodies"
+OUTPUT_DIR = "public/v2.1.0/public-bodies"
 LATEST_DIR = "public/latest/public-bodies"
 JSONLD_OUTPUT_PATH = f"{OUTPUT_DIR}/public-bodies.jsonld"
 CSV_OUTPUT_PATH = f"{OUTPUT_DIR}/public-bodies.csv"
@@ -113,6 +113,8 @@ def build_status_object(raw, value_field):
     obj["status"] = raw.get("status")
     if "verified" in raw:
         obj["verified"] = raw["verified"]
+    if value is not None and raw.get("source_url"):
+        obj["source_url"] = raw["source_url"]
     return obj
 
 
@@ -229,7 +231,7 @@ CSV_FIELDNAMES = [
     "is_financial", "aegis", "legal_entity_type",
     "website_url_url", "website_url_status", "website_url_verified",
     "foi_page_url", "foi_page_status", "foi_page_verified",
-    "foi_email_email", "foi_email_status", "foi_email_verified",
+    "foi_email_email", "foi_email_status", "foi_email_verified", "foi_email_source_url",
     "disclosures_page_url", "disclosures_page_status", "disclosures_page_verified",
     "disclosure_files_total", "disclosure_files_valid", "disclosure_files_failed", "disclosure_files_status",
     "foi_requests_valid", "foi_requests_errors", "foi_requests_status",
@@ -294,6 +296,7 @@ def transform_to_csv_rows(records):
         row.update(_csv_status_field(r, "website_url", "url"))
         row.update(_csv_status_field(r, "foi_page", "url"))
         row.update(_csv_status_field(r, "foi_email", "email"))
+        row["foi_email_source_url"] = r.get("foi_email", {}).get("source_url", "")
         row.update(_csv_status_field(r, "disclosures_page", "url"))
         disclosure_files = r.get("disclosure_files", {})
         row["disclosure_files_total"] = _csv_scalar(disclosure_files.get("total"))

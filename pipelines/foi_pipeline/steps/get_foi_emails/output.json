@@ -1,7 +1,7 @@
 {
   "metadata": {
     "step": "get_foi_emails",
-    "completed_at": "2026-12-29T09:01:51.030691+00:00"
+    "completed_at": "2026-12-29T10:24:37.685645+00:00"
   },
   "results": [
     {
@@ -37,13 +37,6 @@
       "name": "Sligo County Council",
       "foi_page_url": "https://www.sligococo.ie/Policies/ModelPublicationScheme/",
       "foi_email": "info@sligococo.ie",
-      "email_status": "found"
-    },
-    {
-      "public_body_id": 1732,
-      "name": "South Dublin County Council",
-      "foi_page_url": "https://www.sdcc.ie/en/services/our-council/access-to-information/freedom-of-information/",
-      "foi_email": "foi@sdublincoco.iesummary",
       "email_status": "found"
     },
     {
@@ -138,13 +131,6 @@
       "email_status": "found"
     },
     {
-      "public_body_id": 1156,
-      "name": "Competition and Consumer Protection Commission",
-      "foi_page_url": "https://www.ccpc.ie/about-us/corporate-information/governance/freedom-of-information",
-      "foi_email": "foi@ccpc.iepublication",
-      "email_status": "found"
-    },
-    {
       "public_body_id": 1169,
       "name": "Corporate Enforcement Authority (CEA)",
       "foi_page_url": "https://cea.gov.ie/Freedom-of-Information",
@@ -205,13 +191,6 @@
       "name": "Environmental Protection Agency  (EPA)",
       "foi_page_url": "https://www.epa.ie/who-we-are/access-to-information/freedom-of-information/",
       "foi_email": "foi@epa.ie",
-      "email_status": "found"
-    },
-    {
-      "public_body_id": 1275,
-      "name": "ESB Networks DAC",
-      "foi_page_url": "https://www.esbnetworks.ie/about-us/company/freedom-of-information",
-      "foi_email": "d18xn80emailfoi@esbnetworks.ie",
       "email_status": "found"
     },
     {
@@ -331,20 +310,6 @@
       "name": "Léargas - The Exchange Bureau",
       "foi_page_url": "http://www.leargas.ie/freedom-information/",
       "foi_email": "foi@leargas.ie",
-      "email_status": "found"
-    },
-    {
-      "public_body_id": 1472,
-      "name": "Legal Aid Board",
-      "foi_page_url": "https://www.legalaidboard.ie/about-the-legal-aid-board/organisational-governance-compliance/freedom-of-information-foi/",
-      "foi_email": "foi@legalaidboard.ieaddress",
-      "email_status": "found"
-    },
-    {
-      "public_body_id": 1475,
-      "name": "Leitrim County Council",
-      "foi_page_url": "https://www.leitrim.ie//!FJH44U",
-      "foi_email": "foi@leitrimcoco.ieindicate",
       "email_status": "found"
     },
     {
@@ -493,13 +458,6 @@
       "foi_page_url": "https://publicjobs.ie/en/foi",
       "foi_email": null,
       "email_status": "not_found"
-    },
-    {
-      "public_body_id": 1658,
-      "name": "Regulator of the National Lottery",
-      "foi_page_url": "https://www.rnl.ie/public-sector-info/freedom-of-information/",
-      "foi_email": "foi@rnl.ieyour",
-      "email_status": "found"
     },
     {
       "public_body_id": 1662,
@@ -656,13 +614,6 @@
       "email_status": "found"
     },
     {
-      "public_body_id": 1159,
-      "name": "Coombe Women and Infants University Hospital",
-      "foi_page_url": "https://humberandnorthyorkshire.icb.nhs.uk/foi/",
-      "foi_email": "hnyicb.foi@nhs.net",
-      "email_status": "found"
-    },
-    {
       "public_body_id": 1194,
       "name": "Dental Council",
       "foi_page_url": "https://www.dentalcouncil.ie/wp-content/uploads/2022/08/Freedom-of-Information.pdf",
@@ -705,13 +656,6 @@
       "email_status": "found"
     },
     {
-      "public_body_id": 1259,
-      "name": "Enable Ireland",
-      "foi_page_url": "https://enableireland.ie/freedom-of-information",
-      "foi_email": "foi@enableireland.iefax",
-      "email_status": "found"
-    },
-    {
       "public_body_id": 1392,
       "name": "Health Products Regulatory Authority (HPRA)",
       "foi_page_url": "https://www.hpra.ie/transparency/foi-sh-page",
@@ -719,31 +663,10 @@
       "email_status": "not_found"
     },
     {
-      "public_body_id": 1397,
-      "name": "Heritage Council",
-      "foi_page_url": "https://artscouncil.ie/contact-us/freedom-of-information/",
-      "foi_email": "foi@artscouncil.ie",
-      "email_status": "found"
-    },
-    {
       "public_body_id": 1417,
       "name": "Inland Fisheries Ireland",
       "foi_page_url": "https://www.fisheriesireland.ie/who-we-are/how-we-can-help/freedom-of-information",
       "foi_email": "foi@fisheriesireland.ie",
-      "email_status": "found"
-    },
-    {
-      "public_body_id": 1439,
-      "name": "Irish Manuscripts Commission",
-      "foi_page_url": "https://www.electoralcommission.ie/governance/foi-scheme/",
-      "foi_email": "foi@electoralcommission.ie",
-      "email_status": "found"
-    },
-    {
-      "public_body_id": 1493,
-      "name": "Local Government Management Agency (LGMA)",
-      "foi_page_url": "https://www.lgma.ie/en/about-us/access-to-information/",
-      "foi_email": "foi@lgma.ie.provide",
       "email_status": "found"
     },
     {
@@ -810,27 +733,6 @@
       "email_status": "found"
     },
     {
-      "public_body_id": 1755,
-      "name": "State Laboratory",
-      "foi_page_url": "https://www.dol.gov/general/foia",
-      "foi_email": "foiarequests@dol.govfax",
-      "email_status": "found"
-    },
-    {
-      "public_body_id": 1758,
-      "name": "Stewarts Care Limited",
-      "foi_page_url": "https://www.stewartscare.ie/about/governance/freedom-of-information/",
-      "foi_email": "foi@stewartscare.ie.how",
-      "email_status": "found"
-    },
-    {
-      "public_body_id": 1760,
-      "name": "Strategic Banking Corporation of Ireland",
-      "foi_page_url": "https://www.sbci.gov.ie/information-access/freedom-of-information",
-      "foi_email": "foi@sbci.gov.ieyour",
-      "email_status": "found"
-    },
-    {
       "public_body_id": 1782,
       "name": "The Data Protection Commission (DPC)",
       "foi_page_url": "https://www.dataprotection.ie/en/who-we-are/corporate-governance/freedom-information",
@@ -857,13 +759,6 @@
       "foi_page_url": "https://www.gov.ie/en/department-of-agriculture-food-and-the-marine/organisation-information/freedom-of-information-foi/",
       "foi_email": "freedomofinformation@agriculture.gov.ie",
       "email_status": "found"
-    },
-    {
-      "public_body_id": 1551,
-      "name": "National Concert Hall",
-      "foi_page_url": "https://www.nationalgallery.ie/FOI",
-      "foi_email": null,
-      "email_status": "not_found"
     },
     {
       "public_body_id": 1843,
@@ -957,20 +852,6 @@
       "email_status": "found"
     },
     {
-      "public_body_id": 1726,
-      "name": "SOLAS An tSeirbhís Oideachais Leanúnaigh agus Scileanna",
-      "foi_page_url": "https://www.solas.ie/freedom-of-information/",
-      "foi_email": "foi@solas.iepublication",
-      "email_status": "found"
-    },
-    {
-      "public_body_id": 1779,
-      "name": "The Arts Council (An Chomhairle Ealaíon)",
-      "foi_page_url": "https://artscouncil.ie/contact-us/freedom-of-information/",
-      "foi_email": "foi@artscouncil.ieaddress",
-      "email_status": "found"
-    },
-    {
       "public_body_id": 1846,
       "name": "Valuation Tribunal",
       "foi_page_url": "https://www.valuationtribunal.ie/about-us/foi-psi-function/",
@@ -1006,13 +887,6 @@
       "email_status": "found"
     },
     {
-      "public_body_id": 1421,
-      "name": "Institute of Art, Design and Technology (IADT) Dun Laoghaire",
-      "foi_page_url": "https://iadt.ie/about/your-rights-entitlements/freedom-of-information/",
-      "foi_email": "info@iadt.iecopied",
-      "email_status": "found"
-    },
-    {
       "public_body_id": 1443,
       "name": "Irish Rail (Iarnród Éireann)",
       "foi_page_url": "https://www.irishrail.ie/en-ie/about-us/company-information/freedom-of-information/request-records",
@@ -1045,13 +919,6 @@
       "name": "Waterford and Wexford Education and Training Board",
       "foi_page_url": "https://www.wwetb.ie/about/organisation/compliance/access-to-personal-and-non-personal-information/freedom-of-information-act-foi/freedom-of-information-act/",
       "foi_email": "foirequests@wwetb.ie",
-      "email_status": "found"
-    },
-    {
-      "public_body_id": 1109,
-      "name": "Cheshire Foundation",
-      "foi_page_url": "https://northcheshireandmersey.nhs.uk/about-us/freedom-of-information/",
-      "foi_email": "whh.foi@nhs.net",
       "email_status": "found"
     },
     {
@@ -1203,6 +1070,153 @@
       "name": "Galway City Council",
       "foi_page_url": "https://www.galwaycity.ie/services/your-council/your-council-services/freedom-of-information-foi-act-2014",
       "foi_email": "foi@galwaycity.ie",
+      "email_status": "found"
+    },
+    {
+      "public_body_id": 1422,
+      "name": "Institute of Public Administration",
+      "foi_page_url": "https://www.ipa.ie/freedom-of-information/",
+      "foi_email": "foi@ipa.ie",
+      "email_status": "found"
+    },
+    {
+      "public_body_id": 1594,
+      "name": "Office of Public Works",
+      "foi_page_url": "https://www.gov.ie/en/office-of-public-works/organisation-information/freedom-of-information-foi/",
+      "foi_email": "foiunit@opw.ie",
+      "email_status": "found"
+    },
+    {
+      "public_body_id": 1595,
+      "name": "Office of the Attorney General",
+      "foi_page_url": "https://www.gov.ie/en/office-of-the-attorney-general/organisation-information/foiaiegdpr/",
+      "foi_email": null,
+      "email_status": "not_found"
+    },
+    {
+      "public_body_id": 1622,
+      "name": "Parole Board",
+      "foi_page_url": "https://www.gov.ie/en/parole-board/organisation-information/parole-board-freedom-of-information-publication-scheme/",
+      "foi_email": "foi@paroleboard.gov.ie",
+      "email_status": "found"
+    },
+    {
+      "public_body_id": 1154,
+      "name": "Commission to Inquire into Child Abuse (CICA)",
+      "foi_page_url": "https://childabusecommission.ie/?page_id=266",
+      "foi_email": "foi@cica.ie",
+      "email_status": "found"
+    },
+    {
+      "public_body_id": 1342,
+      "name": "Galway County Council",
+      "foi_page_url": "https://www.galway.ie/en/governance-administration/governance/freedom-information",
+      "foi_email": "foi@galwaycoco.ie",
+      "email_status": "found"
+    },
+    {
+      "public_body_id": 1397,
+      "name": "Heritage Council",
+      "foi_page_url": "https://www.heritagecouncil.ie/about/corporate-documents/foi-publication-scheme",
+      "foi_email": "mail@heritagecouncil.ie",
+      "email_status": "found"
+    },
+    {
+      "public_body_id": 1470,
+      "name": "Laois County Council",
+      "foi_page_url": "https://laois.ie/governance-and-administration/statutory-access-to-information/freedom-of-information-request",
+      "foi_email": "foi@laoiscoco.ie",
+      "email_status": "found"
+    },
+    {
+      "public_body_id": 1732,
+      "name": "South Dublin County Council",
+      "foi_page_url": "https://www.sdcc.ie/en/services/our-council/access-to-information/freedom-of-information/",
+      "foi_email": "foi@sdublincoco.ie",
+      "email_status": "found"
+    },
+    {
+      "public_body_id": 1156,
+      "name": "Competition and Consumer Protection Commission",
+      "foi_page_url": "https://www.ccpc.ie/about-us/corporate-information/governance/freedom-of-information",
+      "foi_email": "foi@ccpc.ie",
+      "email_status": "found"
+    },
+    {
+      "public_body_id": 1275,
+      "name": "ESB Networks DAC",
+      "foi_page_url": "https://www.esbnetworks.ie/about-us/company/freedom-of-information",
+      "foi_email": "foi@esbnetworks.ie",
+      "email_status": "found"
+    },
+    {
+      "public_body_id": 1472,
+      "name": "Legal Aid Board",
+      "foi_page_url": "https://www.legalaidboard.ie/about-the-legal-aid-board/organisational-governance-compliance/freedom-of-information-foi/",
+      "foi_email": "foi@legalaidboard.ie",
+      "email_status": "found"
+    },
+    {
+      "public_body_id": 1475,
+      "name": "Leitrim County Council",
+      "foi_page_url": "https://www.leitrim.ie//!FJH44U",
+      "foi_email": "foi@leitrimcoco.ie",
+      "email_status": "found"
+    },
+    {
+      "public_body_id": 1658,
+      "name": "Regulator of the National Lottery",
+      "foi_page_url": "https://www.rnl.ie/public-sector-info/freedom-of-information/",
+      "foi_email": "foi@rnl.ie",
+      "email_status": "found"
+    },
+    {
+      "public_body_id": 1259,
+      "name": "Enable Ireland",
+      "foi_page_url": "https://enableireland.ie/freedom-of-information",
+      "foi_email": "foi@enableireland.ie",
+      "email_status": "found"
+    },
+    {
+      "public_body_id": 1493,
+      "name": "Local Government Management Agency (LGMA)",
+      "foi_page_url": "https://www.lgma.ie/en/about-us/access-to-information/",
+      "foi_email": "foi@lgma.ie",
+      "email_status": "found"
+    },
+    {
+      "public_body_id": 1758,
+      "name": "Stewarts Care Limited",
+      "foi_page_url": "https://www.stewartscare.ie/about/governance/freedom-of-information/",
+      "foi_email": "foi@stewartscare.ie",
+      "email_status": "found"
+    },
+    {
+      "public_body_id": 1760,
+      "name": "Strategic Banking Corporation of Ireland",
+      "foi_page_url": "https://www.sbci.gov.ie/information-access/freedom-of-information",
+      "foi_email": "foi@sbci.gov.ie",
+      "email_status": "found"
+    },
+    {
+      "public_body_id": 1726,
+      "name": "SOLAS An tSeirbhís Oideachais Leanúnaigh agus Scileanna",
+      "foi_page_url": "https://www.solas.ie/freedom-of-information/",
+      "foi_email": "foi@solas.ie",
+      "email_status": "found"
+    },
+    {
+      "public_body_id": 1779,
+      "name": "The Arts Council (An Chomhairle Ealaíon)",
+      "foi_page_url": "https://artscouncil.ie/contact-us/freedom-of-information/",
+      "foi_email": "foi@artscouncil.ie",
+      "email_status": "found"
+    },
+    {
+      "public_body_id": 1421,
+      "name": "Institute of Art, Design and Technology (IADT) Dun Laoghaire",
+      "foi_page_url": "https://iadt.ie/about/your-rights-entitlements/freedom-of-information/",
+      "foi_email": "info@iadt.iecopied",
       "email_status": "found"
     },
     {
@@ -1678,10 +1692,10 @@
       "overridden": true
     },
     {
-      "public_body_id": 1422,
-      "name": "Institute of Public Administration",
-      "foi_page_url": "https://www.ipa.ie/freedom-of-information/",
-      "foi_email": "foi@ipa.ie",
+      "public_body_id": 1085,
+      "name": "Carlow County Council",
+      "foi_page_url": "https://carlow.ie/governance-and-administration/statutory-access-information/freedom-information-request/freedom",
+      "foi_email": "foi@carlowcoco.ie",
       "email_status": "found"
     }
   ]

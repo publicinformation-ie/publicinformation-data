@@ -19,6 +19,35 @@ FOI_EMAIL_KEYWORDS = ["foi", "freedom"]
 # throw confusing low-level errors (e.g. ValueError from mis-decoded binary bytes)
 # if handed one of these, so they're skipped before parsing.
 _BINARY_CONTENT_TYPES = ("application/pdf", "application/octet-stream", "image/")
+# Elements a browser renders on their own line. Their text must not run into
+# the neighbouring text; inline elements (span, b, a, ...) are left joined, as
+# an address is often split across them.
+_BLOCK_TAGS = (
+    "address", "article", "aside", "blockquote", "br", "caption", "dd", "details",
+    "dialog", "div", "dl", "dt", "fieldset", "figcaption", "figure", "footer",
+    "form", "h1", "h2", "h3", "h4", "h5", "h6", "header", "hr", "li", "main",
+    "nav", "ol", "option", "p", "pre", "section", "summary", "table", "tbody",
+    "td", "tfoot", "th", "thead", "tr", "ul",
+)
+
+
+_CF_LINK = "/cdn-cgi/l/email-protection#"
+_HEX_BYTES = re.compile(r"(?:[0-9a-fA-F]{2}){2,}")
+
+
+def _decode_cfemail(encoded):
+    """Decode a Cloudflare-obfuscated address (browsers show it as plain text):
+    hex bytes, the first being the XOR key for the rest. None unless the value
+    is well-formed and decodes to exactly one address."""
+    if not _HEX_BYTES.fullmatch(encoded):
+        return None
+    key, *data = bytes.fromhex(encoded)
+    try:
+        addr = bytes(b ^ key for b in data).decode("utf-8")
+    except UnicodeDecodeError:
+        return None
+    addr = addr.split("?")[0]
+    return addr.lower() if EMAIL_PATTERN.fullmatch(addr) else None
 
 
 def extract_emails(html):
@@ -30,6 +59,14 @@ def extract_emails(html):
             addr = href[7:].split("?")[0].strip().lower()
             if addr:
                 emails.add(addr)
+        if _CF_LINK in href:
+            emails.add(_decode_cfemail(href.split(_CF_LINK, 1)[1]))
+    for element in soup.find_all(attrs={"data-cfemail": True}):
+        emails.add(_decode_cfemail(str(element["data-cfemail"])))
+    emails.discard(None)
+    for tag in soup.find_all(_BLOCK_TAGS):
+        tag.insert_before("\n")
+        tag.insert_after("\n")
     for match in EMAIL_PATTERN.finditer(soup.get_text()):
         emails.add(match.group().lower())
     return list(emails)
@@ -126,6 +163,8 @@ def main():
     writer = IncrementalWriter(output_path, STEP_NAME, force=args.force,
                                override_path=override_path,
                                target_public_body=args.public_body, input_path=args.input)
+
+    writer.evict_changed_pages(input_data["results"])
 
     if writer.processed_keys:
         print(f"Resuming: {len(writer.processed_keys)} already done, skipping...")

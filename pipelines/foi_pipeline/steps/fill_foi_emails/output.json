@@ -1,0 +1,631 @@
+{
+  "metadata": {
+    "step": "fill_foi_emails",
+    "completed_at": "2026-12-29T10:24:37.975046+00:00"
+  },
+  "results": [
+    {
+      "public_body_id": 1009,
+      "name": "An Chomhairle um Oideachas Gaeltachta agus Gaelscolaíochta (COGG)",
+      "foi_email": "foi@cogg.ie",
+      "email_status": "found",
+      "source": "foi.gov.ie",
+      "source_url": "https://foi.gov.ie/foi_units/an-chomhairle-um-oideachas-g-g/"
+    },
+    {
+      "public_body_id": 1023,
+      "name": "Approved Housing Bodies Regulatory Authority (AHBRA)",
+      "foi_email": "foi@ahbregulator.ie",
+      "email_status": "found",
+      "source": "foi.gov.ie",
+      "source_url": "https://foi.gov.ie/foi_units/approved-housing-bodies-regulatory-authority-ahbra/"
+    },
+    {
+      "public_body_id": 1039,
+      "name": "Avista CLG (Daughters of Charity Disability Support Services CLG)",
+      "foi_email": "Avista.FOI@avistaclg.ie",
+      "email_status": "found",
+      "source": "override",
+      "source_url": "https://www.avista.ie/freedom-of-information",
+      "overridden": true
+    },
+    {
+      "public_body_id": 1068,
+      "name": "Brothers of Charity Services Ireland",
+      "foi_email": "gina.magliocco@corlann.ie",
+      "email_status": "found",
+      "source": "override",
+      "source_url": "https://corlann.ie/freedom-of-information/",
+      "overridden": true
+    },
+    {
+      "public_body_id": 1105,
+      "name": "Central Remedial Clinic",
+      "foi_email": "foi@crc.ie",
+      "email_status": "found",
+      "source": "foi.gov.ie",
+      "source_url": "https://foi.gov.ie/foi_units/central-remedial-clinic/"
+    },
+    {
+      "public_body_id": 1107,
+      "name": "Charities Regulator",
+      "foi_email": "foi@charitiesregulator.ie",
+      "email_status": "found",
+      "source": "foi.gov.ie",
+      "source_url": "https://foi.gov.ie/foi_units/charities-regulatory-authority/"
+    },
+    {
+      "public_body_id": 1110,
+      "name": "Chester Beatty Library",
+      "foi_email": "foi@cbl.ie",
+      "email_status": "found",
+      "source": "foi.gov.ie",
+      "source_url": "https://foi.gov.ie/foi_units/chester-beatty-library-2/"
+    },
+    {
+      "public_body_id": 1114,
+      "name": "Children's Health Ireland at Crumlin",
+      "foi_email": "foi@childrenshealthireland.ie",
+      "email_status": "found",
+      "source": "override",
+      "source_url": "https://childrenshealthireland.ie/policies-statements/healthcare-record-personal-data-requests/",
+      "overridden": true
+    },
+    {
+      "public_body_id": 1116,
+      "name": "Children's Health Ireland at Temple Street",
+      "foi_email": "corporate.liaison@childrenshealthireland.ie",
+      "email_status": "found",
+      "source": "override",
+      "source_url": "https://newchildrenshospital.ie/freedom-of-information/",
+      "overridden": true
+    },
+    {
+      "public_body_id": 1159,
+      "name": "Coombe Women and Infants University Hospital",
+      "foi_email": "foi@coombe.ie",
+      "email_status": "found",
+      "source": "foi.gov.ie",
+      "source_url": "https://foi.gov.ie/foi_units/coombe-women-infants-university-hospital/"
+    },
+    {
+      "public_body_id": 1160,
+      "name": "Cope Foundation",
+      "foi_email": "CareyN@horizonscork.ie",
+      "email_status": "found",
+      "source": "override",
+      "source_url": "https://www.horizonscork.ie/about/governance-and-leadership/freedom-of-information/",
+      "overridden": true
+    },
+    {
+      "public_body_id": 1181,
+      "name": "Criminal Injuries Compensation Tribunal",
+      "foi_email": "criminalinjuries@justice.ie",
+      "email_status": "found",
+      "source": "foi.gov.ie",
+      "source_url": "https://foi.gov.ie/foi_units/criminal-injuries-comp-tribunal/"
+    },
+    {
+      "public_body_id": 1194,
+      "name": "Dental Council",
+      "foi_email": "info@dentalcouncil.ie",
+      "email_status": "found",
+      "source": "foi.gov.ie",
+      "source_url": "https://foi.gov.ie/foi_units/dental-council/"
+    },
+    {
+      "public_body_id": 1205,
+      "name": "Department of Further and Higher Education, Research, Innovation and Science",
+      "foi_email": "foi@dfheris.gov.ie",
+      "email_status": "found",
+      "source": "foi.gov.ie",
+      "source_url": "https://foi.gov.ie/foi_units/department-of-further-higher-education-research-innovation-science/"
+    },
+    {
+      "public_body_id": 1391,
+      "name": "Health Insurance Authority",
+      "foi_email": "info@hia.ie",
+      "email_status": "found",
+      "source": "foi.gov.ie",
+      "source_url": "https://foi.gov.ie/foi_units/health-insurance-authority/"
+    },
+    {
+      "public_body_id": 1392,
+      "name": "Health Products Regulatory Authority (HPRA)",
+      "foi_email": "foi@hpra.ie",
+      "email_status": "found",
+      "source": "foi.gov.ie",
+      "source_url": "https://foi.gov.ie/foi_units/health-products-regulatory-authority-hpra/"
+    },
+    {
+      "public_body_id": 1407,
+      "name": "Housing Finance Agency",
+      "foi_email": "foi@hfa.ie",
+      "email_status": "found",
+      "source": "override",
+      "source_url": "https://hfa.ie/hfa/Live/Release/WebSite/HomePage/foi2.html",
+      "overridden": true
+    },
+    {
+      "public_body_id": 1412,
+      "name": "IDA Ireland",
+      "foi_email": "foiunit@ida.ie",
+      "email_status": "found",
+      "source": "foi.gov.ie",
+      "source_url": "https://foi.gov.ie/foi_units/ida-ireland/"
+    },
+    {
+      "public_body_id": 1421,
+      "name": "Institute of Art, Design and Technology (IADT) Dun Laoghaire",
+      "foi_email": "foi@iadt.ie",
+      "email_status": "found",
+      "source": "override",
+      "source_url": "https://foi.gov.ie/foi_units/dun-laoghaire-institute-art-design-technology/",
+      "overridden": true
+    },
+    {
+      "public_body_id": 1423,
+      "name": "Intellectual Property Office of Ireland (IPOI)",
+      "foi_email": "ipinfo@ipoi.gov.ie",
+      "email_status": "found",
+      "source": "foi.gov.ie",
+      "source_url": "https://foi.gov.ie/foi_units/intellectual-property-office-of-ireland/"
+    },
+    {
+      "public_body_id": 1425,
+      "name": "International Protection Appeals Tribunal",
+      "foi_email": "FOIRequests@protectionappeals.ie",
+      "email_status": "found",
+      "source": "override",
+      "source_url": "https://www.protectionappeals.ie/freedom-of-information/",
+      "overridden": true
+    },
+    {
+      "public_body_id": 1433,
+      "name": "Irish Blood Transfusion Service (IBTS)",
+      "foi_email": "trish.mcnally@ibts.ie",
+      "email_status": "found",
+      "source": "override",
+      "source_url": "https://www.giveblood.ie/foi/",
+      "overridden": true
+    },
+    {
+      "public_body_id": 1436,
+      "name": "Irish Financial Services Appeals Tribunal",
+      "foi_email": "registrar@ifsat.ie",
+      "email_status": "found",
+      "source": "foi.gov.ie",
+      "source_url": "https://foi.gov.ie/foi_units/irish-financial-services-appeals-tribunal/"
+    },
+    {
+      "public_body_id": 1439,
+      "name": "Irish Manuscripts Commission",
+      "foi_email": "support@irishmanuscripts.ie",
+      "email_status": "found",
+      "source": "override",
+      "source_url": "https://www.irishmanuscripts.ie/contact-us/",
+      "overridden": true
+    },
+    {
+      "public_body_id": 1442,
+      "name": "Irish Prison Service",
+      "foi_email": "datarequest@irishprisons.ie",
+      "email_status": "found",
+      "source": "foi.gov.ie",
+      "source_url": "https://foi.gov.ie/foi_units/irish-prison-service/"
+    },
+    {
+      "public_body_id": 1501,
+      "name": "Louth County Council",
+      "foi_email": "foi@louthcoco.ie",
+      "email_status": "found",
+      "source": "foi.gov.ie",
+      "source_url": "https://foi.gov.ie/foi_units/louth-co-co/"
+    },
+    {
+      "public_body_id": 1507,
+      "name": "Mater Misericordiae University Hospital",
+      "foi_email": "FOI@Mater.ie",
+      "email_status": "found",
+      "source": "foi.gov.ie",
+      "source_url": "https://foi.gov.ie/foi_units/mater-misericordiae-hospital/"
+    },
+    {
+      "public_body_id": 1509,
+      "name": "Mayo, Sligo and Leitrim Education and Training Board",
+      "foi_email": "freedomofinformation@msletb.ie",
+      "email_status": "found",
+      "source": "override",
+      "source_url": "https://msletb.ie/about-us/corporate/access-to-information/freedom-of-information/",
+      "overridden": true
+    },
+    {
+      "public_body_id": 1515,
+      "name": "Medical Bureau of Road Safety",
+      "foi_email": "forensic.medicine@ucd.ie",
+      "email_status": "found",
+      "source": "foi.gov.ie",
+      "source_url": "https://foi.gov.ie/foi_units/medical-bureau-of-road-safety/"
+    },
+    {
+      "public_body_id": 1519,
+      "name": "Mental Health Commission",
+      "foi_email": "dpfoi@mhcirl.ie",
+      "email_status": "found",
+      "source": "foi.gov.ie",
+      "source_url": "https://foi.gov.ie/foi_units/mental-health-commission/"
+    },
+    {
+      "public_body_id": 1520,
+      "name": "Mercy University Hospital, Cork",
+      "foi_email": "foi@muh.ie",
+      "email_status": "found",
+      "source": "foi.gov.ie",
+      "source_url": "https://foi.gov.ie/foi_units/mercy-university-hospital-cork/"
+    },
+    {
+      "public_body_id": 1551,
+      "name": "National Concert Hall",
+      "foi_email": "info@nch.ie",
+      "email_status": "found",
+      "source": "foi.gov.ie",
+      "source_url": "https://foi.gov.ie/foi_units/the-national-concert-hall/"
+    },
+    {
+      "public_body_id": 1552,
+      "name": "National Council for Curriculum and Assessment (NCCA)",
+      "foi_email": "foi@ncca.ie",
+      "email_status": "found",
+      "source": "override",
+      "source_url": "https://ncca.ie/en/about-ncca/corporate-information/freedom-of-information/",
+      "overridden": true
+    },
+    {
+      "public_body_id": 1595,
+      "name": "Office of the Attorney General",
+      "foi_email": "foirequest@ag.irlgov.ie",
+      "email_status": "found",
+      "source": "foi.gov.ie",
+      "source_url": "https://foi.gov.ie/foi_units/office-of-the-attorney-general/"
+    },
+    {
+      "public_body_id": 1597,
+      "name": "Office of the Commissioner for Environmental Information",
+      "foi_email": "info@ocei.ie",
+      "email_status": "found",
+      "source": "foi.gov.ie",
+      "source_url": "https://foi.gov.ie/foi_units/office-of-the-commissioner-for-environmental-information/"
+    },
+    {
+      "public_body_id": 1608,
+      "name": "Office of the Revenue Commissioners",
+      "foi_email": "foi@revenue.ie",
+      "email_status": "found",
+      "source": "foi.gov.ie",
+      "source_url": "https://foi.gov.ie/foi_units/revenue-commissioners/"
+    },
+    {
+      "public_body_id": 1624,
+      "name": "Peamount Hospital",
+      "foi_email": "foi@peamount.ie",
+      "email_status": "found",
+      "source": "foi.gov.ie",
+      "source_url": "https://foi.gov.ie/foi_units/peamount-healthcare/"
+    },
+    {
+      "public_body_id": 1647,
+      "name": "Probation Service",
+      "foi_email": "DPComplianceUnit@probation.ie",
+      "email_status": "found",
+      "source": "override",
+      "source_url": "https://www.probation.ie/en/PB/Pages/WP15000010",
+      "overridden": true
+    },
+    {
+      "public_body_id": 1651,
+      "name": "Public Appointments Service",
+      "foi_email": "foi@publicjobs.ie",
+      "email_status": "found",
+      "source": "foi.gov.ie",
+      "source_url": "https://foi.gov.ie/foi_units/public-appointments-service/"
+    },
+    {
+      "public_body_id": 1736,
+      "name": "South Infirmary Victoria University Hospital",
+      "foi_email": "foi.officer@sivuh.ie",
+      "email_status": "found",
+      "source": "foi.gov.ie",
+      "source_url": "https://foi.gov.ie/foi_units/south-infirmaryvictoria-university-hospital-ltd-cork/"
+    },
+    {
+      "public_body_id": 1750,
+      "name": "St. Luke's Hospital, Rathgar",
+      "foi_email": "RFI@slh.ie",
+      "email_status": "found",
+      "source": "foi.gov.ie",
+      "source_url": "https://foi.gov.ie/foi_units/st-lukes-radiation-oncology-centre/"
+    },
+    {
+      "public_body_id": 1755,
+      "name": "State Laboratory",
+      "foi_email": "foi@statelab.ie",
+      "email_status": "found",
+      "source": "foi.gov.ie",
+      "source_url": "https://foi.gov.ie/foi_units/state-laboratory/"
+    },
+    {
+      "public_body_id": 1762,
+      "name": "Sunbeam House Services CLG",
+      "foi_email": "foi@sunbeam.ie",
+      "email_status": "found",
+      "source": "foi.gov.ie",
+      "source_url": "https://foi.gov.ie/foi_units/sunbeam-house-services/"
+    },
+    {
+      "public_body_id": 1767,
+      "name": "Sustainable Energy Authority of Ireland (SEAI)",
+      "foi_email": "FOI@seai.ie",
+      "email_status": "found",
+      "source": "foi.gov.ie",
+      "source_url": "https://foi.gov.ie/foi_units/sustainable-energy-authority-of-ireland/"
+    },
+    {
+      "public_body_id": 1772,
+      "name": "Tallaght University Hospital",
+      "foi_email": "ROI@tuh.ie",
+      "email_status": "found",
+      "source": "foi.gov.ie",
+      "source_url": "https://foi.gov.ie/foi_units/tallaght-university-hospital/"
+    },
+    {
+      "public_body_id": 1773,
+      "name": "Tax Appeals Commission",
+      "foi_email": "foi@taxappeals.ie",
+      "email_status": "found",
+      "source": "foi.gov.ie",
+      "source_url": "https://foi.gov.ie/foi_units/tax-appeals-commission/"
+    },
+    {
+      "public_body_id": 1776,
+      "name": "Technological University of the Shannon",
+      "foi_email": "datacompliance@tus.ie",
+      "email_status": "found",
+      "source": "override",
+      "source_url": "https://tus.ie/privacy/freedom-of-information/",
+      "overridden": true
+    },
+    {
+      "public_body_id": 1789,
+      "name": "The Irish National Stud DAC",
+      "foi_email": "foi@irishnationalstud.ie",
+      "email_status": "found",
+      "source": "foi.gov.ie",
+      "source_url": "https://foi.gov.ie/foi_units/the-irish-national-stud-company-ltd/"
+    },
+    {
+      "public_body_id": 1797,
+      "name": "The National Orthopaedic Hospital Cappagh DAC",
+      "foi_email": "foi@nohc.ie",
+      "email_status": "found",
+      "source": "override",
+      "source_url": "https://nohc.ie/patients/your-rights-explained/",
+      "overridden": true
+    },
+    {
+      "public_body_id": 1798,
+      "name": "The Pensions Authority",
+      "foi_email": "foi@pensionsauthority.ie",
+      "email_status": "found",
+      "source": "foi.gov.ie",
+      "source_url": "https://foi.gov.ie/foi_units/pensions-authority/"
+    },
+    {
+      "public_body_id": 1818,
+      "name": "Tipperary Education and Training Board",
+      "foi_email": "foi@tipperaryetb.ie",
+      "email_status": "found",
+      "source": "foi.gov.ie",
+      "source_url": "https://foi.gov.ie/foi_units/etb-tipperary/"
+    },
+    {
+      "public_body_id": 1847,
+      "name": "Veterinary Council of Ireland",
+      "foi_email": "foi@vci.ie",
+      "email_status": "found",
+      "source": "override",
+      "source_url": "https://www.vci.ie/freedom-of-information/",
+      "overridden": true
+    },
+    {
+      "public_body_id": 1861,
+      "name": "Water Safety Ireland",
+      "foi_email": "foiofficer@watersafety.ie",
+      "email_status": "found",
+      "source": "override",
+      "source_url": "https://watersafety.ie/contact/",
+      "overridden": true
+    },
+    {
+      "public_body_id": 1868,
+      "name": "Western Development Commission (WDC)",
+      "foi_email": "FOI@wdc.ie",
+      "email_status": "found",
+      "source": "override",
+      "source_url": "https://westerndevelopment.ie/wp-content/uploads/2021/08/4.WDC-FOI-Policy-CC-PC.pdf",
+      "overridden": true
+    },
+    {
+      "public_body_id": 1880,
+      "name": "Workplace Relations Commission (WRC)",
+      "foi_email": "FOI.WRC@workplacerelations.ie",
+      "email_status": "found",
+      "source": "foi.gov.ie",
+      "source_url": "https://foi.gov.ie/foi_units/workplace-relations-commission/"
+    },
+    {
+      "public_body_id": 1024,
+      "name": "Aquaculture Licences Appeals Board",
+      "foi_email": "info@alab.ie",
+      "email_status": "found",
+      "source": "foi.gov.ie",
+      "source_url": "https://foi.gov.ie/foi_units/aquacultural-licencing-appeals-board/"
+    },
+    {
+      "public_body_id": 1109,
+      "name": "Cheshire Foundation",
+      "foi_email": "info@cheshire.ie",
+      "email_status": "found",
+      "source": "foi.gov.ie",
+      "source_url": "https://foi.gov.ie/foi_units/cheshire-ireland/"
+    },
+    {
+      "public_body_id": 1415,
+      "name": "Incorporated Orthopaedic Hospital",
+      "foi_email": "foi@ioh.ie",
+      "email_status": "found",
+      "source": "foi.gov.ie",
+      "source_url": "https://foi.gov.ie/foi_units/incorporated-orthopaedic-hospital-clontarf/"
+    },
+    {
+      "public_body_id": 1480,
+      "name": "Leopardstown Park Hospital",
+      "foi_email": "foi@lph.ie",
+      "email_status": "found",
+      "source": "foi.gov.ie",
+      "source_url": "https://foi.gov.ie/foi_units/leopardstown-park-hospital/"
+    },
+    {
+      "public_body_id": 1518,
+      "name": "Mental Health (Criminal Law) Review Board",
+      "foi_email": "mhclrb_inbox@justice.ie",
+      "email_status": "found",
+      "source": "foi.gov.ie",
+      "source_url": "https://foi.gov.ie/foi_units/mental-health-criminal-law-review-board/"
+    },
+    {
+      "public_body_id": 1538,
+      "name": "Muiriosa Foundation",
+      "foi_email": "deborah.gleeson@muiriosa.ie",
+      "email_status": "found",
+      "source": "override",
+      "source_url": "https://www.muiriosa.ie/making-an-foi-request/",
+      "overridden": true
+    },
+    {
+      "public_body_id": 1556,
+      "name": "National Economic and Social Development Office (NESDO)",
+      "foi_email": "info@nesc.ie",
+      "email_status": "found",
+      "source": "override",
+      "source_url": "https://www.nesc.ie/compliance/freedom-of-information/",
+      "overridden": true
+    },
+    {
+      "public_body_id": 1561,
+      "name": "National Milk Agency",
+      "foi_email": "nma@nationalmilkagency.ie",
+      "email_status": "found",
+      "source": "foi.gov.ie",
+      "source_url": "https://foi.gov.ie/foi_units/the-national-milk-agency/"
+    },
+    {
+      "public_body_id": 1565,
+      "name": "National Paediatric Hospital Development Board (NPHDB)",
+      "foi_email": "foi@nph.ie",
+      "email_status": "found",
+      "source": "foi.gov.ie",
+      "source_url": "https://foi.gov.ie/foi_units/national-paediatric-hospital-development-fund/"
+    },
+    {
+      "public_body_id": 1609,
+      "name": "Office of the State Pathologist",
+      "foi_email": "foi@justice.ie",
+      "email_status": "found",
+      "source": "foi.gov.ie",
+      "source_url": "https://foi.gov.ie/foi_units/state-pathologist/"
+    },
+    {
+      "public_body_id": 1684,
+      "name": "Saint Patrick's Centre (Kilkenny) T/A Aurora Enriching Lives Enriching Communities",
+      "foi_email": "info@aurorakilkenny.ie",
+      "email_status": "found",
+      "source": "override",
+      "source_url": "https://www.aurorakilkenny.ie/freedom-of-information/",
+      "overridden": true
+    },
+    {
+      "public_body_id": 1807,
+      "name": "The Royal Hospital Donnybrook",
+      "foi_email": "foi@rhd.ie",
+      "email_status": "found",
+      "source": "foi.gov.ie",
+      "source_url": "https://foi.gov.ie/foi_units/royal-hospital-donnybrook/"
+    },
+    {
+      "public_body_id": 1078,
+      "name": "Camphill Communities of Ireland",
+      "foi_email": "foi@camphill.ie",
+      "email_status": "found",
+      "source": "override",
+      "source_url": "https://camphill.ie/contact/freedom-of-information/",
+      "overridden": true
+    },
+    {
+      "public_body_id": 1746,
+      "name": "St Vincents Hospital Fairview",
+      "foi_email": "yvonnelyons@svhf.ie",
+      "email_status": "found",
+      "source": "override",
+      "source_url": "https://svhf.ie/freedom-of-information/",
+      "overridden": true
+    },
+    {
+      "public_body_id": 1611,
+      "name": "Ombudsman for Children’s Office",
+      "foi_email": "policy@oco.ie",
+      "email_status": "found",
+      "source": "foi.gov.ie",
+      "source_url": "https://foi.gov.ie/foi_units/ombudsman-office-of-the-ombudsman-for-children/"
+    },
+    {
+      "public_body_id": 1751,
+      "name": "St. Michael’s Hospital, Dun Laoghaire",
+      "foi_email": "stmhfoi@stmichaels.ie",
+      "email_status": "found",
+      "source": "foi.gov.ie",
+      "source_url": "https://foi.gov.ie/foi_units/st-michaels-hospital/"
+    },
+    {
+      "public_body_id": 1525,
+      "name": "Monaghan County Council",
+      "foi_email": "foi@monaghancoco.ie",
+      "email_status": "found",
+      "source": "foi.gov.ie",
+      "source_url": "https://foi.gov.ie/foi_units/monaghan-co-co/"
+    },
+    {
+      "public_body_id": 1388,
+      "name": "Health and Safety Authority",
+      "foi_email": "foi@hsa.ie",
+      "email_status": "found",
+      "source": "foi.gov.ie",
+      "source_url": "https://foi.gov.ie/foi_units/health-safety-authority/"
+    },
+    {
+      "public_body_id": 1667,
+      "name": "Road Safety Authority",
+      "foi_email": "foi@rsa.ie",
+      "email_status": "found",
+      "source": "foi.gov.ie",
+      "source_url": "https://foi.gov.ie/foi_units/road-safety-authority/"
+    },
+    {
+      "public_body_id": 1748,
+      "name": "St. John’s Hospital, Limerick",
+      "foi_email": "foi@stjohnshospital.ie",
+      "email_status": "found",
+      "source": "foi.gov.ie",
+      "source_url": "https://foi.gov.ie/foi_units/st-johns-hospital/"
+    }
+  ]
+}

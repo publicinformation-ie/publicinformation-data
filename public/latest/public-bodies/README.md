@@ -8,14 +8,15 @@ A list of all 883 public sector bodies in Ireland known to PublicInformation.ie,
 
 ## Versioning
 
-This directory (`v2.0.0/`) is an immutable, versioned release. `../../latest/public-bodies/` always mirrors the newest version and is what most consumers should link to; use a versioned path like this one when you need a stable, unchanging reference. Releases are also tagged in git (`public-bodies-v2.0.0`) for source-repo provenance — the versioned directory is what provides a stable **download URL**, since static hosts serve the tip of a branch, not arbitrary git tags.
+This directory (`v2.1.0/`) is an immutable, versioned release. `../../latest/public-bodies/` always mirrors the newest version and is what most consumers should link to; use a versioned path like this one when you need a stable, unchanging reference. Releases are also tagged in git (`public-bodies-v2.1.0`) for source-repo provenance — the versioned directory is what provides a stable **download URL**, since static hosts serve the tip of a branch, not arbitrary git tags.
 
 ### Previous Versions
 
 | Version | Tag | Notes |
 |---|---|---|
 | [v1.0.0](../../v1.0.0/public-bodies/) | `public-bodies-v1.0.0` | Original 7-field release: `@id`, `name`, `type`, `website`, `foi_subject`, `foi_scope`, `contact_email`. `@id` was derived from a fresh `slugify(name)` call each run (not permanent). |
-| v2.0.0 (this version) | `public-bodies-v2.0.0` | Widened with CSO sector/NACE/parent-department data and crawl-status detail (see Data Model below). `@id` now derived from a permanent slug (see Known Limitations). |
+| [v2.0.0](../../v2.0.0/public-bodies/) | `public-bodies-v2.0.0` | Widened with CSO sector/NACE/parent-department data and crawl-status detail (see Data Model below). `@id` now derived from a permanent slug (see Known Limitations). |
+| v2.1.0 (this version) | `public-bodies-v2.1.0` | Adds the page each FOI email was seen on: `foi_email.source_url` (JSON-LD) and `foi_email_source_url` (CSV, after `foi_email_verified`). |
 
 ## Data Model
 
@@ -53,7 +54,7 @@ Each public body record contains:
 | `legal_entity_type` | String | CSO legal entity type classification | No |
 | `website_url` | Object | `{url, status, verified?}` — crawl-status detail for the website URL | No — present only for the <!-- count:public_bodies_crawled -->278<!-- /count --> crawled bodies |
 | `foi_page` | Object | `{url, status, verified?}` — crawl-status detail for the FOI information page | No — present only for crawled bodies |
-| `foi_email` | Object | `{email, status, verified?}` — crawl-status detail for the FOI contact email | No — present only for crawled bodies |
+| `foi_email` | Object | `{email, status, verified?, source_url?}` — status of the FOI contact email; `source_url` is the page the address was seen on (the body's own site or foi.gov.ie), absent where not known | No — present only for crawled bodies |
 | `disclosures_page` | Object | `{url, status, verified?}` — crawl-status detail for the disclosure log page | No — present only for crawled bodies |
 | `disclosure_files` | Object | `{total, valid, failed, status}` — disclosure file crawl summary | No — present only for crawled bodies |
 | `foi_requests` | Object | `{valid, errors, status}` — individual FOI request record crawl summary | No — present only for crawled bodies |

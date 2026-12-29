@@ -14,7 +14,7 @@
     dct:creator <https://www.publicinformation.ie/> ;
     dct:issued "2026-07-02"^^xsd:date ;
     dct:modified "2026-12-29"^^xsd:date ;
-    owl:versionInfo "2.0.0" ;
+    owl:versionInfo "2.1.0" ;
     dct:language <http://publications.europa.eu/resource/authority/language/ENG> ;
     dct:license <https://creativecommons.org/licenses/by/4.0/> ;
     dct:accrualPeriodicity <http://purl.org/cld/freq/daily> ;
@@ -32,7 +32,7 @@
         dct:title "Public Bodies (JSON-LD, latest)"@en ;
         dct:format <http://publications.europa.eu/resource/authority/file-type/JSON> ;
         dcat:accessURL <https://data.publicinformation.ie/latest/public-bodies/public-bodies.jsonld> ;
-        dcat:downloadURL <https://data.publicinformation.ie/v2.0.0/public-bodies/public-bodies.jsonld> ;
+        dcat:downloadURL <https://data.publicinformation.ie/v2.1.0/public-bodies/public-bodies.jsonld> ;
         dct:license <https://creativecommons.org/licenses/by/4.0/> ;
         dcat:mediaType "application/ld+json" ;
         dct:conformsTo <https://data.publicinformation.ie/schemas/public-bodies.schema.json> ;
@@ -41,9 +41,9 @@
         dct:title "Public Bodies (CSV, latest)"@en ;
         dct:format <http://publications.europa.eu/resource/authority/file-type/CSV> ;
         dcat:accessURL <https://data.publicinformation.ie/latest/public-bodies/public-bodies.csv> ;
-        dcat:downloadURL <https://data.publicinformation.ie/v2.0.0/public-bodies/public-bodies.csv> ;
+        dcat:downloadURL <https://data.publicinformation.ie/v2.1.0/public-bodies/public-bodies.csv> ;
         dct:conformsTo <http://www.w3.org/ns/csvw> ;
-        dct:conformsTo <https://data.publicinformation.ie/v2.0.0/public-bodies/public-bodies.csv-metadata.json> ;
+        dct:conformsTo <https://data.publicinformation.ie/v2.1.0/public-bodies/public-bodies.csv-metadata.json> ;
         dct:license <https://creativecommons.org/licenses/by/4.0/> ;
         dcat:mediaType "text/csv" ;
     ] .

@@ -47,7 +47,7 @@ def test_connection_error_logs_and_skips_body(requests_mock, tmp_path, make_writ
     import requests as req
     writer = make_writer(STEP_NAME)
     requests_mock.get("https://dept-a.ie/", exc=req.exceptions.ConnectionError("refused"))
-    process(INPUT, tmp_path, writer)
+    process({"results": INPUT["results"][:1]}, tmp_path, writer)
     writer.finalize()
     assert len(writer.results) == 0
     errors = json.loads((tmp_path / "errors.json").read_text())
@@ -117,7 +117,7 @@ DUPLICATE_FOI_HTML = '<html><body><a href="https://shared-foi.ie/foi/">FOI</a></
 def test_no_foi_found_logs_error(requests_mock, tmp_path, make_writer):
     writer = make_writer(STEP_NAME)
     requests_mock.get("https://dept-a.ie/", text=HTML_WITHOUT_FOI)
-    process(INPUT, tmp_path, writer)
+    process({"results": INPUT["results"][:1]}, tmp_path, writer)
     writer.finalize()
     assert len(writer.results) == 0
     errors = json.loads((tmp_path / "errors.json").read_text())
@@ -429,3 +429,28 @@ def test_safelinks_link_is_skipped_for_the_next_foi_link():
     html = ('<a href="https://eur04.safelinks.protection.outlook.com/?url=x">FOI</a>'
             '<a href="/foi/">Freedom of Information</a>')
     assert find_foi_link_on_page(html, "https://example.ie/") == "https://example.ie/foi/"
+
+
+@pytest.mark.parametrize("url, error_type", [
+    (None, "WebsiteMissing"), ("", "WebsiteMissing"), ("https://dept-b.ie/", "WebsiteUnreachable"),
+])
+def test_unreachable_body_logs_error(url, error_type, tmp_path, make_writer):
+    writer = make_writer(STEP_NAME)
+    body = {**INPUT["results"][1], "official_website_url": url}
+    process({"results": [body]}, tmp_path, writer)
+    writer.finalize()
+    errors = json.loads((tmp_path / "errors.json").read_text())
+    assert [e["error_type"] for e in errors] == [error_type]
+    assert errors[0]["context"]["public_body_id"] == 1002
+    assert errors[0]["context"]["website_url"] == url
+    assert writer.results == []
+
+
+def test_unreachable_body_with_a_page_already_is_not_an_error(tmp_path, make_writer):
+    override = {"public_body_id": 1002, "name": "Dept B", "official_website_url": "https://dept-b.ie/",
+                "foi_page_url": "https://dept-b.ie/foi/", "source_method": "manual", "overridden": True}
+    write_json(tmp_path / "override.json", [override])
+    writer = make_writer(STEP_NAME, override_path=tmp_path / "override.json")
+    process({"results": [INPUT["results"][1]]}, tmp_path, writer)
+    writer.finalize()
+    assert json.loads((tmp_path / "errors.json").read_text()) == []
