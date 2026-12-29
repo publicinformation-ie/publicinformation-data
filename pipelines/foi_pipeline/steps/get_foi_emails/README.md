@@ -37,3 +37,7 @@ Supports **incremental resumption**.
 
 - `errors.json` — network errors fetching FOI pages.
 - `output_schema.json` — JSON Schema for the output format.
+
+## Text extraction
+
+Block-level elements (`div`, `p`, `li`, `td`, `br`, ...) are separated before the page text is searched, so an address does not run into the next block (`foi@example.ieaddress`). Inline elements stay joined, because addresses are often split across them; text glued only by inline elements is therefore still possible. `find_foi_email_pages` uses the same function.

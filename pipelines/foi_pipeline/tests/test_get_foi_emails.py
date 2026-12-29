@@ -150,3 +150,21 @@ def test_found_has_no_candidate_emails(requests_mock, tmp_path, make_writer):
     process(INPUT, tmp_path, writer)
     a = next(r for r in writer.results if r["public_body_id"] == 1001)
     assert "candidate_emails" not in a
+
+
+@pytest.mark.parametrize("html", [
+    "<div>foi@artscouncil.ie</div><div>address</div>",
+    "<p>foi@artscouncil.ie</p>address",
+    "foi@artscouncil.ie<br>address",
+    "<ul><li>foi@artscouncil.ie</li><li>address</li></ul>",
+    "<table><tr><td>Email</td><td>foi@artscouncil.ie</td><td>address</td></tr></table>",
+    "D18 XN80<p>foi@artscouncil.ie</p>",
+    "email<div>foi@artscouncil.ie</div>",
+])
+def test_block_elements_are_not_glued(html):
+    assert extract_emails(f"<html><body>{html}</body></html>") == ["foi@artscouncil.ie"]
+
+
+def test_address_split_by_inline_tags_is_kept():
+    html = "<p>foi<span>@</span><b>artscouncil</b>.ie</p>"
+    assert extract_emails(html) == ["foi@artscouncil.ie"]

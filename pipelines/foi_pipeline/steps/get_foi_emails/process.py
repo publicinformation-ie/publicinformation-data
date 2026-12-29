@@ -19,6 +19,16 @@ FOI_EMAIL_KEYWORDS = ["foi", "freedom"]
 # throw confusing low-level errors (e.g. ValueError from mis-decoded binary bytes)
 # if handed one of these, so they're skipped before parsing.
 _BINARY_CONTENT_TYPES = ("application/pdf", "application/octet-stream", "image/")
+# Elements a browser renders on their own line. Their text must not run into
+# the neighbouring text; inline elements (span, b, a, ...) are left joined, as
+# an address is often split across them.
+_BLOCK_TAGS = (
+    "address", "article", "aside", "blockquote", "br", "caption", "dd", "details",
+    "dialog", "div", "dl", "dt", "fieldset", "figcaption", "figure", "footer",
+    "form", "h1", "h2", "h3", "h4", "h5", "h6", "header", "hr", "li", "main",
+    "nav", "ol", "option", "p", "pre", "section", "summary", "table", "tbody",
+    "td", "tfoot", "th", "thead", "tr", "ul",
+)
 
 
 def extract_emails(html):
@@ -30,6 +40,9 @@ def extract_emails(html):
             addr = href[7:].split("?")[0].strip().lower()
             if addr:
                 emails.add(addr)
+    for tag in soup.find_all(_BLOCK_TAGS):
+        tag.insert_before("\n")
+        tag.insert_after("\n")
     for match in EMAIL_PATTERN.finditer(soup.get_text()):
         emails.add(match.group().lower())
     return list(emails)
