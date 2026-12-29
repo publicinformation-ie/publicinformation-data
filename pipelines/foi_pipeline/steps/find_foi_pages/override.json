@@ -150,5 +150,13 @@
     "foi_page_url": "https://www.cnam.ie/governance/freedom-of-information/",
     "source_method": "manual",
     "overridden": true
+  },
+  {
+    "public_body_id": 1340,
+    "name": "Galway City Council",
+    "official_website_url": "https://www.galwaycity.ie/",
+    "foi_page_url": "https://www.galwaycity.ie/services/your-council/your-council-services/freedom-of-information-foi-act-2014",
+    "source_method": "manual",
+    "overridden": true
   }
 ]

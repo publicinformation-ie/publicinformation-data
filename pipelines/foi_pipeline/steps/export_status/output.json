@@ -1,7 +1,7 @@
 {
   "metadata": {
     "step": "export_status",
-    "completed_at": "2026-12-29T08:42:18.018400+00:00"
+    "completed_at": "2026-12-29T08:50:18.914857+00:00"
   },
   "public_bodies": [
     {
@@ -2979,7 +2979,8 @@
         },
         "foi_page": {
           "url": "https://www.galwaycity.ie/services/your-council/your-council-services/freedom-of-information-foi-act-2014",
-          "status": "success"
+          "status": "success",
+          "verified": true
         },
         "foi_email": {
           "email": "foi@galwaycity.ie",

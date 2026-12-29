@@ -122,3 +122,8 @@ def test_safelinks_urls_are_invalid(url):
 def test_outlook_or_safelinks_in_a_path_stays_valid(url):
     from lib.http_utils import is_safe_url
     assert is_safe_url(url) is True
+
+
+def test_intranet_host_without_a_dot_is_invalid():
+    from lib.http_utils import is_safe_url
+    assert is_safe_url("https://gcc-cen-int/gccnew/foi-disclosure-log") is False

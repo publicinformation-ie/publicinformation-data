@@ -9,7 +9,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 Data fix, no version change. A link copied from an email through Outlook Safelinks is no longer treated as a valid URL.
 
 ### Fixed
-- Galway City Council: `foi_page_url` is now the council's freedom of information page.
+- Galway City Council: `foi_page_url` is now the council's freedom of information page, set by hand (`foi_page_verified` is `true`).
 - Donegal County Council and the Institute of Public Administration: `foi_page_url` is empty and `foi_page_status` is `failed`, because no valid page is known.
 - Institute of Public Administration: `disclosures_page_url` is empty, and two files found through the Safelinks page (both Transport for Ireland maps) are no longer listed in `foi-request-files` (2,172 records).
 

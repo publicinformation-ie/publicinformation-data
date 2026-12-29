@@ -1413,3 +1413,12 @@ def test_safelinks_files_are_left_out_of_the_disclosure_file_list(tmp_path):
     ]}))
     path = write_disclosure_files_output(steps_dir, tmp_path)
     assert [r["document_url"] for r in json.loads(path.read_text())] == ["https://example.ie/a.pdf"]
+
+
+def test_safelinks_checked_page_with_no_crawled_page_is_failed():
+    from steps.export_status.process import merge_check_foi_pages
+    body_map = {1: _foi_page_body()}
+    merge_check_foi_pages(body_map, {"results": [
+        {"public_body_id": 1, "foi_page_url": SAFELINK, "is_reachable": True}]})
+    assert body_map[1]["status"]["foi_page"] == {
+        "url": None, "status": "failed", "verified": False}

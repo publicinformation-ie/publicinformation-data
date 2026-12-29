@@ -1,7 +1,7 @@
 {
   "metadata": {
     "step": "find_disclosure_pages",
-    "completed_at": "2026-12-28T22:12:03.910018+00:00"
+    "completed_at": "2026-12-29T08:50:11.859257+00:00"
   },
   "results": [
     {
@@ -713,14 +713,6 @@
       "name": "Enable Ireland",
       "foi_page_url": "https://enableireland.ie/freedom-of-information",
       "disclosure_page_url": "https://enableireland.ie/freedom-of-information",
-      "confidence": "none",
-      "source_method": "foi_page_fallback"
-    },
-    {
-      "public_body_id": 1340,
-      "name": "Galway City Council",
-      "foi_page_url": "https://www.galwaycity.ie/services/your-council/your-council-services/freedom-of-information-foi-act-2014",
-      "disclosure_page_url": "https://www.galwaycity.ie/services/your-council/your-council-services/freedom-of-information-foi-act-2014",
       "confidence": "none",
       "source_method": "foi_page_fallback"
     },
@@ -1815,6 +1807,14 @@
       "disclosure_page_url": "https://phecc.ie/freedom-of-information-foi-publication-scheme/",
       "source_method": "manual",
       "overridden": true
+    },
+    {
+      "public_body_id": 1340,
+      "name": "Galway City Council",
+      "foi_page_url": "https://www.galwaycity.ie/services/your-council/your-council-services/freedom-of-information-foi-act-2014",
+      "disclosure_page_url": "https://www.galwaycity.ie/services/your-council/your-council-services/freedom-of-information-foi-act-2014",
+      "confidence": "none",
+      "source_method": "foi_page_fallback"
     }
   ]
 }

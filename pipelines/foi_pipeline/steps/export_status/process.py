@@ -54,11 +54,14 @@ def merge_check_foi_pages(body_map, step_data):
         bid = r["public_body_id"]
         if bid in body_map:
             page = body_map[bid]["status"]["foi_page"]
+            checked = r.get("foi_page_url")
+            if checked and not is_safe_url(checked):
+                if page.get("url") is None:
+                    page["status"] = "failed"
+                continue
             # The crawled URL was rejected: use the page the search step checked
-            if page.get("url") is None and page.get("status") == "failed":
-                if not is_safe_url(r.get("foi_page_url")):
-                    continue
-                page["url"] = r["foi_page_url"]
+            if page.get("url") is None and page.get("status") == "failed" and checked:
+                page["url"] = checked
             page["status"] = "success" if r["is_reachable"] else "failed"
 
 
