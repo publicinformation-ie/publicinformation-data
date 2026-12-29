@@ -18,7 +18,7 @@ from pathlib import Path
 from lib.cli_utils import add_common_args
 from lib.file_utils import read_json, write_json, write_status
 
-from steps.export_motions.process import load_held_back
+from steps.export_motions.process import HELD_BACK_PATH, load_held_back
 
 STEP_NAME = "keep_published_motions"
 PUBLISHED_DIR = "public/motions"
@@ -86,10 +86,17 @@ def _confirmed_in_minutes(motion, plain_text):
             and " ".join(words[:6]) in plain_text)
 
 
-def keep_published(published, canonical, texts, duplicates, held_back):
+def load_retired_ids(path=HELD_BACK_PATH):
+    """Ids of motions that were published and then removed."""
+    path = Path(path)
+    return list(read_json(path).get("retired_motion_ids", {})) if path.exists() else []
+
+
+def keep_published(published, canonical, texts, duplicates, held_back, retired_ids=()):
     """Return (records, errors, metadata). `texts` is {file_url: minutes text},
     `duplicates` the notes of dedupe_minutes_files, `held_back` the
-    (bodies, file_urls) pair of export_motions."""
+    (bodies, file_urls) pair of export_motions, `retired_ids` motion ids that
+    are never given to another motion."""
     held_bodies, held_files = held_back
     published_by_file = defaultdict(set)
     published_dates, file_words = set(), defaultdict(list)
@@ -103,6 +110,9 @@ def keep_published(published, canonical, texts, duplicates, held_back):
         published_dates.add((m["source_file_url"], m["meeting_date"]))
         file_words[m["source_file_url"], m["public_body_id"], m["meeting_date"]].append(_words(m))
     published_meetings = set(highest)
+    for motion_id in retired_ids:
+        meeting, number = _split_id(motion_id)
+        highest[meeting] = max(highest[meeting], number)
     copies = defaultdict(set)  # new upload -> the published files it copies
     for d in duplicates:
         old, kept = d["context"]["file_url"], d["context"]["kept_file_url"]
@@ -219,7 +229,7 @@ def run(input_path, output_path, step_dir, repo_root, ref="HEAD"):
     duplicates = read_json(steps / "dedupe_minutes_files" / "output.json")["metadata"]["duplicates"]
     records, errors, meta = keep_published(
         load_published(repo_root, ref), read_json(input_path)["results"],
-        texts, duplicates, load_held_back())
+        texts, duplicates, load_held_back(), load_retired_ids())
     write_json(output_path, {
         "metadata": {"step": STEP_NAME,
                      "completed_at": datetime.now(timezone.utc).isoformat(),
