@@ -41,7 +41,7 @@ meeting calendars is part of the archive-discovery work (GAP-12/13).
 | Kerry | 2,717 | 2022-01-17 – 2026-10-19 | Shallow — from 2022 (GAP-12) |
 | Kildare | 1,951 | 2019-01-28 – 2025-12-15 | **Stale** — no 2026 (GAP-10) |
 | Kilkenny | 1,169 | 2014-01-20 – 2026-10-19 | **2015 & 2017 missing** (GAP-08) |
-| Laois | 628 | 2026-01-14 – 2026-11-30 | 2026 only; some meetings have no posted minutes, Portlaoise February and March included (GAP-12); some motions held (GAP-15); identical-text motions missing (GAP-17) |
+| Laois | 637 | 2026-01-14 – 2026-11-30 | 2026 only; some meetings have no posted minutes, Portlaoise February and March included (GAP-12); some motions held (GAP-15); identical-text motions missing (GAP-17) |
 | Leitrim | 0 | — | **Absent** — bot challenge (GAP-04) |
 | Limerick | 759 | 2023-09-25 – 2026-11-09 | Shallow — from Sep 2023 (GAP-12) |
 | Longford | 253 | 2025-01-15 – 2026-10-19 | Shallow — from 2025 (GAP-12); Dec 2025 file failed extraction (GAP-11) |
@@ -324,7 +324,7 @@ text must say so. Already published and needing a
 correction: `carlow/muinebheag/2026-10-28/m003` and `m004`, whose text is only the
 proposer and seconder lines (`m004` follows the Section 183 item on lands at McGrath Hall).
 
-From the 2026-12-29 Laois run, 17 motions are left out of `public/motions/laois.json`, in
+From the 2026-12-29 Laois run, 8 motions are left out of `public/motions/laois.json`, in
 the same way as the Carlow ones.
 
 | Held motion | Reason |
@@ -335,20 +335,20 @@ the same way as the Carlow ones.
 | `laois/2026-02-23/m002` | Seconder unclear: the minutes say "Councillor James Kelly Bracken" |
 | `laois/2026-02-23/m004` | Text does not name the decision: County Laois Road Safety Plan 2026–2030 |
 | `laois/2026-02-23/m006` | Text does not name the decision: taking notice of motion 14/2026 early |
-| `laois/2026-02-23/m008` to `m016` | Notices of motion 9 to 13 and 15 to 18 of 2026: extracted as `carried`, but the minutes state no outcome |
 | `laois/2026-03-30/m006` | Text does not name the decision: policy for Motorhome Aires |
 | `laois/2026-03-30/m008` | Text does not name the decision: training and conferences |
 
-The statuses of notices 9 to 13 and 15 to 18 need one ruling: `not_recorded` is what the
-other Laois motions with no stated outcome have, and would release all nine.
+**Ruling (maintainer, 2026-12-29):** a notice of motion that is seconded, where the minutes
+say only that the Members were advised that correspondence would issue, has status
+`not_recorded`. "It was agreed that correspondence issue" states an outcome and stays
+`carried`. The ruling released `laois/2026-02-23/m008` to `m016`, which were extracted as
+`carried`, and corrected three published motions: `laois/2026-06-29/m016`, `m017` and
+`laois/2026-10-19/m010`. The extraction still returns `carried` for this wording, so check
+it in new Laois council files. Other councils were not checked.
 
 Not extracted: a proposal by Cllr Paddy Buggy at Portlaoise district on 21 January 2026
 (item 4) naming two members for a delegation to Transport Infrastructure Ireland. The
 minutes give no seconder or outcome.
-
-Already published and inconsistent with this: `laois/2026-06-29/m016` and `m017` are
-`carried` where the minutes say only that correspondence would issue, while
-`laois/2026-11-30/m019` and `m020` are `not_recorded` for the same words.
 
 Also carried over: `extract_motions` errors — Kildare 9 Dec 2022 CDP special meeting
 skipped (GAP-10), Longford Dec 2025 file error (GAP-11). And live Kilkenny LCDC
