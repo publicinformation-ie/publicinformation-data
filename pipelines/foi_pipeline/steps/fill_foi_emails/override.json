@@ -110,5 +110,47 @@
     "foi_email": "foi@ncca.ie",
     "source_url": "https://ncca.ie/en/about-ncca/corporate-information/freedom-of-information/",
     "reason": "FOI mailbox on the body's own FOI page; foi.gov.ie gives only the general address."
+  },
+  {
+    "public_body_id": 1433,
+    "name": "Irish Blood Transfusion Service (IBTS)",
+    "foi_email": "trish.mcnally@ibts.ie",
+    "source_url": "https://www.giveblood.ie/foi/",
+    "reason": "The body gives this named contact on its own FOI page and publishes no shared FOI mailbox. Approved by the owner."
+  },
+  {
+    "public_body_id": 1538,
+    "name": "Muiriosa Foundation",
+    "foi_email": "deborah.gleeson@muiriosa.ie",
+    "source_url": "https://www.muiriosa.ie/making-an-foi-request/",
+    "reason": "The body gives this named contact on its own FOI page and publishes no shared FOI mailbox. Approved by the owner."
+  },
+  {
+    "public_body_id": 1160,
+    "name": "Cope Foundation",
+    "foi_email": "CareyN@horizonscork.ie",
+    "source_url": "https://www.horizonscork.ie/about/governance-and-leadership/freedom-of-information/",
+    "reason": "The body gives this named contact on its own FOI page and publishes no shared FOI mailbox. Approved by the owner."
+  },
+  {
+    "public_body_id": 1068,
+    "name": "Brothers of Charity Services Ireland",
+    "foi_email": "gina.magliocco@corlann.ie",
+    "source_url": "https://corlann.ie/freedom-of-information/",
+    "reason": "The body gives this named contact on its own FOI page and publishes no shared FOI mailbox. Approved by the owner."
+  },
+  {
+    "public_body_id": 1746,
+    "name": "St Vincents Hospital Fairview",
+    "foi_email": "yvonnelyons@svhf.ie",
+    "source_url": "https://svhf.ie/freedom-of-information/",
+    "reason": "The body gives this named contact on its own FOI page and publishes no shared FOI mailbox. Approved by the owner."
+  },
+  {
+    "public_body_id": 1439,
+    "name": "Irish Manuscripts Commission",
+    "foi_email": "support@irishmanuscripts.ie",
+    "source_url": "https://www.irishmanuscripts.ie/contact-us/",
+    "reason": "General enquiries address, the only shared address on its site; no FOI mailbox is published. Chosen by the owner."
   }
 ]
