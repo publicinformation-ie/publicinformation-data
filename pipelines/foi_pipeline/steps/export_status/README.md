@@ -52,6 +52,12 @@ page, disclosures page or email is published as not found, matching pages give
 their files an empty `source_page_url`, and matching files are left out. Extracted
 records are not touched. Remove the entry once the value is right again.
 
+## Invalid URLs
+
+A URL that `lib.http_utils.is_safe_url` rejects, such as an Outlook Safelinks
+redirect, is never published. A rejected crawled FOI page is replaced by the page
+that `check_foi_pages` checked, if that one is valid.
+
 ## Input
 
 All step `output.json` files (read directly from sibling step directories, not via the `--input` argument).

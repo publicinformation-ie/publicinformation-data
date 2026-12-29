@@ -1,7 +1,7 @@
 {
   "metadata": {
     "step": "export_status",
-    "completed_at": "2026-12-28T22:17:27.542426+00:00"
+    "completed_at": "2026-12-29T09:23:18.931963+00:00"
   },
   "public_bodies": [
     {
@@ -2193,8 +2193,9 @@
           "status": "success"
         },
         "foi_page": {
-          "url": "https://eur04.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.donegalcoco.ie%2Fen%2Fservices%2Froads%2Freport-it%2Fpublic-lighting%2F%23&data=05%7C02%7Cpearley%40donegalcoco.ie%7C60080161b77b4005645a08dd1443dae5%7C0f6dd92f401a42d4acd99578b5b96c42%7C0%7C0%7C638689003859112106%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=T6Oo6q0NXxU0dp2VmgZgYSlsXFemNjhRsdR8PtTEDmQ%3D&reserved=0",
-          "status": "success"
+          "url": "https://www.donegalcoco.ie/en/services/corporate/freedom-of-information",
+          "status": "success",
+          "verified": true
         },
         "foi_email": {
           "email": "foi@donegalcoco.ie",
@@ -2978,8 +2979,9 @@
           "status": "success"
         },
         "foi_page": {
-          "url": "https://eur04.safelinks.protection.outlook.com/?url=https%3A%2F%2Fscanner.topsec.com%2F%3Fd%3D1122%26r%3Dshow%26u%3Dhttps%253A%252F%252Fcloud.3dissue.net%252F38175%252F38324%252F38703%252F145834%252Findex.html%253F99427%26t%3D9846cdf633703357f26b069d98e4da3753e1714f&data=05%7C02%7Cvalerie.totman%40galwaycity.ie%7C51240e225b6a4f0cc0a008de9bbfe920%7Cd7a0f67a0cae4b21abdbb5186f6e07a9%7C0%7C0%7C639119445892862297%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=sHrwgES5jAn9IFg15bhS5j4xs0W6EdqQ7ASCeFHoih8%3D&reserved=0",
-          "status": "success"
+          "url": "https://www.galwaycity.ie/services/your-council/your-council-services/freedom-of-information-foi-act-2014",
+          "status": "success",
+          "verified": true
         },
         "foi_email": {
           "email": "foi@galwaycity.ie",
@@ -2987,7 +2989,8 @@
         },
         "disclosures_page": {
           "url": "https://www.galwaycity.ie/services/your-council/your-council-services/freedom-of-information-foi-act-2014",
-          "status": "success"
+          "status": "success",
+          "verified": true
         },
         "disclosure_files": {
           "total": 6,
@@ -3578,27 +3581,29 @@
           "status": "success"
         },
         "foi_page": {
-          "url": "https://eur02.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.transportforireland.ie%2Fplan-a-journey%2F&data=05%7C02%7CCTarleton%40ipa.ie%7C9e572f51ce3c41a915fd08deb105643a%7C1676e523fbb642ff84b98db5dc1f0c85%7C0%7C0%7C639142833890318618%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=v6%2Fo3MLFR31grC3wEMjZktonX5bHCO470to0iTrRQgI%3D&reserved=0",
-          "status": "success"
+          "url": "https://www.ipa.ie/freedom-of-information/",
+          "status": "success",
+          "verified": true
         },
         "foi_email": {
-          "email": null,
-          "status": "failed"
-        },
-        "disclosures_page": {
-          "url": "https://eur02.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.transportforireland.ie%2Fplan-a-journey%2F&data=05%7C02%7CCTarleton%40ipa.ie%7C9e572f51ce3c41a915fd08deb105643a%7C1676e523fbb642ff84b98db5dc1f0c85%7C0%7C0%7C639142833890318618%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=v6%2Fo3MLFR31grC3wEMjZktonX5bHCO470to0iTrRQgI%3D&reserved=0",
+          "email": "foi@ipa.ie",
           "status": "success"
         },
+        "disclosures_page": {
+          "url": "https://www.ipa.ie/foi-disclosure-log/",
+          "status": "success",
+          "verified": true
+        },
         "disclosure_files": {
-          "total": 2,
-          "valid": 0,
+          "total": 1,
+          "valid": 1,
           "failed": 0,
           "status": "success"
         },
         "foi_requests": {
-          "valid": 0,
+          "valid": 3,
           "errors": 0,
-          "status": "failed"
+          "status": "success"
         }
       },
       "public_body_name": "Institute of Public Administration",

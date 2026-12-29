@@ -10,6 +10,7 @@ from lib.cli_utils import add_common_args, filter_by_public_body
 from lib.dataset_publish import stamp_modified
 from lib.foi_dataset import write_parts
 from lib.file_utils import read_json, write_json, write_status
+from lib.http_utils import is_safe_url
 from lib.publish_public_bodies import publish_public_bodies
 
 STEP_NAME = "export_status"
@@ -39,6 +40,9 @@ def merge_find_foi_pages(body_map, step_data):
     for r in step_data["results"]:
         bid = r["public_body_id"]
         if bid in body_map:
+            if not is_safe_url(r["foi_page_url"]):
+                body_map[bid]["status"]["foi_page"]["status"] = "failed"
+                continue
             body_map[bid]["status"]["foi_page"]["url"] = r["foi_page_url"]
             body_map[bid]["status"]["foi_page"]["status"] = "success"
             if r.get("overridden"):
@@ -49,9 +53,16 @@ def merge_check_foi_pages(body_map, step_data):
     for r in step_data["results"]:
         bid = r["public_body_id"]
         if bid in body_map:
-            body_map[bid]["status"]["foi_page"]["status"] = (
-                "success" if r["is_reachable"] else "failed"
-            )
+            page = body_map[bid]["status"]["foi_page"]
+            checked = r.get("foi_page_url")
+            if checked and not is_safe_url(checked):
+                if page.get("url") is None:
+                    page["status"] = "failed"
+                continue
+            # The crawled URL was rejected: use the page the search step checked
+            if page.get("url") is None and page.get("status") == "failed" and checked:
+                page["url"] = checked
+            page["status"] = "success" if r["is_reachable"] else "failed"
 
 
 def merge_get_foi_emails(body_map, step_data):
@@ -91,6 +102,9 @@ def merge_find_disclosure_pages(body_map, step_data):
     for r in step_data["results"]:
         bid = r["public_body_id"]
         if bid in body_map:
+            if not is_safe_url(r["disclosure_page_url"]):
+                body_map[bid]["status"]["disclosures_page"]["status"] = "failed"
+                continue
             body_map[bid]["status"]["disclosures_page"]["url"] = r["disclosure_page_url"]
             body_map[bid]["status"]["disclosures_page"]["status"] = "success"
             if r.get("overridden"):
@@ -262,6 +276,7 @@ def write_disclosure_files_output(steps_dir, repo_root):
         }
         for r in data["results"]
         if r["file_url"] not in withdrawn
+        and is_safe_url(r["file_url"]) and is_safe_url(r["disclosure_page_url"])
     ]
     public_dir = Path(repo_root) / "public"
     public_dir.mkdir(parents=True, exist_ok=True)

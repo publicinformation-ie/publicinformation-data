@@ -1362,3 +1362,63 @@ def test_withdrawn_pages_are_not_published(tmp_path):
         ("", hacked + "log.pdf"), (other, other + "log.pdf")]
     assert merged[1]["foi_email"] == {"email": None, "status": "failed", "verified": False}
     assert merged[2]["disclosure_files"]["total"] == 1
+
+
+SAFELINK = "https://eur04.safelinks.protection.outlook.com/?url=https%3A%2F%2Fexample.ie"
+
+
+def _foi_page_body():
+    return {"status": {"foi_page": {"url": None, "status": "not_attempted", "verified": False}}}
+
+
+def test_safelinks_foi_page_is_replaced_by_the_checked_page():
+    from steps.export_status.process import merge_check_foi_pages, merge_find_foi_pages
+    body_map = {1: _foi_page_body()}
+    merge_find_foi_pages(body_map, {"results": [{"public_body_id": 1, "foi_page_url": SAFELINK}]})
+    merge_check_foi_pages(body_map, {"results": [
+        {"public_body_id": 1, "foi_page_url": "https://example.ie/foi", "is_reachable": True}]})
+    assert body_map[1]["status"]["foi_page"] == {
+        "url": "https://example.ie/foi", "status": "success", "verified": False}
+
+
+def test_safelinks_foi_page_without_a_replacement_is_failed():
+    from steps.export_status.process import merge_check_foi_pages, merge_find_foi_pages
+    body_map = {1: _foi_page_body()}
+    merge_find_foi_pages(body_map, {"results": [{"public_body_id": 1, "foi_page_url": SAFELINK}]})
+    merge_check_foi_pages(body_map, {"results": [
+        {"public_body_id": 1, "foi_page_url": SAFELINK, "is_reachable": True}]})
+    assert body_map[1]["status"]["foi_page"] == {
+        "url": None, "status": "failed", "verified": False}
+
+
+def test_safelinks_disclosures_page_is_failed():
+    from steps.export_status.process import merge_find_disclosure_pages
+    body_map = {1: {"status": {"disclosures_page": {
+        "url": None, "status": "not_attempted", "verified": False}}}}
+    merge_find_disclosure_pages(body_map, {"results": [
+        {"public_body_id": 1, "disclosure_page_url": SAFELINK}]})
+    assert body_map[1]["status"]["disclosures_page"]["url"] is None
+    assert body_map[1]["status"]["disclosures_page"]["status"] == "failed"
+
+
+def test_safelinks_files_are_left_out_of_the_disclosure_file_list(tmp_path):
+    steps_dir = tmp_path / "steps"
+    (steps_dir / "find_disclosure_files").mkdir(parents=True)
+    good = {"public_body_id": 1, "file_type": "pdf",
+            "disclosure_page_url": "https://example.ie/foi", "file_url": "https://example.ie/a.pdf"}
+    (steps_dir / "find_disclosure_files" / "output.json").write_text(json.dumps({"results": [
+        good,
+        {**good, "file_url": SAFELINK},
+        {**good, "disclosure_page_url": SAFELINK},
+    ]}))
+    path = write_disclosure_files_output(steps_dir, tmp_path)
+    assert [r["document_url"] for r in json.loads(path.read_text())] == ["https://example.ie/a.pdf"]
+
+
+def test_safelinks_checked_page_with_no_crawled_page_is_failed():
+    from steps.export_status.process import merge_check_foi_pages
+    body_map = {1: _foi_page_body()}
+    merge_check_foi_pages(body_map, {"results": [
+        {"public_body_id": 1, "foi_page_url": SAFELINK, "is_reachable": True}]})
+    assert body_map[1]["status"]["foi_page"] == {
+        "url": None, "status": "failed", "verified": False}

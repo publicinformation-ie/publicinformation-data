@@ -46,6 +46,8 @@ def is_safe_url(url):
     - Non-http/https schemes
     - Private/loopback/link-local IP addresses (RFC 1918, 169.254.x.x, ::1, etc.)
     - Known internal hostnames (localhost, metadata.google.internal)
+    - Outlook Safelinks redirects, which are copied from an email, not a site
+    - Host names with no dot, which only resolve on an internal network
 
     Any public-routable hostname is allowed — no domain allowlist required.
     """
@@ -67,13 +69,17 @@ def is_safe_url(url):
     if host in _BLOCKED_HOSTNAMES:
         return False
 
+    if 'safelinks' in host and 'outlook' in host:
+        return False
+
     # If the host is a literal IP address, reject private/reserved ranges.
     try:
         addr = ipaddress.ip_address(host)
         if addr.is_loopback or addr.is_private or addr.is_link_local or addr.is_unspecified:
             return False
     except ValueError:
-        pass  # host is a hostname, not an IP — allow it
+        if '.' not in host:
+            return False
 
     return True
 

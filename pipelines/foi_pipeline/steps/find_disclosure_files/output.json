@@ -1,7 +1,7 @@
 {
   "metadata": {
     "step": "find_disclosure_files",
-    "completed_at": "2026-12-28T22:12:11.023383+00:00"
+    "completed_at": "2026-12-29T09:01:52.891646+00:00"
   },
   "results": [
     {
@@ -1907,22 +1907,6 @@
       "file_url": "https://waterfordcouncil.ie/app/uploads/2026/07/WCCC-FOI-Disclosure-Log-2025.pdf",
       "file_type": "pdf",
       "link_text": "FOI Publication Scheme 2025"
-    },
-    {
-      "public_body_id": 1422,
-      "name": "Institute of Public Administration",
-      "disclosure_page_url": "https://eur02.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.transportforireland.ie%2Fplan-a-journey%2F&data=05%7C02%7CCTarleton%40ipa.ie%7C9e572f51ce3c41a915fd08deb105643a%7C1676e523fbb642ff84b98db5dc1f0c85%7C0%7C0%7C639142833890318618%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=v6%2Fo3MLFR31grC3wEMjZktonX5bHCO470to0iTrRQgI%3D&reserved=0",
-      "file_url": "https://eur02.safelinks.protection.outlook.com/wp-content/uploads/2026/05/Regional-Public-Transport-Ireland-Map2026.pdf",
-      "file_type": "pdf",
-      "link_text": "TFI Regional Public Transport Map"
-    },
-    {
-      "public_body_id": 1422,
-      "name": "Institute of Public Administration",
-      "disclosure_page_url": "https://eur02.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.transportforireland.ie%2Fplan-a-journey%2F&data=05%7C02%7CCTarleton%40ipa.ie%7C9e572f51ce3c41a915fd08deb105643a%7C1676e523fbb642ff84b98db5dc1f0c85%7C0%7C0%7C639142833890318618%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=v6%2Fo3MLFR31grC3wEMjZktonX5bHCO470to0iTrRQgI%3D&reserved=0",
-      "file_url": "https://www.transportforireland.ie/wp-content/uploads/2026/05/Regional-Public-Transport-Ireland-Map2026.pdf",
-      "file_type": "pdf",
-      "link_text": "TFI Regional Public Transport Map"
     },
     {
       "public_body_id": 1511,
@@ -12949,6 +12933,14 @@
       "link_text": "FOI Disclosure Log 2024"
     },
     {
+      "public_body_id": 1349,
+      "name": "Gas Networks Ireland",
+      "disclosure_page_url": "https://www.gasnetworks.ie/about/model-publication-scheme/disclosure-log",
+      "file_url": "https://www.gasnetworks.ie/about/model-publication-scheme/disclosure-log",
+      "file_type": "html",
+      "link_text": ""
+    },
+    {
       "public_body_id": 1198,
       "name": "Department of Climate, Energy and the Environment",
       "disclosure_page_url": "https://www.gov.ie/en/department-of-climate-energy-and-the-environment/publications/published-foi-requests/",
@@ -18509,12 +18501,12 @@
       "source_method": "manual"
     },
     {
-      "public_body_id": 1349,
-      "name": "Gas Networks Ireland",
-      "disclosure_page_url": "https://www.gasnetworks.ie/about/model-publication-scheme/disclosure-log",
-      "file_url": "https://www.gasnetworks.ie/about/model-publication-scheme/disclosure-log",
-      "file_type": "html",
-      "link_text": ""
+      "public_body_id": 1422,
+      "name": "Institute of Public Administration",
+      "disclosure_page_url": "https://www.ipa.ie/foi-disclosure-log/",
+      "file_url": "https://www.ipa.ie/app/uploads/2025/07/Disclosure-log-2025.pdf",
+      "file_type": "pdf",
+      "link_text": "Disclosure log 2025"
     }
   ]
 }
