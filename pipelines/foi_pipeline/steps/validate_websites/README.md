@@ -11,7 +11,7 @@ For each body, performs a GET request (following redirects) and records:
 
 Bodies whose websites are unreachable are still written to output (with `is_reachable: false`) so that the next step (`find_foi_pages`) can filter them out rather than failing silently.
 
-Supports **incremental resumption**: already-checked body IDs are skipped on re-run.
+Supports **incremental resumption**: already-checked body IDs are skipped on re-run, except that a cached record is checked again when the site was unreachable or its URL differs from the input's. Overridden records are never re-checked.
 
 ## Input
 
