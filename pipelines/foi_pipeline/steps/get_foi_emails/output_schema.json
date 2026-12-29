@@ -21,6 +21,7 @@
           "foi_page_url": { "type": "string" },
           "foi_email": { "type": ["string", "null"] },
           "email_status": { "enum": ["found", "not_found", "multiple_found", "invalid"] },
+          "source_url": { "type": "string" },
           "overridden": { "type": "boolean" },
           "candidate_emails": { "type": "array", "items": { "type": "string" } }
         }

@@ -73,3 +73,5 @@ future fix-issue pass.
 ## Stale records
 
 An unscoped run drops a cached record, unless it is overridden, when the body's `foi_page_url` in the input has changed or the body has left the input. A changed page is then processed again.
+
+An `override.json` record may give `source_url`, the page the address was seen on. Without it, no source page is published for that address.

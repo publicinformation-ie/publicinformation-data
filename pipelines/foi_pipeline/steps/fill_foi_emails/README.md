@@ -25,7 +25,7 @@ The step is in `always_run`, because the runner can only compare one input's mti
 
 ## Output
 
-`output.json` — `{ metadata, results: [...] }`. Each record: `public_body_id`, `name`, `foi_email`, `email_status` (`found`), `source` (`override` or `foi.gov.ie`), `source_url`, and `overridden: true` for overrides. `export_status` merges it last; `source_url` appears in `pipeline-data.json` but not in the public-bodies CSV/JSON.
+`output.json` — `{ metadata, results: [...] }`. Each record: `public_body_id`, `name`, `foi_email`, `email_status` (`found`), `source` (`override` or `foi.gov.ie`), `source_url`, and `overridden: true` for overrides. `export_status` merges it last; `source_url` is published with the email (public-bodies 2.1.0).
 
 ## Errors
 

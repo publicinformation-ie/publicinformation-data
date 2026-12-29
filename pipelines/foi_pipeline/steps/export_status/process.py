@@ -65,11 +65,21 @@ def merge_check_foi_pages(body_map, step_data):
             page["status"] = "success" if r["is_reachable"] else "failed"
 
 
+def _set_source_url(status, url):
+    """Record the page a FOI email was seen on, or nothing if not known."""
+    status.pop("source_url", None)
+    if status.get("email") and url and is_safe_url(url):
+        status["source_url"] = url
+
+
 def merge_get_foi_emails(body_map, step_data):
     for r in step_data["results"]:
         bid = r["public_body_id"]
         if bid in body_map:
             body_map[bid]["status"]["foi_email"]["email"] = r.get("foi_email")
+            # A hand-made record's FOI page need not show its address.
+            _set_source_url(body_map[bid]["status"]["foi_email"], r.get("source_url") or (
+                None if r.get("overridden") else r.get("foi_page_url")))
             body_map[bid]["status"]["foi_email"]["status"] = (
                 "success" if r.get("email_status") == "found" else "failed"
             )
@@ -92,7 +102,12 @@ def merge_find_foi_email_pages(body_map, step_data):
             continue
         if r.get("confidence", "high") != "high" or not r.get("foi_email"):
             continue
-        body_map[bid]["status"]["foi_email"]["email"] = r["foi_email"]
+        status = body_map[bid]["status"]["foi_email"]
+        source = r.get("source_url") or r.get("source_page_url")
+        # A record passed through from get_foi_emails names no page of its own.
+        if source or status.get("email") != r["foi_email"]:
+            status["email"] = r["foi_email"]
+            _set_source_url(status, source)
         body_map[bid]["status"]["foi_email"]["status"] = "success"
         if r.get("overridden"):
             body_map[bid]["status"]["foi_email"]["verified"] = True
@@ -120,6 +135,8 @@ def merge_fill_foi_emails(body_map, step_data):
 
 def drop_withdrawn_email(body, withdrawn):
     email = body["status"]["foi_email"]["email"]
+    if body["status"]["foi_email"].get("source_url") in withdrawn:
+        del body["status"]["foi_email"]["source_url"]
     if email and email.casefold() in {value.casefold() for value in withdrawn}:
         body["status"]["foi_email"] = {"email": None, "status": "failed", "verified": False}
 

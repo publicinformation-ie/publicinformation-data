@@ -113,6 +113,8 @@ def build_status_object(raw, value_field):
     obj["status"] = raw.get("status")
     if "verified" in raw:
         obj["verified"] = raw["verified"]
+    if value is not None and raw.get("source_url"):
+        obj["source_url"] = raw["source_url"]
     return obj
 
 
@@ -229,7 +231,7 @@ CSV_FIELDNAMES = [
     "is_financial", "aegis", "legal_entity_type",
     "website_url_url", "website_url_status", "website_url_verified",
     "foi_page_url", "foi_page_status", "foi_page_verified",
-    "foi_email_email", "foi_email_status", "foi_email_verified",
+    "foi_email_email", "foi_email_status", "foi_email_verified", "foi_email_source_url",
     "disclosures_page_url", "disclosures_page_status", "disclosures_page_verified",
     "disclosure_files_total", "disclosure_files_valid", "disclosure_files_failed", "disclosure_files_status",
     "foi_requests_valid", "foi_requests_errors", "foi_requests_status",
@@ -294,6 +296,7 @@ def transform_to_csv_rows(records):
         row.update(_csv_status_field(r, "website_url", "url"))
         row.update(_csv_status_field(r, "foi_page", "url"))
         row.update(_csv_status_field(r, "foi_email", "email"))
+        row["foi_email_source_url"] = r.get("foi_email", {}).get("source_url", "")
         row.update(_csv_status_field(r, "disclosures_page", "url"))
         disclosure_files = r.get("disclosure_files", {})
         row["disclosure_files_total"] = _csv_scalar(disclosure_files.get("total"))

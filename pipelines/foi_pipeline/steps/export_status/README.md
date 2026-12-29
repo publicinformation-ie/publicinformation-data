@@ -35,7 +35,7 @@ would blank every other body's crawl columns.
 
 ## FOI email precedence
 
-`get_foi_emails`, then high-confidence `find_foi_email_pages` finds, then `fill_foi_emails`. The last fills bodies with no published email from foi.gov.ie, and its overrides replace a scraped email. Its records add `source_url` to the `foi_email` status (in `pipeline-data.json`, not the public-bodies CSV/JSON); only overrides are `verified`. Withdrawn values still win.
+`get_foi_emails`, then high-confidence `find_foi_email_pages` finds, then `fill_foi_emails`. The last fills bodies with no published email from foi.gov.ie, and its overrides replace a scraped email. Only its overrides are `verified`. The `foi_email` status carries `source_url`, the page the address was seen on, where known (`foi_email_source_url` in the public-bodies CSV): `fill_foi_emails`' own, else the `find_foi_email_pages` `source_page_url`, else the scraped `foi_page_url`. A hand-made record without an explicit `source_url` has none. Withdrawn values still win.
 
 ## Orphan guard
 

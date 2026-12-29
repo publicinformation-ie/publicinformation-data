@@ -209,7 +209,54 @@ def test_export_withdrawn_still_wins(pipeline, override):
     assert _merged(pipeline) == {"email": None, "status": "failed", "verified": False}
 
 
-def test_public_status_object_leaves_source_url_out():
+def test_public_status_object_carries_source_url():
     from lib.publish_public_bodies import build_status_object
     raw = {"email": "foi@a.ie", "status": "success", "source_url": PAGE}
-    assert build_status_object(raw, "email") == {"email": "foi@a.ie", "status": "success"}
+    assert build_status_object(raw, "email") == raw
+    assert "source_url" not in build_status_object({**raw, "email": None}, "email")
+
+
+def test_csv_has_the_source_url_after_verified():
+    from lib.publish_public_bodies import transform_to_csv_rows
+    record = {"@id": "i", "name": "n", "type": "t", "foi_subject": True, "foi_scope": "s",
+              "slug": "n", "foi_email": {"email": "a@x.ie", "status": "success", "source_url": PAGE},
+              "foi_page": {"url": "https://a.ie", "status": "success", "source_url": PAGE}}
+    fields, rows = transform_to_csv_rows([record])
+    assert fields[fields.index("foi_email_verified") + 1] == "foi_email_source_url"
+    assert rows[0]["foi_email_source_url"] == PAGE
+    assert set(rows[0]) == set(fields)
+
+
+def _source(sources, tmp_path):
+    p = Pipeline(tmp_path)
+    p.write(**sources)
+    return _merged(p).get("source_url")
+
+
+@pytest.mark.parametrize("sources, expected", [
+    ({"get": [_scraped("s@a.ie", foi_page_url="https://a.ie/foi")]}, "https://a.ie/foi"),
+    ({"get": [_scraped("s@a.ie", foi_page_url="https://a.ie/foi", overridden=True)]}, None),
+    ({"get": [_scraped("s@a.ie", foi_page_url="https://a.ie/foi", overridden=True,
+                       source_url="https://a.ie/seen")]}, "https://a.ie/seen"),
+    # pages passes get's record through unchanged: the scraped page stays
+    ({"get": [_scraped("s@a.ie", foi_page_url="https://a.ie/foi")],
+      "pages": [_scraped("s@a.ie", foi_page_url="https://a.ie/foi")]}, "https://a.ie/foi"),
+    ({"pages": [_scraped("s@a.ie", foi_page_url="https://a.ie/foi", confidence="high",
+                         source_page_url="https://a.ie/contact")]}, "https://a.ie/contact"),
+    ({"get": [_scraped("s@a.ie", foi_page_url="https://a.ie/foi")],
+      "pages": [_scraped("o@a.ie", foi_page_url="https://a.ie/foi", overridden=True)]}, None),
+    ({"get": [_scraped("s@a.ie", foi_page_url="")]}, None),
+    ({"get": [_scraped("s@a.ie", foi_page_url="https://a.ie/foi")],
+      "withdrawn": {"https://a.ie/foi": "hacked"}}, None),
+])
+def test_export_source_url_of_scraped_emails(sources, expected, tmp_path):
+    assert _source(sources, tmp_path) == expected
+
+
+@pytest.mark.parametrize("sources", [
+    {"get": [_scraped("s@a.ie", foi_page_url="https://a.ie/foi")], "withdrawn": {"s@a.ie": "x"}},
+    {"get": [{"public_body_id": 1, "foi_email": None, "email_status": "not_found",
+              "foi_page_url": "https://a.ie/foi"}]},
+])
+def test_no_source_url_without_an_email(sources, tmp_path):
+    assert _source(sources, tmp_path) is None
