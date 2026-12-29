@@ -320,7 +320,13 @@
     "municipal_district": null,
     "minutes_page_url": "https://carlow.ie/council-meetings",
     "source_method": "manual",
-    "overridden": true
+    "overridden": true,
+    "walk": {
+      "detail_url": "/council-meetings/[a-z-]+-20(2[6-9]|[3-9][0-9])",
+      "detail_text": "Carlow|Muinebheag|Tullow",
+      "paginate": "next",
+      "max_listing_pages": 6
+    }
   },
   {
     "public_body_id": 1342,
