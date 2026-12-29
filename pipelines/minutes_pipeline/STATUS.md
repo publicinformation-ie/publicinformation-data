@@ -1,7 +1,7 @@
 # Minutes Pipeline — Coverage Status and Gap Register
 
 **Last updated:** 2026-12-29
-**Published dataset:** 54,162 motions, 27 of 31 local authorities (`public/latest/motions/manifest.json`)
+**Published dataset:** 54,165 motions, 27 of 31 local authorities (`public/latest/motions/manifest.json`)
 
 This document is the single register of where minutes/motions coverage is incomplete.
 It is the foundation for a series of OpenSpec changes (proposed breakdown in
@@ -53,7 +53,7 @@ meeting calendars is part of the archive-discovery work (GAP-12/13).
 | Roscommon | 219 | 2025-04-28 – 2026-10-19 | Shallow — from 2025 (GAP-12) |
 | Sligo | 11,593 | 2002-01-14 – 2026-11-16 | Covered — deepest archive |
 | South Dublin | 2,936 | 2006-12-11 – 2026-10-12 | Covered, minus 34 dead early files (GAP-09) |
-| Tipperary | 2,009 | 2015-02-12 – 2026-09-14 | Covered |
+| Tipperary | 2,012 | 2015-02-12 – 2026-11-27 | **2026 incomplete**: some council and district meetings not held, nothing for three of five districts (GAP-19) |
 | Waterford | 1,086 | 2019-01-10 – 2026-09-10 | Covered |
 | Westmeath | 1,075 | 2016-01-25 – 2026-11-30 | **2026 incomplete**: no Mullingar-Kinnegad minutes, Athlone-Moate September–November only, three full council meetings missing (GAP-18); 2022 dip: 15 motions |
 | Wexford | 3,726 | 2008-01-14 – 2026-10-12 | Covered |
@@ -343,6 +343,34 @@ The signed copies of the 29 June and 27 July council minutes are held back
 motions from the unsigned copies. The other 2026 meetings each have motions from one file
 only.
 
+### GAP-19 Tipperary 2026 — collection blocked by a Cloudflare challenge
+
+The council's site answered a request for its pages with a Cloudflare challenge (403) on
+29 December 2026. This is not a `robots.txt` rule. Nothing was collected, and the challenge
+was not worked around. The lists below come from the minutes already held, so they are
+**not complete**: a meeting that no held file mentions is not listed.
+
+Published for 2026:
+
+- Full council: 12 January, 9 February, 9 March, 13 April, 11 May, 8 June, 30 June,
+  13 July, 14 September, 12 October, 27 November (budget).
+- Clonmel Borough District: 8 July. Nenagh: 25 June, 16 July.
+- Local Community Development Committee: 16 February, 23 March.
+
+Meetings known from held minutes, but not held (whether their minutes are posted could not
+be checked):
+
+- Full council: 22 May (special), 18 June (special), 14 December (not confirmed as held).
+- Nenagh: 21 May, 25 June (annual).
+- Clonmel: 17 June, 18 June (annual).
+
+Nothing is held for 2026 for the Carrick-on-Suir, Thurles or Tipperary-Cahir-Cashel
+districts.
+
+The 27 November budget meeting was held back until 29 December 2026 by a false date
+conflict (the "2027" in the file name is the budget year). Its date is now set in
+`resolve_meeting_date/override.json`.
+
 ## 4. GAP-15 Held motions queue — extracted but deliberately unpublished
 
 Per the data principle (never guess a date, name or status), the following are held
@@ -436,6 +464,13 @@ The same run set five motions from `carried` to `not_recorded` before first publ
 because the minutes record a proposer and seconder but no outcome:
 `offaly/2026-11-16/m005`, `offaly/edenderry/2026-07-08/m001` and `m002`,
 `offaly/edenderry/2026-10-13/m001` and `offaly/edenderry/2026-11-11/m001`.
+
+One motion from the Tipperary budget meeting of 27 November 2026 is left out of
+`public/motions/tipperary.json`:
+
+| Held motion | Reason |
+|---|---|
+| `tipperary/2026-11-27/m003` | The formal wording of the budget resolution declared adopted after the single roll call on `m002`, with no proposer or seconder: the same decision |
 
 **Ruling (maintainer, 2026-12-29):** a notice of motion that is seconded, where the minutes
 say only that the Members were advised that correspondence would issue, has status

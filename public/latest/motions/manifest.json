@@ -184,8 +184,8 @@
       "public_body": "https://data.publicinformation.ie/body/tipperary-county-council",
       "path": "bodies/tipperary-county-council.csv",
       "url": "https://data.publicinformation.ie/latest/motions/bodies/tipperary-county-council.csv",
-      "row_count": 2015,
-      "sha256": "936d1aa8026cc93b6730786d3e329052827d874e5e65768c3ed0ffe2130cc4fa"
+      "row_count": 2014,
+      "sha256": "3ee2c833b8563a807aa804f4f3ec7f5112bda41fb3c50b0f0a9dc9cea0939931"
     },
     {
       "kind": "body",
