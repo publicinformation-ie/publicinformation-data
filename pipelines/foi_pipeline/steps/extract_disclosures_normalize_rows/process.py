@@ -162,8 +162,8 @@ def normalize_date_value(raw_value: Optional[str]) -> Optional[str]:
     if not isinstance(raw_value, str):
         raw_value = str(raw_value)
 
-    # Strip whitespace
-    value = raw_value.strip()
+    # Strip whitespace; some PDFs print U+2010/U+2011 for a hyphen
+    value = raw_value.replace('\u2010', '-').replace('\u2011', '-').strip()
 
     # Return None for empty strings
     if not value:

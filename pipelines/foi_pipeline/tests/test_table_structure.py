@@ -496,3 +496,25 @@ def test_date_and_requester_printed_in_each_others_column_are_put_back():
     for row in (["FOI 3", "Journalist", "", "Records", "Granted"],
                 ["FOI 4", "Journalist", "Other", "Records", "Granted"]):
         assert unswap_cells([header, row]) == [header, row]
+
+
+@pytest.mark.parametrize("ref", ["18.1", "23.01", "FOI 26.04"])
+def test_dotted_year_and_number_is_a_reference(ref):
+    from lib.value_kinds import cell_kinds
+
+    assert "reference" in cell_kinds(ref)
+
+
+@pytest.mark.parametrize("cell", ["3.5", "1.2.3", "18.1 per cent", "2024.01"])
+def test_other_dotted_numbers_are_not_references(cell):
+    from lib.value_kinds import cell_kinds
+
+    assert "reference" not in cell_kinds(cell)
+
+
+def test_requester_category_after_a_reference_is_not_a_broken_word():
+    from lib.table_structure import _is_stub_pair
+
+    assert not _is_stub_pair("ABC/0001/FOI", "journalist")
+    assert not _is_stub_pair("ABC/0001/FOI", "other")
+    assert _is_stub_pair("ABC/0001/FOI", "umnalist")

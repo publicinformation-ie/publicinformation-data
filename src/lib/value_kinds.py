@@ -37,9 +37,18 @@ _LABELLED_DATE_RE = re.compile(r"^(?:sent|issued)\s+(?=\d)", re.IGNORECASE)
 _LEADING_WRITTEN_DATE_RE = re.compile(
     r"^\d{1,2}(?:st|nd|rd|th)?\s+(?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)[a-z]*\s+\d{4}\b",
     re.IGNORECASE)
+# "Jan-22", "17-June-24": shaped as a date in a column, whatever the normalizer
+# can read from it.
+_MONTH_NAME_DATE_RE = re.compile(
+    r"^(\d{1,2}-)?(Jan(uary)?|Feb(ruary)?|Mar(ch)?|Apr(il)?|May|June?|July?|Aug(ust)?"
+    r"|Sep(t(ember)?)?|Oct(ober)?|Nov(ember)?|Dec(ember)?)-\d{2}$", re.IGNORECASE)
+# Hyphens some PDFs print instead of "-".
+_HYPHENS = str.maketrans({"\u2010": "-", "\u2011": "-"})
 # Two numbers around a spaced hyphen: "0266- 2026", "17 - 093". Not a date.
 _SPACED_REF_RE = re.compile(r"^\d{2,4}(\s+-\s*|-\s+)\d{2,4}$")
 _DIGITS_RE = re.compile(r"^\d+\.?$")
+# A year and a running number: "18.1", "FOI 26.04".
+_DOTTED_REF_RE = re.compile(r"^(?:[A-Za-z]{2,6}[ /-]?)?\d{2}\.\d{1,2}$")
 _PUNCT = ".,;:"
 # A label some logs print under each reference: "FOI-017-2023 Non-Personal".
 _REF_LABEL_RE = re.compile(r"\s+non[- ]personal$", re.IGNORECASE)
@@ -95,7 +104,7 @@ def _is_reference(text: str) -> bool:
     if (len(text.split()) == 1 and any(c.isdigit() for c in text)
             and _REF_CHARS_RE.search(text)):
         return True
-    return bool(_PREFIXED_REF_RE.match(text))
+    return bool(_PREFIXED_REF_RE.match(text) or _DOTTED_REF_RE.match(text))
 
 
 def _kinds(cell) -> tuple[frozenset[Kind], bool]:
@@ -104,16 +113,17 @@ def _kinds(cell) -> tuple[frozenset[Kind], bool]:
     from lib.requester_type_map import canonicalize_requester_type
     from lib.status_map import canonicalize_status
 
-    text = " ".join(_text(cell).split())
+    text = " ".join(_text(cell).translate(_HYPHENS).split())
     if not text:
         return frozenset(), False
     unlabelled = _REF_LABEL_RE.sub("", text)
     if unlabelled != text and _is_reference(unlabelled):
         return frozenset({"reference"}), False
     kinds: set[Kind] = set()
-    if _is_date(text) and not _SPACED_REF_RE.match(text):
+    month_name_date = bool(_MONTH_NAME_DATE_RE.match(text))
+    if (month_name_date or _is_date(text)) and not _SPACED_REF_RE.match(text):
         kinds.add("date")
-    if _is_reference(text) or _SPACED_REF_RE.match(text):
+    if not month_name_date and (_is_reference(text) or _SPACED_REF_RE.match(text)):
         kinds.add("reference")
     if canonicalize_status(text) is not None:
         kinds.add("status")

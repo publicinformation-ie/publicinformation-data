@@ -116,7 +116,7 @@ A web page row's `row_id` comes from `row_keys` (the request), not its position.
 Both run after `row_id` is assigned (`row_repairs.py`), so only the absorbed row's id disappears. A merged or removed record needs a redirect in the web repository.
 
 - A row whose reference is the previous row's plus a continuation mark ("X - cont", "X continued") joins that request. If the two disagree on a field, or the row above is another request, both are kept and `ContinuationConflict` or `OrphanContinuation` is logged.
-- `row_overrides.json` holds corrections checked against the source file, keyed by `row_id`: `set`, `append_to`, `duplicate_of` or `exclude`, each with `file_url`, `reason` and `expect` (text the row must contain). A mismatch changes nothing and logs `RowOverrideMismatch`.
+- `row_overrides.json` holds corrections checked against the source file, keyed by `row_id`: `set`, `append_to`, `duplicate_of`, `exclude` or `log` (keeps the row and logs `error_type`, for a value the log itself has wrong), each with `file_url`, `reason` and `expect` (text the row must contain). A mismatch changes nothing and logs `RowOverrideMismatch`.
 
 `filter_phantom_rows/bottom_aligned_tables.json` lists files whose reference, date and decision sit on the last line of a tall row, so loose description lines join the row below.
 

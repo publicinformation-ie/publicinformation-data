@@ -465,6 +465,228 @@ def shaded_rows(file_bytes: bytes, headers: list[str], reference: str) -> Candid
     return Candidate("shaded_rows", rows, f"pages 1-{n_pages}", {}, False)
 
 
+_CENTRE_SLACK = 4  # how far a cell's text may sit from its reference's line
+_PAGE_OF = re.compile(r"(?:Page )?\d+ of \d+")
+
+
+def _ligatures(text: str, spec: dict) -> str:
+    """Put back the letters of glyphs the font does not map, as ``spec`` lists them.
+    A glyph the list leaves out would silently lose letters, so it raises."""
+    letters = spec.get("ligatures")
+    if not letters:
+        return text
+    for glyph, value in letters.items():
+        text = text.replace(f"(cid:{glyph})", value)
+    if "(cid:" in text:
+        raise ValueError("positioned_rows: a glyph that ligatures does not list")
+    return text
+
+
+def _column_borders(page, columns: int) -> list[float]:
+    """Each column's left border on this page, from its upright rules."""
+    edges: list[float] = []
+    for x in sorted(e["x0"] for e in page.vertical_edges):
+        if not edges or x - edges[-1] > 8:
+            edges.append(x)
+    if len(edges) != columns + 1:
+        raise ValueError(f"positioned_rows: page {page.page_number} does not have "
+                         f"the borders of {columns} columns")
+    return edges[:-1]
+
+
+def _centred_bands(page, body, chars_of, cells, reference, key_column):
+    """The characters of each request on a page whose cells are vertically centred.
+
+    Each request's lines are then centred on the line with its reference, rules
+    or no rules. The page's lines are split into one run per reference on that
+    footing. Unless exactly one split fits, ValueError is raised: a request that
+    runs over the page, or a cell that is not centred, fails the file.
+    """
+    order = sorted(range(len(body)), key=lambda i: body[i]["top"])
+    lines = [body[i] for i in order]
+    keys = [n for n, i in enumerate(order) if reference.fullmatch(cells(chars_of[i])[key_column])]
+    splits: dict = {}
+
+    def split(start: int, key: int) -> list[list[int]]:
+        """Up to two ways to share lines[start:] among keys[key:], as run ends."""
+        if (start, key) not in splits:
+            found: list[list[int]] = []
+            if key == len(keys):
+                found = [[]] if start == len(lines) else []
+            elif start <= keys[key]:
+                middle = (lines[keys[key]]["top"] + lines[keys[key]]["bottom"]) / 2
+                limit = keys[key + 1] if key + 1 < len(keys) else len(lines)
+                bottom = max(line["bottom"] for line in lines[start:keys[key] + 1])
+                for end in range(keys[key] + 1, limit + 1):
+                    bottom = max(bottom, lines[end - 1]["bottom"])
+                    if abs((lines[start]["top"] + bottom) / 2 - middle) <= _CENTRE_SLACK:
+                        found += [[end, *rest] for rest in split(end, key + 1)]
+                    if len(found) > 1:
+                        break
+            splits[start, key] = found[:2]
+        return splits[start, key]
+
+    ways = split(0, 0)
+    if len(ways) != 1:
+        raise ValueError(f"positioned_rows: page {page.page_number}, lines are not one "
+                         f"request each ({len(ways)} ways to share them)")
+    bands, start = [], 0
+    for end in ways[0]:
+        bands.append([c for i in order[start:end] for c in chars_of[i]])
+        start = end
+    return bands
+
+
+def _listed_bands(page, body, chars_of, starts: dict) -> list[list]:
+    """The characters of each request, from the heights a person listed for it.
+
+    ``starts`` gives, per page number, the top of each request's first line.
+    Every line must fall under one of them and every height must have its line.
+    """
+    tops = starts.get(str(page.page_number), [])
+    bands: list[list] = [[] for _ in tops]
+    found = set()
+    for line, chars in zip(body, chars_of):
+        index = bisect.bisect(tops, line["top"] + 2) - 1
+        if index < 0:
+            raise ValueError(f"positioned_rows: page {page.page_number}, a line is in no request")
+        if abs(line["top"] - tops[index]) <= 2:
+            found.add(index)
+        bands[index].extend(chars)
+    if len(found) != len(tops):
+        raise ValueError(f"positioned_rows: page {page.page_number}, no line starts "
+                         "at a listed height")
+    return bands
+
+
+def _without_covering_spaces(chars: list[dict]) -> list[dict]:
+    """Drop spaces drawn over a letter, which would cut its word in two."""
+    letters: dict = {}
+    for c in chars:
+        if c["text"].strip():
+            letters.setdefault(round(c["top"]), []).append(c)
+
+    def covers(space: dict) -> bool:
+        width = space["x1"] - space["x0"]
+        return any(min(space["x1"], c["x1"]) - max(space["x0"], c["x0"]) > width / 2
+                   for c in letters.get(round(space["top"]), []))
+
+    return [c for c in chars if c["text"].strip() or not covers(c)]
+
+
+def positioned_rows(file_bytes: bytes, spec: dict) -> Candidate:
+    """Read a log whose columns are marked by position only, with no column borders.
+
+    ``spec`` gives ``headers``, ``positions`` (the left edge of each column) and
+    a ``reference`` pattern for the first column. ``rows`` is "rules" when a rule
+    closes each row (the reference may sit on any line of it) or "references"
+    when each request starts on the line that holds its reference, "centred" when
+    every cell is vertically centred on the reference line (``reference_column``
+    names its column), "starts" when ``starts`` lists, per page, the top of each
+    request's first line, checked by a person. Characters
+    are cut into columns one by one, so text touching the next column stays in
+    its own. ``positions`` may be "borders", to take them from each page's upright
+    rules; ``pages`` ([first, last]) leaves covers out. ``header_height`` covers a heading printed over several lines and
+    ``footer`` is a pattern for footer lines. ``ligatures`` ({glyph number: letters})
+    puts back glyphs the font leaves unmapped. Anything that is not one request
+    raises ValueError and the file gives no rows.
+    """
+    import pdfplumber
+
+    headers, positions = spec["headers"], spec["positions"]
+    reference = re.compile(spec["reference"])
+    footer = re.compile(spec["footer"]) if spec.get("footer") else _PAGE_OF
+    by_rules = spec["rows"] == "rules"
+    centred = spec["rows"] == "centred"
+    key_column = spec.get("reference_column", 0)
+    heading = headers[0].split()[0]
+    rows: list[list] = [list(headers)]
+    carried: list[dict] = []  # text of a request that ends on the next page
+
+    by_borders = positions == "borders"
+
+    def cells(chars: list[dict]) -> list[str]:
+        columns: list[list] = [[] for _ in positions]
+        for char in chars:
+            middle = (char["x0"] + char["x1"]) / 2
+            column = bisect.bisect(positions, middle + 2) - 1
+            if column < 0:
+                if char["text"].strip():
+                    raise ValueError("positioned_rows: text outside the columns")
+                continue
+            columns[column].append(char)
+        return [_ligatures(" ".join(pdfplumber.utils.extract_text(c).split()), spec)
+                if c else "" for c in columns]
+
+    def add(values: list[str], where: str) -> None:
+        if not reference.fullmatch(values[key_column]):
+            raise ValueError(f"positioned_rows: {where} is not one request")
+        rows.append(values)
+
+    with pdfplumber.open(io.BytesIO(file_bytes)) as pdf:
+        n_pages = len(pdf.pages)
+        first, last = spec.get("pages", [1, n_pages])
+        for page in pdf.pages[first - 1:last]:
+            if by_borders:
+                positions = _column_borders(page, len(headers))
+            lines = page.extract_text_lines(return_chars=False)
+            top = next((line["top"] for line in lines
+                        if line["text"].startswith(heading)), None)
+            body = [line for line in lines
+                    if not footer.fullmatch(line["text"].strip())
+                    and (top is None or line["top"] >= top + spec.get("header_height", 8))]
+            # The page's own characters (a line's list leaves out its spaces),
+            # each given to one line: lines can overlap in height
+            chars_of: list[list] = [[] for _ in body]
+            for char in _without_covering_spaces(page.chars):
+                middle = (char["top"] + char["bottom"]) / 2
+                inside = [i for i, line in enumerate(body)
+                          if line["top"] <= middle <= line["bottom"]]
+                if inside:
+                    chars_of[min(inside, key=lambda i: abs(
+                        body[i]["top"] + body[i]["bottom"] - 2 * middle))].append(char)
+            if spec["rows"] == "starts":
+                for number, chars in enumerate(_listed_bands(
+                        page, body, chars_of, spec["starts"]), start=1):
+                    add(cells(chars), f"page {page.page_number}, band {number}")
+                continue
+            if centred:
+                for number, chars in enumerate(_centred_bands(
+                        page, body, chars_of, cells, reference, key_column), start=1):
+                    add(cells(chars), f"page {page.page_number}, band {number}")
+                continue
+            if not by_rules:
+                for index, chars in enumerate(chars_of):
+                    values = cells(chars)
+                    if reference.fullmatch(values[0]):
+                        rows.append(values)
+                    elif values[0] or len(rows) == 1:
+                        raise ValueError(
+                            f"positioned_rows: page {page.page_number}, line {index + 1} "
+                            "is not part of a request")
+                    else:
+                        rows[-1] = [f"{a} {b}".strip() for a, b in zip(rows[-1], values)]
+                continue
+            rules = _row_rules(page)
+            bands: dict[int, list] = {}
+            for line, chars in zip(body, chars_of):
+                middle = (line["top"] + line["bottom"]) / 2
+                bands.setdefault(bisect.bisect(rules, middle), []).extend(chars)
+            keys = sorted(bands)
+            for index, key in enumerate(keys):
+                chars = bands[key]
+                values = cells(chars)
+                if not values[0] and index == len(keys) - 1 and page.page_number < last:
+                    carried = chars
+                    continue
+                if carried:
+                    values = [f"{a} {b}".strip() for a, b in zip(cells(carried), values)]
+                    carried = []
+                add(values, f"page {page.page_number}, band {index + 1}")
+    if carried or len(rows) < 2:
+        raise ValueError("positioned_rows: text left over or no request found")
+    return Candidate("positioned_rows", rows, f"pages 1-{n_pages}", {}, False)
+
 def extract_candidate(
     name: str, file_bytes: bytes, *, file_url: str, ocr_cache_dir: Path
 ) -> Candidate | None:

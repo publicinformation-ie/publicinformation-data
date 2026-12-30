@@ -34,3 +34,11 @@ def test_day_and_month_without_a_year_is_a_date():
     """Transport Q2 2018 prints "04-Apr"; it is not a reference."""
     from lib.value_kinds import cell_kinds
     assert "date" in cell_kinds("04-Jan")
+
+
+@pytest.mark.parametrize("cell", ["17-June-24", "06\u2010Jan\u201023", "Jan-22"])
+def test_month_name_dates_are_dates(cell):
+    from lib.value_kinds import cell_kinds
+
+    assert "date" in cell_kinds(cell)
+    assert "reference" not in cell_kinds(cell)

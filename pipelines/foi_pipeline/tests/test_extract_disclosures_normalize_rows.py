@@ -857,3 +857,8 @@ def test_two_date_styles_in_one_file_are_judged_apart(tmp_path):
         _dated(("8/03/2023", "28/03/2023"), ("8/21/23", "8/30/23"), ("9/13/23", "9/6/23")), tmp_path)
     assert [r[1:] for r in out["rows"][1:]] == [
         ["2023-03-08", "2023-03-28"], ["2023-08-21", "2023-08-30"], ["2023-09-13", "2023-09-06"]]
+
+
+def test_date_typed_with_unicode_hyphens_is_read():
+    assert normalize_date_value("06\u2010Jan\u201023") == "2023-01-06"
+    assert normalize_date_value("06\u201101\u20112023") == "2023-01-06"

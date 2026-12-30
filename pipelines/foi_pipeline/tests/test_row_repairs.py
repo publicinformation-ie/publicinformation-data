@@ -101,6 +101,15 @@ def test_set_override_replaces_fields_and_clears_their_known_issues():
     assert errors == []
 
 
+def test_log_override_keeps_the_row_as_it_is_and_logs_it():
+    record = rec("b", "R1", "y", decision_date="2003-03-03")
+    out, errors = apply_row_overrides(
+        [record], {"b": override("log", error_type="ImplausibleDate", reason="typo in the log")})
+    assert out[0]["decision_date"] == "2003-03-03"
+    assert out[0]["known_issues"] == []
+    assert [e["error_type"] for e in errors] == ["ImplausibleDate"]
+
+
 def test_override_is_not_applied_when_the_row_has_changed():
     out, errors = apply_row_overrides([rec("b", "R1", "different")], {"b": override("exclude")})
     assert len(out) == 1

@@ -67,7 +67,12 @@ def _is_new_request(record, other):
             and SequenceMatcher(None, a, b, autojunk=False).ratio() < 0.5:
         return True
     if record.get("file_url") == other.get("file_url"):
-        return False
+        # One log, one reference, two outcomes and neither text inside the other:
+        # the body gave two requests the same number.
+        a, b = _text(record), _text(other)
+        outcomes = {r.get("decision_status") for r in (record, other)}
+        return bool(a and b and a not in b and b not in a
+                    and len(outcomes) == 2 and all(outcomes))
     a, b = _year(record), _year(other)
     if not a or not b or a == b:
         return False

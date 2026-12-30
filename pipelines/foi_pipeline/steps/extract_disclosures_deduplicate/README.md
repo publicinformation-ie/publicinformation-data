@@ -53,6 +53,7 @@ The output includes enhanced metadata tracking deduplication statistics:
 | Same body, same ID | Keep first, remove subsequent |
 | Same body, same bare-number ID (`1`, `2`), different files | Keep both: numbering may restart in each log |
 | Same body, same ID, descriptions with little in common | Keep both: the body reused the number |
+| Same body, same ID, same file, two different decisions, neither description inside the other | Keep both: the body reused the number |
 | Same body, same ID, different files and years, different descriptions | Keep both |
 | Same body, same short counter (`FOI-027`), different files and years | Keep both: numbering restarts each year |
 | Same body, different ID | Keep both |
