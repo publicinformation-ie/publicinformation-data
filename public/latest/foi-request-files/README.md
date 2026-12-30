@@ -2,13 +2,13 @@
 
 **Dataset URI:** `https://data.publicinformation.ie/dataset/foi-request-files`
 
-Source disclosure logs (PDF files, Excel files and web pages) published by Irish public bodies under Freedom of Information legislation. Each one is linked to exactly one public body via the [Public Bodies dataset](../public-bodies/README.md). Part of the PublicInformation.ie Open Data Publishing initiative.
+Source disclosure logs (PDF files, spreadsheets, Word files and web pages) published by Irish public bodies under Freedom of Information legislation. Each one is linked to exactly one public body via the [Public Bodies dataset](../public-bodies/README.md). Part of the PublicInformation.ie Open Data Publishing initiative.
 
 **Base URI:** `https://data.publicinformation.ie/`
 
 ## Versioning
 
-This directory (`v1.2.0/`) is an immutable, versioned release. `../../latest/foi-request-files/` always mirrors the newest version. Releases are also tagged in git (`foi-request-files-v1.2.0`). This dataset versions independently of the Public Bodies dataset — FOI request files are added far more often than new public bodies are recognized.
+This directory (`v1.3.0/`) is an immutable, versioned release. `../../latest/foi-request-files/` always mirrors the newest version. Releases are also tagged in git (`foi-request-files-v1.3.0`). This dataset versions independently of the Public Bodies dataset — FOI request files are added far more often than new public bodies are recognized.
 
 ## Data Model
 
@@ -19,9 +19,9 @@ Each FOI request file record contains:
 | `@id` | URI | Persistent Cool URI for the file, derived from a hash of `document_url` | Yes |
 | `@type` | String | Entity type (`foi:FoiRequestFile`) | Yes |
 | `public_body` | URI | The `@id` of the public body this file belongs to, from the [Public Bodies dataset](https://data.publicinformation.ie/latest/public-bodies/public-bodies.jsonld) | Yes |
-| `document_url` | URI | Direct URL to the source PDF/Excel file, or to the web page that holds the log | Yes |
+| `document_url` | URI | Direct URL to the source file, or to the web page that holds the log | Yes |
 | `source_page_url` | URI | URL of the page the file link was found on | Yes |
-| `file_type` | String | `pdf`, `xlsx`, `xls`, or `html` | Yes |
+| `file_type` | String | `pdf`, `xlsx`, `xls`, `docx`, `csv`, `ods`, or `html` | Yes |
 
 An `html` record is a log published as a table on a web page instead of as a file, so its `document_url` is that page (which may be the same as `source_page_url`).
 

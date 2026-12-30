@@ -1,14 +1,14 @@
 {
   "metadata": {
     "step": "fingerprint_disclosure_pages",
-    "completed_at": "2026-12-29T09:01:51.910834+00:00"
+    "completed_at": "2026-12-29T23:47:45.705537+00:00"
   },
   "results": [
     {
       "public_body_id": 1014,
       "name": "An Garda Síochána",
-      "disclosure_page_url": "https://www.garda.ie/en/information-centre/freedom-of-information/",
-      "page_hash": "sha256-e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "disclosure_page_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/",
+      "page_hash": "sha256-d84915987b8519731a6359a26f06af8c1adc26a049d80ad71a114ce0a21d5325",
       "file_count": 0
     },
     {
@@ -43,8 +43,8 @@
       "public_body_id": 1732,
       "name": "South Dublin County Council",
       "disclosure_page_url": "https://www.sdcc.ie/en/services/our-council/access-to-information/freedom-of-information/",
-      "page_hash": "sha256-5ea882bdb9a32c09f537550250aa7c8a2daf459e0f54d46076bb26c3156b6113",
-      "file_count": 3
+      "page_hash": "sha256-7628c52b31403e800cce67c9b324a983846306fd0eb4075c0cccd7b16b52d52c",
+      "file_count": 4
     },
     {
       "public_body_id": 1864,
@@ -52,13 +52,6 @@
       "disclosure_page_url": "https://waterfordcouncil.ie/openness-transparency/freedom-of-information/foi-disclosure-logs/",
       "page_hash": "sha256-8e3bf745fec5f7beaf5cc97f322e66913f0b96ee35f5438d71da488fa5682ea0",
       "file_count": 1
-    },
-    {
-      "public_body_id": 1009,
-      "name": "An Chomhairle um Oideachas Gaeltachta agus Gaelscolaíochta (COGG)",
-      "disclosure_page_url": "https://www.instagram.com/p/DZeqmPjDJan/",
-      "page_hash": "sha256-e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "file_count": 0
     },
     {
       "public_body_id": 1052,
@@ -80,13 +73,6 @@
       "disclosure_page_url": "https://www.cavancoco.ie/services/corporate-governance/freedom-of-information/foi-disclosure-logs/",
       "page_hash": "sha256-4225205a00b4c2c8cb0615b90fb53c8cada239a65b3e30ddb14170120d93f358",
       "file_count": 35
-    },
-    {
-      "public_body_id": 1106,
-      "name": "Central Statistics Office",
-      "disclosure_page_url": "https://www.cso.ie/en/freedomofinformation/",
-      "page_hash": "sha256-e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "file_count": 0
     },
     {
       "public_body_id": 1107,
@@ -124,32 +110,11 @@
       "file_count": 3
     },
     {
-      "public_body_id": 1195,
-      "name": "Dental Health Foundation",
-      "disclosure_page_url": "https://www.dentalhealth.ie/foi/",
-      "page_hash": "sha256-e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "file_count": 0
-    },
-    {
       "public_body_id": 1202,
       "name": "Department of Enterprise, Tourism and Employment",
       "disclosure_page_url": "https://enterprise.gov.ie/en/who-we-are/corporate-information/freedom-of-information/foi-log/",
       "page_hash": "sha256-e235b29bd8d2837d4ff09063dcb5c0cafd36829b26eb3144a6474619879b182b",
       "file_count": 1
-    },
-    {
-      "public_body_id": 1238,
-      "name": "Dublin City University",
-      "disclosure_page_url": "https://www.dcu.ie/foi/freedom-information-disclosure-logs",
-      "page_hash": "sha256-919c58ce5c076b66b4f997f84e25cfef30ac7848ab41634543b39b07b5feb486",
-      "file_count": 0
-    },
-    {
-      "public_body_id": 1245,
-      "name": "Dundalk Institute of Technology (DkIT)",
-      "disclosure_page_url": "https://www.dkit.ie/governance-compliance/freedom-information/disclosure-log",
-      "page_hash": "sha256-591b917e3338518a9362cadc46bd14a80d98d1c9e3f7135f51fef3960bb031b2",
-      "file_count": 13
     },
     {
       "public_body_id": 1252,
@@ -166,46 +131,11 @@
       "file_count": 0
     },
     {
-      "public_body_id": 1263,
-      "name": "Environmental Protection Agency  (EPA)",
-      "disclosure_page_url": "https://www.epa.ie/who-we-are/access-to-information/freedom-of-information/",
-      "page_hash": "sha256-e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "file_count": 0
-    },
-    {
-      "public_body_id": 1275,
-      "name": "ESB Networks DAC",
-      "disclosure_page_url": "https://www.esbnetworks.ie/about-us/company/freedom-of-information",
-      "page_hash": "sha256-b718c5bfdd09e0d2d5c3ca72af33430545c7da4eb6df7ad660eebc6c55fe4e11",
-      "file_count": 2
-    },
-    {
       "public_body_id": 1293,
       "name": "Financial Services and Pensions Ombudsman (FSPO)",
       "disclosure_page_url": "https://www.fspo.ie/governance/freedom-of-information.asp",
       "page_hash": "sha256-44519164d7a4fce42882c9e8aa7ce267405b2176b5da2953fdbf6ea08c4f04fc",
       "file_count": 39
-    },
-    {
-      "public_body_id": 1307,
-      "name": "Food Safety Authority of Ireland (FSAI)",
-      "disclosure_page_url": "https://www.fsai.ie/freedom-of-information",
-      "page_hash": "sha256-e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "file_count": 0
-    },
-    {
-      "public_body_id": 1349,
-      "name": "Gas Networks Ireland",
-      "disclosure_page_url": "https://www.gasnetworks.ie/about/model-publication-scheme/disclosure-log",
-      "page_hash": "sha256-48f54fe006d1c1da37bcc64959b5bb06c5e9c248b17c0136bfd3919352d4413d",
-      "file_count": 0
-    },
-    {
-      "public_body_id": 1361,
-      "name": "Grangegorman Development Agency",
-      "disclosure_page_url": "https://www.ggda.ie/who-we-are/corporate-governance/freedom-of-information/",
-      "page_hash": "sha256-e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "file_count": 0
     },
     {
       "public_body_id": 1390,
@@ -222,25 +152,11 @@
       "file_count": 0
     },
     {
-      "public_body_id": 1394,
-      "name": "Health Service Executive",
-      "disclosure_page_url": "https://about.hse.ie/publications/?type=FOI+releases",
-      "page_hash": "sha256-657e14503b31d3b19cf5a835fc26d5d10948888b67ff08734af0d4eec9e4c4ed",
-      "file_count": 4
-    },
-    {
       "public_body_id": 1400,
       "name": "Higher Education Authority (HEA)",
       "disclosure_page_url": "https://hea.ie/freedom-of-information/",
-      "page_hash": "sha256-db178ba7ea12e5ea8b74d470ac29b3c85f0d105d48ced084182d177fd4de7426",
-      "file_count": 15
-    },
-    {
-      "public_body_id": 1402,
-      "name": "Home Building Finance Ireland",
-      "disclosure_page_url": "https://www.hbfi.ie/freedom-of-information",
-      "page_hash": "sha256-e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "file_count": 0
+      "page_hash": "sha256-14b6c7f5ec8333562c729f459c083b2e5a8820798413f79884458f14b6958927",
+      "file_count": 20
     },
     {
       "public_body_id": 1420,
@@ -248,13 +164,6 @@
       "disclosure_page_url": "https://www.gov.ie/en/insolvency-service-of-ireland/organisation-information/freedom-of-information/",
       "page_hash": "sha256-e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "file_count": 0
-    },
-    {
-      "public_body_id": 1422,
-      "name": "Institute of Public Administration",
-      "disclosure_page_url": "https://www.ipa.ie/foi-disclosure-log/",
-      "page_hash": "sha256-28be3736c8aeac6e6f37092a81eaa833fdea05351d0bebad9ae4a1095545f0e9",
-      "file_count": 1
     },
     {
       "public_body_id": 1435,
@@ -274,8 +183,8 @@
       "public_body_id": 1438,
       "name": "Irish Human Rights and Equality Commission",
       "disclosure_page_url": "https://www.ihrec.ie/publications?keyword=&publicationType=51137&year=&page=1&sort=",
-      "page_hash": "sha256-19a42ca95b48159e2f90c8cae8e0de8b9a278f07886958f82c3031db74a024aa",
-      "file_count": 6
+      "page_hash": "sha256-56957271da7faa41c31436c97c6f7e5871f810e098d0174e2f8494a9dae94b7f",
+      "file_count": 10
     },
     {
       "public_body_id": 1456,
@@ -313,20 +222,6 @@
       "file_count": 23
     },
     {
-      "public_body_id": 1497,
-      "name": "Longford County Council",
-      "disclosure_page_url": "https://www.longfordcoco.ie/your-council/access-to-information/freedom-of-information/disclosure-log/",
-      "page_hash": "sha256-5c9f2a6dafb91183816418a40db2633906c902f231a6978e117fccdc02d2bdd6",
-      "file_count": 7
-    },
-    {
-      "public_body_id": 1516,
-      "name": "Medical Council",
-      "disclosure_page_url": "https://www.medicalcouncil.ie/FOI-Data-Protection/",
-      "page_hash": "sha256-e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "file_count": 0
-    },
-    {
       "public_body_id": 1541,
       "name": "Munster Technological University",
       "disclosure_page_url": "https://www.mtu.ie/about-mtu/legal/freedom-of-information/",
@@ -341,13 +236,6 @@
       "file_count": 15
     },
     {
-      "public_body_id": 1550,
-      "name": "National College Art and Design",
-      "disclosure_page_url": "https://www.ncad.ie/about/freedom-of-information",
-      "page_hash": "sha256-e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "file_count": 0
-    },
-    {
       "public_body_id": 1552,
       "name": "National Council for Curriculum and Assessment (NCCA)",
       "disclosure_page_url": "https://ncca.ie/en/about-ncca/corporate-information/freedom-of-information/",
@@ -358,8 +246,8 @@
       "public_body_id": 1553,
       "name": "National Council for Special Education (NCSE)",
       "disclosure_page_url": "https://www.ncse.ie/ncse/foi-access-to-information/",
-      "page_hash": "sha256-e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "file_count": 0
+      "page_hash": "sha256-bfc4b9b6d2c6d368f76d5ff9a2f7fcdad9b72f4f6f46947fa073fbcc0cf69686",
+      "file_count": 1
     },
     {
       "public_body_id": 1560,
@@ -404,25 +292,11 @@
       "file_count": 0
     },
     {
-      "public_body_id": 1603,
-      "name": "Office of the Inspector of Prisons",
-      "disclosure_page_url": "https://www.oip.ie/freedom-of-information/",
-      "page_hash": "sha256-f543210c15c13d3c21482a61ecd90cb0ec9614a68019c497b471bb8786107f07",
-      "file_count": 1
-    },
-    {
       "public_body_id": 1604,
       "name": "Office of the Ombudsman",
-      "disclosure_page_url": "https://ombudsman.ie/en/collection/cc783-make-an-foi-request-to-this-office",
-      "page_hash": "sha256-e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "file_count": 0
-    },
-    {
-      "public_body_id": 1611,
-      "name": "Ombudsman for Children’s Office",
-      "disclosure_page_url": "https://www.oco.ie/library/oco-freedom-of-information-publication-scheme/",
-      "page_hash": "sha256-e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "file_count": 0
+      "disclosure_page_url": "https://www.ombudsman.ie/en/organisation-information/71810-foi-publication-scheme/",
+      "page_hash": "sha256-d566ddf14428923e49ba7f8dfca572decfa0f7002713337d38407eabe6296cb2",
+      "file_count": 14
     },
     {
       "public_body_id": 1615,
@@ -430,20 +304,6 @@
       "disclosure_page_url": "https://olh.ie/freedom-of-information/",
       "page_hash": "sha256-e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "file_count": 0
-    },
-    {
-      "public_body_id": 1630,
-      "name": "Pobal",
-      "disclosure_page_url": "https://www.pobal.ie/freedom-of-information/",
-      "page_hash": "sha256-e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "file_count": 0
-    },
-    {
-      "public_body_id": 1643,
-      "name": "Pre-Hospital Emergency Care Council (PHECC)",
-      "disclosure_page_url": "https://phecc.ie/freedom-of-information-foi-publication-scheme/",
-      "page_hash": "sha256-310a562e741b7c29ccafd8e12403992b7554001addc75b131e4f8ab7dd7737c1",
-      "file_count": 1
     },
     {
       "public_body_id": 1651,
@@ -460,13 +320,6 @@
       "file_count": 10
     },
     {
-      "public_body_id": 1662,
-      "name": "Residential Tenancies Board (RTB)",
-      "disclosure_page_url": "https://rtb.ie/about/foi-publication-scheme/foi-disclosure-logs/",
-      "page_hash": "sha256-7a1850902483baf3b2c5079fc390d7cb864d40b7f52bdd348b450d28eb276467",
-      "file_count": 23
-    },
-    {
       "public_body_id": 1674,
       "name": "Royal Irish Academy",
       "disclosure_page_url": "https://www.ria.ie/freedom-of-information/",
@@ -479,20 +332,6 @@
       "disclosure_page_url": "https://www.smh.ie/about/freedom-of-information/",
       "page_hash": "sha256-a924f87fd641059409fe58387231aef31098616c72eeecc7f95574a464813880",
       "file_count": 2
-    },
-    {
-      "public_body_id": 1688,
-      "name": "Sea-Fisheries Protection Authority (SFPA)",
-      "disclosure_page_url": "https://www.sfpa.ie/LinkClick.aspx?fileticket=Wf_ls8f4nI0%3d&portalid=0",
-      "page_hash": "sha256-e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "file_count": 0
-    },
-    {
-      "public_body_id": 1736,
-      "name": "South Infirmary Victoria University Hospital",
-      "disclosure_page_url": "https://www.sivuh.ie/Departments/FreedomofInformation/FOIHomepage.html",
-      "page_hash": "sha256-e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "file_count": 0
     },
     {
       "public_body_id": 1752,
@@ -530,32 +369,11 @@
       "file_count": 10
     },
     {
-      "public_body_id": 1798,
-      "name": "The Pensions Authority",
-      "disclosure_page_url": "https://pensionsauthority.ie/trustee-hub/disclosure_compliance/",
-      "page_hash": "sha256-ed1f9b5742a7b1ab535716ddb9000d3fa1858a4a7c2911a50127a75e23e6ba7b",
-      "file_count": 3
-    },
-    {
-      "public_body_id": 1809,
-      "name": "The Teaching Council",
-      "disclosure_page_url": "https://www.teachingcouncil.ie/corporate-customer-services/freedom-of-information/",
-      "page_hash": "sha256-d73f109218fa6b5c6b21d87129d680f4b3922e0024feecc003873720810b53b9",
-      "file_count": 2
-    },
-    {
       "public_body_id": 1827,
       "name": "Transport Infrastructure Ireland",
       "disclosure_page_url": "https://www.tii.ie/compliance/freedom-of-information/",
       "page_hash": "sha256-2e5e470a0c6a4e8af80302903995fc6c825c611aa94a6a47c3686bd9f11945db",
       "file_count": 11
-    },
-    {
-      "public_body_id": 1841,
-      "name": "Uisce Éireann",
-      "disclosure_page_url": "https://www.water.ie/about/freedom-of-information",
-      "page_hash": "sha256-e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "file_count": 0
     },
     {
       "public_body_id": 1844,
@@ -565,18 +383,11 @@
       "file_count": 10
     },
     {
-      "public_body_id": 1845,
-      "name": "University of Limerick",
-      "disclosure_page_url": "https://www.ul.ie/corporatesecretary/information-and-compliance/freedom-information",
-      "page_hash": "sha256-e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "file_count": 0
-    },
-    {
       "public_body_id": 1867,
       "name": "Western Care Association",
       "disclosure_page_url": "https://westerncare.com/freedom-of-information/",
-      "page_hash": "sha256-991af725f02dea1890dfa341282e569be9acaca4c3ef92c2068f1064fa40cbe6",
-      "file_count": 9
+      "page_hash": "sha256-b818cbafe52f519a5e2ff0c1d790560f4bdb043b530a20f86a9bafdbbcd777c9",
+      "file_count": 10
     },
     {
       "public_body_id": 1047,
@@ -584,13 +395,6 @@
       "disclosure_page_url": "https://www.beaumont.ie/pages/health-A-Z/freedom-information-accessing-your-data",
       "page_hash": "sha256-5a6041e04df0566fe02238630c5454c333850f6a7e36c12ed7425581725be62d",
       "file_count": 2
-    },
-    {
-      "public_body_id": 1108,
-      "name": "Cheeverstown House CLG",
-      "disclosure_page_url": "https://www.cheeverstown.ie/foi-cheeverstown",
-      "page_hash": "sha256-e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "file_count": 0
     },
     {
       "public_body_id": 1111,
@@ -628,13 +432,6 @@
       "file_count": 33
     },
     {
-      "public_body_id": 1205,
-      "name": "Department of Further and Higher Education, Research, Innovation and Science",
-      "disclosure_page_url": "https://media.researchireland.ie/wp-content/uploads/2026/02/FOI-Disclosure-Log-2025.ods",
-      "page_hash": "sha256-e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "file_count": 0
-    },
-    {
       "public_body_id": 1207,
       "name": "Department of Housing, Local Government and Heritage",
       "disclosure_page_url": "https://www.gov.ie/en/department-of-housing-local-government-and-heritage/collections/foi-logs/",
@@ -652,8 +449,8 @@
       "public_body_id": 1212,
       "name": "Department of the Taoiseach",
       "disclosure_page_url": "https://www.gov.ie/en/department-of-the-taoiseach/collections/foi-disclosure-logs/",
-      "page_hash": "sha256-6b48462416a8af5784ba8edc70fe6c52e81ea414ab89b589d728212755ecff1f",
-      "file_count": 34
+      "page_hash": "sha256-fb1082425d9f47c5d7098a33b517f4b7b4300c816561fea5c795ceede1c3a1e3",
+      "file_count": 36
     },
     {
       "public_body_id": 1259,
@@ -663,32 +460,11 @@
       "file_count": 2
     },
     {
-      "public_body_id": 1340,
-      "name": "Galway City Council",
-      "disclosure_page_url": "https://www.galwaycity.ie/services/your-council/your-council-services/freedom-of-information-foi-act-2014",
-      "page_hash": "sha256-0f7ef8e4cc42c4483266a333952dab8fd0daddee54c7b95675421d17720ad2a0",
-      "file_count": 6
-    },
-    {
       "public_body_id": 1392,
       "name": "Health Products Regulatory Authority (HPRA)",
       "disclosure_page_url": "https://www.hpra.ie/transparency/foi-sh-page/foi-disclosure-log-and-miscellaneous-information",
       "page_hash": "sha256-2eaa97b7f7723aac9963cd3a0483a9442ad25303e6da8d8dbc81ae41de03ccd3",
       "file_count": 8
-    },
-    {
-      "public_body_id": 1397,
-      "name": "Heritage Council",
-      "disclosure_page_url": "https://artscouncil.ie/contact-us/freedom-of-information/",
-      "page_hash": "sha256-e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "file_count": 0
-    },
-    {
-      "public_body_id": 1417,
-      "name": "Inland Fisheries Ireland",
-      "disclosure_page_url": "https://www.fisheriesireland.ie/who-we-are/how-we-can-help/freedom-of-information",
-      "page_hash": "sha256-d9fa5bdfb7ace55ad73e738815963b9b799d2a5eac73140547716bea1807edea",
-      "file_count": 2
     },
     {
       "public_body_id": 1439,
@@ -715,8 +491,8 @@
       "public_body_id": 1555,
       "name": "National Disability Authority",
       "disclosure_page_url": "https://nda.ie/publications/nda-freedom-of-information-disclosure-log",
-      "page_hash": "sha256-e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "file_count": 0
+      "page_hash": "sha256-1542c80476ccb96ed16d7dfa7390c94acdcede5a8e4ab70b55bf4480fcc7249b",
+      "file_count": 1
     },
     {
       "public_body_id": 1562,
@@ -738,13 +514,6 @@
       "disclosure_page_url": "https://www.nsai.ie/about/access-to-information/",
       "page_hash": "sha256-6298b37fa8f3257e4cc54f0e4fe59e7cd98289d5898cb251e64025af164dd6a5",
       "file_count": 3
-    },
-    {
-      "public_body_id": 1608,
-      "name": "Office of the Revenue Commissioners",
-      "disclosure_page_url": "https://www.revenue.ie/en/corporate/statutory-obligations/freedom-of-information/foi-in-revenue/can-you-appeal-an-foi-decision.aspx",
-      "page_hash": "sha256-e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "file_count": 0
     },
     {
       "public_body_id": 1675,
@@ -775,13 +544,6 @@
       "file_count": 1
     },
     {
-      "public_body_id": 1760,
-      "name": "Strategic Banking Corporation of Ireland",
-      "disclosure_page_url": "https://www.sbci.gov.ie/information-access/freedom-of-information",
-      "page_hash": "sha256-e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "file_count": 0
-    },
-    {
       "public_body_id": 1834,
       "name": "Trinity College Dublin",
       "disclosure_page_url": "https://www.tcd.ie/infocompliance/foi/disclosure/",
@@ -803,13 +565,6 @@
       "file_count": 6
     },
     {
-      "public_body_id": 1843,
-      "name": "University College Cork",
-      "disclosure_page_url": "https://www.ucc.ie/en/ocla/legal-infocomp/informationcompliance/freedom/foi/",
-      "page_hash": "sha256-e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "file_count": 0
-    },
-    {
       "public_body_id": 1213,
       "name": "Department of Transport",
       "disclosure_page_url": "https://www.gov.ie/en/department-of-transport/collections/foi-disclosure-logs/",
@@ -829,13 +584,6 @@
       "disclosure_page_url": "https://www.atu.ie/freedom-of-information/freedom-of-information-disclosure-log/",
       "page_hash": "sha256-8153e93b09af2d29b423594761c6012edd711732b6c8168b379456c77eb114d4",
       "file_count": 4
-    },
-    {
-      "public_body_id": 1093,
-      "name": "Cavan and Monaghan Education and Training Board",
-      "disclosure_page_url": "https://www.cmetb.ie/freedom-of-information/",
-      "page_hash": "sha256-e5281b0068a008df9d847ed59e9eb9a946353645ebd97d2289aba853fc3a31d1",
-      "file_count": 3
     },
     {
       "public_body_id": 1164,
@@ -887,13 +635,6 @@
       "file_count": 4
     },
     {
-      "public_body_id": 1610,
-      "name": "Oifig Choimisinéir na dTeangacha Oifigúla",
-      "disclosure_page_url": "https://www.coimisineir.ie/Foilseachain?lang=GA",
-      "page_hash": "sha256-0b90388a871642c1f7bf6269ba2670b7a79ca5704a1218a9f04a57534acabc24",
-      "file_count": 11
-    },
-    {
       "public_body_id": 1629,
       "name": "Pharmaceutical Society of Ireland",
       "disclosure_page_url": "https://www.psi.ie/about-psi/governance/freedom-information",
@@ -904,22 +645,8 @@
       "public_body_id": 1726,
       "name": "SOLAS An tSeirbhís Oideachais Leanúnaigh agus Scileanna",
       "disclosure_page_url": "https://www.solas.ie/freedom-of-information/",
-      "page_hash": "sha256-e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "file_count": 0
-    },
-    {
-      "public_body_id": 1779,
-      "name": "The Arts Council (An Chomhairle Ealaíon)",
-      "disclosure_page_url": "https://artscouncil.ie/contact-us/freedom-of-information/",
-      "page_hash": "sha256-e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "file_count": 0
-    },
-    {
-      "public_body_id": 1786,
-      "name": "The Housing Agency (Housing & Sustainable Communities Agency)",
-      "disclosure_page_url": "https://www.housingagency.ie/governance/freedom-of-information",
-      "page_hash": "sha256-0b01a1b534f6803499da9f87308967279d7311364f6f601f92dfef8f230b7284",
-      "file_count": 10
+      "page_hash": "sha256-8c843d676bdd54164d077ab5df5d375902eefe58852f446086675b7dcfcb11ae",
+      "file_count": 33
     },
     {
       "public_body_id": 1846,
@@ -936,13 +663,6 @@
       "file_count": 8
     },
     {
-      "public_body_id": 1121,
-      "name": "Citizens Information Board",
-      "disclosure_page_url": "https://www.citizensinformationboard.ie/en/freedom_of_information/foi_disclosure_log_and_other_information_to_be_published_routinely",
-      "page_hash": "sha256-e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "file_count": 0
-    },
-    {
       "public_body_id": 1122,
       "name": "City of Dublin Education and Training Board",
       "disclosure_page_url": "https://www.cityofdublinetb.ie/about-us/corporate-services/freedom-of-information/",
@@ -955,13 +675,6 @@
       "disclosure_page_url": "https://www.ddletb.ie/corporate/corporate-about-us/access-to-information/",
       "page_hash": "sha256-e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "file_count": 0
-    },
-    {
-      "public_body_id": 1421,
-      "name": "Institute of Art, Design and Technology (IADT) Dun Laoghaire",
-      "disclosure_page_url": "https://iadt.ie/about/your-rights-entitlements/freedom-of-information/",
-      "page_hash": "sha256-b061b570893fc81d23e8d7acaafa34e896e31bdde3912509fb41b5db07153fb1",
-      "file_count": 6
     },
     {
       "public_body_id": 1443,
@@ -992,13 +705,6 @@
       "file_count": 5
     },
     {
-      "public_body_id": 1863,
-      "name": "Waterford and Wexford Education and Training Board",
-      "disclosure_page_url": "https://www.wwetb.ie/about/organisation/compliance/access-to-personal-and-non-personal-information/freedom-of-information-act-foi/freedom-of-information-act/",
-      "page_hash": "sha256-e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "file_count": 0
-    },
-    {
       "public_body_id": 1109,
       "name": "Cheshire Foundation",
       "disclosure_page_url": "https://northcheshireandmersey.nhs.uk/about-us/freedom-of-information/",
@@ -1013,6 +719,300 @@
       "file_count": 0
     },
     {
+      "public_body_id": 1391,
+      "name": "Health Insurance Authority",
+      "disclosure_page_url": "https://www.hia.ie/freedom-of-information",
+      "page_hash": "sha256-0941e8ddf5d49a98e5b383b9257ef9d4c76ae502c1c3c93f1753b7ef2568eafd",
+      "file_count": 2
+    },
+    {
+      "public_body_id": 1433,
+      "name": "Irish Blood Transfusion Service (IBTS)",
+      "disclosure_page_url": "https://www.giveblood.ie/media/newsroom/foi/",
+      "page_hash": "sha256-b31353cfeff81ad9e8b714d9fe5ee5f7b47be34f8a0a9bd7c58c9f65dc6deaf9",
+      "file_count": 61
+    },
+    {
+      "public_body_id": 1442,
+      "name": "Irish Prison Service",
+      "disclosure_page_url": "https://www.irishprisons.ie/information-centre/foi/",
+      "page_hash": "sha256-af9de11bc14366ec6d11bd7e5fee4b491c6bd1f663a608acfbb1e8b63e473ac5",
+      "file_count": 3
+    },
+    {
+      "public_body_id": 1597,
+      "name": "Office of the Commissioner for Environmental Information",
+      "disclosure_page_url": "https://www.ocei.ie/en/organisation-information/269a9-foi-publication-scheme/",
+      "page_hash": "sha256-72a341cc8f90651268957394cf7a9b31c491ea9dc4cdefea5373acb92055096d",
+      "file_count": 7
+    },
+    {
+      "public_body_id": 1647,
+      "name": "Probation Service",
+      "disclosure_page_url": "https://www.probation.ie/en/PB/Pages/WP15000010",
+      "page_hash": "sha256-59d24808102bbeca217f41a6dd61ad938d2835248d9d4bfcab40f7d2a1bfc78c",
+      "file_count": 8
+    },
+    {
+      "public_body_id": 1776,
+      "name": "Technological University of the Shannon",
+      "disclosure_page_url": "https://tus.ie/privacy/",
+      "page_hash": "sha256-a73a030ba53d650b086a0546652594a2269dd5c15edaaf5dbe66a19d38e0f598",
+      "file_count": 1
+    },
+    {
+      "public_body_id": 1561,
+      "name": "National Milk Agency",
+      "disclosure_page_url": "https://nationalmilkagency.ie/freedom-of-information/disclosure-log/",
+      "page_hash": "sha256-29289c3f96f20971ec4c885c966eafe8c01b35313f980678132af80e2dab1039",
+      "file_count": 1
+    },
+    {
+      "public_body_id": 1607,
+      "name": "Office of the Protected Disclosures Commissioner",
+      "disclosure_page_url": "https://www.opdc.ie/en/collection/d4c19-freedom-of-information",
+      "page_hash": "sha256-8504b162480be82cc378375ad3a892890eaa7c5114803ffddfe2618b26586262",
+      "file_count": 1
+    },
+    {
+      "public_body_id": 1571,
+      "name": "National Treasury Management Agency (NTMA)",
+      "disclosure_page_url": "https://www.ntma.ie/information-pages/freedom-of-information/disclosure-log",
+      "page_hash": "sha256-c101e60b523c023c9ce1d7b4bc725af21af67ae3181f82841f85f69893d9798c",
+      "file_count": 43
+    },
+    {
+      "public_body_id": 1770,
+      "name": "Taighde Éireann (Research Ireland)",
+      "disclosure_page_url": "https://media.researchireland.ie/wp-content/uploads/2026/02/FOI-Disclosure-Log-2025.ods",
+      "page_hash": "sha256-e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "file_count": 0
+    },
+    {
+      "public_body_id": 1053,
+      "name": "Bord Iascaigh Mhara",
+      "disclosure_page_url": "https://bim.ie/about/corporate-governance/freedom-of-information/",
+      "page_hash": "sha256-51274808851b57bdca6be93a566fae75edc02b1c61998bc3292f8b1de5f22fbb",
+      "file_count": 7
+    },
+    {
+      "public_body_id": 1653,
+      "name": "Quality and Qualifications Ireland",
+      "disclosure_page_url": "https://www.qqi.ie/freedom-of-information",
+      "page_hash": "sha256-ab93d91c88dc310a04dd75a78e44cb6851abb059ef197534a66cc16ffd570e64",
+      "file_count": 1
+    },
+    {
+      "public_body_id": 1112,
+      "name": "Child and Family Agency (Tusla)",
+      "disclosure_page_url": "https://www.tusla.ie/about/your-personal-information/new-freedom-of-information/disclosure-log/",
+      "page_hash": "sha256-8675631a00def83860db566c6b8b568e67c16ef47cb506e5c5e9d96b9f21fb6c",
+      "file_count": 12
+    },
+    {
+      "public_body_id": 1741,
+      "name": "Sport Ireland",
+      "disclosure_page_url": "https://www.sportireland.ie/about-us/freedom-of-information/foi-disclosure",
+      "page_hash": "sha256-8476f22b0459a40d0f0564aa6e7bdaca3d76470a1ffbc7781118eb177faa9606",
+      "file_count": 23
+    },
+    {
+      "public_body_id": 1882,
+      "name": "Údarás na Gaeltachta",
+      "disclosure_page_url": "https://udaras.ie/en/about/corporate-governance/freedom-of-information/",
+      "page_hash": "sha256-ad2d050ec28f34b0008b8194c205fa768a067431edcd666da7a8ef72d2f70aa6",
+      "file_count": 11
+    },
+    {
+      "public_body_id": 1002,
+      "name": "Ability West",
+      "disclosure_page_url": "https://www.abilitywest.ie/contact-us",
+      "page_hash": "sha256-e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "file_count": 0
+    },
+    {
+      "public_body_id": 1335,
+      "name": "Fáilte Ireland",
+      "disclosure_page_url": "https://www.failteireland.ie/en/freedom-of-information/foi-disclosure-log",
+      "page_hash": "sha256-1bbe8158c5f20da275ef7af3071de17417ee79a0b5d55ced9145cc70756e1188",
+      "file_count": 10
+    },
+    {
+      "public_body_id": 1573,
+      "name": "National University of Ireland",
+      "disclosure_page_url": "https://www.nui.ie/who-we-are/governance/freedom-of-information/foi-disclosure-log-and-other-information-to-be-published-routinely/",
+      "page_hash": "sha256-c2707c66245ab21fbbe982dbc7b9f28b73e75d90a36cf6380df516ebf71a4f6d",
+      "file_count": 1
+    },
+    {
+      "public_body_id": 1661,
+      "name": "Residential Institutions Redress Board (RIRB)",
+      "disclosure_page_url": "https://www.rirb.ie/freedom-of-information/",
+      "page_hash": "sha256-1fef0c3fafe097c2e1697761e283d0cfcd6de3345caed4caa2dddc00b9d5190a",
+      "file_count": 1
+    },
+    {
+      "public_body_id": 1754,
+      "name": "State Examinations Commission (SEC)",
+      "disclosure_page_url": "https://www.examinations.ie?l=en&mc=fo&sc=fi",
+      "page_hash": "sha256-e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "file_count": 0
+    },
+    {
+      "public_body_id": 1177,
+      "name": "Crawford Art Gallery",
+      "disclosure_page_url": "https://crawfordartgallery.ie/governance/",
+      "page_hash": "sha256-250c17a6e5f1c897fb8eec3457edba6521521c05e5723dc93b6d94cede9c1951",
+      "file_count": 115
+    },
+    {
+      "public_body_id": 1404,
+      "name": "Horse Racing Ireland",
+      "disclosure_page_url": "https://www.hri.ie/corporate/about-us/our-responsibilities/freedom-of-information",
+      "page_hash": "sha256-fe735df91f73964c4ad782771bfdec66df630949f902ad25026b380f1a5f7963",
+      "file_count": 2
+    },
+    {
+      "public_body_id": 1440,
+      "name": "Irish Museum of Modern Art",
+      "disclosure_page_url": "https://imma.ie/en/downloads/foi_section15.pdf",
+      "page_hash": "sha256-53db2809418360ac1205fd18445ac9363447a1564ca3fd8b81f10e88cbcfb190",
+      "file_count": 1
+    },
+    {
+      "public_body_id": 1557,
+      "name": "National Gallery of Ireland",
+      "disclosure_page_url": "https://www.nationalgallery.ie/FOI",
+      "page_hash": "sha256-3b77c952f871e49c9df488b83cbf3d065a8591fc81f15e4989a75c3d2487d4b6",
+      "file_count": 6
+    },
+    {
+      "public_body_id": 1559,
+      "name": "National Library of Ireland",
+      "disclosure_page_url": "https://www.nli.ie/sites/default/files/2023-03/national-library-of-ireland-foi-publication-scheme-updated.pdf",
+      "page_hash": "sha256-ec52cbd2db537b1a4c5542ee7346f8de275faabbca78badf26182bae57c331d0",
+      "file_count": 1
+    },
+    {
+      "public_body_id": 1574,
+      "name": "National University of Ireland Galway",
+      "disclosure_page_url": "https://www.universityofgalway.ie/foi/disclosurelogs/",
+      "page_hash": "sha256-27219a150cc03bda5e6fdc49bf5d436c0c22462c8683448167b2f42f74e73718",
+      "file_count": 6
+    },
+    {
+      "public_body_id": 1747,
+      "name": "St. James’s Hospital , Dublin",
+      "disclosure_page_url": "https://www.stjames.ie/services/corporateaffairs/accesstoinformation/",
+      "page_hash": "sha256-226e6e0746575a61906a7ba5ffe189bbf42bb6b25a3ddf0ba0a4bd40a9ba2a26",
+      "file_count": 4
+    },
+    {
+      "public_body_id": 1670,
+      "name": "Roscommon County Council",
+      "disclosure_page_url": "https://www.roscommoncoco.ie//!DVWLTM",
+      "page_hash": "sha256-e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "file_count": 0
+    },
+    {
+      "public_body_id": 1339,
+      "name": "Galway and Roscommon Education and Training Board",
+      "disclosure_page_url": "https://gretb.ie/document/gretb-foi-disclosure-log-2025/",
+      "page_hash": "sha256-3587959a931b0c5e75afd39580c17b717d84abd8b406c787162e759d62001956",
+      "file_count": 1
+    },
+    {
+      "public_body_id": 1496,
+      "name": "Longford and Westmeath Education and Training Board",
+      "disclosure_page_url": "https://www.lwetb.ie/freedom-of-information/",
+      "page_hash": "sha256-e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "file_count": 0
+    },
+    {
+      "public_body_id": 1500,
+      "name": "Louth and Meath Education and Training Board",
+      "disclosure_page_url": "https://www.lmetb.ie/category/foi-disclosure/",
+      "page_hash": "sha256-e8751ee51317c6966424c20c84ff3f55a7d16905bd9fb36a288e3006d79599a4",
+      "file_count": 1
+    },
+    {
+      "public_body_id": 1587,
+      "name": "Nursing and Midwifery Board of Ireland (NMBI)",
+      "disclosure_page_url": "https://www.nmbi.ie/What-We-Do/Freedom-of-Information/FOI-Disclosure-Log",
+      "page_hash": "sha256-8f2544354e19eb9b02fefea4feafe5f81fdae5b7bdb9d616f46f18382d6da322",
+      "file_count": 5
+    },
+    {
+      "public_body_id": 1655,
+      "name": "Raidió Teilifís Éireann - RTÉ",
+      "disclosure_page_url": "https://about.rte.ie/foi-disclosure-log-and-other-information-published-2/",
+      "page_hash": "sha256-04a97eb9eecb5ad648c0224682a0c28d0817ebdaa24630b6f63cfa9b8c094a3a",
+      "file_count": 50
+    },
+    {
+      "public_body_id": 1806,
+      "name": "The Rotunda Hospital, Dublin",
+      "disclosure_page_url": "https://rotunda.ie/accessing-your-healthcare-records/",
+      "page_hash": "sha256-34f6e8a1d805d565cf067d6e6f84e63c0fd3f37e05a9c6c173370b6a30b4e03b",
+      "file_count": 3
+    },
+    {
+      "public_body_id": 1309,
+      "name": "Forensic Science Ireland",
+      "disclosure_page_url": "https://forensicscience.ie/corporate-services/freedom-of-information/",
+      "page_hash": "sha256-e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "file_count": 0
+    },
+    {
+      "public_body_id": 1753,
+      "name": "Standards in Public Office Commission",
+      "disclosure_page_url": "https://www.sipo.ie/en/collection/b2be9-foi-disclosure-log",
+      "page_hash": "sha256-346dcdee3498b0c80144d45e87220da82443fe447afb2d226c700a6bcebb2280",
+      "file_count": 1
+    },
+    {
+      "public_body_id": 1662,
+      "name": "Residential Tenancies Board (RTB)",
+      "disclosure_page_url": "https://rtb.ie/about/foi-publication-scheme/foi-disclosure-logs/",
+      "page_hash": "sha256-7a1850902483baf3b2c5079fc390d7cb864d40b7f52bdd348b450d28eb276467",
+      "file_count": 23
+    },
+    {
+      "public_body_id": 1497,
+      "name": "Longford County Council",
+      "disclosure_page_url": "https://www.longfordcoco.ie/your-council/access-to-information/freedom-of-information/disclosure-log/",
+      "page_hash": "sha256-5c9f2a6dafb91183816418a40db2633906c902f231a6978e117fccdc02d2bdd6",
+      "file_count": 7
+    },
+    {
+      "public_body_id": 1245,
+      "name": "Dundalk Institute of Technology (DkIT)",
+      "disclosure_page_url": "https://www.dkit.ie/governance-compliance/freedom-information/disclosure-log",
+      "page_hash": "sha256-591b917e3338518a9362cadc46bd14a80d98d1c9e3f7135f51fef3960bb031b2",
+      "file_count": 13
+    },
+    {
+      "public_body_id": 1603,
+      "name": "Office of the Inspector of Prisons",
+      "disclosure_page_url": "https://www.oip.ie/freedom-of-information/",
+      "page_hash": "sha256-f543210c15c13d3c21482a61ecd90cb0ec9614a68019c497b471bb8786107f07",
+      "file_count": 1
+    },
+    {
+      "public_body_id": 1786,
+      "name": "The Housing Agency (Housing & Sustainable Communities Agency)",
+      "disclosure_page_url": "https://www.housingagency.ie/governance/freedom-of-information",
+      "page_hash": "sha256-0b01a1b534f6803499da9f87308967279d7311364f6f601f92dfef8f230b7284",
+      "file_count": 10
+    },
+    {
+      "public_body_id": 1154,
+      "name": "Commission to Inquire into Child Abuse (CICA)",
+      "disclosure_page_url": "https://childabusecommission.ie/?page_id=266",
+      "page_hash": "sha256-e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "file_count": 0
+    },
+    {
       "public_body_id": 1197,
       "name": "Department of Children, Disability and Equality",
       "disclosure_page_url": "https://www.gov.ie/en/department-of-children-disability-and-equality/collections/quarterly-foi-log/",
@@ -1023,8 +1023,8 @@
       "public_body_id": 1203,
       "name": "Department of Finance",
       "disclosure_page_url": "https://www.gov.ie/en/department-of-finance/collections/foi-decisions/",
-      "page_hash": "sha256-bdf151a65fa4d2d2d7c0e787067e4d962b7cc8eb13744bcde25b7fba14392387",
-      "file_count": 1
+      "page_hash": "sha256-5039da1f16d7f152b182f57fb497d8db65e8eb350d05008ac82d43bcbabd9ae5",
+      "file_count": 39
     },
     {
       "public_body_id": 1010,
@@ -1121,22 +1121,22 @@
       "public_body_id": 1244,
       "name": "Dun Laoghaire Rathdown County Council",
       "disclosure_page_url": "https://www.dlrcoco.ie/council-democracy/governance/freedom-information-1",
-      "page_hash": "sha256-5ef5523808bd1ad8d1c5a132c54a08f71c9c7d7593c737f5c6816ede43210727",
+      "page_hash": "sha256-d7d339fef6ecf7c05b7a10c195d6f5843a6760a069a65eca7a84d608d9516cd2",
       "file_count": 7
     },
     {
       "public_body_id": 1295,
       "name": "Fingal County Council",
       "disclosure_page_url": "https://www.fingal.ie/council/service/freedom-information",
-      "page_hash": "sha256-b31f3c598890e25028a41e27b4a4e6eeef351570336a03d477483230e08898b2",
-      "file_count": 9
+      "page_hash": "sha256-71422507740a31cb58103dc19edd7470c3be3803fec4300821ef03d717d129e4",
+      "file_count": 11
     },
     {
       "public_body_id": 1262,
       "name": "Enterprise Ireland",
       "disclosure_page_url": "https://www.enterprise-ireland.com/en/legal/foi-aie-and-publication/publications-scheme",
-      "page_hash": "sha256-199a2aed852be04cf9f560e4bd323bdedc49041e94abc8337cdd49f75061669c",
-      "file_count": 11
+      "page_hash": "sha256-5ba389eb4dde07a08ed821a987e260a418a6cfe5a69045563b61167bc97285d8",
+      "file_count": 12
     },
     {
       "public_body_id": 1298,
@@ -1191,8 +1191,8 @@
       "public_body_id": 1870,
       "name": "Westmeath County Council",
       "disclosure_page_url": "http://www.westmeathcoco.ie/en/ourservices/yourcouncil/datatransparencyfreedomofinformation/freedomofinformationfoiresponses/",
-      "page_hash": "sha256-3a93edd99fcf685a1f01d2b0768333aaacd7b406e9faaf4a8eae742a5275e59f",
-      "file_count": 9
+      "page_hash": "sha256-6f9163960611ef6865174d1477b5bba0753d5855d25e64bd58ac8c928e7f9b62",
+      "file_count": 10
     },
     {
       "public_body_id": 1873,
@@ -1213,7 +1213,7 @@
       "name": "Department of Foreign Affairs and Trade",
       "disclosure_page_url": "https://www.gov.ie/en/department-of-foreign-affairs/collections/freedom-of-information-requests/",
       "page_hash": "sha256-7a7d44e5129766e44ab48aa59392851b89cc7b501bbacf6384589e61a70f0fe0",
-      "file_count": 0
+      "file_count": 6
     },
     {
       "public_body_id": 1388,
@@ -1227,7 +1227,7 @@
       "name": "Department of Rural and Community Development and the Gaeltacht",
       "disclosure_page_url": "https://www.gov.ie/en/department-of-rural-and-community-development-and-the-gaeltacht/collections/foi-disclosure-logs/",
       "page_hash": "sha256-8570d3128b269e228db1d6af83a638dbaa882e69e60a5bbc306a1dbf379ce412",
-      "file_count": 0
+      "file_count": 35
     },
     {
       "public_body_id": 1449,
@@ -1247,29 +1247,29 @@
       "public_body_id": 1196,
       "name": "Department of Agriculture, Food and the Marine",
       "disclosure_page_url": "https://www.gov.ie/en/department-of-agriculture-food-and-the-marine/collections/freedom-of-information-disclosure-logs/",
-      "page_hash": "sha256-2490b821eb328fd90baef9a1339c7945d0a40ae63581a66f25c645fa4ebf4050",
-      "file_count": 0
+      "page_hash": "sha256-92d2747a10830447c28c8da45dcd2e5979596318a6e75341f8af7a5c824427e0",
+      "file_count": 90
     },
     {
       "public_body_id": 1200,
       "name": "Department of Defence",
       "disclosure_page_url": "https://www.gov.ie/en/department-of-defence/collections/foi-disclosure-log/",
-      "page_hash": "sha256-9f5610bb44d6edb21f5b11f1368982d6b7cbb8b7137be7bd3f721b7e0ae7d639",
-      "file_count": 0
+      "page_hash": "sha256-a8d49e4cd7952c36891abef28993f8d189552b1c1b84bf768abd888adf5ba4d7",
+      "file_count": 26
     },
     {
       "public_body_id": 1206,
       "name": "Department of Health",
       "disclosure_page_url": "https://www.gov.ie/en/department-of-health/collections/foi-disclosure-logs/",
-      "page_hash": "sha256-271bbccc2eba37bb2f0f263b3dbdf30353a1b94322a366f372d6d512101dbb63",
-      "file_count": 0
+      "page_hash": "sha256-8695f5fe0faeb7372d6c1bde0345c35413e4204d448c5fb11eb258d80f686bf1",
+      "file_count": 43
     },
     {
       "public_body_id": 1201,
       "name": "Department of Education and Youth",
       "disclosure_page_url": "https://www.gov.ie/en/department-of-education/collections/foi-disclosure-logs/",
-      "page_hash": "sha256-821c076d8881206535b34f1cf9c5311bd70f27f3a1b9f70bbd50e39d49407f7a",
-      "file_count": 0
+      "page_hash": "sha256-2b70d4f9ea86344993669f05c5df25da02fa73c7bc5bfbeb17adc9fbed7ee8b2",
+      "file_count": 37
     },
     {
       "public_body_id": 1024,
@@ -1279,109 +1279,25 @@
       "file_count": 0
     },
     {
-      "public_body_id": 1391,
-      "name": "Health Insurance Authority",
-      "disclosure_page_url": "https://www.hia.ie/freedom-of-information",
-      "page_hash": "sha256-0941e8ddf5d49a98e5b383b9257ef9d4c76ae502c1c3c93f1753b7ef2568eafd",
-      "file_count": 2
+      "public_body_id": 1394,
+      "name": "Health Service Executive",
+      "disclosure_page_url": "https://about.hse.ie/publications/?type=FOI+releases",
+      "page_hash": "sha256-657e14503b31d3b19cf5a835fc26d5d10948888b67ff08734af0d4eec9e4c4ed",
+      "file_count": 4
     },
     {
-      "public_body_id": 1433,
-      "name": "Irish Blood Transfusion Service (IBTS)",
-      "disclosure_page_url": "https://www.giveblood.ie/media/newsroom/foi/",
-      "page_hash": "sha256-b31353cfeff81ad9e8b714d9fe5ee5f7b47be34f8a0a9bd7c58c9f65dc6deaf9",
-      "file_count": 61
-    },
-    {
-      "public_body_id": 1442,
-      "name": "Irish Prison Service",
-      "disclosure_page_url": "https://www.irishprisons.ie/information-centre/foi/",
-      "page_hash": "sha256-af9de11bc14366ec6d11bd7e5fee4b491c6bd1f663a608acfbb1e8b63e473ac5",
-      "file_count": 3
-    },
-    {
-      "public_body_id": 1597,
-      "name": "Office of the Commissioner for Environmental Information",
-      "disclosure_page_url": "https://www.ocei.ie/en/organisation-information/269a9-foi-publication-scheme/",
-      "page_hash": "sha256-72a341cc8f90651268957394cf7a9b31c491ea9dc4cdefea5373acb92055096d",
-      "file_count": 7
-    },
-    {
-      "public_body_id": 1647,
-      "name": "Probation Service",
-      "disclosure_page_url": "https://www.probation.ie/en/PB/Pages/WP15000010",
-      "page_hash": "sha256-59d24808102bbeca217f41a6dd61ad938d2835248d9d4bfcab40f7d2a1bfc78c",
+      "public_body_id": 1148,
+      "name": "Coimisiún na Meán",
+      "disclosure_page_url": "https://www.cnam.ie/governance/freedom-of-information/",
+      "page_hash": "sha256-4936dbb66326bdf9cc6a596ed7cf11a38c421e491efa087c46033eaabd49cab5",
       "file_count": 8
     },
     {
-      "public_body_id": 1776,
-      "name": "Technological University of the Shannon",
-      "disclosure_page_url": "https://tus.ie/privacy/",
-      "page_hash": "sha256-a73a030ba53d650b086a0546652594a2269dd5c15edaaf5dbe66a19d38e0f598",
+      "public_body_id": 1349,
+      "name": "Gas Networks Ireland",
+      "disclosure_page_url": "https://www.gasnetworks.ie/about/model-publication-scheme/disclosure-log",
+      "page_hash": "sha256-48f54fe006d1c1da37bcc64959b5bb06c5e9c248b17c0136bfd3919352d4413d",
       "file_count": 0
-    },
-    {
-      "public_body_id": 1538,
-      "name": "Muiriosa Foundation",
-      "disclosure_page_url": "https://www.muiriosa.ie/freedom-of-information/",
-      "page_hash": "sha256-e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "file_count": 0
-    },
-    {
-      "public_body_id": 1561,
-      "name": "National Milk Agency",
-      "disclosure_page_url": "https://nationalmilkagency.ie/freedom-of-information/disclosure-log/",
-      "page_hash": "sha256-29289c3f96f20971ec4c885c966eafe8c01b35313f980678132af80e2dab1039",
-      "file_count": 1
-    },
-    {
-      "public_body_id": 1607,
-      "name": "Office of the Protected Disclosures Commissioner",
-      "disclosure_page_url": "https://www.opdc.ie/en/collection/d4c19-freedom-of-information",
-      "page_hash": "sha256-8504b162480be82cc378375ad3a892890eaa7c5114803ffddfe2618b26586262",
-      "file_count": 1
-    },
-    {
-      "public_body_id": 1004,
-      "name": "Adoption Authority of Ireland (AAI)",
-      "disclosure_page_url": "https://aai.gov.ie/en/who-we-are/freedom-of-information.html",
-      "page_hash": "sha256-e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "file_count": 0
-    },
-    {
-      "public_body_id": 1571,
-      "name": "National Treasury Management Agency (NTMA)",
-      "disclosure_page_url": "https://www.ntma.ie/information-pages/freedom-of-information/disclosure-log",
-      "page_hash": "sha256-c101e60b523c023c9ce1d7b4bc725af21af67ae3181f82841f85f69893d9798c",
-      "file_count": 43
-    },
-    {
-      "public_body_id": 1770,
-      "name": "Taighde Éireann (Research Ireland)",
-      "disclosure_page_url": "https://media.researchireland.ie/wp-content/uploads/2026/02/FOI-Disclosure-Log-2025.ods",
-      "page_hash": "sha256-e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "file_count": 0
-    },
-    {
-      "public_body_id": 1053,
-      "name": "Bord Iascaigh Mhara",
-      "disclosure_page_url": "https://bim.ie/about/corporate-governance/freedom-of-information/",
-      "page_hash": "sha256-51274808851b57bdca6be93a566fae75edc02b1c61998bc3292f8b1de5f22fbb",
-      "file_count": 7
-    },
-    {
-      "public_body_id": 1653,
-      "name": "Quality and Qualifications Ireland",
-      "disclosure_page_url": "https://www.qqi.ie/freedom-of-information",
-      "page_hash": "sha256-ab93d91c88dc310a04dd75a78e44cb6851abb059ef197534a66cc16ffd570e64",
-      "file_count": 1
-    },
-    {
-      "public_body_id": 1112,
-      "name": "Child and Family Agency (Tusla)",
-      "disclosure_page_url": "https://www.tusla.ie/about/your-personal-information/new-freedom-of-information/disclosure-log/",
-      "page_hash": "sha256-8675631a00def83860db566c6b8b568e67c16ef47cb506e5c5e9d96b9f21fb6c",
-      "file_count": 12
     },
     {
       "public_body_id": 1461,
@@ -1391,59 +1307,10 @@
       "file_count": 2
     },
     {
-      "public_body_id": 1741,
-      "name": "Sport Ireland",
-      "disclosure_page_url": "https://www.sportireland.ie/about-us/freedom-of-information/foi-disclosure",
-      "page_hash": "sha256-8476f22b0459a40d0f0564aa6e7bdaca3d76470a1ffbc7781118eb177faa9606",
-      "file_count": 23
-    },
-    {
-      "public_body_id": 1882,
-      "name": "Údarás na Gaeltachta",
-      "disclosure_page_url": "https://udaras.ie/en/about/corporate-governance/freedom-of-information/",
-      "page_hash": "sha256-ad2d050ec28f34b0008b8194c205fa768a067431edcd666da7a8ef72d2f70aa6",
-      "file_count": 11
-    },
-    {
-      "public_body_id": 1002,
-      "name": "Ability West",
-      "disclosure_page_url": "https://www.abilitywest.ie/contact-us",
-      "page_hash": "sha256-e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "file_count": 0
-    },
-    {
-      "public_body_id": 1335,
-      "name": "Fáilte Ireland",
-      "disclosure_page_url": "https://www.failteireland.ie/en/freedom-of-information/foi-disclosure-log",
-      "page_hash": "sha256-1bbe8158c5f20da275ef7af3071de17417ee79a0b5d55ced9145cc70756e1188",
-      "file_count": 10
-    },
-    {
-      "public_body_id": 1573,
-      "name": "National University of Ireland",
-      "disclosure_page_url": "https://www.nui.ie/who-we-are/governance/freedom-of-information/foi-disclosure-log-and-other-information-to-be-published-routinely/",
-      "page_hash": "sha256-c2707c66245ab21fbbe982dbc7b9f28b73e75d90a36cf6380df516ebf71a4f6d",
-      "file_count": 1
-    },
-    {
-      "public_body_id": 1650,
-      "name": "Property Services Regulatory Authority",
-      "disclosure_page_url": "https://www.psr.ie/foi/decision-making-process-for-major-policy-proposals/",
-      "page_hash": "sha256-e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "file_count": 0
-    },
-    {
-      "public_body_id": 1661,
-      "name": "Residential Institutions Redress Board (RIRB)",
-      "disclosure_page_url": "https://www.rirb.ie/freedom-of-information/",
-      "page_hash": "sha256-1fef0c3fafe097c2e1697761e283d0cfcd6de3345caed4caa2dddc00b9d5190a",
-      "file_count": 1
-    },
-    {
-      "public_body_id": 1754,
-      "name": "State Examinations Commission (SEC)",
-      "disclosure_page_url": "https://www.examinations.ie?l=en&mc=fo&sc=fi",
-      "page_hash": "sha256-e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "public_body_id": 1238,
+      "name": "Dublin City University",
+      "disclosure_page_url": "https://www.dcu.ie/foi/freedom-information-disclosure-logs",
+      "page_hash": "sha256-919c58ce5c076b66b4f997f84e25cfef30ac7848ab41634543b39b07b5feb486",
       "file_count": 0
     },
     {
@@ -1454,83 +1321,6 @@
       "file_count": 0
     },
     {
-      "public_body_id": 1177,
-      "name": "Crawford Art Gallery",
-      "disclosure_page_url": "https://crawfordartgallery.ie/governance/",
-      "page_hash": "sha256-0a813c567e7b03bbdf8e53e7a160a2f5491bf1eea55a0c556a8a6c67bb8326f9",
-      "file_count": 114
-    },
-    {
-      "public_body_id": 1404,
-      "name": "Horse Racing Ireland",
-      "disclosure_page_url": "https://www.hri.ie/corporate/about-us/our-responsibilities/freedom-of-information",
-      "page_hash": "sha256-fe735df91f73964c4ad782771bfdec66df630949f902ad25026b380f1a5f7963",
-      "file_count": 2
-    },
-    {
-      "public_body_id": 1440,
-      "name": "Irish Museum of Modern Art",
-      "disclosure_page_url": "https://imma.ie/en/downloads/foi_section15.pdf",
-      "page_hash": "sha256-53db2809418360ac1205fd18445ac9363447a1564ca3fd8b81f10e88cbcfb190",
-      "file_count": 1
-    },
-    {
-      "public_body_id": 1557,
-      "name": "National Gallery of Ireland",
-      "disclosure_page_url": "https://www.nationalgallery.ie/FOI",
-      "page_hash": "sha256-3b77c952f871e49c9df488b83cbf3d065a8591fc81f15e4989a75c3d2487d4b6",
-      "file_count": 6
-    },
-    {
-      "public_body_id": 1559,
-      "name": "National Library of Ireland",
-      "disclosure_page_url": "https://www.nli.ie/sites/default/files/2023-03/national-library-of-ireland-foi-publication-scheme-updated.pdf",
-      "page_hash": "sha256-ec52cbd2db537b1a4c5542ee7346f8de275faabbca78badf26182bae57c331d0",
-      "file_count": 1
-    },
-    {
-      "public_body_id": 1574,
-      "name": "National University of Ireland Galway",
-      "disclosure_page_url": "https://www.universityofgalway.ie/foi/disclosurelogs/",
-      "page_hash": "sha256-27219a150cc03bda5e6fdc49bf5d436c0c22462c8683448167b2f42f74e73718",
-      "file_count": 6
-    },
-    {
-      "public_body_id": 1575,
-      "name": "National University of Ireland Maynooth",
-      "disclosure_page_url": "https://www.maynoothuniversity.ie/freedom-information/how-make-application",
-      "page_hash": "sha256-e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "file_count": 0
-    },
-    {
-      "public_body_id": 1747,
-      "name": "St. James’s Hospital , Dublin",
-      "disclosure_page_url": "https://www.stjames.ie/services/corporateaffairs/accesstoinformation/",
-      "page_hash": "sha256-226e6e0746575a61906a7ba5ffe189bbf42bb6b25a3ddf0ba0a4bd40a9ba2a26",
-      "file_count": 4
-    },
-    {
-      "public_body_id": 1670,
-      "name": "Roscommon County Council",
-      "disclosure_page_url": "https://www.roscommoncoco.ie//!DVWLTM",
-      "page_hash": "sha256-e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "file_count": 0
-    },
-    {
-      "public_body_id": 1239,
-      "name": "Dublin Dental Hospital",
-      "disclosure_page_url": "https://www.dentalhospital.ie/about/freedom-of-information",
-      "page_hash": "sha256-e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "file_count": 0
-    },
-    {
-      "public_body_id": 1339,
-      "name": "Galway and Roscommon Education and Training Board",
-      "disclosure_page_url": "https://gretb.ie/document/gretb-foi-disclosure-log-2025/",
-      "page_hash": "sha256-3587959a931b0c5e75afd39580c17b717d84abd8b406c787162e759d62001956",
-      "file_count": 1
-    },
-    {
       "public_body_id": 1469,
       "name": "Laois and Offaly Education and Training Board",
       "disclosure_page_url": "https://loetb.ie/organisation-support-development/corporate-services/freedom-of-information/foi-publication-scheme/foi-disclosure-log/",
@@ -1538,58 +1328,373 @@
       "file_count": 0
     },
     {
-      "public_body_id": 1496,
-      "name": "Longford and Westmeath Education and Training Board",
-      "disclosure_page_url": "https://www.lwetb.ie/freedom-of-information/",
-      "page_hash": "sha256-e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "file_count": 0
-    },
-    {
-      "public_body_id": 1500,
-      "name": "Louth and Meath Education and Training Board",
-      "disclosure_page_url": "https://www.lmetb.ie/category/foi-disclosure/",
-      "page_hash": "sha256-e8751ee51317c6966424c20c84ff3f55a7d16905bd9fb36a288e3006d79599a4",
+      "public_body_id": 1643,
+      "name": "Pre-Hospital Emergency Care Council (PHECC)",
+      "disclosure_page_url": "https://phecc.ie/freedom-of-information-foi-publication-scheme/",
+      "page_hash": "sha256-310a562e741b7c29ccafd8e12403992b7554001addc75b131e4f8ab7dd7737c1",
       "file_count": 1
     },
     {
-      "public_body_id": 1587,
-      "name": "Nursing and Midwifery Board of Ireland (NMBI)",
-      "disclosure_page_url": "https://www.nmbi.ie/What-We-Do/Freedom-of-Information/FOI-Disclosure-Log",
-      "page_hash": "sha256-8f2544354e19eb9b02fefea4feafe5f81fdae5b7bdb9d616f46f18382d6da322",
-      "file_count": 5
+      "public_body_id": 1340,
+      "name": "Galway City Council",
+      "disclosure_page_url": "https://www.galwaycity.ie/services/your-council/your-council-services/freedom-of-information-foi-act-2014",
+      "page_hash": "sha256-0f7ef8e4cc42c4483266a333952dab8fd0daddee54c7b95675421d17720ad2a0",
+      "file_count": 6
     },
     {
-      "public_body_id": 1655,
-      "name": "Raidió Teilifís Éireann - RTÉ",
-      "disclosure_page_url": "https://about.rte.ie/foi-disclosure-log-and-other-information-published-2/",
-      "page_hash": "sha256-04a97eb9eecb5ad648c0224682a0c28d0817ebdaa24630b6f63cfa9b8c094a3a",
-      "file_count": 50
+      "public_body_id": 1422,
+      "name": "Institute of Public Administration",
+      "disclosure_page_url": "https://www.ipa.ie/foi-disclosure-log/",
+      "page_hash": "sha256-28be3736c8aeac6e6f37092a81eaa833fdea05351d0bebad9ae4a1095545f0e9",
+      "file_count": 1
     },
     {
-      "public_body_id": 1806,
-      "name": "The Rotunda Hospital, Dublin",
-      "disclosure_page_url": "https://rotunda.ie/accessing-your-healthcare-records/",
-      "page_hash": "sha256-34f6e8a1d805d565cf067d6e6f84e63c0fd3f37e05a9c6c173370b6a30b4e03b",
+      "public_body_id": 1108,
+      "name": "Cheeverstown House CLG",
+      "disclosure_page_url": "https://www.cheeverstown.ie/publications",
+      "page_hash": "sha256-7d423a0011c67419e3bf5f6bfa1d65a4e526dc0ceb50709e2b9e710276862caf",
+      "file_count": 13
+    },
+    {
+      "public_body_id": 1195,
+      "name": "Dental Health Foundation",
+      "disclosure_page_url": "https://www.dentalhealth.ie/foi-publication-scheme/disclosure-log/",
+      "page_hash": "sha256-f9648338875f188deeea0567249dd3de28b31831f5e85ef0b949bdd2a28bef8e",
+      "file_count": 7
+    },
+    {
+      "public_body_id": 1307,
+      "name": "Food Safety Authority of Ireland (FSAI)",
+      "disclosure_page_url": "https://www.fsai.ie/freedom-of-information-publication-scheme/foi-disclosure-log-and-other-information-to-be-pub",
+      "page_hash": "sha256-b888ef35eeac4514a098247bc76f73b29e2b4570d76fbff547e532c3c89bd4fe",
+      "file_count": 4
+    },
+    {
+      "public_body_id": 1402,
+      "name": "Home Building Finance Ireland",
+      "disclosure_page_url": "https://www.hbfi.ie/freedom-of-information/freedom-of-information-publication-scheme/disclosure-log-1",
+      "page_hash": "sha256-bb7bf4a3e5d6e53d76236c2a070b543a1543fb624b21eefb02f3e7e4de49f575",
+      "file_count": 27
+    },
+    {
+      "public_body_id": 1565,
+      "name": "National Paediatric Hospital Development Board (NPHDB)",
+      "disclosure_page_url": "https://newchildrenshospital.ie/freedom-of-information/foi-disclosure-log/",
+      "page_hash": "sha256-a845a21a658a66de4689d56dac37fd756bbdf57eae3c7f2496c793c4c340b9f4",
+      "file_count": 1
+    },
+    {
+      "public_body_id": 1748,
+      "name": "St. John’s Hospital, Limerick",
+      "disclosure_page_url": "https://www.stjohnshospital.ie/publication-scheme/",
+      "page_hash": "sha256-d6b5ff058073ed31387debd01db819fe4dd1e4275f1defe0a37142ef2618fec7",
       "file_count": 3
     },
     {
-      "public_body_id": 1309,
-      "name": "Forensic Science Ireland",
-      "disclosure_page_url": "https://forensicscience.ie/corporate-services/freedom-of-information/",
+      "public_body_id": 1760,
+      "name": "Strategic Banking Corporation of Ireland",
+      "disclosure_page_url": "https://www.sbci.gov.ie/information-access/freedom-of-information/other-information-to-be-published-routinely",
+      "page_hash": "sha256-65379f8ebd60cb857254d5542f7827ae4ef60db7b8320b70f6e27486cdcc5da1",
+      "file_count": 37
+    },
+    {
+      "public_body_id": 1880,
+      "name": "Workplace Relations Commission (WRC)",
+      "disclosure_page_url": "https://www.workplacerelations.ie/en/publications_forms/corporate_matters/",
+      "page_hash": "sha256-28f69aa7eb235b5ba84d0e8bc831ec28a4982ecf387808ec36fe698dafacdd41",
+      "file_count": 18
+    },
+    {
+      "public_body_id": 1798,
+      "name": "The Pensions Authority",
+      "disclosure_page_url": "https://pensionsauthority.ie/corporate-governance/freedom_of_information/",
+      "page_hash": "sha256-38563376b490520d5e0ed7b383ba482c1c53f335c1fc3c2b6cbeccd85f08bba9",
+      "file_count": 4
+    },
+    {
+      "public_body_id": 1023,
+      "name": "Approved Housing Bodies Regulatory Authority (AHBRA)",
+      "disclosure_page_url": "https://www.ahbregulator.ie/legal-compliance/foi-disclosure-logs/",
+      "page_hash": "sha256-ce9cdd1542dd44c81891d9ef0f99971a649a856bf3697d0880fb07193676e21d",
+      "file_count": 4
+    },
+    {
+      "public_body_id": 1239,
+      "name": "Dublin Dental Hospital",
+      "disclosure_page_url": "https://www.dentalhospital.ie/about/freedom-of-information/model-publication-scheme",
+      "page_hash": "sha256-cc56d692aaef737d2947d21c2b621807dacc66103c66c149ecb4b5f282957555",
+      "file_count": 1
+    },
+    {
+      "public_body_id": 1361,
+      "name": "Grangegorman Development Agency",
+      "disclosure_page_url": "https://www.ggda.ie/who-we-are/corporate-governance/freedom-of-information/freedom-of-information-requests-logs/",
+      "page_hash": "sha256-b5d43e8afad7b13e574b9858bd29f413617e6acdf664515925d0fabc3dd1cba0",
+      "file_count": 9
+    },
+    {
+      "public_body_id": 1421,
+      "name": "Institute of Art, Design and Technology (IADT) Dun Laoghaire",
+      "disclosure_page_url": "https://iadt.ie/about/your-rights-entitlements/freedom-of-information/foi-publication-scheme/disclosure-log/",
+      "page_hash": "sha256-378d6b623436c74a3d6fdf0d9a859a007573e15d0bea99f1dda5a49b2fbcdee6",
+      "file_count": 17
+    },
+    {
+      "public_body_id": 1509,
+      "name": "Mayo, Sligo and Leitrim Education and Training Board",
+      "disclosure_page_url": "https://msletb.ie/about-us/corporate/access-to-information/publication-scheme/information-routinely-published-and-miscellaneous/",
+      "page_hash": "sha256-47a2a429938e40347bfbfd91ed004b59ec94dfbb2f2f601f3f4f2a709749e1a2",
+      "file_count": 3
+    },
+    {
+      "public_body_id": 1516,
+      "name": "Medical Council",
+      "disclosure_page_url": "https://www.medicalcouncil.ie/public-information/freedom-of-information/foi-disclosure-logs.html",
+      "page_hash": "sha256-74d44b46054a4014068793239eef976abcaa984bae7de081c700bbe65796eea9",
+      "file_count": 26
+    },
+    {
+      "public_body_id": 1538,
+      "name": "Muiriosa Foundation",
+      "disclosure_page_url": "https://www.muiriosa.ie/model-publication-scheme/",
+      "page_hash": "sha256-eeed2c483612a2fb2f5b387315951becd75fde11bbed11472ae968be9a5c3d6f",
+      "file_count": 3
+    },
+    {
+      "public_body_id": 1550,
+      "name": "National College Art and Design",
+      "disclosure_page_url": "http://www.ncad.ie/about/key-policies-and-documents/freedom-of-information/foi-reports/",
+      "page_hash": "sha256-7a7f1e26514aba1180e73ef38f38a1719888edc375b58df54471460943bdadad",
+      "file_count": 2
+    },
+    {
+      "public_body_id": 1009,
+      "name": "An Chomhairle um Oideachas Gaeltachta agus Gaelscolaíochta (COGG)",
+      "disclosure_page_url": "https://cogg.ie/rialachas-corparaideach-nua/saorail-faisneise-3/saorail-faisneise-4/?lang=en",
+      "page_hash": "sha256-fa68a5833524796d067f3db0defbd649a93ee3455b3e5aa30ad1d9802bceba51",
+      "file_count": 12
+    },
+    {
+      "public_body_id": 1093,
+      "name": "Cavan and Monaghan Education and Training Board",
+      "disclosure_page_url": "https://www.cmetb.ie/foi-disclosure-log/29/11/2021/",
+      "page_hash": "sha256-a560659161cb4aeca815baeb793f230bee4ab211cedf3fc90510d9739a0db141",
+      "file_count": 8
+    },
+    {
+      "public_body_id": 1121,
+      "name": "Citizens Information Board",
+      "disclosure_page_url": "https://www.citizensinformationboard.ie/en/freedom_of_information/foi_disclosure_log_and_other_information_to_be_published_routinely/foi_disclosure_log.html",
+      "page_hash": "sha256-f6548185e84303435daad55e1fd8760975d0c99c5c259232fa89baf9722e0e92",
+      "file_count": 1
+    },
+    {
+      "public_body_id": 1407,
+      "name": "Housing Finance Agency",
+      "disclosure_page_url": "https://hfa.ie/hfa/Live/Release/WebSite/HomePage/FOIDisclosureLog.html",
+      "page_hash": "sha256-a8da02a6a31d7e54939e6e462d33c8afb551fb163b214e9d000585c9edc10a39",
+      "file_count": 18
+    },
+    {
+      "public_body_id": 1575,
+      "name": "National University of Ireland Maynooth",
+      "disclosure_page_url": "https://www.maynoothuniversity.ie/freedom-information/publications",
+      "page_hash": "sha256-708f10e08f1642c498d3e2ce0cb395d9f75aa6875158682d66d7250a832ecb38",
+      "file_count": 10
+    },
+    {
+      "public_body_id": 1608,
+      "name": "Office of the Revenue Commissioners",
+      "disclosure_page_url": "https://www.revenue.ie/en/corporate/statutory-obligations/freedom-of-information/summary-of-non-personal-requests/index.aspx",
+      "page_hash": "sha256-46cc20653a43696a4ae204958d3007938e68807a21e893f24630692406f715a2",
+      "file_count": 9
+    },
+    {
+      "public_body_id": 1610,
+      "name": "Oifig Choimisinéir na dTeangacha Oifigúla",
+      "disclosure_page_url": "https://www.coimisineir.ie/saorail-faisneise?lang=EN",
+      "page_hash": "sha256-a052396b5a77974330d5b477b2e1149e4a3096e5edab7b970caf89dbd96be92b",
+      "file_count": 12
+    },
+    {
+      "public_body_id": 1611,
+      "name": "Ombudsman for Children’s Office",
+      "disclosure_page_url": "https://www.oco.ie/library/ombudsman-for-childrens-office-2025-foi-disclosure-log/",
+      "page_hash": "sha256-7eeb91c1cd4f2d59ddf7a4f7b40efe1d9e1b90b099e7ec8efd87603ca03c49c6",
+      "file_count": 1
+    },
+    {
+      "public_body_id": 1630,
+      "name": "Pobal",
+      "disclosure_page_url": "https://www.pobal.ie/foi-disclosure-log-other-information-to-be-published-routinely/",
+      "page_hash": "sha256-bfa6dd0107d94a79f576a870a5493277a4e01599b99c91ab82dd7f1501a9c633",
+      "file_count": 17
+    },
+    {
+      "public_body_id": 1650,
+      "name": "Property Services Regulatory Authority",
+      "disclosure_page_url": "https://www.psr.ie/foi/",
+      "page_hash": "sha256-e9ea78e458e1c95b61af6f7a5599d3e1e04818cd70c3b8d6aeb2e14b77c5c5a9",
+      "file_count": 1
+    },
+    {
+      "public_body_id": 1779,
+      "name": "The Arts Council (An Chomhairle Ealaíon)",
+      "disclosure_page_url": "https://artscouncil.ie/contact-us/freedom-of-information/freedom-of-information-publication-scheme/",
+      "page_hash": "sha256-743b3a552e0011fb7b5b48dfc44e239097ee1319c0b3251c3fcb9add3c5f5488",
+      "file_count": 11
+    },
+    {
+      "public_body_id": 1807,
+      "name": "The Royal Hospital Donnybrook",
+      "disclosure_page_url": "https://rhd.ie/foi-disclosure-log-and-other-information-to-be-published-routinely/",
+      "page_hash": "sha256-5f32bef60d4f01bad96563274a91f58d3d5e7347eeb4eb03fffe8a42361955c1",
+      "file_count": 3
+    },
+    {
+      "public_body_id": 1809,
+      "name": "The Teaching Council",
+      "disclosure_page_url": "https://www.teachingcouncil.ie/corporate-customer-services/publication-scheme/",
+      "page_hash": "sha256-a0d5ddfdfb9496a0d8fdb18f16670e2452f2e3ae8ea2bc3a0c972b4e034f32f2",
+      "file_count": 3
+    },
+    {
+      "public_body_id": 1841,
+      "name": "Uisce Éireann",
+      "disclosure_page_url": "https://www.water.ie/about/model-publication-scheme/foi-disclosure-log",
+      "page_hash": "sha256-c6ea11a6be4fcd2e46d94206659ffc5527c1689508f2575a8887513968a16daa",
+      "file_count": 4
+    },
+    {
+      "public_body_id": 1843,
+      "name": "University College Cork",
+      "disclosure_page_url": "https://www.ucc.ie/en/ocla/legal-infocomp/informationcompliance/freedom/publication/",
+      "page_hash": "sha256-24dfdd5fefaee72d5a7d5ee7411fc1e37888745bcf00a4a0d86a227041071e08",
+      "file_count": 12
+    },
+    {
+      "public_body_id": 1863,
+      "name": "Waterford and Wexford Education and Training Board",
+      "disclosure_page_url": "https://www.wwetb.ie/about/organisation/compliance/access-to-personal-and-non-personal-information/freedom-of-information-act-foi/model-publication-scheme/foi-disclosure-log/",
+      "page_hash": "sha256-02a89e0fd4d0cbb110f9235ebb10dfb4791681dc775d310a805dca1f050f8770",
+      "file_count": 5
+    },
+    {
+      "public_body_id": 1342,
+      "name": "Galway County Council",
+      "disclosure_page_url": "http://www.galway.ie/en/your-council/governance/freedom-information/disclosure-logs",
+      "page_hash": "sha256-cadec173596d63815fb61fddd729ea3e866b4441e4a49486684f05a355bb629f",
+      "file_count": 11
+    },
+    {
+      "public_body_id": 1594,
+      "name": "Office of Public Works",
+      "disclosure_page_url": "https://www.gov.ie/en/office-of-public-works/collections/foiaie-disclosure-log-and-other-information/",
       "page_hash": "sha256-e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "file_count": 0
     },
     {
-      "public_body_id": 1753,
-      "name": "Standards in Public Office Commission",
-      "disclosure_page_url": "https://www.sipo.ie/en/collection/b2be9-foi-disclosure-log",
-      "page_hash": "sha256-346dcdee3498b0c80144d45e87220da82443fe447afb2d226c700a6bcebb2280",
-      "file_count": 1
+      "public_body_id": 1205,
+      "name": "Department of Further and Higher Education, Research, Innovation and Science",
+      "disclosure_page_url": "https://www.gov.ie/en/department-of-further-and-higher-education-research-innovation-and-science/organisation-information/freedom-of-information-disclosure-logs/",
+      "page_hash": "sha256-e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "file_count": 0
     },
     {
-      "public_body_id": 1148,
-      "name": "Coimisiún na Meán",
-      "disclosure_page_url": "https://www.gov.ie/en/department-of-finance/organisation-information/foi-disclosure-log-and-information-routinely-published-by-the-department-of-finance/",
+      "public_body_id": 1622,
+      "name": "Parole Board",
+      "disclosure_page_url": "https://www.gov.ie/en/parole-board/organisation-information/parole-board-freedom-of-information-publication-scheme/",
+      "page_hash": "sha256-e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "file_count": 0
+    },
+    {
+      "public_body_id": 1397,
+      "name": "Heritage Council",
+      "disclosure_page_url": "https://www.heritagecouncil.ie/about/corporate-documents",
+      "page_hash": "sha256-7ed03b7107dc774007de2ed9fdb46e14312a06b87b25a19b11abd487ef9ef6a4",
+      "file_count": 18
+    },
+    {
+      "public_body_id": 1595,
+      "name": "Office of the Attorney General",
+      "disclosure_page_url": "https://www.gov.ie/en/office-of-the-attorney-general/organisation-information/freedom-of-information-foi-publication-scheme/",
+      "page_hash": "sha256-e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "file_count": 0
+    },
+    {
+      "public_body_id": 1845,
+      "name": "University of Limerick",
+      "disclosure_page_url": "https://www.ul.ie/corporatesecretary/other-routinely-published-material-foi-disclosure-log",
+      "page_hash": "sha256-c32e06165ac44c2d92980b919d7375dd4245e66e1b4c31764465db121214b039",
+      "file_count": 3
+    },
+    {
+      "public_body_id": 1085,
+      "name": "Carlow County Council",
+      "disclosure_page_url": "https://carlow.ie/governance-and-administration/statutory-access-information/freedom-information-disclosure-log",
+      "page_hash": "sha256-e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "file_count": 0
+    },
+    {
+      "public_body_id": 1004,
+      "name": "Adoption Authority of Ireland (AAI)",
+      "disclosure_page_url": "https://aai.gov.ie/en/publications?category=64",
+      "page_hash": "sha256-e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "file_count": 0
+    },
+    {
+      "public_body_id": 1263,
+      "name": "Environmental Protection Agency  (EPA)",
+      "disclosure_page_url": "https://www.epa.ie/who-we-are/access-to-information/freedom-of-information-publication-scheme/foi-disclosure-log/",
+      "page_hash": "sha256-268dc1c9f5aa9a49f53ab6f6580355e897c13d3bbfea03bd2c542a6bd5223718",
+      "file_count": 5
+    },
+    {
+      "public_body_id": 1772,
+      "name": "Tallaght University Hospital",
+      "disclosure_page_url": "https://www.tuh.ie/Departments/Model-Publication-scheme/",
+      "page_hash": "sha256-55e4a53b170edfe4272e5a92ba4078d13a99be7933ea6d7d689689ea4c6966b5",
+      "file_count": 4
+    },
+    {
+      "public_body_id": 1417,
+      "name": "Inland Fisheries Ireland",
+      "disclosure_page_url": "https://www.fisheriesireland.ie/publications/categories/corporate-264",
+      "page_hash": "sha256-e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "file_count": 0
+    },
+    {
+      "public_body_id": 1736,
+      "name": "South Infirmary Victoria University Hospital",
+      "disclosure_page_url": "https://www.sivuh.ie/patientsvisitors/modelpublicationscheme/informationsoughtroutinelyandmiscellaneous.html",
+      "page_hash": "sha256-e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "file_count": 0
+    },
+    {
+      "public_body_id": 1068,
+      "name": "Brothers of Charity Services Ireland",
+      "disclosure_page_url": "https://corlann.ie/freedom-of-information/",
+      "page_hash": "sha256-e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "file_count": 0
+    },
+    {
+      "public_body_id": 1106,
+      "name": "Central Statistics Office",
+      "disclosure_page_url": "https://www.cso.ie/en/freedomofinformation/csofoimodelpublicationscheme/foidisclosurelogandotherinformationtobepublishedroutinely/foidisclosurelog/",
+      "page_hash": "sha256-c43f82e37d73e449443c86d8512aef2e881b7a0d9184280dcf263687ed20c79a",
+      "file_count": 0
+    },
+    {
+      "public_body_id": 1275,
+      "name": "ESB Networks DAC",
+      "disclosure_page_url": "https://www.esbnetworks.ie/about-us/company/disclosure-log",
+      "page_hash": "sha256-7947f97b99b600c80ce5e974ed1076a0fcb924fa625253c4ba5993d6b7f2b2a6",
+      "file_count": 0
+    },
+    {
+      "public_body_id": 1688,
+      "name": "Sea-Fisheries Protection Authority (SFPA)",
+      "disclosure_page_url": "https://www.sfpa.ie/What-We-Do/Corporate-Affairs/Customer-Service/Freedom-of-Information",
       "page_hash": "sha256-e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "file_count": 0
     }

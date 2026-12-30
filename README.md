@@ -34,8 +34,8 @@ Start at [`public/README.md`](public/README.md) — the data hub, with one entry
 | Dataset | Version | Records | Docs |
 |---------|---------|---------|------|
 | Public Bodies | v2.1.0 | 883 | [`public/latest/public-bodies/README.md`](public/latest/public-bodies/README.md) |
-| FOI Disclosures | v1.1.0 | 76,691 | [`public/latest/foi-disclosures/README.md`](public/latest/foi-disclosures/README.md) |
-| FOI Request Files | v1.2.0 | 2,173 | [`public/latest/foi-request-files/README.md`](public/latest/foi-request-files/README.md) |
+| FOI Disclosures | v1.2.0 | 90,985 | [`public/latest/foi-disclosures/README.md`](public/latest/foi-disclosures/README.md) |
+| FOI Request Files | v1.3.0 | 2,733 | [`public/latest/foi-request-files/README.md`](public/latest/foi-request-files/README.md) |
 | Who Does What | v1.0.0 | 27 | [`public/latest/who-does-what/README.md`](public/latest/who-does-what/README.md) |
 | Transport Policies | v1.0.0 | 32 | [`public/latest/transport-policies/README.md`](public/latest/transport-policies/README.md) |
 | data.gov.ie Links | v1.0.0 | 137 | [`public/latest/data-gov-ie-links/README.md`](public/latest/data-gov-ie-links/README.md) |

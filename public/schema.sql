@@ -64,7 +64,8 @@ CREATE TABLE IF NOT EXISTS foi_disclosures (
   decision_status     TEXT,
   review_status       TEXT,
   related_request     TEXT,
-  request_description TEXT
+  request_description TEXT,
+  log_period          TEXT
 );
 
 CREATE TABLE IF NOT EXISTS topics (
