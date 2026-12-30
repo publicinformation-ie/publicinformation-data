@@ -1,171 +1,35 @@
 {
-  "logs": {
-    "http://www.tusla.ie/uploads/content/2021_FOI_Disclosures_Log.pdf": {
-      "public_body_id": 1112,
-      "reason": "PDF text was read about one line low, so descriptions hold the previous request's text or lack their own ending. Withheld until the log is read again and checked. Delete this entry to publish the descriptions again."
-    },
-    "http://www.tusla.ie/uploads/content/2022_FOI_Disclosures_Log.pdf": {
-      "public_body_id": 1112,
-      "reason": "PDF text was read about one line low, so descriptions hold the previous request's text or lack their own ending. Withheld until the log is read again and checked. Delete this entry to publish the descriptions again."
-    },
-    "https://www.tusla.ie/uploads/content/2023_FOI_Disclosures_Log.pdf": {
-      "public_body_id": 1112,
-      "reason": "PDF text was read about one line low, so descriptions hold the previous request's text or lack their own ending. Withheld until the log is read again and checked. Delete this entry to publish the descriptions again."
-    }
-  },
+  "logs": {},
   "rows": {
-    "15f7e638b26e": {
+    "54f345091edd": {
       "fields": [
-        "decision_status",
-        "requester_type"
+        "request_description"
       ],
-      "reason": "The row joins two requests of the log, which give different values."
+      "reason": "Owner ruling, 2026-12-30: the description gives a requester's own history in enough detail that it may identify them."
     },
-    "34d065a1d63b": {
-      "fields": [
-        "decision_status",
-        "requester_type"
-      ],
-      "reason": "The row joins two requests of the log, which give different values."
-    },
-    "465504a422f4": {
-      "fields": [
-        "decision_status",
-        "requester_type"
-      ],
-      "reason": "The row joins two requests of the log, which give different values."
-    },
-    "58bd5b9928d5": {
-      "fields": [
-        "decision_status",
-        "requester_type"
-      ],
-      "reason": "The row joins two requests of the log, which give different values."
-    },
-    "6431cc990a70": {
-      "fields": [
-        "decision_status",
-        "requester_type"
-      ],
-      "reason": "The row joins two requests of the log, which give different values."
-    },
-    "327a7a27200f": {
-      "fields": [
-        "decision_status",
-        "requester_type"
-      ],
-      "reason": "The row joins two requests of the log, which give different values."
-    },
-    "395ba26d9640": {
-      "fields": [
-        "decision_status",
-        "requester_type"
-      ],
-      "reason": "The row joins two requests of the log, which give different values."
-    },
-    "563a10015474": {
-      "fields": [
-        "decision_status",
-        "requester_type"
-      ],
-      "reason": "The row joins two requests of the log, which give different values."
-    },
-    "946b92066584": {
-      "fields": [
-        "decision_status",
-        "requester_type"
-      ],
-      "reason": "The row joins two requests of the log, which give different values."
-    },
-    "7f8974bffc3e": {
-      "fields": [
-        "requester_type"
-      ],
-      "reason": "The row joins two requests of the log, so the value holds both."
-    },
-    "3cd016e319ef": {
-      "fields": [
-        "requester_type"
-      ],
-      "reason": "The row joins two requests of the log, so the value holds both."
-    },
-    "d5a8e5c60ac7": {
-      "fields": [
-        "requester_type"
-      ],
-      "reason": "The row joins two requests of the log, so the value holds both."
-    },
-    "fcfde90ce0ee": {
-      "fields": [
-        "requester_type"
-      ],
-      "reason": "The row joins two requests of the log, so the value holds both."
-    },
-    "003773276feb": {
-      "fields": [
-        "requester_type"
-      ],
-      "reason": "The row joins two requests of the log, so the value holds both."
-    },
-    "7bb3203f3b00": {
-      "fields": [
-        "requester_type"
-      ],
-      "reason": "The row joins two requests of the log, so the value holds both."
-    },
-    "573ddb5ab649": {
-      "fields": [
-        "requester_type"
-      ],
-      "reason": "Holds words from another cell; the log gives a different value."
-    },
-    "5917d61df500": {
-      "fields": [
-        "requester_type"
-      ],
-      "reason": "Holds words from another cell; the log gives a different value."
-    },
-    "f3e0b0f7b6ec": {
-      "fields": [
-        "requester_type"
-      ],
-      "reason": "Holds words from another cell; the log gives a different value."
-    },
-    "186bbaee20b3": {
-      "fields": [
-        "requester_type"
-      ],
-      "reason": "Holds words from another cell; the log gives a different value."
-    },
-    "3eeb88a0a48b": {
-      "fields": [
-        "requester_type"
-      ],
-      "reason": "Holds words from another cell; the log gives a different value."
-    },
-    "a1214db500e9": {
-      "fields": [
-        "requester_type"
-      ],
-      "reason": "Holds words from another cell; the log gives a different value."
-    },
-    "c8a094e502f9": {
-      "fields": [
-        "requester_type"
-      ],
-      "reason": "Holds words from another cell; the log gives a different value."
-    },
-    "d1da9060c807": {
+    "1c111286117d": {
       "fields": [
         "decision_status"
       ],
-      "reason": "The log gives a different decision."
+      "reason": "The log says \"Not accepted as transfer\", which is read as \"Transferred\"."
     },
-    "fb4f67d27324": {
+    "db0c9aecb5c0": {
       "fields": [
-        "decision_status"
+        "request_description"
       ],
-      "reason": "Holds words from another cell; the log gives a different value."
+      "reason": "Owner ruling, 2026-12-30."
+    },
+    "47e6a3836aa4": {
+      "fields": [
+        "request_description"
+      ],
+      "reason": "Owner ruling, 2026-12-30."
+    },
+    "528aa536aad6": {
+      "fields": [
+        "request_description"
+      ],
+      "reason": "Owner ruling, 2026-12-30."
     }
   }
 }

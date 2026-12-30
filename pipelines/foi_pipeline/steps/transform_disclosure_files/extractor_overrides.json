@@ -470,5 +470,29 @@
     ],
     "reason": "Unruled table: the table finders merge the reference and date, the date and access regime, and the two decision columns. Checked against the page (2026-12-30)."
   },"https://www.rsa.ie/docs/default-source/about/freedom-of-information/2025/4th-quarter-2025-for-publication.pdf?sfvrsn=e89bdff2_1": {"extractor": "positioned_rows", "headers": ["Date of Request", "Reference Number", "Requester Category", "Material Requested", "Decision"], "positions": "borders", "reference": "FOI-20\\d\\d[-/]\\d+", "reference_column": 1, "rows": "starts", "pages": [2, 7], "header_height": 30, "starts": {"2": [99, 191, 258, 337, 417], "3": [99, 145, 184, 242, 281, 320, 414], "4": [114, 273, 322, 365, 415], "5": [150, 243, 324, 440], "6": [113, 171, 249, 299, 327, 411, 449], "7": [132, 185, 243, 383]}, "reason": "Automatic extractors merge several requests into one row. The rows were marked by hand against the page (checked 2026-12-30)."}, "https://www.rsa.ie/docs/default-source/about/freedom-of-information/2025/3rd-quarter-2025-for-publication.pdf?sfvrsn=646fba21_1": {"extractor": "positioned_rows", "headers": ["Date of Request", "Reference Number", "Requester Category", "Material Requested", "Decision"], "positions": "borders", "reference": "FOI-20\\d\\d[-/]\\d+", "reference_column": 1, "rows": "starts", "pages": [2, 6], "header_height": 30, "starts": {"2": [124, 159, 211, 249, 319, 435, 482], "3": [126, 238, 285, 332, 375], "4": [128, 166, 235, 250, 277, 323], "5": [163, 204, 246, 298, 345, 380, 437, 495], "6": [158, 225, 344, 410]}, "reason": "Automatic extractors merge several requests into one row. The rows were marked by hand against the page (checked 2026-12-30)."},
-  "https://www.fisheriesireland.ie/sites/default/files/2024-05/ifi-foi-disclosure-log_q1-q4-2022.pdf": {"extractor": "camelot_lattice", "reason": "The automatic choice runs words together in 47 of 66 requests; camelot lattice reads the same requests with their spaces (checked 2026-12-30)."}
+  "https://www.fisheriesireland.ie/sites/default/files/2024-05/ifi-foi-disclosure-log_q1-q4-2022.pdf": {"extractor": "camelot_lattice", "reason": "The automatic choice runs words together in 47 of 66 requests; camelot lattice reads the same requests with their spaces (checked 2026-12-30)."},
+  "http://www.tusla.ie/uploads/content/2021_FOI_Disclosures_Log.pdf": {
+    "extractor": "pymupdf",
+    "reason": "pdfplumber places the characters of this file about one line below where they are drawn, which moves the last line of a cell into the next request. PyMuPDF find_tables reads the four columns where the page shows them (checked 2026-12-30)."
+  },
+  "https://www.tusla.ie/uploads/content/2021_FOI_Disclosures_Log.pdf": {
+    "extractor": "pymupdf",
+    "reason": "pdfplumber places the characters of this file about one line below where they are drawn, which moves the last line of a cell into the next request. PyMuPDF find_tables reads the four columns where the page shows them (checked 2026-12-30)."
+  },
+  "http://www.tusla.ie/uploads/content/2022_FOI_Disclosures_Log.pdf": {
+    "extractor": "pymupdf",
+    "reason": "pdfplumber places the characters of this file about one line below where they are drawn, which moves the last line of a cell into the next request. PyMuPDF find_tables reads the four columns where the page shows them (checked 2026-12-30)."
+  },
+  "https://www.tusla.ie/uploads/content/2022_FOI_Disclosures_Log.pdf": {
+    "extractor": "pymupdf",
+    "reason": "pdfplumber places the characters of this file about one line below where they are drawn, which moves the last line of a cell into the next request. PyMuPDF find_tables reads the four columns where the page shows them (checked 2026-12-30)."
+  },
+  "http://www.tusla.ie/uploads/content/2023_FOI_Disclosures_Log.pdf": {
+    "extractor": "pymupdf",
+    "reason": "pdfplumber places the characters of this file about one line below where they are drawn, which moves the last line of a cell into the next request. PyMuPDF find_tables reads the four columns where the page shows them (checked 2026-12-30)."
+  },
+  "https://www.tusla.ie/uploads/content/2023_FOI_Disclosures_Log.pdf": {
+    "extractor": "pymupdf",
+    "reason": "pdfplumber places the characters of this file about one line below where they are drawn, which moves the last line of a cell into the next request. PyMuPDF find_tables reads the four columns where the page shows them (checked 2026-12-30)."
+  }
 }
