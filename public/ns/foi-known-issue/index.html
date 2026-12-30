@@ -18,8 +18,8 @@
 </head>
 <body>
 <h1>FOI known-issue type</h1>
-<p class="lead">The `issue_type` values in the `known_issues` entries of published FOI disclosure rows. Each entry is an extraction-confidence signal recorded where the pipeline could not map a cell to a canonical value or date; an empty list means none were flagged, not that the row is verified. The published schema declares `known_issues` as strings while the per-body files hold {field, issue_type, raw_value} objects; that mismatch is documented in the bindings and is not fixed here.</p>
-<p>Version 1.2.0 (active); steward: PublicInformation.ie; 6 terms. Every term has the URI <code>https://data.publicinformation.ie/ns/foi-known-issue#&lt;notation&gt;</code>.</p>
+<p class="lead">The `issue_type` values in the `known_issues` entries of published FOI disclosure rows. Each entry is an extraction-confidence signal recorded where the pipeline could not map a cell to a canonical value or date, or where a wrongly read value is withheld; an empty list means none were flagged, not that the row is verified. The published schema declares `known_issues` as strings while the per-body files hold {field, issue_type, raw_value} objects; that mismatch is documented in the bindings and is not fixed here.</p>
+<p>Version 1.3.0 (active); steward: PublicInformation.ie; 7 terms. Every term has the URI <code>https://data.publicinformation.ie/ns/foi-known-issue#&lt;notation&gt;</code>.</p>
 <h2>Downloads</h2>
 <ul>
   <li><a href="../../vocabularies/foi-known-issue.json">JSON</a></li>
@@ -50,6 +50,12 @@
 <h3>Corrected decision status <code>CorrectedDecisionStatus</code></h3>
 <p>The pipeline&#x27;s status map read the decision cell wrongly, so `decision_status` was set by hand after a check against the source document; the source&#x27;s own wording is kept in the entry&#x27;s raw_value.</p>
 <p><strong>Scope:</strong> Occurs on the field decision_status.</p>
+<p><strong>Status:</strong> active</p>
+</section>
+<section class="concept" id="ValueWithheld">
+<h3>Value withheld <code>ValueWithheld</code></h3>
+<p>The value published earlier was read wrongly from the source log and is withheld until it is corrected: `request_description` holds a fixed notice instead of the text, other fields are blank, and the entry has no raw_value.</p>
+<p><strong>Scope:</strong> Occurs on the fields request_description, requester_type and decision_status.</p>
 <p><strong>Status:</strong> active</p>
 </section>
 <section class="concept" id="UnparseableDate">

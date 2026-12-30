@@ -69,3 +69,7 @@ All step `output.json` files (read directly from sibling step directories, not v
 ## Output
 
 `output.json` — `{ metadata, public_bodies: [...] }`. Each body includes its full `status` object with results from every completed step.
+
+## Withheld values
+
+`withheld.json` lists values that were read wrongly from a disclosure log. `logs` replaces every description of a log with a fixed notice; `rows` empties named fields of one `row_id`. `src/lib/foi_withheld.py` applies it when the per-body files are written and before topics are matched, so a rerun does not publish the values again. Each published row names the field in `known_issues` (`ValueWithheld`), and this step logs the entries to `errors.json`. To publish a value again, fix how the log is read and delete its entry.

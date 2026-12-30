@@ -4,6 +4,17 @@ All notable changes to the Public Bodies dataset will be documented in this file
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
+## [foi-disclosures 1.2.0] - 2026-12-30 (Tusla 2021 to 2023 descriptions withheld)
+
+Content change. `owl:versionInfo` stays 1.2.0: no schema change. No requests are added or removed, and every `id` is unchanged.
+
+### Removed
+- The descriptions of all 336 requests in the Child and Family Agency (Tusla) disclosure logs for 2021, 2022 and 2023. **They were wrong: if you used or copied any of them, do not rely on them.** We read text from these logs about one line out of place, so a description could begin with the end of the request before it, or lack its own ending. Each now reads "Description withheld while we correct an error in how it was read from the log. See the source log.", and `known_issues` names `request_description`.
+- The decision or requester type of 24 of these requests, where the log shows a different value. They are now empty and named in `known_issues`.
+- Known faults still published in these logs: 15 rows join two requests and carry both references, and 6 requests are missing. Check the source log before relying on any of these records.
+- These requests no longer appear in `topics.json`.
+- Releases already published at `releases.publicinformation.ie` cannot be changed and may still hold the wrong values.
+
 ## [foi-request-files 1.3.0] - 2026-12-30 (logs downloaded by hand)
 
 Content change. `owl:versionInfo` stays 1.3.0: no schema change. 2,733 -> 2,828 files.
