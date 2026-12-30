@@ -12,6 +12,24 @@
         "decision_status"
       ],
       "reason": "The log says \"Not accepted as transfer\", which is read as \"Transferred\"."
+    },
+    "db0c9aecb5c0": {
+      "fields": [
+        "request_description"
+      ],
+      "reason": "Owner ruling, 2026-12-30."
+    },
+    "47e6a3836aa4": {
+      "fields": [
+        "request_description"
+      ],
+      "reason": "Owner ruling, 2026-12-30."
+    },
+    "528aa536aad6": {
+      "fields": [
+        "request_description"
+      ],
+      "reason": "Owner ruling, 2026-12-30."
     }
   }
 }

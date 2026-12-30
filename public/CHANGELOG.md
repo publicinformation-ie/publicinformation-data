@@ -20,7 +20,7 @@ Content change. `owl:versionInfo` stays 1.2.0: no schema change. 93,495 -> 93,51
 - 21 requests from these logs that were missing or joined to another request. Each has a new `id`.
 
 ### Withheld
-- The description of one request (CU2023047), because it may hold personal details.
+- The descriptions of four requests (CU2023047, CU2023073, CU2023076 and FOI-0106-2021), by the dataset owner's decision.
 - The decision of one request (FOI-0075-2021): the log says "Not accepted as transfer".
 
 ## [foi-disclosures 1.2.0] - 2026-12-30 (Tusla 2021 to 2023 descriptions withheld)
