@@ -289,5 +289,186 @@
   "https://assets.gov.ie/static/documents/foi-disclosure-log-q1-2022-564d115c-6d2c-4813-ae19-1964b5a38ac8.pdf": {"extractor": "shaded_rows", "headers": ["Case ID", "Requestor Type", "Request", "FOI Decision"], "reference": "\\d\\d-\\d{3,4}", "reason": "Rows are marked only by cell shading; other extractors read each wrapped line as a row."},
   "https://assets.gov.ie/static/documents/foi-disclosure-log-q2-2022-245d0f3c-62bf-4c3c-844e-e3d180c811b3.pdf": {"extractor": "shaded_rows", "headers": ["Case ID", "Requestor Type", "Request", "FOI Decision"], "reference": "\\d\\d-\\d{3,4}", "reason": "Rows are marked only by cell shading; other extractors read each wrapped line as a row."},
   "https://assets.gov.ie/static/documents/a244ccfb/2026Q1_DisclosureLog.pdf": {"extractor": "header_position", "headers": ["Request Assignment ID", "Date Received", "Category", "Request Type", "Decision Date", "Decision Made", "Summary"], "positions": [89, 225, 330, 467, 548, 634, 743], "titles": ["- Disclosure Log Report", "Last Updated: 25/08/2026 23:26:40"], "reason": "The table finders put the first line of a description into the decision cell when the decision is one long line (checked 2026-12-30)."},
-  "https://assets.gov.ie/static/documents/9e285455/2026Q2_DisclosureLog.pdf": {"extractor": "header_position", "headers": ["Request Assignment ID", "Date Received", "Category", "Request Type", "Decision Date", "Decision Made", "Summary"], "positions": [89, 225, 330, 467, 548, 634, 743], "titles": ["- Disclosure Log Report", "Last Updated: 25/08/2026 23:26:40"], "reason": "The table finders put the first line of a description into the decision cell when the decision is one long line (checked 2026-12-30)."}
+  "https://assets.gov.ie/static/documents/9e285455/2026Q2_DisclosureLog.pdf": {"extractor": "header_position", "headers": ["Request Assignment ID", "Date Received", "Category", "Request Type", "Decision Date", "Decision Made", "Summary"], "positions": [89, 225, 330, 467, 548, 634, 743], "titles": ["- Disclosure Log Report", "Last Updated: 25/08/2026 23:26:40"], "reason": "The table finders put the first line of a description into the decision cell when the decision is one long line (checked 2026-12-30)."},
+  "https://cms.mater.ie/documents/409/FOI_Disclosure_Log_2025.pdf": {
+    "extractor": "positioned_rows",
+    "reason": "No column borders, and cells are bottom-aligned: each rule closes one request. Columns cut by position; the unmapped ligature glyphs put back from the words they sit in. Counts checked against pdftotext (2026-12-30).",
+    "headers": [
+      "ID",
+      "Date Received",
+      "Type of Requester",
+      "Description",
+      "Decision",
+      "Closed date"
+    ],
+    "positions": [
+      54,
+      74,
+      130,
+      214,
+      621,
+      735
+    ],
+    "reference": "\\d{3,5}",
+    "rows": "rules",
+    "ligatures": {
+      "332": "ft",
+      "414": "tf",
+      "415": "ti",
+      "425": "tt",
+      "427": "tti"
+    }
+  },
+  "https://cms.mater.ie/documents/408/FOI_Disclosure_Log_2024.pdf": {
+    "extractor": "positioned_rows",
+    "reason": "No column borders, and cells are bottom-aligned: each rule closes one request. Columns cut by position; the unmapped ligature glyphs put back from the words they sit in. Counts checked against pdftotext (2026-12-30).",
+    "headers": [
+      "ID",
+      "Date Received",
+      "Type of Requester",
+      "Description",
+      "Decision",
+      "Closed date"
+    ],
+    "positions": [
+      54,
+      70,
+      123,
+      201,
+      645,
+      751
+    ],
+    "reference": "\\d{3,5}",
+    "rows": "rules",
+    "ligatures": {
+      "332": "ft",
+      "414": "tf",
+      "415": "ti",
+      "425": "tt",
+      "427": "tti"
+    }
+  },
+  "https://cms.mater.ie/documents/407/FOI_Disclosure_Log_2023_JlfWXeQ.pdf": {
+    "extractor": "positioned_rows",
+    "reason": "No column borders, and cells are bottom-aligned: each rule closes one request. Columns cut by position; the unmapped ligature glyphs put back from the words they sit in. Counts checked against pdftotext (2026-12-30).",
+    "headers": [
+      "ID",
+      "Date Received",
+      "Type of Requester",
+      "Description",
+      "Decision",
+      "Closed date"
+    ],
+    "positions": [
+      54,
+      72,
+      128,
+      212,
+      622,
+      736
+    ],
+    "reference": "\\d{3,5}",
+    "rows": "rules",
+    "ligatures": {
+      "332": "ft",
+      "414": "tf",
+      "415": "ti",
+      "425": "tt",
+      "427": "tti"
+    }
+  },
+  "https://cms.mater.ie/documents/402/FOI_Disclosure_Log_2022.pdf": {
+    "extractor": "positioned_rows",
+    "reason": "No column borders, and cells are bottom-aligned: each rule closes one request. Columns cut by position; the unmapped ligature glyphs put back from the words they sit in. Counts checked against pdftotext (2026-12-30).",
+    "headers": [
+      "ID",
+      "Date Received",
+      "Type of Requester",
+      "Description",
+      "Decision",
+      "Closed date"
+    ],
+    "positions": [
+      54,
+      72,
+      130,
+      214,
+      618,
+      742
+    ],
+    "reference": "\\d{3,5}",
+    "rows": "rules",
+    "ligatures": {
+      "332": "ft",
+      "414": "tf",
+      "415": "ti",
+      "425": "tt",
+      "427": "tti"
+    }
+  },
+  "https://sunbeam.ie/wp-content/uploads/2025/04/FOI-Details.pdf": {
+    "extractor": "positioned_rows",
+    "reason": "Unruled table with shaded rows that the table finders split into lines. Columns cut by position; each request starts at its reference. Checked against the pages (2026-12-30).",
+    "headers": [
+      "Ref. No.",
+      "Request Date",
+      "Category",
+      "Description of Request",
+      "Decision Made",
+      "Refused Section",
+      "Date of Release / Decision",
+      "Appeal/ Review"
+    ],
+    "positions": [
+      15,
+      118,
+      194,
+      275,
+      527,
+      613,
+      696,
+      780
+    ],
+    "reference": "(FOI-\\d{2}[A-Za-z]{3}\\d{4}-?[A-Za-z0-9]+|\\d\\d\\.\\d\\d\\.\\d{4}-FOI-[A-Za-z]+)",
+    "rows": "references",
+    "header_height": 22,
+    "footer": "Last Updated:.*"
+  },
+  "https://www.seai.ie/sites/default/files/about/corporate-governance/foi-publication-scheme/Information-Request-Disclosure-Log-2023.pdf": {
+    "extractor": "camelot_stream",
+    "positions": [
+      84,
+      128,
+      190,
+      297,
+      680,
+      728
+    ],
+    "reason": "Unruled table: the table finders merge the reference and date, the date and access regime, and the two decision columns. Checked against the page (2026-12-30)."
+  },
+  "https://www.seai.ie/sites/default/files/about/corporate-governance/foi-publication-scheme/AIE_FOI-request-log-2022.pdf": {
+    "extractor": "camelot_stream",
+    "positions": [
+      106,
+      148,
+      198,
+      292,
+      618,
+      660
+    ],
+    "reason": "Unruled table: the table finders merge the reference and date, the date and access regime, and the two decision columns. Checked against the page (2026-12-30)."
+  },
+  "https://www.seai.ie/sites/default/files/about/corporate-governance/foi-publication-scheme/AIE_FOI-request-log-2021.pdf": {
+    "extractor": "camelot_stream",
+    "positions": [
+      104,
+      145,
+      193,
+      284,
+      592,
+      634
+    ],
+    "reason": "Unruled table: the table finders merge the reference and date, the date and access regime, and the two decision columns. Checked against the page (2026-12-30)."
+  },"https://www.rsa.ie/docs/default-source/about/freedom-of-information/2025/4th-quarter-2025-for-publication.pdf?sfvrsn=e89bdff2_1": {"extractor": "positioned_rows", "headers": ["Date of Request", "Reference Number", "Requester Category", "Material Requested", "Decision"], "positions": "borders", "reference": "FOI-20\\d\\d[-/]\\d+", "reference_column": 1, "rows": "starts", "pages": [2, 7], "header_height": 30, "starts": {"2": [99, 191, 258, 337, 417], "3": [99, 145, 184, 242, 281, 320, 414], "4": [114, 273, 322, 365, 415], "5": [150, 243, 324, 440], "6": [113, 171, 249, 299, 327, 411, 449], "7": [132, 185, 243, 383]}, "reason": "Automatic extractors merge several requests into one row. The rows were marked by hand against the page (checked 2026-12-30)."}, "https://www.rsa.ie/docs/default-source/about/freedom-of-information/2025/3rd-quarter-2025-for-publication.pdf?sfvrsn=646fba21_1": {"extractor": "positioned_rows", "headers": ["Date of Request", "Reference Number", "Requester Category", "Material Requested", "Decision"], "positions": "borders", "reference": "FOI-20\\d\\d[-/]\\d+", "reference_column": 1, "rows": "starts", "pages": [2, 6], "header_height": 30, "starts": {"2": [124, 159, 211, 249, 319, 435, 482], "3": [126, 238, 285, 332, 375], "4": [128, 166, 235, 250, 277, 323], "5": [163, 204, 246, 298, 345, 380, 437, 495], "6": [158, 225, 344, 410]}, "reason": "Automatic extractors merge several requests into one row. The rows were marked by hand against the page (checked 2026-12-30)."},
+  "https://www.fisheriesireland.ie/sites/default/files/2024-05/ifi-foi-disclosure-log_q1-q4-2022.pdf": {"extractor": "camelot_lattice", "reason": "The automatic choice runs words together in 47 of 66 requests; camelot lattice reads the same requests with their spaces (checked 2026-12-30)."}
 }

@@ -1571,5 +1571,250 @@
     "reason": "The headings are split over three rows. The offset keeps the ids of the published requests (checked 2026-12-29)."
   },
   "https://assets.ombudsman.ie/media/285500/13f8b82e-c1cf-421d-83b9-2a5221e11f80.xlsx": {"action": "replace", "reason": "The reference and date headings are not in the synonym list. The last column is added by transform (sheet_overrides.json).", "headers": ["Reference Number", "Date Received", "Category of Applicant", "Summary of the Information/Records Requested", "Decision Date", "Summary of Decision", "__sheet_log_period"]},
-  "https://tus.ie/app/uploads/ProfessionalServices/FOI/Combined-Disclosure-Logs-by-year-from-2021.xlsx": {"action": "replace", "reason": "The reference, date and decision headings are not in the synonym list. 'Summary of the Decision' holds the outcome on the 2021 sheet; sheet_overrides.json puts the outcome of later years under it.", "headers": ["Reference Number", "Date Received", "Category of Applicant", "Summary of the Information/Records Requested", "Decision Date", "Decision", ""]}
+  "https://tus.ie/app/uploads/ProfessionalServices/FOI/Combined-Disclosure-Logs-by-year-from-2021.xlsx": {"action": "replace", "reason": "The reference, date and decision headings are not in the synonym list. 'Summary of the Decision' holds the outcome on the 2021 sheet; sheet_overrides.json puts the outcome of later years under it.", "headers": ["Reference Number", "Date Received", "Category of Applicant", "Summary of the Information/Records Requested", "Decision Date", "Decision", ""]},
+  "https://www.fisheriesireland.ie/sites/default/files/2025-01/ifi-foi-disclosure-log-q1-q4-2024.pdf": {
+    "action": "replace",
+    "reason": "'FOI Ref No' is the reference and 'Applicant' holds the requester category only (checked 2026-12-30).",
+    "headers": [
+      "Reference Number",
+      "Date Request Received",
+      "Subject of Request",
+      "Requester Type",
+      "Decision",
+      "Date Released"
+    ]
+  },
+  "https://www.fisheriesireland.ie/sites/default/files/2024-05/ifi-foi-disclosure-log_q1-q4-2023.pdf": {
+    "action": "replace",
+    "reason": "'FOI Ref No' is the reference and 'Applicant' holds the requester category only (checked 2026-12-30).",
+    "headers": [
+      "Reference Number",
+      "Date Request Received",
+      "Subject of Request",
+      "Requester Type",
+      "Decision",
+      "Date Released"
+    ]
+  },
+  "https://www.fisheriesireland.ie/sites/default/files/2024-05/ifi-foi-disclosure-log_q1-q4-2022.pdf": {
+    "action": "replace",
+    "reason": "'FOI Ref No' is the reference and 'Applicant' holds the requester category only (checked 2026-12-30).",
+    "headers": [
+      "Reference Number",
+      "Date Request Received",
+      "Subject of Request",
+      "Requester Type",
+      "Decision",
+      "Date Released"
+    ]
+  },
+  "https://www.fisheriesireland.ie/sites/default/files/2023-01/ifi-foi-disclosure-log_q1-q4-2021.pdf": {
+    "action": "replace",
+    "reason": "'FOI Ref No' is the reference and 'Applicant' holds the requester category only (checked 2026-12-30).",
+    "headers": [
+      "Reference Number",
+      "Date Request Received",
+      "Subject of Request",
+      "Requester Type",
+      "Decision",
+      "Date Released"
+    ]
+  },
+  "https://www.fisheriesireland.ie/sites/default/files/migrated/docman/foi-disclosure-logs/IFI%20FOI%20Disclosure%20Log_Q1%20-%20Q4%202020.pdf": {
+    "action": "replace",
+    "reason": "'FOI Ref No' is the reference and 'Applicant' holds the requester category only (checked 2026-12-30).",
+    "headers": [
+      "Reference Number",
+      "Date Request Received",
+      "Subject of Request",
+      "Requester Type",
+      "Decision",
+      "Date Released"
+    ]
+  },
+  "https://www.fisheriesireland.ie/sites/default/files/migrated/docman/foi-disclosure-logs/IFI%20FOI%20Disclosure%20Log_Q1%20-%20Q4%202019.pdf": {
+    "action": "replace",
+    "reason": "'FOI Ref No' is the reference and 'Applicant' holds the requester category only (checked 2026-12-30).",
+    "headers": [
+      "Reference Number",
+      "Date Request Received",
+      "Subject of Request",
+      "Requester Type",
+      "Decision",
+      "Date Released"
+    ]
+  },
+  "https://www.fisheriesireland.ie/sites/default/files/migrated/docman/foi-disclosure-logs/IFI%20FOI%20Disclosure%20Log_Q1%20-%20Q4%202018.pdf": {
+    "action": "replace",
+    "reason": "'FOI Ref No' is the reference and 'Applicant' holds the requester category only (checked 2026-12-30).",
+    "headers": [
+      "Reference Number",
+      "Date Request Received",
+      "Subject of Request",
+      "Requester Type",
+      "Decision",
+      "Date Released"
+    ]
+  },
+  "https://www.fisheriesireland.ie/sites/default/files/migrated/docman/protected-disclosures/IFI%20FOI%20Disclosure%20Log_Q1%20-%20Q%204%202017.pdf": {
+    "action": "replace",
+    "reason": "'FOI Ref No' is the reference and 'Applicant' holds the requester category only (checked 2026-12-30).",
+    "headers": [
+      "Reference Number",
+      "Date Request Received",
+      "Subject of Request",
+      "Requester Type",
+      "Status"
+    ]
+  },
+  "https://www.fisheriesireland.ie/sites/default/files/migrated/docman/protected-disclosures/IFI%20FOI%20Disclosure%20Log_Q1%20-%20Q%204%202016.pdf": {
+    "action": "replace",
+    "reason": "'FOI Ref No' is the reference and 'Applicant' holds the requester category only (checked 2026-12-30).",
+    "headers": [
+      "Reference Number",
+      "Date Request Received",
+      "Subject of Request",
+      "Requester Type",
+      "Status"
+    ]
+  },
+  "https://www.seai.ie/sites/default/files/2025-05/Information-Disclosure-Log-2024.xlsx": {
+    "action": "replace",
+    "reason": "'Request Type' names the access regime (FOI, AIE or SAR), not the requester; 'Closed' is the date of the decision. Checked against the pages (2026-12-30).",
+    "headers": [
+      "Reference Number",
+      "Date Opened",
+      "Access Regime",
+      "Personal or Non-Personal",
+      "Subject Matter",
+      "Decision Date",
+      "Decision"
+    ]
+  },
+  "https://www.seai.ie/sites/default/files/about/corporate-governance/foi-publication-scheme/Information-Request-Disclosure-Log-2023.pdf": {
+    "action": "replace",
+    "reason": "'Request Type' names the access regime (FOI, AIE or SAR), not the requester; 'Closed' is the date of the decision. Checked against the pages (2026-12-30).",
+    "headers": [
+      "Reference Number",
+      "Date Opened",
+      "Access Regime",
+      "Personal or Non-Personal",
+      "Subject Matter",
+      "Decision Date",
+      "Decision"
+    ]
+  },
+  "https://www.seai.ie/sites/default/files/about/corporate-governance/foi-publication-scheme/AIE_FOI-request-log-2022.pdf": {
+    "action": "replace",
+    "reason": "'Request Type' names the access regime (FOI, AIE or SAR), not the requester; 'Closed' is the date of the decision. Checked against the pages (2026-12-30).",
+    "headers": [
+      "Reference Number",
+      "Date Opened",
+      "Access Regime",
+      "Personal or Non-Personal",
+      "Subject Matter",
+      "Decision Date",
+      "Decision"
+    ]
+  },
+  "https://www.seai.ie/sites/default/files/about/corporate-governance/foi-publication-scheme/AIE_FOI-request-log-2021.pdf": {
+    "action": "replace",
+    "reason": "'Request Type' names the access regime (FOI, AIE or SAR), not the requester; 'Closed' is the date of the decision. Checked against the pages (2026-12-30).",
+    "headers": [
+      "Reference Number",
+      "Date Opened",
+      "Access Regime",
+      "Personal or Non-Personal",
+      "Subject Matter",
+      "Decision Date",
+      "Decision"
+    ]
+  },
+  "https://www.seai.ie/sites/default/files/about/corporate-governance/foi-publication-scheme/Information-Request-Disclosures-Log-2020.pdf": {
+    "action": "replace",
+    "reason": "'Request Type' names the access regime (FOI, AIE or SAR), not the requester; 'Closed' is the date of the decision. Checked against the pages (2026-12-30).",
+    "headers": [
+      "Reference Number",
+      "Date Opened",
+      "Access Regime",
+      "Personal or Non-Personal",
+      "Subject Matter",
+      "Decision Date",
+      "Decision"
+    ]
+  },
+  "https://www.seai.ie/sites/default/files/about/corporate-governance/foi-publication-scheme/Information-Request-Disclosures-Log-2019.pdf": {
+    "action": "replace",
+    "reason": "'Request Type' names the access regime (FOI, AIE or SAR), not the requester; 'Closed' is the date of the decision. Checked against the pages (2026-12-30).",
+    "headers": [
+      "Reference Number",
+      "Date Opened",
+      "Access Regime",
+      "Personal or Non-Personal",
+      "Subject Matter",
+      "Decision Date",
+      "Decision"
+    ]
+  },
+  "https://www.seai.ie/sites/default/files/about/corporate-governance/foi-publication-scheme/Information-Request-Disclosures-Log-2018.pdf": {
+    "action": "replace",
+    "reason": "'Request Type' names the access regime (FOI, AIE or SAR), not the requester; 'Closed' is the date of the decision. Checked against the pages (2026-12-30).",
+    "headers": [
+      "Reference Number",
+      "Date Opened",
+      "Access Regime",
+      "Personal or Non-Personal",
+      "Subject Matter",
+      "Decision Date",
+      "Decision"
+    ]
+  },
+  "https://www.seai.ie/sites/default/files/about/corporate-governance/foi-publication-scheme/Information-Request-Disclosures-Log-2017.pdf": {
+    "action": "replace",
+    "reason": "'Request Type' names the access regime (FOI, AIE or SAR), not the requester; 'Closed' is the date of the decision. Checked against the pages (2026-12-30).",
+    "headers": [
+      "Reference Number",
+      "Date Opened",
+      "Access Regime",
+      "Personal or Non-Personal",
+      "Subject Matter",
+      "Decision Date",
+      "Decision"
+    ]
+  },
+  "https://www.seai.ie/sites/default/files/about/corporate-governance/foi-publication-scheme/Information-Request-Disclosures-Log-2016.pdf": {
+    "action": "replace",
+    "reason": "'Request Type' names the access regime (FOI, AIE or SAR), not the requester; 'Closed' is the date of the decision. Checked against the pages (2026-12-30).",
+    "headers": [
+      "Reference Number",
+      "Date Opened",
+      "Access Regime",
+      "Personal or Non-Personal",
+      "Subject Matter",
+      "Decision Date",
+      "Decision"
+    ]
+  },
+  "https://vci.ie/wp-content/uploads/2026/03/VCI-FOI-Disclosures-February-2026.pdf": {
+    "action": "replace",
+    "reason": "Headings are letter-spaced or name the body. 'Applicant Details' holds the requester category only (checked 2026-12-30).",
+    "headers": [
+      "Date of Request",
+      "Reference Number",
+      "Request Description",
+      "Requester Type",
+      "Decision Date",
+      "Decision"
+    ]
+  },
+  "https://drive.google.com/uc?export=download&id=1HYaQ_v-UwuZwXUBxd8zCoUJ_Uw9wBbeQ": {
+    "action": "replace",
+    "reason": "The decision column has no printed heading (checked 2026-12-30).",
+    "headers": [
+      "Reference Number",
+      "Requester Category",
+      "Description",
+      "Decision"
+    ]
+  }
 }
