@@ -1,7 +1,7 @@
 {
   "metadata": {
     "step": "export_status",
-    "completed_at": "2026-12-30T13:54:38.000689+00:00"
+    "completed_at": "2026-12-30T17:44:17.446491+00:00"
   },
   "public_bodies": [
     {
@@ -834,7 +834,7 @@
           "status": "success"
         },
         "foi_requests": {
-          "valid": 946,
+          "valid": 967,
           "errors": 0,
           "status": "success"
         }
