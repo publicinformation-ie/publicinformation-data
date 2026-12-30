@@ -4,6 +4,22 @@ All notable changes to the Public Bodies dataset will be documented in this file
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
+## [foi-disclosures 1.2.0] - 2026-12-30 (logs downloaded by hand)
+
+Content change. `owl:versionInfo` stays 1.2.0: no schema change. 90,985 -> 93,495 requests; 194 -> 204 public bodies. 6,309 requests are from 2026, up from 6,143.
+
+### Added
+- 2,510 requests from 12 bodies whose sites block automated downloads: Donegal Education and Training Board, IDA Ireland, Inland Fisheries Ireland (2016 to 2024), Mater Misericordiae University Hospital, Mental Health Commission, Monaghan County Council (2025 and 2026), Road Safety Authority, South East Technological University, State Examinations Commission, Sunbeam House Services, Sustainable Energy Authority of Ireland and Veterinary Council of Ireland. The logs were downloaded by a person.
+- The Sustainable Energy Authority of Ireland logs also list some requests made under other access laws (for example environmental information). They are published as the log gives them.
+- South East Technological University logs for 2023 to 2025 mark the decision with a tick under a column heading; the heading is published as the decision. Its 2022 log gives only the month of each request, so those requests have `log_period` and no date.
+- The Sustainable Energy Authority of Ireland 2024 workbook holds day and month swapped in many date cells. They are corrected where only one reading is possible; five decision dates where both are possible are left empty.
+- A few dates the logs themselves have wrong (for example a decision before the request) are published as the log gives them.
+
+### Removed
+- An address in three Inland Fisheries Ireland requests where the log had blanked out a person's name. Each is now `[personal details removed]`.
+- The names of four private individuals in request descriptions. Each is now `[name removed]`.
+- A house address in one Monaghan County Council request and an Eircode in one Road Safety Authority request. Each is now `[personal details removed]`.
+
 ## [foi-disclosures 1.2.0] - 2026-12-30 (2026 logs, and logs missed in earlier years)
 
 Schema and content change. 76,691 -> 90,985 requests; 135 -> 194 public bodies. 6,143 requests are from 2026 (received or decided in 2026, or listed in a log for 2026), up from 4,300.

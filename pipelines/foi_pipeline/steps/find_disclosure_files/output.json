@@ -1,7 +1,7 @@
 {
   "metadata": {
     "step": "find_disclosure_files",
-    "completed_at": "2026-12-29T23:48:10.674931+00:00"
+    "completed_at": "2026-12-30T13:48:51.737045+00:00"
   },
   "results": [
     {
@@ -3323,14 +3323,6 @@
       "file_url": "https://www.screenireland.ie/images/uploads/general/FOI_Disclosure_Log_2025.xlsx",
       "file_type": "xlsx",
       "link_text": "FOI Disclosure Log 2025"
-    },
-    {
-      "public_body_id": 1229,
-      "name": "Donegal Education and Training Board",
-      "disclosure_page_url": "https://www.donegaletb.ie/donegal-etb/publications-resources/",
-      "file_url": "https://www.donegaletb.ie/wp-content/uploads/2025/07/Donegal-ETB-FET-Prospectus-2025-2026-English-Web-Accessible-Single-Pages.pdf",
-      "file_type": "pdf",
-      "link_text": ""
     },
     {
       "public_body_id": 1587,
@@ -15765,6 +15757,470 @@
       "link_text": "PDFThe Whole\n\t\t\t\t\t\tInstrument"
     },
     {
+      "public_body_id": 1014,
+      "name": "An Garda Síochána",
+      "disclosure_page_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/",
+      "file_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/finance-general/finance-general-decision-logs-2015.html",
+      "file_type": "html",
+      "link_text": "Finance - General Decision Logs - 2015"
+    },
+    {
+      "public_body_id": 1014,
+      "name": "An Garda Síochána",
+      "disclosure_page_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/",
+      "file_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/finance-general/finance-general-decision-logs-2016.html",
+      "file_type": "html",
+      "link_text": "Finance - General Decision Logs - 2016"
+    },
+    {
+      "public_body_id": 1014,
+      "name": "An Garda Síochána",
+      "disclosure_page_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/",
+      "file_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/finance-general/finance-general-decision-logs-2017.html",
+      "file_type": "html",
+      "link_text": "Finance - General Decision Logs - 2017"
+    },
+    {
+      "public_body_id": 1014,
+      "name": "An Garda Síochána",
+      "disclosure_page_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/",
+      "file_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/finance-general/finance-general-decision-logs-2018.html",
+      "file_type": "html",
+      "link_text": "Finance - General Decision Logs - 2018"
+    },
+    {
+      "public_body_id": 1014,
+      "name": "An Garda Síochána",
+      "disclosure_page_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/",
+      "file_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/finance-general/finance-general-decision-logs-2019.html",
+      "file_type": "html",
+      "link_text": "Finance - General Decision Logs - 2019"
+    },
+    {
+      "public_body_id": 1014,
+      "name": "An Garda Síochána",
+      "disclosure_page_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/",
+      "file_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/finance-general/finance-general-decision-logs-2020.html",
+      "file_type": "html",
+      "link_text": "Finance General Decision Logs - 2020"
+    },
+    {
+      "public_body_id": 1014,
+      "name": "An Garda Síochána",
+      "disclosure_page_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/",
+      "file_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/finance-general/finance-general-decision-logs-2021.html",
+      "file_type": "html",
+      "link_text": "Finance - General Decision Logs - 2021"
+    },
+    {
+      "public_body_id": 1014,
+      "name": "An Garda Síochána",
+      "disclosure_page_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/",
+      "file_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/finance-general/finance-general-decision-logs-2022.html",
+      "file_type": "html",
+      "link_text": "Finance - General Decision Logs - 2022"
+    },
+    {
+      "public_body_id": 1014,
+      "name": "An Garda Síochána",
+      "disclosure_page_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/",
+      "file_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/finance-general/finance-general-decision-logs-2023.html",
+      "file_type": "html",
+      "link_text": "Finance - General Decision Logs - 2023"
+    },
+    {
+      "public_body_id": 1014,
+      "name": "An Garda Síochána",
+      "disclosure_page_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/",
+      "file_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/finance-general/finance-general-decision-logs-2024.html",
+      "file_type": "html",
+      "link_text": "Finance - General Decision Logs - 2024"
+    },
+    {
+      "public_body_id": 1014,
+      "name": "An Garda Síochána",
+      "disclosure_page_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/",
+      "file_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/finance-general/finance-general-decision-logs-2025.html",
+      "file_type": "html",
+      "link_text": "Finance - General Decision Logs - 2025"
+    },
+    {
+      "public_body_id": 1014,
+      "name": "An Garda Síochána",
+      "disclosure_page_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/",
+      "file_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/finance-general/finance-general-decision-logs-2026.html",
+      "file_type": "html",
+      "link_text": "Finance - General Decision Logs - 2026"
+    },
+    {
+      "public_body_id": 1014,
+      "name": "An Garda Síochána",
+      "disclosure_page_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/",
+      "file_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/finance-procurement/finance-procurement-decision-logs-2015.html",
+      "file_type": "html",
+      "link_text": "Finance - Procurement Decision Logs - 2015"
+    },
+    {
+      "public_body_id": 1014,
+      "name": "An Garda Síochána",
+      "disclosure_page_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/",
+      "file_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/finance-procurement/finance-procurement-decision-logs-2016.html",
+      "file_type": "html",
+      "link_text": "Finance - Procurement Decision Logs - 2016"
+    },
+    {
+      "public_body_id": 1014,
+      "name": "An Garda Síochána",
+      "disclosure_page_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/",
+      "file_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/finance-procurement/finance-procurement-decision-logs-2017.html",
+      "file_type": "html",
+      "link_text": "Finance - Procurement Decision Logs - 2017"
+    },
+    {
+      "public_body_id": 1014,
+      "name": "An Garda Síochána",
+      "disclosure_page_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/",
+      "file_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/finance-procurement/finance-procurement-decision-logs-2018.html",
+      "file_type": "html",
+      "link_text": "Finance - Procurement Decision Logs - 2018"
+    },
+    {
+      "public_body_id": 1014,
+      "name": "An Garda Síochána",
+      "disclosure_page_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/",
+      "file_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/finance-procurement/finance-procurement-decision-logs-2019.html",
+      "file_type": "html",
+      "link_text": "Finance - Procurement Decision Logs - 2019"
+    },
+    {
+      "public_body_id": 1014,
+      "name": "An Garda Síochána",
+      "disclosure_page_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/",
+      "file_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/finance-procurement/finance-procurement-decision-logs-2020.html",
+      "file_type": "html",
+      "link_text": "Finance Procurement Decision Logs - 2020"
+    },
+    {
+      "public_body_id": 1014,
+      "name": "An Garda Síochána",
+      "disclosure_page_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/",
+      "file_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/finance-procurement/finance-procurement-decision-logs-2021.html",
+      "file_type": "html",
+      "link_text": "Finance Procurement Decision Logs - 2021"
+    },
+    {
+      "public_body_id": 1014,
+      "name": "An Garda Síochána",
+      "disclosure_page_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/",
+      "file_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/finance-procurement/finance-procurement-decision-logs-2022.html",
+      "file_type": "html",
+      "link_text": "Finance Procurement Decision Logs - 2022"
+    },
+    {
+      "public_body_id": 1014,
+      "name": "An Garda Síochána",
+      "disclosure_page_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/",
+      "file_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/finance-procurement/finance-procurement-decision-logs-2023.html",
+      "file_type": "html",
+      "link_text": "Finance Procurement Decision Logs - 2023"
+    },
+    {
+      "public_body_id": 1014,
+      "name": "An Garda Síochána",
+      "disclosure_page_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/",
+      "file_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/finance-procurement/finance-procurement-decision-logs-2024.html",
+      "file_type": "html",
+      "link_text": "Finance Procurement Decision Logs - 2024"
+    },
+    {
+      "public_body_id": 1014,
+      "name": "An Garda Síochána",
+      "disclosure_page_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/",
+      "file_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/finance-procurement/finance-procurement-decision-logs-2026.html",
+      "file_type": "html",
+      "link_text": "Finance Procurement Decision Logs - 2026"
+    },
+    {
+      "public_body_id": 1014,
+      "name": "An Garda Síochána",
+      "disclosure_page_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/",
+      "file_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/freedom-of-information-office/freedom-of-information-foi-decision-logs-2015.html",
+      "file_type": "html",
+      "link_text": "Freedom of Information (FOI) Decision Logs - 2015"
+    },
+    {
+      "public_body_id": 1014,
+      "name": "An Garda Síochána",
+      "disclosure_page_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/",
+      "file_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/freedom-of-information-office/freedom-of-information-foi-decision-logs-2016.html",
+      "file_type": "html",
+      "link_text": "Freedom of Information (FOI) Decision Logs - 2016"
+    },
+    {
+      "public_body_id": 1014,
+      "name": "An Garda Síochána",
+      "disclosure_page_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/",
+      "file_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/freedom-of-information-office/freedom-of-information-foi-decision-logs-2017.html",
+      "file_type": "html",
+      "link_text": "Freedom of Information (FOI) Decision Logs - 2017"
+    },
+    {
+      "public_body_id": 1014,
+      "name": "An Garda Síochána",
+      "disclosure_page_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/",
+      "file_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/freedom-of-information-office/freedom-of-information-foi-decision-logs-2018.html",
+      "file_type": "html",
+      "link_text": "Freedom of Information (FOI) Decision Logs - 2018"
+    },
+    {
+      "public_body_id": 1014,
+      "name": "An Garda Síochána",
+      "disclosure_page_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/",
+      "file_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/freedom-of-information-office/freedom-of-information-foi-decision-logs-2019.html",
+      "file_type": "html",
+      "link_text": "Freedom of Information (FOI) Decision Logs - 2019"
+    },
+    {
+      "public_body_id": 1014,
+      "name": "An Garda Síochána",
+      "disclosure_page_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/",
+      "file_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/freedom-of-information-office/freedom-of-information-foi-decision-logs-2020.html",
+      "file_type": "html",
+      "link_text": "Freedom of Information (FOI) Decision Logs - 2020"
+    },
+    {
+      "public_body_id": 1014,
+      "name": "An Garda Síochána",
+      "disclosure_page_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/",
+      "file_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/freedom-of-information-office/freedom-of-information-foi-decision-logs-2021.html",
+      "file_type": "html",
+      "link_text": "Freedom of Information (FOI) Decision Logs - 2021"
+    },
+    {
+      "public_body_id": 1014,
+      "name": "An Garda Síochána",
+      "disclosure_page_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/",
+      "file_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/freedom-of-information-office/freedom-of-information-foi-decision-logs-2022.html",
+      "file_type": "html",
+      "link_text": "Freedom of Information (FOI) Decision Logs - 2022"
+    },
+    {
+      "public_body_id": 1014,
+      "name": "An Garda Síochána",
+      "disclosure_page_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/",
+      "file_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/freedom-of-information-office/freedom-of-information-foi-decision-logs-2023.html",
+      "file_type": "html",
+      "link_text": "Freedom of Information (FOI) Decision Logs - 2023"
+    },
+    {
+      "public_body_id": 1014,
+      "name": "An Garda Síochána",
+      "disclosure_page_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/",
+      "file_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/freedom-of-information-office/freedom-of-information-foi-decision-logs-2024.html",
+      "file_type": "html",
+      "link_text": "Freedom of Information (FOI) Decision Logs - 2024"
+    },
+    {
+      "public_body_id": 1014,
+      "name": "An Garda Síochána",
+      "disclosure_page_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/",
+      "file_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/freedom-of-information-office/freedom-of-information-foi-decision-logs-2025.html",
+      "file_type": "html",
+      "link_text": "Freedom of Information (FOI) Decision Logs - 2025"
+    },
+    {
+      "public_body_id": 1014,
+      "name": "An Garda Síochána",
+      "disclosure_page_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/",
+      "file_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/freedom-of-information-office/freedom-of-information-foi-decision-logs-2026.html",
+      "file_type": "html",
+      "link_text": "Freedom of Information (FOI) Decision Logs - 2026"
+    },
+    {
+      "public_body_id": 1014,
+      "name": "An Garda Síochána",
+      "disclosure_page_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/",
+      "file_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/human-resource-management/human-resources-general-decision-logs-2015.html",
+      "file_type": "html",
+      "link_text": "Human Resources - General Decision Logs - 2015"
+    },
+    {
+      "public_body_id": 1014,
+      "name": "An Garda Síochána",
+      "disclosure_page_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/",
+      "file_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/human-resource-management/human-resources-general-decision-logs-2016.html",
+      "file_type": "html",
+      "link_text": "Human Resources - General Decision Logs - 2016"
+    },
+    {
+      "public_body_id": 1014,
+      "name": "An Garda Síochána",
+      "disclosure_page_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/",
+      "file_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/human-resource-management/human-resources-general-decision-logs-2017.html",
+      "file_type": "html",
+      "link_text": "Human Resources - General Decision Logs - 2017"
+    },
+    {
+      "public_body_id": 1014,
+      "name": "An Garda Síochána",
+      "disclosure_page_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/",
+      "file_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/human-resource-management/human-resources-general-decision-logs-2018.html",
+      "file_type": "html",
+      "link_text": "Human Resources - General Decision Logs - 2018"
+    },
+    {
+      "public_body_id": 1014,
+      "name": "An Garda Síochána",
+      "disclosure_page_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/",
+      "file_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/human-resource-management/human-resources-general-decision-logs-2019.html",
+      "file_type": "html",
+      "link_text": "Human Resources - General Decision Logs - 2019"
+    },
+    {
+      "public_body_id": 1014,
+      "name": "An Garda Síochána",
+      "disclosure_page_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/",
+      "file_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/human-resource-management/human-resources-general-decision-logs-2020.html",
+      "file_type": "html",
+      "link_text": "Human Resources - General Decision Logs - 2020"
+    },
+    {
+      "public_body_id": 1014,
+      "name": "An Garda Síochána",
+      "disclosure_page_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/",
+      "file_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/human-resource-management/human-resources-general-decision-logs-2021.html",
+      "file_type": "html",
+      "link_text": "Human Resources - General Decision Logs - 2021"
+    },
+    {
+      "public_body_id": 1014,
+      "name": "An Garda Síochána",
+      "disclosure_page_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/",
+      "file_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/human-resource-management/human-resources-general-decision-logs-2022.html",
+      "file_type": "html",
+      "link_text": "Human Resources - General Decision Logs - 2022"
+    },
+    {
+      "public_body_id": 1014,
+      "name": "An Garda Síochána",
+      "disclosure_page_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/",
+      "file_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/human-resource-management/human-resources-general-decision-logs-2023.html",
+      "file_type": "html",
+      "link_text": "Human Resources - General Decision Logs - 2023"
+    },
+    {
+      "public_body_id": 1014,
+      "name": "An Garda Síochána",
+      "disclosure_page_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/",
+      "file_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/human-resource-management/human-resources-general-decision-logs-2024.html",
+      "file_type": "html",
+      "link_text": "Human Resources - General Decision Logs - 2024"
+    },
+    {
+      "public_body_id": 1014,
+      "name": "An Garda Síochána",
+      "disclosure_page_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/",
+      "file_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/human-resource-management/human-resources-general-decision-logs-2025.html",
+      "file_type": "html",
+      "link_text": "Human Resources - General Decision Logs - 2025"
+    },
+    {
+      "public_body_id": 1014,
+      "name": "An Garda Síochána",
+      "disclosure_page_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/",
+      "file_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/human-resource-management/human-resources-general-decision-logs-2026.html",
+      "file_type": "html",
+      "link_text": "Human Resources - General Decision Logs - 2026"
+    },
+    {
+      "public_body_id": 1014,
+      "name": "An Garda Síochána",
+      "disclosure_page_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/",
+      "file_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/internal-audit/internal-audit-general-decision-logs-2016.html",
+      "file_type": "html",
+      "link_text": "Internal Audit - General Decision Logs - 2016"
+    },
+    {
+      "public_body_id": 1014,
+      "name": "An Garda Síochána",
+      "disclosure_page_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/",
+      "file_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/internal-audit/internal-audit-general-decision-logs-2017.html",
+      "file_type": "html",
+      "link_text": "Internal Audit - General Decision Logs - 2017"
+    },
+    {
+      "public_body_id": 1014,
+      "name": "An Garda Síochána",
+      "disclosure_page_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/",
+      "file_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/internal-audit/internal-audit-general-decision-logs-2018.html",
+      "file_type": "html",
+      "link_text": "Internal Audit - General Decision Logs - 2018"
+    },
+    {
+      "public_body_id": 1014,
+      "name": "An Garda Síochána",
+      "disclosure_page_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/",
+      "file_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/internal-audit/internal-audit-general-decision-logs-2019.html",
+      "file_type": "html",
+      "link_text": "Internal Audit - General Decision Logs 2019"
+    },
+    {
+      "public_body_id": 1014,
+      "name": "An Garda Síochána",
+      "disclosure_page_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/",
+      "file_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/internal-audit/internal-audit-general-decision-logs-2020.html",
+      "file_type": "html",
+      "link_text": "Internal Audit - General Decision Logs 2020"
+    },
+    {
+      "public_body_id": 1014,
+      "name": "An Garda Síochána",
+      "disclosure_page_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/",
+      "file_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/internal-audit/internal-audit-general-decision-logs-2021.html",
+      "file_type": "html",
+      "link_text": "Internal Audit - General Decision Logs 2021"
+    },
+    {
+      "public_body_id": 1014,
+      "name": "An Garda Síochána",
+      "disclosure_page_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/",
+      "file_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/internal-audit/internal-audit-general-decision-logs-2022.html",
+      "file_type": "html",
+      "link_text": "Internal Audit - General Decision Logs 2022"
+    },
+    {
+      "public_body_id": 1014,
+      "name": "An Garda Síochána",
+      "disclosure_page_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/",
+      "file_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/internal-audit/internal-audit-general-decision-logs-2023.html",
+      "file_type": "html",
+      "link_text": "Internal Audit - General Decision Logs 2023"
+    },
+    {
+      "public_body_id": 1014,
+      "name": "An Garda Síochána",
+      "disclosure_page_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/",
+      "file_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/internal-audit/internal-audit-general-decision-logs-2024.html",
+      "file_type": "html",
+      "link_text": "Internal Audit - General Decision Logs 2024"
+    },
+    {
+      "public_body_id": 1014,
+      "name": "An Garda Síochána",
+      "disclosure_page_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/",
+      "file_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/internal-audit/internal-audit-general-decision-logs-2025.html",
+      "file_type": "html",
+      "link_text": "Internal Audit - General Decision Logs 2025"
+    },
+    {
+      "public_body_id": 1014,
+      "name": "An Garda Síochána",
+      "disclosure_page_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/",
+      "file_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/internal-audit/internal-audit-general-decision-logs-2026.html",
+      "file_type": "html",
+      "link_text": "Internal Audit - General Decision Logs 2026"
+    },
+    {
       "public_body_id": 1198,
       "name": "Department of Climate, Energy and the Environment",
       "disclosure_page_url": "https://www.gov.ie/en/department-of-climate-energy-and-the-environment/publications/published-foi-requests/",
@@ -22485,16 +22941,6 @@
       "source_method": "manual"
     },
     {
-      "public_body_id": 1525,
-      "name": "Monaghan County Council",
-      "disclosure_page_url": "https://monaghan.ie/corporateservices/foi-disclosure-log-and-other-published-information/",
-      "file_url": "https://monaghan.ie/corporateservices/wp-content/uploads/sites/9/2026/03/Copy-of-Copy-of-disclosure-log-2025.xlsx",
-      "file_type": "xlsx",
-      "link_text": "FOI Disclosure Log 2025 (Excel)",
-      "overridden": true,
-      "source_method": "manual"
-    },
-    {
       "public_body_id": 1594,
       "name": "Office of Public Works",
       "disclosure_page_url": "https://www.gov.ie/en/office-of-public-works/collections/foiaie-disclosure-log-and-other-information/",
@@ -22825,468 +23271,974 @@
       "source_method": "manual"
     },
     {
-      "public_body_id": 1014,
-      "name": "An Garda Síochána",
-      "disclosure_page_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/",
-      "file_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/finance-general/finance-general-decision-logs-2015.html",
-      "file_type": "html",
-      "link_text": "Finance - General Decision Logs - 2015"
+      "public_body_id": 1412,
+      "name": "IDA Ireland",
+      "disclosure_page_url": "https://www.idaireland.com/information-compliance",
+      "file_url": "https://www.idaireland.com/getmedia/58ffd21f-6b68-4abf-bfb2-5d84cbec22dd/Disclosure-Log-2025.pdf",
+      "file_type": "pdf",
+      "link_text": "Disclosure-Log-2025",
+      "overridden": true,
+      "source_method": "manual"
     },
     {
-      "public_body_id": 1014,
-      "name": "An Garda Síochána",
-      "disclosure_page_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/",
-      "file_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/finance-general/finance-general-decision-logs-2016.html",
-      "file_type": "html",
-      "link_text": "Finance - General Decision Logs - 2016"
+      "public_body_id": 1412,
+      "name": "IDA Ireland",
+      "disclosure_page_url": "https://www.idaireland.com/information-compliance",
+      "file_url": "https://www.idaireland.com/getmedia/cb6d494f-5322-4cfb-9b9e-666ab6773cc3/PDFAndFiles-Corporate-Governance_Disclosure-Log-2024.pdf",
+      "file_type": "pdf",
+      "link_text": "PDFAndFiles-Corporate-Governance_Disclosure-Log-2024",
+      "overridden": true,
+      "source_method": "manual"
     },
     {
-      "public_body_id": 1014,
-      "name": "An Garda Síochána",
-      "disclosure_page_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/",
-      "file_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/finance-general/finance-general-decision-logs-2017.html",
-      "file_type": "html",
-      "link_text": "Finance - General Decision Logs - 2017"
+      "public_body_id": 1412,
+      "name": "IDA Ireland",
+      "disclosure_page_url": "https://www.idaireland.com/information-compliance",
+      "file_url": "https://www.idaireland.com/getmedia/cb05da42-e77f-4f21-84b3-d3f83af165da/Forms-Documents-FOI_Disclosure-Log-2023.pdf",
+      "file_type": "pdf",
+      "link_text": "Forms-Documents-FOI_Disclosure-Log-2023",
+      "overridden": true,
+      "source_method": "manual"
     },
     {
-      "public_body_id": 1014,
-      "name": "An Garda Síochána",
-      "disclosure_page_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/",
-      "file_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/finance-general/finance-general-decision-logs-2018.html",
-      "file_type": "html",
-      "link_text": "Finance - General Decision Logs - 2018"
+      "public_body_id": 1417,
+      "name": "Inland Fisheries Ireland",
+      "disclosure_page_url": "https://www.fisheriesireland.ie/publications/categories/corporate-264",
+      "file_url": "https://www.fisheriesireland.ie/sites/default/files/2025-01/ifi-foi-disclosure-log-q1-q4-2024.pdf",
+      "file_type": "pdf",
+      "link_text": "ifi-foi-disclosure-log-q1-q4-2024",
+      "overridden": true,
+      "source_method": "manual"
     },
     {
-      "public_body_id": 1014,
-      "name": "An Garda Síochána",
-      "disclosure_page_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/",
-      "file_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/finance-general/finance-general-decision-logs-2019.html",
-      "file_type": "html",
-      "link_text": "Finance - General Decision Logs - 2019"
+      "public_body_id": 1417,
+      "name": "Inland Fisheries Ireland",
+      "disclosure_page_url": "https://www.fisheriesireland.ie/publications/categories/corporate-264",
+      "file_url": "https://www.fisheriesireland.ie/sites/default/files/2024-05/ifi-foi-disclosure-log_q1-q4-2023.pdf",
+      "file_type": "pdf",
+      "link_text": "ifi-foi-disclosure-log_q1-q4-2023",
+      "overridden": true,
+      "source_method": "manual"
     },
     {
-      "public_body_id": 1014,
-      "name": "An Garda Síochána",
-      "disclosure_page_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/",
-      "file_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/finance-general/finance-general-decision-logs-2020.html",
-      "file_type": "html",
-      "link_text": "Finance General Decision Logs - 2020"
+      "public_body_id": 1417,
+      "name": "Inland Fisheries Ireland",
+      "disclosure_page_url": "https://www.fisheriesireland.ie/publications/categories/corporate-264",
+      "file_url": "https://www.fisheriesireland.ie/sites/default/files/2024-05/ifi-foi-disclosure-log_q1-q4-2022.pdf",
+      "file_type": "pdf",
+      "link_text": "ifi-foi-disclosure-log_q1-q4-2022",
+      "overridden": true,
+      "source_method": "manual"
     },
     {
-      "public_body_id": 1014,
-      "name": "An Garda Síochána",
-      "disclosure_page_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/",
-      "file_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/finance-general/finance-general-decision-logs-2021.html",
-      "file_type": "html",
-      "link_text": "Finance - General Decision Logs - 2021"
+      "public_body_id": 1417,
+      "name": "Inland Fisheries Ireland",
+      "disclosure_page_url": "https://www.fisheriesireland.ie/publications/categories/corporate-264",
+      "file_url": "https://www.fisheriesireland.ie/sites/default/files/2023-01/ifi-foi-disclosure-log_q1-q4-2021.pdf",
+      "file_type": "pdf",
+      "link_text": "ifi-foi-disclosure-log_q1-q4-2021",
+      "overridden": true,
+      "source_method": "manual"
     },
     {
-      "public_body_id": 1014,
-      "name": "An Garda Síochána",
-      "disclosure_page_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/",
-      "file_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/finance-general/finance-general-decision-logs-2022.html",
-      "file_type": "html",
-      "link_text": "Finance - General Decision Logs - 2022"
+      "public_body_id": 1417,
+      "name": "Inland Fisheries Ireland",
+      "disclosure_page_url": "https://www.fisheriesireland.ie/publications/categories/corporate-264",
+      "file_url": "https://www.fisheriesireland.ie/sites/default/files/migrated/docman/foi-disclosure-logs/IFI%20FOI%20Disclosure%20Log_Q1%20-%20Q4%202020.pdf",
+      "file_type": "pdf",
+      "link_text": "IFI FOI Disclosure Log_Q1 - Q4 2020",
+      "overridden": true,
+      "source_method": "manual"
     },
     {
-      "public_body_id": 1014,
-      "name": "An Garda Síochána",
-      "disclosure_page_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/",
-      "file_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/finance-general/finance-general-decision-logs-2023.html",
-      "file_type": "html",
-      "link_text": "Finance - General Decision Logs - 2023"
+      "public_body_id": 1417,
+      "name": "Inland Fisheries Ireland",
+      "disclosure_page_url": "https://www.fisheriesireland.ie/publications/categories/corporate-264",
+      "file_url": "https://www.fisheriesireland.ie/sites/default/files/migrated/docman/foi-disclosure-logs/IFI%20FOI%20Disclosure%20Log_Q1%20-%20Q4%202019.pdf",
+      "file_type": "pdf",
+      "link_text": "IFI FOI Disclosure Log_Q1 - Q4 2019",
+      "overridden": true,
+      "source_method": "manual"
     },
     {
-      "public_body_id": 1014,
-      "name": "An Garda Síochána",
-      "disclosure_page_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/",
-      "file_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/finance-general/finance-general-decision-logs-2024.html",
-      "file_type": "html",
-      "link_text": "Finance - General Decision Logs - 2024"
+      "public_body_id": 1417,
+      "name": "Inland Fisheries Ireland",
+      "disclosure_page_url": "https://www.fisheriesireland.ie/publications/categories/corporate-264",
+      "file_url": "https://www.fisheriesireland.ie/sites/default/files/migrated/docman/foi-disclosure-logs/IFI%20FOI%20Disclosure%20Log_Q1%20-%20Q4%202018.pdf",
+      "file_type": "pdf",
+      "link_text": "IFI FOI Disclosure Log_Q1 - Q4 2018",
+      "overridden": true,
+      "source_method": "manual"
     },
     {
-      "public_body_id": 1014,
-      "name": "An Garda Síochána",
-      "disclosure_page_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/",
-      "file_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/finance-general/finance-general-decision-logs-2025.html",
-      "file_type": "html",
-      "link_text": "Finance - General Decision Logs - 2025"
+      "public_body_id": 1417,
+      "name": "Inland Fisheries Ireland",
+      "disclosure_page_url": "https://www.fisheriesireland.ie/publications/categories/corporate-264",
+      "file_url": "https://www.fisheriesireland.ie/sites/default/files/migrated/docman/protected-disclosures/IFI%20FOI%20Disclosure%20Log_Q1%20-%20Q%204%202017.pdf",
+      "file_type": "pdf",
+      "link_text": "IFI FOI Disclosure Log_Q1 - Q 4 2017",
+      "overridden": true,
+      "source_method": "manual"
     },
     {
-      "public_body_id": 1014,
-      "name": "An Garda Síochána",
-      "disclosure_page_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/",
-      "file_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/finance-general/finance-general-decision-logs-2026.html",
-      "file_type": "html",
-      "link_text": "Finance - General Decision Logs - 2026"
+      "public_body_id": 1417,
+      "name": "Inland Fisheries Ireland",
+      "disclosure_page_url": "https://www.fisheriesireland.ie/publications/categories/corporate-264",
+      "file_url": "https://www.fisheriesireland.ie/sites/default/files/migrated/docman/protected-disclosures/IFI%20FOI%20Disclosure%20Log_Q1%20-%20Q%204%202016.pdf",
+      "file_type": "pdf",
+      "link_text": "IFI FOI Disclosure Log_Q1 - Q 4 2016",
+      "overridden": true,
+      "source_method": "manual"
     },
     {
-      "public_body_id": 1014,
-      "name": "An Garda Síochána",
-      "disclosure_page_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/",
-      "file_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/finance-procurement/finance-procurement-decision-logs-2015.html",
-      "file_type": "html",
-      "link_text": "Finance - Procurement Decision Logs - 2015"
+      "public_body_id": 1507,
+      "name": "Mater Misericordiae University Hospital",
+      "disclosure_page_url": "https://www.mater.ie/freedom-of-information/",
+      "file_url": "https://cms.mater.ie/documents/409/FOI_Disclosure_Log_2025.pdf",
+      "file_type": "pdf",
+      "link_text": "FOI_Disclosure_Log_2025",
+      "overridden": true,
+      "source_method": "manual"
     },
     {
-      "public_body_id": 1014,
-      "name": "An Garda Síochána",
-      "disclosure_page_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/",
-      "file_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/finance-procurement/finance-procurement-decision-logs-2016.html",
-      "file_type": "html",
-      "link_text": "Finance - Procurement Decision Logs - 2016"
+      "public_body_id": 1507,
+      "name": "Mater Misericordiae University Hospital",
+      "disclosure_page_url": "https://www.mater.ie/freedom-of-information/",
+      "file_url": "https://cms.mater.ie/documents/408/FOI_Disclosure_Log_2024.pdf",
+      "file_type": "pdf",
+      "link_text": "FOI_Disclosure_Log_2024",
+      "overridden": true,
+      "source_method": "manual"
     },
     {
-      "public_body_id": 1014,
-      "name": "An Garda Síochána",
-      "disclosure_page_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/",
-      "file_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/finance-procurement/finance-procurement-decision-logs-2017.html",
-      "file_type": "html",
-      "link_text": "Finance - Procurement Decision Logs - 2017"
+      "public_body_id": 1507,
+      "name": "Mater Misericordiae University Hospital",
+      "disclosure_page_url": "https://www.mater.ie/freedom-of-information/",
+      "file_url": "https://cms.mater.ie/documents/407/FOI_Disclosure_Log_2023_JlfWXeQ.pdf",
+      "file_type": "pdf",
+      "link_text": "FOI_Disclosure_Log_2023_JlfWXeQ",
+      "overridden": true,
+      "source_method": "manual"
     },
     {
-      "public_body_id": 1014,
-      "name": "An Garda Síochána",
-      "disclosure_page_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/",
-      "file_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/finance-procurement/finance-procurement-decision-logs-2018.html",
-      "file_type": "html",
-      "link_text": "Finance - Procurement Decision Logs - 2018"
+      "public_body_id": 1507,
+      "name": "Mater Misericordiae University Hospital",
+      "disclosure_page_url": "https://www.mater.ie/freedom-of-information/",
+      "file_url": "https://cms.mater.ie/documents/402/FOI_Disclosure_Log_2022.pdf",
+      "file_type": "pdf",
+      "link_text": "FOI_Disclosure_Log_2022",
+      "overridden": true,
+      "source_method": "manual"
     },
     {
-      "public_body_id": 1014,
-      "name": "An Garda Síochána",
-      "disclosure_page_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/",
-      "file_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/finance-procurement/finance-procurement-decision-logs-2019.html",
-      "file_type": "html",
-      "link_text": "Finance - Procurement Decision Logs - 2019"
+      "public_body_id": 1519,
+      "name": "Mental Health Commission",
+      "disclosure_page_url": "https://www.mhcirl.ie/freedom-information-publication-scheme/foi-disclosure-log-and-other-information-be-published",
+      "file_url": "https://www.mhcirl.ie/sites/default/files/2026-10/FOI%20Disclosure%20Log%202026%20Q1-Q3%202026.pdf",
+      "file_type": "pdf",
+      "link_text": "FOI Disclosure Log 2026 Q1-Q3 2026",
+      "overridden": true,
+      "source_method": "manual"
     },
     {
-      "public_body_id": 1014,
-      "name": "An Garda Síochána",
-      "disclosure_page_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/",
-      "file_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/finance-procurement/finance-procurement-decision-logs-2020.html",
-      "file_type": "html",
-      "link_text": "Finance Procurement Decision Logs - 2020"
+      "public_body_id": 1519,
+      "name": "Mental Health Commission",
+      "disclosure_page_url": "https://www.mhcirl.ie/freedom-information-publication-scheme/foi-disclosure-log-and-other-information-be-published",
+      "file_url": "https://www.mhcirl.ie/sites/default/files/2026-02/FOI%20Disclosure%20Log%202025.pdf",
+      "file_type": "pdf",
+      "link_text": "FOI Disclosure Log 2025",
+      "overridden": true,
+      "source_method": "manual"
     },
     {
-      "public_body_id": 1014,
-      "name": "An Garda Síochána",
-      "disclosure_page_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/",
-      "file_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/finance-procurement/finance-procurement-decision-logs-2021.html",
-      "file_type": "html",
-      "link_text": "Finance Procurement Decision Logs - 2021"
+      "public_body_id": 1519,
+      "name": "Mental Health Commission",
+      "disclosure_page_url": "https://www.mhcirl.ie/freedom-information-publication-scheme/foi-disclosure-log-and-other-information-be-published",
+      "file_url": "https://www.mhcirl.ie/sites/default/files/2025-04/FOI%20Disclosure%20Log%20Q1-4%202024%20%28Updated%20FOI%2043%29.pdf",
+      "file_type": "pdf",
+      "link_text": "FOI Disclosure Log Q1-4 2024 (Updated FOI 43)",
+      "overridden": true,
+      "source_method": "manual"
     },
     {
-      "public_body_id": 1014,
-      "name": "An Garda Síochána",
-      "disclosure_page_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/",
-      "file_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/finance-procurement/finance-procurement-decision-logs-2022.html",
-      "file_type": "html",
-      "link_text": "Finance Procurement Decision Logs - 2022"
+      "public_body_id": 1519,
+      "name": "Mental Health Commission",
+      "disclosure_page_url": "https://www.mhcirl.ie/freedom-information-publication-scheme/foi-disclosure-log-and-other-information-be-published",
+      "file_url": "https://www.mhcirl.ie/sites/default/files/2024-08/FOI%20Disclosure%20Log%202023.pdf",
+      "file_type": "pdf",
+      "link_text": "FOI Disclosure Log 2023",
+      "overridden": true,
+      "source_method": "manual"
     },
     {
-      "public_body_id": 1014,
-      "name": "An Garda Síochána",
-      "disclosure_page_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/",
-      "file_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/finance-procurement/finance-procurement-decision-logs-2023.html",
-      "file_type": "html",
-      "link_text": "Finance Procurement Decision Logs - 2023"
+      "public_body_id": 1519,
+      "name": "Mental Health Commission",
+      "disclosure_page_url": "https://www.mhcirl.ie/freedom-information-publication-scheme/foi-disclosure-log-and-other-information-be-published",
+      "file_url": "https://www.mhcirl.ie/sites/default/files/2023-01/FOI%20Disclosure%20Log%202022.pdf",
+      "file_type": "pdf",
+      "link_text": "FOI Disclosure Log 2022",
+      "overridden": true,
+      "source_method": "manual"
     },
     {
-      "public_body_id": 1014,
-      "name": "An Garda Síochána",
-      "disclosure_page_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/",
-      "file_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/finance-procurement/finance-procurement-decision-logs-2024.html",
-      "file_type": "html",
-      "link_text": "Finance Procurement Decision Logs - 2024"
+      "public_body_id": 1519,
+      "name": "Mental Health Commission",
+      "disclosure_page_url": "https://www.mhcirl.ie/freedom-information-publication-scheme/foi-disclosure-log-and-other-information-be-published",
+      "file_url": "https://www.mhcirl.ie/sites/default/files/2022-02/FOI-Disclosure-Log-2021.pdf",
+      "file_type": "pdf",
+      "link_text": "FOI-Disclosure-Log-2021",
+      "overridden": true,
+      "source_method": "manual"
     },
     {
-      "public_body_id": 1014,
-      "name": "An Garda Síochána",
-      "disclosure_page_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/",
-      "file_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/finance-procurement/finance-procurement-decision-logs-2026.html",
-      "file_type": "html",
-      "link_text": "Finance Procurement Decision Logs - 2026"
+      "public_body_id": 1519,
+      "name": "Mental Health Commission",
+      "disclosure_page_url": "https://www.mhcirl.ie/freedom-information-publication-scheme/foi-disclosure-log-and-other-information-be-published",
+      "file_url": "https://mhcirl.ie/sites/default/files/2021-02/20210127_MHC_DisclosureLog_2020_%20%28002%29.pdf",
+      "file_type": "pdf",
+      "link_text": "FOI Disclosure Log 2020",
+      "overridden": true,
+      "source_method": "manual"
     },
     {
-      "public_body_id": 1014,
-      "name": "An Garda Síochána",
-      "disclosure_page_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/",
-      "file_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/freedom-of-information-office/freedom-of-information-foi-decision-logs-2015.html",
-      "file_type": "html",
-      "link_text": "Freedom of Information (FOI) Decision Logs - 2015"
+      "public_body_id": 1519,
+      "name": "Mental Health Commission",
+      "disclosure_page_url": "https://www.mhcirl.ie/freedom-information-publication-scheme/foi-disclosure-log-and-other-information-be-published",
+      "file_url": "https://mhcirl.ie/sites/default/files/2021-02/20210127_MHC_DisclosureLog_2019.pdf",
+      "file_type": "pdf",
+      "link_text": "FOI Disclosure Log 2019",
+      "overridden": true,
+      "source_method": "manual"
     },
     {
-      "public_body_id": 1014,
-      "name": "An Garda Síochána",
-      "disclosure_page_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/",
-      "file_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/freedom-of-information-office/freedom-of-information-foi-decision-logs-2016.html",
-      "file_type": "html",
-      "link_text": "Freedom of Information (FOI) Decision Logs - 2016"
+      "public_body_id": 1519,
+      "name": "Mental Health Commission",
+      "disclosure_page_url": "https://www.mhcirl.ie/freedom-information-publication-scheme/foi-disclosure-log-and-other-information-be-published",
+      "file_url": "https://mhcirl.ie/sites/default/files/2021-02/20210127_MHC_DisclosureLog_2018.pdf",
+      "file_type": "pdf",
+      "link_text": "FOI Disclosure Log 2018",
+      "overridden": true,
+      "source_method": "manual"
     },
     {
-      "public_body_id": 1014,
-      "name": "An Garda Síochána",
-      "disclosure_page_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/",
-      "file_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/freedom-of-information-office/freedom-of-information-foi-decision-logs-2017.html",
-      "file_type": "html",
-      "link_text": "Freedom of Information (FOI) Decision Logs - 2017"
+      "public_body_id": 1519,
+      "name": "Mental Health Commission",
+      "disclosure_page_url": "https://www.mhcirl.ie/freedom-information-publication-scheme/foi-disclosure-log-and-other-information-be-published",
+      "file_url": "https://mhcirl.ie/sites/default/files/2021-02/FOIDisclosureLog_2017.pdf",
+      "file_type": "pdf",
+      "link_text": "FOIDisclosureLog_2017",
+      "overridden": true,
+      "source_method": "manual"
     },
     {
-      "public_body_id": 1014,
-      "name": "An Garda Síochána",
-      "disclosure_page_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/",
-      "file_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/freedom-of-information-office/freedom-of-information-foi-decision-logs-2018.html",
-      "file_type": "html",
-      "link_text": "Freedom of Information (FOI) Decision Logs - 2018"
+      "public_body_id": 1519,
+      "name": "Mental Health Commission",
+      "disclosure_page_url": "https://www.mhcirl.ie/freedom-information-publication-scheme/foi-disclosure-log-and-other-information-be-published",
+      "file_url": "https://mhcirl.ie/sites/default/files/2021-02/FOIDisclosureLog_2016.pdf",
+      "file_type": "pdf",
+      "link_text": "FOIDisclosureLog_2016",
+      "overridden": true,
+      "source_method": "manual"
     },
     {
-      "public_body_id": 1014,
-      "name": "An Garda Síochána",
-      "disclosure_page_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/",
-      "file_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/freedom-of-information-office/freedom-of-information-foi-decision-logs-2019.html",
-      "file_type": "html",
-      "link_text": "Freedom of Information (FOI) Decision Logs - 2019"
+      "public_body_id": 1519,
+      "name": "Mental Health Commission",
+      "disclosure_page_url": "https://www.mhcirl.ie/freedom-information-publication-scheme/foi-disclosure-log-and-other-information-be-published",
+      "file_url": "https://mhcirl.ie/sites/default/files/2021-02/FOIDisclosureLog_2015.pdf",
+      "file_type": "pdf",
+      "link_text": "FOIDisclosureLog_2015",
+      "overridden": true,
+      "source_method": "manual"
     },
     {
-      "public_body_id": 1014,
-      "name": "An Garda Síochána",
-      "disclosure_page_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/",
-      "file_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/freedom-of-information-office/freedom-of-information-foi-decision-logs-2020.html",
-      "file_type": "html",
-      "link_text": "Freedom of Information (FOI) Decision Logs - 2020"
+      "public_body_id": 1519,
+      "name": "Mental Health Commission",
+      "disclosure_page_url": "https://www.mhcirl.ie/freedom-information-publication-scheme/foi-disclosure-log-and-other-information-be-published",
+      "file_url": "https://mhcirl.ie/sites/default/files/2021-02/FOIDisclosureLog_2014.pdf",
+      "file_type": "pdf",
+      "link_text": "FOIDisclosureLog_2014",
+      "overridden": true,
+      "source_method": "manual"
     },
     {
-      "public_body_id": 1014,
-      "name": "An Garda Síochána",
-      "disclosure_page_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/",
-      "file_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/freedom-of-information-office/freedom-of-information-foi-decision-logs-2021.html",
-      "file_type": "html",
-      "link_text": "Freedom of Information (FOI) Decision Logs - 2021"
+      "public_body_id": 1525,
+      "name": "Monaghan County Council",
+      "disclosure_page_url": "https://monaghan.ie/corporateservices/foi-disclosure-log-and-other-published-information/",
+      "file_url": "https://monaghan.ie/corporateservices/wp-content/uploads/sites/9/2026/11/Copy-of-Copy-of-disclosure-log-2026A.xlsx",
+      "file_type": "xlsx",
+      "link_text": "Copy-of-Copy-of-disclosure-log-2026A",
+      "overridden": true,
+      "source_method": "manual"
     },
     {
-      "public_body_id": 1014,
-      "name": "An Garda Síochána",
-      "disclosure_page_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/",
-      "file_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/freedom-of-information-office/freedom-of-information-foi-decision-logs-2022.html",
-      "file_type": "html",
-      "link_text": "Freedom of Information (FOI) Decision Logs - 2022"
+      "public_body_id": 1525,
+      "name": "Monaghan County Council",
+      "disclosure_page_url": "https://monaghan.ie/corporateservices/foi-disclosure-log-and-other-published-information/",
+      "file_url": "https://monaghan.ie/corporateservices/wp-content/uploads/sites/9/2026/09/Copy-of-Copy-of-disclosure-log-2025A.xlsx",
+      "file_type": "xlsx",
+      "link_text": "Copy-of-Copy-of-disclosure-log-2025A",
+      "overridden": true,
+      "source_method": "manual"
     },
     {
-      "public_body_id": 1014,
-      "name": "An Garda Síochána",
-      "disclosure_page_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/",
-      "file_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/freedom-of-information-office/freedom-of-information-foi-decision-logs-2023.html",
-      "file_type": "html",
-      "link_text": "Freedom of Information (FOI) Decision Logs - 2023"
+      "public_body_id": 1667,
+      "name": "Road Safety Authority",
+      "disclosure_page_url": "https://www.rsa.ie/about/freedom-of-information",
+      "file_url": "https://www.rsa.ie/docs/default-source/about/freedom-of-information/1st-quarter-2026-docx.pdf?sfvrsn=5683e6ff_1",
+      "file_type": "pdf",
+      "link_text": "1st Quarter 2026",
+      "overridden": true,
+      "source_method": "manual"
     },
     {
-      "public_body_id": 1014,
-      "name": "An Garda Síochána",
-      "disclosure_page_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/",
-      "file_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/freedom-of-information-office/freedom-of-information-foi-decision-logs-2024.html",
-      "file_type": "html",
-      "link_text": "Freedom of Information (FOI) Decision Logs - 2024"
+      "public_body_id": 1667,
+      "name": "Road Safety Authority",
+      "disclosure_page_url": "https://www.rsa.ie/about/freedom-of-information",
+      "file_url": "https://www.rsa.ie/docs/default-source/about/2nd-quarter-202658f8c23727ec4380b1522be3581687e5.pdf?sfvrsn=54148152_1",
+      "file_type": "pdf",
+      "link_text": "2nd Quarter 2026",
+      "overridden": true,
+      "source_method": "manual"
     },
     {
-      "public_body_id": 1014,
-      "name": "An Garda Síochána",
-      "disclosure_page_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/",
-      "file_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/freedom-of-information-office/freedom-of-information-foi-decision-logs-2025.html",
-      "file_type": "html",
-      "link_text": "Freedom of Information (FOI) Decision Logs - 2025"
+      "public_body_id": 1667,
+      "name": "Road Safety Authority",
+      "disclosure_page_url": "https://www.rsa.ie/about/freedom-of-information",
+      "file_url": "https://www.rsa.ie/docs/default-source/about/freedom-of-information/2025/4th-quarter-2025-for-publication.pdf?sfvrsn=e89bdff2_1",
+      "file_type": "pdf",
+      "link_text": "4th Quarter 2025",
+      "overridden": true,
+      "source_method": "manual"
     },
     {
-      "public_body_id": 1014,
-      "name": "An Garda Síochána",
-      "disclosure_page_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/",
-      "file_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/freedom-of-information-office/freedom-of-information-foi-decision-logs-2026.html",
-      "file_type": "html",
-      "link_text": "Freedom of Information (FOI) Decision Logs - 2026"
+      "public_body_id": 1667,
+      "name": "Road Safety Authority",
+      "disclosure_page_url": "https://www.rsa.ie/about/freedom-of-information",
+      "file_url": "https://www.rsa.ie/docs/default-source/about/freedom-of-information/2025/3rd-quarter-2025-for-publication.pdf?sfvrsn=646fba21_1",
+      "file_type": "pdf",
+      "link_text": "3rd Quarter 2025",
+      "overridden": true,
+      "source_method": "manual"
     },
     {
-      "public_body_id": 1014,
-      "name": "An Garda Síochána",
-      "disclosure_page_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/",
-      "file_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/human-resource-management/human-resources-general-decision-logs-2015.html",
-      "file_type": "html",
-      "link_text": "Human Resources - General Decision Logs - 2015"
+      "public_body_id": 1667,
+      "name": "Road Safety Authority",
+      "disclosure_page_url": "https://www.rsa.ie/about/freedom-of-information",
+      "file_url": "https://www.rsa.ie/docs/default-source/about/freedom-of-information/2025/foi-non-personal-requests-2nd-qrt-2025.pdf?sfvrsn=52a338a1_1",
+      "file_type": "pdf",
+      "link_text": "2nd Quarter 2025",
+      "overridden": true,
+      "source_method": "manual"
     },
     {
-      "public_body_id": 1014,
-      "name": "An Garda Síochána",
-      "disclosure_page_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/",
-      "file_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/human-resource-management/human-resources-general-decision-logs-2016.html",
-      "file_type": "html",
-      "link_text": "Human Resources - General Decision Logs - 2016"
+      "public_body_id": 1667,
+      "name": "Road Safety Authority",
+      "disclosure_page_url": "https://www.rsa.ie/about/freedom-of-information",
+      "file_url": "https://www.rsa.ie/docs/default-source/about/freedom-of-information/2025/1st-quarter-2025.pdf?sfvrsn=8d2a90e1_1",
+      "file_type": "pdf",
+      "link_text": "1st Quarter 2025",
+      "overridden": true,
+      "source_method": "manual"
     },
     {
-      "public_body_id": 1014,
-      "name": "An Garda Síochána",
-      "disclosure_page_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/",
-      "file_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/human-resource-management/human-resources-general-decision-logs-2017.html",
-      "file_type": "html",
-      "link_text": "Human Resources - General Decision Logs - 2017"
+      "public_body_id": 1667,
+      "name": "Road Safety Authority",
+      "disclosure_page_url": "https://www.rsa.ie/about/freedom-of-information",
+      "file_url": "https://www.rsa.ie/docs/default-source/about/freedom-of-information/2024/4th-quarter-2024.pdf?sfvrsn=33732d55_3",
+      "file_type": "pdf",
+      "link_text": "4th Quarter 2024",
+      "overridden": true,
+      "source_method": "manual"
     },
     {
-      "public_body_id": 1014,
-      "name": "An Garda Síochána",
-      "disclosure_page_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/",
-      "file_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/human-resource-management/human-resources-general-decision-logs-2018.html",
-      "file_type": "html",
-      "link_text": "Human Resources - General Decision Logs - 2018"
+      "public_body_id": 1667,
+      "name": "Road Safety Authority",
+      "disclosure_page_url": "https://www.rsa.ie/about/freedom-of-information",
+      "file_url": "https://www.rsa.ie/docs/default-source/about/freedom-of-information/2024/3rd-quarter-2024.pdf?sfvrsn=8290827d_3",
+      "file_type": "pdf",
+      "link_text": "3rd Quarter 2024",
+      "overridden": true,
+      "source_method": "manual"
     },
     {
-      "public_body_id": 1014,
-      "name": "An Garda Síochána",
-      "disclosure_page_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/",
-      "file_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/human-resource-management/human-resources-general-decision-logs-2019.html",
-      "file_type": "html",
-      "link_text": "Human Resources - General Decision Logs - 2019"
+      "public_body_id": 1667,
+      "name": "Road Safety Authority",
+      "disclosure_page_url": "https://www.rsa.ie/about/freedom-of-information",
+      "file_url": "https://www.rsa.ie/docs/default-source/about/freedom-of-information/2024/2nd-quarter-2024.pdf?sfvrsn=20ef8e14_3",
+      "file_type": "pdf",
+      "link_text": "2nd Quarter 2024",
+      "overridden": true,
+      "source_method": "manual"
     },
     {
-      "public_body_id": 1014,
-      "name": "An Garda Síochána",
-      "disclosure_page_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/",
-      "file_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/human-resource-management/human-resources-general-decision-logs-2020.html",
-      "file_type": "html",
-      "link_text": "Human Resources - General Decision Logs - 2020"
+      "public_body_id": 1667,
+      "name": "Road Safety Authority",
+      "disclosure_page_url": "https://www.rsa.ie/about/freedom-of-information",
+      "file_url": "https://www.rsa.ie/docs/default-source/about/freedom-of-information/2024/1st-quarter-2024.pdf?sfvrsn=e2d25180_3",
+      "file_type": "pdf",
+      "link_text": "1st Quarter 2024",
+      "overridden": true,
+      "source_method": "manual"
     },
     {
-      "public_body_id": 1014,
-      "name": "An Garda Síochána",
-      "disclosure_page_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/",
-      "file_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/human-resource-management/human-resources-general-decision-logs-2021.html",
-      "file_type": "html",
-      "link_text": "Human Resources - General Decision Logs - 2021"
+      "public_body_id": 1667,
+      "name": "Road Safety Authority",
+      "disclosure_page_url": "https://www.rsa.ie/about/freedom-of-information",
+      "file_url": "https://www.rsa.ie/docs/default-source/about/freedom-of-information/2023/4th-quarter-2023.pdf?sfvrsn=9072a47d_3",
+      "file_type": "pdf",
+      "link_text": "4th Quarter 2023",
+      "overridden": true,
+      "source_method": "manual"
     },
     {
-      "public_body_id": 1014,
-      "name": "An Garda Síochána",
-      "disclosure_page_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/",
-      "file_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/human-resource-management/human-resources-general-decision-logs-2022.html",
-      "file_type": "html",
-      "link_text": "Human Resources - General Decision Logs - 2022"
+      "public_body_id": 1667,
+      "name": "Road Safety Authority",
+      "disclosure_page_url": "https://www.rsa.ie/about/freedom-of-information",
+      "file_url": "https://www.rsa.ie/docs/default-source/about/freedom-of-information/2023/3rd-quarter-2023.pdf?sfvrsn=dbf8a92b_3",
+      "file_type": "pdf",
+      "link_text": "3rd Quarter 2023",
+      "overridden": true,
+      "source_method": "manual"
     },
     {
-      "public_body_id": 1014,
-      "name": "An Garda Síochána",
-      "disclosure_page_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/",
-      "file_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/human-resource-management/human-resources-general-decision-logs-2023.html",
-      "file_type": "html",
-      "link_text": "Human Resources - General Decision Logs - 2023"
+      "public_body_id": 1667,
+      "name": "Road Safety Authority",
+      "disclosure_page_url": "https://www.rsa.ie/about/freedom-of-information",
+      "file_url": "https://www.rsa.ie/docs/default-source/about/freedom-of-information/2023/2nd-quarter-2023.pdf?sfvrsn=40029ae9_3",
+      "file_type": "pdf",
+      "link_text": "2nd Quarter 2023",
+      "overridden": true,
+      "source_method": "manual"
     },
     {
-      "public_body_id": 1014,
-      "name": "An Garda Síochána",
-      "disclosure_page_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/",
-      "file_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/human-resource-management/human-resources-general-decision-logs-2024.html",
-      "file_type": "html",
-      "link_text": "Human Resources - General Decision Logs - 2024"
+      "public_body_id": 1667,
+      "name": "Road Safety Authority",
+      "disclosure_page_url": "https://www.rsa.ie/about/freedom-of-information",
+      "file_url": "https://www.rsa.ie/docs/default-source/about/freedom-of-information/2023/1st-quarter-2023.pdf?sfvrsn=a5008311_3",
+      "file_type": "pdf",
+      "link_text": "1st Quarter 2023",
+      "overridden": true,
+      "source_method": "manual"
     },
     {
-      "public_body_id": 1014,
-      "name": "An Garda Síochána",
-      "disclosure_page_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/",
-      "file_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/human-resource-management/human-resources-general-decision-logs-2025.html",
-      "file_type": "html",
-      "link_text": "Human Resources - General Decision Logs - 2025"
+      "public_body_id": 1667,
+      "name": "Road Safety Authority",
+      "disclosure_page_url": "https://www.rsa.ie/about/freedom-of-information",
+      "file_url": "https://www.rsa.ie/docs/default-source/about/freedom-of-information/2022/4th-quarter-2022.pdf?sfvrsn=c6a1d75f_3",
+      "file_type": "pdf",
+      "link_text": "4th Quarter 2022",
+      "overridden": true,
+      "source_method": "manual"
     },
     {
-      "public_body_id": 1014,
-      "name": "An Garda Síochána",
-      "disclosure_page_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/",
-      "file_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/human-resource-management/human-resources-general-decision-logs-2026.html",
-      "file_type": "html",
-      "link_text": "Human Resources - General Decision Logs - 2026"
+      "public_body_id": 1667,
+      "name": "Road Safety Authority",
+      "disclosure_page_url": "https://www.rsa.ie/about/freedom-of-information",
+      "file_url": "https://www.rsa.ie/docs/default-source/about/freedom-of-information/2022/3rd-quarter-2022.pdf?sfvrsn=a57d452f_3",
+      "file_type": "pdf",
+      "link_text": "3rd Quarter 2022",
+      "overridden": true,
+      "source_method": "manual"
     },
     {
-      "public_body_id": 1014,
-      "name": "An Garda Síochána",
-      "disclosure_page_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/",
-      "file_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/internal-audit/internal-audit-general-decision-logs-2016.html",
-      "file_type": "html",
-      "link_text": "Internal Audit - General Decision Logs - 2016"
+      "public_body_id": 1667,
+      "name": "Road Safety Authority",
+      "disclosure_page_url": "https://www.rsa.ie/about/freedom-of-information",
+      "file_url": "https://www.rsa.ie/docs/default-source/about/freedom-of-information/2022/2nd-quarter-2022.pdf?sfvrsn=83ceebba_3",
+      "file_type": "pdf",
+      "link_text": "2nd Quarter 2022",
+      "overridden": true,
+      "source_method": "manual"
     },
     {
-      "public_body_id": 1014,
-      "name": "An Garda Síochána",
-      "disclosure_page_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/",
-      "file_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/internal-audit/internal-audit-general-decision-logs-2017.html",
-      "file_type": "html",
-      "link_text": "Internal Audit - General Decision Logs - 2017"
+      "public_body_id": 1667,
+      "name": "Road Safety Authority",
+      "disclosure_page_url": "https://www.rsa.ie/about/freedom-of-information",
+      "file_url": "https://www.rsa.ie/docs/default-source/about/freedom-of-information/2022/1st-quarter-2022.pdf?sfvrsn=d5353ce3_3",
+      "file_type": "pdf",
+      "link_text": "1st Quarter 2022",
+      "overridden": true,
+      "source_method": "manual"
     },
     {
-      "public_body_id": 1014,
-      "name": "An Garda Síochána",
-      "disclosure_page_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/",
-      "file_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/internal-audit/internal-audit-general-decision-logs-2018.html",
-      "file_type": "html",
-      "link_text": "Internal Audit - General Decision Logs - 2018"
+      "public_body_id": 1667,
+      "name": "Road Safety Authority",
+      "disclosure_page_url": "https://www.rsa.ie/about/freedom-of-information",
+      "file_url": "https://www.rsa.ie/docs/default-source/about/freedom-of-information/2021/foi-4th-qrt-2021.pdf?sfvrsn=289aa259_3",
+      "file_type": "pdf",
+      "link_text": "4th Quarter 2021",
+      "overridden": true,
+      "source_method": "manual"
     },
     {
-      "public_body_id": 1014,
-      "name": "An Garda Síochána",
-      "disclosure_page_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/",
-      "file_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/internal-audit/internal-audit-general-decision-logs-2019.html",
-      "file_type": "html",
-      "link_text": "Internal Audit - General Decision Logs 2019"
+      "public_body_id": 1667,
+      "name": "Road Safety Authority",
+      "disclosure_page_url": "https://www.rsa.ie/about/freedom-of-information",
+      "file_url": "https://www.rsa.ie/docs/default-source/about/freedom-of-information/2021/foi-3rd-qrt-2021.pdf?sfvrsn=95d54f60_3",
+      "file_type": "pdf",
+      "link_text": "3rd Quarter 2021",
+      "overridden": true,
+      "source_method": "manual"
     },
     {
-      "public_body_id": 1014,
-      "name": "An Garda Síochána",
-      "disclosure_page_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/",
-      "file_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/internal-audit/internal-audit-general-decision-logs-2020.html",
-      "file_type": "html",
-      "link_text": "Internal Audit - General Decision Logs 2020"
+      "public_body_id": 1667,
+      "name": "Road Safety Authority",
+      "disclosure_page_url": "https://www.rsa.ie/about/freedom-of-information",
+      "file_url": "https://www.rsa.ie/docs/default-source/about/freedom-of-information/2021/foi-2nd-qrt-2021.pdf?sfvrsn=86757ae9_3",
+      "file_type": "pdf",
+      "link_text": "2nd Quarter 2021",
+      "overridden": true,
+      "source_method": "manual"
     },
     {
-      "public_body_id": 1014,
-      "name": "An Garda Síochána",
-      "disclosure_page_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/",
-      "file_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/internal-audit/internal-audit-general-decision-logs-2021.html",
-      "file_type": "html",
-      "link_text": "Internal Audit - General Decision Logs 2021"
+      "public_body_id": 1667,
+      "name": "Road Safety Authority",
+      "disclosure_page_url": "https://www.rsa.ie/about/freedom-of-information",
+      "file_url": "https://www.rsa.ie/docs/default-source/about/freedom-of-information/2021/foi-1st-qrt-20211ad10929-4a43-4105-8258-f9efcb38ce5b.pdf?sfvrsn=f84da26f_3",
+      "file_type": "pdf",
+      "link_text": "1st Quarter 2021",
+      "overridden": true,
+      "source_method": "manual"
     },
     {
-      "public_body_id": 1014,
-      "name": "An Garda Síochána",
-      "disclosure_page_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/",
-      "file_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/internal-audit/internal-audit-general-decision-logs-2022.html",
-      "file_type": "html",
-      "link_text": "Internal Audit - General Decision Logs 2022"
+      "public_body_id": 1667,
+      "name": "Road Safety Authority",
+      "disclosure_page_url": "https://www.rsa.ie/about/freedom-of-information",
+      "file_url": "https://www.rsa.ie/docs/default-source/about/freedom-of-information/2020/foi-4th-qrt-2020.pdf?sfvrsn=eca47ba5_3",
+      "file_type": "pdf",
+      "link_text": "4th Quarter 2020",
+      "overridden": true,
+      "source_method": "manual"
     },
     {
-      "public_body_id": 1014,
-      "name": "An Garda Síochána",
-      "disclosure_page_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/",
-      "file_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/internal-audit/internal-audit-general-decision-logs-2023.html",
-      "file_type": "html",
-      "link_text": "Internal Audit - General Decision Logs 2023"
+      "public_body_id": 1667,
+      "name": "Road Safety Authority",
+      "disclosure_page_url": "https://www.rsa.ie/about/freedom-of-information",
+      "file_url": "https://www.rsa.ie/docs/default-source/about/freedom-of-information/2020/foi-3rd-qrt-2020.pdf?sfvrsn=e413e902_3",
+      "file_type": "pdf",
+      "link_text": "3rd Quarter 2020",
+      "overridden": true,
+      "source_method": "manual"
     },
     {
-      "public_body_id": 1014,
-      "name": "An Garda Síochána",
-      "disclosure_page_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/",
-      "file_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/internal-audit/internal-audit-general-decision-logs-2024.html",
-      "file_type": "html",
-      "link_text": "Internal Audit - General Decision Logs 2024"
+      "public_body_id": 1667,
+      "name": "Road Safety Authority",
+      "disclosure_page_url": "https://www.rsa.ie/about/freedom-of-information",
+      "file_url": "https://www.rsa.ie/docs/default-source/about/freedom-of-information/2020/foi-2nd-qrt-2020.pdf?sfvrsn=d7873edb_3",
+      "file_type": "pdf",
+      "link_text": "2nd Quarter 2020",
+      "overridden": true,
+      "source_method": "manual"
     },
     {
-      "public_body_id": 1014,
-      "name": "An Garda Síochána",
-      "disclosure_page_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/",
-      "file_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/internal-audit/internal-audit-general-decision-logs-2025.html",
-      "file_type": "html",
-      "link_text": "Internal Audit - General Decision Logs 2025"
+      "public_body_id": 1667,
+      "name": "Road Safety Authority",
+      "disclosure_page_url": "https://www.rsa.ie/about/freedom-of-information",
+      "file_url": "https://www.rsa.ie/docs/default-source/about/freedom-of-information/2020/foi-1st-qrt-2020.pdf?sfvrsn=9b09ee08_3",
+      "file_type": "pdf",
+      "link_text": "1st Quarter 2020",
+      "overridden": true,
+      "source_method": "manual"
     },
     {
-      "public_body_id": 1014,
-      "name": "An Garda Síochána",
-      "disclosure_page_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/",
-      "file_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/internal-audit/internal-audit-general-decision-logs-2026.html",
-      "file_type": "html",
-      "link_text": "Internal Audit - General Decision Logs 2026"
+      "public_body_id": 1667,
+      "name": "Road Safety Authority",
+      "disclosure_page_url": "https://www.rsa.ie/about/freedom-of-information",
+      "file_url": "https://www.rsa.ie/docs/default-source/about/freedom-of-information/2019/foi-4th-qrt-2019.pdf?sfvrsn=e694e44c_3",
+      "file_type": "pdf",
+      "link_text": "4th Quarter 2019",
+      "overridden": true,
+      "source_method": "manual"
+    },
+    {
+      "public_body_id": 1667,
+      "name": "Road Safety Authority",
+      "disclosure_page_url": "https://www.rsa.ie/about/freedom-of-information",
+      "file_url": "https://www.rsa.ie/docs/default-source/about/freedom-of-information/2019/foi-3rd-qrt-2019.pdf?sfvrsn=bdcf6a6b_3",
+      "file_type": "pdf",
+      "link_text": "3rd Quarter 2019",
+      "overridden": true,
+      "source_method": "manual"
+    },
+    {
+      "public_body_id": 1667,
+      "name": "Road Safety Authority",
+      "disclosure_page_url": "https://www.rsa.ie/about/freedom-of-information",
+      "file_url": "https://www.rsa.ie/docs/default-source/about/freedom-of-information/2019/foi-2nd-qrt-2019.pdf?sfvrsn=c8bd3259_3",
+      "file_type": "pdf",
+      "link_text": "2nd Quarter 2019",
+      "overridden": true,
+      "source_method": "manual"
+    },
+    {
+      "public_body_id": 1667,
+      "name": "Road Safety Authority",
+      "disclosure_page_url": "https://www.rsa.ie/about/freedom-of-information",
+      "file_url": "https://www.rsa.ie/docs/default-source/about/freedom-of-information/2019/foi-1st-qrt-2019.pdf?sfvrsn=d88d8788_3",
+      "file_type": "pdf",
+      "link_text": "1st Quarter 2019",
+      "overridden": true,
+      "source_method": "manual"
+    },
+    {
+      "public_body_id": 1735,
+      "name": "South East Technological University",
+      "disclosure_page_url": "https://www.setu.ie/about/policies-and-documents/freedom-of-information/foi-disclosure-log",
+      "file_url": "https://www.setu.ie/Craft/assets/general/FOI_Disclosure_Log_SETU_2025.pdf",
+      "file_type": "pdf",
+      "link_text": "FOI_Disclosure_Log_SETU_2025",
+      "overridden": true,
+      "source_method": "manual"
+    },
+    {
+      "public_body_id": 1735,
+      "name": "South East Technological University",
+      "disclosure_page_url": "https://www.setu.ie/about/policies-and-documents/freedom-of-information/foi-disclosure-log",
+      "file_url": "https://www.setu.ie/Craft/assets/downloads/FOI-Disclosure-Log-SETU-2024.pdf",
+      "file_type": "pdf",
+      "link_text": "FOI-Disclosure-Log-SETU-2024",
+      "overridden": true,
+      "source_method": "manual"
+    },
+    {
+      "public_body_id": 1735,
+      "name": "South East Technological University",
+      "disclosure_page_url": "https://www.setu.ie/about/policies-and-documents/freedom-of-information/foi-disclosure-log",
+      "file_url": "https://www.setu.ie/Craft/assets/downloads/FOI-Disclosure-Log-SETU-2023.pdf",
+      "file_type": "pdf",
+      "link_text": "FOI-Disclosure-Log-SETU-2023",
+      "overridden": true,
+      "source_method": "manual"
+    },
+    {
+      "public_body_id": 1735,
+      "name": "South East Technological University",
+      "disclosure_page_url": "https://www.setu.ie/about/policies-and-documents/freedom-of-information/foi-disclosure-log",
+      "file_url": "https://www.setu.ie/Craft/assets/downloads/FOI-Disclosure-Log-SETU-2022.pdf",
+      "file_type": "pdf",
+      "link_text": "FOI-Disclosure-Log-SETU-2022",
+      "overridden": true,
+      "source_method": "manual"
+    },
+    {
+      "public_body_id": 1754,
+      "name": "State Examinations Commission (SEC)",
+      "disclosure_page_url": "https://www.examinations.ie?l=en&mc=fo&sc=fi",
+      "file_url": "https://www.examinations.ie/misc-doc/EN-AU-60631869.pdf",
+      "file_type": "pdf",
+      "link_text": "FOI Disclosure Log 2025",
+      "overridden": true,
+      "source_method": "manual"
+    },
+    {
+      "public_body_id": 1754,
+      "name": "State Examinations Commission (SEC)",
+      "disclosure_page_url": "https://www.examinations.ie?l=en&mc=fo&sc=fi",
+      "file_url": "https://www.examinations.ie/misc-doc/EN-SC-49118952.pdf",
+      "file_type": "pdf",
+      "link_text": "FOI Disclosure Log 2024",
+      "overridden": true,
+      "source_method": "manual"
+    },
+    {
+      "public_body_id": 1754,
+      "name": "State Examinations Commission (SEC)",
+      "disclosure_page_url": "https://www.examinations.ie?l=en&mc=fo&sc=fi",
+      "file_url": "https://www.examinations.ie/misc-doc/EN-DP-41066757.pdf",
+      "file_type": "pdf",
+      "link_text": "FOI Disclosure Log 2023",
+      "overridden": true,
+      "source_method": "manual"
+    },
+    {
+      "public_body_id": 1754,
+      "name": "State Examinations Commission (SEC)",
+      "disclosure_page_url": "https://www.examinations.ie?l=en&mc=fo&sc=fi",
+      "file_url": "https://www.examinations.ie/misc-doc/EN-DP-73539436.pdf",
+      "file_type": "pdf",
+      "link_text": "FOI Disclosure Log 2022",
+      "overridden": true,
+      "source_method": "manual"
+    },
+    {
+      "public_body_id": 1754,
+      "name": "State Examinations Commission (SEC)",
+      "disclosure_page_url": "https://www.examinations.ie?l=en&mc=fo&sc=fi",
+      "file_url": "https://www.examinations.ie/misc-doc/EN-DP-4780256.pdf",
+      "file_type": "pdf",
+      "link_text": "FOI Disclosure Log 2021",
+      "overridden": true,
+      "source_method": "manual"
+    },
+    {
+      "public_body_id": 1754,
+      "name": "State Examinations Commission (SEC)",
+      "disclosure_page_url": "https://www.examinations.ie?l=en&mc=fo&sc=fi",
+      "file_url": "https://www.examinations.ie/misc-doc/EN-SE-99637338.pdf",
+      "file_type": "pdf",
+      "link_text": "FOI Disclosure Log 2020",
+      "overridden": true,
+      "source_method": "manual"
+    },
+    {
+      "public_body_id": 1754,
+      "name": "State Examinations Commission (SEC)",
+      "disclosure_page_url": "https://www.examinations.ie?l=en&mc=fo&sc=fi",
+      "file_url": "https://www.examinations.ie/misc-doc/EN-DP-24701267.pdf",
+      "file_type": "pdf",
+      "link_text": "FOI Disclosure Log 2019",
+      "overridden": true,
+      "source_method": "manual"
+    },
+    {
+      "public_body_id": 1754,
+      "name": "State Examinations Commission (SEC)",
+      "disclosure_page_url": "https://www.examinations.ie?l=en&mc=fo&sc=fi",
+      "file_url": "https://www.examinations.ie/misc-doc/EN-DP-29443157.pdf",
+      "file_type": "pdf",
+      "link_text": "FOI Disclosure Log 2018",
+      "overridden": true,
+      "source_method": "manual"
+    },
+    {
+      "public_body_id": 1754,
+      "name": "State Examinations Commission (SEC)",
+      "disclosure_page_url": "https://www.examinations.ie?l=en&mc=fo&sc=fi",
+      "file_url": "https://www.examinations.ie/misc-doc/EN-DP-4527438.pdf",
+      "file_type": "pdf",
+      "link_text": "FOI Disclosure Log 2017",
+      "overridden": true,
+      "source_method": "manual"
+    },
+    {
+      "public_body_id": 1754,
+      "name": "State Examinations Commission (SEC)",
+      "disclosure_page_url": "https://www.examinations.ie?l=en&mc=fo&sc=fi",
+      "file_url": "https://www.examinations.ie/misc-doc/EN-DP-63797522.pdf",
+      "file_type": "pdf",
+      "link_text": "FOI Disclosure Log 2016",
+      "overridden": true,
+      "source_method": "manual"
+    },
+    {
+      "public_body_id": 1762,
+      "name": "Sunbeam House Services CLG",
+      "disclosure_page_url": "https://sunbeam.ie/foi/",
+      "file_url": "https://sunbeam.ie/wp-content/uploads/2025/04/FOI-Details.pdf",
+      "file_type": "pdf",
+      "link_text": "FOI-Details",
+      "overridden": true,
+      "source_method": "manual"
+    },
+    {
+      "public_body_id": 1767,
+      "name": "Sustainable Energy Authority of Ireland (SEAI)",
+      "disclosure_page_url": "https://www.seai.ie/about/corporate-governance/foi-publication-scheme",
+      "file_url": "https://www.seai.ie/sites/default/files/2025-05/Information-Disclosure-Log-2024.xlsx",
+      "file_type": "xlsx",
+      "link_text": "Information-Disclosure-Log-2024",
+      "overridden": true,
+      "source_method": "manual"
+    },
+    {
+      "public_body_id": 1767,
+      "name": "Sustainable Energy Authority of Ireland (SEAI)",
+      "disclosure_page_url": "https://www.seai.ie/about/corporate-governance/foi-publication-scheme",
+      "file_url": "https://www.seai.ie/sites/default/files/about/corporate-governance/foi-publication-scheme/Information-Request-Disclosure-Log-2023.pdf",
+      "file_type": "pdf",
+      "link_text": "Information-Request-Disclosure-Log-2023",
+      "overridden": true,
+      "source_method": "manual"
+    },
+    {
+      "public_body_id": 1767,
+      "name": "Sustainable Energy Authority of Ireland (SEAI)",
+      "disclosure_page_url": "https://www.seai.ie/about/corporate-governance/foi-publication-scheme",
+      "file_url": "https://www.seai.ie/sites/default/files/about/corporate-governance/foi-publication-scheme/AIE_FOI-request-log-2022.pdf",
+      "file_type": "pdf",
+      "link_text": "AIE_FOI-request-log-2022",
+      "overridden": true,
+      "source_method": "manual"
+    },
+    {
+      "public_body_id": 1767,
+      "name": "Sustainable Energy Authority of Ireland (SEAI)",
+      "disclosure_page_url": "https://www.seai.ie/about/corporate-governance/foi-publication-scheme",
+      "file_url": "https://www.seai.ie/sites/default/files/about/corporate-governance/foi-publication-scheme/AIE_FOI-request-log-2021.pdf",
+      "file_type": "pdf",
+      "link_text": "AIE_FOI-request-log-2021",
+      "overridden": true,
+      "source_method": "manual"
+    },
+    {
+      "public_body_id": 1767,
+      "name": "Sustainable Energy Authority of Ireland (SEAI)",
+      "disclosure_page_url": "https://www.seai.ie/about/corporate-governance/foi-publication-scheme",
+      "file_url": "https://www.seai.ie/sites/default/files/about/corporate-governance/foi-publication-scheme/Information-Request-Disclosures-Log-2020.pdf",
+      "file_type": "pdf",
+      "link_text": "Information-Request-Disclosures-Log-2020",
+      "overridden": true,
+      "source_method": "manual"
+    },
+    {
+      "public_body_id": 1767,
+      "name": "Sustainable Energy Authority of Ireland (SEAI)",
+      "disclosure_page_url": "https://www.seai.ie/about/corporate-governance/foi-publication-scheme",
+      "file_url": "https://www.seai.ie/sites/default/files/about/corporate-governance/foi-publication-scheme/Information-Request-Disclosures-Log-2019.pdf",
+      "file_type": "pdf",
+      "link_text": "Information-Request-Disclosures-Log-2019",
+      "overridden": true,
+      "source_method": "manual"
+    },
+    {
+      "public_body_id": 1767,
+      "name": "Sustainable Energy Authority of Ireland (SEAI)",
+      "disclosure_page_url": "https://www.seai.ie/about/corporate-governance/foi-publication-scheme",
+      "file_url": "https://www.seai.ie/sites/default/files/about/corporate-governance/foi-publication-scheme/Information-Request-Disclosures-Log-2018.pdf",
+      "file_type": "pdf",
+      "link_text": "Information-Request-Disclosures-Log-2018",
+      "overridden": true,
+      "source_method": "manual"
+    },
+    {
+      "public_body_id": 1767,
+      "name": "Sustainable Energy Authority of Ireland (SEAI)",
+      "disclosure_page_url": "https://www.seai.ie/about/corporate-governance/foi-publication-scheme",
+      "file_url": "https://www.seai.ie/sites/default/files/about/corporate-governance/foi-publication-scheme/Information-Request-Disclosures-Log-2017.pdf",
+      "file_type": "pdf",
+      "link_text": "Information-Request-Disclosures-Log-2017",
+      "overridden": true,
+      "source_method": "manual"
+    },
+    {
+      "public_body_id": 1767,
+      "name": "Sustainable Energy Authority of Ireland (SEAI)",
+      "disclosure_page_url": "https://www.seai.ie/about/corporate-governance/foi-publication-scheme",
+      "file_url": "https://www.seai.ie/sites/default/files/about/corporate-governance/foi-publication-scheme/Information-Request-Disclosures-Log-2016.pdf",
+      "file_type": "pdf",
+      "link_text": "Information-Request-Disclosures-Log-2016",
+      "overridden": true,
+      "source_method": "manual"
+    },
+    {
+      "public_body_id": 1847,
+      "name": "Veterinary Council of Ireland",
+      "disclosure_page_url": "https://vci.ie/freedom-of-information/",
+      "file_url": "https://vci.ie/wp-content/uploads/2026/03/VCI-FOI-Disclosures-February-2026.pdf",
+      "file_type": "pdf",
+      "link_text": "VCI-FOI-Disclosures-February-2026",
+      "overridden": true,
+      "source_method": "manual"
+    },
+    {
+      "public_body_id": 1229,
+      "name": "Donegal Education and Training Board",
+      "disclosure_page_url": "https://www.donegaletb.ie/donegal-etb/publications-resources/",
+      "file_url": "https://drive.google.com/uc?export=download&id=1F0Wm-QOcw5-BU6kevQrycqKyRAe5UOhv",
+      "file_type": "pdf",
+      "link_text": "FOI Disclosure Log 2018",
+      "overridden": true,
+      "source_method": "manual"
+    },
+    {
+      "public_body_id": 1229,
+      "name": "Donegal Education and Training Board",
+      "disclosure_page_url": "https://www.donegaletb.ie/donegal-etb/publications-resources/",
+      "file_url": "https://drive.google.com/uc?export=download&id=1Hv4hW74zCHqX3kqpHyKT2CmZW0hZZEJY",
+      "file_type": "pdf",
+      "link_text": "FOI Disclosure Log 2019",
+      "overridden": true,
+      "source_method": "manual"
+    },
+    {
+      "public_body_id": 1229,
+      "name": "Donegal Education and Training Board",
+      "disclosure_page_url": "https://www.donegaletb.ie/donegal-etb/publications-resources/",
+      "file_url": "https://drive.google.com/uc?export=download&id=1HDvqJhNNqLlk593-z5xqya_1gd6nQLe5",
+      "file_type": "pdf",
+      "link_text": "FOI Disclosure Log 2020",
+      "overridden": true,
+      "source_method": "manual"
+    },
+    {
+      "public_body_id": 1229,
+      "name": "Donegal Education and Training Board",
+      "disclosure_page_url": "https://www.donegaletb.ie/donegal-etb/publications-resources/",
+      "file_url": "https://drive.google.com/uc?export=download&id=1hFUbM28gLW9Rp7_sD6E8up5wwGL20viP",
+      "file_type": "pdf",
+      "link_text": "FOI Disclosure Log 2021",
+      "overridden": true,
+      "source_method": "manual"
+    },
+    {
+      "public_body_id": 1229,
+      "name": "Donegal Education and Training Board",
+      "disclosure_page_url": "https://www.donegaletb.ie/donegal-etb/publications-resources/",
+      "file_url": "https://drive.google.com/uc?export=download&id=1F2cB_ORBto5FMHJPVJ7HsLRU2FOm4vZo",
+      "file_type": "pdf",
+      "link_text": "FOI Disclosure Log 2022",
+      "overridden": true,
+      "source_method": "manual"
+    },
+    {
+      "public_body_id": 1229,
+      "name": "Donegal Education and Training Board",
+      "disclosure_page_url": "https://www.donegaletb.ie/donegal-etb/publications-resources/",
+      "file_url": "https://drive.google.com/uc?export=download&id=1LYzVLOYOpAqKDeotQksg5sxCPRhM81zW",
+      "file_type": "pdf",
+      "link_text": "FOI Disclosure Log 2023",
+      "overridden": true,
+      "source_method": "manual"
+    },
+    {
+      "public_body_id": 1229,
+      "name": "Donegal Education and Training Board",
+      "disclosure_page_url": "https://www.donegaletb.ie/donegal-etb/publications-resources/",
+      "file_url": "https://drive.google.com/uc?export=download&id=1ZIclQU2-NNgQIFLm3NtqoGaSWyrJ2kce",
+      "file_type": "pdf",
+      "link_text": "FOI Disclosure Log 2024",
+      "overridden": true,
+      "source_method": "manual"
+    },
+    {
+      "public_body_id": 1229,
+      "name": "Donegal Education and Training Board",
+      "disclosure_page_url": "https://www.donegaletb.ie/donegal-etb/publications-resources/",
+      "file_url": "https://drive.google.com/uc?export=download&id=1HYaQ_v-UwuZwXUBxd8zCoUJ_Uw9wBbeQ",
+      "file_type": "pdf",
+      "link_text": "Annual FOI Disclosure Log 2025",
+      "overridden": true,
+      "source_method": "manual"
+    },
+    {
+      "public_body_id": 1229,
+      "name": "Donegal Education and Training Board",
+      "disclosure_page_url": "https://www.donegaletb.ie/donegal-etb/publications-resources/",
+      "file_url": "https://drive.google.com/uc?export=download&id=1Le6csmPunbamo7AGxeN9Va0YKcuOWuGU",
+      "file_type": "pdf",
+      "link_text": "Q2 2026 - FOI Disclosure Log",
+      "overridden": true,
+      "source_method": "manual"
+    },
+    {
+      "public_body_id": 1229,
+      "name": "Donegal Education and Training Board",
+      "disclosure_page_url": "https://www.donegaletb.ie/donegal-etb/publications-resources/",
+      "file_url": "https://drive.google.com/uc?export=download&id=1MheTK9fPZcYAZZObEe8810BCvJlnX2Qi",
+      "file_type": "pdf",
+      "link_text": "Q1 2026 - FOI Disclosure Log",
+      "overridden": true,
+      "source_method": "manual"
+    },
+    {
+      "public_body_id": 1229,
+      "name": "Donegal Education and Training Board",
+      "disclosure_page_url": "https://www.donegaletb.ie/donegal-etb/publications-resources/",
+      "file_url": "https://drive.google.com/uc?export=download&id=1o-WlVrUt5Bri_xcTdxRqkj2BoQRRWrqZ",
+      "file_type": "pdf",
+      "link_text": "Q3 2026 - FOI Disclosure Log",
+      "overridden": true,
+      "source_method": "manual"
     }
   ]
 }
