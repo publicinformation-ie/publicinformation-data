@@ -38,6 +38,20 @@ def resolve_step_index(steps, name):
     return None
 
 
+def step_environment(pipeline_dir, src_path):
+    """Environment for a step's subprocess, without any remote database settings.
+
+    A pipeline run never writes to a remote database: production belongs to
+    publicinformation-web, and db_upload refuses it. Without DATABASE_URL,
+    db_upload fills local.db at the repo root.
+    """
+    env = {**os.environ, "PYTHONPATH": f"{pipeline_dir}{os.pathsep}{src_path}"}
+    if env.get("DATABASE_URL", "").startswith(("libsql:", "http:", "https:")):
+        del env["DATABASE_URL"]
+        env.pop("DATABASE_AUTH_TOKEN", None)
+    return env
+
+
 def main():
     parser = argparse.ArgumentParser(description="Pipeline runner")
     parser.add_argument("pipeline_dir", nargs="?", default=".",
@@ -104,6 +118,10 @@ def main():
     # Pipelines live at <repo_root>/pipelines/<name>/, so repo_root is two levels up
     src_path = repo_root / "src"
 
+    env = step_environment(pipeline_dir, src_path)
+    if "DATABASE_URL" in os.environ and "DATABASE_URL" not in env:
+        print("Ignoring the remote DATABASE_URL: pipeline runs use local.db")
+
     prev_out = None
 
     for index, step_name in enumerate(steps):
@@ -163,7 +181,6 @@ def main():
         if args.doc is not None:
             cmd += ["--doc", args.doc]
 
-        env = {**os.environ, "PYTHONPATH": f"{pipeline_dir}{os.pathsep}{src_path}"}
         result = subprocess.run(cmd, env=env)
 
         if result.returncode != 0:
