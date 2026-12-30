@@ -69,6 +69,8 @@ _INSERT_TOPIC = "INSERT INTO topics (slug, label, match_count) VALUES (?,?,?)"
 _INSERT_KEYWORD = "INSERT INTO topic_keywords (topic_slug, keyword) VALUES (?,?)"
 _INSERT_TOPIC_DISCLOSURE = "INSERT INTO topic_disclosures (topic_slug, foi_disclosure_id) VALUES (?,?)"
 
+_ID_PAGE_SIZE = 5000
+
 
 def apply_schema_migrations(db):
     """Apply incremental schema changes that CREATE TABLE IF NOT EXISTS cannot handle."""
@@ -226,6 +228,25 @@ def upload_disclosure_files(db, steps_dir):
     return len(rows)
 
 
+def read_disclosure_ids(db, after_id, page_size=_ID_PAGE_SIZE):
+    """{(public_body_id, file_url, foi_reference_id): id} for rows above after_id.
+
+    Read in pages: the database server rejects a response that is too large.
+    """
+    id_map = {}
+    while True:
+        page = db.execute(
+            "SELECT id, public_body_id, file_url, foi_reference_id FROM foi_disclosures "
+            "WHERE id > ? ORDER BY id LIMIT ?",
+            [after_id, page_size],
+        )
+        for r in page:
+            id_map[(r["public_body_id"], r["file_url"], r["foi_reference_id"])] = r["id"]
+        if len(page) < page_size:
+            return id_map
+        after_id = page[-1]["id"]
+
+
 def upload_foi_disclosures(db, steps_dir):
     """Returns (count, {(public_body_id, file_url, foi_reference_id): db_id}) for topic linking."""
     data = read_json(steps_dir / "extract_disclosures_deduplicate" / "output.json")
@@ -240,12 +261,7 @@ def upload_foi_disclosures(db, steps_dir):
     ]
     max_before = db.execute("SELECT COALESCE(MAX(id), 0) AS m FROM foi_disclosures")[0]["m"]
     db.executemany(_INSERT_FOI_DISCLOSURE, rows)
-    id_rows = db.execute(
-        "SELECT id, public_body_id, file_url, foi_reference_id FROM foi_disclosures WHERE id > ?",
-        [max_before],
-    )
-    id_map = {(r["public_body_id"], r["file_url"], r["foi_reference_id"]): r["id"] for r in id_rows}
-    return len(rows), id_map
+    return len(rows), read_disclosure_ids(db, max_before)
 
 
 def upload_topics(db, steps_dir, disclosure_id_map):
