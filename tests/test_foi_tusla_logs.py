@@ -42,7 +42,7 @@ def test_a_description_starts_where_its_own_cell_does():
 def test_owner_rulings_on_personal_data():
     by_ref = {r["foi_reference_id"]: r["request_description"] for _, r in _published()}
     assert "as held by [name removed] between" in by_ref["CU2023029"]
-    for ref in ("CU2023047", "CU2023073", "CU2023076", "FOI-0106-2021"):
+    for ref in ("CU2023047", "CU2023080", "CU2024083", "FOI-0115-2021"):
         assert by_ref[ref] is None
     ids = {"54f345091edd", "db0c9aecb5c0", "47e6a3836aa4", "528aa536aad6"}
     topics = json.loads((ROOT / "public/topics.json").read_text(encoding="utf-8"))

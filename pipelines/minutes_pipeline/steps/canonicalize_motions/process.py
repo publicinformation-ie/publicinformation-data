@@ -8,6 +8,7 @@ from lib.body_refs import slugify
 from lib.cli_utils import add_common_args, filter_by_public_body, merge_replacing_body
 from lib.file_utils import read_json, write_json, write_status
 
+from steps.canonicalize_motions.address_rules import redact_address
 from steps.canonicalize_motions.referrals import only_referred
 from steps.canonicalize_motions.staff_reports import RULED_BODIES, report_status
 from steps.canonicalize_motions.text_repair import repair
@@ -169,6 +170,15 @@ def canonicalize_records(input_records, authorities, body_id=None, errors_out=No
                                             "status": decided,
                                             "file_url": record.get("file_url")})
                     status_label = decided
+            text, redacted = redact_address(raw, bid, meeting_date)
+            if not redacted:
+                errors.append({
+                    "error_type": "AddressRuleNotApplied",
+                    "error_message": "motion left out: its home address could not be located",
+                    "context": {"public_body_id": bid, "file_url": record.get("file_url"),
+                                "motion_id": motion_id},
+                })
+                continue
             canonical.append({
                 "motion_id": motion_id,
                 "public_body_id": bid,
@@ -179,7 +189,7 @@ def canonicalize_records(input_records, authorities, body_id=None, errors_out=No
                 "meeting_date": meeting_date,
                 "meeting_type": meeting_type,
                 "source_file_url": record.get("file_url"),
-                "motion_text": raw,
+                "motion_text": text,
                 "proposer": repair(motion.get("proposer")),
                 "seconder": repair(motion.get("seconder")),
                 "status": status_label,

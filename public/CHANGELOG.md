@@ -20,7 +20,7 @@ Content change. `owl:versionInfo` stays 1.2.0: no schema change. 93,495 -> 93,51
 - 21 requests from these logs that were missing or joined to another request. Each has a new `id`.
 
 ### Withheld
-- The descriptions of four requests (CU2023047, CU2023073, CU2023076 and FOI-0106-2021), by the dataset owner's decision.
+- The descriptions of four requests (CU2023047, CU2023080, CU2024083 and FOI-0115-2021), by the dataset owner's decision.
 - The decision of one request (FOI-0075-2021): the log says "Not accepted as transfer".
 
 ## [foi-disclosures 1.2.0] - 2026-12-30 (Tusla 2021 to 2023 descriptions withheld)
@@ -33,6 +33,13 @@ Content change. `owl:versionInfo` stays 1.2.0: no schema change. No requests are
 - Known faults still published in these logs: 15 rows join two requests and carry both references, and 6 requests are missing. Check the source log before relying on any of these records.
 - These requests no longer appear in `topics.json`.
 - Releases already published at `releases.publicinformation.ie` cannot be changed and may still hold the wrong values.
+
+## [motions] - 2026-12-30 (home addresses removed)
+
+Content change. `owl:versionInfo` stays 3.1.0: no schema change. No motion added or removed.
+
+### Changed
+- Home addresses of private individuals in five Carlow County Council land disposal motions are replaced with `[address removed]`, in the current files and in the v2.0.0 and v3.0.0 snapshots.
 
 ## [foi-request-files 1.3.0] - 2026-12-30 (logs downloaded by hand)
 

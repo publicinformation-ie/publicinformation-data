@@ -220,3 +220,10 @@ def test_unmatched_motion_in_a_copy_is_logged_not_published():
 def test_other_meeting_in_a_copy_is_added():
     new = motion(1, url="https://x.ie/a_0.pdf", meeting="kerry/2026-11-16")
     assert copy_of_a(new)[0] == [motion(1), new]
+
+
+def test_rerun_does_not_bring_back_redacted_text():
+    published = [motion(1, text="Approve the disposal of a site to Jo Bloggs of [address removed]")]
+    extracted = [motion(1, text="Approve the disposal of a site to Jo Bloggs of 7 Elm Street")]
+    records, _, _ = keep(published, extracted)
+    assert records == published
