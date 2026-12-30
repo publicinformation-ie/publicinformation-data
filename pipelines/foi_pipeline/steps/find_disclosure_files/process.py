@@ -71,7 +71,8 @@ def _fetch_one(item, html_logs, previous, cache_dir):
     """Fetch disclosure files for one body.
 
     Returns (body_id, name, url, items, errors, candidate, retry). ``retry`` is
-    True when a listed body had a page that could not be read. ``candidate`` is
+    True when a page could not be read. The body's ``previous`` records
+    ({file URL: record}) that were then not read again are kept. ``candidate`` is
     None when the start page was not looked at, else the number of log tables
     on the page of a body that is not on the list.
     """
@@ -79,6 +80,10 @@ def _fetch_one(item, html_logs, previous, cache_dir):
     url = item["disclosure_page_url"]
     name = item.get("name", "")
     items, errors, responses, candidate, retry = [], [], {}, None, False
+    failed_pages: list = []
+    # Web page records are kept by _page_records, and only for listed bodies
+    previous_pages = {u: r for u, r in previous.items() if r.get("file_type") == "html"}
+    previous_files = {u: r for u, r in previous.items() if r.get("file_type") != "html"}
     try:
         ext = Path(urlparse(url).path).suffix.lower()
         if ext in FILE_EXTENSIONS:
@@ -92,30 +97,38 @@ def _fetch_one(item, html_logs, previous, cache_dir):
             }]
         else:
             responses[url] = fetch("GET", url, allow_redirects=True)
+            status = responses[url].status_code
+            if status != 200:
+                raise RuntimeError(f"HTTP {status} for {url}")
             items = [
                 {"public_body_id": body_id, "name": name, "disclosure_page_url": url, **f}
-                for f in find_file_links(responses[url].text, url)
+                for f in find_file_links(responses[url].text, url, failed_pages=failed_pages)
             ]
     except Exception as e:
         errors.append((type(e).__name__, str(e), url))
 
     entry = listed_entry(html_logs, body_id)
     start_failed = bool(errors)
+    errors += [(type(e).__name__, str(e), page_url) for page_url, e in failed_pages]
+    retry = bool(errors)
     try:
         if entry:
             records, page_errors, fetch_failed = _page_records(
-                item, entry, responses, previous, cache_dir)
-            retry = start_failed or fetch_failed
+                item, entry, responses, previous_pages, cache_dir)
+            retry = retry or fetch_failed
             items += records
-            # The start page's fetch error is already logged
+            # A page whose fetch error is already logged is not logged again
             errors += [e for e in page_errors if e[2] not in {failed[2] for failed in errors}]
-        elif body_id not in html_logs and responses:
+        elif body_id not in html_logs and responses and not start_failed:
             candidate = extract_page(responses[url].text, {"identity": "content"}).tables
     except Exception as e:
         errors.append((type(e).__name__, str(e), url))
         if entry:
-            items += list(previous.values())
+            items += list(previous_pages.values())
             retry = True
+    if start_failed or failed_pages:
+        read = {i["file_url"] for i in items}
+        items += [r for file_url, r in sorted(previous_files.items()) if file_url not in read]
     return body_id, name, url, items, errors, candidate, retry
 
 
@@ -137,10 +150,9 @@ def process(input_data, step_dir, writer, verbose=False, max_workers=10,
     errors_path = Path(step_dir) / "errors.json"
     html_logs = html_logs or {}
     cache_dir = cache_dir or Path(step_dir).parent / "verify_disclosure_files" / "cache"
-    previous_pages: dict = {}
+    previous_by_body: dict = {}
     for record in previous:
-        if record.get("file_type") == "html":
-            previous_pages.setdefault(record["public_body_id"], {})[record["file_url"]] = record
+        previous_by_body.setdefault(record["public_body_id"], {})[record["file_url"]] = record
 
     pending = [item for item in input_data["results"]
                if not writer.is_processed(item["public_body_id"])]
@@ -154,7 +166,7 @@ def process(input_data, step_dir, writer, verbose=False, max_workers=10,
 
     with ThreadPoolExecutor(max_workers=max_workers) as executor:
         futures = {executor.submit(_fetch_one, item, html_logs,
-                                   previous_pages.get(item["public_body_id"], {}), cache_dir): item
+                                   previous_by_body.get(item["public_body_id"], {}), cache_dir): item
                    for item in pending}
         for future in as_completed(futures):
             body_id, name, url, items, errors, candidate, retry = future.result()

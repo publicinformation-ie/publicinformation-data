@@ -1,0 +1,155 @@
+{
+  "https://assets.ombudsman.ie/media/285500/13f8b82e-c1cf-421d-83b9-2a5221e11f80.xlsx": {
+    "reason": "One sheet a year. 2017 has the columns of 2016; 2018-2026 have four columns and no dates, so each row takes its sheet's year as log_period (checked 2026-12-29).",
+    "period_from_sheet_name": true,
+    "sheets": [
+      {
+        "name": "2017",
+        "columns": {
+          "Reference Number Assigned by the Office": "Reference Number Assigned by the Office",
+          "Date of Receipt of Request in Office": "Date of Receipt of Request in Office",
+          "Category of Applicant": "Category of Applicant",
+          "Summary of the Information/Records Requested": "Summary of the Information/Records Requested",
+          "Date When the Decision Issued to the Applicant": "Date When the Decision Issued to the Applicant",
+          "Summary of Decision": "Summary of Decision"
+        }
+      },
+      {
+        "name": "2018",
+        "columns": {
+          "Reference": "Reference Number Assigned by the Office",
+          "Requester": "Category of Applicant",
+          "Details": "Summary of the Information/Records Requested",
+          "Decision": "Summary of Decision"
+        }
+      },
+      {
+        "name": "2019",
+        "columns": {
+          "Reference": "Reference Number Assigned by the Office",
+          "Requester": "Category of Applicant",
+          "Details": "Summary of the Information/Records Requested",
+          "Decision": "Summary of Decision"
+        }
+      },
+      {
+        "name": "2020",
+        "columns": {
+          "Reference": "Reference Number Assigned by the Office",
+          "Requester": "Category of Applicant",
+          "Details": "Summary of the Information/Records Requested",
+          "Decision": "Summary of Decision"
+        }
+      },
+      {
+        "name": "2021",
+        "columns": {
+          "Reference": "Reference Number Assigned by the Office",
+          "Requester": "Category of Applicant",
+          "Details": "Summary of the Information/Records Requested",
+          "Decision": "Summary of Decision"
+        }
+      },
+      {
+        "name": "2022",
+        "columns": {
+          "Reference": "Reference Number Assigned by the Office",
+          "Requester": "Category of Applicant",
+          "Details": "Summary of the Information/Records Requested",
+          "Decision": "Summary of Decision"
+        }
+      },
+      {
+        "name": "2023",
+        "columns": {
+          "Reference": "Reference Number Assigned by the Office",
+          "Requester": "Category of Applicant",
+          "Details": "Summary of the Information/Records Requested",
+          "Decision": "Summary of Decision"
+        }
+      },
+      {
+        "name": "2024",
+        "columns": {
+          "Reference": "Reference Number Assigned by the Office",
+          "Requester": "Category of Applicant",
+          "Details": "Summary of the Information/Records Requested",
+          "Decision": "Summary of Decision"
+        }
+      },
+      {
+        "name": "2025",
+        "columns": {
+          "Reference": "Reference Number Assigned by the Office",
+          "Requester": "Category of Applicant",
+          "Details": "Summary of the Information/Records Requested",
+          "Decision": "Summary of Decision"
+        }
+      },
+      {
+        "name": "2026",
+        "columns": {
+          "Reference": "Reference Number Assigned by the Office",
+          "Requester": "Category of Applicant",
+          "Details": "Summary of the Information/Records Requested",
+          "Decision": "Summary of Decision"
+        }
+      }
+    ]
+  },
+  "https://tus.ie/app/uploads/ProfessionalServices/FOI/Combined-Disclosure-Logs-by-year-from-2021.xlsx": {
+    "reason": "One sheet a year. From 2022 the outcome is under 'Decision' and 'Summary of the Decision' holds reasons; in 2021 the outcome is under 'Summary of the Decision' (checked 2026-12-29).",
+    "sheets": [
+      {
+        "name": "2022",
+        "columns": {
+          "Reference No assigned by the FOI Office": "Reference No assigned by the FOI Office",
+          "Date of Receipt of FOI Request": "Date of Receipt of FOI Request",
+          "Category of Applicant": "Category of Applicant",
+          "Summary of the Information/Records Requested": "Summary of the Information/Records Requested",
+          "Date the Decision was Issued to the applicant": "Date the Decision was Issued to the applicant",
+          "Decision": "Summary of the Decision",
+          "Summary of the Decision": null
+        }
+      },
+      {
+        "name": "2023",
+        "columns": {
+          "Reference No assigned by the FOI Office": "Reference No assigned by the FOI Office",
+          "Date of Receipt of FOI Request": "Date of Receipt of FOI Request",
+          "Category of Applicant": "Category of Applicant",
+          "Summary of the Information/Records Requested": "Summary of the Information/Records Requested",
+          "Date the Decision was Issued to the applicant": "Date the Decision was Issued to the applicant",
+          "Decision": "Summary of the Decision",
+          "Summary of the Decision": null
+        }
+      },
+      {
+        "name": "2024",
+        "columns": {
+          "Reference No assigned by the FOI Office": "Reference No assigned by the FOI Office",
+          "Date of Receipt of FOI Request": "Date of Receipt of FOI Request",
+          "Category of Applicant": "Category of Applicant",
+          "Summary of the Information/Records Requested": "Summary of the Information/Records Requested",
+          "Date the Decision was Issued to the applicant": "Date the Decision was Issued to the applicant",
+          "Decision": "Summary of the Decision",
+          "Summary of the Decision": null,
+          "Section of the FOI Act": null
+        }
+      },
+      {
+        "name": "2025",
+        "columns": {
+          "Reference No assigned by the FOI Office": "Reference No assigned by the FOI Office",
+          "Date of Receipt": "Date of Receipt of FOI Request",
+          "Category of Applicant": "Category of Applicant",
+          "Summary of the Information/Records Requested": "Summary of the Information/Records Requested",
+          "Date the Decision was Issued to the applicant": "Date the Decision was Issued to the applicant",
+          "Decision": "Summary of the Decision",
+          "Summary of the Decision": null,
+          "Section of the FOI Act": null
+        }
+      }
+    ]
+  }
+}

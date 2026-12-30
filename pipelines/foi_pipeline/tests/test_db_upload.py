@@ -602,3 +602,31 @@ def test_public_body_scoped_skips_and_exits_clean(tmp_path, monkeypatch):
         _proc.main()
     assert exc.value.code == 0  # clean exit (not an error)
     assert not out.exists()  # no output written
+
+
+def test_db_upload_stores_log_period(db, tmp_path):
+    data = make_foi_disclosures()
+    data["results"][0]["decision_date"] = None
+    data["results"][0]["log_period"] = "2026-Q1"
+    step = tmp_path / "extract_disclosures_deduplicate"
+    step.mkdir()
+    (step / "output.json").write_text(json.dumps(data), encoding="utf-8")
+    db.execute(
+        "INSERT INTO public_bodies (public_body_id, public_body_name, public_body_url, public_body_category) VALUES (?,?,?,?)",
+        [1, "Body 1", "https://body1.ie", "Government Department"],
+    )
+    upload_foi_disclosures(db, tmp_path)
+    rows = db.execute("SELECT log_period FROM foi_disclosures ORDER BY id")
+    assert [r["log_period"] for r in rows] == ["2026-Q1", None]
+
+
+def test_migration_adds_log_period_to_existing_table():
+    from steps.db_upload.process import apply_schema_migrations
+    client = DbClient(":memory:")
+    client.executescript(
+        "CREATE TABLE public_bodies (public_body_id INTEGER PRIMARY KEY);"
+        "CREATE TABLE foi_disclosures (id INTEGER PRIMARY KEY);"
+    )
+    apply_schema_migrations(client)
+    assert "log_period" in {r["name"] for r in client.execute("PRAGMA table_info(foi_disclosures)")}
+    client.close()

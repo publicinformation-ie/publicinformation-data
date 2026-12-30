@@ -384,5 +384,18 @@
       "5": "decision_date"
     }
   },
-  "https://www.comreg.ie/media/2016/03/Disclosure-Log-2015-Publication-1.pdf": {"source_method": "manual", "overridden": true, "pdf_extractor": "camelot_lattice", "column_mapping": {"1": ["foi_reference_id", "requester_type"], "2": "request_description", "3": "decision_status", "4": "decision_date"}}
+  "https://www.comreg.ie/media/2016/03/Disclosure-Log-2015-Publication-1.pdf": {"source_method": "manual", "overridden": true, "pdf_extractor": "camelot_lattice", "column_mapping": {"1": ["foi_reference_id", "requester_type"], "2": "request_description", "3": "decision_status", "4": "decision_date"}},
+  "https://www.legalaidboard.ie/media/bxbn0eny/foi-disclosure-log.csv": {
+    "source_method": "manual",
+    "overridden": true,
+    "column_mapping": {
+      "0": "foi_reference_id",
+      "1": "requester_type",
+      "2": "request_description",
+      "3": "decision_status",
+      "4": null,
+      "5": "decision_date",
+      "6": "date_received"
+    }
+  }
 }

@@ -17,15 +17,16 @@ LATEST_DIR = "public/latest/foi-disclosures"
 JSONLD_OUTPUT_PATH = f"{LATEST_DIR}/foi-disclosures.jsonld"
 CSV_OUTPUT_PATH = f"{LATEST_DIR}/foi-disclosures.csv"
 XLSX_OUTPUT_PATH = f"{LATEST_DIR}/foi-disclosures.xlsx"
-DATASET_VERSION = "1.1.0"
+DATASET_VERSION = "1.2.0"
 TTL_PATH = "public/catalog/dataset-foi-disclosures.ttl"
 
-# Present (possibly null) on every disclosure record; None is omitted from
-# JSON-LD, empty string in CSV.
+# Null or absent values are omitted from JSON-LD and are an empty string in CSV.
+# log_period is only ever present on rows with neither date.
 NULLABLE_FIELDS = [
     "foi_reference_id",
     "decision_date",
     "date_received",
+    "log_period",
     "requester_type",
     "decision_status",
     "review_status",

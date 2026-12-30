@@ -23,6 +23,7 @@ from steps.transform_disclosure_files.process import (
     _merge_page_splits,
     serialise_cell,
     settings_for_page,
+    without_hidden_copy,
 )
 
 CANDIDATE_NAMES = (
@@ -66,13 +67,46 @@ def _pdfplumber(name: str, file_bytes: bytes, settings: dict) -> Candidate | Non
     n_tables = 0
     with pdfplumber.open(io.BytesIO(file_bytes)) as pdf:
         n_pages = len(pdf.pages)
-        for page in pdf.pages:
+        for page in map(without_hidden_copy, pdf.pages):
             tables = page.extract_tables(table_settings=settings_for_page(page, settings))
             n_tables += len(tables)
             pages_rows.append(
                 [[serialise_cell(c)[0] for c in row] for table in tables for row in table]
             )
     return _finish(name, pages_rows, n_tables, n_pages)
+
+
+_QUARTER_LABEL = re.compile(r"(?:Q[1-4]\s*)*")
+
+
+def _pdfplumber_visible(file_bytes: bytes) -> Candidate | None:
+    """pdfplumber without text too small to see.
+
+    Some files carry a second copy of the text at a size near zero, which mixes
+    into every cell. A leading column that holds only quarter labels is dropped:
+    it is on the first page alone. Used only when a file is configured for it.
+    """
+    import pdfplumber
+
+    pages_rows: list[list[list]] = []
+    n_tables = 0
+    with pdfplumber.open(io.BytesIO(file_bytes)) as pdf:
+        n_pages = len(pdf.pages)
+        for page in pdf.pages:
+            page = page.filter(lambda o: o.get("object_type") != "char" or o["size"] >= 1)
+            tables = page.extract_tables(
+                table_settings=settings_for_page(page, _DEFAULT_PDF_TABLE_SETTINGS))
+            n_tables += len(tables)
+            rows = []
+            for table in tables:
+                cells = [[serialise_cell(c)[0] for c in row] for row in table]
+                # The heading above the labels is blank.
+                first = [str(row[0] or "").strip() for row in cells]
+                if any(first) and all(_QUARTER_LABEL.fullmatch(v) for v in first):
+                    cells = [row[1:] for row in cells]
+                rows += cells
+            pages_rows.append(rows)
+    return _finish("pdfplumber_visible", pages_rows, n_tables, n_pages)
 
 
 class _PyMuPDFImageBackend:
@@ -89,7 +123,8 @@ class _PyMuPDFImageBackend:
             doc[0].get_pixmap(dpi=resolution).save(png_path)
 
 
-def _camelot(name: str, flavor: str, file_bytes: bytes) -> Candidate | None:
+def _camelot(name: str, flavor: str, file_bytes: bytes,
+             columns: list[float] | None = None) -> Candidate | None:
     import camelot  # type: ignore[import-untyped]
     import pymupdf
 
@@ -101,6 +136,8 @@ def _camelot(name: str, flavor: str, file_bytes: bytes) -> Candidate | None:
         # paragraphs into one "vertical line" and moves them to its start.
         kwargs = {"backend": _PyMuPDFImageBackend(),
                   "layout_kwargs": {"detect_vertical": False}}
+    elif columns:
+        kwargs = {"columns": [",".join(str(x) for x in columns)], "split_text": True}
     fd, path = tempfile.mkstemp(suffix=".pdf")
     try:
         with os.fdopen(fd, "wb") as f:
@@ -124,7 +161,26 @@ def _camelot_lattice(file_bytes: bytes) -> Candidate | None:
     return _camelot("camelot_lattice", "lattice", file_bytes)
 
 
-def _pymupdf(file_bytes: bytes) -> Candidate | None:
+def _only_text(row: list) -> str | None:
+    cells = [str(c) for c in row if c not in (None, "")]
+    return cells[0] if len(cells) == 1 else None
+
+
+def drop_running_titles(pages_rows: list[list[list]]) -> list[list[list]]:
+    """Drop one-cell rows printed on three or more pages (a page title drawn
+    inside the table's borders) and blank rows, which would otherwise take in
+    the text that continues from the page before."""
+    seen = Counter(
+        text for rows in pages_rows for text in {_only_text(row) for row in rows} if text)
+    titles = {text for text, n in seen.items() if n >= 3}
+    return [[row for row in rows
+             if _only_text(row) not in titles and any(c not in (None, "") for c in row)]
+            for rows in pages_rows]
+
+
+def _pymupdf(file_bytes: bytes, name: str = "pymupdf") -> Candidate | None:
+    """``pymupdf_without_titles`` also applies drop_running_titles; it is used
+    only when a file is configured for it."""
     import pymupdf
 
     pages_rows: list[list[list]] = []
@@ -138,12 +194,19 @@ def _pymupdf(file_bytes: bytes) -> Candidate | None:
                 [[serialise_cell(c)[0] if c is not None else None for c in row]
                  for t in found for row in t.extract()]
             )
-    return _finish("pymupdf", pages_rows, n_tables, n_pages)
+    if name == "pymupdf_without_titles":
+        pages_rows = drop_running_titles(pages_rows)
+    return _finish(name, pages_rows, n_tables, n_pages)
 
 
 def _camelot_stream(file_bytes: bytes) -> Candidate | None:
     """Per-page stream extraction (the production helper flattens pages and swallows errors)."""
     return _camelot("camelot_stream", "stream", file_bytes)
+
+
+def camelot_stream_columns(file_bytes: bytes, columns: list[float]) -> Candidate | None:
+    """camelot_stream told where the columns part, for a file configured with them."""
+    return _camelot("camelot_stream", "stream", file_bytes, columns)
 
 
 def _mistral_cache(file_bytes: bytes, file_url: str, ocr_cache_dir: Path) -> Candidate | None:
@@ -161,14 +224,15 @@ def _mistral_cache(file_bytes: bytes, file_url: str, ocr_cache_dir: Path) -> Can
 # A request reference as the first thing on a line starts a new row.
 _ROW_START = re.compile(
     r"^(To be assigned|FOI/\d{7}|FOI/Req/\d\d/\d+|FOI-\d+-\d{4}|FOI/\d{4}/\d+|AIE-\d+-\d+-\d{4}|FOI[-/ ]?\d{2,4}[-/]\d+"
-    r"|FOI \d{4} ?[-–] ?\d{4}|\d\d-\s?\d{3,4}|\d\d/\d{3,4}|\d{4}[-/]\d{4}|\d{4}$|\d\d-$)(?=\s|$)")
+    r"|FOI \d{4} ?[-–] ?\d{4}|\d\d-\s?\d{3,4}|\d\d/\d{3,4}|\d{4}[-/]\d{4}|\d{4}$|\d\d-$|[A-Z]{2,5}/FOI/\d\d/\d\d\.?|[A-Z]{2,5}-FOI-\d{4}-\d{4})(?=\s|$)")
 _PAGE_NUMBER = re.compile(r"Page \d+ of \d+")
 _TITLE_ZONE = 120
 _MARGIN = 45  # running heads and page numbers sit within this of the page edge
 
 
 def header_position(file_bytes: bytes, headers: list[str],
-                    positions: list[float] | None = None) -> Candidate | None:
+                    positions: list[float] | None = None,
+                    titles: list[str] | tuple = ()) -> Candidate | None:
     """Read an unruled table by where its columns start.
 
     ``headers`` are the file's column headings, left to right. A word belongs to
@@ -176,6 +240,7 @@ def header_position(file_bytes: bytes, headers: list[str],
     when the headings are centred over their columns. A line that opens with a
     reference starts a row; other lines continue the row above. For files whose
     columns no table finder separates; used only when a file is configured for it.
+    ``titles`` lists page title lines that are not table text.
     """
     import pdfplumber
 
@@ -203,6 +268,7 @@ def header_position(file_bytes: bytes, headers: list[str],
                 and not _PAGE_NUMBER.fullmatch(_text_of(line))
                 and not _heading_positions(line, starts)
                 and not (line[0]["top"] < _TITLE_ZONE and _text_of(line) in running)
+                and _text_of(line) not in titles
             ]
             for cells in _table_rows(body, xs, _row_rules(page)):
                 start = _ROW_START.match(cells[0])
@@ -295,18 +361,176 @@ def _heading_positions(line: list[dict], starts: list[str]) -> list[float]:
     return xs
 
 
+def _column_edges(rects: list[dict]) -> list[float]:
+    """The borders of the four columns: each cell's fill or rule ends where the next starts."""
+    edges = [min(r["x0"] for r in rects)]
+    while len(edges) < 5:
+        ends = Counter(round(r["x1"]) for r in rects
+                       if abs(r["x0"] - edges[-1]) <= 1.5 and r["width"] > 15)
+        if not ends:
+            raise ValueError(f"shaded_rows: {len(edges) - 1} column(s) found, not 4")
+        edges.append(ends.most_common(1)[0][0])
+    return edges
+
+
+def _cell_text(words: list[dict]) -> str:
+    """Words in reading order; a superscript stays on the line it overlaps."""
+    lines: list[list[dict]] = []
+    for word in sorted(words, key=lambda w: -w["bottom"] + w["top"]):
+        for line in lines:
+            if min(word["bottom"], line[0]["bottom"]) - max(word["top"], line[0]["top"]) > 3:
+                line.append(word)
+                break
+        else:
+            lines.append([word])
+    out = []
+    for line in sorted(lines, key=lambda line: line[0]["top"]):
+        line.sort(key=lambda w: w["x0"])
+        text = line[0]["text"]
+        for before, word in zip(line, line[1:]):
+            text += ("" if word["x0"] - before["x1"] < 1 else " ") + word["text"]
+        out.append(text)
+    return " ".join(out)
+
+
+def _below_heading(words: list[dict], heading: str) -> float:
+    """Where the heading line ends; ``heading`` is its first words run together."""
+    for word in words:
+        line = sorted((w for w in words if abs(w["top"] - word["top"]) <= 3),
+                      key=lambda w: w["x0"])
+        if "".join(w["text"] for w in line).lower().startswith(heading):
+            return word["top"] + 3
+    raise ValueError("shaded_rows: no heading row on page 1")
+
+
+def shaded_rows(file_bytes: bytes, headers: list[str], reference: str) -> Candidate:
+    """Read a four-column log whose rows are bordered by cell shading or thin rules.
+
+    Word also shades each line of text in a cell, inset from the cell's sides, so
+    only boxes as wide as the description column mark a row border. A white row
+    lies between two shaded ones. Each band between borders is one request with
+    one ``reference``; only the first band of a page may lack it, as the rest of
+    the request above. Anything else raises ValueError and the file gives no rows.
+    """
+    import pdfplumber
+
+    rows: list[list] = [list(headers)]
+    with pdfplumber.open(io.BytesIO(file_bytes)) as pdf:
+        n_pages = len(pdf.pages)
+        edges = _column_edges([r for page in pdf.pages for r in page.rects])
+        heading = "".join(headers[:2]).replace(" ", "").lower()
+        for page in pdf.pages:
+            borders = sorted(
+                y for r in page.rects
+                if abs(r["x0"] - edges[2]) <= 1.5 and abs(r["x1"] - edges[3]) <= 1.5
+                for y in (r["top"], r["bottom"]))
+            merged: list[float] = []
+            for y in borders:
+                if not merged or y - merged[-1] > 3:
+                    merged.append(y)
+            footer = [w for line in _lines(page)
+                      if _PAGE_NUMBER.fullmatch(_text_of(line))
+                      and line[0]["top"] > page.height - 90 for w in line]
+            words = [w for w in page.extract_words()
+                     if w["bottom"] > 65 and w not in footer]
+            # The first row can be white, with no border under the heading
+            if page.page_number == 1:
+                below = _below_heading(words, heading)
+                words = [w for w in words if w["top"] > below]
+            bands: dict[int, list] = {}
+            for word in words:
+                middle = (word["top"] + word["bottom"]) / 2
+                bands.setdefault(bisect.bisect(merged, middle), []).append(word)
+            texts = [bands[k] for k in sorted(bands)]
+            for index, band in enumerate(texts):
+                cells: list[list] = [[], [], [], []]
+                for word in band:
+                    column = bisect.bisect(edges, (word["x0"] + word["x1"]) / 2) - 1
+                    if not (0 <= column < 4 and word["x0"] >= edges[column] - 1.5
+                            and word["x1"] <= edges[column + 1] + 1.5):
+                        raise ValueError(
+                            f"shaded_rows: page {page.page_number} has text outside the columns")
+                    cells[column].append(word)
+                values = [_cell_text(c) for c in cells]
+                if re.fullmatch(reference, values[0]):
+                    rows.append(values)
+                elif not values[0] and index == 0 and len(rows) > 1:
+                    rows[-1] = [f"{a} {b}".strip() for a, b in zip(rows[-1], values)]
+                else:
+                    raise ValueError(
+                        f"shaded_rows: page {page.page_number}, band {index + 1} "
+                        "is not one request")
+    if len(rows) < 2:
+        raise ValueError("shaded_rows: no request found")
+    return Candidate("shaded_rows", rows, f"pages 1-{n_pages}", {}, False)
+
+
 def extract_candidate(
     name: str, file_bytes: bytes, *, file_url: str, ocr_cache_dir: Path
 ) -> Candidate | None:
     """Run one named extractor. None when it finds no table; raises on failure."""
     if name == "pdfplumber":
         return _pdfplumber(name, file_bytes, _DEFAULT_PDF_TABLE_SETTINGS)
+    if name == "pdfplumber_visible":
+        return _pdfplumber_visible(file_bytes)
     if name == "camelot_lattice":
         return _camelot_lattice(file_bytes)
-    if name == "pymupdf":
-        return _pymupdf(file_bytes)
+    if name in ("pymupdf", "pymupdf_without_titles"):
+        return _pymupdf(file_bytes, name)
     if name == "camelot_stream":
         return _camelot_stream(file_bytes)
     if name == "mistral_cache":
         return _mistral_cache(file_bytes, file_url, ocr_cache_dir)
     raise ValueError(f"unknown candidate: {name!r}")
+
+
+def labelled_blocks(file_bytes: bytes, spec: dict) -> Candidate:
+    """Read a log printed as one block of "Label: value" lines per request.
+
+    ``spec`` gives the ``labels`` in order (the last one heads the free text, the
+    first one opens a block), the first and last of the ``pages`` holding the log,
+    the ``end`` line that closes it and the ``footer`` line of each page. A block
+    that does not have every label, in order, raises ValueError. A long value may
+    run over onto the lines before the next label.
+    """
+    import pdfplumber
+
+    labels, (first, last) = spec["labels"], spec["pages"]
+    lines: list[str] = []
+    with pdfplumber.open(io.BytesIO(file_bytes)) as pdf:
+        for number, page in enumerate(pdf.pages[first - 1:last], start=first):
+            text = [" ".join(line.split()) for line in (page.extract_text() or "").split("\n")]
+            while text and text[-1] in (str(number), spec["footer"], ""):
+                text.pop()
+            lines += text
+    if spec["end"] in lines:
+        lines = lines[:lines.index(spec["end"])]
+
+    opening = f"{labels[0]}:"
+    # A year on its own above a block is a section heading
+    lines = [line for i, line in enumerate(lines)
+             if not (re.fullmatch(r"20\d\d", line)
+                     and i + 1 < len(lines) and lines[i + 1].startswith(opening))]
+    starts = [i for i, line in enumerate(lines) if line.startswith(opening)]
+    if not starts:
+        raise ValueError("labelled_blocks: no block found")
+
+    rows: list[list] = [list(labels)]
+    for start, end in zip(starts, starts[1:] + [len(lines)]):
+        block = lines[start:end]
+        # Each label's line; a long value runs on until the next label
+        at = [0]
+        for label in labels[1:]:
+            found = next((i for i in range(at[-1] + 1, len(block))
+                          if block[i].startswith(f"{label}:")), None)
+            if found is None:
+                raise ValueError(f"labelled_blocks: block {len(rows)} has no '{label}' line")
+            at.append(found)
+        values = [" ".join([block[i][len(label) + 1:], *block[i + 1:j]]).strip() or None
+                  for label, i, j in zip(labels, at, at[1:])]
+        rest = block[at[-1]:]
+        text = "\n".join([rest[0][len(labels[-1]) + 1:].strip(), *rest[1:]]).strip()
+        if not text:
+            raise ValueError(f"labelled_blocks: block {len(rows)} has no text")
+        rows.append([*values, text])
+    return Candidate("labelled_blocks", rows, f"pages {first}-{last}", {}, False)

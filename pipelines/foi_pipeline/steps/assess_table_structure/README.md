@@ -33,6 +33,14 @@ Both still feed `composite`, so candidate selection prefers cleaner text. Files
 with a manual column mapping are gated like any other, scored with that
 mapping as the role map (instead of the header row).
 
+## Nil logs
+
+A PDF that fails the gate only because it lists no requests gets `rows: []` and
+`nil_log: true`, with no error. It must be one page, with a log header over
+nothing but a "there were no requests" statement or cells filled with `N/A`
+(or `Nil`, `None`). The statement must be the whole cell. It is positive
+evidence that the period had no requests.
+
 `errors.json` holds exactly one `TableStructureUnreliable` entry per excluded
 file (context: `public_body_id`, `file_url`, `pdf_extractor`, `failed_checks`,
 `score`). It is rebuilt from the final `output.json` on every run, so reruns,
@@ -46,3 +54,7 @@ Two further checks gate alongside the shape thresholds, using the header-derived
 - `anchored_row_share`: share of rows with a date/reference anchor < `min_anchored_row_share` (0.8).
 
 Neither applies when `roles_unmapped` (headerless table, or a stored score predating the fields). When roles are mapped but no column had enough cells to measure contamination, only the anchored check can fire; candidate selection ranks that case as contamination 1.0. Values come from `results/role_calibration.md`.
+
+## Hand-checked records
+
+An `override.json` record of `transform_disclosure_files` that also sets `"structure_checked_by_hand": true` is scored but never emptied: on a table of a few rows one false match can fail a share-based check. Set it only after comparing every row with the source.

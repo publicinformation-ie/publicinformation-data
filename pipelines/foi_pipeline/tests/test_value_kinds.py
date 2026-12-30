@@ -86,3 +86,11 @@ def test_sept_is_september():
     from lib.value_kinds import cell_kinds
     assert "date" in cell_kinds("02-Sept-25")
     assert "date" in cell_kinds("02-Sept")
+
+
+def test_a_non_personal_label_under_a_reference_is_still_a_reference():
+    for cell in ("FOI-017-2023\nNon-Personal", "FOI-018-2023 Non-personal"):
+        assert cell_kinds(cell) == {"reference"}
+        assert foreign_kind(cell, "foi_reference_id") is None
+    # A label after anything else is left as it was.
+    assert "reference" not in cell_kinds("Refused Non-Personal")

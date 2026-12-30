@@ -298,7 +298,7 @@ def test_listed_body_with_a_failed_page_stays_pending_until_read(requests_mock, 
 
     for _ in range(2):
         results, errors, pending = ordinary_run(tmp_path, YEARS, [ITEM, other])
-        assert pending == [1] and 1 in errors
+        assert pending == [1, 2] and 1 in errors
 
     # A scoped run of another body keeps the error
     ordinary_run(tmp_path, YEARS, [other])
@@ -308,7 +308,7 @@ def test_listed_body_with_a_failed_page_stays_pending_until_read(requests_mock, 
     requests_mock.get(URL, text=INDEX)
     requests_mock.get("https://a.ie/log-2025", text=page())
     results, errors, pending = ordinary_run(tmp_path, YEARS, [ITEM, other])
-    assert pending == [] and errors == []
+    assert pending == [2] and errors == [2]  # B still cannot be read
     assert [r["file_url"] for r in results] == ["https://a.ie/log-2024", "https://a.ie/log-2025"]
 
 
@@ -445,3 +445,12 @@ def test_page_record_of_a_body_no_longer_listed_is_not_extracted(requests_mock, 
     status, errors = run_verify(tmp_path, [record(URL)], {})
     assert status[URL] == ("unverified", "html_log_not_listed")
     assert errors == ["HtmlLogNotListed"] and requests_mock.call_count == 0
+
+
+def test_listed_body_keeps_linked_files_when_start_page_cannot_be_read(
+        requests_mock, tmp_path, make_writer):
+    linked_file = {**record("https://a.ie/q1.pdf", "Q1"), "file_type": "pdf"}
+    requests_mock.get(URL, status_code=500)
+    results, errors = find(requests_mock, tmp_path, make_writer, LISTED,
+                           [record(URL), linked_file])
+    assert results == [record(URL), linked_file] and len(errors) == 1

@@ -4,6 +4,34 @@ All notable changes to the Public Bodies dataset will be documented in this file
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
+## [foi-disclosures 1.2.0] - 2026-12-30 (2026 logs, and logs missed in earlier years)
+
+Schema and content change. 76,691 -> 90,985 requests; 135 -> 194 public bodies. 6,143 requests are from 2026 (received or decided in 2026, or listed in a log for 2026), up from 4,300.
+
+### Added
+- `log_period`: the period a log names for itself (`YYYY`, `YYYY-Qn` or `YYYY-MM`), on requests with neither a received nor a decision date. It is not a date of the request.
+- `file_type` can now be `docx`, `csv` or `ods`.
+- Requests from 59 more bodies, including An Garda Síochána (its logs are web pages), ESB Networks, the Central Statistics Office and the Office of the Ombudsman.
+- Department of Finance logs for 2017 to mid-2022.
+- `known_issues` type `CorrectedDecisionStatus`, for three decisions set by hand after a check against the source, added to the `foi-known-issue` vocabulary (1.2.0).
+
+### Changed
+- `row_id` now points to a different request on 71 rows of the Pharmaceutical Society of Ireland (it reissued its log with new entries at the top) and 194 rows of the Department of Climate, Energy and the Environment. Join on `foi_reference_id` for these bodies.
+- Dates, requester types, review outcomes and decisions are filled in where the source has them under a heading that was not recognised before, and wrong decisions are corrected. For example, the Property Services Regulatory Authority's exemption text was published as the decision.
+- A decision cell that gives two different outcomes is published as written, not as one of them.
+- `foi_reference_id` is always a string in the per-body files.
+
+### Removed
+- Seven requests that the Pharmaceutical Society of Ireland took out of its own log.
+- 71 `row_id` values. Those requests are still published under another `row_id`, except two rows that were not requests.
+
+## [foi-request-files 1.3.0] - 2026-12-30
+
+Schema and content change. 2,173 -> 2,733 files.
+
+### Added
+- `file_type` can now be `docx`, `csv` or `ods`.
+
 ## [foi-disclosures 1.1.0] - 2026-12-29 (text hidden in source PDFs)
 
 Content change. `owl:versionInfo` stays the same: no schema change.

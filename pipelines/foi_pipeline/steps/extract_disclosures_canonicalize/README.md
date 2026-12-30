@@ -49,6 +49,14 @@ Files with `rows: null` (PDFs) are silently skipped.
 Dates that the previous step could not reach are converted to ISO form here. A
 value with no full date is left empty and logged, and kept in `known_issues`.
 
+## Log period
+
+A record with neither `date_received` nor `decision_date`, after `row_overrides.json`, gets `log_period` (`YYYY`, `YYYY-Qn` or `YYYY-MM`) when `lib/log_period.py` reads one period from the file URL and link text. It is the period the log names for itself, not a received or decision date. Other records have no such key. It plays no part in `row_id` or deduplication.
+
+A workbook read with `period_from_sheet_name` (see the `transform_disclosure_files` README) gives each undated row the year of its own sheet instead.
+
+A file name can give the day a running log was put online, so no record of a file gets `log_period` when the file's own dates contradict it: more than a quarter of the years named in its date fields (parsed, or kept as unread text in `known_issues`) are two or more years before the period, or more than a quarter of its receipt dates fall after the period ends.
+
 ## Canonical columns
 
 | Column | Description |
@@ -111,3 +119,7 @@ Both run after `row_id` is assigned (`row_repairs.py`), so only the absorbed row
 - `row_overrides.json` holds corrections checked against the source file, keyed by `row_id`: `set`, `append_to`, `duplicate_of` or `exclude`, each with `file_url`, `reason` and `expect` (text the row must contain). A mismatch changes nothing and logs `RowOverrideMismatch`.
 
 `filter_phantom_rows/bottom_aligned_tables.json` lists files whose reference, date and decision sit on the last line of a tall row, so loose description lines join the row below.
+
+## Unmapped headings
+
+A heading that maps to no field but has values under it is logged in `errors.json` as `UnmappedColumn` (`header`, `values`). It does not stop the file. Add a synonym in `lib/column_map.py` when the heading is clearly one of our fields; leave ambiguous ones.

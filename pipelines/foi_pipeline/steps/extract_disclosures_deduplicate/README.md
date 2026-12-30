@@ -106,3 +106,7 @@ The deduplication uses a simple Python `set` for O(1) lookups, making it efficie
 - Time complexity: O(n) where n is the number of records
 - Space complexity: O(u) where u is the number of unique (body_id, ref_id) pairs
 - Typical runtime: < 1 second for 70,000 records
+
+## Keeping a repeated reference
+
+`keep_rows.json` maps a `row_id` to `{"file_url", "reason"}`. That row is never dropped as a repeat: for a log that gives one reference to two requests with near-identical descriptions.

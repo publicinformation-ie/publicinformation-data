@@ -1671,6 +1671,10 @@ def _run_process_with_pdf(tmp_path, pdf_bytes, file_url, mappings=None):
     with unittest.mock.patch(
         "steps.transform_disclosure_files.process.DisclosureFileCache.get_file_path",
         return_value=cache_dir / f"{key}.bytes",
+    ), unittest.mock.patch(
+        # The bytes are a stub, not a PDF that could be sanitised
+        "steps.transform_disclosure_files.process.remove_hidden_text",
+        side_effect=lambda data: (data, []),
     ):
         process(input_data, step_dir, writer)
     writer.finalize()
@@ -1932,6 +1936,9 @@ def _run_single(tmp_path, monkeypatch, *, mistral_enabled, cand):
         calls["cand"].append(name)
         return cand
 
+    # The bytes are a stub, not a PDF that could be sanitised
+    monkeypatch.setattr("steps.transform_disclosure_files.process.remove_hidden_text",
+                        lambda data: (data, []))
     monkeypatch.setattr(proc, "call_mistral_ocr", fake_mistral)
     monkeypatch.setattr(candidates, "extract_candidate", fake_extract)
     item = {"file_url": url, "file_type": "pdf", "public_body_id": 1}
@@ -2008,3 +2015,48 @@ def test_header_position_decision_headings_are_understood():
                if h.startswith("Decision") and canonicalize_header(h) is None}
 
     assert not unknown
+
+
+# --- a failed download keeps the previous rows ---
+
+def test_failed_download_keeps_previous_rows_and_stays_pending(tmp_path, requests_mock):
+    from lib.file_utils import IncrementalWriter
+
+    url = "https://a.ie/log.xlsx"
+    requests_mock.get(url, status_code=429)
+    item = {"public_body_id": 1, "name": "A", "disclosure_page_url": "https://a.ie/foi",
+            "file_url": url, "file_type": "xlsx", "link_text": "",
+            "verification_status": "verified", "verification_signal": "x"}
+    previous = [{**item, "sheet_name": "Sheet1", "rows": [["Ref"], ["1"]]}]
+    step_dir = tmp_path / "transform"
+    step_dir.mkdir()
+    (step_dir / "output.json").write_text(json.dumps({"metadata": {}, "results": previous}))
+    dirty = tmp_path / "dirty_ids.json"
+    dirty.write_text("[1]")
+    writer = IncrementalWriter(step_dir / "output.json", "transform_disclosure_files",
+                               key_field="file_url", upstream_dirty_path=dirty)
+    process({"results": [item]}, step_dir, writer, previous=previous)
+    writer.finalize()
+    assert json.loads((step_dir / "output.json").read_text())["results"] == previous
+    assert json.loads(dirty.read_text()) == [1]
+
+
+def test_redact_rows_removes_a_person_a_request_names(monkeypatch):
+    import steps.transform_disclosure_files.process as step
+    digest = hashlib.sha256(b"mary example").hexdigest()
+    monkeypatch.setattr(step, "NAMED_PEOPLE", {"u": frozenset({digest})})
+    rows = [["1", "Decision in Mary Example V RTE.\nDear Mary\nExample sued. Mary Other did not."]]
+    assert step.redact_rows("u", rows) == [
+        ["1", "Decision in [name removed] V RTE.\nDear [name removed] sued. Mary Other did not."]]
+    assert step.redact_rows("other", rows) == rows
+
+
+def test_rows_are_written_on_one_line_each_without_changing_the_data(tmp_path):
+    import steps.transform_disclosure_files.process as step
+    data = {"metadata": {}, "results": [
+        {"file_url": "u", "rows": [["1", None, 'a "b"\nc'], None, []]}, {"file_url": "v", "rows": None}]}
+    path = tmp_path / "output.json"
+    path.write_text(json.dumps(data, indent=2))
+    step.write_rows_on_one_line(path)
+    assert json.loads(path.read_text()) == data
+    assert '        ["1", null, "a \\"b\\"\\nc"],\n' in path.read_text()

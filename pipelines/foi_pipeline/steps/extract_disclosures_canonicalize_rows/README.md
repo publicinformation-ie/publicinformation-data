@@ -37,6 +37,12 @@ The step supports `--public-body` scoping via Shape b (merge-back) pattern: it f
 - `output.json` — `{ metadata, results: [...] }` — normalized records with canonical `decision_status` values
 - `errors.json` — list of `UnrecognizedDecisionStatus` errors for unrecognized variants
 
+A decision is mapped only when the cell states one outcome for the whole request.
+A cell with two outcomes (for example one part granted and another refused, or
+"records released" with others not available) is kept as written and logged.
+`Personal` and `37(1)` map only when they are the whole cell: inside other text
+they name the request or an exemption.
+
 ### Output Metadata
 
 The `output.json` metadata includes:

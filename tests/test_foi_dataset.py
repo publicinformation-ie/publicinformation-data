@@ -89,3 +89,18 @@ def test_manifest(tmp_path):
     import hashlib
     assert b2["sha256"] == hashlib.sha256((tmp_path / "2.ndjson").read_bytes()).hexdigest()
     assert m == fd.build_manifest(tmp_path, schema_version="1.0.0", commit="abc")
+
+
+def test_log_period_follows_decision_date():
+    line = fd.serialise_row(
+        {"row_id": "a", "log_period": "2026", "requester_type": None, "decision_date": None})
+    assert list(__import__("json").loads(line)) == ["decision_date", "log_period", "requester_type", "row_id"]
+
+
+def test_reference_numbers_are_written_as_strings(tmp_path):
+    rows = [{**ROWS[0], "foi_reference_id": 273}, {**ROWS[1], "foi_reference_id": None}]
+    fd.write_parts(rows, tmp_path)
+    written = {r["row_id"]: r for r in fd.load_parts(tmp_path)}
+    assert written[rows[0]["row_id"]]["foi_reference_id"] == "273"
+    assert written[rows[1]["row_id"]]["foi_reference_id"] is None
+    assert rows[0]["foi_reference_id"] == 273  # the caller's rows are left alone

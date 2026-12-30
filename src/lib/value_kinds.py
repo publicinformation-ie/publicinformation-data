@@ -41,6 +41,8 @@ _LEADING_WRITTEN_DATE_RE = re.compile(
 _SPACED_REF_RE = re.compile(r"^\d{2,4}(\s+-\s*|-\s+)\d{2,4}$")
 _DIGITS_RE = re.compile(r"^\d+\.?$")
 _PUNCT = ".,;:"
+# A label some logs print under each reference: "FOI-017-2023 Non-Personal".
+_REF_LABEL_RE = re.compile(r"\s+non[- ]personal$", re.IGNORECASE)
 
 
 def _text(cell) -> str:
@@ -105,6 +107,9 @@ def _kinds(cell) -> tuple[frozenset[Kind], bool]:
     text = " ".join(_text(cell).split())
     if not text:
         return frozenset(), False
+    unlabelled = _REF_LABEL_RE.sub("", text)
+    if unlabelled != text and _is_reference(unlabelled):
+        return frozenset({"reference"}), False
     kinds: set[Kind] = set()
     if _is_date(text) and not _SPACED_REF_RE.match(text):
         kinds.add("date")
@@ -126,6 +131,9 @@ def cell_kinds(cell) -> frozenset[Kind]:
 
 def foreign_kind(cell, role: str) -> Optional[Kind]:
     """A kind the cell is that is not the role's own, else None."""
+    # "Unknown" is how a log says it does not know who asked, not a decision.
+    if role == "requester_type" and str(cell).strip().lower() == "unknown":
+        return None
     kinds, bare_digits = _kinds(cell)
     own = ROLE_KIND[role]
     if own in kinds or (own == "reference" and bare_digits):

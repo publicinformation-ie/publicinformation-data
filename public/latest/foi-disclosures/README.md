@@ -8,7 +8,7 @@ Individual Freedom of Information request records extracted from disclosure log 
 
 ## Versioning
 
-**The version number is the schema version; each release adds a build.** `1.1.0` (`owl:versionInfo`, the root `"version"` of the JSON-LD) changes only when field names, types or vocabularies change. Data refreshes within a schema version are published as **builds**, identified by the UTC release date.
+**The version number is the schema version; each release adds a build.** `1.2.0` (`owl:versionInfo`, the root `"version"` of the JSON-LD) changes only when field names, types or vocabularies change. Data refreshes within a schema version are published as **builds**, identified by the UTC release date.
 
 - **Latest:** `https://data.publicinformation.ie/latest/foi-disclosures/` always serves the current build. These URLs are unchanged.
 - **Immutable releases:** `https://releases.publicinformation.ie/foi-disclosures/v<schema>/<build>/` (for example `.../v1.0.0/20261113/`) holds `foi-disclosures.json`, `.csv`, `.jsonld`, `.xlsx`, `manifest.json` and `SHA256SUMS`. A release folder is never overwritten. Releases are tagged `foi-disclosures-v<schema>+<YYYYMMDD>` in git. (The earlier `foi-disclosures-v1.0.0` tag predates this scheme and has no release folder.)
@@ -31,10 +31,11 @@ Each FOI disclosure record contains:
 | `public_body` | URI | The `@id` of the public body this disclosure belongs to, from the [Public Bodies dataset](https://data.publicinformation.ie/latest/public-bodies/public-bodies.jsonld) | Yes |
 | `name` | String | Public body name as it appears in the source disclosure log | Yes |
 | `file_url` | URI | URL of the source disclosure log file this row was extracted from. For `html` rows, the URL of the web page that holds the request, without a fragment | Yes |
-| `file_type` | String | `pdf`, `xlsx`, `xls`, or `html` (a table on a web page; added in 1.1.0) | Yes |
+| `file_type` | String | `pdf`, `xlsx`, `xls`, `docx`, `csv`, `ods` (the last three added in 1.2.0), or `html` (a table on a web page; added in 1.1.0) | Yes |
 | `foi_reference_id` | String | The public body's own reference number for this request, if published | No |
 | `decision_date` | Date | Date the FOI decision was made | No |
 | `date_received` | Date | Date the FOI request was received | No |
+| `log_period` | String | Period the log names for itself: `YYYY`, `YYYY-Qn` or `YYYY-MM`. **Not a received or decision date** (see [Log period](#log-period)) | No |
 | `requester_type` | String | Category of requester, as published by the body | No |
 | `decision_status` | String | Outcome of the request, as published by the body | No |
 | `review_status` | String | Internal or Information Commissioner review outcome, if any | No |
@@ -43,11 +44,17 @@ Each FOI disclosure record contains:
 | `known_issues` | Array of String | Per-record extraction confidence signals; empty array means none were flagged | Yes |
 | `missing_columns` | Array of String | Names of fields the source file did not provide a value for at all | Yes |
 
+### Log period
+
+Some disclosure logs print no dates in their rows. Where a row has neither `date_received` nor `decision_date`, `log_period` gives the period the log names for itself, read from its file name and link text (for `html` rows, the page's address and title; for a workbook with one sheet per year, the sheet name), never from upload folders.
+
+`log_period` is **not** the date a request was received or decided: a log for one quarter can list requests made earlier. Do not use it in place of either date, for example to measure response times. The key is absent (empty in CSV, `NULL` in the database) when the row has a date, the name is unclear, or the file's own dates contradict the name (a running log named for the month it was put online).
+
 ### Record identity
 
 Each record has a `row_id` (published in the per-body NDJSON files), and its `@id` is a hash of it.
 
-- **`pdf`, `xlsx`, `xls`:** `row_id` is derived from `file_url` and the record's position within that file.
+- **`pdf`, `xlsx`, `xls`, `docx`, `csv`, `ods`:** `row_id` is derived from `file_url` and the record's position within that file.
 - **`html`:** `row_id` is derived from `file_url` and the request itself: its reference number, or its date received and description. It does not change when the body adds rows or moves them on the page. A body that rewords a request with no reference, or moves it to a new page, is reviewed before the record changes.
 
 A body's log may be split over several pages, one per year for example. Each record's `file_url` is the page it is on.

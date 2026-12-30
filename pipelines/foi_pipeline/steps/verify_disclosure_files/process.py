@@ -19,6 +19,7 @@ from lib.cli_utils import add_common_args, filter_by_public_body
 from lib.file_utils import append_error, read_json, write_json, write_status, IncrementalWriter
 from lib.html_log_tables import listed_entry, load_pipeline_html_logs
 from lib.http_utils import fetch
+from lib.tabular_files import read_csv, read_ods
 
 STEP_NAME = "verify_disclosure_files"
 EXCLUSION_SIGNAL = "manual_exclusion"
@@ -51,9 +52,12 @@ NON_FOI_URL_PATTERNS: list[str] = [
 # Matched against the file name and link text only: in a document's own text these
 # phrases also appear in guides on how to make a request. For logs whose text holds
 # too few keywords: the Department of Health names its logs "freedom of information
-# requests quarter N", and Coimisiún na Meán "FOILOG".
+# requests quarter N", Coimisiún na Meán "FOILOG", Grangegorman and the Digital Hub
+# "FOI request log", the Medical Council "Q1 quarterly log", and Údarás na Gaeltachta
+# "Loga Nochta" (disclosure log).
 LOG_NAME_PATTERN = re.compile(
-    r"freedom of information requests quarter [1-4]\b|\bfoilog\b", re.IGNORECASE)
+    r"freedom of information requests quarter [1-4]\b|\bfoilog\b"
+    r"|\bfoi request logs?\b|\bq[1-4] quarterly log\b|\bloga nochta(dh)?\b", re.IGNORECASE)
 
 # Each tuple: ALL phrases must appear in content (lowercased) to trigger rejection.
 # Used for document types that can't be reliably identified by URL alone.
@@ -238,6 +242,55 @@ def _extract_text_csv(file_bytes):
     return " ".join(cells[:100])
 
 
+def _extract_text_docx(file_bytes):
+    """Collect up to 100 non-empty paragraphs of a DOCX, table cells included. Returns str or None."""
+    import docx
+    from docx.oxml.ns import qn
+    from lib.docx_text import paragraph_text
+    try:
+        body = docx.Document(io.BytesIO(file_bytes)).element.body
+        texts = []
+        for p in body.iter(qn("w:p")):
+            text = paragraph_text(p).strip()
+            if text:
+                texts.append(text)
+                if len(texts) >= 100:
+                    break
+        return " ".join(texts)
+    except Exception:
+        return None
+
+
+# A Word request form uses the same wording as a log, so it would score as one
+_REQUEST_FORM_PATTERN = re.compile(r"\b(application|request) form\b", re.IGNORECASE)
+
+
+def _is_docx_request_form(file_url, link_text, file_bytes):
+    """True if the name, the link or the title of a DOCX says it is a request form.
+
+    The title is the paragraphs above the first table and that table's first row:
+    further down, a log may mention a form in a request's description.
+    """
+    if _REQUEST_FORM_PATTERN.search(_normalize_url_text(file_url, link_text or "")):
+        return True
+    import docx
+    from docx.oxml.ns import qn
+    from lib.docx_text import paragraph_text
+    try:
+        body = docx.Document(io.BytesIO(file_bytes)).element.body
+    except Exception:
+        return False  # not readable here: scored, and logged by the transform
+    title = []
+    for child in body.iterchildren():
+        if child.tag == qn("w:tbl"):
+            first = child.find(qn("w:tr"))
+            if first is not None:
+                title.extend(paragraph_text(p) for p in first.iter(qn("w:p")))
+            break
+        title.extend(paragraph_text(p) for p in child.iter(qn("w:p")))
+    return bool(_REQUEST_FORM_PATTERN.search(" ".join(" ".join(title).split())))
+
+
 def _score_text(text):
     """Returns (verification_status, verification_signal).
 
@@ -396,10 +449,21 @@ def _verify_one(item, cache, step_dir, exclusions=None, entry=None, before=None)
             text = _extract_text_xlsx(file_bytes)
         elif file_type == "xls":
             text = _extract_text_xls(file_bytes)
+        elif file_type == "docx":
+            text = _extract_text_docx(file_bytes)
+        elif file_type == "csv":
+            rows, _ = read_csv(file_bytes)
+            text = " ".join([c for row in rows for c in row if c][:100])
+        elif file_type == "ods":
+            sheets = read_ods(file_bytes)
+            cells = [str(c) for row in (sheets[0][2] if sheets else []) for c in row if c is not None]
+            text = " ".join(cells[:100])
         else:
             text = None
 
-        if _is_non_foi_document(file_url, item.get("link_text"), text):
+        if _is_non_foi_document(file_url, item.get("link_text"), text) or (
+                file_type == "docx"
+                and _is_docx_request_form(file_url, item.get("link_text"), file_bytes)):
             return {**item, "verification_status": "rejected", "verification_signal": "non_foi_pattern"}
 
         status, signal = _score_text(text)
@@ -456,6 +520,13 @@ def process(input_data, step_dir, writer, verbose=False, max_workers=4, public_b
         ): item for item in pending}
         for future in as_completed(futures):
             result = future.result()
+            if result is None:
+                # Download failed: keep the last verdict and try again next run
+                item = futures[future]
+                kept = before.get(item["file_url"])
+                if kept and kept.get("verification_signal") != EXCLUSION_SIGNAL:
+                    writer.keep_pending(item["public_body_id"])
+                    result = kept
             if result is not None:
                 writer.append([result])
                 results.append(result)

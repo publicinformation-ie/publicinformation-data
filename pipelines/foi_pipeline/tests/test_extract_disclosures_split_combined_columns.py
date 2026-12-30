@@ -338,3 +338,20 @@ def test_column_of_spreadsheet_dates_is_not_split():
     rows = [["Ref", "Decision Date"], ["A1", "44287"], ["Title", None], ["A2", "44301"]]
     assert not _column_has_embedded_refids(rows, 1, 0)
     assert _column_has_embedded_refids(rows + [["A3", "12/04/2021"]], 1, 0)
+
+
+def test_dates_printed_as_six_digits_are_read_as_dates_in_the_listed_logs():
+    url = ("https://www.maynoothuniversity.ie/sites/default/files/assets/document/"
+           "FOI%20Disclosure%20Log%20ANONYMISED%20311224_0.pdf")
+    item = {"file_url": url, "file_type": "pdf", "header_row_idx": 0, "rows": [
+        ["Internal Reference", "Date Request Received", "Date of Response"],
+        ["NM/1", "290123", "070323"],
+        ["NM/2", "1206023", "310299"],
+    ]}
+    updated, errors = split_file(item)
+    assert updated["rows"] == [
+        ["Internal Reference", "Date Request Received", "Date of Response"],
+        ["NM/1", "2023-01-29", "2023-03-07"],
+        ["NM/2", "1206023", "310299"],
+    ]
+    assert errors == []

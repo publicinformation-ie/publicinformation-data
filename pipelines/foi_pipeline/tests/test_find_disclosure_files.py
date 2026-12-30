@@ -242,3 +242,89 @@ def test_public_body_scoped_leaves_others_untouched(requests_mock, tmp_path, mon
     # Old 1002 file records removed, new ones present
     assert not any(r.get("marker", "").startswith("old-1002") for r in body_map.get(1002, []))
     assert _read_json(tmp_path / "dirty_ids.json") == [1002]
+
+
+# --- a page that cannot be read keeps the body's files ---
+
+import requests as _requests
+
+from lib.file_utils import IncrementalWriter as _Writer
+
+PAGE_A = "https://dept-a.ie/foi/disclosure/"
+PAGE_B = "https://dept-b.ie/foi/disclosure/"
+YEAR_2024 = "https://dept-a.ie/disclosures/2024/"
+
+
+def _kept(name, **extra):
+    return {"public_body_id": 1001, "name": "Dept A", "disclosure_page_url": PAGE_A,
+            "file_url": f"https://dept-a.ie/disclosures/{name}", "file_type": "pdf",
+            "link_text": name, **extra}
+
+
+def _rerun(tmp_path, previous):
+    """An ordinary run in which body 1001 is dirty, as main() sets it up."""
+    _write_json(tmp_path / "output.json", {"metadata": {}, "results": previous})
+    (tmp_path / "upstream").mkdir(exist_ok=True)
+    dirty = tmp_path / "upstream" / "dirty_ids.json"
+    _write_json(dirty, [1001])
+    writer = _Writer(tmp_path / "output.json", STEP_NAME, upstream_dirty_path=dirty)
+    process({"results": INPUT["results"][:1]}, tmp_path, writer, previous=previous)
+    writer.finalize()
+    return (_read_json(tmp_path / "output.json")["results"], _read_json(dirty),
+            _read_json(tmp_path / "errors.json"))
+
+
+@pytest.mark.parametrize("answer", [
+    {"exc": _requests.exceptions.ConnectionError("x")},
+    {"status_code": 429},
+    {"status_code": 404, "text": HTML_NO_FILES},
+    {"status_code": 410, "text": HTML_WITH_PDF},
+    {"status_code": 500, "text": ""},
+    {"status_code": 202, "text": ""},
+])
+def test_unreadable_start_page_keeps_files_and_stays_pending(requests_mock, tmp_path, answer):
+    previous = [_kept("q1.pdf"), _kept("q2.pdf")]
+    requests_mock.get(PAGE_A, **answer)
+    results, pending, errors = _rerun(tmp_path, previous)
+    assert results == previous
+    assert pending == [1001]
+    assert [e["context"]["public_body_id"] for e in errors] == [1001]
+
+
+def test_unreadable_page_with_no_previous_records(requests_mock, tmp_path):
+    requests_mock.get(PAGE_A, status_code=503)
+    results, pending, errors = _rerun(tmp_path, [])
+    assert results == []
+    assert pending == [1001]
+    assert len(errors) == 1
+
+
+def test_delisted_file_is_still_dropped_on_a_successful_read(requests_mock, tmp_path):
+    requests_mock.get(PAGE_A, text=HTML_WITH_PDF)
+    results, pending, errors = _rerun(tmp_path, [_kept("gone.pdf")])
+    assert [r["file_url"] for r in results] == ["https://dept-a.ie/disclosures/q1-2024.pdf"]
+    assert pending == []
+    assert errors == []
+
+
+@pytest.mark.parametrize("answer", [
+    {"exc": _requests.exceptions.ConnectionError("x")},
+    {"status_code": 404, "text": HTML_NO_FILES},
+    {"status_code": 429},
+])
+def test_failed_year_page_keeps_previous_records_without_duplicates(requests_mock, tmp_path, answer):
+    start = ('<a href="/disclosures/q1-2025.pdf">Q1 2025 log</a>'
+             '<a href="/disclosures/2024/">2024</a>')
+    previous = [_kept("q1-2025.pdf"), _kept("2024/q1.pdf")]
+    requests_mock.get(PAGE_A, text=start)
+    requests_mock.get(YEAR_2024, **answer)
+    results, pending, errors = _rerun(tmp_path, previous)
+    assert sorted(r["file_url"] for r in results) == sorted(r["file_url"] for r in previous)
+    assert previous[1] in results
+    assert pending == [1001]
+    assert [e["context"]["page_url"] for e in errors] == [YEAR_2024]
+
+
+def test_other_callers_of_find_file_links_still_ignore_year_page_errors(requests_mock):
+    requests_mock.get(YEAR_2024, exc=_requests.exceptions.ConnectionError("x"))
+    assert find_file_links(HTML_WITH_YEAR_PAGE, PAGE_A) == []

@@ -223,3 +223,76 @@ def test_references_with_a_spaced_year_start_a_row():
     for text in ("FOI 1001 - 2017", "FOI 1013 -2024", "FOI 1005 – 2021"):
         assert _ROW_START.match(text).group(0) == text
     assert not _ROW_START.match("FOI 1001 requests")
+
+
+def test_row_start_covers_references_that_open_with_the_body_acronym():
+    from steps.transform_disclosure_files.candidates import _ROW_START
+    assert _ROW_START.match("WDC/FOI/05/25").group(0) == "WDC/FOI/05/25"
+    assert _ROW_START.match("DES-FOI-2026-0076").group(0) == "DES-FOI-2026-0076"
+    assert _ROW_START.match("WDC/FOI/10/23.").group(0) == "WDC/FOI/10/23."
+    assert not _ROW_START.match("WDC/FOI policy")
+
+
+def test_pdfplumber_visible_skips_zero_size_text_and_a_quarter_label_column():
+    import pymupdf
+    from steps.transform_disclosure_files.candidates import extract_candidate
+
+    doc = pymupdf.open()
+    for xs, cells in (
+        ((60, 100, 200, 420), [["", "No.", "Details"], ["Q1", "1-2025", "First request"]]),
+        ((100, 200, 420), [["2-2025", "Second request"]]),
+    ):
+        page = doc.new_page()
+        ys = [100 + 20 * i for i in range(len(cells) + 1)]
+        for x in xs:
+            page.draw_line((x, ys[0]), (x, ys[-1]))
+        for y in ys:
+            page.draw_line((xs[0], y), (xs[-1], y))
+        for y, row in zip(ys, cells):
+            for x, value in zip(xs, row):
+                if value:
+                    page.insert_text((x + 3, y + 14), value, fontsize=8)
+                    page.insert_text((x + 3, y + 14), "hidden", fontsize=0.01)
+
+    cand = extract_candidate("pdfplumber_visible", doc.tobytes(), file_url="u", ocr_cache_dir="x")
+
+    assert cand.rows == [["No.", "Details"], ["1-2025", "First request"],
+                         ["2-2025", "Second request"]]
+
+
+def test_drop_running_titles_removes_single_cell_rows_repeated_across_pages():
+    from steps.transform_disclosure_files.candidates import drop_running_titles
+
+    title = ["Quarter 3\nrequests", None, None]
+    pages = [
+        [["Ref", "Date", "Summary"], ["1", "d", "a"], ["", "", "more"]],
+        [title, ["", None, None], ["", "", "more"], ["2", "d", "b"]],
+        [title, ["2025", None, None], ["3", "d", "c"]],
+        [title, ["4", "d", "d"]],
+    ]
+
+    assert drop_running_titles(pages) == [
+        [["Ref", "Date", "Summary"], ["1", "d", "a"], ["", "", "more"]],
+        [["", "", "more"], ["2", "d", "b"]],
+        [["2025", None, None], ["3", "d", "c"]],
+        [["4", "d", "d"]],
+    ]
+
+
+def test_header_position_drops_listed_page_titles():
+    from steps.transform_disclosure_files.candidates import header_position
+
+    headers = ["Case ID", "Requester Type", "Request", "Decision"]
+    heading = [(70, "Case ID"), (120, "Requester Type"), (200, "Request"), (450, "Decision")]
+    row = [(120, "Other"), (200, "Emails"), (450, "Granted")]
+    pdf = _unruled_pdf([
+        [(100, heading), (120, [(70, "24-0001"), *row])],
+        [(60, [(200, "- Disclosure Log Report")]), (120, [(70, "24-0002"), *row])],
+    ])
+
+    assert header_position(pdf, headers, [70, 120, 200, 450],
+                           titles=["- Disclosure Log Report"]).rows == [
+        headers,
+        ["24-0001", "Other", "Emails", "Granted"],
+        ["24-0002", "Other", "Emails", "Granted"],
+    ]

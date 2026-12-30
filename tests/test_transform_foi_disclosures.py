@@ -177,3 +177,15 @@ def _xlsx_values(path):
     ws = openpyxl.load_workbook(path, read_only=True).active
     assert ws is not None
     return ws.iter_rows(values_only=True)
+
+
+def test_log_period_is_published_only_when_present():
+    lookup = {SAMPLE_DISCLOSURE["public_body_id"]: "some-body"}
+    without = build_record(SAMPLE_DISCLOSURE, lookup)
+    with_period = build_record(
+        {**SAMPLE_DISCLOSURE, "decision_date": None, "date_received": None, "log_period": "2026-Q1"}, lookup)
+    assert "log_period" not in without
+    assert with_period["log_period"] == "2026-Q1"
+    fieldnames, rows = transform_to_csv_rows([without, with_period])
+    assert fieldnames[fieldnames.index("date_received") + 1] == "log_period"
+    assert [r["log_period"] for r in rows] == ["", "2026-Q1"]

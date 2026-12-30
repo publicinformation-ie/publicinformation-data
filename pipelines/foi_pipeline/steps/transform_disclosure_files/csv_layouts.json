@@ -1,0 +1,13 @@
+{
+  "https://www.legalaidboard.ie/media/bxbn0eny/foi-disclosure-log.csv": {
+    "reason": "Rows from FOI/46/2025 on have a date received column the header row does not name, and no decision column. Checked against the file.",
+    "second_layout": [
+      "FOI reference",
+      "Date Received",
+      "Requester Type",
+      "Request Details",
+      "Decision reason",
+      "Decision Date"
+    ]
+  }
+}

@@ -11,6 +11,7 @@ from lib.file_utils import read_json, write_json, write_status
 from lib.redact_emails import redact_emails
 from lib.redact_personal import redact_personal
 from lib.html_log_tables import html_row_id
+from lib.log_period import LOG_PERIOD_HEADER, parse_log_period
 from lib.column_map import (
     CANONICAL_COLUMNS,
     REQUIRED_COLUMNS,
@@ -324,6 +325,97 @@ def _finish_dates(record: dict, meta: dict, original_row_index: int) -> list[dic
     return errors
 
 
+_DATE_FIELDS = ("date_received", "decision_date")
+_YEAR_TEXT = re.compile(r"(?<!\d)20\d\d(?!\d)")
+
+
+def _dates_contradict(records: list, period: str) -> bool:
+    """True when a file's own dates show that ``period`` is not what it covers.
+
+    A file name can give the day a running log was put online. Two signs, each
+    on more than a quarter of the evidence: years named in date fields (read or
+    not) two or more years before the period, or requests received after the
+    period ends. Decisions after it are normal.
+    """
+    years, received = [], []
+    for record in records:
+        dates = [str(record[f]) for f in _DATE_FIELDS if record.get(f)]
+        years.extend(int(d[:4]) for d in dates)
+        if record.get("date_received"):
+            received.append(str(record["date_received"]))
+        for issue in record.get("known_issues") or []:
+            if issue.get("field") in _DATE_FIELDS:
+                years.extend(int(y) for y in _YEAR_TEXT.findall(str(issue.get("raw_value"))))
+    old = sum(y < int(period[:4]) - 1 for y in years)
+    end = _last_month(period)
+    later = sum(day[:7] > end for day in received)
+    return old * 4 > len(years) or later * 4 > len(received)
+
+
+def _last_month(period: str) -> str:
+    """``YYYY-MM`` of the last month in ``YYYY``, ``YYYY-Qn`` or ``YYYY-MM``."""
+    part = period[5:]
+    month = 12 if not part else int(part[1]) * 3 if part[0] == "Q" else int(part)
+    return f"{period[:4]}-{month:02d}"
+
+
+def _sheet_period_column(item: dict) -> int | None:
+    """Index of the column that names each row's sheet year, if the file has one."""
+    rows, header_idx = item.get("rows"), item.get("header_row_idx")
+    if rows is None or header_idx is None or header_idx >= len(rows):
+        return None
+    header = rows[header_idx]
+    return header.index(LOG_PERIOD_HEADER) if LOG_PERIOD_HEADER in header else None
+
+
+def add_log_periods(records: list, items: list) -> None:
+    """Give rows with neither date the period their log names for itself.
+
+    ``log_period`` is not a received or decision date. It is read from the
+    file URL and link text; the key is absent from every other row. Rows of
+    bodies or files not in ``items`` are left as they are.
+    """
+    periods: dict[tuple, set] = {}
+    for item in items:
+        if item.get("rows") is None:
+            continue
+        key = (item["public_body_id"], item["file_url"])
+        # Each row of such a file already has the year of its own sheet
+        if _sheet_period_column(item) is not None:
+            continue
+        periods.setdefault(key, set()).add(parse_log_period(item["file_url"], item.get("link_text")))
+    for record in records:
+        if record.get("log_period") and any(record.get(f) for f in _DATE_FIELDS):
+            del record["log_period"]
+    files: dict[tuple, list] = {}
+    for record in records:
+        files.setdefault((record.get("public_body_id"), record.get("file_url")), []).append(record)
+    for key, rows in files.items():
+        if key not in periods:
+            continue
+        for record in rows:
+            record.pop("log_period", None)
+        found = periods[key]
+        # Two entries for one file that do not agree are unclear
+        if len(found) != 1 or None in found:
+            continue
+        period = next(iter(found))
+        if _dates_contradict(rows, period):
+            continue
+        for record in rows:
+            if not any(record.get(f) for f in _DATE_FIELDS):
+                record["log_period"] = period
+
+
+def finish_records(items: list, records: list, overrides: dict) -> tuple[list, list]:
+    """Apply row_overrides.json, then log_period, which depends on the final dates."""
+    errors: list = []
+    if overrides:
+        records, errors = apply_row_overrides(records, overrides)
+    add_log_periods(records, items)
+    return records, errors
+
+
 def _is_column_letter_row(row: list) -> bool:
     non_none = [cell for cell in row if cell is not None]
     return bool(non_none) and all(
@@ -347,6 +439,27 @@ def _column_cardinality(rows: list, header_row_idx: int, col_idx: int) -> int:
             if value is not None and str(value).strip():
                 seen.add(str(value).strip().lower())
     return len(seen)
+
+
+def _unmapped_columns(item: dict, mapping: dict, period_col: int | None) -> list:
+    """One error per heading that maps to no field but has values under it."""
+    rows, idx = item["rows"], item["header_row_idx"]
+    errors = []
+    for col, header in enumerate(rows[idx]):
+        if col == period_col or mapping.get(header) or not str(header or "").strip():
+            continue
+        values = sum(1 for row in rows[idx + 1:]
+                     if row and col < len(row) and str(row[col] or "").strip())
+        if values:
+            name = " ".join(str(header).split())
+            errors.append({
+                "error_type": "UnmappedColumn",
+                "error_message": f"Heading '{name}' maps to no field; its values are not published",
+                "context": {"file_url": item["file_url"],
+                            "public_body_id": item["public_body_id"],
+                            "header": name, "values": values},
+            })
+    return errors
 
 
 def canonicalize_file(item, column_swaps=None, column_mappings=None):
@@ -433,8 +546,10 @@ def canonicalize_file(item, column_swaps=None, column_mappings=None):
                 break
             _seen_for_dup.add(_c)
 
+    period_col = _sheet_period_column(item)
+
     results = []
-    errors = []
+    errors = _unmapped_columns(item, mapping, period_col)
     header_rows_dropped = 0
     for original_row_index, row in enumerate(rows[header_row_idx + 1:], start=header_row_idx + 1):
         if not row:
@@ -563,6 +678,9 @@ def canonicalize_file(item, column_swaps=None, column_mappings=None):
                 {"field": "decision_status", "issue_type": "HtmlDecisionWithheld"})
         errors.extend(_finish_dates(record, meta, original_row_index))
         _redact(record)
+        if period_col is not None and period_col < len(row) and row[period_col] \
+                and not any(record.get(f) for f in _DATE_FIELDS):
+            record["log_period"] = row[period_col]
         if missing_columns:
             record["missing_columns"] = missing_columns
         results.append(record)
@@ -621,9 +739,9 @@ def main():
         results = merge_replacing_body(existing, results, args.public_body)
 
     overrides_path = step_dir / "row_overrides.json"
-    if overrides_path.exists():
-        results, override_errors = apply_row_overrides(results, read_json(overrides_path))
-        errors.extend(override_errors)
+    overrides = read_json(overrides_path) if overrides_path.exists() else {}
+    results, override_errors = finish_records(input_data.get("results", []), results, overrides)
+    errors.extend(override_errors)
 
     write_json(output_path, {
         "metadata": {

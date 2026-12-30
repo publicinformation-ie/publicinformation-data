@@ -39,6 +39,11 @@ def apply_header_override(item, override):
 
     rows, headers = item["rows"], override["headers"]
     body = rows if action == "insert" else rows[item["header_row_idx"] + 1:]
+    # The rest of a header printed over several lines. A request has a digit.
+    fragments, body = body[:override.get("fragment_rows", 0)], body[override.get("fragment_rows", 0):]
+    if any(re.search(r"\d", str(c)) for row in fragments for c in row if c is not None):
+        return item, _error(item, "HeaderOverrideMismatch",
+                            "A row named as part of the header holds a number")
     # Judge the width by the usual row; canonicalize realigns or rejects odd ones.
     width = Counter(len(row) for row in body).most_common(1)[0][0] if body else 0
     # Spreadsheets can carry hundreds of empty columns to the right of the table.

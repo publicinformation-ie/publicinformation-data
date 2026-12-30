@@ -61,8 +61,8 @@ _INSERT_FOI_DISCLOSURE = """
 INSERT INTO foi_disclosures (
   public_body_id, name, file_url, file_type,
   foi_reference_id, decision_date, date_received, requester_type,
-  decision_status, review_status, related_request, request_description
-) VALUES (?,?,?,?,?,?,?,?,?,?,?,?)
+  decision_status, review_status, related_request, request_description, log_period
+) VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?)
 """
 
 _INSERT_TOPIC = "INSERT INTO topics (slug, label, match_count) VALUES (?,?,?)"
@@ -74,6 +74,7 @@ def apply_schema_migrations(db):
     """Apply incremental schema changes that CREATE TABLE IF NOT EXISTS cannot handle."""
     migrations = [
         "ALTER TABLE foi_disclosures ADD COLUMN date_received TEXT",
+        "ALTER TABLE foi_disclosures ADD COLUMN log_period TEXT",
         "ALTER TABLE public_bodies ADD COLUMN parent_id INTEGER",
         "ALTER TABLE public_bodies ADD COLUMN parent_name TEXT",
         "ALTER TABLE public_bodies ADD COLUMN sector TEXT",
@@ -233,7 +234,7 @@ def upload_foi_disclosures(db, steps_dir):
             r["public_body_id"], r["name"], r["file_url"], r["file_type"],
             r.get("foi_reference_id"), r.get("decision_date"), r.get("date_received"),
             r.get("requester_type"), r.get("decision_status"), r.get("review_status"),
-            r.get("related_request"), r.get("request_description"),
+            r.get("related_request"), r.get("request_description"), r.get("log_period"),
         ]
         for r in data["results"]
     ]

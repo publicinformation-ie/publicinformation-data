@@ -388,3 +388,101 @@ def test_foilog_file_name_verifies(tmp_path):
         text="1223 02/05/2023 Individual I am asking for all versions of the plan",
     )
     assert result["verification_status"] == "verified"
+
+
+@pytest.mark.parametrize("name, verdict", [
+    ("foi-request-log-2023.pdf", "verified"),
+    ("q2-quarterly-log-2026.pdf", "verified"),
+    ("Loga-Nochta-C1-C3-2026.pdf", "verified"),
+    ("Loga-Nochtadh-C1-C4-2024.pdf", "verified"),
+    ("safety-quarterly-report.pdf", "rejected"),
+])
+def test_request_log_file_names_verify(tmp_path, name, verdict):
+    # Logs whose text holds too few keywords (Grangegorman, Medical Council)
+    result = _verify(tmp_path, f"https://x.ie/{name}", "pdf", b"x", text="Ref Received Requester")
+    assert result["verification_status"] == verdict
+
+
+def _verify_docx(tmp_path, file_url, paragraphs, rows=()):
+    import docx
+    document = docx.Document()
+    for text in paragraphs:
+        document.add_paragraph(text)
+    if rows:
+        table = document.add_table(rows=len(rows), cols=len(rows[0]))
+        for i, row in enumerate(rows):
+            for j, value in enumerate(row):
+                table.cell(i, j).text = value
+    cache = DisclosureFileCache(tmp_path)
+    document.save(cache._get_cache_path(file_url))
+    item = {"public_body_id": 1, "file_url": file_url, "file_type": "docx", "link_text": "Download"}
+    return _verify_one(item, cache, tmp_path)
+
+
+def test_docx_log_is_verified_from_its_content(tmp_path):
+    result = _verify_docx(tmp_path, "https://example.ie/q1.docx", [],
+                          [["Request Reference", "Date Received", "Decision"],
+                           ["1", "05/01/2026", "Granted"]])
+    assert result["verification_status"] == "verified"
+
+
+def test_docx_request_form_is_rejected(tmp_path):
+    result = _verify_docx(tmp_path, "https://example.ie/FOI-Request-Form.docx",
+                          ["Freedom of Information Application Form"])
+    assert result["verification_status"] == "rejected"
+
+
+@pytest.mark.parametrize("url", ["https://example.ie/FOI-Request-Form.docx",
+                                 "https://example.ie/media/8f2a.docx"])
+def test_docx_request_form_with_foi_wording_is_rejected(tmp_path, url):
+    result = _verify_docx(
+        tmp_path, url,
+        ["Freedom of Information Application Form",
+         "A decision on your FOI request will issue within 20 working days."])
+    assert result["verification_status"] == "rejected"
+    assert result["verification_signal"] == "non_foi_pattern"
+
+
+# --- a failed download keeps the previous verdict ---
+
+import json
+
+from lib.file_utils import IncrementalWriter
+from steps.verify_disclosure_files.process import process
+
+def _failed_download(tmp_path, requests_mock, previous):
+    """Body 1 is dirty and its file is not in the cache and cannot be downloaded."""
+    url = "https://a.ie/log.pdf"
+    requests_mock.get(url, status_code=429)
+    item = {"public_body_id": 1, "name": "A", "disclosure_page_url": "https://a.ie/foi",
+            "file_url": url, "file_type": "pdf", "link_text": ""}
+    records = [{**item, **previous}] if previous else []
+    (tmp_path / "output.json").write_text(json.dumps({"metadata": {}, "results": records}))
+    (tmp_path / "upstream").mkdir()
+    dirty = tmp_path / "upstream" / "dirty_ids.json"
+    dirty.write_text("[1]")
+    writer = IncrementalWriter(tmp_path / "output.json", "verify_disclosure_files",
+                               key_field="file_url", upstream_dirty_path=dirty)
+    process({"results": [item]}, tmp_path, writer, previous=records)
+    writer.finalize()
+    return (json.loads((tmp_path / "output.json").read_text())["results"], records,
+            json.loads(dirty.read_text()), json.loads((tmp_path / "errors.json").read_text()))
+
+
+def test_failed_download_keeps_previous_record_and_stays_pending(tmp_path, requests_mock):
+    results, previous, pending, errors = _failed_download(
+        tmp_path, requests_mock,
+        {"verification_status": "verified", "verification_signal": "disclosure log"})
+    assert results == previous and pending == [1] and len(errors) == 1
+
+
+def test_failed_download_of_a_new_file_adds_no_record(tmp_path, requests_mock):
+    results, _, _, errors = _failed_download(tmp_path, requests_mock, None)
+    assert results == [] and len(errors) == 1
+
+
+def test_failed_download_does_not_restore_a_lifted_exclusion(tmp_path, requests_mock):
+    results, _, _, _ = _failed_download(
+        tmp_path, requests_mock,
+        {"verification_status": "rejected", "verification_signal": "manual_exclusion"})
+    assert results == []

@@ -60,3 +60,28 @@ def test_missing_or_empty_folder_fails(tmp_path, missing):
     folders = [folder(tmp_path, "old", BASE), folder(tmp_path, "new", BASE)]
     folders[missing] = str(tmp_path / "nowhere")
     assert main(folders) == 2
+
+
+def test_compare_allows_only_the_named_added_field(tmp_path, capsys):
+    allow = ["--allow-added-field", "log_period"]
+
+    def compare(name, new):
+        return main([folder(tmp_path, f"{name}-old", BASE), folder(tmp_path, f"{name}-new", new), *allow])
+
+    gained = {**row(1, "a"), "log_period": "2026"}
+    assert compare("alone", [gained, row(2, "b")]) == 0
+    assert "1 gained log_period" in capsys.readouterr().out
+    assert compare("edited", [{**gained, "request_description": "edited"}, row(2, "b")]) == 1
+    assert "changed: a" in capsys.readouterr().out
+    assert compare("other", [{**row(1, "a"), "extra": "x"}, row(2, "b")]) == 1
+
+
+def test_compare_does_not_allow_an_altered_or_lost_field(tmp_path):
+    with_period = [{**row(1, "a"), "log_period": "2025"}]
+    for name, new in (("altered", [{**row(1, "a"), "log_period": "2026"}]), ("lost", [row(1, "a")])):
+        args = [folder(tmp_path, f"{name}-old", with_period), folder(tmp_path, f"{name}-new", new)]
+        assert main([*args, "--allow-added-field", "log_period"]) == 1
+
+
+def test_added_field_fails_without_the_flag(tmp_path):
+    assert run(tmp_path, BASE, [{**row(1, "a"), "log_period": "2026"}, row(2, "b")]) == 1

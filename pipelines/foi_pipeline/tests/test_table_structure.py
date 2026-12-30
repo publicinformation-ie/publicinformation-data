@@ -479,3 +479,20 @@ def test_dates_printed_with_dots_and_slashes_are_one_type():
     for row in rows[1:11]:
         row[1] = row[1].replace("/", ".")
     assert score_table(rows).column_type_purity == 1.0
+
+
+def test_a_request_opening_with_can_i_is_not_a_split_word():
+    from lib.table_structure import _is_stub_pair
+    assert not _is_stub_pair("Others", "can I please request any information")
+    assert not _is_stub_pair("Others", "can you provide the minutes")
+    assert _is_stub_pair("Ameri", "can embassy")
+
+def test_date_and_requester_printed_in_each_others_column_are_put_back():
+    header = ["Reference", "Date Request Received", "Requester Category", "Description", "Decision"]
+    good = ["FOI 1", "09/01/2023", "Journalist", "Records", "Granted"]
+    swapped = ["FOI 2", "Business\nInterest Group", "15/11/2023", "Records", "Granted"]
+    assert unswap_cells([header, good, swapped]) == [
+        header, good, ["FOI 2", "15/11/2023", "Business\nInterest Group", "Records", "Granted"]]
+    for row in (["FOI 3", "Journalist", "", "Records", "Granted"],
+                ["FOI 4", "Journalist", "Other", "Records", "Granted"]):
+        assert unswap_cells([header, row]) == [header, row]

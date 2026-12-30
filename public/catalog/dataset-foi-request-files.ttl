@@ -9,12 +9,12 @@
 <https://data.publicinformation.ie/dataset/foi-request-files>
     a dcat:Dataset ;
     dct:title "FOI Request Files in Ireland"@en ;
-    dct:description "Source disclosure logs (PDF files, Excel files and web pages) published by Irish public bodies under Freedom of Information legislation, each linked to exactly one public body in the Public Bodies dataset."@en ;
+    dct:description "Source disclosure logs (PDF files, spreadsheets, Word files and web pages) published by Irish public bodies under Freedom of Information legislation, each linked to exactly one public body in the Public Bodies dataset."@en ;
     dct:publisher <https://www.publicinformation.ie/> ;
     dct:creator <https://www.publicinformation.ie/> ;
     dct:issued "2026-07-02"^^xsd:date ;
-    dct:modified "2026-12-29"^^xsd:date ;
-    owl:versionInfo "1.2.0" ;
+    dct:modified "2026-12-30"^^xsd:date ;
+    owl:versionInfo "1.3.0" ;
     dct:language <http://publications.europa.eu/resource/authority/language/ENG> ;
     dct:license <https://creativecommons.org/licenses/by/4.0/> ;
     dcat:keyword "FOI", "disclosure log", "Ireland", "government", "open data"@en ;
@@ -31,7 +31,7 @@
         dct:title "FOI Request Files (JSON-LD, latest)"@en ;
         dct:format <http://publications.europa.eu/resource/authority/file-type/JSON> ;
         dcat:accessURL <https://data.publicinformation.ie/latest/foi-request-files/foi-request-files.jsonld> ;
-        dcat:downloadURL <https://data.publicinformation.ie/v1.2.0/foi-request-files/foi-request-files.jsonld> ;
+        dcat:downloadURL <https://data.publicinformation.ie/v1.3.0/foi-request-files/foi-request-files.jsonld> ;
         dct:license <https://creativecommons.org/licenses/by/4.0/> ;
         dcat:mediaType "application/ld+json" ;
         dct:conformsTo <https://data.publicinformation.ie/schemas/foi-request-files.schema.json> ;
@@ -40,9 +40,9 @@
         dct:title "FOI Request Files (CSV, latest)"@en ;
         dct:format <http://publications.europa.eu/resource/authority/file-type/CSV> ;
         dcat:accessURL <https://data.publicinformation.ie/latest/foi-request-files/foi-request-files.csv> ;
-        dcat:downloadURL <https://data.publicinformation.ie/v1.2.0/foi-request-files/foi-request-files.csv> ;
+        dcat:downloadURL <https://data.publicinformation.ie/v1.3.0/foi-request-files/foi-request-files.csv> ;
         dct:conformsTo <http://www.w3.org/ns/csvw> ;
-        dct:conformsTo <https://data.publicinformation.ie/v1.2.0/foi-request-files/foi-request-files.csv-metadata.json> ;
+        dct:conformsTo <https://data.publicinformation.ie/v1.3.0/foi-request-files/foi-request-files.csv-metadata.json> ;
         dct:license <https://creativecommons.org/licenses/by/4.0/> ;
         dcat:mediaType "text/csv" ;
     ] .

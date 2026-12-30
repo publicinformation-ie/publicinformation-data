@@ -1,7 +1,7 @@
 {
   "metadata": {
     "step": "export_status",
-    "completed_at": "2026-12-29T10:24:50.421438+00:00"
+    "completed_at": "2026-12-30T04:02:17.832317+00:00"
   },
   "public_bodies": [
     {
@@ -57,19 +57,20 @@
           "verified": true
         },
         "disclosures_page": {
-          "url": "https://aai.gov.ie/en/who-we-are/freedom-of-information.html",
-          "status": "success"
+          "url": "https://aai.gov.ie/en/publications?category=64",
+          "status": "success",
+          "verified": true
         },
         "disclosure_files": {
-          "total": 0,
-          "valid": 0,
+          "total": 10,
+          "valid": 4,
           "failed": 0,
-          "status": "failed"
+          "status": "success"
         },
         "foi_requests": {
-          "valid": 0,
+          "valid": 120,
           "errors": 0,
-          "status": "failed"
+          "status": "success"
         }
       },
       "public_body_name": "Adoption Authority of Ireland (AAI)",
@@ -93,19 +94,20 @@
           "source_url": "https://foi.gov.ie/foi_units/an-chomhairle-um-oideachas-g-g/"
         },
         "disclosures_page": {
-          "url": "https://www.instagram.com/p/DZeqmPjDJan/",
-          "status": "success"
+          "url": "https://cogg.ie/rialachas-corparaideach-nua/saorail-faisneise-3/saorail-faisneise-4/?lang=en",
+          "status": "success",
+          "verified": true
         },
         "disclosure_files": {
-          "total": 0,
-          "valid": 0,
+          "total": 12,
+          "valid": 4,
           "failed": 0,
-          "status": "failed"
+          "status": "success"
         },
         "foi_requests": {
-          "valid": 0,
+          "valid": 17,
           "errors": 0,
-          "status": "failed"
+          "status": "success"
         }
       },
       "public_body_name": "An Chomhairle um Oideachas Gaeltachta agus Gaelscolaíochta (COGG)",
@@ -139,7 +141,7 @@
           "status": "success"
         },
         "foi_requests": {
-          "valid": 712,
+          "valid": 758,
           "errors": 0,
           "status": "success"
         }
@@ -166,19 +168,20 @@
           "source_url": "https://www.garda.ie/en/information-centre/freedom-of-information/"
         },
         "disclosures_page": {
-          "url": "https://www.garda.ie/en/information-centre/freedom-of-information/",
-          "status": "success"
+          "url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/",
+          "status": "success",
+          "verified": true
         },
         "disclosure_files": {
-          "total": 0,
-          "valid": 0,
+          "total": 58,
+          "valid": 58,
           "failed": 0,
-          "status": "failed"
+          "status": "success"
         },
         "foi_requests": {
-          "valid": 0,
+          "valid": 1607,
           "errors": 0,
-          "status": "failed"
+          "status": "success"
         }
       },
       "public_body_name": "An Garda Síochána",
@@ -237,19 +240,20 @@
           "source_url": "https://foi.gov.ie/foi_units/approved-housing-bodies-regulatory-authority-ahbra/"
         },
         "disclosures_page": {
-          "url": null,
-          "status": "not_attempted"
+          "url": "https://www.ahbregulator.ie/legal-compliance/foi-disclosure-logs/",
+          "status": "success",
+          "verified": true
         },
         "disclosure_files": {
-          "total": 0,
-          "valid": 0,
+          "total": 4,
+          "valid": 4,
           "failed": 0,
-          "status": "failed"
+          "status": "success"
         },
         "foi_requests": {
-          "valid": 0,
+          "valid": 10,
           "errors": 0,
-          "status": "failed"
+          "status": "success"
         }
       },
       "public_body_name": "Approved Housing Bodies Regulatory Authority (AHBRA)",
@@ -455,8 +459,9 @@
           "verified": true
         },
         "disclosures_page": {
-          "url": null,
-          "status": "not_attempted"
+          "url": "https://corlann.ie/freedom-of-information/",
+          "status": "success",
+          "verified": true
         },
         "disclosure_files": {
           "total": 0,
@@ -491,19 +496,20 @@
           "source_url": "https://www.cmetb.ie/freedom-of-information/"
         },
         "disclosures_page": {
-          "url": "https://www.cmetb.ie/freedom-of-information/",
-          "status": "success"
+          "url": "https://www.cmetb.ie/foi-disclosure-log/29/11/2021/",
+          "status": "success",
+          "verified": true
         },
         "disclosure_files": {
-          "total": 3,
-          "valid": 0,
+          "total": 8,
+          "valid": 8,
           "failed": 0,
           "status": "success"
         },
         "foi_requests": {
-          "valid": 0,
+          "valid": 95,
           "errors": 0,
-          "status": "failed"
+          "status": "success"
         }
       },
       "public_body_name": "Cavan and Monaghan Education and Training Board",
@@ -636,19 +642,20 @@
           "source_url": "https://www.cso.ie/en/freedomofinformation/"
         },
         "disclosures_page": {
-          "url": "https://www.cso.ie/en/freedomofinformation/",
-          "status": "success"
+          "url": "https://www.cso.ie/en/freedomofinformation/csofoimodelpublicationscheme/foidisclosurelogandotherinformationtobepublishedroutinely/foidisclosurelog/",
+          "status": "success",
+          "verified": true
         },
         "disclosure_files": {
-          "total": 0,
-          "valid": 0,
+          "total": 1,
+          "valid": 1,
           "failed": 0,
-          "status": "failed"
+          "status": "success"
         },
         "foi_requests": {
-          "valid": 0,
+          "valid": 31,
           "errors": 0,
-          "status": "failed"
+          "status": "success"
         }
       },
       "public_body_name": "Central Statistics Office",
@@ -708,19 +715,20 @@
           "source_url": "https://www.cheeverstown.ie/foi-cheeverstown"
         },
         "disclosures_page": {
-          "url": "https://www.cheeverstown.ie/foi-cheeverstown",
-          "status": "success"
+          "url": "https://www.cheeverstown.ie/publications",
+          "status": "success",
+          "verified": true
         },
         "disclosure_files": {
-          "total": 0,
-          "valid": 0,
+          "total": 13,
+          "valid": 1,
           "failed": 0,
-          "status": "failed"
+          "status": "success"
         },
         "foi_requests": {
-          "valid": 0,
+          "valid": 8,
           "errors": 0,
-          "status": "failed"
+          "status": "success"
         }
       },
       "public_body_name": "Cheeverstown House CLG",
@@ -1147,8 +1155,9 @@
           "source_url": "https://foi.gov.ie/foi_units/coombe-women-infants-university-hospital/"
         },
         "disclosures_page": {
-          "url": "https://humberandnorthyorkshire.icb.nhs.uk/foi/",
-          "status": "success"
+          "url": "https://www.coombe.ie/access-to-records",
+          "status": "success",
+          "verified": true
         },
         "disclosure_files": {
           "total": 13,
@@ -1406,7 +1415,7 @@
           "status": "success"
         },
         "disclosure_files": {
-          "total": 114,
+          "total": 115,
           "valid": 1,
           "failed": 0,
           "status": "success"
@@ -1510,19 +1519,20 @@
           "source_url": "https://www.dentalhealth.ie/foi/"
         },
         "disclosures_page": {
-          "url": "https://www.dentalhealth.ie/foi/",
-          "status": "success"
+          "url": "https://www.dentalhealth.ie/foi-publication-scheme/disclosure-log/",
+          "status": "success",
+          "verified": true
         },
         "disclosure_files": {
-          "total": 0,
-          "valid": 0,
+          "total": 7,
+          "valid": 7,
           "failed": 0,
-          "status": "failed"
+          "status": "success"
         },
         "foi_requests": {
-          "valid": 0,
+          "valid": 7,
           "errors": 0,
-          "status": "failed"
+          "status": "success"
         }
       },
       "public_body_name": "Dental Health Foundation",
@@ -1552,13 +1562,13 @@
           "verified": true
         },
         "disclosure_files": {
-          "total": 66,
-          "valid": 66,
+          "total": 90,
+          "valid": 90,
           "failed": 0,
           "status": "success"
         },
         "foi_requests": {
-          "valid": 1562,
+          "valid": 2018,
           "errors": 0,
           "status": "success"
         }
@@ -1626,13 +1636,13 @@
           "verified": true
         },
         "disclosure_files": {
-          "total": 7,
-          "valid": 7,
+          "total": 8,
+          "valid": 8,
           "failed": 0,
           "status": "success"
         },
         "foi_requests": {
-          "valid": 1593,
+          "valid": 1797,
           "errors": 0,
           "status": "success"
         }
@@ -1668,7 +1678,7 @@
           "status": "success"
         },
         "foi_requests": {
-          "valid": 2039,
+          "valid": 2040,
           "errors": 0,
           "status": "success"
         }
@@ -1809,13 +1819,13 @@
           "verified": true
         },
         "disclosure_files": {
-          "total": 17,
-          "valid": 17,
+          "total": 39,
+          "valid": 39,
           "failed": 0,
           "status": "success"
         },
         "foi_requests": {
-          "valid": 1399,
+          "valid": 3251,
           "errors": 0,
           "status": "success"
         }
@@ -1846,13 +1856,13 @@
           "verified": true
         },
         "disclosure_files": {
-          "total": 40,
-          "valid": 38,
+          "total": 46,
+          "valid": 44,
           "failed": 0,
           "status": "success"
         },
         "foi_requests": {
-          "valid": 1034,
+          "valid": 1948,
           "errors": 0,
           "status": "success"
         }
@@ -1878,17 +1888,18 @@
           "source_url": "https://foi.gov.ie/foi_units/department-of-further-higher-education-research-innovation-science/"
         },
         "disclosures_page": {
-          "url": "https://media.researchireland.ie/wp-content/uploads/2026/02/FOI-Disclosure-Log-2025.ods",
-          "status": "success"
+          "url": "https://www.gov.ie/en/department-of-further-and-higher-education-research-innovation-and-science/organisation-information/freedom-of-information-disclosure-logs/",
+          "status": "success",
+          "verified": true
         },
         "disclosure_files": {
-          "total": 0,
-          "valid": 0,
+          "total": 15,
+          "valid": 15,
           "failed": 0,
-          "status": "failed"
+          "status": "success"
         },
         "foi_requests": {
-          "valid": 173,
+          "valid": 256,
           "errors": 0,
           "status": "success"
         }
@@ -2068,13 +2079,13 @@
           "verified": true
         },
         "disclosure_files": {
-          "total": 33,
-          "valid": 33,
+          "total": 35,
+          "valid": 35,
           "failed": 0,
           "status": "success"
         },
         "foi_requests": {
-          "valid": 520,
+          "valid": 555,
           "errors": 0,
           "status": "success"
         }
@@ -2140,13 +2151,13 @@
           "status": "success"
         },
         "disclosure_files": {
-          "total": 34,
-          "valid": 34,
+          "total": 36,
+          "valid": 36,
           "failed": 0,
           "status": "success"
         },
         "foi_requests": {
-          "valid": 2036,
+          "valid": 2139,
           "errors": 0,
           "status": "success"
         }
@@ -2177,13 +2188,13 @@
           "status": "success"
         },
         "disclosure_files": {
-          "total": 37,
-          "valid": 37,
+          "total": 40,
+          "valid": 40,
           "failed": 0,
           "status": "success"
         },
         "foi_requests": {
-          "valid": 2616,
+          "valid": 2834,
           "errors": 0,
           "status": "success"
         }
@@ -2216,14 +2227,14 @@
         },
         "disclosure_files": {
           "total": 9,
-          "valid": 0,
+          "valid": 1,
           "failed": 0,
           "status": "success"
         },
         "foi_requests": {
-          "valid": 0,
+          "valid": 3,
           "errors": 0,
-          "status": "failed"
+          "status": "success"
         }
       },
       "public_body_name": "Digital Hub Development Agency",
@@ -2259,7 +2270,7 @@
           "status": "success"
         },
         "foi_requests": {
-          "valid": 1405,
+          "valid": 1404,
           "errors": 0,
           "status": "success"
         }
@@ -2431,19 +2442,20 @@
           "verified": true
         },
         "disclosures_page": {
-          "url": "https://www.dentalhospital.ie/about/freedom-of-information",
-          "status": "success"
+          "url": "https://www.dentalhospital.ie/about/freedom-of-information/model-publication-scheme",
+          "status": "success",
+          "verified": true
         },
         "disclosure_files": {
-          "total": 0,
-          "valid": 0,
+          "total": 1,
+          "valid": 1,
           "failed": 0,
-          "status": "failed"
+          "status": "success"
         },
         "foi_requests": {
-          "valid": 0,
+          "valid": 38,
           "errors": 0,
-          "status": "failed"
+          "status": "success"
         }
       },
       "public_body_name": "Dublin Dental Hospital",
@@ -2688,7 +2700,7 @@
           "verified": true
         },
         "disclosure_files": {
-          "total": 11,
+          "total": 12,
           "valid": 7,
           "failed": 0,
           "status": "success"
@@ -2720,19 +2732,20 @@
           "source_url": "https://www.epa.ie/who-we-are/access-to-information/freedom-of-information/"
         },
         "disclosures_page": {
-          "url": "https://www.epa.ie/who-we-are/access-to-information/freedom-of-information/",
-          "status": "success"
+          "url": "https://www.epa.ie/who-we-are/access-to-information/freedom-of-information-publication-scheme/foi-disclosure-log/",
+          "status": "success",
+          "verified": true
         },
         "disclosure_files": {
-          "total": 0,
-          "valid": 0,
+          "total": 6,
+          "valid": 6,
           "failed": 0,
-          "status": "failed"
+          "status": "success"
         },
         "foi_requests": {
-          "valid": 0,
+          "valid": 244,
           "errors": 0,
-          "status": "failed"
+          "status": "success"
         }
       },
       "public_body_name": "Environmental Protection Agency  (EPA)",
@@ -2756,19 +2769,20 @@
           "source_url": "https://www.esbnetworks.ie/about-us/company/freedom-of-information"
         },
         "disclosures_page": {
-          "url": "https://www.esbnetworks.ie/about-us/company/freedom-of-information",
-          "status": "success"
+          "url": "https://www.esbnetworks.ie/about-us/company/disclosure-log",
+          "status": "success",
+          "verified": true
         },
         "disclosure_files": {
-          "total": 2,
-          "valid": 0,
+          "total": 1,
+          "valid": 1,
           "failed": 0,
           "status": "success"
         },
         "foi_requests": {
-          "valid": 0,
+          "valid": 365,
           "errors": 0,
-          "status": "failed"
+          "status": "success"
         }
       },
       "public_body_name": "ESB Networks DAC",
@@ -2869,13 +2883,13 @@
           "verified": true
         },
         "disclosure_files": {
-          "total": 9,
-          "valid": 9,
+          "total": 11,
+          "valid": 11,
           "failed": 0,
           "status": "success"
         },
         "foi_requests": {
-          "valid": 1065,
+          "valid": 1208,
           "errors": 0,
           "status": "success"
         }
@@ -2974,19 +2988,20 @@
           "source_url": "https://www.fsai.ie/freedom-of-information"
         },
         "disclosures_page": {
-          "url": "https://www.fsai.ie/freedom-of-information",
-          "status": "success"
+          "url": "https://www.fsai.ie/freedom-of-information-publication-scheme/foi-disclosure-log-and-other-information-to-be-pub",
+          "status": "success",
+          "verified": true
         },
         "disclosure_files": {
-          "total": 0,
-          "valid": 0,
+          "total": 4,
+          "valid": 4,
           "failed": 0,
-          "status": "failed"
+          "status": "success"
         },
         "foi_requests": {
-          "valid": 0,
+          "valid": 110,
           "errors": 0,
-          "status": "failed"
+          "status": "success"
         }
       },
       "public_body_name": "Food Safety Authority of Ireland (FSAI)",
@@ -3121,19 +3136,20 @@
           "source_url": "https://www.ggda.ie/who-we-are/corporate-governance/freedom-of-information/"
         },
         "disclosures_page": {
-          "url": "https://www.ggda.ie/who-we-are/corporate-governance/freedom-of-information/",
-          "status": "success"
+          "url": "https://www.ggda.ie/who-we-are/corporate-governance/freedom-of-information/freedom-of-information-requests-logs/",
+          "status": "success",
+          "verified": true
         },
         "disclosure_files": {
-          "total": 0,
-          "valid": 0,
+          "total": 9,
+          "valid": 9,
           "failed": 0,
-          "status": "failed"
+          "status": "success"
         },
         "foi_requests": {
-          "valid": 0,
+          "valid": 29,
           "errors": 0,
-          "status": "failed"
+          "status": "success"
         }
       },
       "public_body_name": "Grangegorman Development Agency",
@@ -3275,7 +3291,7 @@
           "status": "success"
         },
         "foi_requests": {
-          "valid": 192,
+          "valid": 213,
           "errors": 0,
           "status": "success"
         }
@@ -3375,19 +3391,20 @@
           "source_url": "https://www.heritagecouncil.ie/about/corporate-documents/foi-publication-scheme"
         },
         "disclosures_page": {
-          "url": "https://artscouncil.ie/contact-us/freedom-of-information/",
-          "status": "success"
+          "url": "https://www.heritagecouncil.ie/about/corporate-documents",
+          "status": "success",
+          "verified": true
         },
         "disclosure_files": {
-          "total": 0,
-          "valid": 0,
+          "total": 18,
+          "valid": 5,
           "failed": 0,
-          "status": "failed"
+          "status": "success"
         },
         "foi_requests": {
-          "valid": 0,
+          "valid": 28,
           "errors": 0,
-          "status": "failed"
+          "status": "success"
         }
       },
       "public_body_name": "Heritage Council",
@@ -3415,7 +3432,7 @@
           "status": "success"
         },
         "disclosure_files": {
-          "total": 15,
+          "total": 20,
           "valid": 7,
           "failed": 0,
           "status": "success"
@@ -3447,19 +3464,20 @@
           "source_url": "https://www.hbfi.ie/freedom-of-information"
         },
         "disclosures_page": {
-          "url": "https://www.hbfi.ie/freedom-of-information",
-          "status": "success"
+          "url": "https://www.hbfi.ie/freedom-of-information/freedom-of-information-publication-scheme/disclosure-log-1",
+          "status": "success",
+          "verified": true
         },
         "disclosure_files": {
-          "total": 0,
-          "valid": 0,
+          "total": 27,
+          "valid": 27,
           "failed": 0,
-          "status": "failed"
+          "status": "success"
         },
         "foi_requests": {
-          "valid": 0,
+          "valid": 19,
           "errors": 0,
-          "status": "failed"
+          "status": "success"
         }
       },
       "public_body_name": "Home Building Finance Ireland",
@@ -3520,19 +3538,20 @@
           "verified": true
         },
         "disclosures_page": {
-          "url": null,
-          "status": "not_attempted"
+          "url": "https://hfa.ie/hfa/Live/Release/WebSite/HomePage/FOIDisclosureLog.html",
+          "status": "success",
+          "verified": true
         },
         "disclosure_files": {
-          "total": 0,
-          "valid": 0,
+          "total": 18,
+          "valid": 3,
           "failed": 0,
-          "status": "failed"
+          "status": "success"
         },
         "foi_requests": {
-          "valid": 0,
+          "valid": 4,
           "errors": 0,
-          "status": "failed"
+          "status": "success"
         }
       },
       "public_body_name": "Housing Finance Agency",
@@ -3629,19 +3648,20 @@
           "verified": true
         },
         "disclosures_page": {
-          "url": "https://iadt.ie/about/your-rights-entitlements/freedom-of-information/",
-          "status": "success"
+          "url": "https://iadt.ie/about/your-rights-entitlements/freedom-of-information/foi-publication-scheme/disclosure-log/",
+          "status": "success",
+          "verified": true
         },
         "disclosure_files": {
-          "total": 6,
-          "valid": 0,
+          "total": 17,
+          "valid": 11,
           "failed": 0,
           "status": "success"
         },
         "foi_requests": {
-          "valid": 0,
+          "valid": 114,
           "errors": 0,
-          "status": "failed"
+          "status": "success"
         }
       },
       "public_body_name": "Institute of Art, Design and Technology (IADT) Dun Laoghaire",
@@ -3853,15 +3873,15 @@
           "status": "not_attempted"
         },
         "disclosure_files": {
-          "total": 0,
-          "valid": 0,
+          "total": 1,
+          "valid": 1,
           "failed": 0,
-          "status": "failed"
+          "status": "success"
         },
         "foi_requests": {
-          "valid": 0,
+          "valid": 6,
           "errors": 0,
-          "status": "failed"
+          "status": "success"
         }
       },
       "public_body_name": "Irish Financial Services Appeals Tribunal",
@@ -3925,13 +3945,13 @@
           "status": "success"
         },
         "disclosure_files": {
-          "total": 6,
-          "valid": 6,
+          "total": 10,
+          "valid": 10,
           "failed": 0,
           "status": "success"
         },
         "foi_requests": {
-          "valid": 29,
+          "valid": 51,
           "errors": 0,
           "status": "success"
         }
@@ -4143,14 +4163,14 @@
         },
         "disclosure_files": {
           "total": 1,
-          "valid": 0,
+          "valid": 1,
           "failed": 0,
           "status": "success"
         },
         "foi_requests": {
-          "valid": 0,
+          "valid": 9,
           "errors": 0,
-          "status": "failed"
+          "status": "success"
         }
       },
       "public_body_name": "Kare, Promoting Inclusion for People with Intellectual Disability",
@@ -4505,15 +4525,15 @@
           "status": "success"
         },
         "disclosure_files": {
-          "total": 0,
-          "valid": 0,
+          "total": 1,
+          "valid": 1,
           "failed": 0,
-          "status": "failed"
+          "status": "success"
         },
         "foi_requests": {
-          "valid": 0,
+          "valid": 56,
           "errors": 0,
-          "status": "failed"
+          "status": "success"
         }
       },
       "public_body_name": "Legal Aid Board",
@@ -4583,9 +4603,9 @@
           "status": "success"
         },
         "foi_requests": {
-          "valid": 0,
+          "valid": 81,
           "errors": 0,
-          "status": "failed"
+          "status": "success"
         }
       },
       "public_body_name": "Limerick and Clare Education and Training Board",
@@ -4939,19 +4959,20 @@
           "verified": true
         },
         "disclosures_page": {
-          "url": null,
-          "status": "not_attempted"
+          "url": "https://msletb.ie/about-us/corporate/access-to-information/publication-scheme/information-routinely-published-and-miscellaneous/",
+          "status": "success",
+          "verified": true
         },
         "disclosure_files": {
-          "total": 0,
-          "valid": 0,
+          "total": 3,
+          "valid": 3,
           "failed": 0,
-          "status": "failed"
+          "status": "success"
         },
         "foi_requests": {
-          "valid": 0,
+          "valid": 31,
           "errors": 0,
-          "status": "failed"
+          "status": "success"
         }
       },
       "public_body_name": "Mayo, Sligo and Leitrim Education and Training Board",
@@ -5048,19 +5069,20 @@
           "source_url": "https://www.medicalcouncil.ie/FOI-Data-Protection/"
         },
         "disclosures_page": {
-          "url": "https://www.medicalcouncil.ie/FOI-Data-Protection/",
-          "status": "success"
+          "url": "https://www.medicalcouncil.ie/public-information/freedom-of-information/foi-disclosure-logs.html",
+          "status": "success",
+          "verified": true
         },
         "disclosure_files": {
-          "total": 0,
-          "valid": 0,
+          "total": 26,
+          "valid": 23,
           "failed": 0,
-          "status": "failed"
+          "status": "success"
         },
         "foi_requests": {
-          "valid": 0,
+          "valid": 281,
           "errors": 0,
-          "status": "failed"
+          "status": "success"
         }
       },
       "public_body_name": "Medical Council",
@@ -5228,19 +5250,20 @@
           "source_url": "https://www.ncad.ie/about/freedom-of-information"
         },
         "disclosures_page": {
-          "url": "https://www.ncad.ie/about/freedom-of-information",
-          "status": "success"
+          "url": "http://www.ncad.ie/about/key-policies-and-documents/freedom-of-information/foi-reports/",
+          "status": "success",
+          "verified": true
         },
         "disclosure_files": {
-          "total": 0,
-          "valid": 0,
+          "total": 2,
+          "valid": 2,
           "failed": 0,
-          "status": "failed"
+          "status": "success"
         },
         "foi_requests": {
-          "valid": 0,
+          "valid": 25,
           "errors": 0,
-          "status": "failed"
+          "status": "success"
         }
       },
       "public_body_name": "National College Art and Design",
@@ -5311,9 +5334,9 @@
           "status": "success"
         },
         "foi_requests": {
-          "valid": 0,
+          "valid": 64,
           "errors": 0,
-          "status": "failed"
+          "status": "success"
         }
       },
       "public_body_name": "National Council for Curriculum and Assessment (NCCA)",
@@ -5341,10 +5364,10 @@
           "status": "success"
         },
         "disclosure_files": {
-          "total": 0,
+          "total": 1,
           "valid": 0,
           "failed": 0,
-          "status": "failed"
+          "status": "success"
         },
         "foi_requests": {
           "valid": 0,
@@ -5377,15 +5400,15 @@
           "status": "success"
         },
         "disclosure_files": {
-          "total": 0,
-          "valid": 0,
+          "total": 1,
+          "valid": 1,
           "failed": 0,
-          "status": "failed"
+          "status": "success"
         },
         "foi_requests": {
-          "valid": 0,
+          "valid": 31,
           "errors": 0,
-          "status": "failed"
+          "status": "success"
         }
       },
       "public_body_name": "National Disability Authority",
@@ -5413,15 +5436,15 @@
           "status": "success"
         },
         "disclosure_files": {
-          "total": 6,
-          "valid": 0,
+          "total": 1,
+          "valid": 1,
           "failed": 0,
           "status": "success"
         },
         "foi_requests": {
-          "valid": 0,
+          "valid": 124,
           "errors": 0,
-          "status": "failed"
+          "status": "success"
         }
       },
       "public_body_name": "National Gallery of Ireland",
@@ -5805,19 +5828,20 @@
           "verified": true
         },
         "disclosures_page": {
-          "url": "https://www.maynoothuniversity.ie/freedom-information/how-make-application",
-          "status": "success"
+          "url": "https://www.maynoothuniversity.ie/freedom-information/publications",
+          "status": "success",
+          "verified": true
         },
         "disclosure_files": {
-          "total": 0,
-          "valid": 0,
+          "total": 10,
+          "valid": 9,
           "failed": 0,
-          "status": "failed"
+          "status": "success"
         },
         "foi_requests": {
-          "valid": 0,
+          "valid": 381,
           "errors": 0,
-          "status": "failed"
+          "status": "success"
         }
       },
       "public_body_name": "National University of Ireland Maynooth",
@@ -5913,17 +5937,18 @@
           "source_url": "https://www.gov.ie/en/office-of-public-works/organisation-information/freedom-of-information-foi/"
         },
         "disclosures_page": {
-          "url": null,
-          "status": "not_attempted"
+          "url": "https://www.gov.ie/en/office-of-public-works/collections/foiaie-disclosure-log-and-other-information/",
+          "status": "success",
+          "verified": true
         },
         "disclosure_files": {
-          "total": 0,
-          "valid": 0,
+          "total": 20,
+          "valid": 19,
           "failed": 0,
-          "status": "failed"
+          "status": "success"
         },
         "foi_requests": {
-          "valid": 1384,
+          "valid": 1466,
           "errors": 0,
           "status": "success"
         }
@@ -5949,8 +5974,9 @@
           "source_url": "https://foi.gov.ie/foi_units/office-of-the-attorney-general/"
         },
         "disclosures_page": {
-          "url": null,
-          "status": "not_attempted"
+          "url": "https://www.gov.ie/en/office-of-the-attorney-general/organisation-information/freedom-of-information-foi-publication-scheme/",
+          "status": "success",
+          "verified": true
         },
         "disclosure_files": {
           "total": 0,
@@ -6166,19 +6192,20 @@
           "source_url": "https://ombudsman.ie/en/collection/cc783-make-an-foi-request-to-this-office"
         },
         "disclosures_page": {
-          "url": "https://ombudsman.ie/en/collection/cc783-make-an-foi-request-to-this-office",
-          "status": "success"
+          "url": "https://www.ombudsman.ie/en/organisation-information/71810-foi-publication-scheme/",
+          "status": "success",
+          "verified": true
         },
         "disclosure_files": {
-          "total": 0,
-          "valid": 0,
+          "total": 1,
+          "valid": 1,
           "failed": 0,
-          "status": "failed"
+          "status": "success"
         },
         "foi_requests": {
-          "valid": 0,
+          "valid": 112,
           "errors": 0,
-          "status": "failed"
+          "status": "success"
         }
       },
       "public_body_name": "Office of the Ombudsman",
@@ -6202,19 +6229,20 @@
           "source_url": "https://foi.gov.ie/foi_units/revenue-commissioners/"
         },
         "disclosures_page": {
-          "url": "https://www.revenue.ie/en/corporate/statutory-obligations/freedom-of-information/foi-in-revenue/can-you-appeal-an-foi-decision.aspx",
-          "status": "success"
+          "url": "https://www.revenue.ie/en/corporate/statutory-obligations/freedom-of-information/summary-of-non-personal-requests/index.aspx",
+          "status": "success",
+          "verified": true
         },
         "disclosure_files": {
-          "total": 0,
-          "valid": 0,
+          "total": 9,
+          "valid": 9,
           "failed": 0,
-          "status": "failed"
+          "status": "success"
         },
         "foi_requests": {
-          "valid": 0,
+          "valid": 1077,
           "errors": 0,
-          "status": "failed"
+          "status": "success"
         }
       },
       "public_body_name": "Office of the Revenue Commissioners",
@@ -6238,19 +6266,20 @@
           "source_url": "https://www.coimisineir.ie/Foilseachain?lang=GA"
         },
         "disclosures_page": {
-          "url": "https://www.coimisineir.ie/Foilseachain?lang=GA",
-          "status": "success"
+          "url": "https://www.coimisineir.ie/saorail-faisneise?lang=EN",
+          "status": "success",
+          "verified": true
         },
         "disclosure_files": {
-          "total": 11,
-          "valid": 0,
+          "total": 12,
+          "valid": 1,
           "failed": 0,
           "status": "success"
         },
         "foi_requests": {
-          "valid": 0,
+          "valid": 2,
           "errors": 0,
-          "status": "failed"
+          "status": "success"
         }
       },
       "public_body_name": "Oifig Choimisinéir na dTeangacha Oifigúla",
@@ -6356,7 +6385,7 @@
           "status": "success"
         },
         "foi_requests": {
-          "valid": 72,
+          "valid": 80,
           "errors": 0,
           "status": "success"
         }
@@ -6382,19 +6411,20 @@
           "source_url": "https://www.pobal.ie/freedom-of-information/"
         },
         "disclosures_page": {
-          "url": "https://www.pobal.ie/freedom-of-information/",
-          "status": "success"
+          "url": "https://www.pobal.ie/foi-disclosure-log-other-information-to-be-published-routinely/",
+          "status": "success",
+          "verified": true
         },
         "disclosure_files": {
-          "total": 0,
-          "valid": 0,
+          "total": 17,
+          "valid": 17,
           "failed": 0,
-          "status": "failed"
+          "status": "success"
         },
         "foi_requests": {
-          "valid": 0,
+          "valid": 283,
           "errors": 0,
-          "status": "failed"
+          "status": "success"
         }
       },
       "public_body_name": "Pobal",
@@ -6492,19 +6522,20 @@
           "verified": true
         },
         "disclosures_page": {
-          "url": "https://www.psr.ie/foi/decision-making-process-for-major-policy-proposals/",
-          "status": "success"
+          "url": "https://www.psr.ie/foi/",
+          "status": "success",
+          "verified": true
         },
         "disclosure_files": {
-          "total": 0,
-          "valid": 0,
+          "total": 1,
+          "valid": 1,
           "failed": 0,
-          "status": "failed"
+          "status": "success"
         },
         "foi_requests": {
-          "valid": 0,
+          "valid": 31,
           "errors": 0,
-          "status": "failed"
+          "status": "success"
         }
       },
       "public_body_name": "Property Services Regulatory Authority",
@@ -6532,15 +6563,15 @@
           "status": "success"
         },
         "disclosure_files": {
-          "total": 1,
-          "valid": 0,
+          "total": 2,
+          "valid": 2,
           "failed": 0,
           "status": "success"
         },
         "foi_requests": {
-          "valid": 0,
+          "valid": 97,
           "errors": 0,
-          "status": "failed"
+          "status": "success"
         }
       },
       "public_body_name": "Public Appointments Service",
@@ -6682,7 +6713,7 @@
           "status": "success"
         },
         "foi_requests": {
-          "valid": 47,
+          "valid": 48,
           "errors": 0,
           "status": "success"
         }
@@ -6749,15 +6780,15 @@
           "status": "success"
         },
         "disclosure_files": {
-          "total": 0,
-          "valid": 0,
+          "total": 1,
+          "valid": 1,
           "failed": 0,
-          "status": "failed"
+          "status": "success"
         },
         "foi_requests": {
-          "valid": 0,
+          "valid": 1152,
           "errors": 0,
-          "status": "failed"
+          "status": "success"
         }
       },
       "public_body_name": "Roscommon County Council",
@@ -6888,8 +6919,9 @@
           "source_url": "https://www.sfpa.ie/What-We-Do/Corporate-Affairs/Customer-Service/Freedom-of-Information"
         },
         "disclosures_page": {
-          "url": "https://www.sfpa.ie/LinkClick.aspx?fileticket=Wf_ls8f4nI0%3d&portalid=0",
-          "status": "success"
+          "url": "https://www.sfpa.ie/What-We-Do/Corporate-Affairs/Customer-Service/Freedom-of-Information",
+          "status": "success",
+          "verified": true
         },
         "disclosure_files": {
           "total": 0,
@@ -7001,15 +7033,15 @@
           "status": "success"
         },
         "disclosure_files": {
-          "total": 0,
-          "valid": 0,
+          "total": 33,
+          "valid": 4,
           "failed": 0,
-          "status": "failed"
+          "status": "success"
         },
         "foi_requests": {
-          "valid": 0,
+          "valid": 45,
           "errors": 0,
-          "status": "failed"
+          "status": "success"
         }
       },
       "public_body_name": "SOLAS An tSeirbhís Oideachais Leanúnaigh agus Scileanna",
@@ -7038,7 +7070,7 @@
           "status": "success"
         },
         "disclosure_files": {
-          "total": 3,
+          "total": 4,
           "valid": 2,
           "failed": 0,
           "status": "success"
@@ -7105,19 +7137,20 @@
           "source_url": "https://foi.gov.ie/foi_units/south-infirmaryvictoria-university-hospital-ltd-cork/"
         },
         "disclosures_page": {
-          "url": "https://www.sivuh.ie/Departments/FreedomofInformation/FOIHomepage.html",
-          "status": "success"
+          "url": "https://www.sivuh.ie/patientsvisitors/modelpublicationscheme/informationsoughtroutinelyandmiscellaneous.html",
+          "status": "success",
+          "verified": true
         },
         "disclosure_files": {
-          "total": 0,
-          "valid": 0,
+          "total": 4,
+          "valid": 4,
           "failed": 0,
-          "status": "failed"
+          "status": "success"
         },
         "foi_requests": {
-          "valid": 0,
+          "valid": 19,
           "errors": 0,
-          "status": "failed"
+          "status": "success"
         }
       },
       "public_body_name": "South Infirmary Victoria University Hospital",
@@ -7223,7 +7256,7 @@
           "status": "success"
         },
         "foi_requests": {
-          "valid": 29,
+          "valid": 387,
           "errors": 0,
           "status": "success"
         }
@@ -7357,19 +7390,20 @@
           "source_url": "https://www.sbci.gov.ie/information-access/freedom-of-information"
         },
         "disclosures_page": {
-          "url": "https://www.sbci.gov.ie/information-access/freedom-of-information",
-          "status": "success"
+          "url": "https://www.sbci.gov.ie/information-access/freedom-of-information/other-information-to-be-published-routinely",
+          "status": "success",
+          "verified": true
         },
         "disclosure_files": {
-          "total": 0,
-          "valid": 0,
+          "total": 37,
+          "valid": 37,
           "failed": 0,
-          "status": "failed"
+          "status": "success"
         },
         "foi_requests": {
-          "valid": 0,
+          "valid": 216,
           "errors": 0,
-          "status": "failed"
+          "status": "success"
         }
       },
       "public_body_name": "Strategic Banking Corporation of Ireland",
@@ -7501,19 +7535,20 @@
           "source_url": "https://foi.gov.ie/foi_units/tallaght-university-hospital/"
         },
         "disclosures_page": {
-          "url": null,
-          "status": "not_attempted"
+          "url": "https://www.tuh.ie/Departments/Model-Publication-scheme/",
+          "status": "success",
+          "verified": true
         },
         "disclosure_files": {
-          "total": 0,
-          "valid": 0,
+          "total": 6,
+          "valid": 6,
           "failed": 0,
-          "status": "failed"
+          "status": "success"
         },
         "foi_requests": {
-          "valid": 0,
+          "valid": 156,
           "errors": 0,
-          "status": "failed"
+          "status": "success"
         }
       },
       "public_body_name": "Tallaght University Hospital",
@@ -7651,14 +7686,14 @@
         },
         "disclosure_files": {
           "total": 1,
-          "valid": 0,
+          "valid": 1,
           "failed": 0,
           "status": "success"
         },
         "foi_requests": {
-          "valid": 0,
+          "valid": 99,
           "errors": 0,
-          "status": "failed"
+          "status": "success"
         }
       },
       "public_body_name": "Technological University of the Shannon",
@@ -7718,19 +7753,20 @@
           "source_url": "https://artscouncil.ie/contact-us/freedom-of-information/"
         },
         "disclosures_page": {
-          "url": "https://artscouncil.ie/contact-us/freedom-of-information/",
-          "status": "success"
+          "url": "https://artscouncil.ie/contact-us/freedom-of-information/freedom-of-information-publication-scheme/",
+          "status": "success",
+          "verified": true
         },
         "disclosure_files": {
-          "total": 0,
-          "valid": 0,
+          "total": 11,
+          "valid": 1,
           "failed": 0,
-          "status": "failed"
+          "status": "success"
         },
         "foi_requests": {
-          "valid": 0,
+          "valid": 119,
           "errors": 0,
-          "status": "failed"
+          "status": "success"
         }
       },
       "public_body_name": "The Arts Council (An Chomhairle Ealaíon)",
@@ -7900,19 +7936,20 @@
           "source_url": "https://foi.gov.ie/foi_units/pensions-authority/"
         },
         "disclosures_page": {
-          "url": "https://pensionsauthority.ie/trustee-hub/disclosure_compliance/",
-          "status": "success"
+          "url": "https://pensionsauthority.ie/corporate-governance/freedom_of_information/",
+          "status": "success",
+          "verified": true
         },
         "disclosure_files": {
-          "total": 3,
-          "valid": 0,
+          "total": 4,
+          "valid": 1,
           "failed": 0,
           "status": "success"
         },
         "foi_requests": {
-          "valid": 0,
+          "valid": 56,
           "errors": 0,
-          "status": "failed"
+          "status": "success"
         }
       },
       "public_body_name": "The Pensions Authority",
@@ -7972,19 +8009,20 @@
           "source_url": "https://www.teachingcouncil.ie/corporate-customer-services/freedom-of-information/"
         },
         "disclosures_page": {
-          "url": "https://www.teachingcouncil.ie/corporate-customer-services/freedom-of-information/",
-          "status": "success"
+          "url": "https://www.teachingcouncil.ie/corporate-customer-services/publication-scheme/",
+          "status": "success",
+          "verified": true
         },
         "disclosure_files": {
-          "total": 2,
-          "valid": 0,
+          "total": 3,
+          "valid": 1,
           "failed": 0,
           "status": "success"
         },
         "foi_requests": {
-          "valid": 0,
+          "valid": 39,
           "errors": 0,
-          "status": "failed"
+          "status": "success"
         }
       },
       "public_body_name": "The Teaching Council",
@@ -8159,12 +8197,12 @@
         },
         "disclosure_files": {
           "total": 11,
-          "valid": 6,
+          "valid": 11,
           "failed": 0,
           "status": "success"
         },
         "foi_requests": {
-          "valid": 110,
+          "valid": 208,
           "errors": 0,
           "status": "success"
         }
@@ -8190,19 +8228,20 @@
           "source_url": "https://www.water.ie/about/freedom-of-information"
         },
         "disclosures_page": {
-          "url": "https://www.water.ie/about/freedom-of-information",
-          "status": "success"
+          "url": "https://www.water.ie/about/model-publication-scheme/foi-disclosure-log",
+          "status": "success",
+          "verified": true
         },
         "disclosure_files": {
-          "total": 0,
-          "valid": 0,
+          "total": 4,
+          "valid": 4,
           "failed": 0,
-          "status": "failed"
+          "status": "success"
         },
         "foi_requests": {
-          "valid": 0,
+          "valid": 121,
           "errors": 0,
-          "status": "failed"
+          "status": "success"
         }
       },
       "public_body_name": "Uisce Éireann",
@@ -8226,19 +8265,20 @@
           "source_url": "https://www.ucc.ie/en/ocla/legal-infocomp/informationcompliance/freedom/foi/"
         },
         "disclosures_page": {
-          "url": "https://www.ucc.ie/en/ocla/legal-infocomp/informationcompliance/freedom/foi/",
-          "status": "success"
+          "url": "https://www.ucc.ie/en/ocla/legal-infocomp/informationcompliance/freedom/publication/",
+          "status": "success",
+          "verified": true
         },
         "disclosure_files": {
-          "total": 0,
-          "valid": 0,
+          "total": 12,
+          "valid": 11,
           "failed": 0,
-          "status": "failed"
+          "status": "success"
         },
         "foi_requests": {
-          "valid": 0,
+          "valid": 641,
           "errors": 0,
-          "status": "failed"
+          "status": "success"
         }
       },
       "public_body_name": "University College Cork",
@@ -8298,19 +8338,20 @@
           "source_url": "https://www.ul.ie/corporatesecretary/information-and-compliance/freedom-information"
         },
         "disclosures_page": {
-          "url": "https://www.ul.ie/corporatesecretary/information-and-compliance/freedom-information",
-          "status": "success"
+          "url": "https://www.ul.ie/corporatesecretary/other-routinely-published-material-foi-disclosure-log",
+          "status": "success",
+          "verified": true
         },
         "disclosure_files": {
-          "total": 0,
-          "valid": 0,
+          "total": 8,
+          "valid": 8,
           "failed": 0,
-          "status": "failed"
+          "status": "success"
         },
         "foi_requests": {
-          "valid": 0,
+          "valid": 549,
           "errors": 0,
-          "status": "failed"
+          "status": "success"
         }
       },
       "public_body_name": "University of Limerick",
@@ -8444,19 +8485,20 @@
           "source_url": "https://www.wwetb.ie/about/organisation/compliance/access-to-personal-and-non-personal-information/freedom-of-information-act-foi/freedom-of-information-act/"
         },
         "disclosures_page": {
-          "url": "https://www.wwetb.ie/about/organisation/compliance/access-to-personal-and-non-personal-information/freedom-of-information-act-foi/freedom-of-information-act/",
-          "status": "success"
+          "url": "https://www.wwetb.ie/about/organisation/compliance/access-to-personal-and-non-personal-information/freedom-of-information-act-foi/model-publication-scheme/foi-disclosure-log/",
+          "status": "success",
+          "verified": true
         },
         "disclosure_files": {
-          "total": 0,
-          "valid": 0,
+          "total": 5,
+          "valid": 5,
           "failed": 0,
-          "status": "failed"
+          "status": "success"
         },
         "foi_requests": {
-          "valid": 0,
+          "valid": 62,
           "errors": 0,
-          "status": "failed"
+          "status": "success"
         }
       },
       "public_body_name": "Waterford and Wexford Education and Training Board",
@@ -8521,7 +8563,7 @@
           "status": "success"
         },
         "disclosure_files": {
-          "total": 9,
+          "total": 10,
           "valid": 1,
           "failed": 0,
           "status": "success"
@@ -8564,7 +8606,7 @@
           "status": "success"
         },
         "foi_requests": {
-          "valid": 25,
+          "valid": 30,
           "errors": 0,
           "status": "success"
         }
@@ -8596,13 +8638,13 @@
           "verified": true
         },
         "disclosure_files": {
-          "total": 9,
-          "valid": 9,
+          "total": 10,
+          "valid": 10,
           "failed": 0,
           "status": "success"
         },
         "foi_requests": {
-          "valid": 548,
+          "valid": 609,
           "errors": 0,
           "status": "success"
         }
@@ -8704,19 +8746,20 @@
           "source_url": "https://foi.gov.ie/foi_units/workplace-relations-commission/"
         },
         "disclosures_page": {
-          "url": null,
-          "status": "not_attempted"
+          "url": "https://www.workplacerelations.ie/en/publications_forms/corporate_matters/",
+          "status": "success",
+          "verified": true
         },
         "disclosure_files": {
-          "total": 0,
-          "valid": 0,
+          "total": 18,
+          "valid": 5,
           "failed": 0,
-          "status": "failed"
+          "status": "success"
         },
         "foi_requests": {
-          "valid": 0,
+          "valid": 108,
           "errors": 0,
-          "status": "failed"
+          "status": "success"
         }
       },
       "public_body_name": "Workplace Relations Commission (WRC)",
@@ -8751,7 +8794,7 @@
           "status": "success"
         },
         "foi_requests": {
-          "valid": 19,
+          "valid": 23,
           "errors": 0,
           "status": "success"
         }
@@ -8787,9 +8830,9 @@
           "status": "success"
         },
         "foi_requests": {
-          "valid": 0,
+          "valid": 9,
           "errors": 0,
-          "status": "failed"
+          "status": "success"
         }
       },
       "public_body_name": "Carriglea Cairde Services",
@@ -8993,19 +9036,20 @@
           "verified": true
         },
         "disclosures_page": {
-          "url": "https://www.muiriosa.ie/freedom-of-information/",
-          "status": "success"
+          "url": "https://www.muiriosa.ie/model-publication-scheme/",
+          "status": "success",
+          "verified": true
         },
         "disclosure_files": {
-          "total": 0,
-          "valid": 0,
+          "total": 3,
+          "valid": 1,
           "failed": 0,
-          "status": "failed"
+          "status": "success"
         },
         "foi_requests": {
-          "valid": 0,
+          "valid": 57,
           "errors": 0,
-          "status": "failed"
+          "status": "success"
         }
       },
       "public_body_name": "Muiriosa Foundation",
@@ -9102,19 +9146,20 @@
           "source_url": "https://foi.gov.ie/foi_units/national-paediatric-hospital-development-fund/"
         },
         "disclosures_page": {
-          "url": null,
-          "status": "not_attempted"
+          "url": "https://newchildrenshospital.ie/freedom-of-information/foi-disclosure-log/",
+          "status": "success",
+          "verified": true
         },
         "disclosure_files": {
-          "total": 0,
-          "valid": 0,
+          "total": 1,
+          "valid": 1,
           "failed": 0,
-          "status": "failed"
+          "status": "success"
         },
         "foi_requests": {
-          "valid": 0,
+          "valid": 153,
           "errors": 0,
-          "status": "failed"
+          "status": "success"
         }
       },
       "public_body_name": "National Paediatric Hospital Development Board (NPHDB)",
@@ -9209,14 +9254,15 @@
           "source_url": "https://www.gov.ie/en/parole-board/organisation-information/parole-board-freedom-of-information-publication-scheme/"
         },
         "disclosures_page": {
-          "url": null,
-          "status": "not_attempted"
+          "url": "https://www.gov.ie/en/parole-board/organisation-information/parole-board-freedom-of-information-publication-scheme/",
+          "status": "success",
+          "verified": true
         },
         "disclosure_files": {
-          "total": 0,
-          "valid": 0,
+          "total": 1,
+          "valid": 1,
           "failed": 0,
-          "status": "failed"
+          "status": "success"
         },
         "foi_requests": {
           "valid": 4,
@@ -9286,15 +9332,15 @@
           "status": "success"
         },
         "disclosure_files": {
-          "total": 0,
-          "valid": 0,
+          "total": 1,
+          "valid": 1,
           "failed": 0,
-          "status": "failed"
+          "status": "success"
         },
         "foi_requests": {
-          "valid": 0,
+          "valid": 9,
           "errors": 0,
-          "status": "failed"
+          "status": "success"
         }
       },
       "public_body_name": "Taighde Éireann (Research Ireland)",
@@ -9318,19 +9364,20 @@
           "source_url": "https://foi.gov.ie/foi_units/royal-hospital-donnybrook/"
         },
         "disclosures_page": {
-          "url": null,
-          "status": "not_attempted"
+          "url": "https://rhd.ie/foi-disclosure-log-and-other-information-to-be-published-routinely/",
+          "status": "success",
+          "verified": true
         },
         "disclosure_files": {
-          "total": 0,
-          "valid": 0,
+          "total": 3,
+          "valid": 1,
           "failed": 0,
-          "status": "failed"
+          "status": "success"
         },
         "foi_requests": {
-          "valid": 0,
+          "valid": 1,
           "errors": 0,
-          "status": "failed"
+          "status": "success"
         }
       },
       "public_body_name": "The Royal Hospital Donnybrook",
@@ -9391,19 +9438,20 @@
           "source_url": "https://www.citizensinformationboard.ie/en/freedom_of_information/"
         },
         "disclosures_page": {
-          "url": "https://www.citizensinformationboard.ie/en/freedom_of_information/foi_disclosure_log_and_other_information_to_be_published_routinely",
-          "status": "success"
+          "url": "https://www.citizensinformationboard.ie/en/freedom_of_information/foi_disclosure_log_and_other_information_to_be_published_routinely/foi_disclosure_log.html",
+          "status": "success",
+          "verified": true
         },
         "disclosure_files": {
-          "total": 0,
-          "valid": 0,
+          "total": 1,
+          "valid": 1,
           "failed": 0,
-          "status": "failed"
+          "status": "success"
         },
         "foi_requests": {
-          "valid": 0,
+          "valid": 98,
           "errors": 0,
-          "status": "failed"
+          "status": "success"
         }
       },
       "public_body_name": "Citizens Information Board",
@@ -9437,7 +9485,7 @@
           "status": "success"
         },
         "foi_requests": {
-          "valid": 115,
+          "valid": 135,
           "errors": 0,
           "status": "success"
         }
@@ -9463,8 +9511,8 @@
           "source_url": "https://childabusecommission.ie/?page_id=266"
         },
         "disclosures_page": {
-          "url": null,
-          "status": "not_attempted"
+          "url": "https://childabusecommission.ie/?page_id=266",
+          "status": "success"
         },
         "disclosure_files": {
           "total": 0,
@@ -9535,19 +9583,20 @@
           "source_url": "https://www.fisheriesireland.ie/who-we-are/how-we-can-help/freedom-of-information"
         },
         "disclosures_page": {
-          "url": "https://www.fisheriesireland.ie/who-we-are/how-we-can-help/freedom-of-information",
-          "status": "success"
+          "url": "https://www.fisheriesireland.ie/publications/categories/corporate-264",
+          "status": "success",
+          "verified": true
         },
         "disclosure_files": {
-          "total": 2,
-          "valid": 0,
+          "total": 1,
+          "valid": 1,
           "failed": 0,
           "status": "success"
         },
         "foi_requests": {
-          "valid": 0,
+          "valid": 46,
           "errors": 0,
-          "status": "failed"
+          "status": "success"
         }
       },
       "public_body_name": "Inland Fisheries Ireland",
@@ -9645,19 +9694,20 @@
           "source_url": "https://foi.gov.ie/foi_units/ombudsman-office-of-the-ombudsman-for-children/"
         },
         "disclosures_page": {
-          "url": "https://www.oco.ie/library/oco-freedom-of-information-publication-scheme/",
-          "status": "success"
+          "url": "https://www.oco.ie/library/ombudsman-for-childrens-office-2025-foi-disclosure-log/",
+          "status": "success",
+          "verified": true
         },
         "disclosure_files": {
-          "total": 0,
-          "valid": 0,
+          "total": 1,
+          "valid": 1,
           "failed": 0,
-          "status": "failed"
+          "status": "success"
         },
         "foi_requests": {
-          "valid": 0,
+          "valid": 12,
           "errors": 0,
-          "status": "failed"
+          "status": "success"
         }
       },
       "public_body_name": "Ombudsman for Children’s Office",
@@ -9790,19 +9840,20 @@
           "source_url": "https://carlow.ie/governance-and-administration/statutory-access-information/freedom-information-request/freedom"
         },
         "disclosures_page": {
-          "url": null,
-          "status": "not_attempted"
+          "url": "https://carlow.ie/governance-and-administration/statutory-access-information/freedom-information-disclosure-log",
+          "status": "success",
+          "verified": true
         },
         "disclosure_files": {
-          "total": 0,
-          "valid": 0,
+          "total": 4,
+          "valid": 4,
           "failed": 0,
-          "status": "failed"
+          "status": "success"
         },
         "foi_requests": {
-          "valid": 0,
+          "valid": 183,
           "errors": 0,
-          "status": "failed"
+          "status": "success"
         }
       },
       "public_body_name": "Carlow County Council",
@@ -9826,14 +9877,15 @@
           "source_url": "https://www.galway.ie/en/governance-administration/governance/freedom-information"
         },
         "disclosures_page": {
-          "url": null,
-          "status": "not_attempted"
+          "url": "http://www.galway.ie/en/your-council/governance/freedom-information/disclosure-logs",
+          "status": "success",
+          "verified": true
         },
         "disclosure_files": {
-          "total": 0,
-          "valid": 0,
+          "total": 11,
+          "valid": 11,
           "failed": 0,
-          "status": "failed"
+          "status": "success"
         },
         "foi_requests": {
           "valid": 1392,
@@ -9903,10 +9955,10 @@
           "status": "not_attempted"
         },
         "disclosure_files": {
-          "total": 0,
-          "valid": 0,
+          "total": 7,
+          "valid": 6,
           "failed": 0,
-          "status": "failed"
+          "status": "success"
         },
         "foi_requests": {
           "valid": 314,
@@ -10084,19 +10136,20 @@
           "source_url": "https://foi.gov.ie/foi_units/st-johns-hospital/"
         },
         "disclosures_page": {
-          "url": null,
-          "status": "not_attempted"
+          "url": "https://www.stjohnshospital.ie/publication-scheme/",
+          "status": "success",
+          "verified": true
         },
         "disclosure_files": {
-          "total": 0,
-          "valid": 0,
+          "total": 3,
+          "valid": 2,
           "failed": 0,
-          "status": "failed"
+          "status": "success"
         },
         "foi_requests": {
-          "valid": 0,
+          "valid": 70,
           "errors": 0,
-          "status": "failed"
+          "status": "success"
         }
       },
       "public_body_name": "St. John’s Hospital, Limerick",

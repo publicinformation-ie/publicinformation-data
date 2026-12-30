@@ -191,6 +191,7 @@ _COMMON_SHORT = frozenset(
 
 
 _NA_EDGE_RE = re.compile(r"(?:^|\s)n/a\s*$", re.IGNORECASE)
+_QUESTION_START_RE = re.compile(r"\s*can (?:I|you|we)\b")
 _NA_START_RE = re.compile(r"\s*n/a(?!\w)", re.IGNORECASE)
 
 
@@ -201,6 +202,9 @@ def _is_stub_pair(left: str, right: str) -> bool:
     """
     # "n/a" is a whole value, not the edge of a word.
     if _NA_EDGE_RE.search(left) or _NA_START_RE.match(right):
+        return False
+    # "can I ..." opens a request; it is not the end of a word cut in two.
+    if _QUESTION_START_RE.match(right):
         return False
     # Letters of any alphabet: "líon" is one word, not the stub "l".
     last_m = re.search(r"[^\W\d_]+$", left)
@@ -293,7 +297,7 @@ def _swap_columns(roles: dict[int, str], first: str, second: str) -> tuple[int, 
 def unswap_cells(rows: list[list]) -> list[list]:
     """Put back values a row prints in each other's column.
 
-    A decision and its date, or a request's date and its reference. Only when both
+    A decision and its date, or a request's date and its reference or requester. Only when both
     cells are unmistakable: the date column holds the other value and no date, and
     the other column holds a full date and nothing of its own kind.
     """
@@ -304,6 +308,7 @@ def unswap_cells(rows: list[list]) -> list[list]:
     pairs = [(cols, kind) for cols, kind in (
         (_swap_columns(roles, "decision_date", "decision_status"), "status"),
         (_swap_columns(roles, "date_received", "foi_reference_id"), "reference"),
+        (_swap_columns(roles, "date_received", "requester_type"), "requester"),
     ) if cols]
 
     def fixed(row):

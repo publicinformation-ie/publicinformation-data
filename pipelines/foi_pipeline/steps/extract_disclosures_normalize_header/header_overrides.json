@@ -1285,5 +1285,291 @@
       "Decision"
     ],
     "reason": "The reference column is headed 'File No.' and the decision date 'Date Decision Issued to Applicant' (checked 2026-12-28)."
-  }
+  },
+  "https://www.ihrec.ie/downloads/Freedom-of-Information-Disclosure-Log-Q3-2025.pdf": {
+    "action": "replace",
+    "headers": [
+      "Reference Number",
+      "Date Received",
+      "Decision Date",
+      "Category",
+      "Request Details",
+      "Requester",
+      "Decision"
+    ],
+    "fragment_rows": 2,
+    "reason": "The header is printed over several lines and read as three rows (checked 2026-12-29)."
+  },
+  "https://www.pleanala.ie/getmedia/a2ca1da6-8dc0-4547-b753-96fc647c1f48/FOI-Disclosure-Log-2026-Q2.pdf": {
+    "action": "replace",
+    "headers": [
+      "Reference Number",
+      "Date Received",
+      "Planning Case Number",
+      "Request Details",
+      "Decision",
+      "Decision Date",
+      "Internal Review",
+      "Review Status"
+    ],
+    "reason": "The headings are bilingual and printed over several lines (checked 2026-12-29)."
+  },
+  "https://www.pleanala.ie/getmedia/5cd8504d-f3ef-412c-ac3c-ea11405591c8/FOI-Disclosure-Log-2025-Q4.pdf": {
+    "action": "replace",
+    "headers": [
+      "Reference Number",
+      "Date Received",
+      "Planning Case Number",
+      "Request Details",
+      "Decision",
+      "Decision Date",
+      "Internal Review",
+      "Review Status"
+    ],
+    "reason": "The headings are bilingual and printed over several lines (checked 2026-12-29)."
+  },
+  "https://westerndevelopment.ie/wp-content/uploads/2026/01/FOI-2025.pdf": {
+    "action": "replace",
+    "headers": [
+      "Reference Number",
+      "Decision Date",
+      "Requester Category",
+      "Decision",
+      "Request Details"
+    ],
+    "reason": "Headings written with underscores (checked 2026-12-29)."
+  },
+  "https://www.cityofdublinetb.ie/media/2025-Quarters-1-4.pdf": {
+    "action": "replace",
+    "headers": [
+      "Reference Number",
+      "Date Received",
+      "Response Due",
+      "Requester Type",
+      "Request Details",
+      "Decision",
+      "Decision Date"
+    ],
+    "reason": "The last column, \"Response Issued\", is the date the decision was sent (checked 2026-12-29)."
+  },
+  "https://assets.gov.ie/static/documents/b60e8a1a/DFHERIS_FOI_Logs_-_April_to_June_2026.pdf": {
+    "action": "replace",
+    "headers": [
+      "Reference Number",
+      "Decision Date",
+      "Requester Category",
+      "Decision",
+      "Request Details"
+    ],
+    "reason": "Headings written with underscores (checked 2026-12-29)."
+  },
+  "https://assets.gov.ie/static/documents/dfheris-foi-logs-april-to-june-2024.pdf": {
+    "action": "replace",
+    "headers": [
+      "Reference Number",
+      "Decision Date",
+      "Requester Category",
+      "Decision",
+      "Request Details"
+    ],
+    "reason": "Headings written with underscores (checked 2026-12-29)."
+  },
+  "https://westerndevelopment.ie/wp-content/uploads/2025/06/FOI-2024.pdf": {
+    "action": "replace",
+    "headers": [
+      "Reference Number",
+      "Decision Date",
+      "Requester Category",
+      "Decision",
+      "Request Details"
+    ],
+    "reason": "Headings written with underscores (checked 2026-12-29)."
+  },
+  "https://assets.gov.ie/static/documents/2371ea98/Freedom_of_Information_Quarter_3_Requests_2025.pdf": {
+    "action": "replace",
+    "headers": [
+      "Reference Number",
+      "Decision Date",
+      "Decision",
+      "Request Details"
+    ],
+    "reason": "The headings are printed over several lines (checked 2026-12-29)."
+  },
+  "https://assets.gov.ie/static/documents/42d362a5/DFHERIS_FOI_Logs_-_Quarter_3_-_July_to_September_2026.pdf": {
+    "action": "replace",
+    "headers": [
+      "Reference Number",
+      "Decision Date",
+      "Requester Category",
+      "Decision",
+      "Request Details"
+    ],
+    "reason": "Headings written with underscores (checked 2026-12-29)."
+  },
+  "https://hfa.ie/hfa/Live/Release/WebSite/HomePage/documents/FOI Log 2024.pdf": {
+    "action": "replace",
+    "headers": [
+      "Date Received",
+      "Category of Requester",
+      "Request",
+      "Decision Made"
+    ],
+    "reason": "The date column is headed 'RECEIVED' (checked 2026-12-29)."
+  },
+  "https://assets.gov.ie/static/documents/9e285455/2026Q2_DisclosureLog.pdf": {
+    "action": "insert",
+    "headers": [
+      "Reference Number",
+      "Date Received",
+      "Category",
+      "",
+      "Decision Date",
+      "Decision",
+      "Summary"
+    ],
+    "reason": "The dark heading band is outside the ruled table: Request Assignment ID, Date Received, Category, Request Type, Decision Date, Decision Made, Summary. Request Type (personal or not) is left out: Category names the requester (checked 2026-12-29)."
+  },
+  "https://assets.gov.ie/static/documents/a244ccfb/2026Q1_DisclosureLog.pdf": {
+    "action": "insert",
+    "headers": [
+      "Reference Number",
+      "Date Received",
+      "Category",
+      "",
+      "Decision Date",
+      "Decision",
+      "Summary"
+    ],
+    "reason": "The dark heading band is outside the ruled table: Request Assignment ID, Date Received, Category, Request Type, Decision Date, Decision Made, Summary. Request Type (personal or not) is left out: Category names the requester (checked 2026-12-29)."
+  },
+  "https://www.pobal.ie/wp-content/uploads/2022/07/Pobal-FOI-Disclosure-log-01.01.2022-30.06.2022-1.pdf": {
+    "action": "insert",
+    "headers": [
+      "ID",
+      "Date Received",
+      "Request Summary",
+      "Category",
+      "Status",
+      "Date Released"
+    ],
+    "reason": "The heading row is read as one cell (checked 2026-12-29)."
+  },
+  "https://artscouncil.ie/wp-content/uploads/2025/12/FOI-Disclosure-Log-December-2025-.pdf": {
+    "action": "insert",
+    "headers": [
+      "Ref",
+      "Date Received",
+      "Decision Date",
+      "Details of Request",
+      "Requestor Type",
+      "Decision"
+    ],
+    "reason": "The heading row is read as one cell. The column headed 'Decision' before the description holds dates, the last one the outcome (checked 2026-12-29)."
+  },
+  "https://www.alab.ie/media/FOI%20Disclosure_Log%202022.pdf": {
+    "action": "insert",
+    "headers": [
+      "Reference Number",
+      "Date Received",
+      "Requester Type",
+      "Description",
+      "Decision",
+      "Decision Date"
+    ],
+    "reason": "No header row: the table starts with the first request (checked 2026-12-29)."
+  },
+  "https://www.coimisineir.ie/userfiles/files/loga_nochta.pdf": {
+    "action": "replace",
+    "headers": [
+      "Reference Number",
+      "Date of Request",
+      "",
+      "Information Requested",
+      "Requestor Category",
+      "Decision",
+      "Decision Date"
+    ],
+    "reason": "Each heading is in Irish and English in one cell. Status (open or closed) is left out: Decision holds the outcome (checked 2026-12-29)."
+  },
+  "https://water.widen.net/content/sukdsf8cme/pdf/FOI-Log-Q1_2025.pdf?u=d1puln": {
+    "action": "replace",
+    "headers": [
+      "Ref Number",
+      "Description",
+      "",
+      "Date",
+      "Request Outcome"
+    ],
+    "reason": "Status only says whether the request is closed; Request Outcome is the decision. The log does not say which date 'Date' is (checked 2026-12-29)."
+  },
+  "https://water.widen.net/content/tnu7l1ei0q/pdf/FOI-Log-Q2_2025-1.pdf?u=d1puln": {
+    "action": "replace",
+    "headers": [
+      "Ref Number",
+      "Description",
+      "",
+      "Date",
+      "Request Outcome"
+    ],
+    "reason": "Status only says whether the request is closed; Request Outcome is the decision. The log does not say which date 'Date' is (checked 2026-12-29)."
+  },
+  "https://water.widen.net/content/h1cbwudsxq/pdf/FOI-Log-Q3_2025.pdf?u=d1puln": {
+    "action": "replace",
+    "headers": [
+      "Ref Number",
+      "Description",
+      "",
+      "Date",
+      "Request Outcome"
+    ],
+    "reason": "Status only says whether the request is closed; Request Outcome is the decision. The log does not say which date 'Date' is (checked 2026-12-29)."
+  },
+  "https://water.widen.net/content/fmq6vg1udv/pdf/FOI-Log-Q4_2025.pdf?u=d1puln": {
+    "action": "replace",
+    "headers": [
+      "Ref Number",
+      "Description",
+      "",
+      "Date",
+      "Request Outcome"
+    ],
+    "reason": "Status only says whether the request is closed; Request Outcome is the decision. The log does not say which date 'Date' is (checked 2026-12-29)."
+  },
+  "https://publicjobs.ie/documents/foi/FOI Disclosure Log 2024.pdf": {
+    "action": "insert",
+    "headers": [
+      "Reference Number",
+      "Decision Date",
+      "Requester Category",
+      "Decision",
+      "Request Details"
+    ],
+    "reason": "The headings, written with underscores, are read as one cell (checked 2026-12-29)."
+  },
+  "https://rhd.ie/wp-content/uploads/2021/09/FOI-LOG-APRIL-TO-AUGUST-2021.pdf": {
+    "action": "replace",
+    "headers": [
+      "Date Received",
+      "Reference Number",
+      "Summary of Request",
+      "Requester Category",
+      "Decision Date",
+      "Decision Made"
+    ],
+    "reason": "The headings are read with stray spaces inside words (checked 2026-12-29)."
+  },
+  "https://www.fsai.ie/getmedia/e49ceb1c-75ff-48fb-a7bb-f1c50d76ba3a/FOI-Disclosure-Log-2023.pdf": {
+    "action": "replace",
+    "headers": [
+      "Date of Receipt",
+      "Category of Requester",
+      "Summary of Information/Records Requested",
+      "Decision Due Date",
+      "Summary of Decision"
+    ],
+    "row_index_offset": 1,
+    "reason": "The headings are split over three rows. The offset keeps the ids of the published requests (checked 2026-12-29)."
+  },
+  "https://assets.ombudsman.ie/media/285500/13f8b82e-c1cf-421d-83b9-2a5221e11f80.xlsx": {"action": "replace", "reason": "The reference and date headings are not in the synonym list. The last column is added by transform (sheet_overrides.json).", "headers": ["Reference Number", "Date Received", "Category of Applicant", "Summary of the Information/Records Requested", "Decision Date", "Summary of Decision", "__sheet_log_period"]},
+  "https://tus.ie/app/uploads/ProfessionalServices/FOI/Combined-Disclosure-Logs-by-year-from-2021.xlsx": {"action": "replace", "reason": "The reference, date and decision headings are not in the synonym list. 'Summary of the Decision' holds the outcome on the 2021 sheet; sheet_overrides.json puts the outcome of later years under it.", "headers": ["Reference Number", "Date Received", "Category of Applicant", "Summary of the Information/Records Requested", "Decision Date", "Decision", ""]}
 }

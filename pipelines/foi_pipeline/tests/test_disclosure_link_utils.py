@@ -44,3 +44,9 @@ def test_find_file_links_keeps_the_pages_www_on_same_site_links():
     files = find_file_links(html, "https://www.example.ie/foi", follow_year_pages=False)
 
     assert [f["file_url"] for f in files] == ["https://www.example.ie/files/log-2023.pdf"]
+
+
+def test_docx_link_is_found():
+    html = '<a href="/downloads/FOI-Disclosure-Log-Q1-2026.docx">Download</a>'
+    links = find_file_links(html, "https://www.ihrec.ie/publications")
+    assert [l["file_type"] for l in links] == ["docx"]

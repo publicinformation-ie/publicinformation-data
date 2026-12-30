@@ -591,5 +591,9 @@
    "ee3fe5f9be67": "9d51c9e6b12a"
   },
   "retired": []
+ },
+ "https://assets.gov.ie/static/documents/a244ccfb/2026Q1_DisclosureLog.pdf": {
+  "moved": {"3bda11f4bea2": "31bd8c85c0d4", "31bd8c85c0d4": "441913f1c0b4", "441913f1c0b4": "6a84d4447300", "6a84d4447300": "781862fce72d"},
+  "retired": []
  }
 }

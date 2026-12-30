@@ -12,7 +12,7 @@ from pathlib import Path
 
 FIELD_ORDER = [
     "public_body_id", "name", "file_url", "file_type", "foi_reference_id",
-    "date_received", "decision_date", "requester_type", "decision_status",
+    "date_received", "decision_date", "log_period", "requester_type", "decision_status",
     "review_status", "related_request", "request_description", "row_id",
     "known_issues", "missing_columns",
 ]
@@ -33,6 +33,15 @@ def serialise_row(row):
 
 def _serialise_body(rows):
     return "".join(serialise_row(r) + "\n" for r in sorted(rows, key=lambda r: r["row_id"])).encode("utf-8")
+
+
+def _as_published(row):
+    """The reference is the body's own label: a number read from a spreadsheet
+    cell is written as a string. row_id is already set and is not recomputed."""
+    reference = row.get("foi_reference_id")
+    if reference is None or isinstance(reference, str):
+        return row
+    return {**row, "foi_reference_id": str(reference)}
 
 
 def _group(rows):
@@ -57,7 +66,7 @@ def write_parts(rows, out_dir):
     Returns {"added": [...], "changed": [...], "removed": [...]} (body ids),
     so callers can tell whether the stored dataset actually changed.
     """
-    groups = _group(rows)
+    groups = _group(_as_published(r) for r in rows)
     out_dir = Path(out_dir)
     out_dir.mkdir(parents=True, exist_ok=True)
     report = {"added": [], "changed": [], "removed": []}
