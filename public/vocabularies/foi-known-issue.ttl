@@ -7,13 +7,13 @@
 <https://data.publicinformation.ie/ns/foi-known-issue>
     a skos:ConceptScheme ;
     dct:title "FOI known-issue type"@en ;
-    skos:scopeNote "The `issue_type` values in the `known_issues` entries of published FOI disclosure rows. Each entry is an extraction-confidence signal recorded where the pipeline could not map a cell to a canonical value or date; an empty list means none were flagged, not that the row is verified. The published schema declares `known_issues` as strings while the per-body files hold {field, issue_type, raw_value} objects; that mismatch is documented in the bindings and is not fixed here."@en ;
+    skos:scopeNote "The `issue_type` values in the `known_issues` entries of published FOI disclosure rows. Each entry is an extraction-confidence signal recorded where the pipeline could not map a cell to a canonical value or date, or where a wrongly read value is withheld; an empty list means none were flagged, not that the row is verified. The published schema declares `known_issues` as strings while the per-body files hold {field, issue_type, raw_value} objects; that mismatch is documented in the bindings and is not fixed here."@en ;
     dct:license <https://creativecommons.org/licenses/by/4.0/> ;
     dct:creator "PublicInformation.ie" ;
     dct:issued "2026-12-17"^^xsd:date ;
-    owl:versionInfo "1.2.0" ;
+    owl:versionInfo "1.3.0" ;
     pi:status "active" ;
-    skos:hasTopConcept <https://data.publicinformation.ie/ns/foi-known-issue#UnrecognizedRequesterType>, <https://data.publicinformation.ie/ns/foi-known-issue#UnrecognizedDecisionStatus>, <https://data.publicinformation.ie/ns/foi-known-issue#HtmlDecisionWithheld>, <https://data.publicinformation.ie/ns/foi-known-issue#CorrectedDecisionStatus>, <https://data.publicinformation.ie/ns/foi-known-issue#UnparseableDate>, <https://data.publicinformation.ie/ns/foi-known-issue#TextInDateColumn> .
+    skos:hasTopConcept <https://data.publicinformation.ie/ns/foi-known-issue#UnrecognizedRequesterType>, <https://data.publicinformation.ie/ns/foi-known-issue#UnrecognizedDecisionStatus>, <https://data.publicinformation.ie/ns/foi-known-issue#HtmlDecisionWithheld>, <https://data.publicinformation.ie/ns/foi-known-issue#CorrectedDecisionStatus>, <https://data.publicinformation.ie/ns/foi-known-issue#ValueWithheld>, <https://data.publicinformation.ie/ns/foi-known-issue#UnparseableDate>, <https://data.publicinformation.ie/ns/foi-known-issue#TextInDateColumn> .
 
 <https://data.publicinformation.ie/ns/foi-known-issue#UnrecognizedRequesterType>
     a skos:Concept ;
@@ -48,6 +48,15 @@
     skos:prefLabel "Corrected decision status"@en ;
     skos:definition "The pipeline's status map read the decision cell wrongly, so `decision_status` was set by hand after a check against the source document; the source's own wording is kept in the entry's raw_value."@en ;
     skos:scopeNote "Occurs on the field decision_status."@en ;
+    pi:status "active" ;
+    skos:inScheme <https://data.publicinformation.ie/ns/foi-known-issue> .
+
+<https://data.publicinformation.ie/ns/foi-known-issue#ValueWithheld>
+    a skos:Concept ;
+    skos:notation "ValueWithheld" ;
+    skos:prefLabel "Value withheld"@en ;
+    skos:definition "The value published earlier was read wrongly from the source log and is withheld until it is corrected: `request_description` holds a fixed notice instead of the text, other fields are blank, and the entry has no raw_value."@en ;
+    skos:scopeNote "Occurs on the fields request_description, requester_type and decision_status."@en ;
     pi:status "active" ;
     skos:inScheme <https://data.publicinformation.ie/ns/foi-known-issue> .
 

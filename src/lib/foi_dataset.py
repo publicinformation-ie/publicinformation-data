@@ -10,6 +10,8 @@ import hashlib
 import json
 from pathlib import Path
 
+from .foi_withheld import withhold
+
 FIELD_ORDER = [
     "public_body_id", "name", "file_url", "file_type", "foi_reference_id",
     "date_received", "decision_date", "log_period", "requester_type", "decision_status",
@@ -66,7 +68,7 @@ def write_parts(rows, out_dir):
     Returns {"added": [...], "changed": [...], "removed": [...]} (body ids),
     so callers can tell whether the stored dataset actually changed.
     """
-    groups = _group(_as_published(r) for r in rows)
+    groups = _group(withhold(_as_published(r)) for r in rows)
     out_dir = Path(out_dir)
     out_dir.mkdir(parents=True, exist_ok=True)
     report = {"added": [], "changed": [], "removed": []}

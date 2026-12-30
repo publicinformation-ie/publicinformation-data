@@ -9,6 +9,7 @@ from pathlib import Path
 from lib.cli_utils import add_common_args, filter_by_public_body
 from lib.dataset_publish import stamp_modified
 from lib.foi_dataset import write_parts
+from lib.foi_withheld import withheld_errors
 from lib.file_utils import read_json, write_json, write_status
 from lib.http_utils import is_safe_url
 from lib.publish_public_bodies import publish_public_bodies
@@ -364,6 +365,9 @@ def write_foi_disclosures_output(steps_dir, repo_root):
     data = read_json(input_path)
     bodies_dir = Path(repo_root) / FOI_BODIES_RELPATH
     report = write_parts(data["results"], bodies_dir)
+    errors_dir = Path(steps_dir) / STEP_NAME
+    errors_dir.mkdir(parents=True, exist_ok=True)
+    write_json(errors_dir / "errors.json", withheld_errors(data["results"]))
     ttl_path = Path(repo_root) / FOI_CATALOG_TTL_RELPATH
     if any(report.values()) and ttl_path.exists():
         stamp_modified(ttl_path)

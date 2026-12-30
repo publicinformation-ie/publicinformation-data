@@ -7,6 +7,7 @@ from pathlib import Path
 
 from lib.cli_utils import add_common_args, filter_by_public_body
 from lib.file_utils import read_json, write_json, write_status
+from lib.foi_withheld import withhold
 
 STEP_NAME = "generate_topics"
 
@@ -107,7 +108,7 @@ def main():
         sys.exit(1)
 
     input_data = filter_by_public_body(read_json(canonicalize_path), args.public_body)
-    disclosures = input_data["results"]
+    disclosures = [withhold(d) for d in input_data["results"]]
 
     results = process_topics(topics_config, disclosures)
 
