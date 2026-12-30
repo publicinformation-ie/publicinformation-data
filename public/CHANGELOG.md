@@ -4,6 +4,16 @@ All notable changes to the Public Bodies dataset will be documented in this file
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
+## [foi-request-files 1.3.0] - 2026-12-30 (logs downloaded by hand)
+
+Content change. `owl:versionInfo` stays 1.3.0: no schema change. 2,733 -> 2,828 files.
+
+### Added
+- The 97 logs behind the requests added to `foi-disclosures` on the same day.
+
+### Removed
+- Two files that are not usable logs: a Donegal Education and Training Board course prospectus, and a broken copy of the Monaghan County Council 2025 log (replaced by the current one).
+
 ## [foi-disclosures 1.2.0] - 2026-12-30 (logs downloaded by hand)
 
 Content change. `owl:versionInfo` stays 1.2.0: no schema change. 90,985 -> 93,495 requests; 194 -> 204 public bodies. 6,309 requests are from 2026, up from 6,143.
