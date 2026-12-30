@@ -1,12 +1,13 @@
 # transform_disclosure_files
 
-Downloads each disclosure log file and converts spreadsheet and PDF data into JSON row arrays for downstream processing.
+Downloads each disclosure log file and converts spreadsheet, Word and PDF data into JSON row arrays for downstream processing.
 
 ## What it does
 
 For each file record:
-- **XLSX** — parsed with `openpyxl` (first sheet only). Cell values are serialised to JSON-safe types (dates to ISO strings, decimals to floats, other types to strings with a warning).
-- **XLS** — parsed with `xlrd` (first sheet only). Same serialisation logic.
+- **XLSX** — parsed with `openpyxl`, sheets joined as described under "Workbooks with several sheets". Cell values are serialised to JSON-safe types (dates to ISO strings, decimals to floats, other types to strings with a warning).
+- **XLS** — parsed with `xlrd`. Same serialisation and sheet logic. A CSV file with an `.xls` name is read as CSV.
+- **DOCX** — tables parsed with `python-docx`; cells stay text as written, dates included. Every table with the first table's column count is joined, and a repeated title and header block is dropped. A merged cell's value is in its first position only, as for XLSX. Tables of another width are not read: the record has `multiple_sheets: true` and `errors.json` gets `DocxTablesNotRead`. The file fails with an error, and gives no rows, when it has no table, a one-column first table before a wider one, tracked changes, a nested table, or a cell whose text would be incomplete (automatic numbering, symbol character, text box). Numbers of a simple list (one top-level `1.`, `a)` or `A.` list with its own counter and no overrides) are worked out and written into the cell; other numbering still fails the file. A table that holds nothing but another table is a layout frame and only the inner one is read. Text outside tables is not read.
 - **PDF** — the extractor is chosen by measured table structure (`select_pdf_table`). `pdfplumber` runs first; if its table passes the structure thresholds in `lib/table_structure.py` it is kept and nothing else runs. Otherwise `camelot_lattice`, `pymupdf`, `mistral_cache` and `camelot_stream` are also run, a candidate that raises is skipped, and the best passing candidate wins, ranked by lowest worst-column role contamination (unmeasured counts as 1.0), then highest anchored-row share, then composite score, then header-mapping score, then that order. If none pass, the best-ranked candidate (same key) is kept unchanged (gating is a later step's job); if none produced a table the file fails with `no tables found`. With `--allow-paid-ocr` the pre-emptive Mistral OCR call runs first and, when it returns tables, its `mistral_ocr` rows are used directly: selection is skipped and the rows go straight to the structure gate (`assess_table_structure`). Every file with a `column_mappings.json` entry (manual override) bypasses selection and uses the pre-selection extraction (pdfplumber, then the `camelot_stream` fallback when fewer than 2 header columns map); entries with `skip_camelot_fallback` skip that fallback too; `skip_mistral` excludes `mistral_cache`. `sheet_name` is `"page 1"` for single-page PDFs, or `"pages 1-N"` otherwise.
 
 When a table runs over a page break, some logs draw the first row's side borders but not its top border, and pdfplumber leaves that row out. `settings_for_page` adds the missing line across the table's own columns. Do not widen it to the whole page: a full-width line joins the table to page frames and changes its columns.
@@ -14,11 +15,47 @@ When a table runs over a page break, some logs draw the first row's side borders
 `ReferencesMissingFromTable` in `errors.json` lists request references printed in the PDF text that are not in the extracted table (`lib/reference_completeness.py`, needs `pdftotext`). It only covers logs with a regular reference format that contains letters, and cannot see requests merged into another row.
 
 Warnings are appended to `errors.json` (not fatal) when:
-- A file has multiple non-empty sheets (only the first is used). (`MultipleSheetWarning`)
+- A workbook sheet with content was not read. (`SheetsNotRead`, with each sheet and the reason)
 - A PDF has multiple table objects across its pages (all rows are still concatenated). (`MultipleTableWarning`)
 - Any cell required a `str()` fallback for serialisation. (`CellSerializationWarning`)
 
 Supports **incremental resumption** keyed on `file_url` and propagates upstream `dirty_ids`.
+
+## Text hidden under a black box
+
+Some bodies "redact" a PDF by drawing a black box over a name; the text is still in the file. Before any extractor runs, `hidden_text.py` removes it from the bytes in memory (the cached file is not changed), and `errors.json` gets `HiddenTextRemoved` with the file and page numbers, never the text. A file with nothing hidden passes through byte for byte. If the text cannot be removed, the file gives no rows.
+
+Hidden means: a dark, solid box (page drawing, or Highlight or Square annotation) covers the centre of the character, and the box is painted after the text or the text is dark too. A page where only punctuation is hidden is left as it is.
+
+Not detected: boxes that are images, thick strokes, dark grey (luminance 0.2 or more) or see-through fills, unapplied Redact annotations, and white text on white. Word and Excel files are not checked. Stored OCR output (`ocr_cache/`) is read from page images, not from the text layer.
+
+## Failed downloads
+
+If a file cannot be downloaded, its previous rows are kept unchanged and the body stays in `verify_disclosure_files/dirty_ids.json`, so the next ordinary run tries again. The download error is logged.
+
+## Workbooks with several sheets
+
+Some bodies keep one sheet per year. The first sheet is always read as it is, hidden or not, so its rows keep their positions (row ids depend on them). Rows of further sheets follow, in workbook order, when the sheet is clearly more of the same log:
+
+- The first sheet has a header naming at least 2 columns.
+- The further sheet's header is its first row with 2 or more values; rows above it are titles. Titles, repeats of the header and blank rows are dropped.
+- Every column name of the first sheet is in that header, ignoring case, spacing and punctuation. Columns in another order are put into the first sheet's order, by name only.
+- Every value lands in a column of the first sheet. A further column with nothing under it is ignored.
+
+Hidden and very hidden sheets are never added. Blank sheets, and one-column lists of words (drop-down values), are ignored without an error. Any other sheet that is not added is logged as `SheetsNotRead`. A sheet that repeats rows of an earlier one is read; `extract_disclosures_deduplicate` removes the repeats.
+
+### Sheets listed by hand (`sheet_overrides.json`)
+
+For a log whose sheets changed layout, `sheet_overrides.json` maps a `file_url` to `{"reason", "sheets": [{"name", "columns"}]}`. `columns` names every heading of that sheet and gives the first sheet's heading it goes under, or `null` to leave it out. The first sheet is read as it is and the listed sheets follow. The file fails, with no rows, if a listed sheet is missing, its headings differ, or a value sits under no heading. Other sheets with content are logged as `SheetsNotRead`.
+
+With `"period_from_sheet_name": true` every sheet must be named after its year. A last column (`__sheet_log_period`) carries it, and `extract_disclosures_canonicalize` puts it in `log_period` of rows with no date. A `header_overrides.json` entry for such a file must keep that column name.
+
+## Hidden second text layer
+
+Some PDF "remediator" tools lay a page's text a second time at about 0.01pt, so
+every cell reads twice. When text under 1pt is at least half as long as the
+readable text of a page, the pdfplumber extractor leaves it out. The camelot and
+PyMuPDF candidates still see it.
 
 ## Web pages (`file_type: "html"`)
 
@@ -103,13 +140,13 @@ Because keys are computed after requester, email and address redaction (not afte
 
 | Field | Description |
 |---|---|
-| `sheet_name` | Name of the extracted sheet, page range (e.g. `"page 1"`, `"pages 1-3"`), or `null` on error |
+| `sheet_name` | Name of the extracted sheet (names joined with `, ` when rows come from several), page range (e.g. `"page 1"`, `"pages 1-3"`), or `null` on error |
 | `rows` | 2D array of cell values (list of rows, each row a list of cells), or `null` on error |
 | `pdf_extractor` | PDF only. The chosen extractor: `"mistral_ocr"` (live Mistral call), or a selection candidate: `"pdfplumber"`, `"camelot_lattice"`, `"pymupdf"`, `"mistral_cache"`, `"camelot_stream"` |
 | `pdf_table_selection` | PDF only, absent for manual-override files and Mistral live results. `{"chosen", "kept_incumbent", "scores": {name: structure score \| {"error"} \| null}}` |
 | `pdf_merge_stats` | PDF only. `{"page_split_merges": N, "header_rows_stripped": N}` (every candidate goes through `_merge_page_splits`). |
 | `pdf_multiple_tables` | PDF only, present as `true` when the PDF holds more than one table object (rows are concatenated). |
-| `multiple_sheets` | XLSX/XLS only, present as `true` when the workbook has more than one non-empty sheet (only the first is extracted). |
+| `multiple_sheets` | XLSX/XLS (and DOCX, for tables) only, present as `true` when something with content was left unread. |
 
 ## Notable files
 
@@ -255,6 +292,14 @@ Mistral is not called for that file either.
   `errors.json` (`no tables found (<extractor>)`) and no record. It is not retried
   with another extractor.
 - Files without an entry are unchanged.
+- Two candidates exist only for overrides. `header_position` reads columns by
+  where they start (it also takes `headers` and optional `positions`).
+  `pdfplumber_visible` is pdfplumber without text under 1pt, for files with a
+  hidden second copy of their text; it also drops a leading column that holds
+  only quarter labels. `pymupdf_without_titles` is pymupdf without one-cell
+  rows printed on three or more pages (a page title drawn inside the table), and without blank rows.
+- A `camelot_stream` entry may add `"positions"`: the x coordinates where the
+  columns part, for a file whose columns it runs together.
 - Current entries: the four HSE disclosure logs (`pymupdf`). pdfplumber drops
   request dates and categories from rows whose left-hand cells are not ruled;
   PyMuPDF `find_tables` reads every date in those files.
@@ -265,3 +310,15 @@ Mistral is not called for that file either.
 |---|---|
 | Mistral API fails after 3 retries | `MistralOCRWarning` (non-fatal, falls back) |
 | Mistral returns no tables | `MistralOCREmptyWarning` (non-fatal, falls back) |
+
+## CSV logs
+
+`lib.tabular_files.read_csv` decodes strictly (UTF-8 with or without BOM, else cp1252) and records `csv_encoding`. A data row with a date in the requester column is not laid out as the header says: it is left out and `CsvRowsNotInHeaderLayout` gives its row number. `csv_layouts.json` (`{file_url: {"reason", "second_layout": [column names]}}`) names the columns of such rows after a reviewer has checked the file; a row is placed only if it has that many cells, a known requester category and dates in the date columns.
+
+ODS files are read by `lib.tabular_files.read_ods` (standard library; a document type declaration and oversized content are refused), and their sheets are joined as for XLSX.
+
+`extractor_overrides.json` also takes `labelled_blocks`, for a log printed as one block of "Label: value" lines per request: it needs `labels` in order, `pages` (first and last), the `end` line and each page's `footer` line. A block laid out otherwise fails the whole file.
+
+A `header_position` entry may also list `titles`: page title lines to drop.
+
+It also takes `shaded_rows`, for a four-column log whose rows are marked only by cell shading or thin rules, with wrapped description lines that other extractors read as rows. It needs the four `headers` and a `reference` regex for the first column. Each band between row borders is one request; only the first band of a page may lack a reference, as the rest of the request above. A band that is not one request, text outside the columns or a missing heading row fails the whole file, so it gives no rows.

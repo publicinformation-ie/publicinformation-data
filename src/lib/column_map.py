@@ -32,7 +32,7 @@ _SYNONYMS: dict[str, list[str]] = {
         'our ref', 'our ref.', 'foi reference number', 'request assignment id',
         'request number', 'ref no', 'ref no.', 'ref. no.', 'reference number',
         'case id', 'query number', 'ref number', 'foi reference', 'request id',
-        'reference no', 'reference no.', 'query number/uimhir',
+        'reference no', 'reference no.', 'ref nr', 'query number/uimhir',
         'query number/uimhir cháis', 'case number', 'reference no.',
         'reference number', 'foi no.', 'foi ref', 'ref. no. foi–',
         'reference', 'ref', 'date received reference no', 'request reference',
@@ -87,6 +87,7 @@ _SYNONYMS: dict[str, list[str]] = {
         'date when',
         # Charities Regulator — reversed word order
         'received date',
+        'received', 'date of receipt of request',
         # Meath County Council 2016–2019 PDFs (7-row multi-row header, assembled by normalize_header)
         'date of receipt of request in department',      # Meath 2018/2019 and 2016/2017 (same assembled form)
         # Clear variants found in the December 2026 review of unmapped headers
@@ -113,6 +114,7 @@ _SYNONYMS: dict[str, list[str]] = {
         'date receive',
     ],
     'decision_date': [
+        'response issue date', 'response issuedate',
         'decision d ate',
         # reworded or cut off by the column width (CEA, NTMA, Tipperary)
         'decision issue date', 'date response',
@@ -120,6 +122,7 @@ _SYNONYMS: dict[str, list[str]] = {
         'decision date', 'date issued', 'date released',
         'date issued/dáta a eisíodh an cinneadh', 'decisiondate',
         'completion date', 'date of decision', 'date completed',
+        'released',                      # date released (Research Ireland)
         'date of release', 'reply date', 'date of reply', 'date',
         # additional synonyms derived from columns.csv profiling
         'date decision letter issued',
@@ -179,8 +182,12 @@ _SYNONYMS: dict[str, list[str]] = {
         'response issued',
         'date decision is',
         'date decision i',
+        'date granted / refused',
     ],
     'requester_type': [
+        # footnote mark, mid-word wraps and typos
+        'category of requester1', 'requeste r type', 'request er type',
+        'category of foi requestor', 'requet category',
         'requester type', 'category', 'category of requester', 'requester',
         'request category', 'requestor category', 'request type',
         'requester category', 'requester/cineál', 'category of request',
@@ -221,6 +228,7 @@ _SYNONYMS: dict[str, list[str]] = {
         'category of reuester',
         'categoryof requester',
         'categoryofrequester',
+        'requestercategory',
         'requester dcategory',
         'requester categor',
         '.c ategory of request',
@@ -229,6 +237,8 @@ _SYNONYMS: dict[str, list[str]] = {
         'request type: journalists, business/ interest groups, oireachtas/ public representatives, other',
     ],
     'decision_status': [
+        'grant / refuse / part grant',
+        'decsion made',
         'd ecision',
         'request decision',
         'date decision',    # Tipperary: can hold the outcome; name_bare_date() renames it when it holds dates
@@ -252,6 +262,8 @@ _SYNONYMS: dict[str, list[str]] = {
         # Group E — additional PDF variants
         'decisions made',
         'request outcome',
+        'result',
+        'granted / not granted', 'summaryof decision',
         # Cork County Council 2025 PDF
         'decision and exemption applied',
         # Irish-language and reversed variants (Fingal, DLR, Tipperary PDFs)
@@ -292,11 +304,14 @@ _SYNONYMS: dict[str, list[str]] = {
         'ir', 'ir/al', 'al', 'review status',
         # Irish-language synonym (Fingal, DLR PDFs)
         'athbhreithniú',
+        'internal review decision', 'ir decision',
+        'internal review decision (if applicable)',
     ],
     'related_request': [
         'related file', 'related file/uimhir cháis', 'related request',
     ],
     'request_description': [
+        'categories of records',
         'department of social protection (dsp) summary of 2016 foi requests (categories of records sought)',
         'department of employment affairs and social protection (deasp) summary of 2018 foi requests',
         'description', 'request details', 'request', 'summary',
@@ -344,6 +359,9 @@ _SYNONYMS: dict[str, list[str]] = {
         'requests received',
         'records relating to',
         'records requesteda',
+        'request for',
+        'details requested', 'specific', 'specifics', 'requested material',
+        'information sought', 'summaryofrequest',
         'scope of request',
         'synopsis of request',
         'subject of request',
@@ -371,6 +389,8 @@ for _canonical, _synonyms in _SYNONYMS.items():
 
 _ISO_DATETIME_SUFFIX = re.compile(r'\s+\d{4}-\d{2}-\d{2}t\d{2}:\d{2}:\d{2}$')
 _YEAR_SUFFIX = re.compile(r'\s+\d{4}\.?$')
+# 'Date of Request Quarter 1 - 2016': the quarter the table covers, printed under the heading
+_QUARTER_SUFFIX = re.compile(r'\s+quarter \d\b.*$')
 
 
 def canonicalize_header(header: str | None) -> Optional[str]:
@@ -389,6 +409,9 @@ def canonicalize_header(header: str | None) -> Optional[str]:
         label = _normalise(norm.split('(', 1)[0])
         if label != 'date' and label in _LOOKUP:
             return _LOOKUP[label]
+    quarter_stripped = _QUARTER_SUFFIX.sub('', norm)
+    if quarter_stripped != norm and _LOOKUP.get(quarter_stripped) == 'date_received':
+        return 'date_received'
     # Strip trailing ISO datetime suffix (e.g. 'Date of Decision 2024-01-31T00:00:00')
     iso_stripped = _ISO_DATETIME_SUFFIX.sub('', norm)
     if iso_stripped != norm:

@@ -1025,7 +1025,7 @@ def test_unmapped_string_header_not_used_for_padding():
     assert len(results) == 1
     assert results[0]["requester_type"] == "Journalist"
     assert results[0]["decision_status"] == "Granted"
-    assert errors == []
+    assert [e["error_type"] for e in errors] == ["UnmappedColumn"]
 
 
 def test_none_header_at_col_zero_is_silently_ignored():
@@ -1677,3 +1677,112 @@ def test_moved_rows_keep_their_published_ids(monkeypatch):
     assert ids[1] == compute_row_id(url, "recovered:2")  # not the retired id
     assert ids[3] == compute_row_id(url, "recovered:4")  # not the moved request's id
     assert len(set(ids)) == 5
+
+
+# --- log_period ---
+
+def _period_item(url, received="", link_text=None, public_body_id=1):
+    item = {
+        "public_body_id": public_body_id, "name": "Body", "file_url": url, "file_type": "pdf",
+        "header_row_idx": 0,
+        "rows": [["FOI Ref", "Request Details", "Date Received"],
+                 ["F-1", "Records about roads", received]],
+    }
+    if link_text is not None:
+        item["link_text"] = link_text
+    return item
+
+
+def _finished(item, overrides=None):
+    from steps.extract_disclosures_canonicalize.process import finish_records, process
+    input_data = {"results": [item]}
+    results, errors = [], []
+    process(input_data, results, errors)
+    results, _ = finish_records(input_data["results"], results, overrides or {})
+    return results
+
+
+def test_undated_row_gets_log_period():
+    [row] = _finished(_period_item("https://a.ie/log-q1-2026.pdf"))
+    assert row["log_period"] == "2026-Q1"
+
+
+def test_log_period_reads_link_text():
+    [row] = _finished(_period_item("https://a.ie/log.pdf", link_text="Disclosure Log 2025"))
+    assert row["log_period"] == "2025"
+
+
+def test_dated_row_has_no_log_period_key():
+    [row] = _finished(_period_item("https://a.ie/log-q1-2026.pdf", received="05/01/2026"))
+    assert "log_period" not in row
+
+
+def test_ambiguous_log_name_gives_no_key():
+    [row] = _finished(_period_item("https://a.ie/log-2024-2025.pdf"))
+    assert "log_period" not in row
+
+
+def test_log_period_does_not_change_row_id():
+    [named] = _finished(_period_item("https://a.ie/log-q1-2026.pdf"))
+    assert named["row_id"] == compute_row_id("https://a.ie/log-q1-2026.pdf", 1)
+
+
+def test_override_that_empties_the_date_leaves_row_with_log_period():
+    url = "https://a.ie/log-q1-2026.pdf"
+    overrides = {compute_row_id(url, 1): {
+        "file_url": url, "action": "set", "expect": "roads", "reason": "r",
+        "fields": {"date_received": None}}}
+    [row] = _finished(_period_item(url, received="05/01/2026"), overrides)
+    assert row["log_period"] == "2026-Q1"
+
+
+def test_override_that_adds_a_date_leaves_row_without_log_period():
+    url = "https://a.ie/log-q1-2026.pdf"
+    overrides = {compute_row_id(url, 1): {
+        "file_url": url, "action": "set", "expect": "roads", "reason": "r",
+        "fields": {"date_received": "2026-01-05"}}}
+    [row] = _finished(_period_item(url), overrides)
+    assert "log_period" not in row
+
+
+def _log_item(url, date_header, *dates):
+    item = _period_item(url)
+    item["rows"] = [["FOI Ref", "Request Details", date_header]] + [
+        [f"F-{n}", f"Records {n}", value] for n, value in enumerate(dates)]
+    return item
+
+
+def _log(url, *received):
+    return _finished(_log_item(url, "Date Received", *received))
+
+
+@pytest.mark.parametrize("older", ["05/01/2018", "May 2018"])
+def test_file_holding_much_older_dates_gets_no_log_period(older):
+    rows = _log("https://a.ie/log-april-2026.pdf", older, "05/04/2026", "")
+    assert not any("log_period" in r for r in rows)
+
+
+def test_one_old_date_among_many_keeps_log_period():
+    rows = _log("https://a.ie/log-2026.pdf", "05/01/2018", *["05/02/2026"] * 5, "")
+    assert rows[-1]["log_period"] == "2026"
+
+
+def test_dates_from_the_year_before_keep_log_period():
+    rows = _log("https://a.ie/log-q1-2026.pdf", "05/12/2025", "06/12/2025", "05/01/2026", "")
+    assert rows[-1]["log_period"] == "2026-Q1"
+
+
+def test_part_year_period_the_dates_do_not_bear_out_gives_no_key():
+    months = [f"05/{m:02d}/2017" for m in (1, 2, 3, 5, 6, 7, 8, 9, 10, 11, 12)]
+    rows = _log("https://a.ie/log-april-2017.pdf", *months, "")
+    assert not any("log_period" in r for r in rows)
+
+
+def test_month_log_of_requests_received_earlier_keeps_log_period():
+    rows = _log("https://a.ie/log-november-2020.pdf", "12/10/2020", "27/10/2020", "30/10/2020", "")
+    assert rows[-1]["log_period"] == "2020-11"
+
+
+def test_decisions_after_the_period_keep_log_period():
+    item = _log_item("https://a.ie/log-q1-2024.pdf", "Decision Date", "05/04/2024", "09/05/2024", "")
+    assert _finished(item)[-1]["log_period"] == "2024-Q1"

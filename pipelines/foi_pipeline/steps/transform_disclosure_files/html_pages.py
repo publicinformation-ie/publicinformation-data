@@ -365,8 +365,15 @@ def _read_page(item: dict, entry: dict, path: Path, previous: dict | None,
         problems.append(f"redaction on {url} would make different rows identical: "
                         + ", ".join(sorted(markers)))
 
-    pairs = sorted(zip(keys, rows))
-    removed = set(entry.get("removed_rows", []))
+    # Reviewed rows that repeat a request published under another key
+    repeats = {e["row_key"] for e in entry.get("repeat_rows", [])
+               if normalise_page_url(e["page_url"], e["page_url"]) == url}
+    for key in sorted(repeats - set(keys)):
+        errors.add("HtmlRepeatRowUnmatched", "repeat_rows entry matches no row", body_id, url, key=key)
+
+    pairs = sorted((key, row) for key, row in zip(keys, rows) if key not in repeats)
+    markers = {k: v for k, v in markers.items() if k not in repeats}
+    removed = set(entry.get("removed_rows", [])) | repeats
     record = {**item, "sheet_name": None,
               "rows": [extract.header, *(row for _, row in pairs)],
               "row_keys": [None, *(key for key, _ in pairs)]}
@@ -384,7 +391,7 @@ def _read_page(item: dict, entry: dict, path: Path, previous: dict | None,
     if gone - set(keys):
         record["removed_row_keys"] = sorted(gone - set(keys))
 
-    missing = [key for key in old_keys if key not in set(keys) and key not in removed]
+    missing = [key for key in old_keys if (key not in set(keys) or key in repeats) and key not in removed]
     if missing:
         problems.insert(0, "Published rows are missing from the page")
     if problems:

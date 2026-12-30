@@ -55,5 +55,239 @@
   "https://bim.ie/wp-content/uploads/2024/11/FOI-Log-2023.pdf": {"extractor": "mistral_cache", "reason": "The PDF's own text has wrong letters ('rela;ng' for 'relating') (checked 2026-12-27)."},
   "https://assets.gov.ie/static/documents/non-personal-foi-requests-2017.pdf": {"extractor": "camelot_lattice", "reason": "pdfplumber scrambles a description (checked 2026-12-27)."},
   "https://assets.gov.ie/static/documents/non-personal-foi-requests-2019.pdf": {"extractor": "pymupdf", "reason": "pdfplumber loses four decision dates (checked 2026-12-27)."},
-  "https://www.tipperarycoco.ie/sites/default/files/2022-07/FOI%20Disclosure%20Log%20January%202020.pdf": {"extractor": "pymupdf", "reason": "pdfplumber reads a letter pair as a control character (checked 2026-12-27)."}
+  "https://www.tipperarycoco.ie/sites/default/files/2022-07/FOI%20Disclosure%20Log%20January%202020.pdf": {"extractor": "pymupdf", "reason": "pdfplumber reads a letter pair as a control character (checked 2026-12-27)."},
+  "https://www.ihrec.ie/downloads/Freedom-of-Information-Disclosure-Log-Q2-2025.pdf": {
+    "extractor": "camelot_lattice",
+    "reason": "The header is drawn over several lines; pdfplumber reads it as separate rows and only one request maps. camelot_lattice reads the header and all four requests (checked 2026-12-29)."
+  },
+  "https://www.ihrec.ie/downloads/Freedom-of-Information-Disclosure-Log-Q3-2025.pdf": {
+    "extractor": "pdfplumber",
+    "reason": "The header is drawn over several lines, so camelot_lattice passes with a header that maps nothing. pdfplumber reads the requests; header_overrides.json names the columns (checked 2026-12-29)."
+  },
+  "https://www.pleanala.ie/getmedia/a2ca1da6-8dc0-4547-b753-96fc647c1f48/FOI-Disclosure-Log-2026-Q2.pdf": {
+    "extractor": "header_position",
+    "headers": [
+      "Uimhir",
+      "Dáta",
+      "Uimhir",
+      "Query/Ceist",
+      "Cinneadh",
+      "Eisíodh",
+      "IR/AL",
+      "Cinneadh"
+    ],
+    "reason": "The table has no column borders, so no table finder separates the columns. Columns read by position and checked against the PDF (2026-12-29).",
+    "positions": [
+      25,
+      79,
+      136,
+      197,
+      518,
+      590,
+      656,
+      720
+    ]
+  },
+  "https://www.pleanala.ie/getmedia/5cd8504d-f3ef-412c-ac3c-ea11405591c8/FOI-Disclosure-Log-2025-Q4.pdf": {
+    "extractor": "header_position",
+    "headers": [
+      "Uimhir",
+      "Dáta",
+      "Uimhir",
+      "Query/Ceist",
+      "Cinneadh",
+      "Cinneadh",
+      "IR/AL",
+      "Cinneadh"
+    ],
+    "reason": "The table has no column borders, so no table finder separates the columns. Columns read by position and checked against the PDF (2026-12-29).",
+    "positions": [
+      22,
+      49,
+      94,
+      152,
+      582,
+      659,
+      700,
+      723
+    ]
+  },
+  "https://westerndevelopment.ie/wp-content/uploads/2026/01/FOI-2025.pdf": {
+    "extractor": "header_position",
+    "headers": [
+      "Reference_No",
+      "DecisionDate",
+      "Category",
+      "Decision_Made",
+      "Request_Details"
+    ],
+    "positions": [
+      53,
+      144,
+      283,
+      400,
+      495
+    ],
+    "reason": "The rows have no column borders and the reference sits on the last line of each row. Columns read by position, rows by their borders (checked 2026-12-29)."
+  },
+  "https://assets.gov.ie/static/documents/12997771/June_2025_2_Checks.pdf": {
+    "extractor": "pymupdf",
+    "reason": "pdfplumber leaves the description of FOI.25.221 empty; pymupdf reads it (checked 2026-12-29)."
+  },
+  "https://www.cityofdublinetb.ie/media/2025-Quarters-1-4.pdf": {
+    "extractor": "pdfplumber_visible",
+    "reason": "The file has a second, invisible copy of its text (size 0.01pt) that mixes into every cell. Checked against the page (2026-12-29)."
+  },
+  "https://assets.gov.ie/static/documents/b60e8a1a/DFHERIS_FOI_Logs_-_April_to_June_2026.pdf": {
+    "extractor": "header_position",
+    "headers": [
+      "Reference_No",
+      "DecisionDate",
+      "Category",
+      "Decision_Made",
+      "Request_Details"
+    ],
+    "reason": "The rows have no column borders and the reference sits on the last line of each row. Table finders move description text between requests. Columns read by position, rows by their borders (checked 2026-12-29)."
+  },
+  "https://assets.gov.ie/static/documents/dfheris-foi-logs-april-to-june-2024.pdf": {
+    "extractor": "header_position",
+    "headers": [
+      "Reference_No",
+      "DecisionDate",
+      "Category",
+      "Decision_Made",
+      "Request_Details"
+    ],
+    "reason": "The rows have no column borders and the reference sits on the last line of each row. Table finders move description text between requests. Columns read by position, rows by their borders (checked 2026-12-29)."
+  },
+  "https://westerndevelopment.ie/wp-content/uploads/2025/06/FOI-2024.pdf": {
+    "extractor": "header_position",
+    "headers": [
+      "Reference_No",
+      "DecisionDate",
+      "Category",
+      "Decision_Made",
+      "Request_Details"
+    ],
+    "positions": [
+      53,
+      144,
+      225,
+      400,
+      495
+    ],
+    "reason": "The rows have no column borders and the reference sits on the last line of each row. camelot_stream moved text between requests and lost two (checked 2026-12-29)."
+  },
+  "https://assets.gov.ie/static/documents/2371ea98/Freedom_of_Information_Quarter_3_Requests_2025.pdf": {
+    "extractor": "pymupdf_without_titles",
+    "reason": "The page title is drawn inside the table on later pages, and pdfplumber leaves out FOI-2025-0328 (checked 2026-12-29)."
+  },
+  "https://assets.gov.ie/static/documents/42d362a5/DFHERIS_FOI_Logs_-_Quarter_3_-_July_to_September_2026.pdf": {
+    "extractor": "header_position",
+    "headers": [
+      "Reference_No",
+      "DecisionDate",
+      "Category",
+      "Decision_Made",
+      "Request_Details"
+    ],
+    "reason": "The rows have no column borders and the reference sits on the last line of each row. Table finders move description text between requests. Columns read by position, rows by their borders (checked 2026-12-29)."
+  },
+  "https://iadt.ie/wp-content/uploads/2024/04/IADT-Dun-Laoghaire-2023-Disclosure-Log.pdf": {
+    "extractor": "camelot_lattice",
+    "reason": "Later pages print the requester category and the date received in each other's column; the gate puts them back only in the ruled tables, and pdfplumber splits the digits of two response dates (checked 2026-12-29)."
+  },
+  "https://iadt.ie/wp-content/uploads/2024/04/IADT-Dun-Laoghaire-2015-Disclosure-Log.pdf": {
+    "extractor": "pdfplumber",
+    "reason": "Later pages print the decision and its date in each other's column; the gate puts them back only in this table (checked 2026-12-29)."
+  },
+  "https://www.fsai.ie/getmedia/0d4648d0-751b-45bb-9b43-a9c56a0d168e/FOI-Disclosure-Log-2025.pdf": {
+    "extractor": "camelot_lattice",
+    "reason": "pdfplumber splits the header over two rows, so the columns cannot be named (checked 2026-12-29)."
+  },
+  "https://www.coimisineir.ie/userfiles/files/loga_nochta.pdf": {
+    "extractor": "camelot_lattice",
+    "reason": "pdfplumber reads descriptions with a space between every letter (checked 2026-12-29)."
+  },
+  "https://www.alab.ie/media/FOI%20Disclosure_Log%202022.pdf": {
+    "extractor": "pymupdf",
+    "reason": "camelot reads words broken apart in the descriptions (checked 2026-12-29)."
+  },
+  "https://water.widen.net/content/sukdsf8cme/pdf/FOI-Log-Q1_2025.pdf?u=d1puln": {
+    "extractor": "camelot_stream",
+    "positions": [
+      100,
+      280,
+      343,
+      403
+    ],
+    "reason": "camelot_stream runs the reference into the description and the date into the outcome without the column boundaries (checked 2026-12-29)."
+  },
+  "https://water.widen.net/content/h1cbwudsxq/pdf/FOI-Log-Q3_2025.pdf?u=d1puln": {
+    "extractor": "camelot_stream",
+    "positions": [
+      103,
+      323,
+      395,
+      455
+    ],
+    "reason": "camelot_stream runs the reference into the description and the date into the outcome without the column boundaries (checked 2026-12-29)."
+  },
+  "https://water.widen.net/content/tnu7l1ei0q/pdf/FOI-Log-Q2_2025-1.pdf?u=d1puln": {
+    "extractor": "camelot_stream",
+    "positions": [
+      122,
+      286,
+      365,
+      426
+    ],
+    "reason": "camelot_stream runs columns together without the column boundaries (checked 2026-12-29)."
+  },
+  "https://water.widen.net/content/fmq6vg1udv/pdf/FOI-Log-Q4_2025.pdf?u=d1puln": {
+    "extractor": "camelot_stream",
+    "positions": [
+      122,
+      273,
+      343,
+      403
+    ],
+    "reason": "camelot_stream runs columns together without the column boundaries (checked 2026-12-29)."
+  },
+  "https://publicjobs.ie/documents/foi/FOI Disclosure Log 2024.pdf": {
+    "extractor": "camelot_lattice",
+    "reason": "PyMuPDF spreads each column over three and pdfplumber drops request CS92/08/2024 (checked 2026-12-29)."
+  },
+  "https://publicjobs.ie/documents/foi/FOI Disclosure Log 2023.pdf": {
+    "extractor": "pdfplumber",
+    "reason": "PyMuPDF spreads each column over two or three (checked 2026-12-29)."
+  },
+  "https://www.fsai.ie/getmedia/e49ceb1c-75ff-48fb-a7bb-f1c50d76ba3a/FOI-Disclosure-Log-2023.pdf": {
+    "extractor": "pymupdf",
+    "reason": "camelot reads the outcome into the due date cell (checked 2026-12-29)."
+  },
+  "https://www.nationalgallery.ie/sites/default/files/2026-09/Freedom-of-Information-Act-2014-Publication-Scheme-2026.pdf": {"extractor": "labelled_blocks", "labels": ["Reference", "Date of Request", "Category of Requester", "Decision", "Date of Release", "Description of Request (Categories of Records Sought)"], "pages": [16, 55], "end": "B Reports", "footer": "Updated June 2026", "reason": "The log is Tab 6 of the publication scheme (pages 16 to 55), one block of labelled lines per request; nothing outside it is read (checked 2026-12-29)."},
+  "https://assets.gov.ie/static/documents/foi-decisions-q1-2017.pdf": {"extractor": "shaded_rows", "headers": ["Case ID", "Requestor Type", "Request", "FOI Result"], "reference": "\\d\\d-\\d{3,4}", "reason": "Rows are marked only by cell shading; other extractors read each wrapped line as a row."},
+  "https://assets.gov.ie/static/documents/foi-decisions-q2-2017.pdf": {"extractor": "shaded_rows", "headers": ["Case ID", "Requestor Type", "Request", "FOI Result"], "reference": "\\d\\d-\\d{3,4}", "reason": "Rows are marked only by cell shading; other extractors read each wrapped line as a row."},
+  "https://assets.gov.ie/static/documents/foi-decisions-q3-2017.pdf": {"extractor": "shaded_rows", "headers": ["Case ID", "Requestor Type", "Request", "FOI Result"], "reference": "\\d\\d-\\d{3,4}", "reason": "Rows are marked only by cell shading; other extractors read each wrapped line as a row."},
+  "https://assets.gov.ie/static/documents/foi-decisions-q4-2017-14fed6f5-46bf-4000-88ae-d4a9fc59c8c3.pdf": {"extractor": "shaded_rows", "headers": ["Case ID", "Requestor Type", "Request", "FOI Result"], "reference": "\\d\\d-\\d{3,4}", "reason": "Rows are marked only by cell shading; other extractors read each wrapped line as a row."},
+  "https://assets.gov.ie/static/documents/foi-disclosure-log-q1-2018.pdf": {"extractor": "shaded_rows", "headers": ["Case ID", "Requestor Type", "Request", "FOI Result"], "reference": "\\d\\d-\\d{3,4}", "reason": "Rows are marked only by cell shading; other extractors read each wrapped line as a row."},
+  "https://assets.gov.ie/static/documents/foi-decisions-q2-2018.pdf": {"extractor": "shaded_rows", "headers": ["Case ID", "Requestor Type", "Request", "FOI Decision"], "reference": "\\d\\d-\\d{3,4}", "reason": "Rows are marked only by cell shading; other extractors read each wrapped line as a row."},
+  "https://assets.gov.ie/static/documents/foi-decisions-q3-2018.pdf": {"extractor": "shaded_rows", "headers": ["Case ID", "Requestor Type", "Request", "FOI Decision"], "reference": "\\d\\d-\\d{3,4}", "reason": "Rows are marked only by cell shading; other extractors read each wrapped line as a row."},
+  "https://assets.gov.ie/static/documents/foi-disclosure-log-q4-2018-7368184f-90b2-4a2f-a5b3-42dc897f127a.pdf": {"extractor": "shaded_rows", "headers": ["Case ID", "Requestor Type", "Request", "FOI Decision"], "reference": "\\d\\d-\\d{3,4}", "reason": "Rows are marked only by cell shading; other extractors read each wrapped line as a row."},
+  "https://assets.gov.ie/static/documents/foi-disclosure-log-q1-2019-5250a426-83f9-449e-a239-75cb376b5c62.pdf": {"extractor": "shaded_rows", "headers": ["Case ID", "Requestor Type", "Request", "FOI Decision"], "reference": "\\d\\d-\\d{3,4}", "reason": "Rows are marked only by cell shading; other extractors read each wrapped line as a row."},
+  "https://assets.gov.ie/static/documents/foi-disclosure-log-q2-2019-0fa5de04-35cd-47de-a538-29b1106bd74a.pdf": {"extractor": "shaded_rows", "headers": ["Case ID", "Requestor Type", "Request", "FOI Decision"], "reference": "\\d\\d-\\d{3,4}", "reason": "Rows are marked only by cell shading; other extractors read each wrapped line as a row."},
+  "https://assets.gov.ie/static/documents/foi-disclosure-log-q3-2019-0a4599d0-4401-4c5b-b86d-1cfcb4e699ed.pdf": {"extractor": "shaded_rows", "headers": ["Case ID", "Requestor Type", "Request", "FOI Decision"], "reference": "\\d\\d-\\d{3,4}", "reason": "Rows are marked only by cell shading; other extractors read each wrapped line as a row."},
+  "https://assets.gov.ie/static/documents/foi-disclosure-log-q4-2019-17235dab-e5cf-4ff5-8bfa-39d5db454b44.pdf": {"extractor": "shaded_rows", "headers": ["Case ID", "Requestor Type", "Request", "FOI Decision"], "reference": "\\d\\d-\\d{3,4}", "reason": "Rows are marked only by cell shading; other extractors read each wrapped line as a row."},
+  "https://assets.gov.ie/static/documents/foi-disclosure-log-q1-2020-e112e839-f68c-417d-9afb-383343a85a0e.pdf": {"extractor": "shaded_rows", "headers": ["Case ID", "Requestor Type", "Request", "FOI Decision"], "reference": "\\d\\d-\\d{3,4}", "reason": "Rows are marked only by cell shading; other extractors read each wrapped line as a row."},
+  "https://assets.gov.ie/static/documents/foi-disclosure-log-q2-2020-de713729-430b-41c9-872c-b7546e82590b.pdf": {"extractor": "shaded_rows", "headers": ["Case ID", "Requestor Type", "Request", "FOI Decision"], "reference": "\\d\\d-\\d{3,4}", "reason": "Rows are marked only by cell shading; other extractors read each wrapped line as a row."},
+  "https://assets.gov.ie/static/documents/foi-disclosure-log-q3-2020-12087c67-28e3-4c82-aa09-76a5d26a5235.pdf": {"extractor": "shaded_rows", "headers": ["Case ID", "Requestor Type", "Request", "FOI Decision"], "reference": "\\d\\d-\\d{3,4}", "reason": "Rows are marked only by cell shading; other extractors read each wrapped line as a row."},
+  "https://assets.gov.ie/static/documents/foi-disclosure-log-q4-2020.pdf": {"extractor": "shaded_rows", "headers": ["Case ID", "Requestor Type", "Request", "FOI Decision"], "reference": "\\d\\d-\\d{3,4}", "reason": "Rows are marked only by cell shading; other extractors read each wrapped line as a row."},
+  "https://assets.gov.ie/static/documents/foi-disclosure-log-2021-q1-0f9b046f-613a-4aae-836b-1eeb69e4d1a8.pdf": {"extractor": "shaded_rows", "headers": ["Case ID", "Requestor Type", "Request", "FOI Decision"], "reference": "\\d\\d-\\d{3,4}", "reason": "Rows are marked only by cell shading; other extractors read each wrapped line as a row."},
+  "https://assets.gov.ie/static/documents/foi-disclosure-log-2021-q2-070071c3-f436-4a05-a953-b8ad293e1245.pdf": {"extractor": "shaded_rows", "headers": ["Case ID", "Requestor Type", "Request", "FOI Decision"], "reference": "\\d\\d-\\d{3,4}", "reason": "Rows are marked only by cell shading; other extractors read each wrapped line as a row."},
+  "https://assets.gov.ie/static/documents/foi-disclosure-log-q3-2021-9c16fa79-98e9-4c8d-9238-f6687cad40b3.pdf": {"extractor": "shaded_rows", "headers": ["Case ID", "Requestor Type", "Request", "FOI Decision"], "reference": "\\d\\d-\\d{3,4}", "reason": "Rows are marked only by cell shading; other extractors read each wrapped line as a row."},
+  "https://assets.gov.ie/static/documents/foi-disclosure-log-q4-2021-d7864d56-51c8-41bd-9652-574c6436f863.pdf": {"extractor": "shaded_rows", "headers": ["Case ID", "Requestor Type", "Request", "FOI Decision"], "reference": "\\d\\d-\\d{3,4}", "reason": "Rows are marked only by cell shading; other extractors read each wrapped line as a row."},
+  "https://assets.gov.ie/static/documents/foi-disclosure-log-q1-2022-564d115c-6d2c-4813-ae19-1964b5a38ac8.pdf": {"extractor": "shaded_rows", "headers": ["Case ID", "Requestor Type", "Request", "FOI Decision"], "reference": "\\d\\d-\\d{3,4}", "reason": "Rows are marked only by cell shading; other extractors read each wrapped line as a row."},
+  "https://assets.gov.ie/static/documents/foi-disclosure-log-q2-2022-245d0f3c-62bf-4c3c-844e-e3d180c811b3.pdf": {"extractor": "shaded_rows", "headers": ["Case ID", "Requestor Type", "Request", "FOI Decision"], "reference": "\\d\\d-\\d{3,4}", "reason": "Rows are marked only by cell shading; other extractors read each wrapped line as a row."},
+  "https://assets.gov.ie/static/documents/a244ccfb/2026Q1_DisclosureLog.pdf": {"extractor": "header_position", "headers": ["Request Assignment ID", "Date Received", "Category", "Request Type", "Decision Date", "Decision Made", "Summary"], "positions": [89, 225, 330, 467, 548, 634, 743], "titles": ["- Disclosure Log Report", "Last Updated: 25/08/2026 23:26:40"], "reason": "The table finders put the first line of a description into the decision cell when the decision is one long line (checked 2026-12-30)."},
+  "https://assets.gov.ie/static/documents/9e285455/2026Q2_DisclosureLog.pdf": {"extractor": "header_position", "headers": ["Request Assignment ID", "Date Received", "Category", "Request Type", "Decision Date", "Decision Made", "Summary"], "positions": [89, 225, 330, 467, 548, 634, 743], "titles": ["- Disclosure Log Report", "Last Updated: 25/08/2026 23:26:40"], "reason": "The table finders put the first line of a description into the decision cell when the decision is one long line (checked 2026-12-30)."}
 }

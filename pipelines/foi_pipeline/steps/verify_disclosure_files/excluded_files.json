@@ -93,5 +93,95 @@
     "reason": "St James Hospital FOI deceased patient records request form; blank application form.",
     "class": "not_foi_log",
     "date": "2026-11-17"
+  },
+  "https://a.storyblok.com/f/70398/x/28a090a6fa/fees-and-charges.docx": {
+    "reason": "SOLAS page on FOI fees; no request table.",
+    "class": "not_foi_log",
+    "date": "2026-12-29"
+  },
+  "https://a.storyblok.com/f/70398/x/1167d82f84/information-on-the-environment-aie.docx": {
+    "reason": "SOLAS guide to Access to Information on the Environment requests; no request table.",
+    "class": "not_foi_log",
+    "date": "2026-12-29"
+  },
+  "https://a.storyblok.com/f/70398/x/7e9cb43a26/purchasing-conditions.docx": {
+    "reason": "SOLAS purchasing conditions of contract; no request table.",
+    "class": "not_foi_log",
+    "date": "2026-12-29"
+  },
+  "https://www.workplacerelations.ie/media/txpb4jho/access_to_information_on_the_environment-2020.pdf": {
+    "reason": "Workplace Relations Commission guide to Access to Information on the Environment requests; no request table.",
+    "class": "not_foi_log",
+    "date": "2026-12-29"
+  },
+  "https://westerncare.com/wp-content/uploads/2020/07/RMD-1.docx": {
+    "reason": "Western Care form for a service user to view their own file; blank form, no request table.",
+    "class": "not_foi_log",
+    "date": "2026-12-29"
+  },
+  "https://www.coimisineir.ie/userfiles/files/Sceim_Foilseachain_Oifig_an_CT(4)_eng-IE.pdf": {
+    "reason": "An Coimisinéir Teanga's publication scheme; no request table.",
+    "class": "not_foi_log",
+    "date": "2026-12-29"
+  },
+  "http://www.legislation.gov.uk/ukpga/2000/36/part/II/data.pdf": {
+    "reason": "UK legislation, found on a UK site wrongly recorded as the Coombe Hospital page.",
+    "class": "not_foi_log",
+    "date": "2026-12-29"
+  },
+  "http://www.legislation.gov.uk/ukpga/2000/36/data.pdf": {
+    "reason": "UK legislation, found on a UK site wrongly recorded as the Coombe Hospital page.",
+    "class": "not_foi_log",
+    "date": "2026-12-29"
+  },
+  "http://www.legislation.gov.uk/uksi/2004/3391/made/data.pdf": {
+    "reason": "UK legislation, found on a UK site wrongly recorded as the Coombe Hospital page.",
+    "class": "not_foi_log",
+    "date": "2026-12-29"
+  },
+  "http://www.legislation.gov.uk/ukpga/2000/36/pdfs/ukpga_20000036_en.pdf": {
+    "reason": "UK legislation, found on a UK site wrongly recorded as the Coombe Hospital page.",
+    "class": "not_foi_log",
+    "date": "2026-12-29"
+  },
+  "http://www.legislation.gov.uk/uksi/2004/3391/pdfs/uksi_20043391_en.pdf": {
+    "reason": "UK legislation, found on a UK site wrongly recorded as the Coombe Hospital page.",
+    "class": "not_foi_log",
+    "date": "2026-12-29"
+  },
+  "http://www.legislation.gov.uk/uksi/2004/3391/part/3/made/data.pdf": {
+    "reason": "UK legislation, found on a UK site wrongly recorded as the Coombe Hospital page.",
+    "class": "not_foi_log",
+    "date": "2026-12-29"
+  },
+  "https://www.legislation.gov.uk/ukpga/2000/36/contents/data.pdf": {
+    "reason": "UK legislation, found on a UK site wrongly recorded as the Coombe Hospital page.",
+    "class": "not_foi_log",
+    "date": "2026-12-29"
+  },
+  "https://www.legislation.gov.uk/ukpga/2000/36/data.pdf": {
+    "reason": "UK legislation, found on a UK site wrongly recorded as the Coombe Hospital page.",
+    "class": "not_foi_log",
+    "date": "2026-12-29"
+  },
+  "https://www.legislation.gov.uk/uksi/2004/3391/contents/made/data.pdf": {
+    "reason": "UK legislation, found on a UK site wrongly recorded as the Coombe Hospital page.",
+    "class": "not_foi_log",
+    "date": "2026-12-29"
+  },
+  "https://www.legislation.gov.uk/uksi/2004/3391/made/data.pdf": {
+    "reason": "UK legislation, found on a UK site wrongly recorded as the Coombe Hospital page.",
+    "class": "not_foi_log",
+    "date": "2026-12-29"
+  },
+  "https://www.legislation.gov.uk/ukpga/2000/36/pdfs/ukpga_20000036_en.pdf": {
+    "reason": "UK legislation, found on a UK site wrongly recorded as the Coombe Hospital page.",
+    "class": "not_foi_log",
+    "date": "2026-12-29"
+  },
+  "https://www.legislation.gov.uk/uksi/2004/3391/pdfs/uksi_20043391_en.pdf": {
+    "reason": "UK legislation, found on a UK site wrongly recorded as the Coombe Hospital page.",
+    "class": "not_foi_log",
+    "date": "2026-12-29"
   }
 }

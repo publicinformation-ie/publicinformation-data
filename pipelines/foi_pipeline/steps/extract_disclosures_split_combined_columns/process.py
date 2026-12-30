@@ -8,6 +8,7 @@ This step splits such columns before extract_disclosures_normalize_rows runs, so
 the description is not destroyed by date normalisation.
 """
 import argparse
+import datetime
 import re
 import sys
 from pathlib import Path
@@ -66,7 +67,17 @@ _JOINED_COLUMNS = {
     "reference and requester type": (
         re.compile(r'(FOI[ -]\d{3})\s+(\S.*)', re.DOTALL),
         (_REFID_HEADER, "Requester Type")),
+    # The outcome, then usually the date it was sent: "Full disclosure, 20/11/2024".
+    # Every cell matches, so a row with no date keeps its outcome.
+    "decision & response date": (
+        re.compile(r'(.*?)(?:,\s*(?:informed\s+)?(\d{1,2}/\d{1,2}/\d{4}))?\s*,?', re.DOTALL),
+        ("Decision", "Decision Date")),
     # Printed as two headings but extracted as one column.
+    # "Refused 10/04/2018. No Records Exist." Every cell matches; a note after the date
+    # is not one of the fields.
+    "decision & date": (
+        re.compile(r'(.*?)(?:\s+(?:on\s+)?(\d{1,2}/\d{1,2}/\d{2,4})\b.*|\.?\s*)', re.DOTALL),
+        ("Decision", "Decision Date")),
     "decisiondate category": (
         re.compile(r'(\d{2}/\d{2}/\d{4})\s+(\S.*)'),
         ("Decision Date", "Requester Type")),
@@ -187,6 +198,32 @@ def split_joined_columns(item: dict) -> tuple:
     return item, errors
 
 
+# Logs that print their dates as six digits, DDMMYY ("290123" under "Date Request
+# Received"), which would otherwise be taken for reference numbers.
+_MU = "https://www.maynoothuniversity.ie/sites/default/files/assets/document/FOI%20Disclosure%20Log%20"
+DDMMYY_DATE_LOGS = frozenset({_MU + "2021.pdf", _MU + "ANONYMISED%20311224_0.pdf"})
+
+
+def _read_ddmmyy(value):
+    """'290123' -> '2023-01-29'; anything that is not a real six-digit date is kept."""
+    m = re.fullmatch(r"(\d\d)(\d\d)(\d\d)", str(value or "").strip())
+    if not m:
+        return value
+    try:
+        return datetime.date(2000 + int(m[3]), int(m[2]), int(m[1])).isoformat()
+    except ValueError:
+        return value
+
+
+def read_ddmmyy_dates(item: dict) -> dict:
+    rows, idx = item["rows"], item["header_row_idx"]
+    columns = [i for i, h in enumerate(rows[idx])
+               if h and canonicalize_header(str(h)) in _DATE_CANONICALS]
+    new_rows = [[_read_ddmmyy(c) if i in columns and n > idx else c for i, c in enumerate(row)]
+                if row else row for n, row in enumerate(rows)]
+    return {**item, "rows": new_rows}
+
+
 def split_file(item: dict) -> tuple:
     """Split combined date+description columns in one file record.
 
@@ -199,6 +236,10 @@ def split_file(item: dict) -> tuple:
         return item, []
     if item.get("file_type") == "html":
         return item, []  # each HTML cell sits under the column the page gave it
+
+    if item.get("file_url") in DDMMYY_DATE_LOGS:
+        item = read_ddmmyy_dates(item)
+        rows = item["rows"]
 
     original = item
     item, errors = split_joined_columns(item)
@@ -242,11 +283,12 @@ def split_file(item: dict) -> tuple:
     refid_indices = [
         i for i, h in enumerate(header_row)
         if h and canonicalize_header(str(h)) in _DATE_CANONICALS
+        and item.get("file_url") not in DDMMYY_DATE_LOGS
         and _column_has_embedded_refids(new_rows, i, header_row_idx)
     ]
 
     if not combined_indices and not refid_indices:
-        return item, []
+        return item, []  # the input, or the copy whose DDMMYY dates were read
 
     for col_idx in reversed(refid_indices):
         # Insert new FOI Reference Number header after the date column

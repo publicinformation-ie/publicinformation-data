@@ -70,6 +70,8 @@ A column headed only "Date" is renamed from its neighbours: it is the date recei
 | `exclude` | The file is not a disclosure log | Drops the file and logs `ExcludedFile` |
 | `keep_ids` | Rows were recovered from the header | Keeps the ids of requests already published |
 
+`fragment_rows` (with `replace`) is the number of rows under the header that are the rest of a header printed over several lines; they are dropped. A row holding a digit is never dropped: the override is then not applied.
+
 `recovered_rows` is the number of rows gained above the first published row. It keeps published ids stable: recovered rows get new ids. List every column in `headers`, using `""` for columns to ignore. Check the column order against the source file first.
 
 ## Running This Step

@@ -88,8 +88,8 @@ def test_build_record_html_log_page():
 
 
 def test_build_record_file_type_outside_schema_enum_raises():
-    with pytest.raises(ValueError, match="file_type 'docx'"):
-        build_record(_file_record("docx"), {1104: "central-bank-of-ireland"})
+    with pytest.raises(ValueError, match="file_type 'pptx'"):
+        build_record(_file_record("pptx"), {1104: "central-bank-of-ireland"})
 
 
 SAMPLE_RECORDS = [

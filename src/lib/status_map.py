@@ -173,6 +173,11 @@ _EXACT_CODES: dict[str, str] = {
 }
 
 
+# Synonyms that count only when they are the whole cell. Inside other text they describe
+# the request or cite an exemption ('37(1) – Personal Information', 'non-personal').
+_WHOLE_CELL_ONLY = ('Personal', '37(1)')
+
+
 def _normalize_status(status: str) -> str:
     """Normalize a status string for matching."""
     return normalize_header(re.sub(r'[-\u2010-\u2015]', ' ', status))
@@ -191,7 +196,17 @@ for canonical, synonyms in _STATUS_SYNONYMS.items():
 _OUTCOME = r'(?:grant|refus|releas|approv)'
 # 'part' beside an outcome, or 'granted in part'. Not 'Refused Schedule 1, Part 1(q)'.
 _PARTIAL_RE = re.compile(
-    rf'^p\W*grant|\bp ?art(?:ly|ial|ially)?\W*{_OUTCOME}|\b{_OUTCOME}\w*\W+(?:in part|partly|partially|partial|part)\b(?!\W*\d)')
+    rf'^p\W*grant|\bp ?art(?:ly|ial|ially)?\W*(?:access\W*)?{_OUTCOME}|\b{_OUTCOME}\w*\W+(?:in part|partly|partially|partial|part)\b(?!\W*\d)')
+
+
+# Words beside a grant that say part of the request was not given
+_PART_WITHHELD_RE = re.compile(
+    r'\bnot the entirety\b|\bpart \d.*?\b(?:section \d|referral\b)|\bparts\b.*?\bsections \d'
+    r'|\bother records? requested not available\b|\baccess denied\b|\brecords for .*?\bnot retained\b'
+    r'|\bno records exist for \w+ part\b|\breleased all except\b|\bwhere records did not exist\b|^withheld\b'
+    r'|\bfee estimate\b', re.DOTALL)
+# '(i) Released (ii) Refused': numbered parts with two outcomes
+_PARTS_RELEASED_REFUSED_RE = re.compile(r'\(i+\) released\b.*\brefus', re.DOTALL)
 
 
 # Withdrawn as an FOI request but still answered: the maintainer ruled that every
@@ -242,6 +257,8 @@ def _canonicalize_status_once(status: str | None) -> Optional[str]:
     all_synonyms = []
     for canonical, synonyms in _STATUS_SYNONYMS.items():
         for synonym in synonyms:
+            if synonym in _WHOLE_CELL_ONLY or synonym == 'PERSONAL':
+                continue
             norm_syn = _normalize_status(synonym)
             all_synonyms.append((len(norm_syn), canonical, norm_syn))
 
@@ -250,9 +267,6 @@ def _canonicalize_status_once(status: str | None) -> Optional[str]:
     for _, canonical, norm_syn in all_synonyms:
         pattern = r'\b' + re.escape(norm_syn) + r'\b'
         if re.search(pattern, norm):
-            # 'Refusal - non personal' is a refusal; the label is not the outcome
-            if canonical == 'Personal' and re.search(_OUTCOME, norm):
-                continue
             has_partial = _PARTIAL_RE.search(norm)
             # Two different outcomes in one cell ('Refused (a) Granted (b)', 'Part Grant /
             # Part Transferred'): not ours to choose, so leave it for a reviewer.
@@ -261,7 +275,12 @@ def _canonicalize_status_once(status: str | None) -> Optional[str]:
             if canonical in ('Withdrawn', 'Transferred', 'Handled outside of FOI') \
                     and has_partial and 'grant' in has_partial[0]:
                 return None
-            if canonical == 'Granted' and re.search(r'\bnot granted\b', norm):
+            if canonical == 'Granted' and not has_partial and _PART_WITHHELD_RE.search(norm):
+                return None
+            if canonical in ('Granted', 'Refused') and _PARTS_RELEASED_REFUSED_RE.search(norm):
+                return None
+            if canonical == 'Granted' and not has_partial \
+                    and re.search(r'\bnot (?:granted|released)\b', norm):
                 return 'Refused'
             # 'Refused section 15 - records already released' explains a refusal
             if canonical == 'Granted' and not has_partial and norm.startswith('refus'):

@@ -451,6 +451,34 @@ uv run python scripts/find_html_logs.py --saved pipelines/foi_pipeline/steps/fin
 
 Each line of the report is one page with a log table (`tables`, and `rows` read from them; a page that would be held shows 0 rows). Check a page by hand before adding its body to the list.
 
+## check_foi_coverage.py
+
+Is there an FOI disclosure log for a year that we have not processed? A body is only `nothing_new` on positive evidence. It reads each body's disclosure page live (plain GETs, about 10 at a time, one retry, no paid calls) and compares it with the committed step outputs and per-body rows. It writes only into `--out`: `ledger.json` and `ledger.md`.
+
+```bash
+uv run python scripts/check_foi_coverage.py --year 2026 --out /path/to/new/folder
+uv run python scripts/check_foi_coverage.py --out DIR --public-body 1555 --public-body 1438
+uv run python scripts/check_foi_coverage.py --out DIR --claims claims.json
+```
+
+| State | Meaning |
+|---|---|
+| `published` | Page read, every link known, and a log or row from the year is held. |
+| `nothing_new` | Page read, every link known, it links a log we hold rows for, and no log or row is from the year. |
+| `no_log_online_unquoted` | A `no_log_online` claim with no quote (the site has nothing to quote), whose `evidence_url` loads and which has a note. A done state. |
+| `unprocessed` | A link, HTML row or table we have not processed, or a likely log in a format we do not read. |
+| `failed_files` | A known log that may hold the year has no published rows. Listed under `failed_files`; files named only for earlier years are listed under `older_failed` and do not decide the state. |
+| `unreadable` / `no_page` | Bot challenge, error or empty page / no disclosure page known. |
+| `unconfirmed` | Read, but not enough to say: no file links, none of our logs linked, or the newest log may be updated in place. |
+
+A file with `nil_log` in the `assess_table_structure` output states there were no requests: it is read, and is a log for its period. A file without rows can fail a body only if its name or link text looks like a log, or it is in `find_disclosure_files/override.json`. Everything else is listed apart in `ledger.json` and does not set the state: `other_files_without_rows`, `download_failed` (HTTP 404 in the verify errors), `other_new_links` (diaries, payments, procurement and the like) and `aie_links` (AIE logs, which are not FOI logs). A format we do not read is ignored when a file we did read covers the same period.
+
+A file whose rows were all removed as duplicates is not a failure. That needs the gitignored `extract_disclosures_canonicalize_rows/output.json`; without it such files count as failed, and `reason` says so.
+
+`--claims` takes a JSON file (or a folder of them), a list of `{"public_body_id", "finding", "evidence_url", "evidence_quote", "files": [{"file_url"}], "newest_period"}`, with `finding` one of `log_found`, `nothing_new`, `no_log_online`, `blocked`, `unsure`. It is repeatable and a later claim for a body wins. A `no_log_online` claim may omit the quote if it has `notes`. Each quote must be on its page and each file must download and not be HTML. A verified `nothing_new` or `no_log_online` gives that state; a `log_found` file we do not hold makes the body `unprocessed`; a failed, `blocked` or `unsure` claim gives `needs_user`. No claim changes `unprocessed` or `failed_files`.
+
+Exit 0 when every body checked is `published`, `nothing_new`, `no_log_online` or `no_log_online_unquoted`; 1 otherwise; 2 on bad input.
+
 ## capture_department_units.py, transform_department_units.py, report_department_units.py
 
 The `department-units` dataset. `capture_department_units.py departments|roles --retrieved DATE`

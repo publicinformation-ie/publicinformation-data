@@ -12,18 +12,43 @@ header its records are published from.
 """
 import argparse
 import json
+import re
 import sys
 from dataclasses import asdict
 from pathlib import Path
 
 from lib.cli_utils import add_common_args, filter_by_public_body
-from lib.column_map import canonicalize_header
+from lib.column_map import canonicalize_header, canonicalize_headers
 from lib.file_utils import IncrementalWriter, append_errors, read_json, write_json, write_status
 from lib.value_kinds import ROLE_KIND
 from lib.table_structure import DEFAULT_THRESHOLDS, StructureScore, failed_checks, passes, score_table, unswap_cells
+from lib.table_utils import detect_header_row
 
 STEP_NAME = "assess_table_structure"
 ERROR_MESSAGE = "no extractor produced a structurally reliable table"
+# The whole of a cell that says the period had no requests.
+_NIL_STATEMENT_RE = re.compile(
+    r"(?:there (?:were|was) )?no (?:non[-\u2010\u2011 ]personal )?(?:freedom of information|foi) requests?"
+    r"(?: (?:were )?received)?(?: (?:this (?:quarter|period|year|month)|during \d{4}))?\.?",
+    re.IGNORECASE)
+_NIL_CELLS = frozenset({"n/a", "nil", "none"})
+
+
+def is_nil_log(record) -> bool:
+    """True when the one-page table holds a header and, below it, only a
+    statement that there were no requests or cells filled with N/A."""
+    if record.get("sheet_name") != "page 1":
+        return False
+    rows = [[" ".join(str(c).split()) for c in row if c is not None and str(c).strip()]
+            for row in record["rows"]]
+    header = detect_header_row(record["rows"])
+    if sum(map(bool, canonicalize_headers(rows[header]).values())) < 2 or any(len(r) > 1 for r in rows[:header]):
+        return False
+    body = [r for r in rows[header + 1:] if r]
+    return bool(body) and all(
+        _NIL_STATEMENT_RE.fullmatch(r[0]) if len(r) == 1
+        else all(c.lower() in _NIL_CELLS for c in r)
+        for r in body)
 
 
 def _load_override_role_maps(step_dir) -> dict[str, dict[int, str]]:
@@ -124,9 +149,12 @@ def process(input_data, writer, step_dir=None, verbose=False):
         out = {**item, "rows": rows, "table_structure": asdict(score)}
         if swapped:
             out["swapped_decision_rows"] = swapped
-        if item.get("file_type") == "pdf" and not passes(score, DEFAULT_THRESHOLDS):
+        # A hand-entered table that a small-sample measure gets wrong says so itself
+        checked = item.get("overridden") and item.get("structure_checked_by_hand")
+        if item.get("file_type") == "pdf" and not checked \
+                and not passes(score, DEFAULT_THRESHOLDS):
             out["rows"] = []
-            out["table_structure_unreliable"] = True
+            out["nil_log" if is_nil_log(item) else "table_structure_unreliable"] = True
         writer.append([out])
         if verbose:
             print(".", end="", flush=True)

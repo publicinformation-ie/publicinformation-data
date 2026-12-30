@@ -13,6 +13,7 @@ each row an identity that does not depend on where it sits on the page. Redact
 names *between* the two calls, so an id cannot be used to test a guessed name.
 """
 
+import copy
 import hashlib
 import json
 import re
@@ -61,10 +62,15 @@ class HtmlLogConfigError(ValueError):
 
 _EXTRACT_REQUIRED = ("page_url", "identity")
 _EXTRACT_OPTIONAL = ("columns", "year_page_pattern", "requester_keep", "row_aliases",
-                     "removed_rows", "retired_pages", "linked_files", "decisions", "redactions")
+                     "removed_rows", "retired_pages", "linked_files", "decisions", "redactions",
+                     "layout", "page_pattern", "index_pattern", "reference_from", "continuation_rows",
+                     "headerless_columns", "exclude_rows", "repeat_rows")
+_REPEAT_KEYS = {"page_url", "row_key", "reason"}
 _REDACTION_KEYS = {"page_url", "row_key", "text_sha256", "spans", "reason"}
 _IDENTITIES = ("reference", "content")
 _LINKED_FILES = ("hold", "extract")
+_LAYOUTS = ("disclosure-cards",)
+_MAX_PAGES = 100
 
 
 def normalise_decision(value: str) -> str:
@@ -107,6 +113,37 @@ def _redaction_problem(redactions) -> str | None:
     return None
 
 
+def _strings(value) -> bool:
+    return isinstance(value, list) and bool(value) and all(isinstance(v, str) for v in value)
+
+
+def _source_rules_problem(entry) -> str | None:
+    """Shape of the settings that read rows from other cells."""
+    for key in ("reference_from", "exclude_rows"):
+        rule = entry.get(key)
+        if rule is None:
+            continue
+        if not isinstance(rule, dict) or set(rule) != {"headings", "pattern"} \
+                or not _strings(rule["headings"]) or not isinstance(rule["pattern"], str):
+            return f"{key} must have headings (a list) and pattern"
+        try:
+            re.compile(rule["pattern"])
+        except re.error as error:
+            return f"{key} is not a valid pattern: {error}"
+    if not isinstance(entry.get("continuation_rows", False), bool):
+        return "continuation_rows must be true or false"
+    if "headerless_columns" in entry and not _strings(entry["headerless_columns"]):
+        return "headerless_columns must be a list of headings"
+    repeats = entry.get("repeat_rows", [])
+    if not isinstance(repeats, list) or not all(
+            isinstance(r, dict) and set(r) == _REPEAT_KEYS
+            and all(isinstance(v, str) and v.strip() for v in r.values()) for r in repeats):
+        return f"repeat_rows entries must have exactly {', '.join(sorted(_REPEAT_KEYS))}"
+    if "index_pattern" in entry and "year_page_pattern" not in entry:
+        return "index_pattern needs year_page_pattern"
+    return None
+
+
 def _entry_problem(entry) -> str | None:
     if not isinstance(entry, dict):
         return "entry must be an object"
@@ -146,13 +183,18 @@ def _entry_problem(entry) -> str | None:
     if not isinstance(aliases, dict) or not all(isinstance(v, str) for v in aliases.values()):
         return "row_aliases must map a new key to an old key"
     problem = _decisions_problem(entry.get("decisions", {})) \
-        or _redaction_problem(entry.get("redactions", []))
+        or _redaction_problem(entry.get("redactions", [])) or _source_rules_problem(entry)
     if problem:
         return problem
-    try:
-        re.compile(entry.get("year_page_pattern", ""))
-    except (re.error, TypeError) as error:
-        return f"year_page_pattern is not a valid pattern: {error}"
+    if "layout" in entry and entry["layout"] not in _LAYOUTS:
+        return f"layout must be one of {', '.join(_LAYOUTS)}"
+    if "page_pattern" in entry and "year_page_pattern" in entry:
+        return "page_pattern and year_page_pattern cannot both be set"
+    for key in ("year_page_pattern", "page_pattern", "index_pattern"):
+        try:
+            re.compile(entry.get(key, ""))
+        except (re.error, TypeError) as error:
+            return f"{key} is not a valid pattern: {error}"
     return None
 
 
@@ -214,9 +256,13 @@ def normalise_page_url(url: str, page_url: str) -> str:
     return parsed.geturl()
 
 
-def linked_log_pages(html: str, entry: Mapping) -> list[tuple[str, str]]:
-    """(url, link text) of the start page's links that match ``year_page_pattern``."""
-    pattern = entry.get("year_page_pattern")
+def linked_log_pages(html: str, entry: Mapping, key: str = "year_page_pattern",
+                     base_url: str | None = None) -> list[tuple[str, str]]:
+    """(url, link text) of the page's links that match the entry's ``key`` pattern.
+
+    ``base_url`` is the page holding the links, when it is not ``page_url``.
+    """
+    pattern = entry.get(key)
     if not pattern:
         return []
     page_url = entry["page_url"]
@@ -224,7 +270,7 @@ def linked_log_pages(html: str, entry: Mapping) -> list[tuple[str, str]]:
     seen = {normalise_page_url(u, page_url) for u in (page_url, *entry.get("retired_pages", []))}
     pages = []
     for link in BeautifulSoup(html, "html.parser").find_all("a", href=True):
-        url = normalise_page_url(str(link["href"]), page_url)
+        url = normalise_page_url(urljoin(base_url or page_url, str(link["href"]).strip()), page_url)
         if url not in seen and urlparse(url).netloc == site and re.search(pattern, url):
             seen.add(url)
             pages.append((url, " ".join(link.get_text(" ").split())))
@@ -261,6 +307,13 @@ class LogPage:
 def read_log_pages(entry: Mapping, fetch, responses: dict | None = None) -> list[LogPage]:
     """The start page and then its year pages, each fetched once.
 
+    With ``page_pattern`` the pages are one paginated list: they are followed
+    from page to page and joined into the start page, because requests move
+    between them. One unreadable page fails the whole list.
+
+    With ``index_pattern`` the start page links to index pages, and those to the
+    year pages. An index page is returned only when it cannot be read.
+
     ``responses`` maps a URL to a response the caller already has. A page that
     cannot be read carries its error; a failed start page gives no year pages.
     """
@@ -275,7 +328,36 @@ def read_log_pages(entry: Mapping, fetch, responses: dict | None = None) -> list
     start = read(normalise_page_url(entry["page_url"], entry["page_url"]), "")
     if start.html is None:
         return [start]
-    return [start, *(read(url, text) for url, text in linked_log_pages(start.html, entry))]
+    if entry.get("index_pattern"):
+        pages, seen = [start], {start.url}
+        for index_url, _ in linked_log_pages(start.html, entry, "index_pattern"):
+            index = read(index_url, "")
+            if index.html is None:
+                pages.append(index)
+                continue
+            for url, text in linked_log_pages(index.html, entry, base_url=index_url):
+                if url not in seen:
+                    seen.add(url)
+                    pages.append(read(url, text))
+        return pages
+    if not entry.get("page_pattern"):
+        return [start, *(read(url, text) for url, text in linked_log_pages(start.html, entry))]
+
+    pages, seen = [start.html], {start.url}
+    queue = linked_log_pages(start.html, entry, "page_pattern")
+    while queue:
+        url, _ = queue.pop(0)
+        if url in seen:
+            continue
+        seen.add(url)
+        if len(seen) > _MAX_PAGES:
+            return [LogPage(start.url, "", error=InvalidPage(f"more than {_MAX_PAGES} pages"))]
+        page = read(url, "")
+        if page.html is None:
+            return [LogPage(start.url, "", error=InvalidPage(f"{url}: {page.error}"))]
+        pages.append(page.html)
+        queue += linked_log_pages(page.html, entry, "page_pattern")
+    return [LogPage(start.url, "", html="\n".join(pages))]
 
 
 def page_cache_path(cache_dir: str | Path, url: str) -> Path:
@@ -371,9 +453,124 @@ def _column_fields(headings: list[str], columns: Mapping[str, str | None]) -> li
     return out
 
 
-def _named_tables(html: str, columns: Mapping):
-    """(number, table, rows, texts from the header, mapped columns, is a log)."""
+class MalformedCards(ValueError):
+    """A card that is not laid out like the others."""
+
+
+def _cards_as_table(soup: BeautifulSoup) -> BeautifulSoup:
+    """A list of ``div.disclosure-wrapper`` cards rewritten as one table.
+
+    Every card must hold exactly a title, labelled values and a labelled text,
+    with the labels of the first card, so that nothing on it is passed over.
+    """
+    out = BeautifulSoup("", "html.parser")
+    table = out.new_tag("table")
+    out.append(table)
+    header: list[str] = []
+
+    def add(cells):
+        row = out.new_tag("tr")
+        table.append(row)
+        for content in cells:
+            cell = out.new_tag("td")
+            if isinstance(content, str):
+                cell.string = content
+            else:
+                for child in content.contents:
+                    cell.append(copy.copy(child))
+            row.append(cell)
+
+    for number, card in enumerate(soup.select("div.disclosure-wrapper"), start=1):
+        def only(parent, *names):
+            children = [c for c in parent.children if isinstance(c, Tag)]
+            loose = any(not isinstance(c, Tag) and str(c).strip() for c in parent.children)
+            if loose or [c.name for c in children] != list(names):
+                raise MalformedCards(f"card {number} is not laid out as expected")
+            return children
+
+        title, body, details = only(card, "div", "div", "details")
+        heading = only(title, "h2")[0]
+        items = [only(item, "strong", "span")
+                 for item in only(body, *["div"] * len(body.find_all(recursive=False)))]
+        summary, text = only(details, "summary", "div")
+        labels = ["Reference Number", *(_text(label) for label, _ in items),
+                  _text(next(iter(summary.find_all("strong")), summary))]
+        if not header:
+            header = labels
+            add(header)
+        elif labels != header:
+            raise MalformedCards(f"card {number} has other labels than the first")
+        add([heading, *(value for _, value in items), text])
+    return out
+
+
+def _heading_index(headings: list[str], rule: Mapping | None) -> list[int]:
+    wanted = {normalize_header(h) for h in (rule or {}).get("headings", [])}
+    return [i for i, heading in enumerate(headings) if normalize_header(heading) in wanted]
+
+
+def _apply_source_rules(texts: list[list[str]], entry: Mapping, number: int) -> tuple[list, list]:
+    """(header and rows, errors) after the entry's rules about rows and cells.
+
+    Rows named by ``exclude_rows`` and rows that only list further documents go.
+    ``reference_from`` then puts the reference found in a column in its place.
+    """
+    headings, errors = texts[0], []
+    exclude, source = entry.get("exclude_rows"), entry.get("reference_from")
+    excluded_in = _heading_index(headings, exclude)
+    referenced = _heading_index(headings, source)[:1]
+    fields = {name: i for i, (name, _, _) in
+              enumerate(_column_fields(headings, entry.get("columns") or {})) if name}
+    requester, decision, text = (fields.get(f) for f in
+                                 ("requester_type", "decision_status", "request_description"))
+
+    def references(row):
+        if not (source and referenced):
+            return set()
+        return {re.sub(r"[\s_-]+", "-", match.group(0)).upper()
+                for match in re.finditer(source["pattern"], row[referenced[0]], re.IGNORECASE)}
+
+    out, excluded, previous = [list(headings)], 0, None
+    for row in texts[1:]:
+        if len(row) != len(headings) or not any(row) \
+                or list(map(normalize_header, row)) == list(map(normalize_header, headings)):
+            out.append(row)
+            continue
+        if entry.get("continuation_rows") and text is not None and not row[text]:
+            if previous and not (requester is not None and row[requester]) \
+                    and (decision is None or row[decision] in ("", previous[decision])) \
+                    and references(row) <= references(previous):
+                continue
+            errors.append(_error("RowWithoutDescription",
+                                 "Row has no description and is not a further document; left out",
+                                 table=number, cells=row))
+            continue
+        previous = row
+        if exclude and any(re.search(exclude["pattern"], row[i]) for i in excluded_in):
+            excluded += 1
+            continue
+        if referenced:
+            found = references(row)
+            if len(found) > 1:
+                errors.append(_error("AmbiguousReference",
+                                     "Row names more than one reference; none used",
+                                     table=number, cells=row))
+            row = list(row)
+            row[referenced[0]] = next(iter(found)) if len(found) == 1 else ""
+        out.append(row)
+    if excluded:
+        errors.append(_error("ExcludedRows", f"{excluded} row(s) left out by exclude_rows", table=number))
+    if referenced:
+        out[0][referenced[0]] = FIELD_LABELS["foi_reference_id"]
+    return out, errors
+
+
+def _named_tables(html: str, entry: Mapping):
+    """(number, table, rows, texts from the header, mapped columns, is a log, errors)."""
     soup = BeautifulSoup(html, "html.parser")
+    if entry.get("layout") == "disclosure-cards":
+        soup = _cards_as_table(soup)
+    columns = entry.get("columns") or {}
     log_tables: list[Tag] = []
     for number, table in enumerate(soup.find_all("table"), start=1):
         if any(parent is log for parent in table.parents for log in log_tables):
@@ -383,18 +580,27 @@ def _named_tables(html: str, columns: Mapping):
         start = next((i for i, row in enumerate(texts) if any(row)), None)
         if start is None:
             continue
-        mapped = _column_fields(texts[start], columns)
+        texts = texts[start:]
+        default = entry.get("headerless_columns")
+        if default and len(texts[0]) == len(default) and not table.find("table") \
+                and not any(name for name, _, _ in _column_fields(texts[0], columns)):
+            texts = [list(default), *texts]
+        texts, errors = _apply_source_rules(texts, entry, number)
+        mapped = _column_fields(texts[0], columns)
         fields = {name for name, _, _ in mapped if name}
         is_log = "request_description" in fields and len(fields) >= 3
         if is_log:
             log_tables.append(table)
-        yield number, table, rows, texts[start:], mapped, is_log
+        yield number, table, rows, texts, mapped, is_log, errors
 
 
 def log_table_text(html: str, entry: Mapping) -> str:
     """The text of the page's log tables, for change detection."""
-    tables = _named_tables(html, entry.get("columns") or {})
-    return json.dumps([texts for *_, texts, _, is_log in tables if is_log], ensure_ascii=False)
+    try:
+        tables = list(_named_tables(html, entry))
+    except MalformedCards:
+        return html  # any change then counts, and extract_page reports the card
+    return json.dumps([texts for _, _, _, texts, _, is_log, _ in tables if is_log], ensure_ascii=False)
 
 
 def extract_page(html: str, entry: Mapping) -> PageExtract:
@@ -404,7 +610,14 @@ def extract_page(html: str, entry: Mapping) -> PageExtract:
     labels_seen: dict[str, str | None] = {}
     ambiguous = False
 
-    for number, table, rows, texts, mapped, is_log in _named_tables(html, entry.get("columns") or {}):
+    try:
+        tables = list(_named_tables(html, entry))
+    except MalformedCards as problem:
+        result.held = True
+        result.errors.append(_error("MalformedCards", str(problem)))
+        return result
+
+    for number, table, rows, texts, mapped, is_log, errors in tables:
         headings = texts[0]
         fields = [name for name, _, _ in mapped if name]
         if not is_log:
@@ -415,6 +628,7 @@ def extract_page(html: str, entry: Mapping) -> PageExtract:
             continue
 
         result.tables += 1
+        result.errors += errors
         cells = [c for _, row_cells in rows for c in row_cells]
         if any(_has_stray_markup(table, c) for c in cells):
             result.held = True

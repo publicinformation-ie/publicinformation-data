@@ -6,10 +6,14 @@ Downloads each file found by `find_disclosure_files` and checks its content for 
 
 For each file:
 1. A URL in `excluded_files.json` is `rejected` (`manual_exclusion`) without a download.
-2. Otherwise the file is downloaded to `cache/`, its text is read, and known non-log documents are rejected (`non_foi_pattern`).
+2. Otherwise the file is downloaded to `cache/`, its text is read, and known non-log documents are rejected (`non_foi_pattern`). A DOCX whose name, link text or title says "application form" or "request form" is one of them, because a form uses the same wording as a log.
 3. The text is scored on FOI phrases; if that fails, the URL and link text are scored.
 
-A download failure leaves no record, so the file is retried on the next run.
+A download failure on a file with no previous record leaves no record, so the file is retried on the next run.
+
+## Failed downloads
+
+If a file cannot be downloaded, its previous record is kept unchanged (except a lifted manual exclusion) and the body stays in `find_disclosure_files/dirty_ids.json`, so the next ordinary run tries again. The download error is logged.
 
 ## Bodies listed in `html_logs.json`
 

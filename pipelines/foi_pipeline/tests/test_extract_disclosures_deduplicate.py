@@ -146,3 +146,12 @@ def test_structured_refs_are_duplicates_across_files():
     result, removed, _ = _proc.deduplicate_records(records)
     assert len(result) == 1
     assert removed == 1
+
+
+def test_row_listed_in_keep_is_not_dropped_as_a_repeat():
+    first = {"public_body_id": 1, "file_url": "u", "foi_reference_id": "2018/5", "row_id": "a",
+             "request_description": "Copy of the application file"}
+    second = {**first, "row_id": "b",
+              "request_description": "Copy of the application file appeal"}
+    assert len(_proc.deduplicate_records([first, second])[0]) == 1
+    assert len(_proc.deduplicate_records([first, second], {"b"})[0]) == 2

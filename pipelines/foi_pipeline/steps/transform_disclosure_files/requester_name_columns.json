@@ -35,5 +35,16 @@
     "keep": [
       "Category of Requester"
     ]
+  },
+  "https://www.kare.ie/_files/ugd/7dcec4_c61a883a95814ee8b55ef406e96a5c88.pdf": {
+    "column": 3,
+    "keep": [
+      "Requestor",
+      "Solicitor on behalf of Parent",
+      "Student",
+      "Parent",
+      "Another Organisation",
+      "Legal Team"
+    ]
   }
 }

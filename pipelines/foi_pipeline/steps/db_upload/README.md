@@ -21,6 +21,8 @@ Tables written (in order):
 
 Tables **not** touched: `outreach_requests`, `outreach_messages`, `message_classifications`.
 
+`foi_disclosures.log_period` is the period a log names for itself, `NULL` unless the row has neither date. It is not a received or decision date. Existing databases get the column by migration.
+
 ## Input
 
 Reads directly from sibling step directories (not via `--input`):

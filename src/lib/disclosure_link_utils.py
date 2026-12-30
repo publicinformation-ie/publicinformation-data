@@ -6,7 +6,7 @@ from bs4 import BeautifulSoup
 
 from lib.http_utils import fetch, is_safe_url
 
-FILE_EXTENSIONS = {".pdf": "pdf", ".xlsx": "xlsx", ".xls": "xls"}
+FILE_EXTENSIONS = {".pdf": "pdf", ".xlsx": "xlsx", ".xls": "xls", ".docx": "docx"}
 YEAR_PATTERN = re.compile(r"\b(20\d{2})\b")
 
 _FOI_KEYWORDS = ['disclosure', 'foi-log', 'foi_log', 'published-foi-requests', 'foi-decisions', 'foi-request', 'freedom-of-information']
@@ -94,7 +94,13 @@ def _keep_www(url, base_url):
     return url
 
 
-def find_file_links(html, base_url, follow_year_pages=True):
+def find_file_links(html, base_url, follow_year_pages=True, failed_pages=None):
+    """The file links on a page and, one level deep, on its year pages.
+
+    A year page that cannot be read is skipped. Pass a list as ``failed_pages``
+    to have ``(url, error)`` added to it for each such page; a non-200 answer
+    then counts as a failure too and its links are not read.
+    """
     soup = BeautifulSoup(html, "html.parser")
     files = []
     year_page_urls = []
@@ -128,11 +134,14 @@ def find_file_links(html, base_url, follow_year_pages=True):
         for year_url in year_page_urls:
             try:
                 resp = fetch("GET", year_url, allow_redirects=True)
+                if failed_pages is not None and resp.status_code != 200:
+                    raise RuntimeError(f"HTTP {resp.status_code} for {year_url}")
                 for f in find_file_links(resp.text, year_url, follow_year_pages=False):
                     if f["file_url"] not in seen_urls:
                         seen_urls.add(f["file_url"])
                         files.append(f)
-            except Exception:
-                pass
+            except Exception as e:
+                if failed_pages is not None:
+                    failed_pages.append((year_url, e))
 
     return files

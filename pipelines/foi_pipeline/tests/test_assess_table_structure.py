@@ -300,3 +300,52 @@ def test_column_mapping_wins_over_a_replaced_header(tmp_path):
         tmp_path, [_rec("u", "pdf", MERGED_HEADER_ROWS)],
         {"u": {"action": "replace", "headers": ["Requester Type"] * 7, "reason": "r"}})
     assert out[0]["rows"] == MERGED_HEADER_ROWS
+
+
+NIL_HEADER = ["Ref Number", "Category of\nRequester", "Request Date",
+              "Request Summary", "Date Response Sent", "Decision"]
+
+
+def _nil_rec(url, body_rows, sheet_name="page 1"):
+    rows = [["List of Requests", None, None, None, None, None],
+            ["Quarter 1 2026", None, None, None, None, None],
+            NIL_HEADER, *body_rows]
+    return {**_rec(url, "pdf", rows), "sheet_name": sheet_name}
+
+
+def test_log_stating_no_requests_is_a_nil_log_not_an_error(tmp_path):
+    statements = [
+        "There were no Non-Personal Freedom of Information requests this quarter.",
+        "There were no Non\u2010Personal Freedom of Information Requests this quarter",
+    ]
+    records = [_nil_rec(f"u{i}", [[s, None, None, None, None, None]])
+               for i, s in enumerate(statements)]
+    records.append(_nil_rec("na", [["N/A"] * 6]))
+    out, errs = _run(tmp_path, records)
+    assert errs == []
+    for rec in out:
+        assert rec["rows"] == []
+        assert rec["nil_log"] is True
+        assert "table_structure_unreliable" not in rec
+
+
+def test_anything_beside_the_statement_keeps_the_error(tmp_path):
+    statement = ["There were no FOI requests this quarter.", None, None, None, None, None]
+    request = ["FOI-1", "Records", None, None, None, None]
+    records = [
+        _nil_rec("with-request", [statement, request]),
+        _nil_rec("other-text", [["No requests were refused", None, None, None, None, None]]),
+        _nil_rec("dashes", [["-"] * 6]),
+        _nil_rec("two-pages", [statement], sheet_name="pages 1-2"),
+    ]
+    out, errs = _run(tmp_path, records)
+    assert [e["context"]["file_url"] for e in errs] == [r["file_url"] for r in records]
+    assert not any("nil_log" in rec for rec in out)
+
+
+def test_hand_checked_table_is_not_emptied(tmp_path):
+    ragged = [["Ref", "Request"], ["a"], ["b", "c", "d"], ["e"]]
+    record = {**_rec("u", "pdf", ragged), "overridden": True}
+    assert _run(tmp_path, [record])[0][0]["rows"] == []
+    record["structure_checked_by_hand"] = True
+    assert _run(tmp_path, [record])[0][0]["rows"] == ragged

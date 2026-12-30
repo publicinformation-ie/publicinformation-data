@@ -23,7 +23,7 @@
           "name": { "type": "string" },
           "disclosure_page_url": { "type": "string" },
           "file_url": { "type": "string" },
-          "file_type": { "enum": ["pdf", "xlsx", "xls", "html"] },
+          "file_type": { "enum": ["pdf", "xlsx", "xls", "docx", "html", "csv", "ods"] },
           "link_text": { "type": "string" },
           "verification_status": { "enum": ["verified", "rejected", "unverified"] },
           "verification_signal": { "type": ["string", "null"] },

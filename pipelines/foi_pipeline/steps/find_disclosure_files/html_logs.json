@@ -216,5 +216,217 @@
     "action": "extract",
     "page_url": "https://phecc.ie/freedom-of-information-foi-publication-scheme/",
     "identity": "content"
+  },
+  "1106": {
+    "action": "extract",
+    "page_url": "https://www.cso.ie/en/freedomofinformation/csofoimodelpublicationscheme/foidisclosurelogandotherinformationtobepublishedroutinely/foidisclosurelog/",
+    "identity": "reference",
+    "columns": {
+      "File Ref No": "foi_reference_id",
+      "Received": "date_received",
+      "Acknowledged": null,
+      "Answered": "decision_date"
+    }
+  },
+  "1275": {
+    "action": "extract",
+    "page_url": "https://www.esbnetworks.ie/about-us/company/disclosure-log",
+    "identity": "reference",
+    "layout": "disclosure-cards",
+    "page_pattern": "/disclosure-log/([2-9]|[1-9][0-9]{1,2})$",
+    "columns": {
+      "Status": "decision_status"
+    },
+    "redactions": [
+      {"page_url": "https://www.esbnetworks.ie/about-us/company/disclosure-log", "row_key": "ref:foi00644", "text_sha256": "c5949f1ded457f369839b755418eb572218e8be6f5672fc1e8dace966d61682b", "reason": "names of two engineers", "spans": [[351, 362], [375, 389], [394, 397]]},
+      {"page_url": "https://www.esbnetworks.ie/about-us/company/disclosure-log", "row_key": "ref:foi00690", "text_sha256": "1ced296a6ef89b5d5d279f0798d25dfb856d07ded5a8dabe5ebbe86d8aeaef81", "reason": "name of a staff member", "spans": [[188, 200]]},
+      {"page_url": "https://www.esbnetworks.ie/about-us/company/disclosure-log", "row_key": "ref:foi00727", "text_sha256": "3b5385d47b8bdc80f8cdfae9a21e86368068c19f9f378f810a2993ae4aa875d6", "reason": "names of two parties to court proceedings", "spans": [[35, 48], [293, 298], [440, 445], [509, 522]]},
+      {"page_url": "https://www.esbnetworks.ie/about-us/company/disclosure-log", "row_key": "ref:foi00961", "text_sha256": "0a1895c7e605c3affb6936bd6f73ff2a1de7abf8a9cd31e1b45630f1c0ee0d6a", "reason": "name of a journalist", "spans": [[51, 63]]},
+      {"page_url": "https://www.esbnetworks.ie/about-us/company/disclosure-log", "row_key": "ref:foi00990", "text_sha256": "27252305f8507b62d616f2d9230e97027adf6857fc9d9cd4f4f55909fa9f2c03", "reason": "first name of a staff member", "spans": [[58, 65]]},
+      {"page_url": "https://www.esbnetworks.ie/about-us/company/disclosure-log", "row_key": "ref:foi01033", "text_sha256": "93615608f812c885a87c67a0630544d81906a5f3dda48ed5996451d747d4c563", "reason": "name of a staff member", "spans": [[643, 652]]},
+      {"page_url": "https://www.esbnetworks.ie/about-us/company/disclosure-log", "row_key": "ref:foi01048", "text_sha256": "8e1ec1e2e1b208a35a2e8cb2d819aaedeb0b2922b3538b2dc769fa27696eb554", "reason": "name of a politician", "spans": [[135, 153]]},
+      {"page_url": "https://www.esbnetworks.ie/about-us/company/disclosure-log", "row_key": "ref:foi01076", "text_sha256": "c8b4df74f397ca6da053cce67f9b24a23df732e4dac54f5edd664297964a6498", "reason": "name of a staff member", "spans": [[50, 61]]},
+      {"page_url": "https://www.esbnetworks.ie/about-us/company/disclosure-log", "row_key": "ref:foi01084", "text_sha256": "b7dafa307463616b7cc85bdabe05f48b19308b961c0d82220feaf5d19e4517bc", "reason": "name of a staff member", "spans": [[53, 64], [278, 284]]},
+      {"page_url": "https://www.esbnetworks.ie/about-us/company/disclosure-log", "row_key": "ref:foi10246", "text_sha256": "6cd42b76b4493a419ce9273fe23946cf3b8e00d6e77c439ffb60052aa6a84b48", "reason": "name of a performer in an advertisement", "spans": [[96, 110]]},
+      {"page_url": "https://www.esbnetworks.ie/about-us/company/disclosure-log", "row_key": "ref:foi10457", "text_sha256": "3358adb1ff8686110067e4ef8e356bf1b3cd19a5164c2147837ddcb8b68d7892", "reason": "name of a government minister", "spans": [[229, 239]]},
+      {"page_url": "https://www.esbnetworks.ie/about-us/company/disclosure-log", "row_key": "ref:foi10461", "text_sha256": "83167f0a6dc2945bbadec60eda7ee9c074c5bdc039ed015a0e57bce6e5f407b2", "reason": "whole description withheld: names the requester's parents and their address", "spans": [[0, 306]]}
+    ]
+  },
+  "1014": {
+    "action": "extract",
+    "page_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/",
+    "identity": "reference",
+    "index_pattern": "/decision-log/(?!aie-requests/)[a-z0-9-]+/$",
+    "year_page_pattern": "/decision-log/(?!aie-requests/)[a-z0-9-]+/[a-z0-9-]*decision-logs-20\\d\\d\\.html$",
+    "columns": {
+      "Area": null,
+      "Description Of Request Decision": "request_description"
+    },
+    "reference_from": {
+      "headings": [
+        "Decision Details",
+        "Details"
+      ],
+      "pattern": "(?<![A-Za-z])FOI[\\s_-]*\\d{4,7}[\\s_-]+(?:20)?\\d\\d(?!\\d)"
+    },
+    "exclude_rows": {
+      "headings": [
+        "Decision Details",
+        "Details"
+      ],
+      "pattern": "(?<![A-Za-z])AIE[\\s_-]*\\d"
+    },
+    "continuation_rows": true,
+    "headerless_columns": [
+      "Requester",
+      "Description Of Request",
+      "Decision",
+      "Decision Details"
+    ],
+    "requester_keep": [
+      "Academic",
+      "Academics",
+      "Public Representatives",
+      "Representatives",
+      "Jounalists",
+      "Publi",
+      "Finance - General",
+      "Finance - Procurement",
+      "Human Resources",
+      "FOI Section"
+    ],
+    "repeat_rows": [
+      {
+        "page_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/finance-general/finance-general-decision-logs-2017.html",
+        "row_key": "ref:foi-000006-2017|dfe184a106f381ae",
+        "reason": "same reference, requester and decision as a fuller listing, worded differently"
+      },
+      {
+        "page_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/finance-general/finance-general-decision-logs-2025.html",
+        "row_key": "ref:foi-000102-2025|d8d27175545c9d8b",
+        "reason": "same text listed twice, once in quotation marks"
+      },
+      {
+        "page_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/finance-general/finance-general-decision-logs-2016.html",
+        "row_key": "ref:foi-000180-2016",
+        "reason": "same reference, requester and decision as a fuller listing, worded differently (finance-procurement 2016)"
+      },
+      {
+        "page_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/finance-general/finance-general-decision-logs-2016.html",
+        "row_key": "ref:foi-000315-2016|2b2049a6895311e9",
+        "reason": "same reference, requester and decision as a fuller listing, worded differently"
+      },
+      {
+        "page_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/human-resource-management/human-resources-general-decision-logs-2017.html",
+        "row_key": "ref:foi-000300-2017",
+        "reason": "same reference, requester and decision as a fuller listing, worded differently (FOI office 2017)"
+      },
+      {
+        "page_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/human-resource-management/human-resources-general-decision-logs-2017.html",
+        "row_key": "ref:foi-000375-2017|2d68a9d2c9e21835",
+        "reason": "same reference, requester and decision as a fuller listing, worded differently"
+      },
+      {
+        "page_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/finance-general/finance-general-decision-logs-2021.html",
+        "row_key": "ref:foi-000444-2019",
+        "reason": "same reference, requester and decision as a fuller listing, worded differently (finance-general 2019)"
+      },
+      {
+        "page_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/human-resource-management/human-resources-general-decision-logs-2022.html",
+        "row_key": "ref:foi-00280-2022|1d79c15ec31278b0",
+        "reason": "same reference, requester and decision as a fuller listing, worded differently"
+      },
+      {
+        "page_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/human-resource-management/human-resources-general-decision-logs-2024.html",
+        "row_key": "content:0337bc46dc444f48",
+        "reason": "same text as FOI-000124-2024 on internal audit 2024, listed here without documents"
+      }
+    ],
+    "redactions": [
+      {
+        "page_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/finance-general/finance-general-decision-logs-2016.html",
+        "row_key": "ref:foi-000089-2016",
+        "text_sha256": "6244e530124ac01689f12c90211993503095abbec99e7ceb6fa5290b393c911d",
+        "reason": "name of a deceased private person",
+        "spans": [[108, 119]]
+      },
+      {
+        "page_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/finance-general/finance-general-decision-logs-2018.html",
+        "row_key": "ref:foi-000380-2018",
+        "text_sha256": "bf9660c57ac31aad699e900f9ec2793df2a6792d17c2ed765fcad71c9d1e91fe",
+        "reason": "personal email addresses",
+        "spans": [[137, 154], [155, 179], [180, 201], [202, 231]]
+      },
+      {
+        "page_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/finance-general/finance-general-decision-logs-2019.html",
+        "row_key": "ref:foi-000029-2019",
+        "text_sha256": "cfcc86a74d931fc3ad83de2715cfc5df339bb58dc03f873e73d5e50010d779e3",
+        "reason": "name of a missing private person",
+        "spans": [[85, 103]]
+      },
+      {
+        "page_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/finance-general/finance-general-decision-logs-2025.html",
+        "row_key": "ref:foi-000262-2025",
+        "text_sha256": "9c89b41badcc788d981d3cd758890c09a90a99cf8e913c11d334ae39d13bf0e6",
+        "reason": "name of a private individual and their practice",
+        "spans": [[4, 18], [228, 239], [247, 268], [350, 361]]
+      },
+      {
+        "page_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/finance-general/finance-general-decision-logs-2025.html",
+        "row_key": "ref:foi-000709-2025",
+        "text_sha256": "2ba9233e84c441e67b1066f833654b61cfef5dddfffc768cee1c9b222c39f0b5",
+        "reason": "requester's name and email address",
+        "spans": [[76, 90], [98, 127]]
+      },
+      {
+        "page_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/finance-general/finance-general-decision-logs-2026.html",
+        "row_key": "ref:foi-000291-2026",
+        "text_sha256": "39fe1efa4503881e9fb7cda5990010f07743e7bd374fdd1a70bd9d4e9262290b",
+        "reason": "requester's email address",
+        "spans": [[1287, 1304]]
+      },
+      {
+        "page_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/freedom-of-information-office/freedom-of-information-foi-decision-logs-2017.html",
+        "row_key": "ref:foi-000294-2017",
+        "text_sha256": "927ef7cbdaf44639c82edb4fddd40f0bd0821837a1fa1f9d7b1bfc4b4823b704",
+        "reason": "name of a missing child",
+        "spans": [[85, 100]]
+      },
+      {
+        "page_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/human-resource-management/human-resources-general-decision-logs-2024.html",
+        "row_key": "ref:foi-000419-2024",
+        "text_sha256": "7a6b984a2014a0ac4ab754f1eceba1d5dfb65d01ebd949a6380bd344359be1b1",
+        "reason": "requester's email address",
+        "spans": [[377, 403]]
+      },
+      {
+        "page_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/human-resource-management/human-resources-general-decision-logs-2025.html",
+        "row_key": "ref:foi-000189-2025",
+        "text_sha256": "06a17b17b67d600f6dd3c1f95e6762ddf4a9d32bea541d105f05226abb51d0ba",
+        "reason": "requester's email address",
+        "spans": [[2041, 2058]]
+      },
+      {
+        "page_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/human-resource-management/human-resources-general-decision-logs-2025.html",
+        "row_key": "ref:foi-000224-2025",
+        "text_sha256": "20cc8783c58618735f8db222f7206377b43fdb4526927b182bdd26f5d90085cb",
+        "reason": "requester's name",
+        "spans": [[36, 48]]
+      },
+      {
+        "page_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/human-resource-management/human-resources-general-decision-logs-2025.html",
+        "row_key": "ref:foi-000528-2025",
+        "text_sha256": "20cc6a78c35a38499d54bdc1df7bc8fab784da82803553961268dcfdd8f65a22",
+        "reason": "requester's name and email address",
+        "spans": [[76, 90], [98, 127]]
+      },
+      {
+        "page_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/human-resource-management/human-resources-general-decision-logs-2025.html",
+        "row_key": "ref:foi-000694-2025",
+        "text_sha256": "7fe5f86e83f8edf5c590ea53e4e6d23532ec2923beed74af8d3071481d447cef",
+        "reason": "requester's name and email address",
+        "spans": [[76, 90], [98, 127]]
+      }
+    ]
   }
 }

@@ -77,7 +77,7 @@ def _is_new_request(record, other):
     return bool(a and b and a != b)
 
 
-def deduplicate_records(records):
+def deduplicate_records(records, keep=frozenset()):
     """Deduplicate records by reference ID, or by content for null-ref records.
 
     Records with a foi_reference_id are deduplicated by
@@ -88,6 +88,7 @@ def deduplicate_records(records):
 
     Args:
         records: List of canonical FOI record dicts
+        keep: row_ids from keep_rows.json, never dropped as a repeat
 
     Returns:
         Tuple of (deduplicated_records, duplicate_count, null_id_count)
@@ -125,7 +126,8 @@ def deduplicate_records(records):
         # Some bodies restart "FOI-001" every year. A later log's FOI-001 is then a
         # new request, not a republication of the first.
         earlier = seen_ref.setdefault(key, [])
-        if any(not _is_new_request(record, other) for other in earlier):
+        if record.get("row_id") not in keep and \
+                any(not _is_new_request(record, other) for other in earlier):
             duplicate_count += 1
             continue
 
@@ -157,7 +159,9 @@ def main():
     total_before = len(records)
 
     # Deduplicate
-    deduplicated, duplicates_removed, null_ids = deduplicate_records(records)
+    keep_path = step_dir / "keep_rows.json"
+    keep = read_json(keep_path) if keep_path.exists() else {}
+    deduplicated, duplicates_removed, null_ids = deduplicate_records(records, set(keep))
 
     if args.public_body is not None and output_path.exists():
         existing = read_json(output_path).get("results", [])
