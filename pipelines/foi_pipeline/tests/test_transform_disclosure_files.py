@@ -7,6 +7,7 @@ import pytest
 import openpyxl
 import xlwt
 
+from lib.redaction_key import fingerprint
 from steps.transform_disclosure_files.process import (
     serialise_cell,
     _extract_xlsx,
@@ -2043,7 +2044,7 @@ def test_failed_download_keeps_previous_rows_and_stays_pending(tmp_path, request
 
 def test_redact_rows_removes_a_person_a_request_names(monkeypatch):
     import steps.transform_disclosure_files.process as step
-    digest = hashlib.sha256(b"mary example").hexdigest()
+    digest = fingerprint("mary example")
     monkeypatch.setattr(step, "NAMED_PEOPLE", {"u": frozenset({digest})})
     rows = [["1", "Decision in Mary Example V RTE.\nDear Mary\nExample sued. Mary Other did not."]]
     assert step.redact_rows("u", rows) == [

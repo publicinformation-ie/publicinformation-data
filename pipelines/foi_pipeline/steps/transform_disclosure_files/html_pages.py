@@ -29,6 +29,7 @@ from lib.html_log_tables import (
 )
 from lib.redact_emails import redact_emails
 from lib.redact_personal import redact_personal
+from lib.redaction_key import fingerprint
 from lib.requester_type_map import is_wholly_requester_type
 from lib.status_map import canonicalize_status
 
@@ -130,8 +131,9 @@ def _collapsed(value: str | None) -> str:
     return " ".join((value or "").split())
 
 
-def _sha256(text: str) -> str:
-    return hashlib.sha256(text.encode("utf-8")).hexdigest()
+def _fingerprint(text: str) -> str:
+    """Keyed: the text holds the names, so a plain hash of it could be guessed."""
+    return fingerprint(hashlib.sha256(text.encode("utf-8")).hexdigest())
 
 
 def _spans_fit(spans: list, length: int) -> bool:
@@ -154,12 +156,12 @@ def _cut(text: str, spans: list) -> str:
 
 def _marker(entry: dict, header: list, row: list) -> dict:
     """What a record keeps about a redacted row. ``request`` is taken before the name goes."""
-    return {"text_sha256": entry["text_sha256"], "spans": entry["spans"],
+    return {"text_fingerprint": entry["text_fingerprint"], "spans": entry["spans"],
             "request": _request(header, row)}
 
 
 def _by_hash(redactions: list[dict]) -> dict[str, dict]:
-    return {e["text_sha256"]: e for e in redactions}
+    return {e["text_fingerprint"]: e for e in redactions}
 
 
 def _redact_rows(header: list, keys: list[str], rows: list[list], url: str,
@@ -187,11 +189,11 @@ def _redact_rows(header: list, keys: list[str], rows: list[list], url: str,
         items = listed.get(key, [])
         if len(items) > 1:
             problem(key, "more than one entry")
-        item = items[0] if items else by_hash.get(_sha256(text))
+        item = items[0] if items else by_hash.get(_fingerprint(text))
         if item is None:
             continue
-        if column is None or _sha256(text) != item["text_sha256"]:
-            problem(key, "text_sha256 does not match the description")
+        if column is None or _fingerprint(text) != item["text_fingerprint"]:
+            problem(key, "text_fingerprint does not match the description")
         elif not _spans_fit(item["spans"], len(text)):
             problem(key, "spans are out of bounds, out of order or overlap")
         else:
@@ -225,16 +227,16 @@ def _scrub(record: dict, redactions: list[dict], errors: "_Errors") -> dict:
         row = list(row)
         rows.append(row)
         text = _collapsed(row[column])
-        item = listed.get(key) or by_hash.get(_sha256(text))
+        item = listed.get(key) or by_hash.get(_fingerprint(text))
         done = markers.get(key)
         if item is None or not text or (
-                done and (done["text_sha256"], done["spans"]) == (item["text_sha256"], item["spans"])):
+                done and (done["text_fingerprint"], done["spans"]) == (item["text_fingerprint"], item["spans"])):
             continue
         marker = _marker(item, header, row)
         if done:
             marker["request"] = done["request"]
         markers[key] = marker
-        if _sha256(text) == item["text_sha256"] and _spans_fit(item["spans"], len(text)):
+        if _fingerprint(text) == item["text_fingerprint"] and _spans_fit(item["spans"], len(text)):
             row[column] = _cut(text, item["spans"])
         else:
             row[column] = NAME_PLACEHOLDER
@@ -265,7 +267,7 @@ def _describe(record: dict, keys: list[str], with_text: bool) -> list[dict]:
 def _request(header: list, row: list) -> str | None:
     """What makes two rows on different pages the same request. None: cannot tell."""
     request = tuple(normalise_for_key(_field(header, row, label)) for label in _REQUEST_FIELDS)
-    return _sha256("\x1f".join(request)) if any(request[1:]) else None
+    return _fingerprint("\x1f".join(request)) if any(request[1:]) else None
 
 
 def _identity(record: dict, key: str, row: list) -> str | None:

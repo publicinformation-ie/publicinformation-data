@@ -81,11 +81,11 @@ A decision that `canonicalize_status` cannot map is not stored: it can name peop
 The body's `redactions` in `html_logs.json` remove names from a description before it is stored, without writing the name anywhere:
 
 ```json
-{"page_url": "https://…", "row_key": "ref:2021-7", "text_sha256": "<64 hex>",
+{"page_url": "https://…", "row_key": "ref:2021-7", "text_fingerprint": "<64 hex>",
  "spans": [[20, 35]], "reason": "name of an office holder"}
 ```
 
-Take `page_url` and `row_key` from the record in `output.json`. `text_sha256` is the SHA-256 of `" ".join(description.split())` as the step would store it without the entry, and `spans` are half-open character ranges into that string, in order and not overlapping. Each span becomes `[name removed]`. Never write the name in `reason`. Then rerun the body (the command under "Held pages"); editing the list alone does not rerun anything.
+Take `page_url` and `row_key` from the record in `output.json`. `text_fingerprint` is the keyed fingerprint of the description as the step would store it without the entry (`uv run python -m src.lib.redaction_key --description` asks for the text; see `src/lib/redaction_key.py` for the key), and `spans` are half-open character ranges into that string, in order and not overlapping. Each span becomes `[name removed]`. Never write the name in `reason`. Then rerun the body (the command under "Held pages"); editing the list alone does not rerun anything.
 
 - One span over the whole text withholds the description: it is stored as `[withheld]`. Use this when the text identifies someone without a name.
 - Rows are keyed before the name is removed, so adding an entry changes no `row_key` or `row_id`. The record's `redactions` marks the rows it was applied to.
@@ -95,7 +95,7 @@ Take `page_url` and `row_key` from the record in `output.json`. `text_sha256` is
 - For a body with any entry, `errors.json` carries no description or row content.
 - Remove an entry when its row is removed (`removed_rows`), or the page will be held.
 
-The hash and, for `content` rows, the `row_key` and `row_id` are derived from the unredacted text. Someone who has the published row can test a guessed name against them.
+The fingerprint cannot be tested against a guess without the redaction key. For `content` rows, the `row_key` and `row_id` are still plain hashes derived from the unredacted text, so someone who has the published row can test a guessed name against them.
 
 ### Held pages
 

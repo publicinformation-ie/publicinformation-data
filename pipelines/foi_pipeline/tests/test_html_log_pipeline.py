@@ -18,6 +18,7 @@ from steps.extract_disclosures_split_combined_columns.process import split_file
 REPO = Path(__file__).resolve().parents[3]
 sys.path.append(str(REPO))
 from scripts import foi_replay_common as replay  # noqa: E402
+from src.lib.redaction_testing import require_real_key  # noqa: E402
 
 FIXTURES = Path(__file__).parent / "fixtures" / "html_logs"
 GNI_URL = "https://www.gasnetworks.ie/about/model-publication-scheme/disclosure-log"
@@ -184,6 +185,7 @@ class Tree:
         (self.steps / "verify_disclosure_files" / "dirty_ids.json").unlink(missing_ok=True)
 
     def run(self, *args, check=True):
+        require_real_key()
         result = subprocess.run(
             [sys.executable, str(self.pipeline / "process.py"), str(self.pipeline),
              "--from", "transform_disclosure_files", "--to", "extract_disclosures_deduplicate",

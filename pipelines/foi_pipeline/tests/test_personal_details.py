@@ -1,5 +1,7 @@
-import hashlib
 
+import pytest
+
+from lib.redaction_key import fingerprint
 from steps.transform_disclosure_files import process as step
 
 AAI = "https://aai.gov.ie/en/media/238/download?inline"
@@ -19,7 +21,7 @@ def test_other_logs_keep_their_dates():
 
 def test_a_listed_surname_is_removed_with_its_title(monkeypatch):
     monkeypatch.setattr(step, "NAMED_PEOPLE",
-                        {"u": frozenset({hashlib.sha256(b"mr example").hexdigest()})})
+                        {"u": frozenset({fingerprint("mr example")})})
     assert step.redact_rows("u", [["a complaint by Mr Example to SIPO"]]) == [
         ["a complaint by [name removed] to SIPO"]]
 
@@ -53,3 +55,14 @@ def test_an_eircode_is_removed_from_the_listed_log():
     rows = [["FOI-2023-1", "Fines at Townland Letterkenny Co Donegal A65F4E2, on 21.04.2023"]]
     assert step.redact_rows(url, rows)[0][1] == (
         "Fines at Townland Letterkenny Co Donegal [personal details removed], on 21.04.2023")
+
+
+def test_the_step_checks_the_key_before_any_download(monkeypatch, tmp_path):
+    def no_key():
+        raise RuntimeError("no redaction key")
+
+    monkeypatch.setattr(step, "require_key", no_key)
+    monkeypatch.setattr(step, "DisclosureFileCache", lambda *a: pytest.fail("work began"))
+    with pytest.raises(RuntimeError, match="no redaction key"):
+        step.process({"results": []}, tmp_path, writer=None)
+    assert list(tmp_path.iterdir()) == []

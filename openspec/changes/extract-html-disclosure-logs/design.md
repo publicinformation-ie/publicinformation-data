@@ -146,13 +146,13 @@ The maintainer decided on 2026-12-28 to withhold all unusual values, so no body 
 
 **Body wordings.** An entry's `decisions` (`{cell text: status}`) replaces a whole cell, ignoring case and spacing, with a canonical status before the step above. It is stored as the status, so later steps need no change. It is per body because a global mapping would change published rows of other bodies (several use "partial"). Only wordings that state a decision are listed; dates, "sent" notes, bare section numbers and "Ongoing" stay withheld, and no date is moved to another column. On the pages saved on 2026-12-28 this takes the withheld decisions from 107 to 68 (DCU 75 to 42, CRR 2 to 0, GNI 5 to 1, CCPC 25 unchanged).
 
-**Names in descriptions.** An entry's `redactions` list gives, per row, `page_url`, `row_key`, `text_sha256`, `spans` and `reason`; no name is recorded. The transform step keys the row first, then replaces the character spans, so adding an entry changes no id and merges no rows.
+**Names in descriptions.** An entry's `redactions` list gives, per row, `page_url`, `row_key`, `text_fingerprint`, `spans` and `reason`; no name is recorded. The transform step keys the row first, then replaces the character spans, so adding an entry changes no id and merges no rows.
 
 - **Fails closed:** an entry that does not fit (unknown key or page, other hash, bad spans, two for one row) or that would make two rows identical holds the page.
 - **Stored records** carried for a held or missing page get the spans removed too; where the stored text differs, the whole description is withheld.
 - **Repeats:** pages are compared on the text before redaction (the record's `redactions` keeps that digest), so requests differing only in a name both stay. The same text, or a repeat of a redacted request, is redacted wherever it appears in the body.
 - **Errors:** a body with any entry logs no description or row content.
-- **Accepted limit:** `text_sha256`, and the key and `row_id` of `content` rows, derive from the unredacted text, so a guessed name can be tested against them. Keying after redaction would avoid this for ids, but adding an entry would then change a published id.
+- **Accepted limit:** `text_fingerprint`, and the key and `row_id` of `content` rows, derive from the unredacted text, so a guessed name can be tested against them. Keying after redaction would avoid this for ids, but adding an entry would then change a published id.
 
 *Alternative rejected: `redactions.json` in canonicalize.* It runs after the transform output, which is committed, and it empties the whole field.
 

@@ -27,6 +27,7 @@ from lib.http_utils import fetch
 from lib.log_period import LOG_PERIOD_HEADER
 from lib.redact_emails import DETAILS_PLACEHOLDER, redact_emails
 from lib.redact_personal import redact_personal
+from lib.redaction_key import fingerprint, require_key
 from lib.requester_type_map import canonicalize_requester_type
 from lib.tabular_files import read_csv, read_ods
 from steps.transform_disclosure_files.hidden_text import remove_hidden_text
@@ -90,55 +91,55 @@ def apply_csv_layout(rows: list, second_layout: list[str] | None) -> tuple[list,
     return out, left_out
 
 
-# Logs whose requests name a private person: file -> hashes of the lower-case "first last".
-_PERSON = frozenset({"361370c526d95a731a60ee8368dae74ec814dc179ac0377c3ec9da98552e5ca9"})
+# Logs whose requests name a private person: file -> keyed fingerprints of the lower-case "first last".
+_PERSON = frozenset({"4f62ea940fcc0e1a91f80d47b8c30da5bd7ca11ef9f0d927dcb32d0ab0529635"})
 NAMED_PEOPLE = {
     "https://www.workplacerelations.ie/media/1qwljf3r/wrc-foi-log-october-2023.pdf": _PERSON,
     "https://www.workplacerelations.ie/media/oyrpq4cu/wrc-foi-log-december-2023.pdf": _PERSON,
     "https://assets.ombudsman.ie/media/285500/13f8b82e-c1cf-421d-83b9-2a5221e11f80.xlsx":
-        frozenset({"dad49faf0cc5ce0be068cd37b2836e17bf85baff95a686c4123c0899711934ee"}),
+        frozenset({"0bdef0fce19230a7788a8f8ec1456528776d4227b80b44048a8f5b388f2558d9"}),
     "https://www.tuh.ie/media/0dwmqrcm/foi-disclosure-log-2021_.pdf":
-        frozenset({"d89663b139bbbb4606bb2b5ddd030d1cc3101825eaaf65a1d97718dbafaa3dee"}),
+        frozenset({"a30f3e7ccc07342fcb19a25f524d95039a73dcceda06556b41409b7f9091e816"}),
     "https://www.tuh.ie/media/m0zih3x4/foi-disclosure-log-2022.pdf":
-        frozenset({"8f087260762b2f9c2a5d06236ae41996f343926f0e523d64a1805f1a39af8eb1",
-                   "a47ef2055fbfa2d8389507ad217d3b76d2d16546f892e737d73019f630eabca7",
-                   "dbc782a25efe217252dfd067ea886a90f6e528849c679f232308cb2f5276e1c6"}),
+        frozenset({"d95a856feb6b22b1d589985f0a2ab41cfa3037693758b2ad4517962c264563e6",
+                   "6a29425f24c6238a76bda6b3271e2b1538299774a6cdaed5ca7d0b6dea4e6a43",
+                   "969db840455dca417cfa46e284fa1d4b4bdb62b39ae7a52345156bca2ca603f3"}),
     "https://www.tuh.ie/media/lx1feiq5/tallaght-university-hospital-disclosure-log-2025-updatedpdf.pdf":
-        frozenset({"8ae30a6f8413a5d49c02d7c45f5dc0d25568d2d355fdd093ad88034a664aa993"}),
+        frozenset({"92fc11f72a40080ecc422f1b39a381fd056204830cf1a8621a22005bce49a13b"}),
     "https://assets.gov.ie/static/documents/foi-decisions-q4-2017-14fed6f5-46bf-4000-88ae-d4a9fc59c8c3.pdf":
-        frozenset({"c0f8b11cf3c44632f43f8741446a8bc55b28c130feb794c21b0b45bea87eb312"}),
+        frozenset({"5f9bd0ec725702fafe36fe4992a630da5e2cb66b6c3e21d1a812d03cf2ec6438"}),
     "https://assets.gov.ie/static/documents/foi-disclosure-log-q4-2021-d7864d56-51c8-41bd-9652-574c6436f863.pdf":
-        frozenset({"60f2f1364d263cdd5eec0012bc2bc3f7abd09a669a0938e18fbe2f4f81a94838",
-                   "a67f4fb6d11e8c3e2910be59006306af6e71d38ccc2af701f3bb2904cddacc11"}),
+        frozenset({"a0f4ab76a84bfdb870f29742520bcbb9bfd115ac7b23b5b13dbdb7de79da9402",
+                   "0738404879d8d39768a8004c47158234ef22d692a5ab148c500b7c2797a2b13e"}),
     "https://assets.gov.ie/static/documents/12997771/June_2025_2_Checks.pdf":
-        frozenset({"72c7652df3097b42dcb4f9654709c5099725df96af5097f72abf9face5badd67"}),
+        frozenset({"40540326711f2dd0f29daea5d9fcab80a17edca80d8c43f6a6efe5b4a3acf925"}),
     "https://assets.gov.ie/static/documents/foi-decisions-q1-2017.pdf":
-        frozenset({"55cf426aab19fa9e752a3df65d77e3cc66babee3c2504efd5b49c03795d8904c",
-                   "55556364cf56261302632861ae7f45233fab53de50ae91b4601292ebe4e2e96c"}),
+        frozenset({"a1c835e4635e9a5d088533aef95393c42c1e6347f0c52de201d4614d7358ec4d",
+                   "f7e7db60c7ad6ef45133c8c03dfb517d0e1f8403e91f92ab9378675bb5f90d92"}),
     "https://www.ihrec.ie/downloads/Freedom-of-Information-Disclosure-Log-Q1-2026.docx":
-        frozenset({"13c6a427ab142dc0bd48c7d34e47fa02b8da552104b276093549afba72507ad5"}),
+        frozenset({"79a3dae748bfc0fe895f29c258e2b40a80c5b7c297644a61528f27b105f4cf9a"}),
     "https://assets.gov.ie/static/documents/foi-disclosure-log-quarter-4-2021.pdf":
-        frozenset({"60f2f1364d263cdd5eec0012bc2bc3f7abd09a669a0938e18fbe2f4f81a94838",
-                   "a67f4fb6d11e8c3e2910be59006306af6e71d38ccc2af701f3bb2904cddacc11"}),
+        frozenset({"a0f4ab76a84bfdb870f29742520bcbb9bfd115ac7b23b5b13dbdb7de79da9402",
+                   "0738404879d8d39768a8004c47158234ef22d692a5ab148c500b7c2797a2b13e"}),
     "https://drive.google.com/uc?export=download&id=1o-WlVrUt5Bri_xcTdxRqkj2BoQRRWrqZ":
-        frozenset({"816dda0f23f43e1fa246ffd64beff65b3fbffe9051b8bf85a8fa9d1dec046086"}),
+        frozenset({"2787b773d7c32aa6984b939eab0ab913a2f40abe668883064c739936f70bc497"}),
     "https://www.rsa.ie/docs/default-source/about/freedom-of-information/2023/3rd-quarter-2023.pdf?sfvrsn=dbf8a92b_3":
-        frozenset({"b4be8167c7f482cfb80a9d457d6b15eddfd508e025d9737a424fd7a0ea4a2834"}),
+        frozenset({"a9727f34a8cf00bce4bd596f65518d21816b62bba48f921c5760a0fe22a69f97"}),
     "https://www.fisheriesireland.ie/sites/default/files/2024-05/ifi-foi-disclosure-log_q1-q4-2022.pdf":
-        frozenset({"4a65d1b2ac77ac39fdcbb718baeb50278c21a6bb351864da366ea8cb4f4acabd", "35b6ec6382488326354bae93eacc715df1f126d3768fbce5f890b97b30e7a246"}),
+        frozenset({"f111233cfd2ff6c92c86f3b4e914d08a2b252d33adde57b1673b0dbfc560aab8", "5f45b5d6c0753c40a4c3f27a014c0f4a04dfc3ad3a6a09eb122c4369e114c5f2"}),
     "http://www.tusla.ie/uploads/content/2023_FOI_Disclosures_Log.pdf":
-        frozenset({"d831329571e7147baae82889c7d9572409b7044e2063449d0bf5f9e2cd118caf"}),
+        frozenset({"0b3eea0d9dcec4100f914b8ab9ec39df997bad2cc2ec6b4362a51144e785082b"}),
     "https://www.tusla.ie/uploads/content/2023_FOI_Disclosures_Log.pdf":
-        frozenset({"d831329571e7147baae82889c7d9572409b7044e2063449d0bf5f9e2cd118caf"}),
+        frozenset({"0b3eea0d9dcec4100f914b8ab9ec39df997bad2cc2ec6b4362a51144e785082b"}),
 }
 # The second name is a lookahead, so that "Dear Mary Murphy" also tries "Mary Murphy".
 _NAME_PAIR = re.compile(r"\b([A-Z][a-z]+|[A-Z]{2})(?=(\s+)((?:Mc|O['’])?[A-Z][a-z]+)\b)")
 
 
-def _remove_named_people(text: str, hashes: frozenset) -> str:
+def _remove_named_people(text: str, listed: frozenset) -> str:
     out, at = [], 0
     for m in _NAME_PAIR.finditer(text):
-        if hashlib.sha256(f"{m[1]} {m[3]}".lower().encode()).hexdigest() in hashes:
+        if fingerprint(f"{m[1]} {m[3]}".lower()) in listed:
             # A three-word name is two pairs that overlap: one placeholder
             if m.start() >= at:
                 out += [text[at:m.start()], NAME_PLACEHOLDER]
@@ -1682,6 +1683,7 @@ def _make_executor(workers, processes):
 def process(input_data, step_dir, writer, verbose=False, workers=8, mistral_workers=2,
             allow_paid_ocr=False, processes=0, html_logs=None, previous=()):
     """``previous`` is this step's last committed records, read before the writer evicts any."""
+    require_key()  # before any download or paid OCR, not at redaction after them
     errors_path = Path(step_dir) / "errors.json"
     if not errors_path.exists():
         write_json(errors_path, [])
@@ -1805,6 +1807,7 @@ def main():
         help="Use N worker processes instead of threads (CPU-bound runs; not with --allow-paid-ocr)",
     )
     args = parser.parse_args()
+    require_key()  # before anything is read, written or fetched
 
     step_dir = Path(__file__).parent
     output_path = Path(args.output)

@@ -10,6 +10,7 @@ import pytest
 
 from lib.html_log_tables import HtmlLogConfigError, extract_page, load_html_logs
 from lib.status_map import canonicalize_status
+from lib.redaction_key import fingerprint
 from steps.transform_disclosure_files.html_pages import apply_decisions, redact_html_rows, withhold_decisions
 from tests.test_html_log_transform import (  # noqa: F401  (run is a fixture)
     BODY, DECISION, DESC, FIXTURES, OTHER_URL, URL, cells, entry, key_of, page, run, types,
@@ -22,7 +23,7 @@ CLEAN = "Records about [name removed] and staff"
 
 
 def sha(text):
-    return hashlib.sha256(text.encode("utf-8")).hexdigest()
+    return fingerprint(hashlib.sha256(text.encode("utf-8")).hexdigest())
 
 
 def redaction(run, row=MINE, url=URL, name=NAME, **extra):
@@ -30,7 +31,7 @@ def redaction(run, row=MINE, url=URL, name=NAME, **extra):
     out, _ = run({url: page(row)}, urls=[url])
     text = " ".join(row[3].split())
     start = text.index(name)
-    return {"page_url": url, "row_key": out[url]["row_keys"][1], "text_sha256": sha(text),
+    return {"page_url": url, "row_key": out[url]["row_keys"][1], "text_fingerprint": sha(text),
             "spans": [[start, start + len(name)]], "reason": "name", **extra}
 
 
@@ -74,13 +75,13 @@ def test_bad_decisions_stop_the_run(tmp_path, decisions):
         load(tmp_path, decisions=decisions)
 
 
-GOOD = {"page_url": URL, "row_key": "content:x", "text_sha256": "a" * 64,
+GOOD = {"page_url": URL, "row_key": "content:x", "text_fingerprint": "a" * 64,
         "spans": [[0, 3]], "reason": "name"}
 
 
 @pytest.mark.parametrize("redactions", [
     {}, ["x"], [{**GOOD, "extra": 1}], [{k: v for k, v in GOOD.items() if k != "reason"}],
-    [{**GOOD, "text_sha256": "abc"}], [{**GOOD, "spans": []}], [{**GOOD, "spans": [[1]]}],
+    [{**GOOD, "text_fingerprint": "abc"}], [{**GOOD, "spans": []}], [{**GOOD, "spans": [[1]]}],
     [{**GOOD, "spans": [["0", "3"]]}], [{**GOOD, "row_key": ""}], [{**GOOD, "field": "x"}],
 ])
 def test_bad_redaction_shape_stops_the_run(tmp_path, redactions):
@@ -134,14 +135,14 @@ def test_several_spans_and_possessive(run):
     row = (*MINE[:3], "Mail from Zebedee to   Quill's office", "Granted")
     text = " ".join(row[3].split())
     out, _ = run({URL: page(row)})
-    item = {**GOOD, "row_key": out[URL]["row_keys"][1], "text_sha256": sha(text),
+    item = {**GOOD, "row_key": out[URL]["row_keys"][1], "text_fingerprint": sha(text),
             "spans": [[10, 17], [21, 26]]}
     out, _ = run({URL: page(row)}, entry(redactions=[item]))
     assert cells(out[URL], DESC) == ["Mail from [name removed] to [name removed]'s office"]
 
 
 @pytest.mark.parametrize("change", [
-    {"row_key": "content:nothing"}, {"text_sha256": "0" * 64}, {"spans": [[0, 999]]},
+    {"row_key": "content:nothing"}, {"text_fingerprint": "0" * 64}, {"spans": [[0, 999]]},
     {"spans": [[5, 5]]}, {"spans": [[-1, 3]]}, {"spans": [[0, 5], [4, 8]]},
     {"spans": [[6, 8], [0, 3]]}, {"page_url": OTHER_URL},
 ])
@@ -186,7 +187,7 @@ def test_held_page_applies_a_new_redaction_to_the_stored_record(run, html):
 
 
 def test_stored_text_that_does_not_match_is_withheld_whole(run):
-    item = {**redaction(run), "text_sha256": "0" * 64}
+    item = {**redaction(run), "text_fingerprint": "0" * 64}
     previous = run({URL: page(PLAIN, MINE)})[0][URL]
     out, errors = run({URL: page(PLAIN, MINE)}, entry(redactions=[item]), previous=[previous])
     assert sorted(cells(out[URL], DESC)) == ["Minutes of council meetings", "[name removed]"]
@@ -220,7 +221,7 @@ def test_stored_row_under_another_key_is_reported(run):
 ])
 def test_no_error_carries_row_text_when_the_body_has_redactions(run, rows, config, error):
     out, _ = run({URL: page(rows[0])}, entry(**config))
-    item = {**GOOD, "row_key": out[URL]["row_keys"][1], "text_sha256": sha(rows[0][3]),
+    item = {**GOOD, "row_key": out[URL]["row_keys"][1], "text_fingerprint": sha(rows[0][3]),
             "spans": [[14, 27]]}
     out, errors = run({URL: page(*rows)}, entry(redactions=[item], **config))
     assert error is None or error in types(errors)
