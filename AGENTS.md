@@ -321,7 +321,7 @@ Before running a live pipeline:
 4. Prefer a scoped run and include `--stop-on-error`.
 5. Review generated diffs and error counts before committing or publishing.
 
-Full pipeline runs can modify many generated artifacts. They may also consume API quota and update the local or remote database. Do not merge a `public/` change to `main` until the generated public-data diff has been reviewed — merging is what publishes (see `## Data site hosting` below).
+Full pipeline runs can modify many generated artifacts. They may also consume API quota and update the local database. Do not merge a `public/` change to `main` until the generated public-data diff has been reviewed — merging is what publishes (see `## Data site hosting` below).
 
 ## Subagent Dispatch (cost control)
 
@@ -424,7 +424,7 @@ For `motions`, the current version's combined `motions.csv` and `motions.jsonld`
 
 ## Environment / Secrets
 
-- `.env.admin` (copied from `.env.admin.example`, never committed) holds libSQL DB credentials used by `db_upload`: `DATABASE_URL` + `DATABASE_AUTH_TOKEN`. Without it, database steps fall back to the local `local.db` (SQLite).
+- `db_upload` fills the local `local.db` (SQLite) and never production. `publicinformation-web` owns the production database: to update it, publish the data, then run `bash scripts/deploy-local.sh` in that repo. `db_upload` refuses a database whose `foi_disclosures` has `page_id`, with or without `--force`, and the pipeline runner ignores a remote `DATABASE_URL`. `.env.admin` (never committed, not loaded automatically) should not hold the production `DATABASE_URL`.
 - Optional LLM-judge backends for evaluation steps: `EVAL_JUDGE_PROVIDER` (`anthropic` / `openai` / `mistral`), `EVAL_JUDGE_MODEL`, `EVAL_JUDGE_BASE_URL` — see the README.
 - `document_pipeline`/`documents.yml` is the pipeline's only hand-authored input; a malformed entry is process-fatal. `doc_slug` is a permanent public identifier — never change it once published, and never guess `title`/`public_body_id` (read the PDF / look the id up).
 
@@ -433,7 +433,7 @@ For `motions`, the current version's combined `motions.csv` and `motions.jsonld`
 | Pipeline/step | Requirement or side effect |
 |---|---|
 | FOI discovery/search | Network access; `APIFY_TOKEN` for Apify-backed search steps |
-| FOI database upload | `.env.admin` for remote libSQL; otherwise local `local.db` fallback |
+| FOI database upload | Clears and refills the local `local.db`. Refuses the production database, which `publicinformation-web` owns |
 | FOI evaluation | Optional provider credentials and model settings; may incur LLM cost |
 | Document discovery/fetch | Network access to download PDFs listed in `documents.yml`; cached PDFs are reused where possible |
 | Publishing and hosting | Bunny serves `data.publicinformation.ie`; merge to `main` only after reviewing `public/` changes. Pages deploys only by manual dispatch as a rollback until retired. See [HOSTING.md](HOSTING.md) |
