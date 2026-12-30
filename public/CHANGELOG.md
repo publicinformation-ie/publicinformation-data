@@ -65,6 +65,16 @@ Content change. `owl:versionInfo` stays the same: no schema change.
 ### Removed
 - Names in six requests that three public bodies had blacked out in their logs, but whose text was still in the PDF. Each is now `[name removed]`. The requests are still listed under the same `row_id`.
 
+## [motions 3.1.0] - 2026-12-30 (Laois motions with identical wording)
+
+Content change. `owl:versionInfo` stays 3.1.0: no schema change.
+
+### Added
+- 43 motions of Laois County Council, 25 May 2026 (`m024` to `m045`) and the 9 June 2026 special meeting (`m030` to `m050`), 54,165 -> 54,208. Each was left out because its wording matched another motion of the same meeting. Each is a separate decision on a submission.
+
+### Fixed
+- `motion_text` of `laois/2026-05-25/m004`, `m006`, `m007` and `laois/2026-06-09/m001` to `m028` now gives the submission decided, followed by the decision. A submission of a public body or organisation is given by number and name; any other by number only. The ids do not change.
+
 ## [motions 3.1.0] - 2026-12-29 (Tipperary budget meeting of 27 November 2026)
 
 Content change. `owl:versionInfo` stays 3.1.0: no schema change.

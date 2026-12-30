@@ -1,7 +1,7 @@
 # Minutes Pipeline — Coverage Status and Gap Register
 
 **Last updated:** 2026-12-29
-**Published dataset:** 54,165 motions, 27 of 31 local authorities (`public/latest/motions/manifest.json`)
+**Published dataset:** 54,208 motions, 27 of 31 local authorities (`public/latest/motions/manifest.json`)
 
 This document is the single register of where minutes/motions coverage is incomplete.
 It is the foundation for a series of OpenSpec changes (proposed breakdown in
@@ -41,7 +41,7 @@ meeting calendars is part of the archive-discovery work (GAP-12/13).
 | Kerry | 2,717 | 2022-01-17 – 2026-10-19 | Shallow — from 2022 (GAP-12) |
 | Kildare | 1,951 | 2019-01-28 – 2025-12-15 | **Stale** — no 2026 (GAP-10) |
 | Kilkenny | 1,169 | 2014-01-20 – 2026-10-19 | **2015 & 2017 missing** (GAP-08) |
-| Laois | 637 | 2026-01-14 – 2026-11-30 | 2026 only; some meetings have no posted minutes, Portlaoise February and March included (GAP-12); some motions held (GAP-15); identical-text motions missing (GAP-17) |
+| Laois | 680 | 2026-01-14 – 2026-11-30 | 2026 only; some meetings have no posted minutes, Portlaoise February and March included (GAP-12); some motions held (GAP-15) |
 | Leitrim | 0 | — | **Absent** — bot challenge (GAP-04) |
 | Limerick | 759 | 2023-09-25 – 2026-11-09 | Shallow — from Sep 2023 (GAP-12) |
 | Longford | 253 | 2025-01-15 – 2026-10-19 | Shallow — from 2025 (GAP-12); Dec 2025 file failed extraction (GAP-11) |
@@ -303,12 +303,27 @@ path, is the standing refresh procedure.
 ### GAP-17 Motions with identical text are dropped without an error
 
 `canonicalize_motions` keeps one motion per distinct text in a meeting. Minutes that use
-one sentence for several decisions lose the rest, and nothing is logged. Found on
-2026-12-29: Laois 25 May 2026 (45 extracted, 23 published), Laois 9 June 2026 special
-meeting (50 extracted, 29 published), Carlow district 29 January 2026 (Community service
-plan 2026) and Carlow full council 9 February 2026 (training and conference approvals).
-Other bodies were not checked. The fix needs a rule that separates a real repeat from a
-second decision, and wording that says what each decision was about.
+one sentence for several decisions lose the rest, and nothing is logged.
+
+**Laois: fixed by hand on 2026-12-30** for 25 May 2026 (23 -> 45 motions) and the 9 June
+2026 special meeting (29 -> 50). Each missing motion decided a different submission on a
+development plan variation. They are added to `public/motions/laois.json`, numbered after
+the last published motion, so numbers do not follow the order of the minutes.
+`keep_published_motions` keeps them.
+
+The 43 new motions, and 31 published ones that did not say what was decided or on which
+submission, read `<submission>: <decision>`, both from the minutes. **Private individuals
+are not named**: the submission is its number and name for a public body or organisation,
+and its number only where the name is, or may be, a person (sole traders, families,
+agents acting for a person, and mixed lists included). Follow the same rule for new ones.
+
+Still open:
+
+- The pipeline rule is not changed, so it can drop motions from other meetings.
+- Carlow district 29 January 2026 (Community service plan 2026) and Carlow full council
+  9 February 2026 (training and conference approvals). Other bodies were not checked.
+- The fix for the pipeline needs a rule that separates a real repeat from a second
+  decision, and wording that says what each decision was about.
 
 ### GAP-18 Westmeath 2026 — posted minutes not collected, blocked by robots.txt
 
