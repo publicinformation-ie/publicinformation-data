@@ -37,3 +37,9 @@ def test_a_description_starts_where_its_own_cell_does():
     assert by_ref["CU2023002"] == "BIT Implementation Group Minutes"
     assert by_ref["FOI-0002-2022"].startswith("I wish to make a request")
     assert by_ref["FOI-0003-2021"].startswith("A copy of Tusla's full FOI disclosure log")
+
+
+def test_owner_rulings_on_personal_data():
+    by_ref = {r["foi_reference_id"]: r["request_description"] for _, r in _published()}
+    assert "as held by [name removed] between" in by_ref["CU2023029"]
+    assert by_ref["CU2023047"] is None

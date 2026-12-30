@@ -1,17 +1,11 @@
 {
   "logs": {},
   "rows": {
-    "7bb3203f3b00": {
-      "fields": [
-        "request_description"
-      ],
-      "reason": "The description names a person who may be a private individual. Held for a ruling on personal data."
-    },
     "54f345091edd": {
       "fields": [
         "request_description"
       ],
-      "reason": "The description gives a requester's own history in enough detail that it may identify them. Held for a ruling on personal data."
+      "reason": "Owner ruling, 2026-12-30: the description gives a requester's own history in enough detail that it may identify them."
     },
     "1c111286117d": {
       "fields": [

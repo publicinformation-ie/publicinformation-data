@@ -126,6 +126,10 @@ NAMED_PEOPLE = {
         frozenset({"b4be8167c7f482cfb80a9d457d6b15eddfd508e025d9737a424fd7a0ea4a2834"}),
     "https://www.fisheriesireland.ie/sites/default/files/2024-05/ifi-foi-disclosure-log_q1-q4-2022.pdf":
         frozenset({"4a65d1b2ac77ac39fdcbb718baeb50278c21a6bb351864da366ea8cb4f4acabd", "35b6ec6382488326354bae93eacc715df1f126d3768fbce5f890b97b30e7a246"}),
+    "http://www.tusla.ie/uploads/content/2023_FOI_Disclosures_Log.pdf":
+        frozenset({"d831329571e7147baae82889c7d9572409b7044e2063449d0bf5f9e2cd118caf"}),
+    "https://www.tusla.ie/uploads/content/2023_FOI_Disclosures_Log.pdf":
+        frozenset({"d831329571e7147baae82889c7d9572409b7044e2063449d0bf5f9e2cd118caf"}),
 }
 # The second name is a lookahead, so that "Dear Mary Murphy" also tries "Mary Murphy".
 _NAME_PAIR = re.compile(r"\b([A-Z][a-z]+|[A-Z]{2})(?=(\s+)((?:Mc|O['’])?[A-Z][a-z]+)\b)")

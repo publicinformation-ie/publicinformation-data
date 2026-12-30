@@ -1,0 +1,95 @@
+{
+  "description": "/foi/<page_id>/ addresses that changed when Tusla's 2021-2023 logs were read again (2026-12-30). Redirect old_page_id to new_page_id.",
+  "changes": [
+    {
+      "row_id": "003773276feb",
+      "old_page_id": "247808612206",
+      "new_page_id": "e5ed29c965a8"
+    },
+    {
+      "row_id": "15f7e638b26e",
+      "old_page_id": "799b76175435",
+      "new_page_id": "0034870a08b2"
+    },
+    {
+      "row_id": "327a7a27200f",
+      "old_page_id": "3b464dcf3b86",
+      "new_page_id": "d8a37e005432"
+    },
+    {
+      "row_id": "34d065a1d63b",
+      "old_page_id": "79575282b64b",
+      "new_page_id": "43933809c005"
+    },
+    {
+      "row_id": "395ba26d9640",
+      "old_page_id": "22bce0b292be",
+      "new_page_id": "1f1df5baa2b8"
+    },
+    {
+      "row_id": "3cd016e319ef",
+      "old_page_id": "073ad210cfed",
+      "new_page_id": "fc95770d85b9"
+    },
+    {
+      "row_id": "465504a422f4",
+      "old_page_id": "c43b55748f37",
+      "new_page_id": "5749dcc91c31"
+    },
+    {
+      "row_id": "563a10015474",
+      "old_page_id": "1bea166c9b9f",
+      "new_page_id": "957a7f235f3d"
+    },
+    {
+      "row_id": "58bd5b9928d5",
+      "old_page_id": "18985eb523d5",
+      "new_page_id": "d7bed20c9d4b"
+    },
+    {
+      "row_id": "6431cc990a70",
+      "old_page_id": "e31402cef36b",
+      "new_page_id": "04f4d65fc50a"
+    },
+    {
+      "row_id": "7075fd2201e9",
+      "old_page_id": "3b5c9810dab1",
+      "new_page_id": "c86ca88eb919"
+    },
+    {
+      "row_id": "7bb3203f3b00",
+      "old_page_id": "8138117b5614",
+      "new_page_id": "380f9e0d7bfc"
+    },
+    {
+      "row_id": "7f8974bffc3e",
+      "old_page_id": "c8288d59aa2d",
+      "new_page_id": "9e12003bc149"
+    },
+    {
+      "row_id": "946b92066584",
+      "old_page_id": "6818f0a9bd3e",
+      "new_page_id": "fc4177b273df"
+    },
+    {
+      "row_id": "94ad05ffd148",
+      "old_page_id": "b9c0bfd04e30",
+      "new_page_id": "30300c22d713"
+    },
+    {
+      "row_id": "c6d675736335",
+      "old_page_id": "42e869d5d0d6",
+      "new_page_id": "3419dbb74f14"
+    },
+    {
+      "row_id": "d5a8e5c60ac7",
+      "old_page_id": "778ff97c18c0",
+      "new_page_id": "197e35112898"
+    },
+    {
+      "row_id": "fcfde90ce0ee",
+      "old_page_id": "bb825df8fc13",
+      "new_page_id": "330b7eb00bcf"
+    }
+  ]
+}
