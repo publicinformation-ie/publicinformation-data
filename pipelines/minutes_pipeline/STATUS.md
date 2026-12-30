@@ -311,7 +311,7 @@ development plan variation. They are added to `public/motions/laois.json`, numbe
 the last published motion, so numbers do not follow the order of the minutes.
 `keep_published_motions` keeps them.
 
-The 43 new motions, and 31 published ones that did not say what was decided or on which
+The 43 new motions, and 33 published ones that did not say what was decided or on which
 submission, read `<submission>: <decision>`, both from the minutes. **Private individuals
 are not named**: the submission is its number and name for a public body or organisation,
 and its number only where the name is, or may be, a person (sole traders, families,

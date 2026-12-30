@@ -55,6 +55,13 @@ def test_every_june_submission_motion_gives_its_submission():
     assert all(r["motion_text"].startswith("LS-C154-") for r in june.values())
 
 
+def test_every_may_submission_motion_gives_its_submission():
+    may = meeting(published(), "2026-05-25")
+    submissions = [may[f"m{n:03d}"] for n in (4, 5, 6, 7, 9, *range(24, 46))]
+    assert len(submissions) == 27
+    assert all(r["motion_text"].startswith(("LS-C150-", "LS-C152-")) for r in submissions)
+
+
 def test_keep_published_motions_keeps_them_when_the_old_wording_comes_back():
     rows = published()
     # The pipeline still extracts the unheaded wording from the same files.
