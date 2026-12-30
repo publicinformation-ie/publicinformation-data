@@ -15,6 +15,13 @@ Content change. `owl:versionInfo` stays 1.2.0: no schema change. No requests are
 - These requests no longer appear in `topics.json`.
 - Releases already published at `releases.publicinformation.ie` cannot be changed and may still hold the wrong values.
 
+## [motions] - 2026-12-30 (home addresses removed)
+
+Content change. `owl:versionInfo` stays 3.1.0: no schema change. No motion added or removed.
+
+### Changed
+- Home addresses of private individuals in five Carlow County Council land disposal motions are replaced with `[address removed]`, in the current files and in the v2.0.0 and v3.0.0 snapshots.
+
 ## [foi-request-files 1.3.0] - 2026-12-30 (logs downloaded by hand)
 
 Content change. `owl:versionInfo` stays 1.3.0: no schema change. 2,733 -> 2,828 files.
