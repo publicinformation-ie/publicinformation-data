@@ -15,7 +15,7 @@ This repository contains the data processing pipeline for [PublicInformation.ie]
 - **Data Normalization**: Standardizes and cleans extracted data for consistency
 - **Override System**: Manual corrections preserved across automated runs
 - **Open Output**: Publishes consolidated JSON data files for public use
-- **Database Integration**: Populates a libSQL database with structured FOI data
+- **Database Integration**: Populates a local SQLite database with structured FOI data
 
 ## Quick Start
 
@@ -125,16 +125,11 @@ Some steps use an LLM as a judge and support pluggable backends via `EVAL_JUDGE_
 
 ### Environment Configuration
 
-For database operations, create a `.env.admin` file from the example:
+The `db_upload` step fills a local SQLite database (`local.db`) and needs no credentials.
 
-```bash
-cp .env.admin.example .env.admin
-# Edit .env.admin with your database credentials
-```
+It does not update production. `publicinformation-web` owns the production database, and `db_upload` refuses to write to it. To update production, publish the data, then run `bash scripts/deploy-local.sh` in `publicinformation-web`.
 
-Required variables for production database upload:
-- `DATABASE_URL`: libSQL database connection URL
-- `DATABASE_AUTH_TOKEN`: Bunny/CDN authentication token
+Pipeline runs ignore a remote `DATABASE_URL`. See the [`db_upload` README](pipelines/foi_pipeline/steps/db_upload/README.md) for the database settings.
 
 Optional variables for LLM-judge-backed steps:
 - `EVAL_JUDGE_PROVIDER`: `anthropic`, `openai`, or `mistral`
@@ -333,7 +328,7 @@ Unversioned files written directly to `public/` on every pipeline run:
 
 ### Database Schema
 
-The pipeline populates a libSQL database with the following tables:
+The pipeline populates a local database (`local.db`) with the following tables:
 
 - `public_bodies` - Core public body information
 - `disclosure_files` - Disclosure document metadata

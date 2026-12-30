@@ -1,15 +1,23 @@
 # db_upload - Agent Documentation
 
-The final pipeline step that writes all pipeline data to a libSQL database.
+Writes all pipeline data to a local SQLite database (or a remote libSQL database that the web repo does not own).
+
+## Never Production
+
+`publicinformation-web` owns the production database. This step exits non-zero, having written nothing, if `foi_disclosures` has a `page_id` column or if that check fails. `--force` does not bypass it.
+
+- To update production: publish the data, then run `bash scripts/deploy-local.sh` in `publicinformation-web`.
+- Do not work around the refusal, and do not add `page_id` here. The rule for it lives only in `assignPageIds` in the web repo's `scripts/seed/map.ts`.
+- `refuse_web_managed_database()` must stay the first database call in `main()`, before the schema script, migrations and deletes.
 
 ## Database Configuration
 
-The target database is controlled by environment variables (set in `.env.admin`):
-
-| Variable | Local dev | Production |
+| Variable | Local (default) | Other remote libSQL database |
 |----------|-----------|------------|
-| `DATABASE_URL` | `file:./local.db` | Bunny dashboard connection URL (`https://...`) |
-| `DATABASE_AUTH_TOKEN` | *(leave empty)* | Bunny auth token |
+| `DATABASE_URL` | unset, or `file:./local.db` | `https://...` or `libsql://...` |
+| `DATABASE_AUTH_TOKEN` | *(unset)* | Bearer token |
+
+`src/lib/pipeline_runner.py` removes a remote `DATABASE_URL` and its token from the step environment, so pipeline runs always use a local database. Only a direct run of this step can reach a remote one.
 
 ## Implementation Details
 
@@ -31,18 +39,17 @@ The step clears and re-populates six pipeline-data tables:
 To populate a local SQLite database from existing pipeline output:
 
 ```bash
-DATABASE_URL=file:./local.db python process.py --from export_status
+uv run python process.py --from export_status --stop-on-error
 ```
 
 ## Running This Step
 
 ```bash
 # From the foi_pipeline directory
-cd ..
-PYTHONPATH=. python steps/db_upload/process.py \
+PYTHONPATH=.:../../src uv run python steps/db_upload/process.py \
   --input steps/generate_topics/output.json \
   --output steps/db_upload/output.json \
   --force
 ```
 
-> **Note:** This step requires the `DATABASE_URL` environment variable to be set. For production, also set `DATABASE_AUTH_TOKEN`.
+> **Note:** Without `DATABASE_URL`, this step fills `local.db` at the repo root.

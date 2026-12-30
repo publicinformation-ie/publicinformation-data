@@ -28,7 +28,7 @@ The authoritative step order is defined in [`../pipeline.json`](../pipeline.json
 | 18a | [`fill_foi_emails`](fill_foi_emails/) | Fills missing FOI emails from foi.gov.ie's directory and hand-checked overrides (no network). |
 | 19 | [`export_status`](export_status/) | Fan-in step: merges all step outputs into a unified per-body status report and writes the public JSON files consumed by the website. |
 | 20 | [`generate_topics`](generate_topics/) | Matches canonical FOI records to keyword-defined topics and writes `public/topics.json`. |
-| 21 | [`db_upload`](db_upload/) | Clears the six pipeline-data tables in the libSQL database and re-populates them from all upstream step outputs. |
+| 21 | [`db_upload`](db_upload/) | Clears the six pipeline-data tables in the local database and re-populates them from all upstream step outputs. Refuses the production database, which `publicinformation-web` owns. |
 
 > **Stub:** [`extract_disclosures`](extract_disclosures/) is a placeholder step (not yet implemented) for future PDF extraction. It currently produces no output.
 

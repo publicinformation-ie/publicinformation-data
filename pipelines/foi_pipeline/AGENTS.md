@@ -68,7 +68,7 @@ PYTHONPATH=".:../../src" python steps/export_status/process.py \
 20a. `fill_foi_emails` - Fills missing FOI emails from foi.gov.ie and overrides (no network)
 21. `export_status` - Fan-in merge of all step outputs (website data source)
 22. `generate_topics` - Groups FOI records into topics
-23. `db_upload` - Populates the libSQL database
+23. `db_upload` - Populates the local database (`local.db`); refuses the production database, which `publicinformation-web` owns
 
 ### Data Flow
 
@@ -80,7 +80,7 @@ find_public_bodies -> find_public_bodies_subject_to_foi -> resolve_website_urls 
     -> extract_disclosures_detect_header_row -> extract_disclosures_normalize_header
     -> extract_disclosures_normalize_rows -> extract_disclosures_canonicalize
     -> extract_disclosures_canonicalize_rows -> extract_disclosures_deduplicate
-    -> fill_foi_emails -> export_status -> generate_topics -> db_upload -> libSQL database
+    -> fill_foi_emails -> export_status -> generate_topics -> db_upload -> local.db
 ```
 
 ## Running the Pipeline
@@ -206,7 +206,7 @@ uv run python process.py --from validate_websites --public-body 1001 --stop-on-e
 | Concept | Location | Description |
 |---------|----------|-------------|
 | export_status | [steps/export_status/AGENTS.md](steps/export_status/AGENTS.md) | Fan-in merge of all step outputs (website data source) |
-| Database | [steps/db_upload/AGENTS.md](steps/db_upload/AGENTS.md) | libSQL database configuration and upload |
+| Database | [steps/db_upload/AGENTS.md](steps/db_upload/AGENTS.md) | Local database upload, and why production is refused |
 | Evaluation | [evaluation/AGENTS.md](evaluation/AGENTS.md) | Step evaluation framework with LLM judging |
 | Step Management | [steps/AGENTS.md](steps/AGENTS.md) | Adding/removing steps, documentation sync |
 | Experiments | [experiments/README.md](experiments/README.md) | Index of past experiments, learnings, and guidance for running new ones |

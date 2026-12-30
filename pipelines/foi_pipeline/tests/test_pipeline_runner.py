@@ -602,3 +602,33 @@ def test_is_stale_with_a_partial_file(tmp_path):
     (tmp_path / "output.partial.ndjson").write_text("{}\n")
     assert is_stale(step_out, prev_out=prev) is True
     assert is_stale(step_out, prev_out=None) is True
+
+
+# --- remote database settings are not passed to steps ---
+
+def _step_database_env(tmp_path, monkeypatch, url):
+    """The DATABASE_* settings a step receives. Only these are returned, so a
+    failing assertion cannot print the developer's other secrets."""
+    pipeline_dir = _make_pipeline(tmp_path, ["db_upload"])
+    monkeypatch.setenv("DATABASE_URL", url)
+    monkeypatch.setenv("DATABASE_AUTH_TOKEN", "secret-token")
+    monkeypatch.setattr(sys, "argv", ["process.py", str(pipeline_dir)])
+    with patch("lib.pipeline_runner.subprocess.run") as mock_run:
+        mock_run.return_value.returncode = 0
+        main()
+    env = mock_run.call_args.kwargs["env"]
+    return {k: v for k, v in env.items() if k.startswith("DATABASE_")}
+
+
+@pytest.mark.parametrize("url", ["libsql://db.example", "https://db.example", "http://db.example"])
+def test_orchestrator_hides_remote_database_from_steps(tmp_path, monkeypatch, capsys, url):
+    assert _step_database_env(tmp_path, monkeypatch, url) == {}
+    out = capsys.readouterr().out
+    assert "local.db" in out
+    assert "db.example" not in out
+    assert "secret-token" not in out
+
+
+def test_orchestrator_passes_local_database_to_steps(tmp_path, monkeypatch):
+    env = _step_database_env(tmp_path, monkeypatch, "file:./local.db")
+    assert env["DATABASE_URL"] == "file:./local.db"

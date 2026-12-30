@@ -1,12 +1,32 @@
 # db_upload
 
-Populates the libSQL database from pipeline output. Runs last in the pipeline.
+Fills a local database from pipeline output. Runs near the end of the pipeline.
+
+## Production is not updated here
+
+`publicinformation-web` owns the production database. Each deploy there refills the six pipeline tables from the published CSVs, in one transaction. To update production, publish the data, then run this in `publicinformation-web`:
+
+```bash
+bash scripts/deploy-local.sh
+```
+
+`db_upload` checks the database before it writes anything:
+
+| Database | Result |
+|---|---|
+| `foi_disclosures` has a `page_id` column (only the web repo adds it) | Exits non-zero. Nothing is written |
+| The check fails, for example on a network or permission error | Exits non-zero. Nothing is written |
+| `foi_disclosures` has no `page_id` column | Upload runs |
+| No `foi_disclosures` table (a new database) | Upload runs |
+
+`--force` does not bypass the check. It only means "run again although output exists".
 
 ## What it does
 
-1. Initialises the schema (idempotent — uses `CREATE TABLE IF NOT EXISTS`)
-2. Clears the six pipeline-data tables in dependency order
-3. Re-populates them from upstream step outputs
+1. Checks that the web repo does not own the database (see above)
+2. Initialises the schema (idempotent — uses `CREATE TABLE IF NOT EXISTS`)
+3. Clears the six pipeline-data tables in dependency order
+4. Re-populates them from upstream step outputs
 
 Tables written (in order):
 
@@ -55,21 +75,24 @@ Reads directly from sibling step directories (not via `--input`):
 | `DATABASE_URL` | `local.db` (SQLite file at repo root) | `file:./local.db` for SQLite, `https://…` for libSQL HTTP |
 | `DATABASE_AUTH_TOKEN` | *(empty)* | Bearer token for libSQL HTTP (not needed for local SQLite) |
 
-Set these in `.env.admin` (copy `.env.admin.example`).
+Local use needs neither. Nothing loads `.env.admin` automatically: its values apply only if you export them in your shell.
+
+The pipeline runner does not pass a remote `DATABASE_URL` to steps. A pipeline run therefore fills `local.db` even when your shell points at production. To fill a remote database that the web repo does not own, run this step directly.
 
 ## Local dev
 
 ```bash
-DATABASE_URL=file:./local.db python foi_pipeline/steps/db_upload/process.py \
-  --input foi_pipeline/steps/generate_topics/output.json \
-  --output foi_pipeline/steps/db_upload/output.json \
+DATABASE_URL=file:./local.db PYTHONPATH=pipelines/foi_pipeline:src \
+  uv run python pipelines/foi_pipeline/steps/db_upload/process.py \
+  --input pipelines/foi_pipeline/steps/generate_topics/output.json \
+  --output pipelines/foi_pipeline/steps/db_upload/output.json \
   --force
 ```
 
 Or run the full pipeline from `export_status` onward:
 
 ```bash
-DATABASE_URL=file:./local.db python foi_pipeline/process.py --from export_status
+uv run python pipelines/foi_pipeline/process.py pipelines/foi_pipeline --from export_status --stop-on-error
 ```
 
 ## Notable files
