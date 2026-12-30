@@ -1,7 +1,7 @@
 {
   "metadata": {
     "step": "fingerprint_disclosure_pages",
-    "completed_at": "2026-12-29T23:47:45.705537+00:00"
+    "completed_at": "2026-12-30T13:48:51.097380+00:00"
   },
   "results": [
     {
@@ -1695,6 +1695,69 @@
       "public_body_id": 1688,
       "name": "Sea-Fisheries Protection Authority (SFPA)",
       "disclosure_page_url": "https://www.sfpa.ie/What-We-Do/Corporate-Affairs/Customer-Service/Freedom-of-Information",
+      "page_hash": "sha256-e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "file_count": 0
+    },
+    {
+      "public_body_id": 1412,
+      "name": "IDA Ireland",
+      "disclosure_page_url": "https://www.idaireland.com/information-compliance",
+      "page_hash": "sha256-e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "file_count": 0
+    },
+    {
+      "public_body_id": 1507,
+      "name": "Mater Misericordiae University Hospital",
+      "disclosure_page_url": "https://www.mater.ie/freedom-of-information/",
+      "page_hash": "sha256-e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "file_count": 0
+    },
+    {
+      "public_body_id": 1519,
+      "name": "Mental Health Commission",
+      "disclosure_page_url": "https://www.mhcirl.ie/freedom-information-publication-scheme/foi-disclosure-log-and-other-information-be-published",
+      "page_hash": "sha256-e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "file_count": 0
+    },
+    {
+      "public_body_id": 1525,
+      "name": "Monaghan County Council",
+      "disclosure_page_url": "https://monaghan.ie/corporateservices/foi-disclosure-log-and-other-published-information/",
+      "page_hash": "sha256-e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "file_count": 0
+    },
+    {
+      "public_body_id": 1667,
+      "name": "Road Safety Authority",
+      "disclosure_page_url": "https://www.rsa.ie/about/freedom-of-information",
+      "page_hash": "sha256-e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "file_count": 0
+    },
+    {
+      "public_body_id": 1735,
+      "name": "South East Technological University",
+      "disclosure_page_url": "https://www.setu.ie/about/policies-and-documents/freedom-of-information/foi-disclosure-log",
+      "page_hash": "sha256-e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "file_count": 0
+    },
+    {
+      "public_body_id": 1762,
+      "name": "Sunbeam House Services CLG",
+      "disclosure_page_url": "https://sunbeam.ie/foi/",
+      "page_hash": "sha256-e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "file_count": 0
+    },
+    {
+      "public_body_id": 1767,
+      "name": "Sustainable Energy Authority of Ireland (SEAI)",
+      "disclosure_page_url": "https://www.seai.ie/about/corporate-governance/foi-publication-scheme",
+      "page_hash": "sha256-e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "file_count": 0
+    },
+    {
+      "public_body_id": 1847,
+      "name": "Veterinary Council of Ireland",
+      "disclosure_page_url": "https://vci.ie/freedom-of-information/",
       "page_hash": "sha256-e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "file_count": 0
     }

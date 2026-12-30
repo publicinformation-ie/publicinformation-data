@@ -206,6 +206,9 @@ def _is_stub_pair(left: str, right: str) -> bool:
     # "can I ..." opens a request; it is not the end of a word cut in two.
     if _QUESTION_START_RE.match(right):
         return False
+    # "…/0001/FOI" | "journalist": a whole reference, then a whole category.
+    if "reference" in cell_kinds(left) and "requester" in cell_kinds(right):
+        return False
     # Letters of any alphabet: "líon" is one word, not the stub "l".
     last_m = re.search(r"[^\W\d_]+$", left)
     first_m = re.match(r"[^\W\d_]+", right)

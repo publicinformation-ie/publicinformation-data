@@ -802,5 +802,93 @@
     "disclosure_page_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/",
     "source_method": "manual",
     "overridden": true
+  },
+  {
+    "public_body_id": 1229,
+    "name": "Donegal Education and Training Board",
+    "foi_page_url": "https://www.donegaletb.ie/donegal-etb/freedom-of-information/",
+    "disclosure_page_url": "https://www.donegaletb.ie/donegal-etb/publications-resources/",
+    "source_method": "manual",
+    "overridden": true
+  },
+  {
+    "public_body_id": 1412,
+    "name": "IDA Ireland",
+    "foi_page_url": "https://www.idaireland.com/information-compliance",
+    "disclosure_page_url": "https://www.idaireland.com/information-compliance",
+    "source_method": "manual",
+    "overridden": true
+  },
+  {
+    "public_body_id": 1507,
+    "name": "Mater Misericordiae University Hospital",
+    "foi_page_url": "https://www.mater.ie/freedom-of-information/",
+    "disclosure_page_url": "https://www.mater.ie/freedom-of-information/",
+    "source_method": "manual",
+    "overridden": true
+  },
+  {
+    "public_body_id": 1519,
+    "name": "Mental Health Commission",
+    "foi_page_url": "https://www.mhcirl.ie/freedom-information-publication-scheme/foi-disclosure-log-and-other-information-be-published",
+    "disclosure_page_url": "https://www.mhcirl.ie/freedom-information-publication-scheme/foi-disclosure-log-and-other-information-be-published",
+    "source_method": "manual",
+    "overridden": true
+  },
+  {
+    "public_body_id": 1525,
+    "name": "Monaghan County Council",
+    "foi_page_url": "https://monaghan.ie/corporateservices/foi-disclosure-log-and-other-published-information/",
+    "disclosure_page_url": "https://monaghan.ie/corporateservices/foi-disclosure-log-and-other-published-information/",
+    "source_method": "manual",
+    "overridden": true
+  },
+  {
+    "public_body_id": 1735,
+    "name": "South East Technological University",
+    "foi_page_url": "https://www.setu.ie/about/policies-and-documents/freedom-of-information/foi-disclosure-log",
+    "disclosure_page_url": "https://www.setu.ie/about/policies-and-documents/freedom-of-information/foi-disclosure-log",
+    "source_method": "manual",
+    "overridden": true
+  },
+  {
+    "public_body_id": 1767,
+    "name": "Sustainable Energy Authority of Ireland (SEAI)",
+    "foi_page_url": "https://www.seai.ie/about/corporate-governance/foi-publication-scheme",
+    "disclosure_page_url": "https://www.seai.ie/about/corporate-governance/foi-publication-scheme",
+    "source_method": "manual",
+    "overridden": true
+  },
+  {
+    "public_body_id": 1667,
+    "name": "Road Safety Authority",
+    "foi_page_url": "https://www.rsa.ie/about/freedom-of-information",
+    "disclosure_page_url": "https://www.rsa.ie/about/freedom-of-information",
+    "source_method": "manual",
+    "overridden": true
+  },
+  {
+    "public_body_id": 1754,
+    "name": "State Examinations Commission (SEC)",
+    "foi_page_url": "https://www.examinations.ie?l=en&mc=fo&sc=fi",
+    "disclosure_page_url": "https://www.examinations.ie?l=en&mc=fo&sc=fi",
+    "source_method": "manual",
+    "overridden": true
+  },
+  {
+    "public_body_id": 1762,
+    "name": "Sunbeam House Services CLG",
+    "foi_page_url": "https://sunbeam.ie/foi/",
+    "disclosure_page_url": "https://sunbeam.ie/foi/",
+    "source_method": "manual",
+    "overridden": true
+  },
+  {
+    "public_body_id": 1847,
+    "name": "Veterinary Council of Ireland",
+    "foi_page_url": "https://vci.ie/freedom-of-information/",
+    "disclosure_page_url": "https://vci.ie/freedom-of-information/",
+    "source_method": "manual",
+    "overridden": true
   }
 ]

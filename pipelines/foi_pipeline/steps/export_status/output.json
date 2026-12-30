@@ -1,7 +1,7 @@
 {
   "metadata": {
     "step": "export_status",
-    "completed_at": "2026-12-30T04:02:17.832317+00:00"
+    "completed_at": "2026-12-30T13:54:38.000689+00:00"
   },
   "public_bodies": [
     {
@@ -2297,18 +2297,19 @@
         },
         "disclosures_page": {
           "url": "https://www.donegaletb.ie/donegal-etb/publications-resources/",
-          "status": "success"
+          "status": "success",
+          "verified": true
         },
         "disclosure_files": {
-          "total": 1,
-          "valid": 0,
+          "total": 11,
+          "valid": 11,
           "failed": 0,
           "status": "success"
         },
         "foi_requests": {
-          "valid": 0,
+          "valid": 78,
           "errors": 0,
-          "status": "failed"
+          "status": "success"
         }
       },
       "public_body_name": "Donegal Education and Training Board",
@@ -3575,19 +3576,20 @@
           "source_url": "https://foi.gov.ie/foi_units/ida-ireland/"
         },
         "disclosures_page": {
-          "url": null,
-          "status": "not_attempted"
+          "url": "https://www.idaireland.com/information-compliance",
+          "status": "success",
+          "verified": true
         },
         "disclosure_files": {
-          "total": 0,
-          "valid": 0,
+          "total": 3,
+          "valid": 3,
           "failed": 0,
-          "status": "failed"
+          "status": "success"
         },
         "foi_requests": {
-          "valid": 0,
+          "valid": 171,
           "errors": 0,
-          "status": "failed"
+          "status": "success"
         }
       },
       "public_body_name": "IDA Ireland",
@@ -4885,19 +4887,20 @@
           "source_url": "https://foi.gov.ie/foi_units/mater-misericordiae-hospital/"
         },
         "disclosures_page": {
-          "url": null,
-          "status": "not_attempted"
+          "url": "https://www.mater.ie/freedom-of-information/",
+          "status": "success",
+          "verified": true
         },
         "disclosure_files": {
-          "total": 0,
-          "valid": 0,
+          "total": 4,
+          "valid": 4,
           "failed": 0,
-          "status": "failed"
+          "status": "success"
         },
         "foi_requests": {
-          "valid": 0,
+          "valid": 134,
           "errors": 0,
-          "status": "failed"
+          "status": "success"
         }
       },
       "public_body_name": "Mater Misericordiae University Hospital",
@@ -5106,19 +5109,20 @@
           "source_url": "https://foi.gov.ie/foi_units/mental-health-commission/"
         },
         "disclosures_page": {
-          "url": null,
-          "status": "not_attempted"
+          "url": "https://www.mhcirl.ie/freedom-information-publication-scheme/foi-disclosure-log-and-other-information-be-published",
+          "status": "success",
+          "verified": true
         },
         "disclosure_files": {
-          "total": 0,
-          "valid": 0,
+          "total": 13,
+          "valid": 13,
           "failed": 0,
-          "status": "failed"
+          "status": "success"
         },
         "foi_requests": {
-          "valid": 0,
+          "valid": 149,
           "errors": 0,
-          "status": "failed"
+          "status": "success"
         }
       },
       "public_body_name": "Mental Health Commission",
@@ -7101,19 +7105,20 @@
           "status": "not_attempted"
         },
         "disclosures_page": {
-          "url": null,
-          "status": "not_attempted"
+          "url": "https://www.setu.ie/about/policies-and-documents/freedom-of-information/foi-disclosure-log",
+          "status": "success",
+          "verified": true
         },
         "disclosure_files": {
-          "total": 0,
-          "valid": 0,
+          "total": 4,
+          "valid": 4,
           "failed": 0,
-          "status": "failed"
+          "status": "success"
         },
         "foi_requests": {
-          "valid": 0,
+          "valid": 77,
           "errors": 0,
-          "status": "failed"
+          "status": "success"
         }
       },
       "public_body_name": "South East Technological University",
@@ -7283,18 +7288,19 @@
         },
         "disclosures_page": {
           "url": "https://www.examinations.ie?l=en&mc=fo&sc=fi",
-          "status": "success"
+          "status": "success",
+          "verified": true
         },
         "disclosure_files": {
-          "total": 0,
-          "valid": 0,
+          "total": 10,
+          "valid": 10,
           "failed": 0,
-          "status": "failed"
+          "status": "success"
         },
         "foi_requests": {
-          "valid": 0,
+          "valid": 264,
           "errors": 0,
-          "status": "failed"
+          "status": "success"
         }
       },
       "public_body_name": "State Examinations Commission (SEC)",
@@ -7427,19 +7433,20 @@
           "source_url": "https://foi.gov.ie/foi_units/sunbeam-house-services/"
         },
         "disclosures_page": {
-          "url": null,
-          "status": "not_attempted"
+          "url": "https://sunbeam.ie/foi/",
+          "status": "success",
+          "verified": true
         },
         "disclosure_files": {
-          "total": 0,
-          "valid": 0,
+          "total": 1,
+          "valid": 1,
           "failed": 0,
-          "status": "failed"
+          "status": "success"
         },
         "foi_requests": {
-          "valid": 0,
+          "valid": 11,
           "errors": 0,
-          "status": "failed"
+          "status": "success"
         }
       },
       "public_body_name": "Sunbeam House Services CLG",
@@ -7463,19 +7470,20 @@
           "source_url": "https://foi.gov.ie/foi_units/sustainable-energy-authority-of-ireland/"
         },
         "disclosures_page": {
-          "url": null,
-          "status": "not_attempted"
+          "url": "https://www.seai.ie/about/corporate-governance/foi-publication-scheme",
+          "status": "success",
+          "verified": true
         },
         "disclosure_files": {
-          "total": 0,
-          "valid": 0,
+          "total": 9,
+          "valid": 9,
           "failed": 0,
-          "status": "failed"
+          "status": "success"
         },
         "foi_requests": {
-          "valid": 0,
+          "valid": 299,
           "errors": 0,
-          "status": "failed"
+          "status": "success"
         }
       },
       "public_body_name": "Sustainable Energy Authority of Ireland (SEAI)",
@@ -8412,19 +8420,20 @@
           "verified": true
         },
         "disclosures_page": {
-          "url": null,
-          "status": "not_attempted"
+          "url": "https://vci.ie/freedom-of-information/",
+          "status": "success",
+          "verified": true
         },
         "disclosure_files": {
-          "total": 0,
-          "valid": 0,
+          "total": 1,
+          "valid": 1,
           "failed": 0,
-          "status": "failed"
+          "status": "success"
         },
         "foi_requests": {
-          "valid": 0,
+          "valid": 93,
           "errors": 0,
-          "status": "failed"
+          "status": "success"
         }
       },
       "public_body_name": "Veterinary Council of Ireland",
@@ -9588,13 +9597,13 @@
           "verified": true
         },
         "disclosure_files": {
-          "total": 1,
-          "valid": 1,
+          "total": 10,
+          "valid": 10,
           "failed": 0,
           "status": "success"
         },
         "foi_requests": {
-          "valid": 46,
+          "valid": 486,
           "errors": 0,
           "status": "success"
         }
@@ -9951,17 +9960,18 @@
           "source_url": "https://foi.gov.ie/foi_units/monaghan-co-co/"
         },
         "disclosures_page": {
-          "url": null,
-          "status": "not_attempted"
+          "url": "https://monaghan.ie/corporateservices/foi-disclosure-log-and-other-published-information/",
+          "status": "success",
+          "verified": true
         },
         "disclosure_files": {
-          "total": 7,
-          "valid": 6,
+          "total": 8,
+          "valid": 8,
           "failed": 0,
           "status": "success"
         },
         "foi_requests": {
-          "valid": 314,
+          "valid": 469,
           "errors": 0,
           "status": "success"
         }
@@ -10100,19 +10110,20 @@
           "source_url": "https://foi.gov.ie/foi_units/road-safety-authority/"
         },
         "disclosures_page": {
-          "url": null,
-          "status": "not_attempted"
+          "url": "https://www.rsa.ie/about/freedom-of-information",
+          "status": "success",
+          "verified": true
         },
         "disclosure_files": {
-          "total": 0,
-          "valid": 0,
+          "total": 30,
+          "valid": 30,
           "failed": 0,
-          "status": "failed"
+          "status": "success"
         },
         "foi_requests": {
-          "valid": 0,
+          "valid": 639,
           "errors": 0,
-          "status": "failed"
+          "status": "success"
         }
       },
       "public_body_name": "Road Safety Authority",

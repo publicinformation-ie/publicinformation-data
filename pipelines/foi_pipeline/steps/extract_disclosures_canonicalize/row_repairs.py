@@ -76,6 +76,7 @@ def apply_row_overrides(records: list, overrides: dict) -> tuple[list, list]:
     - append_to: the row is a fragment of the request `target`
     - duplicate_of: the same request is published as `target`
     - exclude: the row is not a request
+    - log: the row stays as it is, and `error_type` is logged for it
 
     An entry whose row or target is not as recorded changes nothing and is logged.
     """
@@ -98,6 +99,9 @@ def apply_row_overrides(records: list, overrides: dict) -> tuple[list, list]:
                               "row_id": row_id}
             errors.append(_error(stub, "RowOverrideMismatch",
                                  "Row or target differs from row_overrides.json; not applied"))
+            continue
+        if action == "log":
+            errors.append(_error(record, entry["error_type"], entry["reason"]))
             continue
         if action == "set":
             record.update(entry["fields"])

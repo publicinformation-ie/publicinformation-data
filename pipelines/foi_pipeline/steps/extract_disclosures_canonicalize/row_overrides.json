@@ -687,5 +687,691 @@
   "699e91b29ae8": {"file_url": "https://assets.gov.ie/static/documents/foi-requests-january-march-2022.pdf", "action": "set", "expect": "department relating to complaints of or investigations into workplace sexual harassment. I would like my request to cover the last five years.", "fields": {"request_description": "Any information, documents, or correspondence held by this department relating to complaints of or investigations into workplace sexual harassment. I would like my request to cover the last five years."}, "reason": "Part of the description was read into the decision cell and lost when the decision was mapped; entered as printed (checked 2026-12-30)."},
   "1d79f4d76022": {"file_url": "https://assets.gov.ie/static/documents/foi-requests-january-march-2022.pdf", "action": "set", "expect": "your department regarding muscovite mica and pyrite 2. All correspondence between TDs and Government officials in your department regarding the muscovite mica and pyrite compensation schemes The request is for records to include – but not limited to: Internal and external correspondence  Minutes of meetings  Notes or memos in relation to discussion or telephone calls ", "fields": {"request_description": "1. All correspondence between TDs and Government officials in your department regarding muscovite mica and pyrite 2. All correspondence between TDs and Government officials in your department regarding the muscovite mica and pyrite compensation schemes The request is for records to include – but not limited to: Internal and external correspondence  Minutes of meetings  Notes or memos in relation to discussion or telephone calls "}, "reason": "Part of the description was read into the decision cell and lost when the decision was mapped; entered as printed (checked 2026-12-30)."},
   "2c351bd01592": {"file_url": "https://assets.gov.ie/static/documents/foi-requests-january-march-2022.pdf", "action": "set", "expect": "Minister/Minister of State from June 2020 to date.", "fields": {"request_description": "A breakdown of Official Entertainment; spending for each Minister/Minister of State from June 2020 to date."}, "reason": "Part of the description was read into the decision cell and lost when the decision was mapped; entered as printed (checked 2026-12-30)."},
-  "5f2fe4dc01a5": {"file_url": "https://assets.gov.ie/static/documents/foi-requests-january-march-2022.pdf", "action": "set", "expect": "dhéanamh ar na taifid seo a leanas – Gach taifid agus comhfhreagras a bhaineann leis an plean gnó atá á fhorbairt do Ché Mhachaire Rabhartaigh ón 1.1.21 chun dáta", "fields": {"request_description": "Faoin Acht um Shaoráil Faisnéise 2014, is mian liom iarratas a dhéanamh ar na taifid seo a leanas – Gach taifid agus comhfhreagras a bhaineann leis an plean gnó atá á fhorbairt do Ché Mhachaire Rabhartaigh ón 1.1.21 chun dáta"}, "reason": "Part of the description was read into the decision cell and lost when the decision was mapped; entered as printed (checked 2026-12-30)."}
+  "5f2fe4dc01a5": {"file_url": "https://assets.gov.ie/static/documents/foi-requests-january-march-2022.pdf", "action": "set", "expect": "dhéanamh ar na taifid seo a leanas – Gach taifid agus comhfhreagras a bhaineann leis an plean gnó atá á fhorbairt do Ché Mhachaire Rabhartaigh ón 1.1.21 chun dáta", "fields": {"request_description": "Faoin Acht um Shaoráil Faisnéise 2014, is mian liom iarratas a dhéanamh ar na taifid seo a leanas – Gach taifid agus comhfhreagras a bhaineann leis an plean gnó atá á fhorbairt do Ché Mhachaire Rabhartaigh ón 1.1.21 chun dáta"}, "reason": "Part of the description was read into the decision cell and lost when the decision was mapped; entered as printed (checked 2026-12-30)."},
+  "640430ad0664": {
+    "file_url": "https://www.rsa.ie/docs/default-source/about/2nd-quarter-202658f8c23727ec4380b1522be3581687e5.pdf?sfvrsn=54148152_1",
+    "action": "exclude",
+    "expect": "MMaatteerriiaall",
+    "reason": "The column headings printed again, each letter doubled in the text layer. Not a request (checked 2026-12-30)."
+  },
+  "e3dd78d625ec": {
+    "file_url": "https://www.seai.ie/sites/default/files/about/corporate-governance/foi-publication-scheme/Information-Request-Disclosure-Log-2023.pdf",
+    "action": "exclude",
+    "expect": "",
+    "reason": "The decision date and decision of request 23, printed one line above the rest of its row. Put back on request 23 (checked 2026-12-30)."
+  },
+  "22bb78686fe5": {
+    "file_url": "https://www.seai.ie/sites/default/files/about/corporate-governance/foi-publication-scheme/Information-Request-Disclosure-Log-2023.pdf",
+    "action": "set",
+    "expect": "scheme",
+    "fields": {
+      "request_description": "Economic/Income profile of grant recipients & minutes/correspondence with DECC on retrofit loan scheme",
+      "decision_date": "2023-11-27",
+      "decision_status": "Part-Granted"
+    },
+    "reason": "Request 23 is taller than one line; its first line was read with request 22. Checked against the page (2026-12-30)."
+  },
+  "52cf914b69a0": {
+    "file_url": "https://www.seai.ie/sites/default/files/about/corporate-governance/foi-publication-scheme/Information-Request-Disclosure-Log-2023.pdf",
+    "action": "set",
+    "expect": "All information on a named retrofit project",
+    "fields": {
+      "request_description": "All information on a named retrofit project."
+    },
+    "reason": "The first line of request 23 was read with this one. Checked against the page (2026-12-30)."
+  },
+  "679ee08e47bc": {
+    "file_url": "https://drive.google.com/uc?export=download&id=1ZIclQU2-NNgQIFLm3NtqoGaSWyrJ2kce",
+    "action": "set",
+    "expect": "Request for payments to companies",
+    "fields": {
+      "request_description": "(Request for payments to companies as listed) An meid airgead a caitheadh ar earraí, ar sheirbhísí, ar bia nó ar eile ó na comhlachtaí mar atá liostaithe"
+    },
+    "reason": "The second line of the decision column was read into the start of the description. Checked against the page (2026-12-30)."
+  },
+  "edbb5044a27c": {
+    "file_url": "https://drive.google.com/uc?export=download&id=1MheTK9fPZcYAZZObEe8810BCvJlnX2Qi",
+    "action": "exclude",
+    "expect": "Request for audits signed off",
+    "reason": "Request 26.01 is printed again in the Q2 2026 log with its decision (Part-Granted). This Q1 copy shows it as Ongoing (checked 2026-12-30)."
+  },
+  "ecdad941b436": {
+    "file_url": "https://www.mhcirl.ie/sites/default/files/2024-08/FOI%20Disclosure%20Log%202023.pdf",
+    "action": "append_to",
+    "target": "3e130f8f3b2c",
+    "expect": "2. A full copy of your Risk",
+    "reason": "Item 2 of the request above it, split off over a page break (checked 2026-12-30)."
+  },
+  "4f900573eae5": {
+    "file_url": "https://www.fisheriesireland.ie/sites/default/files/2024-05/ifi-foi-disclosure-log_q1-q4-2022.pdf",
+    "action": "set",
+    "expect": "Inland Fisheries Sorca Clarke (Longford ",
+    "reason": "The camelot reading split this cell in the wrong place; taken from the page (checked 2026-12-30).",
+    "fields": {
+      "date_received": "2022-02-25",
+      "request_description": "Request Department of Communications, Climate Action and Environment Inland Fisheries Sorca Clarke (Longford – Westmeath, Sinn Fein) Link to this: individually in context. 170. To ask the Minister for Communications, Climate Action and Environment if he has spoken with the CEO of Inland Fisheries Ireland to date in 2022. (10077/22) Eamon Ryan (Dublin Bay South, Green Party) Link to this: individually in context. I have not spoken with the CEO of Inland Fisheries Ireland in 2022 but senior officials in my Department engage regularly with the CEO through regular meetings, by phone and e-mail correspondence, I am regularly briefed and updated on significant issues which arise. FOI request – unredacted all meeting minutes, emails, correspondences and list of phone calls between the CEO and department officials as referenced."
+    }
+  },
+  "64d807721fe2": {
+    "file_url": "https://www.fisheriesireland.ie/sites/default/files/2024-05/ifi-foi-disclosure-log_q1-q4-2022.pdf",
+    "action": "set",
+    "expect": "Inland Fisheries Sorca Clarke (Longford ",
+    "reason": "The camelot reading split this cell in the wrong place; taken from the page (checked 2026-12-30).",
+    "fields": {
+      "date_received": "2022-02-25",
+      "request_description": "Request Department of Communications, Climate Action and Environment Inland Fisheries Sorca Clarke (Longford – Westmeath, Sinn Fein) Link to this: individually in context. 170. To ask the Minister for Communications, Climate Action and Environment if he has spoken with the CEO of Inland Fisheries Ireland to date in 2022. (10077/22) Eamon Ryan (Dublin Bay South, Green Party) Link to this: individually in context. I have not spoken with the CEO of Inland Fisheries Ireland in 2022 but senior officials in my Department engage regularly with the CEO through regular meetings, by phone and e-mail correspondence, I am regularly briefed and updated on significant issues which arise. FOI request – unredacted all meeting minutes, emails, correspondences and list of phone calls between the CEO and department officials as referenced."
+    }
+  },
+  "1a493fdb60c7": {
+    "file_url": "https://www.fisheriesireland.ie/sites/default/files/2024-05/ifi-foi-disclosure-log_q1-q4-2022.pdf",
+    "action": "set",
+    "expect": "- A copy of all invoices/receipts associ",
+    "reason": "The camelot reading split this cell in the wrong place; taken from the page (checked 2026-12-30).",
+    "fields": {
+      "date_received": "2022-02-25",
+      "request_description": "Under the FOI Act 2014, I am seeking the following: - A copy of all invoices/receipts associated with a visit by IFI staff to the USA in January. - An itinerary for the visit - A spreadsheet/record/database of all costs incurred on the trip if available - A list of those who travelled I would prefer to receive this information electronically, ideally in its original electronic format."
+    }
+  },
+  "4c75b45dcd0b": {
+    "file_url": "https://www.fisheriesireland.ie/sites/default/files/2024-05/ifi-foi-disclosure-log_q1-q4-2022.pdf",
+    "action": "set",
+    "expect": "21/06/2022 Under the Freedom of Informat",
+    "reason": "The camelot reading split this cell in the wrong place; taken from the page (checked 2026-12-30).",
+    "fields": {
+      "date_received": "2022-06-21",
+      "request_description": "Under the Freedom of Information (FOI) Act 2014, I am seeking all records of dispensations given to angling clubs by the now defunct Western Regional Fisheries Board (WRFB) to remove invasive pike and invasive coarse fish from Lough Corrib SAC in excess of the number and size specified in the Conservation of Pike Bye-Law No. 809 of 2006 and the Conservation and Prohibition on Sale of Coarse Fish Bye-Law No. 806 of 2006 from July 20th 2006 to July 1st 2010 inclusive."
+    }
+  },
+  "de3f7d4f0c4b": {
+    "file_url": "https://www.fisheriesireland.ie/sites/default/files/2024-05/ifi-foi-disclosure-log_q1-q4-2022.pdf",
+    "action": "set",
+    "expect": "01/12/2022 Under the Freedom of Informat",
+    "reason": "The camelot reading split this cell in the wrong place; taken from the page (checked 2026-12-30).",
+    "fields": {
+      "date_received": "2022-12-01",
+      "request_description": "Under the Freedom of Information (FOI) Act 2014, I am seeking all records of communications between the East Corrib Alliance (ECA) and Inland Fisheries Ireland (IFI) since January 1st 2021."
+    }
+  },
+  "15a8eb3da226": {
+    "file_url": "https://www.fisheriesireland.ie/sites/default/files/2024-05/ifi-foi-disclosure-log_q1-q4-2022.pdf",
+    "action": "set",
+    "expect": "Rescoped request: FOI request relates to",
+    "reason": "The word \"IFI\", cut at the column edge, was read into the requester; taken from the page (checked 2026-12-30).",
+    "fields": {
+      "requester_type": "Business/Interest Group",
+      "request_description": "Rescoped request: FOI request relates to the three bullet points within consultancy’s letter dated 22 September 2022. These points may be summarised to request the following information relating to the Management and Control of Invasive Plant Species Tender (the “tender”): • All internal IFI communications including minutes of meetings, papers and reports (including board papers, pre and post tender reports), email correspondence, attendance notes and letters (date range of 1 July 2022 – 22 September 2022); • All external communications (including minutes of meetings, emails and letters) between IFI and Invas Biosecurity Limited and/or xxxxxxxx (date range of 1 July 2022 – 22 September 2022); • More specifically (but there may be an overlap with the two points above), all internal and external IFI communications including minutes of meetings, evaluation panel records (redacted if necessary), email correspondence, attendance notes, letters and any reports confirming the budgetary concerns stemming from the initial tender request (date range of 19 August 2022 – 7 September 2022). The following key search words should also be searched for the date range from 1 July 2022 – 22 September 2022 (and any results relating to any aspect of the tender be provided): •“INVAS” and “Consultancy Name”; •“xxxxxxxxxxx”; •“Consultancy name” or “XXX”."
+    }
+  },
+  "0ed0ec614c9b": {
+    "file_url": "https://cms.mater.ie/documents/402/FOI_Disclosure_Log_2022.pdf",
+    "action": "set",
+    "expect": "I would like to make a request for a cop",
+    "reason": "The end of the requester type ran past the column edge into the description (checked 2026-12-30).",
+    "fields": {
+      "requester_type": "External Healthcare Professional/GP",
+      "request_description": "I would like to make a request for a copy of some Mater Hospital policy documents: Current policy in use with regards to clinical handover Current policy document in use on admission and discharge"
+    },
+    "known_issues": [
+      {
+        "field": "requester_type",
+        "issue_type": "UnrecognizedRequesterType",
+        "raw_value": "External Healthcare Professional/GP"
+      }
+    ]
+  },
+  "7cbc846408d1": {
+    "file_url": "https://cms.mater.ie/documents/407/FOI_Disclosure_Log_2023_JlfWXeQ.pdf",
+    "action": "set",
+    "expect": "Q1. Can you please list the number of de",
+    "reason": "The first line lies under the repeated page heading; taken from the text of the page (checked 2026-12-30).",
+    "fields": {
+      "request_description": "Under the Freedom of Information Act, I would request you to respond to questions included in the attachment. Q1. Can you please list the number of devices deployed by your organisation for the following? Device Type Number of Devices Desktop PCs Laptops Mobile Phones Printers Multi Functional Devices (MFDs) Tablets Physical Servers Storage Devices (for example: NAS, SAN) Networking Infrastructure (for example: Switches, Routers, Interfaces, Wireless Access Points) Security Infrastructure (for example: Firewalls, Intrusion Detection Systems (IDS), Virus Monitoring Tools) Q2. Does your organisation have any plans to procure below software applications, if yes then please provide required information in the below format? Application Name Estimated/Total Cost Duration Digital Electronic Discharge Systems Maternity Information Systems Laboratory Information Management System Q3. Can your organisation provide Clinical ICT Strategy key decisions and priorities or ICT strategy documents for present and future years? 23/24 24/25 25/26 26/27 27/28 Key Decisions Priorities"
+    }
+  },
+  "06fa151b0ad2": {
+    "file_url": "https://cms.mater.ie/documents/407/FOI_Disclosure_Log_2023_JlfWXeQ.pdf",
+    "action": "set",
+    "expect": "the treatment of Emphysema; a type of ch",
+    "reason": "The first line lies under the repeated page heading; taken from the text of the page (checked 2026-12-30).",
+    "fields": {
+      "request_description": "I am writing to you under the Freedom of Information (FOI) Act 2000, to request the following information regarding Endobronchial Valves for the treatment of Emphysema; a type of chronic obstructive pulmonary disease (COPD), and the following information regarding Central Airway Tumour Management. Endobronchial Valves Question 1 Between 1 April 2022 to 31 March 2023, how many procedures did the Trust perform, which involved the use of an Endobronchial Valve? Number of procedures (n) Question 2* Between 1 April 2022 to 31 March 2023, how many Lungs Volume Reduction Surgery and Air Leak Management procedures did the Trust perform, which involved the use of an Endobronchial Valve? Number of Lung Volume Reduction Surgery (LVRS) procedures (n) Number of Air Leak Management procedures (n) *The sum of LVRS and Air Leak Management procedures, is expected to be equivalent to the number of procedures the Trust performed in which an Endobronchial Valve was used between 1 April 2022 to 31 March 2023. Question 3 Between 1 April 2022 to 31 March 2023, how many Endobronchial Valves has the Trust used? Number of Endobronchial Valves used (n) Question 4 The Pulmonx ZephyrÂ® Endobronchial Valve System is an implantable bronchial valve for the bronchosopic treatment of adult patients with hyperinflation. There are 4 different types of Pulmonx ZephyrÂ® Endobronchial Valves. Between 1 April 2022 to 31 March 2023, how many Pulmonx ZephyrÂ® Endobronchial Valves did the Trust use? Please provide your response under the relevant Pulmonx ZephyrÂ® Endobronchial Valve heading in the table below. Example: 44 Zephyr 4.0 Endobronchial Valve (Zephyr 4.0 EBV) used between 1 April 2022 to 31 March 2023 Type of Pulmonx ZephyrÂ® Endobronchial Valve System Zephyr 4.0 Endobronchial Valve (Zephyr 4.0 EBV)Zephyr 4.0-LP Endobronchial Valve (Zephyr 4.0-LP EBV)Zephyr 5.5 Endobronchial Valve (Zephyr 5.5 EBV)Zephyr 5.5-LP Endobronchial Valve (Zephyr 5.5-LP EBV) Question 5 Does the Trust own a Chartis SystemÂ® (Pulmonx Inc., Redwood City, CA, USA)?"
+    }
+  },
+  "3f20bcf6ccd2": {
+    "file_url": "https://www.rsa.ie/docs/default-source/about/freedom-of-information/2019/foi-2nd-qrt-2019.pdf?sfvrsn=c8bd3259_3",
+    "action": "set",
+    "expect": "In relation to complaints made to the NC",
+    "reason": "The list number \"1)\" of the description was read into the requester (checked 2026-12-30).",
+    "fields": {
+      "requester_type": "Journalist",
+      "request_description": "1) In relation to complaints made to the NCTS (National Car Testing Service). The number of complaints made to NCT centres (per county, per year). 2) In relation to complaints made to the NCTS (National Car Testing Service). Copies/transcripts of all complaints made in relation to NCT centres in County. Cavan/personnel based in County Cavan NCT Centres. Copies/transcripts of all complaints made in relation to NCT centres in County Monaghan/personnel based in County Monaghan NCT Centres. With the result of each complaint included. 3) In relation to appeals of the refusal of an NCT Certificate. The number of appeals of the refusal of an NCT Certificate made to each NCT Centre (per county, per year). 4) In relation to appeals of the refusal of an NCT Certificate. Copies/transcripts of all appeals made in relation to the refusal of an NCT Certificate at an NCT Centre in County Cavan. Copies/transcripts of all appeals made in relation to the refusal of an NCT Certificate at an NCT Centre in County Monaghan."
+    }
+  },
+  "1a600ce12345": {
+    "file_url": "https://www.examinations.ie/misc-doc/EN-AU-60631869.pdf",
+    "action": "set",
+    "expect": "Statistics relating to 2025 Deferred Lea",
+    "reason": "The decision date cell holds a note, not one date (checked 2026-12-30).",
+    "fields": {
+      "decision_date": null
+    },
+    "known_issues": [
+      {
+        "field": "decision_date",
+        "issue_type": "UnparseableDate",
+        "raw_value": "No Response for initial request. Internal review decision issued on 16/01/2026"
+      }
+    ]
+  },
+  "17a87ab0c90c": {
+    "file_url": "https://www.examinations.ie/misc-doc/EN-DP-41066757.pdf",
+    "action": "set",
+    "expect": "A request for: 1. The total number of st",
+    "reason": "The log gives 02/08/20223, which is not a date (checked 2026-12-30).",
+    "fields": {
+      "date_received": null
+    },
+    "known_issues": [
+      {
+        "field": "date_received",
+        "issue_type": "UnparseableDate",
+        "raw_value": "02/08/20223"
+      }
+    ]
+  },
+  "ca37e2fd5d24": {
+    "file_url": "https://www.mhcirl.ie/sites/default/files/2026-02/FOI%20Disclosure%20Log%202025.pdf",
+    "action": "set",
+    "expect": "10 items in the request: (i) Copies of a",
+    "reason": "The rest of the request is on the next page, under a repeated heading (checked 2026-12-30).",
+    "fields": {
+      "request_description": "10 items in the request: (i) Copies of all correspondence, notes and electronic communication between the Mental Health Commission and the Department of Children, Equality, Disability, Integration and Youth (including the offices of the relevant Ministers) concerning the operation, implementation and budget of the Assisted Decision Making (Capacity) Act 2015 (the 2015 Act) between 1 January 2024 and 15 January 2025. (ii) Copies of all correspondence, notes and electronic communication between the Decision Support Service and the Department of Children, Equality, Disability, Integration and Youth (including the offices of the relevant Ministers) concerning the operation, implementation and budget of the 2015 Act between 1 January 2024 and 15 January 2025. (iii) Copies of all policy documents or written procedures on how to process and approve the creation of an Enduring Power of Attorney (EPA) in urgent or emergency circumstances under the 2015 Act. If there are no such documents, a description of the process that applies to the handling of requests for the creation of an EPA in urgent or emergency circumstances. (iv) Copies of any internal review of the operation, implementation and budget of the Mental Health 2015 Act since April 2023. (v) Copies of any independent review carried out by an external body, advisor or contractor of the operation, implementation and budget of the 2015 Act since April 2023. (vi) Copies of any capacity planning documents held by the Mental Health Commission and Decision Support Service in relation to the staffing and budget requirements to handle the expected number of applications under the 2015 Act. (vii) A copy of the policy document or, if not available, a description of the process that applies to the handling of requests for assistance where the user or person acting on their behalf indicates that the person either cannot or does not want to use the DSS online portal for the creation of an EPA. (viii) Copies of any report into the number and nature of complaints received by the Mental Health Commission and Decision Support Service into the operation of implementation of the 2015 Act. (ix) Copies of any documents, correspondence or internal communications relating to additional resources allocated to the EPA Helpdesk operated by the Decision Support Service. (x) Any communications strategy documents, correspondence or internal communications relating to how the Mental Health Commission and Decision Support Service handle public comments or criticism of the operation, implementation of budget of the 2015 Act."
+    }
+  },
+  "fcefa6cf32f9": {
+    "file_url": "https://www.mhcirl.ie/sites/default/files/2026-02/FOI%20Disclosure%20Log%202025.pdf",
+    "action": "set",
+    "expect": "1. The names, roles and salaries of all ",
+    "reason": "The rest of the request is on the next page, under a repeated heading (checked 2026-12-30).",
+    "fields": {
+      "request_description": "1. The names, roles and salaries of all senior executives and board members currently overseeing the Mental Health Commission and their core professions. 2. The total annual budget allocated to the Mental Health Commission over the past 5 years, including a breakdown of operational costs. 3. All internal correspondence (including emails, memos, and reports) relating to complaints and enforcement actions concerning non- compliance or risk to patient safety at Lakeview Unit, Naas Hospital, during the following inspection years: 2021, 2022 and 2023. 4. A list of all psychiatric units in Ireland that have received repeated adverse findings but remain operational. 5. Any reports or minutes of meetings from 2021-2024 in which concerns about Lakeview were discussed."
+    }
+  },
+  "1e289dd7ed79": {
+    "file_url": "https://www.mhcirl.ie/sites/default/files/2026-02/FOI%20Disclosure%20Log%202025.pdf",
+    "action": "set",
+    "expect": "1. Community Mental Health Residences: D",
+    "reason": "The rest of the request is on the next page, under a repeated heading (checked 2026-12-30).",
+    "fields": {
+      "request_description": "1. Community Mental Health Residences: Data related to 24-hour Community Mental Health Residences for all available years data back to the first available year which includes: • Total number of residences • Number of available beds in each residence • Number of occupied beds in each residence • Annual funding received by each residence • Provider of each residence (providers name and type e.g. HSE / voluntary / private for profit) Data related to non-24-hour Community Mental Health Residences for all available years data back to the first available year which includes: • Total number of residences • Number of available beds in each residence • Number of occupied beds in each residence • Annual funding received by each residence • Provider of each residence (providers name and type e.g. HSE / voluntary / private for profit) 2. Approved Centres: The most up to date register of approved centres and all available historic versions of this register. 3. Overseas residences: Data related to Irish people in mental health residential care overseas for all available years including: • Number of individuals in overseas care • Location of each individual • Funding allocated for treatment of each individual ."
+    }
+  },
+  "fdd1f811261d": {
+    "file_url": "https://www.mhcirl.ie/sites/default/files/2025-04/FOI%20Disclosure%20Log%20Q1-4%202024%20%28Updated%20FOI%2043%29.pdf",
+    "action": "set",
+    "expect": "1. The Health Services Executive’s (HSE)",
+    "reason": "The rest of the request is on the next page, under a repeated heading (checked 2026-12-30).",
+    "fields": {
+      "request_description": "1. The Health Services Executive’s (HSE) plan, which is specifically referred to on page 7 of the Mental Health Commission’s Annual Inspection report on the Central Mental Hospital, Portrane for 2023. Under the heading of ‘Conditions to Registration’ it reads as follows: “…the costed, funded and timebound plan, submitted to the Mental Health Commission by the Health Service Executive on 14 October 2022 to complete the stratification of women’s services by 29 September 2023” This is also referred to on page 7 of the Mental Health Commission’s Annual Report on the Central Mental Hospital, Portrane for 2022. 2. Any updates provided to the MHC by the HSE regarding the plan referred to at point 1."
+    }
+  },
+  "347a61ed3ed1": {
+    "file_url": "https://www.mhcirl.ie/sites/default/files/2025-04/FOI%20Disclosure%20Log%20Q1-4%202024%20%28Updated%20FOI%2043%29.pdf",
+    "action": "set",
+    "expect": "1. Copies of all correspondence between ",
+    "reason": "The rest of the request is on the next page, under a repeated heading (checked 2026-12-30).",
+    "fields": {
+      "request_description": "1. Copies of all correspondence between the Mental Health Commission and the Dept Health from 1 March and 30 April 2020 that references psychosurgery (specifically anything that would indicate why this prohibition was included in the Act). 2. An outline of how many times a request was made to the Commission for psychosurgery to go ahead for each of the last 10 years, and separately how many of those requests were approved (ie how many times psychosurgery was authorised in Ireland during this time). 3. Any memos or briefing documents from the last 2 years that relate to regulating psycho- surgery in Ireland."
+    }
+  },
+  "1e1094188a27": {
+    "file_url": "https://www.mhcirl.ie/sites/default/files/2025-04/FOI%20Disclosure%20Log%20Q1-4%202024%20%28Updated%20FOI%2043%29.pdf",
+    "action": "set",
+    "expect": "Information on mental health funding and",
+    "reason": "The rest of the request is on the next page, under a repeated heading (checked 2026-12-30).",
+    "fields": {
+      "request_description": "Information on mental health funding and support provided specifically for college and university students in Ireland. This includes the following: Funding and Support Allocations for Student Mental Health Services: Records of mental health funding and resources allocated specifically to support college and university student mental health services from 2020 to 2024. Any available documentation on changes in funding or resource allocations for student mental health services introduced since 2020 in response to increased mental health needs. New Mental Health Initiatives for Students Post-COVID: Details of any new mental health programs, services, or support initiatives targeted at college and university students that were introduced or expanded due to the COVID-19 pandemic. For each program or initiative, please include: The primary focus of the initiative (e.g., counselling services, crisis support, peer support programs, online mental health resources). Specific funding allocated to each program or expansion. Data on Student Mental Health Service Usage: Any available information on mental health service usage specifically among college and university students before and after the onset of the COVID-19 pandemic. If possible, include data segmented by type of mental health service (e.g., counselling, crisis intervention, teletherapy) and any demographic breakdowns (e.g., age, gender). Reports or Evaluations on Mental Health Demand Among College Students Post-COVID: Any reports, evaluations, or assessments conducted by the Mental Health Commission or in collaboration with third parties addressing the impact of COVID-19 on mental health demand, service usage, and funding requirements specifically for the college and university student population."
+    }
+  },
+  "7187f50b753d": {
+    "file_url": "https://www.mhcirl.ie/sites/default/files/2024-08/FOI%20Disclosure%20Log%202023.pdf",
+    "action": "set",
+    "expect": "Records pertaining to the fees paid to e",
+    "reason": "The rest of the request is on the next page, under a repeated heading (checked 2026-12-30).",
+    "fields": {
+      "request_description": "Records pertaining to the fees paid to each individual member of the panel of Legal Representatives between 1st January 2018 to 5th July 2023. Should include fees paid to legal representatives for the mental health tribunal hearing and fees paid to the same representatives for Circuit Court appeals. The number of appeals between 1 January 2018 and 5 July 2023 by reference to each legal representative and especially details of appeals which are withdrawn for which fees are paid but which do not go to a full hearing referable to each legal representative as well."
+    }
+  },
+  "d815292728b4": {
+    "file_url": "https://www.mhcirl.ie/sites/default/files/2023-01/FOI%20Disclosure%20Log%202022.pdf",
+    "action": "set",
+    "expect": "1. Any documents pertaining to the numbe",
+    "reason": "The rest of the request is on the next page, under a repeated heading (checked 2026-12-30).",
+    "fields": {
+      "request_description": "1. Any documents pertaining to the number of OCD patients in Ireland 2. Any documents on the number of OCD patients on waiting lists to receive psychotherapy in Ireland 3. Any documents containing or discussing the number of calls received by mental health services pertaining to OCD across the country 4. Any documents detailing the amount of HSE funded support groups for OCD across the country. 5. Minutes of meetings (in which discussion of OCD psychotherapy was on the agenda) from January 1st 2021 until June 30th 2022."
+    }
+  },
+  "4101d8249de0": {
+    "file_url": "https://www.seai.ie/sites/default/files/2025-05/Information-Disclosure-Log-2024.xlsx",
+    "action": "set",
+    "expect": "Submission on review of the occupations ",
+    "reason": "SEAI log 2024 No. 1: the workbook holds day and month swapped in some date cells; where both readings remain possible the date is left empty (checked 2026-12-30).",
+    "fields": {
+      "decision_date": null
+    },
+    "known_issues": [
+      {
+        "field": "decision_date",
+        "issue_type": "UnparseableDate",
+        "raw_value": "2024-01-10"
+      }
+    ]
+  },
+  "c4b4a5863d67": {
+    "file_url": "https://www.seai.ie/sites/default/files/2025-05/Information-Disclosure-Log-2024.xlsx",
+    "action": "set",
+    "expect": "Details about SEAI website portal and So",
+    "reason": "SEAI log 2024 No. 2: the workbook holds day and month swapped in some date cells; where both readings remain possible the date is left empty (checked 2026-12-30).",
+    "fields": {
+      "decision_date": null
+    },
+    "known_issues": [
+      {
+        "field": "decision_date",
+        "issue_type": "UnparseableDate",
+        "raw_value": "2024-02-06"
+      }
+    ]
+  },
+  "db28d54cfca4": {
+    "file_url": "https://www.seai.ie/sites/default/files/2025-05/Information-Disclosure-Log-2024.xlsx",
+    "action": "set",
+    "expect": "Personal Information",
+    "reason": "SEAI log 2024 No. 3: the workbook holds day and month swapped in some date cells; where both readings remain possible the date is left empty (checked 2026-12-30).",
+    "fields": {
+      "decision_date": null
+    },
+    "known_issues": [
+      {
+        "field": "decision_date",
+        "issue_type": "UnparseableDate",
+        "raw_value": "2024-02-06"
+      }
+    ]
+  },
+  "6fc95352a32b": {
+    "file_url": "https://www.seai.ie/sites/default/files/2025-05/Information-Disclosure-Log-2024.xlsx",
+    "action": "set",
+    "expect": "Query re BER public research tool",
+    "reason": "SEAI log 2024 No. 6: the workbook holds day and month swapped in some date cells; where both readings remain possible the date is left empty (checked 2026-12-30).",
+    "fields": {
+      "date_received": "2024-02-06",
+      "decision_date": null
+    },
+    "known_issues": [
+      {
+        "field": "decision_date",
+        "issue_type": "UnparseableDate",
+        "raw_value": "2024-07-02"
+      }
+    ]
+  },
+  "e85ed4703195": {
+    "file_url": "https://www.seai.ie/sites/default/files/2025-05/Information-Disclosure-Log-2024.xlsx",
+    "action": "set",
+    "expect": "Personal Information",
+    "reason": "SEAI log 2024 No. 10: the workbook holds day and month swapped in some date cells; corrected where log order, received before decided or the date the file was saved leaves one reading (checked 2026-12-30).",
+    "fields": {
+      "date_received": "2024-04-03"
+    }
+  },
+  "d4b9fae7995b": {
+    "file_url": "https://www.seai.ie/sites/default/files/2025-05/Information-Disclosure-Log-2024.xlsx",
+    "action": "set",
+    "expect": "Personal Information",
+    "reason": "SEAI log 2024 No. 11: the workbook holds day and month swapped in some date cells; corrected where log order, received before decided or the date the file was saved leaves one reading (checked 2026-12-30).",
+    "fields": {
+      "date_received": "2024-05-07"
+    }
+  },
+  "c338995c3f02": {
+    "file_url": "https://www.seai.ie/sites/default/files/2025-05/Information-Disclosure-Log-2024.xlsx",
+    "action": "set",
+    "expect": "All Credit Card Statements & Bank Accoun",
+    "reason": "SEAI log 2024 No. 14: the workbook holds day and month swapped in some date cells; corrected where log order, received before decided or the date the file was saved leaves one reading (checked 2026-12-30).",
+    "fields": {
+      "date_received": "2024-08-06",
+      "decision_date": "2024-09-02"
+    }
+  },
+  "6720242674a0": {
+    "file_url": "https://www.seai.ie/sites/default/files/2025-05/Information-Disclosure-Log-2024.xlsx",
+    "action": "set",
+    "expect": "Details of enforcement on European Produ",
+    "reason": "SEAI log 2024 No. 15: the workbook holds day and month swapped in some date cells; corrected where log order, received before decided or the date the file was saved leaves one reading (checked 2026-12-30).",
+    "fields": {
+      "decision_date": "2024-09-04"
+    }
+  },
+  "212362a96a91": {
+    "file_url": "https://www.seai.ie/sites/default/files/2025-05/Information-Disclosure-Log-2024.xlsx",
+    "action": "set",
+    "expect": "Data used to calculate the One Stop Shop",
+    "reason": "SEAI log 2024 No. 16: the workbook holds day and month swapped in some date cells; where both readings remain possible the date is left empty (checked 2026-12-30).",
+    "fields": {
+      "decision_date": null
+    },
+    "known_issues": [
+      {
+        "field": "decision_date",
+        "issue_type": "UnparseableDate",
+        "raw_value": "2024-10-09"
+      }
+    ]
+  },
+  "7d8e61e7beca": {
+    "file_url": "https://www.seai.ie/sites/default/files/2025-05/Information-Disclosure-Log-2024.xlsx",
+    "action": "set",
+    "expect": "Details of a 'viable SEAI Grant Scheme f",
+    "reason": "SEAI log 2024 No. 19: the workbook holds day and month swapped in some date cells; corrected where log order, received before decided or the date the file was saved leaves one reading (checked 2026-12-30).",
+    "fields": {
+      "date_received": "2024-09-03"
+    }
+  },
+  "22c0064b4be1": {
+    "file_url": "https://www.seai.ie/sites/default/files/2025-05/Information-Disclosure-Log-2024.xlsx",
+    "action": "set",
+    "expect": "Details on ICT Procurement plans, planne",
+    "reason": "SEAI log 2024 No. 20: the workbook holds day and month swapped in some date cells; corrected where log order, received before decided or the date the file was saved leaves one reading (checked 2026-12-30).",
+    "fields": {
+      "decision_date": "2024-10-03"
+    }
+  },
+  "a390c3b2bc93": {
+    "file_url": "https://www.seai.ie/sites/default/files/2025-05/Information-Disclosure-Log-2024.xlsx",
+    "action": "set",
+    "expect": "Statistics on starting salaries for dire",
+    "reason": "SEAI log 2024 No. 21: the workbook holds day and month swapped in some date cells; corrected where log order, received before decided or the date the file was saved leaves one reading (checked 2026-12-30).",
+    "fields": {
+      "date_received": "2024-09-06",
+      "decision_date": "2024-10-03"
+    }
+  },
+  "e8acd13e0878": {
+    "file_url": "https://www.seai.ie/sites/default/files/2025-05/Information-Disclosure-Log-2024.xlsx",
+    "action": "set",
+    "expect": "All records on a named Wind Farm",
+    "reason": "SEAI log 2024 No. 22: the workbook holds day and month swapped in some date cells; corrected where log order, received before decided or the date the file was saved leaves one reading (checked 2026-12-30).",
+    "fields": {
+      "date_received": "2024-09-06",
+      "decision_date": "2024-10-03"
+    }
+  },
+  "d97f47756d96": {
+    "file_url": "https://www.seai.ie/sites/default/files/2025-05/Information-Disclosure-Log-2024.xlsx",
+    "action": "set",
+    "expect": "Personal Information",
+    "reason": "SEAI log 2024 No. 23: the workbook holds day and month swapped in some date cells; corrected where log order, received before decided or the date the file was saved leaves one reading (checked 2026-12-30).",
+    "fields": {
+      "date_received": "2024-09-11",
+      "decision_date": "2024-10-08"
+    }
+  },
+  "20730fc9de58": {
+    "file_url": "https://www.seai.ie/sites/default/files/2025-05/Information-Disclosure-Log-2024.xlsx",
+    "action": "set",
+    "expect": "Regionally anonymised installation data ",
+    "reason": "SEAI log 2024 No. 24: the workbook holds day and month swapped in some date cells; corrected where log order, received before decided or the date the file was saved leaves one reading (checked 2026-12-30).",
+    "fields": {
+      "date_received": "2024-09-05"
+    }
+  },
+  "390ebf7cb010": {
+    "file_url": "https://www.seai.ie/sites/default/files/2025-05/Information-Disclosure-Log-2024.xlsx",
+    "action": "set",
+    "expect": "Copies of all Climate Action Roadmaps su",
+    "reason": "SEAI log 2024 No. 29: the workbook holds day and month swapped in some date cells; corrected where log order, received before decided or the date the file was saved leaves one reading (checked 2026-12-30).",
+    "fields": {
+      "decision_date": "2024-11-02"
+    }
+  },
+  "2d9321c6a05a": {
+    "file_url": "https://www.seai.ie/sites/default/files/2025-05/Information-Disclosure-Log-2024.xlsx",
+    "action": "set",
+    "expect": "Solar PV installations that were grant-a",
+    "reason": "SEAI log 2024 No. 30: the workbook holds day and month swapped in some date cells; corrected where log order, received before decided or the date the file was saved leaves one reading (checked 2026-12-30).",
+    "fields": {
+      "date_received": "2024-10-08",
+      "decision_date": "2024-11-05"
+    }
+  },
+  "30b6a6e71d12": {
+    "file_url": "https://www.seai.ie/sites/default/files/2025-05/Information-Disclosure-Log-2024.xlsx",
+    "action": "set",
+    "expect": "Confirmation if SEAI financially support",
+    "reason": "SEAI log 2024 No. 31: the workbook holds day and month swapped in some date cells; corrected where log order, received before decided or the date the file was saved leaves one reading (checked 2026-12-30).",
+    "fields": {
+      "date_received": "2024-10-08",
+      "decision_date": "2024-11-05"
+    }
+  },
+  "8f08c1697760": {
+    "file_url": "https://www.seai.ie/sites/default/files/2025-05/Information-Disclosure-Log-2024.xlsx",
+    "action": "set",
+    "expect": "Personal Information",
+    "reason": "SEAI log 2024 No. 33: the workbook holds day and month swapped in some date cells; corrected where log order, received before decided or the date the file was saved leaves one reading (checked 2026-12-30).",
+    "fields": {
+      "decision_date": "2024-11-06"
+    }
+  },
+  "3c50f61dbe9b": {
+    "file_url": "https://www.seai.ie/sites/default/files/2025-05/Information-Disclosure-Log-2024.xlsx",
+    "action": "set",
+    "expect": "Number of heat pumps installed in Dublin",
+    "reason": "SEAI log 2024 No. 34: the workbook holds day and month swapped in some date cells; corrected where log order, received before decided or the date the file was saved leaves one reading (checked 2026-12-30).",
+    "fields": {
+      "decision_date": "2024-11-05"
+    }
+  },
+  "077129fff35c": {
+    "file_url": "https://www.seai.ie/sites/default/files/2025-05/Information-Disclosure-Log-2024.xlsx",
+    "action": "set",
+    "expect": "Personal Information",
+    "reason": "SEAI log 2024 No. 36: the workbook holds day and month swapped in some date cells; corrected where log order, received before decided or the date the file was saved leaves one reading (checked 2026-12-30).",
+    "fields": {
+      "date_received": "2024-11-06",
+      "decision_date": "2024-12-03"
+    }
+  },
+  "7323587b1e14": {
+    "file_url": "https://www.seai.ie/sites/default/files/2025-05/Information-Disclosure-Log-2024.xlsx",
+    "action": "set",
+    "expect": "Number of gas boilers which have been in",
+    "reason": "SEAI log 2024 No. 37: the workbook holds day and month swapped in some date cells; corrected where log order, received before decided or the date the file was saved leaves one reading (checked 2026-12-30).",
+    "fields": {
+      "date_received": "2024-11-07"
+    }
+  },
+  "5c660356af3c": {
+    "file_url": "https://www.seai.ie/sites/default/files/2025-05/Information-Disclosure-Log-2024.xlsx",
+    "action": "set",
+    "expect": "Personal Information",
+    "reason": "SEAI log 2024 No. 42: the workbook holds day and month swapped in some date cells; corrected where log order, received before decided or the date the file was saved leaves one reading (checked 2026-12-30).",
+    "fields": {
+      "decision_date": "2024-12-04"
+    }
+  },
+  "d9afc37afadc": {
+    "file_url": "https://www.seai.ie/sites/default/files/2025-05/Information-Disclosure-Log-2024.xlsx",
+    "action": "set",
+    "expect": "Number of Safe Electric registered and S",
+    "reason": "SEAI log 2024 No. 44: the workbook holds day and month swapped in some date cells; corrected where log order, received before decided or the date the file was saved leaves one reading (checked 2026-12-30).",
+    "fields": {
+      "decision_date": "2024-12-02"
+    }
+  },
+  "23c74088f20a": {
+    "file_url": "https://www.seai.ie/sites/default/files/2025-05/Information-Disclosure-Log-2024.xlsx",
+    "action": "set",
+    "expect": "Various wind turbine records",
+    "reason": "SEAI log 2024 No. 45: the workbook holds day and month swapped in some date cells; corrected where log order, received before decided or the date the file was saved leaves one reading (checked 2026-12-30).",
+    "fields": {
+      "date_received": "2024-12-05",
+      "decision_date": "2025-01-09"
+    }
+  },
+  "db9741d508bb": {
+    "file_url": "https://www.mhcirl.ie/sites/default/files/2024-08/FOI%20Disclosure%20Log%202023.pdf",
+    "action": "log",
+    "error_type": "ImplausibleDate",
+    "expect": "All records relating to complaints submi",
+    "reason": "As printed in the log: the decision date 2003-04-28 is before the received date 2023-03-27. Published as the log gives it (checked 2026-12-30)."
+  },
+  "fef4eaac0137": {
+    "file_url": "https://www.mhcirl.ie/sites/default/files/2024-08/FOI%20Disclosure%20Log%202023.pdf",
+    "action": "log",
+    "error_type": "ImplausibleDate",
+    "expect": "A Briefing Document on the Law Enforceme",
+    "reason": "As printed in the log: the decision date 2003-03-03 is before the received date 2023-03-01. Published as the log gives it (checked 2026-12-30)."
+  },
+  "cc62407f946e": {
+    "file_url": "https://mhcirl.ie/sites/default/files/2021-02/FOIDisclosureLog_2015.pdf",
+    "action": "log",
+    "error_type": "ImplausibleDate",
+    "expect": "Records relating to correspondence in re",
+    "reason": "As printed in the log: the decision date 2015-05-15 is before the received date 2015-05-19. Published as the log gives it (checked 2026-12-30)."
+  },
+  "abb7316a40f6": {
+    "file_url": "https://www.seai.ie/sites/default/files/about/corporate-governance/foi-publication-scheme/Information-Request-Disclosures-Log-2018.pdf",
+    "action": "log",
+    "error_type": "ImplausibleDate",
+    "expect": "Information on the records held in the B",
+    "reason": "As printed in the log: the decision date 2018-01-26 is before the received date 2018-01-28. Published as the log gives it (checked 2026-12-30)."
+  },
+  "ef89060d0966": {
+    "file_url": "https://www.seai.ie/sites/default/files/about/corporate-governance/foi-publication-scheme/Information-Request-Disclosures-Log-2018.pdf",
+    "action": "log",
+    "error_type": "ImplausibleDate",
+    "expect": "Communications between SEAI and an ident",
+    "reason": "As printed in the log: the decision date 2018-01-26 is before the received date 2018-01-28. Published as the log gives it (checked 2026-12-30)."
+  },
+  "7eb7271211ff": {
+    "file_url": "https://www.seai.ie/sites/default/files/about/corporate-governance/foi-publication-scheme/AIE_FOI-request-log-2022.pdf",
+    "action": "log",
+    "error_type": "ImplausibleDate",
+    "expect": "External evaluations of the board of SEA",
+    "reason": "As printed in the log: the decision date 2022-07-03 is before the received date 2022-07-06. Published as the log gives it (checked 2026-12-30)."
+  },
+  "531e429ff607": {
+    "file_url": "https://www.fisheriesireland.ie/sites/default/files/2025-01/ifi-foi-disclosure-log-q1-q4-2024.pdf",
+    "action": "log",
+    "error_type": "ImplausibleDate",
+    "expect": "Copy of the cost to the IFI for all coll",
+    "reason": "As printed in the log: the decision date 2023-01-30 is before the received date 2024-01-03. Published as the log gives it (checked 2026-12-30)."
+  },
+  "93b7439e6d0a": {
+    "file_url": "https://www.fisheriesireland.ie/sites/default/files/2025-01/ifi-foi-disclosure-log-q1-q4-2024.pdf",
+    "action": "log",
+    "error_type": "ImplausibleDate",
+    "expect": "Copy of the number of IFI staff that ava",
+    "reason": "As printed in the log: the decision date 2023-01-30 is before the received date 2024-01-03. Published as the log gives it (checked 2026-12-30)."
+  },
+  "9d88fc1570d7": {
+    "file_url": "https://www.fisheriesireland.ie/sites/default/files/2025-01/ifi-foi-disclosure-log-q1-q4-2024.pdf",
+    "action": "log",
+    "error_type": "ImplausibleDate",
+    "expect": "Copy of the total cost to the IFI of the",
+    "reason": "As printed in the log: the decision date 2014-03-14 is before the received date 2024-03-13. Published as the log gives it (checked 2026-12-30)."
+  },
+  "a7a4fd996612": {
+    "file_url": "https://www.fisheriesireland.ie/sites/default/files/2025-01/ifi-foi-disclosure-log-q1-q4-2024.pdf",
+    "action": "log",
+    "error_type": "ImplausibleDate",
+    "expect": "Copy of the cost to Inland Fisheries Ire",
+    "reason": "As printed in the log: the decision date 2024-02-02 is before the received date 2024-02-13. Published as the log gives it (checked 2026-12-30)."
+  },
+  "d23829633df7": {
+    "file_url": "https://www.fisheriesireland.ie/sites/default/files/2025-01/ifi-foi-disclosure-log-q1-q4-2024.pdf",
+    "action": "log",
+    "error_type": "ImplausibleDate",
+    "expect": "Copy of all Government Tendering sites, ",
+    "reason": "As printed in the log: the decision date 2014-03-14 is before the received date 2024-03-13. Published as the log gives it (checked 2026-12-30)."
+  },
+  "e3ce0278fea8": {
+    "file_url": "https://www.fisheriesireland.ie/sites/default/files/2025-01/ifi-foi-disclosure-log-q1-q4-2024.pdf",
+    "action": "log",
+    "error_type": "ImplausibleDate",
+    "expect": "Copies of the cost to IFI for each Appro",
+    "reason": "As printed in the log: the decision date 2014-03-14 is before the received date 2024-03-13. Published as the log gives it (checked 2026-12-30)."
+  },
+  "bb3469120c28": {
+    "file_url": "https://www.examinations.ie/misc-doc/EN-DP-4780256.pdf",
+    "action": "log",
+    "error_type": "ImplausibleDate",
+    "expect": "A request for a digital copy of the appl",
+    "reason": "As printed in the log: the decision date 2021-07-19 is before the received date 2021-07-28. Published as the log gives it (checked 2026-12-30)."
+  },
+  "c9b43c74e661": {
+    "file_url": "https://www.examinations.ie/misc-doc/EN-DP-4780256.pdf",
+    "action": "log",
+    "error_type": "ImplausibleDate",
+    "expect": "A request for: 1. Minutes of any SEC com",
+    "reason": "As printed in the log: the decision date 2021-01-24 is before the received date 2021-09-29. Published as the log gives it (checked 2026-12-30)."
+  },
+  "5afc16d953f3": {
+    "file_url": "https://vci.ie/wp-content/uploads/2026/03/VCI-FOI-Disclosures-February-2026.pdf",
+    "action": "log",
+    "error_type": "ImplausibleDate",
+    "expect": "Reports from the Council’s Legislation, ",
+    "reason": "As printed in the log: the decision date 2018-08-24 is before the received date 2018-08-27. Published as the log gives it (checked 2026-12-30)."
+  },
+  "797d9a7a1273": {
+    "file_url": "https://vci.ie/wp-content/uploads/2026/03/VCI-FOI-Disclosures-February-2026.pdf",
+    "action": "log",
+    "error_type": "ImplausibleDate",
+    "expect": "A list of all purchase orders over €20,0",
+    "reason": "As printed in the log: the decision date 2021-01-18 is before the received date 2021-12-15. Published as the log gives it (checked 2026-12-30)."
+  },
+  "92baf6bc08d1": {
+    "file_url": "https://vci.ie/wp-content/uploads/2026/03/VCI-FOI-Disclosures-February-2026.pdf",
+    "action": "log",
+    "error_type": "ImplausibleDate",
+    "expect": "All documentation relating to the welfar",
+    "reason": "As printed in the log: the decision date 2021-01-15 is before the received date 2021-03-26. Published as the log gives it (checked 2026-12-30)."
+  },
+  "c468a853021e": {
+    "file_url": "https://vci.ie/wp-content/uploads/2026/03/VCI-FOI-Disclosures-February-2026.pdf",
+    "action": "log",
+    "error_type": "ImplausibleDate",
+    "expect": "3 reports from Preliminary Investigation",
+    "reason": "As printed in the log: the decision date 2017-06-17 is before the received date 2017-09-19. Published as the log gives it (checked 2026-12-30)."
+  },
+  "65879bf94a6f": {
+    "file_url": "https://www.rsa.ie/docs/default-source/about/freedom-of-information/2020/foi-2nd-qrt-2020.pdf?sfvrsn=d7873edb_3",
+    "action": "log",
+    "error_type": "ImplausibleDate",
+    "expect": "A copy of Board Member Guidance on Deali",
+    "reason": "As printed in the log: the received date 2022-06-18 is two years after the log it is in (2020). Published as the log gives it (checked 2026-12-30)."
+  },
+  "9746fb70b5e8": {
+    "file_url": "https://www.fisheriesireland.ie/sites/default/files/2024-05/ifi-foi-disclosure-log_q1-q4-2022.pdf",
+    "action": "log",
+    "error_type": "ImplausibleDate",
+    "expect": "This letter makes the following data inf",
+    "reason": "As printed in the log: the received date 2020-06-04 is two years before the log it is in (2022). Published as the log gives it (checked 2026-12-30)."
+  },
+  "8c7afd217c89": {
+    "file_url": "https://www.fisheriesireland.ie/sites/default/files/migrated/docman/protected-disclosures/IFI%20FOI%20Disclosure%20Log_Q1%20-%20Q%204%202016.pdf",
+    "action": "log",
+    "error_type": "ImplausibleDate",
+    "expect": "Copy of Salmon and Sea Trout Statistics ",
+    "reason": "As printed in the log: the received date 2019-10-04 is after the log it is in (2016). Published as the log gives it (checked 2026-12-30)."
+  },
+  "e78c6eeaa81e": {
+    "file_url": "https://www.fisheriesireland.ie/sites/default/files/2025-01/ifi-foi-disclosure-log-q1-q4-2024.pdf",
+    "action": "log",
+    "error_type": "ImplausibleDate",
+    "expect": "Seeking records of approval to ‘track/mo",
+    "reason": "As printed in the log: the received date 2004-08-26 is twenty years before the log it is in (2024). Published as the log gives it (checked 2026-12-30)."
+  }
 }

@@ -164,6 +164,7 @@ _SYNONYMS: dict[str, list[str]] = {
         'date decision issued',
         'decision issued',
         'date closed',
+        'closed date',
         'decision made date',
         'date response sent',
         'decision letter issued',
@@ -312,6 +313,7 @@ _SYNONYMS: dict[str, list[str]] = {
     ],
     'request_description': [
         'categories of records',
+        'material requested', 'summary for publication',
         'department of social protection (dsp) summary of 2016 foi requests (categories of records sought)',
         'department of employment affairs and social protection (deasp) summary of 2018 foi requests',
         'description', 'request details', 'request', 'summary',

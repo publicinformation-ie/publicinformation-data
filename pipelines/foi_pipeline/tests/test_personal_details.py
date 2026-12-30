@@ -22,3 +22,34 @@ def test_a_listed_surname_is_removed_with_its_title(monkeypatch):
                         {"u": frozenset({hashlib.sha256(b"mr example").hexdigest()})})
     assert step.redact_rows("u", [["a complaint by Mr Example to SIPO"]]) == [
         ["a complaint by [name removed] to SIPO"]]
+
+
+IFI_2023 = "https://www.fisheriesireland.ie/sites/default/files/2024-05/ifi-foi-disclosure-log_q1-q4-2023.pdf"
+
+
+def test_the_address_beside_a_blanked_name_is_removed_from_the_listed_log():
+    rows = [["Stays or other periods of residence at Example House,\nCo. Nowhere over the last year."],
+            ["Letters to XXXXXXXXX (Example House,\nTownland, Co. Nowhere, A00 XX00) since May."],
+            ["periods of\nresidence at Example House in the last year."]]
+    assert step.redact_rows(IFI_2023, rows) == [
+        ["Stays or other periods of residence at [personal details removed] over the last year."],
+        ["Letters to XXXXXXXXX ([personal details removed]) since May."],
+        ["periods of\nresidence at [personal details removed] in the last year."]]
+
+
+def test_a_whole_cell_that_is_a_house_address_is_removed_from_the_listed_log():
+    url = ("https://monaghan.ie/corporateservices/wp-content/uploads/sites/9/2026/09/"
+           "Copy-of-Copy-of-disclosure-log-2025A.xlsx")
+    rows = [["25/FOI/99", "12 Elmfield, Mill Road Monaghan"],
+            ["25/FOI/98", "Works on the Mill Road Monaghan"]]
+    assert step.redact_rows(url, rows) == [
+        ["25/FOI/99", "[personal details removed]"],
+        ["25/FOI/98", "Works on the Mill Road Monaghan"]]
+
+
+def test_an_eircode_is_removed_from_the_listed_log():
+    url = ("https://www.rsa.ie/docs/default-source/about/freedom-of-information/2023/"
+           "2nd-quarter-2023.pdf?sfvrsn=40029ae9_3")
+    rows = [["FOI-2023-1", "Fines at Townland Letterkenny Co Donegal A65F4E2, on 21.04.2023"]]
+    assert step.redact_rows(url, rows)[0][1] == (
+        "Fines at Townland Letterkenny Co Donegal [personal details removed], on 21.04.2023")

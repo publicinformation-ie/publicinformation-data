@@ -155,3 +155,25 @@ def test_row_listed_in_keep_is_not_dropped_as_a_repeat():
               "request_description": "Copy of the application file appeal"}
     assert len(_proc.deduplicate_records([first, second])[0]) == 1
     assert len(_proc.deduplicate_records([first, second], {"b"})[0]) == 2
+
+
+def test_two_requests_under_one_reference_with_different_outcomes_are_both_kept():
+    base = {"public_body_id": 1, "file_url": "u", "foi_reference_id": "26.09"}
+    records = [
+        {**base, "row_id": "a", "decision_status": "Handled outside of FOI",
+         "request_description": "Information relating to ICT systems used by the board"},
+        {**base, "row_id": "b", "decision_status": "Refused",
+         "request_description": "Information relating to ICT procurements 2024/25"},
+    ]
+    assert len(_proc.deduplicate_records(records)[0]) == 2
+
+
+def test_a_cut_off_copy_of_a_row_is_still_a_repeat():
+    base = {"public_body_id": 1, "file_url": "u", "foi_reference_id": "26.09"}
+    records = [
+        {**base, "row_id": "a", "decision_status": "Granted",
+         "request_description": "Information relating to ICT systems used by the board"},
+        {**base, "row_id": "b", "decision_status": "Refused",
+         "request_description": "used by the board"},
+    ]
+    assert len(_proc.deduplicate_records(records)[0]) == 1

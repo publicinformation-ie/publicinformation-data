@@ -120,6 +120,12 @@ NAMED_PEOPLE = {
     "https://assets.gov.ie/static/documents/foi-disclosure-log-quarter-4-2021.pdf":
         frozenset({"60f2f1364d263cdd5eec0012bc2bc3f7abd09a669a0938e18fbe2f4f81a94838",
                    "a67f4fb6d11e8c3e2910be59006306af6e71d38ccc2af701f3bb2904cddacc11"}),
+    "https://drive.google.com/uc?export=download&id=1o-WlVrUt5Bri_xcTdxRqkj2BoQRRWrqZ":
+        frozenset({"816dda0f23f43e1fa246ffd64beff65b3fbffe9051b8bf85a8fa9d1dec046086"}),
+    "https://www.rsa.ie/docs/default-source/about/freedom-of-information/2023/3rd-quarter-2023.pdf?sfvrsn=dbf8a92b_3":
+        frozenset({"b4be8167c7f482cfb80a9d457d6b15eddfd508e025d9737a424fd7a0ea4a2834"}),
+    "https://www.fisheriesireland.ie/sites/default/files/2024-05/ifi-foi-disclosure-log_q1-q4-2022.pdf":
+        frozenset({"4a65d1b2ac77ac39fdcbb718baeb50278c21a6bb351864da366ea8cb4f4acabd", "35b6ec6382488326354bae93eacc715df1f126d3768fbce5f890b97b30e7a246"}),
 }
 # The second name is a lookahead, so that "Dear Mary Murphy" also tries "Mary Murphy".
 _NAME_PAIR = re.compile(r"\b([A-Z][a-z]+|[A-Z]{2})(?=(\s+)((?:Mc|O['’])?[A-Z][a-z]+)\b)")
@@ -162,7 +168,28 @@ PERSONAL_DETAIL_PATTERNS = {
     # A relative's dates of birth and death, and the home they were in
     "https://aai.gov.ie/en/media/238/download?inline": re.compile(
         r"(\(\d\d/\d\d/\d{4}\s*-\s*\d\d/\d\d/\d{4}\))\s+from\s+([^.]+)"),
+    # The log blanks a person's name and leaves where they live or stay
+    "https://www.fisheriesireland.ie/sites/default/files/2024-05/ifi-foi-disclosure-log_q1-q4-2023.pdf":
+        re.compile(r"X{5,}\s*\(([^)]+)\)"
+                   r"|periods\s+of\s+residence\s+at\s+((?s:.+?))(?=\s+(?:over|in)\s+the\s+last)"),
+    # A cell that is nothing but a numbered house on a road
+    "https://monaghan.ie/corporateservices/wp-content/uploads/sites/9/2026/09/"
+    "Copy-of-Copy-of-disclosure-log-2025A.xlsx":
+        re.compile(r"^\s*(\d+[a-z]?\s+[^,\n]+,\s+[^,\n]+\s+Road\s+\w+)\s*$"),
+    # An Eircode picks out one property, here used to mark a place on a road
+    "https://www.rsa.ie/docs/default-source/about/freedom-of-information/2023/"
+    "2nd-quarter-2023.pdf?sfvrsn=40029ae9_3":
+        re.compile(r"\b([A-Z]\d{2}\s?[A-Z0-9]{4})\b"),
 }
+
+
+def _remove_details(text: str, pattern: re.Pattern) -> str:
+    """Replace what each group of the pattern matched, keeping the words around it."""
+    spans = [m.span(g) for m in pattern.finditer(text)
+             for g in range(1, pattern.groups + 1) if m[g] is not None]
+    for start, end in reversed(spans):
+        text = text[:start] + DETAILS_PLACEHOLDER + text[end:]
+    return text
 
 
 def redact_rows(file_url: str, rows: list) -> list:
@@ -181,7 +208,7 @@ def redact_rows(file_url: str, rows: list) -> list:
                 return NAME_PLACEHOLDER
         value = redact_emails(redact_personal(value))
         if details:
-            value = details.sub(f"{DETAILS_PLACEHOLDER} from {DETAILS_PLACEHOLDER}", value)
+            value = _remove_details(value, details)
         return _remove_named_people(value, people) if people else value
 
     return [[cell(i, v) for i, v in enumerate(row)] if row else row for row in rows]
@@ -1129,6 +1156,7 @@ _HEADER_POSITION = "header_position"
 _OVERRIDE_ONLY = ("pdfplumber_visible", "pymupdf_without_titles")
 _LABELLED_BLOCKS = "labelled_blocks"  # needs the file's labels and pages
 _SHADED_ROWS = "shaded_rows"  # needs the file's headings and reference pattern
+_POSITIONED_ROWS = "positioned_rows"  # needs headings, column positions and a reference
 
 
 def _load_extractor_overrides(step_dir: Path) -> dict[str, str]:
@@ -1164,6 +1192,19 @@ def _load_extractor_overrides(step_dir: Path) -> dict[str, str]:
                     and isinstance(entry.get("reference"), str) and entry["reference"]):
                 raise ValueError(
                     f"{EXTRACTOR_OVERRIDES_FILE}: {url}: {name} needs four headers and a reference")
+        elif name == _POSITIONED_ROWS:
+            headers, positions = entry.get("headers"), entry.get("positions")
+            by_borders = positions == "borders"
+            if not (isinstance(headers, list) and len(headers) > 2
+                    and (by_borders or isinstance(positions, list)
+                         and len(headers) == len(positions)
+                         and positions == sorted(set(positions)))
+                    and isinstance(entry.get("reference"), str) and entry["reference"]
+                    and entry.get("rows") in ("rules", "references", "centred", "starts")
+                    and (entry["rows"] != "starts" or isinstance(entry.get("starts"), dict))):
+                raise ValueError(
+                    f"{EXTRACTOR_OVERRIDES_FILE}: {url}: {name} needs headers, increasing "
+                    "positions, a reference and rows")
         elif name == _LABELLED_BLOCKS:
             labels, pages = entry.get("labels"), entry.get("pages")
             if not (isinstance(labels, list) and len(labels) > 2
@@ -1186,7 +1227,7 @@ def _load_extractor_overrides(step_dir: Path) -> dict[str, str]:
             raise ValueError(
                 f"{url}: set in both {EXTRACTOR_OVERRIDES_FILE} and column_mappings.json "
                 f"(pdf_extractor); keep one")
-        if name in (_LABELLED_BLOCKS, _SHADED_ROWS):
+        if name in (_LABELLED_BLOCKS, _SHADED_ROWS, _POSITIONED_ROWS):
             out[url] = entry
         elif name == _HEADER_POSITION:
             out[url] = (name, entry["headers"], entry.get("positions"), entry.get("titles", []))
@@ -1498,6 +1539,8 @@ def _process_single_file(
                     spec = override_extractors[file_url]
                     if isinstance(spec, dict) and spec["extractor"] == _SHADED_ROWS:
                         cand = candidates.shaded_rows(file_bytes, spec["headers"], spec["reference"])
+                    elif isinstance(spec, dict) and spec["extractor"] == _POSITIONED_ROWS:
+                        cand = candidates.positioned_rows(file_bytes, spec)
                     elif isinstance(spec, dict):
                         cand = candidates.labelled_blocks(file_bytes, spec)
                     elif isinstance(spec, tuple) and spec[0] == _HEADER_POSITION:
