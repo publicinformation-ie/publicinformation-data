@@ -70,6 +70,38 @@ _INSERT_KEYWORD = "INSERT INTO topic_keywords (topic_slug, keyword) VALUES (?,?)
 _INSERT_TOPIC_DISCLOSURE = "INSERT INTO topic_disclosures (topic_slug, foi_disclosure_id) VALUES (?,?)"
 
 
+_WEB_OWNED_MESSAGE = """\
+db_upload refused: publicinformation-web owns this database (foi_disclosures has a page_id column).
+Nothing was written. --force does not change this.
+To update it, publish the data, then run this in publicinformation-web:
+  bash scripts/deploy-local.sh
+To fill a local database instead, set DATABASE_URL=file:./local.db"""
+
+
+def is_web_managed(db):
+    """True if foi_disclosures has page_id, a column only publicinformation-web adds.
+
+    Only reads. A database with no foi_disclosures table is new, so not managed.
+    """
+    if not db.execute("SELECT name FROM sqlite_master WHERE name = 'foi_disclosures'"):
+        return False
+    columns = {row["name"] for row in db.execute("PRAGMA table_info(foi_disclosures)")}
+    if not columns:
+        raise RuntimeError("foi_disclosures exists but the database reported no columns for it")
+    return "page_id" in columns
+
+
+def refuse_web_managed_database(db):
+    """Exit non-zero unless the database is confirmed safe to clear and refill."""
+    try:
+        managed = is_web_managed(db)
+    except Exception as e:
+        sys.exit(f"db_upload stopped: could not check who owns this database "
+                 f"({type(e).__name__}: {e}). Nothing was written.")
+    if managed:
+        sys.exit(_WEB_OWNED_MESSAGE)
+
+
 def apply_schema_migrations(db):
     """Apply incremental schema changes that CREATE TABLE IF NOT EXISTS cannot handle."""
     migrations = [
@@ -308,6 +340,9 @@ def main():
 
     db = DbClient(db_url, db_token)
     try:
+        # Must stay first: everything below writes.
+        refuse_web_managed_database(db)
+
         schema_sql = (repo_root / "public" / "schema.sql").read_text(encoding="utf-8")
         db.executescript(schema_sql)
         apply_schema_migrations(db)
