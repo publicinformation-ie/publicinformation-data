@@ -34,6 +34,29 @@ _CONSIDERATION = r",?\s+in\s+consideration\b"
 _ACCORDANCE = r",?\s+in\s+accordance\b"
 _SETTLEMENT = r"\bTerms\s+of\s+a\s+Settlement\s+Agreement\b"
 
+_TOWNLAND = r"\bin\s+the\s+townland\s+of\s+"
+
+
+def _freehold(public_body_id, meeting_date, area, townland_end):
+    """A disposal told apart by its area: the address, then the townland."""
+    anchor = rf"(?<![\d.]){area}\s+hectares\b"
+    # The first "at" after the area.
+    start = rf"{anchor}(?:(?!\bat\b).)*\bat\s+(?:the\s+garden\s+of\s+)?"
+    return (
+        Rule(public_body_id, meeting_date, anchor, start,
+             r"\s+(?:situated\s+)?in\s+the\s+townland\s+of\b"),
+        Rule(public_body_id, meeting_date, anchor, _TOWNLAND, townland_end),
+    )
+
+
+def _laois(meeting_date, area):
+    return _freehold(1470, meeting_date, area, r"\s+for\s+a\s+consideration\b")
+
+
+def _kerry(meeting_date, area):
+    return _freehold(1449, meeting_date, area, r"\s*(?:[,(]|District\s+Electoral\b|in\s+the\s+District\b)")
+
+
 RULES = (
     _sale("2026-02-09", "CW11257F", _ONE_BUYER, _ACCORDANCE),
     _sale("2026-04-13", "CW33125F", _SEVERAL_BUYERS, _CONSIDERATION),
@@ -43,6 +66,28 @@ RULES = (
     Rule(1085, "2026-04-13", _SETTLEMENT, r"\bto\s+(?:(?!\bof\b)[^,\d])+\bof\s+", _CONSIDERATION),
     Rule(1085, "2026-04-13", _SETTLEMENT,
          r"\bHouse\s+No\W{0,2}s\W{0,2}\s+\d+\s+and\s+", r"(?!\w)", r"\d+[A-Za-z]?"),
+    *_laois("2026-05-25", r"0\.0300"),
+    *_laois("2026-05-25", r"0\.0203"),
+    *_laois("2026-05-25", r"0\.0215"),
+    *_laois("2026-05-25", r"0\.0254"),
+    *_laois("2026-09-28", r"0\.0090"),
+    *_laois("2026-09-28", r"0\.1178"),
+    *_laois("2026-09-28", r"0\.446"),
+    *_laois("2026-09-28", r"0\.3980"),
+    *_laois("2026-09-28", r"0\.0137"),
+    *_laois("2026-11-30", r"0\.1301"),
+    *_laois("2026-11-30", r"0\.0592"),
+    Rule(1470, "2026-09-16", r"\bsurface\s+water\s+runoff\b",
+         r"\bimpacting\s+the\s+location\s+at\s+", r",?\s+and\s+note\b"),
+    Rule(1470, "2026-10-21", r"\bDrainage\s+Works\s+outside\b",
+         r"\boutside\s+House\s+at\s+", r"\.?\s*$"),
+    *_kerry("2026-02-16", r"0\.01"),
+    *_kerry("2026-03-23", r"0\.10"),
+    # The land folio that goes with that address.
+    Rule(1449, "2026-03-23", r"(?<![\d.])0\.10\s+hectares\b[^.]*?\bFolio",
+         r"\bin\s+part\s+of\s+Folio\s+", r"\s+at\b"),
+    *_kerry("2026-09-21", r"0\.02"),
+    *_kerry("2026-10-19", r"0?\.02"),
 )
 
 

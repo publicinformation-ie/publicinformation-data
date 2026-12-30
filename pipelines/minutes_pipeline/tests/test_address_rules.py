@@ -75,12 +75,75 @@ def test_a_reworded_buyer_clause_is_left_out(folio, buyer):
     assert [e["error_type"] for e in errors] == ["AddressRuleNotApplied"]
 
 
-def test_published_motions_are_already_redacted():
-    path = ROOT / "public/latest/motions/bodies/carlow-county-council.csv"
+LAOIS = ("the disposal of freehold comprising {} hectares of land at {} in the townland of {} "
+         "for a consideration of €5")
+KERRY = ("the disposal of land measuring {} hectares, at {} in the townland of {}{} "
+         "District Electoral Division of Somewhere")
+MARK = "[address removed]"
+FREEHOLDS = [("2026-05-25", a) for a in ("0.0300", "0.0203", "0.0215", "0.0254")] + [
+    ("2026-09-28", a) for a in ("0.0090", "0.1178", "0.446", "0.3980", "0.0137")] + [
+    ("2026-11-30", a) for a in ("0.1301", "0.0592")]
+
+
+@pytest.mark.parametrize("date, area", FREEHOLDS)
+@pytest.mark.parametrize("lead", ["", "the garden of "])
+def test_redacts_the_address_and_townland_of_a_laois_disposal(date, area, lead):
+    text = LAOIS.format(area, lead + "7 Elm Street,\nSometown, A00 B111", "Farland")
+    expected = LAOIS.format(area, lead + MARK, MARK), True
+    assert redact_address(text, 1470, date) == expected
+    assert redact_address(expected[0], 1470, date) == expected
+
+
+@pytest.mark.parametrize("date, area", [
+    ("2026-02-16", "0.01"), ("2026-03-23", "0.10"), ("2026-09-21", "0.02"), ("2026-10-19", ".02")])
+@pytest.mark.parametrize("tail", [",", " in the"])
+def test_redacts_the_address_and_townland_of_a_kerry_disposal(date, area, tail):
+    text = KERRY.format(area, "7 Elm Street, Sometown", "Farland", tail)
+    expected = KERRY.format(area, MARK, MARK, tail), True
+    assert redact_address(text, 1449, date) == expected
+    assert redact_address(expected[0], 1449, date) == expected
+
+
+def test_redacts_the_folio_beside_an_address():
+    text = ("the disposal of land measuring 0.10 hectares in part of Folio {} at {} "
+            "in the townland of {} in the District Electoral Division of Somewhere")
+    expected = text.format(MARK, MARK, MARK), True
+    private = text.format("XX1F and XX2F", "7 Elm Street, Sometown", "Farland")
+    assert redact_address(private, 1449, "2026-03-23") == expected
+    assert redact_address(expected[0], 1449, "2026-03-23") == expected
+    reworded = private.replace("in part of Folio", "comprised in Folio")
+    assert redact_address(reworded, 1449, "2026-03-23")[1] is False
+
+
+@pytest.mark.parametrize("date, template", [
+    ("2026-09-16", "Fix surface water runoff impacting the location at {}, and note the works"),
+    ("2026-10-21", "Carry out Drainage Works outside House at {}"),
+])
+def test_redacts_the_place_in_a_works_motion(date, template):
+    expected = template.format(MARK), True
+    assert redact_address(template.format("Farland A00B111"), 1470, date) == expected
+    assert redact_address(expected[0], 1470, date) == expected
+
+
+@pytest.mark.parametrize("date, area", [("2026-09-28", "0.0900"), ("2026-06-29", "0.0592")])
+def test_other_disposals_are_not_touched(date, area):
+    text = LAOIS.format(area, "7 Elm Street", "Farland")
+    assert redact_address(text, 1470, date) == (text, True)
+
+
+def test_a_reworded_disposal_is_left_out():
+    text = "the disposal of 0.0137 hectares at 7 Elm Street, Sometown, for €5"
+    assert redact_address(text, 1470, "2026-09-28") == (text, False)
+
+
+@pytest.mark.parametrize("slug, body, marks", [
+    ("carlow", 1085, 6), ("laois", 1470, 24), ("kerry", 1449, 9)])
+def test_published_motions_are_already_redacted(slug, body, marks):
+    path = ROOT / f"public/latest/motions/bodies/{slug}-county-council.csv"
     found = 0
     with path.open(encoding="utf-8", newline="") as handle:
         for row in csv.DictReader(handle):
             text = row["motion_text"]
-            assert redact_address(text, 1085, row["meeting_date"]) == (text, True), row["motion_id"]
+            assert redact_address(text, body, row["meeting_date"]) == (text, True), row["motion_id"]
             found += text.count("[address removed]")
-    assert found == 6
+    assert found == marks
