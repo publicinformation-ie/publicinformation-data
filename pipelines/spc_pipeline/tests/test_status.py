@@ -144,3 +144,22 @@ def test_main_exits_zero_on_a_completed_run(tmp_path, monkeypatch, capsys):
     monkeypatch.setattr("sys.argv", ["status.py"])
     assert status.main() == 0
     assert "Flowing end to end" in capsys.readouterr().out
+
+
+def test_council_pages_and_errors_are_not_meetings(tmp_path):
+    _, pipeline = _repo(tmp_path)
+    _seed(pipeline)
+    steps = [STEPS[0], "find_spc_pages", "find_spc_pages_search", *STEPS[1:]]
+    (pipeline / "pipeline.json").write_text(json.dumps({"steps": steps}))
+    page = {"public_body_id": 1, "spc_page_url": "https://www.meath.ie/spcs"}
+    failure = {"error_type": "SpcPageUnverified",
+               "context": {"public_body_id": 2, "url": "https://www.cork.ie/spcs"}}
+    for step in steps[1:3]:
+        _write(pipeline, step, [page], [failure])
+    result = status.funnel(pipeline)
+    assert [row["stage"] for row in result["rows"]][1:3] == [
+        "SPC pages (crawl)", "SPC pages (search)"]
+    assert [m["meeting_id"] for m in result["meetings"]] == [MEETING]
+    assert result["meetings"][0]["errors"] == []
+    assert result["rows"][-1]["count"] == 1
+    assert "Flowing end to end: 1 meeting" in status.verdict(result)[0]

@@ -2,7 +2,8 @@
 """Extract decisions and COFOG/subdomain topics with one paid model call per meeting.
 
 This is a PAID step (``paid_steps: {"extract_spc_items": ["llm"]}``). Run a
-bounded deterministic window with ``--to render_spc_minutes``; reaching this
+bounded deterministic window with ``--from find_spc_minutes_files
+--to render_spc_minutes``; reaching this
 step needs the user's explicit permission.
 
 Results are cached by source sha256, model and prompt version, so a re-run

@@ -2,6 +2,8 @@
 
 Converts each source PDF into page-addressed content blocks (text, tables, figures, OCR) with the document's selected layout-model converter, **Marker** by default or **Docling** where a document declares `converter: docling` in `documents.yml`. Later steps assemble published HTML from these blocks. The choice of converter, and why Marker was adopted, is recorded in the [PDF-to-HTML bake-off](../../experiments/2026-11-22-pdf-to-html-bakeoff/README.md).
 
+The converter's built-in OCR (Marker uses Surya) is an existing exception to the [Tesseract rule](../../../../AGENTS.md#ocr-always-tesseract). Do not add further uses of it outside conversion.
+
 This is **local compute with no paid call**, but a first run takes hours. See CLAUDE.md "Compute rule: `convert_pdfs` needs explicit permission": do not run the step over uncached documents without the user's permission for that run.
 
 ## Inputs

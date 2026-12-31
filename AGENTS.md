@@ -12,6 +12,45 @@ Concretely, in the transform and canonicalization steps (`transform_disclosure_f
 - **Never silently null or rewrite a field** to make it "fit". A confidently-wrong value (false positive) or a quietly-dropped field is worse than an explicit, reviewable error.
 - **Confirmed contamination** (e.g. a date or a column header sitting in `decision_status`) may be dropped from output — but always with an error logged so a human can find it. It is fine to declare a record or file "too malformed to reconstruct".
 
+## Redaction: Redact the Personal Data, Publish the Record
+
+**Owner ruling, 2026-12-31. It applies to every dataset.** When a record holds personal data, remove the personal data and publish the record. Do not drop the record, and do not withhold a whole field when removing part of it is enough.
+
+**Remove:**
+
+- names of people, including staff and office holders (not organisations or public bodies)
+- postal addresses, house names and numbers, and Eircodes
+- email addresses and phone numbers
+- PPS numbers and dates of birth
+- personal history or circumstances that could identify someone, even with no name
+
+**How:**
+
+- Replace only the identifying words: `[name removed]` for a name, `[personal details removed]` for anything else. Keep the rest exactly as published by the body, including its own redaction marks.
+- Text that identifies no one stays.
+- Withhold the whole description only if the rest would still identify someone. The record, with its reference, dates and decision, is still published.
+- The automatic PPS number and date of birth check (`src/lib/redact_personal.py`) removes the whole value. Keep that behaviour.
+- Read all new, recovered or changed text for personal data before publishing it.
+
+**Keep the removed text out of git:** no commit may add it, whether in step outputs, overrides, tests, fixtures, reason fields or commit messages. Identify it with keyed fingerprints (`src/lib/redaction_key.py`) or character positions, and keep reasons neutral. Do not repeat it in reports. Rewriting pushed history needs the owner's approval.
+
+**Tools today:** HTML logs take character spans in `html_logs.json` `redactions` ([how](pipelines/foi_pipeline/steps/transform_disclosure_files/README.md#names-in-descriptions)). PDF, spreadsheet and Word logs have no span redaction yet; add it rather than withholding the whole description.
+
+**Ask the owner** about a public figure named in their public role, or any case this ruling does not clearly cover. Whole descriptions withheld before this ruling stay as they are unless the owner says otherwise.
+
+## OCR: Always Tesseract
+
+**All image OCR in this repository uses Tesseract.** This covers pipeline steps, one-off recovery work and hand checks. It is free and runs locally, so do not ask to make a paid OCR call, and do not add another OCR engine.
+
+- From code, use `src/lib/ocr.py` (fixed settings, word boxes and confidences).
+- Never pass `--allow-paid-ocr` to `transform_disclosure_files`.
+- Tesseract returns words, not tables. Rebuild columns from the page layout, check the result against the page image, and log an error for anything you cannot confirm (see the Core Data-Handling Principle above).
+
+Two older paths still use other engines. Do not extend them or copy them:
+
+- `transform_disclosure_files` has a paid Mistral OCR path behind `--allow-paid-ocr`. Mistral results already in `ocr_cache/` are still read as one table-extraction candidate.
+- `document_pipeline`'s `convert_pdfs` step uses the converter's built-in OCR (Marker uses Surya).
+
 ## Running the Pipeline — Read This First
 
 `process.py` in every pipeline uses the **shared runner** `src/lib/pipeline_runner.py`, and **its pipeline directory defaults to your current working directory, not the script's location.** Running `python pipelines/foi_pipeline/process.py --force` from the repo root fails with `FileNotFoundError: pipeline.json`.
@@ -232,20 +271,22 @@ Paid steps: `find_meeting_minutes_pages_search` (apify), `extract_motions` (llm)
 | 10 | `audit_lifecycle` |
 | 11 | `export_inventory` |
 
-### `spc_pipeline` (8 steps)
+### `spc_pipeline` (10 steps)
 
 | # | Step |
 |---:|---|
 | 1 | `/pipelines/minutes_pipeline/steps/find_local_authorities` |
-| 2 | `find_spc_minutes_files` |
-| 3 | `fetch_spc_minutes` |
-| 4 | `parse_meeting_header` |
-| 5 | `resolve_attendees` |
-| 6 | `render_spc_minutes` |
-| 7 | `extract_spc_items` |
-| 8 | `export_spc_meetings` |
+| 2 | `find_spc_pages` |
+| 3 | `find_spc_pages_search` |
+| 4 | `find_spc_minutes_files` |
+| 5 | `fetch_spc_minutes` |
+| 6 | `parse_meeting_header` |
+| 7 | `resolve_attendees` |
+| 8 | `render_spc_minutes` |
+| 9 | `extract_spc_items` |
+| 10 | `export_spc_meetings` |
 
-Paid steps: `extract_spc_items` (llm).
+Paid steps: `find_spc_pages_search` (apify), `extract_spc_items` (llm).
 
 ### `staffnumbers_pipeline` (3 steps)
 

@@ -236,6 +236,8 @@ As of 2025-06, this step uses parallel processing and persistent caching to impr
 
 ## Mistral OCR
 
+**Do not use `--allow-paid-ocr`.** All image OCR uses Tesseract (see [OCR: Always Tesseract](../../../../AGENTS.md#ocr-always-tesseract)). This section describes the older paid path, which is still in the code.
+
 With `--allow-paid-ocr`, PDF extraction tries Mistral OCR first, falling back to
 structure-based selection (see above) on failure.
 

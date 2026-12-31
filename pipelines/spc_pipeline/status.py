@@ -28,6 +28,8 @@ PIPELINE_DIR = Path(__file__).resolve().parent
 
 STAGE_LABELS = {
     "find_local_authorities": "authorities",
+    "find_spc_pages": "SPC pages (crawl)",
+    "find_spc_pages_search": "SPC pages (search)",
     "find_spc_minutes_files": "discovered",
     "fetch_spc_minutes": "fetched",
     "parse_meeting_header": "header",

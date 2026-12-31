@@ -104,7 +104,7 @@ Genuine new values (`Ongoing`, `Closed`, `Release with redactions`, `Clarificati
 Ask before doing either of these.
 
 - **Re-downloading source PDFs.** The bake-off needs the sample files and only 98 PDFs are on disk. Downloading is free but hits the public bodies' sites.
-- **Paid OCR for the 407 uncached PDFs.** This only makes sense if the bake-off shows Mistral beating the free geometric extractors on ruled tables. Do not assume it will.
+- **Paid OCR for the 407 uncached PDFs.** This only makes sense if the bake-off shows Mistral beating the free geometric extractors on ruled tables. Do not assume it will. **Superseded 2026-12-31:** no paid OCR. All image OCR uses Tesseract ([rule](../AGENTS.md#ocr-always-tesseract)).
 
 ## Hard rules (from the repo)
 

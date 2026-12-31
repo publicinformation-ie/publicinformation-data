@@ -1,5 +1,7 @@
 # ocr_pages
 
+Tesseract is the only OCR engine to use here ([repository rule](../../../../AGENTS.md#ocr-always-tesseract)).
+
 Reads curator-listed image-only pages with Tesseract so they have a text layer. Third step in `document_pipeline`, right after `extract_pages`; it does one thing and `extract_pages` is unaware of it.
 
 ## What it does

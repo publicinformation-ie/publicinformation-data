@@ -6,7 +6,7 @@ Finds and fetches the published minutes of Strategic Policy Committees listed in
 
 ### Requirement: Committees are declared in committed configuration
 
-Each committee SHALL be declared in a committed list giving a committee ID, its `public_body_id`, its name as printed on its minutes, one or more minutes page URLs, the pattern that identifies minutes links, its header layout and, optionally, the years to ingest. The pipeline SHALL NOT ingest a committee absent from that list, nor read pages other than those declared. A `public_body_id` absent from the local-authority list SHALL be a fatal error.
+Each committee SHALL be declared in a committed list giving a committee ID, its `public_body_id`, its name as printed on its minutes, one or more minutes page URLs, the pattern that identifies minutes links, its header layout and, optionally, the years to ingest. The pipeline SHALL NOT ingest a committee absent from that list, and minutes ingestion SHALL NOT read pages other than those declared. A page found by SPC page discovery SHALL NOT cause a committee to be ingested. A `public_body_id` absent from the local-authority list SHALL be a fatal error.
 
 #### Scenario: MVP committee is declared
 
@@ -38,6 +38,16 @@ Each committee SHALL be declared in a committed list giving a committee ID, its 
 
 - **WHEN** a committee entry names a header layout the pipeline does not define
 - **THEN** the run stops with an error naming the entry
+
+#### Scenario: Discovered page does not add a committee
+
+- **WHEN** SPC page discovery records a page for a council with no entry in the committed list
+- **THEN** no minutes are discovered or ingested for that council
+
+#### Scenario: Minutes ingestion does not need page discovery
+
+- **WHEN** the pipeline runs from minutes discovery onwards and SPC page discovery has never run
+- **THEN** the declared committees are ingested as before
 
 ### Requirement: Only minutes PDFs are discovered
 

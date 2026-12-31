@@ -70,6 +70,8 @@ Header detection issues (`null_first_row`) are better addressed in `extract_disc
 
 ### Tesseract on image-only PDFs (2026-11-23)
 
+Since 2026-12-31, all image OCR uses Tesseract ([rule](../../../AGENTS.md#ocr-always-tesseract)). The findings below are about how to do that well.
+
 - Character recognition is not the bottleneck. On image-only disclosure logs Tesseract read 97–99% of the tokens Mistral read, at 74–95 mean confidence. Every remaining failure was layout.
 - Tesseract gives word boxes, not a table. Column recovery needs a structure model: projection-profile gutters found no document-wide gaps on any of the sampled tables and collapsed to one column. Detecting the table's raster rules (horizontal/vertical ink runs) is what works, and only when the scan is not skewed.
 - Two OCR-adjacent fixes pay off regardless of OCR: `lib.column_map` does not recognise `FOI Request Number` or `Date request response issued` (while it does recognise `FOI Reference Number` and `Date of Decision`), and `extract_disclosures_detect_header_row` takes a title row with two cells as the header, so logs with a caption row map nothing. Both affect text-layer PDFs too.
