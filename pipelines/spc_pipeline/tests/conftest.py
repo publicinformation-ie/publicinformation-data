@@ -13,6 +13,7 @@ while not (_REPO_ROOT / ".git").exists():
     _prev = _REPO_ROOT
     _REPO_ROOT = _REPO_ROOT.parent
 
+sys.path.insert(0, str(_HERE))                 # spc_page_helpers
 sys.path.insert(0, str(_HERE.parent))          # pipelines/spc_pipeline/, for steps.* imports
 sys.path.insert(0, str(_HERE.parent / "experiments" / "2026-11-26-spc-model-sweep"))
 sys.path.insert(0, str(_REPO_ROOT))            # repo root, for src.lib imports

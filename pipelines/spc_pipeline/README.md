@@ -14,13 +14,19 @@ may still need parser changes, which is accepted.
 | # | Step | Paid | Output |
 |---|---|---|---|
 | 1 | `/pipelines/minutes_pipeline/steps/find_local_authorities` | — | local-authority list (read-only) |
-| 2 | `find_spc_minutes_files` | — | one record per minutes PDF |
-| 3 | `fetch_spc_minutes` | — | sha256, size, retrieval time, per-page words (text layer, else OCR) and text source |
-| 4 | `parse_meeting_header` | — | meeting id/date, venue, times, printed attendance |
-| 5 | `resolve_attendees` | — | one attendance row per person with person IDs, or withheld |
-| 6 | `render_spc_minutes` | — | verbatim Markdown and the item list |
-| 7 | `extract_spc_items` | **llm** | decisions and COFOG/subdomain topics |
-| 8 | `export_spc_meetings` | — | the tables `transform_spc_meetings.py` publishes |
+| 2 | `find_spc_pages` | — | each council's SPC page, found by crawling its site |
+| 3 | `find_spc_pages_search` | **apify** | the same, plus pages found by searching for the councils the crawl missed |
+| 4 | `find_spc_minutes_files` | — | one record per minutes PDF |
+| 5 | `fetch_spc_minutes` | — | sha256, size, retrieval time, per-page words (text layer, else OCR) and text source |
+| 6 | `parse_meeting_header` | — | meeting id/date, venue, times, printed attendance |
+| 7 | `resolve_attendees` | — | one attendance row per person with person IDs, or withheld |
+| 8 | `render_spc_minutes` | — | verbatim Markdown and the item list |
+| 9 | `extract_spc_items` | **llm** | decisions and COFOG/subdomain topics |
+| 10 | `export_spc_meetings` | — | the tables `transform_spc_meetings.py` publishes |
+
+Steps 2 and 3 cover all 31 councils and stand apart from the rest: no later step
+reads their output yet, and a page they find never adds a committee. Councils they
+cannot settle are listed in their `errors.json` and do not stop the pipeline.
 
 The classification step's transport subdomain tags are retired as a published
 vocabulary. `scripts/transform_spc_meetings.py` maps them to
@@ -29,6 +35,8 @@ so no stage of the pipeline re-queries a model to change a tag.
 
 ## Committed inputs
 
+- `steps/find_spc_pages/override.json` — SPC pages a person has checked, used
+  instead of the crawl and the search.
 - `steps/find_spc_minutes_files/committees.json` — committees, their
   `public_body_id`, page URL and minutes-link pattern.
 - `reference/people.json` — every person who may appear in attendance, with
@@ -54,7 +62,15 @@ so no stage of the pipeline re-queries a model to change a tag.
 ```bash
 # Deterministic window — no paid call:
 uv run python pipelines/spc_pipeline/process.py pipelines/spc_pipeline \
-  --to render_spc_minutes --force --stop-on-error
+  --from find_spc_minutes_files --to render_spc_minutes --force --stop-on-error
+
+# SPC pages, free crawl only:
+uv run python pipelines/spc_pipeline/process.py pipelines/spc_pipeline \
+  --from find_spc_pages --to find_spc_pages --stop-on-error
+
+# SPC pages, paid Apify search (at most about US$0.14; cached queries are free):
+uv run python pipelines/spc_pipeline/process.py pipelines/spc_pipeline \
+  --from find_spc_pages_search --to find_spc_pages_search --stop-on-error
 
 # One step at a time for debugging (from the repo root):
 uv run python pipelines/spc_pipeline/process.py pipelines/spc_pipeline \
@@ -96,11 +112,11 @@ cache makes no HTTP request.
    `rdflib` for the catalogue tests.
 2. **Git LFS.** Run `git lfs install` once, and `git lfs pull` for the schemas under
    `public/schemas/`. The committed test PDFs are ordinary git, not LFS.
-3. **Step 1 is generated.** Every run, even `--to render_spc_minutes`, needs
+3. **Step 1 is generated.** Every run needs
    `pipelines/minutes_pipeline/steps/find_local_authorities/output.json`, which is
    not committed. Produce it first with
    `uv run python pipelines/minutes_pipeline/process.py pipelines/minutes_pipeline --to find_local_authorities --force --stop-on-error`.
-4. **Free part.** `uv run python pipelines/spc_pipeline/process.py pipelines/spc_pipeline --force --stop-on-error --to render_spc_minutes`
+4. **Free part.** `uv run python pipelines/spc_pipeline/process.py pipelines/spc_pipeline --force --stop-on-error --from find_spc_minutes_files --to render_spc_minutes`
    needs the network (the council's page and PDFs) but no credentials.
 5. **Paid part.** `extract_spc_items` calls a model once per meeting and needs
    `SPC_LLM_API_KEY` (or `MOTIONS_LLM_API_KEY`); see that step's README for the

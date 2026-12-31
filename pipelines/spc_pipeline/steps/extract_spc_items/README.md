@@ -115,8 +115,8 @@ with the same command before changing it, and update this table and
 
 The step is listed in `paid_steps: {"extract_spc_items": ["llm"]}` and in
 `CLAUDE.md`'s cost rule. Do not run it, a full pipeline, or a `--from`/`--to`
-window reaching it without explicit permission for that run. The deterministic
-window ends at `--to render_spc_minutes`.
+window reaching it without explicit permission for that run. The free window is
+`--from find_spc_minutes_files --to render_spc_minutes`.
 
 ## Errors
 

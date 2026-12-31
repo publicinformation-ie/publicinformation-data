@@ -20,7 +20,7 @@ The `extract_spc_items` step (spc_pipeline) makes a paid model call per meeting,
 - running the full pipeline, or any run that includes it (`process.py` with no `--to`, or `--to` at or past `extract_spc_items`);
 - running from an upstream step with `--from` when the window reaches `extract_spc_items`.
 
-Before any such run, stop and ask. Otherwise bound the run so it ends before the step, e.g. `--to render_spc_minutes`. Permission for one run does not carry over to later runs, and "run the pipeline" or "go through to export" does not by itself count as permission. The step caches results by source sha256, model and prompt version, so a re-run with unchanged inputs makes no model call.
+Before any such run, stop and ask. Otherwise bound the run so it ends before the step, e.g. `--from find_spc_minutes_files --to render_spc_minutes` (starting there also leaves out `find_spc_pages_search`, a paid Apify step). Permission for one run does not carry over to later runs, and "run the pipeline" or "go through to export" does not by itself count as permission. The step caches results by source sha256, model and prompt version, so a re-run with unchanged inputs makes no model call.
 
 ## Compute rule: `convert_pdfs` needs explicit permission
 

@@ -406,5 +406,41 @@
     "overridden": true,
     "source_method": "manual",
     "status": {"source": "manual"}
+  },
+  {
+    "public_body_id": 1732,
+    "name": "South Dublin County Council",
+    "parent_name": null,
+    "parent_id": null,
+    "sector": "S13",
+    "legal_status": "Non-Commercial Agency under the aegis of Local Government",
+    "government_department": "South Dublin County Council",
+    "government_department_id": 1732,
+    "nace_code": "O8411",
+    "cro": null,
+    "data_vintage": 2023,
+    "description_for_sub_sector": "Local Authorities",
+    "official_website_url": "https://www.sdcc.ie/",
+    "is_commercial": false,
+    "is_financial": null,
+    "aegis": "Local Government",
+    "legal_entity_type": "Agency",
+    "nace_section": "O",
+    "nace_division": "84",
+    "nace_group": "841",
+    "nace_class": "8411",
+    "nace_section_name": "Public administration and defence; compulsory social security",
+    "nace_class_name": "General public administration activities",
+    "llm_website_url": "https://www.southdublin.ie",
+    "llm_url_type": "direct",
+    "llm_confidence": "high",
+    "llm_notes": "Official website of South Dublin County Council. southdublin.ie is only a gateway page to sdcc.ie (checked 2026-12-31).",
+    "apify_website_url": null,
+    "apify_confidence": null,
+    "source_method": "manual",
+    "overridden": true,
+    "status": {
+      "source": "manual"
+    }
   }
 ]

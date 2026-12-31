@@ -271,20 +271,22 @@ Paid steps: `find_meeting_minutes_pages_search` (apify), `extract_motions` (llm)
 | 10 | `audit_lifecycle` |
 | 11 | `export_inventory` |
 
-### `spc_pipeline` (8 steps)
+### `spc_pipeline` (10 steps)
 
 | # | Step |
 |---:|---|
 | 1 | `/pipelines/minutes_pipeline/steps/find_local_authorities` |
-| 2 | `find_spc_minutes_files` |
-| 3 | `fetch_spc_minutes` |
-| 4 | `parse_meeting_header` |
-| 5 | `resolve_attendees` |
-| 6 | `render_spc_minutes` |
-| 7 | `extract_spc_items` |
-| 8 | `export_spc_meetings` |
+| 2 | `find_spc_pages` |
+| 3 | `find_spc_pages_search` |
+| 4 | `find_spc_minutes_files` |
+| 5 | `fetch_spc_minutes` |
+| 6 | `parse_meeting_header` |
+| 7 | `resolve_attendees` |
+| 8 | `render_spc_minutes` |
+| 9 | `extract_spc_items` |
+| 10 | `export_spc_meetings` |
 
-Paid steps: `extract_spc_items` (llm).
+Paid steps: `find_spc_pages_search` (apify), `extract_spc_items` (llm).
 
 ### `staffnumbers_pipeline` (3 steps)
 

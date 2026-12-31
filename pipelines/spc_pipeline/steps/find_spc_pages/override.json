@@ -1,0 +1,41 @@
+[
+  {
+    "public_body_id": 1163,
+    "spc_page_url": "https://www.corkcoco.ie/en/council/elected-members-meetings-agendas-and-minutes/strategic-policy-committees",
+    "page_type": "spc_landing",
+    "source_method": "manual",
+    "overridden": true,
+    "notes": "Chosen because it shows membership. The 2026 minutes are at https://www.corkcoco.ie/en/council/elected-members-meetings-agendas-and-minutes/meetings-agendas-and-minutes/strategic-policy-committees"
+  },
+  {
+    "public_body_id": 1449,
+    "spc_page_url": "https://www.kerrycoco.ie/strategic-policy-committees-2019-2024/",
+    "page_type": "spc_landing",
+    "page_heading": "Strategic Policy Committees 2019-2024",
+    "source_method": "manual",
+    "overridden": true
+  },
+  {
+    "public_body_id": 1732,
+    "spc_page_url": "https://www.sdcc.ie/en/services/our-council/council-meetings/strategic-policy-committees/",
+    "page_type": "spc_landing",
+    "page_heading": "Strategic Policy Committees",
+    "source_method": "manual",
+    "overridden": true
+  },
+  {
+    "public_body_id": 1870,
+    "spc_page_url": "https://www.westmeathcoco.ie/en/ourservices/yourcouncil/meetingsminutesagendasandreports/strategicpolicycommittees/",
+    "page_type": "spc_landing",
+    "page_heading": "Strategic Policy Committees",
+    "source_method": "manual",
+    "overridden": true
+  },
+  {
+    "public_body_id": 1876,
+    "spc_page_url": "https://www.wicklow.ie/living/Your-Council/Committees/Strategic-Policy-Committees",
+    "page_type": "spc_landing",
+    "source_method": "manual",
+    "overridden": true
+  }
+]
