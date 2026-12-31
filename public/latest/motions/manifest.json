@@ -73,7 +73,7 @@
       "path": "bodies/kerry-county-council.csv",
       "url": "https://data.publicinformation.ie/latest/motions/bodies/kerry-county-council.csv",
       "row_count": 2770,
-      "sha256": "c8923f28790066d5d6b216e1766fc8d4afa0806b31438c0e2630b92081881f1e"
+      "sha256": "af822656738cd41c684346fcfc0e81feece0c70bea110cc91a119c6cea3c06ef"
     },
     {
       "kind": "body",
@@ -97,7 +97,7 @@
       "path": "bodies/laois-county-council.csv",
       "url": "https://data.publicinformation.ie/latest/motions/bodies/laois-county-council.csv",
       "row_count": 680,
-      "sha256": "bae6c690ca12981e139903cda4ee1539f8aa9dba81f864ca6a0ee31f3f03f348"
+      "sha256": "cee2c15027cc8c1dd18a972e96208a259184b5dce16460f6c64dcb7c44f32c6e"
     },
     {
       "kind": "body",
@@ -270,7 +270,7 @@
       "path": "districts/laois-county-council/graiguecullen-portarlington.csv",
       "url": "https://data.publicinformation.ie/latest/motions/districts/laois-county-council/graiguecullen-portarlington.csv",
       "row_count": 147,
-      "sha256": "c6a683ce203747aaa69be0e2ed5dd1d626de276310b93a64709512b452d24977",
+      "sha256": "54661bd5f08f12d08a153a96093b532265bb8219ab9e87125ae1e364b5b82256",
       "municipal_district": "Graiguecullen-Portarlington"
     },
     {
@@ -279,7 +279,7 @@
       "path": "districts/laois-county-council/portlaoise.csv",
       "url": "https://data.publicinformation.ie/latest/motions/districts/laois-county-council/portlaoise.csv",
       "row_count": 90,
-      "sha256": "c9cc933aa7928edf56119b71bc65ed5e5bcfedb385a1ff9d13b894fbb068d1ea",
+      "sha256": "a083990cc0a83e3a5a532051eb6955c2a9ff8e4648586b431aa16b54a80bdf3d",
       "municipal_district": "Portlaoise"
     },
     {

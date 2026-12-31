@@ -1,52 +1,54 @@
 """Remove personal email addresses from published and committed data.
 
-Only SHA-256 hashes are listed, so this file does not hold the addresses. To
-redact another one, add the hash of the lower-case address, then run
+Only keyed fingerprints are listed (see redaction_key.py), so this file does not
+hold the addresses. To redact another one, add the fingerprint of the lower-case
+address, then run
 ``uv run python scripts/redact_emails.py``.
 """
 
-import hashlib
 import re
+
+from .redaction_key import fingerprint
 
 PLACEHOLDER = "[email removed]"
 
-PERSONAL_EMAIL_HASHES = frozenset({
-    "c23ff0221ab06f4abed68a66ac4b61538b905762090d9fd15e77e3ddc99b410f",
-    "117c74d6f3af7aa292ae94c8e698231228da9a1223073bc41f2127bc92f4e3b2",
-    "4a00fc445a55fd12a13d05e636fa3aba8cc6ca591be3d516af1c0b00efaf8c30",
-    "a0e3f9eae73a1f2708faaeb7cd249236722852ecbcdcf19a2ef1a00da322ef36",
-    "a9fbea9c594ef0a9477daf68ff6e3a726e94088da9c208790338e3865add1ef4",
-    "191d229419d0ecd0572c28bb21772b290e95ded3b56d6ca17cfead03d373f75f",
-    "2a08a005c1d58c8b3a54c187906b6d8b5b0d404c59898f3babc9752c468f5422",
-    "32d17c94256eb967021b58db0ed26d193baab689e1d25af47f77e835f41eb3b2",
-    "3395ddec5600ce0d893695ebe04ef6c0fe17e53fe7dd697d395c572b193d9ada",
-    "3e508b430f4c63308354f90964af35bb24c34a64571841e0f622a5d50a5ec8fb",
-    "43d7265dfde47137a8a913e7b3f2f1d254b1e8bda46239884135239c2c28f47d",
-    "455c459b013335355a9b7d3cb8c66e35cd86843100a221223ec8c7bb636136e8",
-    "5026214ece2e08e6ef85d5c780dc52ffa61276c37dd59001d337cfa6ba6b1065",
-    "54c5cf23bd935da93d3bca66e40bf52561b688bb26cdf4398cfdcd999bd4d879",
-    "5a4669ba334bc46508018f71bcb5c8217e93e98e91a5f75ed25dc4b0c84dd306",
-    "64bb0ad68f824193b965d28bcbbfff95bd08abeeaa81e99fa71ef84133ae7827",
-    "83b9390784fea4b9519304abc17bace6988151241adc4038fd87f72f14fe4069",
-    "9c6f8be719c2537f6008db121fb3b8ad2b8d1364c38b3d0b641fe2743187843c",
-    "a2f010e68246ec615c763d6cf670f0ec22abc7d8b084c0f8ea902351e1174ad7",
-    "abe0c6285ed7d53d3db0723971228a9cea65bfdc8617bdc4de974f4be4cda5f0",
-    "af6c4ddc0e3e48b68d25e5ce2c04a040988974d4b6111bc613a05bfe04a1130d",
-    "afb92b748376e332323d8ca3a0c62fb462880f1841895990ca1fef19203c73ec",
-    "b010f32dee1de9a2be1d5f2c50ec254b79824af008a4a64d5d24165aa554e083",
-    "bad712c52e1fa6e6bcb4083410d480b37f3879f1bd8657dbcd59111e64670e38",
-    "d47ac12a538e9bbbe37fda3addc6254d60da159893daeb7584c92a273fe53248",
-    "d8f392e051d3f3798b3b6344f5662d71a8034b45a9e35fe5631c6252a519f1ac",
-    "dfeb7cba4f4f7c055f9fa96f99014a6369158ff6d1d4b3a598cbbb9b539c212a",
-    "e77ce8be38126e6c4f5217468b3d72d139faa8086973b1ef1002cc9b15fbfd64",
-    "f6b41ae8330c16fb0652a19e370f7dce17d49218701eb92311ded4a2c20075f8",
-    "b9587f2521f245a9beb9cc5400328487eede2d5b1d468b4702d3bcc53209af8f",
+PERSONAL_EMAIL_FINGERPRINTS = frozenset({
+    "4b09456d7e2286ae48e4450409a0d4d225fd9b38ff4e40d76cacdfb69ec1d196",
+    "3612cd123d2236e193134a91c559a666f99f88a119a43c1e2500a2684403e9e9",
+    "3ad0c36dba9f51bcecbea04a0a0b59b5e1a4f4659acea71f54ae484c0a8538b4",
+    "75f6a6473e4c4d9cf1cd78741e2d86dc2c7fba42a377282fed056b17c2e031ca",
+    "41c872877698f510875c437d09e645f4ed109c701026fca5d340b6e8dfa63fcf",
+    "4a2a97bcc54fd09ed9df3158c7fdba55056b1ba69cee6bfeb5bd7966fec51226",
+    "ec474a2a025242eb8c69f0f7301a67612639a6293eaffaa3284c9c8735278af7",
+    "57db7a667676876113794d0b9814ebe9126da1dc5627b89b4800343c93a6b145",
+    "2a24a4ecfc0df913f7518717d0ae5b0b145ae6aceb973cdb0595409ee39fb0f2",
+    "48a0e29a49033ec5cf9bd7bb3a723ecb32e300eb026a3ff30b1ebfab549b9de9",
+    "4a20b26c6a4a1fef3d722019976a24a2be28e2cfb9c5b9b065bc478dba1bd8fa",
+    "d867fcf6c2bf16c54f8de73a2a42ee9cb6ae2411bfde8bd64b892721ec38edac",
+    "f7d958b6fa4829d7ee4e9046037df9532db3a9348187b10129527bb6a1012ad3",
+    "ef1d05557a52dd189a0eb46fd2620834e8097d196d537954deb99b9b23702fac",
+    "2e1226065b4e4799e12829662c0ca326dd2afc92c2a77ebdad1181cc05c2f89f",
+    "b0b098ab33be7ebce66ffab0e30427d7adc8931d6e3fcf89e5cd881cb890534a",
+    "78b7fe2e23403422ebe00e671f02ed74b7aa00e7dd0ef9fdc56c5b9aad0ad325",
+    "e161281f0d7593ce8c6282b425c1d80909fdeb81ad08c468b13e81f75df32920",
+    "5ec3a8e201991aacb319e2c8f0d14cb868ff07398437d501b3231a8a1bbbd72e",
+    "320769cf03e93ca06cef66e60724da65e3590ff242b3ad3aa9c975e2fbe5a8fb",
+    "bba2d1b2db6c71a3e668d03a95d6856200d0dbec0f86f14083984a1852e5a93b",
+    "30b56074a07bde270ead86dc654e4b5a29ab591bd7b5e0c21994287db648f0b9",
+    "26d482435a3d93002d0325c7d4ba8b143cf5fb005c9d8b35c7bb6f3fbceabbfd",
+    "bfac851d2704c8c9a8a0fc753b8afd85fc9ad075678778dd8f534f2f8a223f26",
+    "f72fd981ef6dd5bee3f2bafc8ed6a27491f627f4c350316ce2f620c9a2bb9340",
+    "efac851d3195dcb57267088f4891e661ad41ab6567849b64c451c1adcda1988c",
+    "825853a91b9d7a396eed6f7af4af68c3252bcb9ef9733953d0411e1427d38839",
+    "da64bd1277c1387f74dd2cc15b55d9970fa40bb3a9206e209b48fbd5c46c6958",
+    "dfe6935984666b896375172710bd5ba4031f2774f934e23265c011fdd4604640",
+    "64c6d29e5f93a013a19d1000bcdf442d2a8e23b0395972aa1f1b32fb8f4a07b7",
 })
 
 ADDRESS_PLACEHOLDER = "[address removed]"
 
-PERSONAL_ADDRESS_HASHES = frozenset({
-    "18f558eb5c13213a0da4a94cc567067b57bc6bbdddcc7f41e016aa724d4aa9dc",
+PERSONAL_ADDRESS_FINGERPRINTS = frozenset({
+    "73bdaeaeef608b7fe9844ef6f74c118c559a86753c3e57f0773e673ab8f0ecb3",
 })
 
 # PDF extraction splits addresses with spaces and newlines; in JSON and CSV
@@ -72,7 +74,7 @@ def _listed_span(local: str, domain: str) -> tuple[int, int] | None:
     for start in range(len(local)):
         for end in ends:
             address = local[start:] + "@" + re.sub(_GAP, "", domain[:end])
-            if hashlib.sha256(address.lower().encode()).hexdigest() in PERSONAL_EMAIL_HASHES:
+            if fingerprint(address.lower()) in PERSONAL_EMAIL_FINGERPRINTS:
                 return start, end
     return None
 
@@ -97,7 +99,7 @@ _HOME_ADDRESS = re.compile(
 
 def _redact_address(match: re.Match) -> str:
     address = " ".join(re.sub(r"\\n", " ", match[0]).split())
-    if hashlib.sha256(address.lower().encode()).hexdigest() in PERSONAL_ADDRESS_HASHES:
+    if fingerprint(address.lower()) in PERSONAL_ADDRESS_FINGERPRINTS:
         return ADDRESS_PLACEHOLDER
     return match[0]
 
@@ -107,13 +109,13 @@ NAME_PLACEHOLDER = "[name removed]"
 PHONE_PLACEHOLDER = "[phone number removed]"
 
 # Requesters who wrote their own name ("I, <first> <last>, wish to ...") or mobile
-# number in the request. Hashes of the lower-case name and of the digits.
-REQUESTER_NAME_HASHES = frozenset({
-    "6b46a64db44902d7ab2be8e3dbe60a805f509ba51514e513543b0dc7793a3960",
-    "ea57ddaa6366d3e9e83b2f3857a04268cbb8ef5d2bd8f5def58d843caba8c0f6",
+# number in the request. Fingerprints of the lower-case name and of the digits.
+REQUESTER_NAME_FINGERPRINTS = frozenset({
+    "93be3e147700c886bf636b3aeb4d73da633873d8d85b2a5ba2ace33af625da1e",
+    "0254800b75076de6dbd3c194267219a0b9457953b7f7ac2dee2249ee6720d050",
 })
-REQUESTER_PHONE_HASHES = frozenset({
-    "c6f63638fa0d698b7182096a23f4c2e7a7e2fc11755b230867e83879869c3cee",
+REQUESTER_PHONE_FINGERPRINTS = frozenset({
+    "268c2831c0724962cfe4666beb10488b6f16f3c80532ce8736574e3e868b01b2",
 })
 _SELF_NAMED = re.compile(rf"\b(I,?{_GAP})([A-Z][a-z]+{_GAP}[A-Z][a-z]+)\b")
 _MOBILE = re.compile(rf"\b08\d(?:-|{_GAP})\d{{3}}(?:-|{_GAP})\d{{4}}\b")
@@ -124,13 +126,13 @@ _IRISH_FORM = re.compile(
 
 def _redact_self_named(match: re.Match) -> str:
     name = " ".join(re.sub(r"\\n", " ", match[2]).split()).lower()
-    listed = hashlib.sha256(name.encode()).hexdigest() in REQUESTER_NAME_HASHES
+    listed = fingerprint(name) in REQUESTER_NAME_FINGERPRINTS
     return match[1] + NAME_PLACEHOLDER if listed else match[0]
 
 
 def _redact_mobile(match: re.Match) -> str:
     digits = re.sub(r"\D", "", match[0])
-    listed = hashlib.sha256(digits.encode()).hexdigest() in REQUESTER_PHONE_HASHES
+    listed = fingerprint(digits) in REQUESTER_PHONE_FINGERPRINTS
     return PHONE_PLACEHOLDER if listed else match[0]
 
 

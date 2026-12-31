@@ -24,49 +24,49 @@
       {
         "page_url": "https://www.ccpc.ie/about-us/corporate-information/governance/freedom-of-information/foi-disclosure-log-2026-q1",
         "row_key": "content:247990c723921e14",
-        "text_sha256": "1064d12b4ae230b8c56b4a3a7ee3f749591c197d26df53f7bad8cf7511759ca8",
+        "text_fingerprint": "f335adeecf3c59d7516f5c462e92240bc7ff6c88e7a77b82c298522677ec935d",
         "reason": "names of two individuals issued compliance notices",
         "spans": [[118, 132], [137, 152]]
       },
       {
         "page_url": "https://www.ccpc.ie/about-us/corporate-information/governance/freedom-of-information/foi-disclosure-log-2026-q1",
         "row_key": "content:c0942c3d96666dcc",
-        "text_sha256": "f42177a3db41d1ba8f8c403a1539e38cb4b4c4abf0364e2d69b060b4685d4ebe",
+        "text_fingerprint": "e1b2fe7f26fb039277a3e527c06c3a48c71353d42d37af20517a066def103f62",
         "reason": "name of a government minister (joined to the next word on the page)",
         "spans": [[46, 57]]
       },
       {
         "page_url": "https://www.ccpc.ie/about-us/corporate-information/governance/freedom-of-information/foi-disclosure-log-2025",
         "row_key": "content:b58da7f20c0f47ee",
-        "text_sha256": "890d2e697bad2fd1c6cb5ee15d08f408a3ca0df33341f09159b88698bc94fe4b",
+        "text_fingerprint": "244995542a6b0dad186f1ea28afa04aa6e85474e2dd0c7f2725fc5e01a40bbaf",
         "reason": "name and alternative name of an individual complained about, and trading and programme names that identify them",
         "spans": [[95, 105], [121, 134], [136, 151], [154, 168], [169, 196]]
       },
       {
         "page_url": "https://www.ccpc.ie/about-us/corporate-information/governance/freedom-of-information/foi-disclosure-log-2025",
         "row_key": "content:fa91493676f06ff0",
-        "text_sha256": "c4ea0103391ec1492e0e22212df8151da8def592946f3c7b4c7dbad6a93c157f",
+        "text_fingerprint": "13bf305dd47d5681f6c1e03c20e70384f3508092fe764c6fc4dc72cca8498048",
         "reason": "name of an individual issued a compliance notice",
         "spans": [[35, 51], [144, 160]]
       },
       {
         "page_url": "https://www.ccpc.ie/about-us/corporate-information/governance/freedom-of-information/foi-disclosure-log-2023",
         "row_key": "content:ab14031f41a3e8a5",
-        "text_sha256": "f3e8a94ddb0f84686a8ac35485043dd0b9ce846b84fddac6111295cb98879a1e",
+        "text_fingerprint": "dc53444906297c1ba73fddc348347343aa0fc57145daf2ee1142a783595d92db",
         "reason": "name of a performer",
         "spans": [[107, 119]]
       },
       {
         "page_url": "https://www.ccpc.ie/about-us/corporate-information/governance/freedom-of-information/foi-disclosure-log-2021",
         "row_key": "content:cc107700004b525c",
-        "text_sha256": "64385192fd9f892c4de21aadff416abdce3d9253c1112fec34985b0aaba8cb3d",
+        "text_fingerprint": "080646f69aa47358005689d8d049d0864154c9c56b4eae6cbcccfcd37eb78514",
         "reason": "names of lawyers, academics and company staff",
         "spans": [[45, 57], [70, 83], [215, 232], [243, 256]]
       },
       {
         "page_url": "https://www.ccpc.ie/about-us/corporate-information/governance/freedom-of-information/foi-disclosure-log-2020",
         "row_key": "content:b285b2b8cc71f6fa",
-        "text_sha256": "89319972c4e2efc34266caebbfabc4835e647b6fe6c4d4751f8b2cbeb50bd653",
+        "text_fingerprint": "1195889b1d161627a04b478c9f814439de72b84b5f123d4b462004a2b8ca8ff6",
         "reason": "names of a chairperson and a minister",
         "spans": [[35, 48], [127, 144]]
       }
@@ -96,49 +96,49 @@
       {
         "page_url": "https://www.dcu.ie/foi/freedom-information-disclosure-logs",
         "row_key": "ref:2021-56",
-        "text_sha256": "4347c1392b746eabb2173b8d0d956f37e0f0ddd2e464a1cf49974e310c34c829",
+        "text_fingerprint": "8402883a07e4f8269ddb1bfbd83af3ed2d6377698ffaa3a961889bc6c4a8e502",
         "reason": "names of a politician and a church leader",
         "spans": [[189, 206], [292, 306]]
       },
       {
         "page_url": "https://www.dcu.ie/foi/freedom-information-disclosure-logs",
         "row_key": "ref:2021-57",
-        "text_sha256": "db2bd9e0b65da1fd5d767b08a9e917b3af6b48bd106de0779d1a9dcfa6691d14",
+        "text_fingerprint": "f5ad882f8e5a2a4ff6cf2e06015277a6c2e5ffdb2b99cf92de808c84ffcbd2b2",
         "reason": "names of two government office holders",
         "spans": [[66, 80], [130, 136]]
       },
       {
         "page_url": "https://www.dcu.ie/foi/freedom-information-disclosure-logs",
         "row_key": "ref:2021-7",
-        "text_sha256": "622597091bf68dd73d2d91b1958db1bfee9feadbc03a2b801671bc6a56b62eea",
+        "text_fingerprint": "c05034fde0447614ae16a46865eb8f9f8752265d47a042197750701bb2c04bcc",
         "reason": "name of a university office holder",
         "spans": [[20, 35], [277, 292], [334, 349], [583, 598], [821, 836], [1117, 1132], [1379, 1394], [1454, 1469], [2215, 2230]]
       },
       {
         "page_url": "https://www.dcu.ie/foi/freedom-information-disclosure-logs",
         "row_key": "ref:2022-35",
-        "text_sha256": "2df5c32311197fda2417505aaeeda26c7f08fff1809ea3d63c480dc17a9a5789",
+        "text_fingerprint": "4dc595994f9bf6fbee18e7e5f38b72b2c243a1125d781cf7812371f3cec8950a",
         "reason": "name of a university staff member",
         "spans": [[63, 77]]
       },
       {
         "page_url": "https://www.dcu.ie/foi/freedom-information-disclosure-logs",
         "row_key": "ref:2022-39",
-        "text_sha256": "070176699f0cf97651c437c0af5a715402edcbb8b4aa9e4be1b94f58b0289a61",
+        "text_fingerprint": "2a33c5d4bf81f673bc0df192fbfa9bbff8610db074bc5493fa97b9edef11159f",
         "reason": "name of a councillor",
         "spans": [[631, 640]]
       },
       {
         "page_url": "https://www.dcu.ie/foi/freedom-information-disclosure-logs",
         "row_key": "ref:2023.07",
-        "text_sha256": "4ffc5f14aa4b7cd609f91fe81c8a106d7fc42509591047e8467c710e1035f10d",
+        "text_fingerprint": "9678f355486d8633efc01dfbf7a066d3bbd591b65bc7b7f21fde22f2728c6a6e",
         "reason": "name of a former politician",
         "spans": [[20, 32]]
       },
       {
         "page_url": "https://www.dcu.ie/foi/freedom-information-disclosure-logs",
         "row_key": "ref:2023.15",
-        "text_sha256": "825830eb1c3f06aaff0f4d318d38386b5f414cc52b4876bbb2ec047e78ddbec6",
+        "text_fingerprint": "17da6d69e647bfe17142d5f0a5d5490d1c1c1c0bcddbbd89bd5e94cc053f509d",
         "reason": "name of a government minister",
         "spans": [[122, 134]]
       }
@@ -153,21 +153,21 @@
       {
         "page_url": "https://www.dataprotection.ie/en/about/corporate-governance/freedom-information/freedom-information-disclosure-log/2017",
         "row_key": "content:4a2fbf7694046e60",
-        "text_sha256": "4c0f640a57d35ab774f56a990b65db6304be3525b04956c76e6b0cc774fcac75",
+        "text_fingerprint": "76d33db979ef0db37bc8da6328b02491c06c9f3f4163f577f8cb3210496ab207",
         "reason": "name of a government minister",
         "spans": [[87, 105]]
       },
       {
         "page_url": "https://www.dataprotection.ie/en/about/corporate-governance/freedom-information/freedom-information-disclosure-log/2017",
         "row_key": "content:b328095cc6f27bf4",
-        "text_sha256": "bfdda83e8cf8669b0dc723aae32a6e7e2198f0427cc8c03501b1d46ba6494bf1",
+        "text_fingerprint": "991ac2605a5dcd67006c1a699c6f1d1d361febb4bbceef6cdb9a57c8e3d0ea18",
         "reason": "name of a litigant, used as a court case label",
         "spans": [[192, 203], [335, 346], [478, 489]]
       },
       {
         "page_url": "https://www.dataprotection.ie/en/about/corporate-governance/freedom-information/freedom-information-disclosure-log/2017",
         "row_key": "content:de7c3acfae4774c4",
-        "text_sha256": "05e80aa4f688cfbe8f4fdc5208c4686d591fb0c81fe531eb8f2e798822793988",
+        "text_fingerprint": "91e4746746487e3585d5ea7aa5bce451426945df5cd09dd927383634c82b4f93",
         "reason": "surname of a commissioner",
         "spans": [[33, 38]]
       }
@@ -199,14 +199,14 @@
       {
         "page_url": "https://crr.ie/corporate-governance",
         "row_key": "ref:foi180727",
-        "text_sha256": "73140964d8f48325ccf387c09b9ffc49d9f1fb173c47fe96e4d341161f64fb90",
+        "text_fingerprint": "9ae58221a2163d9b45610083c63ba86e9b3941c75159c48fad2536d389e4fe30",
         "reason": "whole description withheld: the place, date and train number identify a private property owner and an accident",
         "spans": [[0, 164]]
       },
       {
         "page_url": "https://crr.ie/corporate-governance",
         "row_key": "ref:foi250407",
-        "text_sha256": "54787fde260b9c9b208873ce86b9f1d21b9a57edcea9cd84732f5a2873a39aef",
+        "text_fingerprint": "adbc58478c352c230ef7cc1bef3162d01b2c47d49d6b22b0d829b04b0d1f8ea3",
         "reason": "whole description withheld: the requester's own accident",
         "spans": [[0, 122]]
       }
@@ -238,18 +238,18 @@
       "Status": "decision_status"
     },
     "redactions": [
-      {"page_url": "https://www.esbnetworks.ie/about-us/company/disclosure-log", "row_key": "ref:foi00644", "text_sha256": "c5949f1ded457f369839b755418eb572218e8be6f5672fc1e8dace966d61682b", "reason": "names of two engineers", "spans": [[351, 362], [375, 389], [394, 397]]},
-      {"page_url": "https://www.esbnetworks.ie/about-us/company/disclosure-log", "row_key": "ref:foi00690", "text_sha256": "1ced296a6ef89b5d5d279f0798d25dfb856d07ded5a8dabe5ebbe86d8aeaef81", "reason": "name of a staff member", "spans": [[188, 200]]},
-      {"page_url": "https://www.esbnetworks.ie/about-us/company/disclosure-log", "row_key": "ref:foi00727", "text_sha256": "3b5385d47b8bdc80f8cdfae9a21e86368068c19f9f378f810a2993ae4aa875d6", "reason": "names of two parties to court proceedings", "spans": [[35, 48], [293, 298], [440, 445], [509, 522]]},
-      {"page_url": "https://www.esbnetworks.ie/about-us/company/disclosure-log", "row_key": "ref:foi00961", "text_sha256": "0a1895c7e605c3affb6936bd6f73ff2a1de7abf8a9cd31e1b45630f1c0ee0d6a", "reason": "name of a journalist", "spans": [[51, 63]]},
-      {"page_url": "https://www.esbnetworks.ie/about-us/company/disclosure-log", "row_key": "ref:foi00990", "text_sha256": "27252305f8507b62d616f2d9230e97027adf6857fc9d9cd4f4f55909fa9f2c03", "reason": "first name of a staff member", "spans": [[58, 65]]},
-      {"page_url": "https://www.esbnetworks.ie/about-us/company/disclosure-log", "row_key": "ref:foi01033", "text_sha256": "93615608f812c885a87c67a0630544d81906a5f3dda48ed5996451d747d4c563", "reason": "name of a staff member", "spans": [[643, 652]]},
-      {"page_url": "https://www.esbnetworks.ie/about-us/company/disclosure-log", "row_key": "ref:foi01048", "text_sha256": "8e1ec1e2e1b208a35a2e8cb2d819aaedeb0b2922b3538b2dc769fa27696eb554", "reason": "name of a politician", "spans": [[135, 153]]},
-      {"page_url": "https://www.esbnetworks.ie/about-us/company/disclosure-log", "row_key": "ref:foi01076", "text_sha256": "c8b4df74f397ca6da053cce67f9b24a23df732e4dac54f5edd664297964a6498", "reason": "name of a staff member", "spans": [[50, 61]]},
-      {"page_url": "https://www.esbnetworks.ie/about-us/company/disclosure-log", "row_key": "ref:foi01084", "text_sha256": "b7dafa307463616b7cc85bdabe05f48b19308b961c0d82220feaf5d19e4517bc", "reason": "name of a staff member", "spans": [[53, 64], [278, 284]]},
-      {"page_url": "https://www.esbnetworks.ie/about-us/company/disclosure-log", "row_key": "ref:foi10246", "text_sha256": "6cd42b76b4493a419ce9273fe23946cf3b8e00d6e77c439ffb60052aa6a84b48", "reason": "name of a performer in an advertisement", "spans": [[96, 110]]},
-      {"page_url": "https://www.esbnetworks.ie/about-us/company/disclosure-log", "row_key": "ref:foi10457", "text_sha256": "3358adb1ff8686110067e4ef8e356bf1b3cd19a5164c2147837ddcb8b68d7892", "reason": "name of a government minister", "spans": [[229, 239]]},
-      {"page_url": "https://www.esbnetworks.ie/about-us/company/disclosure-log", "row_key": "ref:foi10461", "text_sha256": "83167f0a6dc2945bbadec60eda7ee9c074c5bdc039ed015a0e57bce6e5f407b2", "reason": "whole description withheld: names the requester's parents and their address", "spans": [[0, 306]]}
+      {"page_url": "https://www.esbnetworks.ie/about-us/company/disclosure-log", "row_key": "ref:foi00644", "text_fingerprint": "c2d6c1bb02cf854457046ddb40c0742b91d5b29d1e3336daf46eeb5aab75b3a9", "reason": "names of two engineers", "spans": [[351, 362], [375, 389], [394, 397]]},
+      {"page_url": "https://www.esbnetworks.ie/about-us/company/disclosure-log", "row_key": "ref:foi00690", "text_fingerprint": "e907d5e1fdde922adba8c259c5fa944e8de529da10aa022af86aa497008672db", "reason": "name of a staff member", "spans": [[188, 200]]},
+      {"page_url": "https://www.esbnetworks.ie/about-us/company/disclosure-log", "row_key": "ref:foi00727", "text_fingerprint": "63fbae2b3a3a5c75ea0c2eff6f20158834a1dfb49f14dbd363f766f6368823c0", "reason": "names of two parties to court proceedings", "spans": [[35, 48], [293, 298], [440, 445], [509, 522]]},
+      {"page_url": "https://www.esbnetworks.ie/about-us/company/disclosure-log", "row_key": "ref:foi00961", "text_fingerprint": "b71024ecd46d6f9b850e729d309d0b7c86820a9ece14ead78fc0f3a85e6ae6ae", "reason": "name of a journalist", "spans": [[51, 63]]},
+      {"page_url": "https://www.esbnetworks.ie/about-us/company/disclosure-log", "row_key": "ref:foi00990", "text_fingerprint": "952d05ee92fb02f1b9309760ec27360ffea83e361607d9b9ecebad3c88d7e42f", "reason": "first name of a staff member", "spans": [[58, 65]]},
+      {"page_url": "https://www.esbnetworks.ie/about-us/company/disclosure-log", "row_key": "ref:foi01033", "text_fingerprint": "cfc99c4b7eb6967035ab00135d50de93af17052301cb66b5796cf28ea8324fac", "reason": "name of a staff member", "spans": [[643, 652]]},
+      {"page_url": "https://www.esbnetworks.ie/about-us/company/disclosure-log", "row_key": "ref:foi01048", "text_fingerprint": "0fb9fa58202d1bc750d891591a46f06cea95d444bc461d3fdf6c34b771f3f527", "reason": "name of a politician", "spans": [[135, 153]]},
+      {"page_url": "https://www.esbnetworks.ie/about-us/company/disclosure-log", "row_key": "ref:foi01076", "text_fingerprint": "2bcafe84fc5318d021c6c15b78a8168fba8fcc60f82dd7f639409021139085ac", "reason": "name of a staff member", "spans": [[50, 61]]},
+      {"page_url": "https://www.esbnetworks.ie/about-us/company/disclosure-log", "row_key": "ref:foi01084", "text_fingerprint": "5f1111140856b4da6a6bca8251fa1dbbeb118273312361fd8ed4513e44d219e4", "reason": "name of a staff member", "spans": [[53, 64], [278, 284]]},
+      {"page_url": "https://www.esbnetworks.ie/about-us/company/disclosure-log", "row_key": "ref:foi10246", "text_fingerprint": "be22f933927a0d469831231bfef6b686ca383370e49fb2f6fb1f23c680bf548b", "reason": "name of a performer in an advertisement", "spans": [[96, 110]]},
+      {"page_url": "https://www.esbnetworks.ie/about-us/company/disclosure-log", "row_key": "ref:foi10457", "text_fingerprint": "79ea16c5b2975e83e7b73b210bf3ce5071ecbb94a6a045f9dc2c5f1b4d07557c", "reason": "name of a government minister", "spans": [[229, 239]]},
+      {"page_url": "https://www.esbnetworks.ie/about-us/company/disclosure-log", "row_key": "ref:foi10461", "text_fingerprint": "88564dcc04c952bde2301112c53861144d10001ff4ee8123f5844e66dd08dbdb", "reason": "whole description withheld: names the requester's parents and their address", "spans": [[0, 306]]}
     ]
   },
   "1014": {
@@ -346,84 +346,84 @@
       {
         "page_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/finance-general/finance-general-decision-logs-2016.html",
         "row_key": "ref:foi-000089-2016",
-        "text_sha256": "6244e530124ac01689f12c90211993503095abbec99e7ceb6fa5290b393c911d",
+        "text_fingerprint": "b5ae273d4223da43092e09575c38b2463461296fd50dcaeb0e3ea470493303fb",
         "reason": "name of a deceased private person",
         "spans": [[108, 119]]
       },
       {
         "page_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/finance-general/finance-general-decision-logs-2018.html",
         "row_key": "ref:foi-000380-2018",
-        "text_sha256": "bf9660c57ac31aad699e900f9ec2793df2a6792d17c2ed765fcad71c9d1e91fe",
+        "text_fingerprint": "537767e24519662c8781e0c613bd9d13c3611ef6a06a0d139cc42b9301d4ed90",
         "reason": "personal email addresses",
         "spans": [[137, 154], [155, 179], [180, 201], [202, 231]]
       },
       {
         "page_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/finance-general/finance-general-decision-logs-2019.html",
         "row_key": "ref:foi-000029-2019",
-        "text_sha256": "cfcc86a74d931fc3ad83de2715cfc5df339bb58dc03f873e73d5e50010d779e3",
+        "text_fingerprint": "2e0e2854924934f7d5b80d743153dc9dfc737d05b4eabb2b87bc0b77653c5f6a",
         "reason": "name of a missing private person",
         "spans": [[85, 103]]
       },
       {
         "page_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/finance-general/finance-general-decision-logs-2025.html",
         "row_key": "ref:foi-000262-2025",
-        "text_sha256": "9c89b41badcc788d981d3cd758890c09a90a99cf8e913c11d334ae39d13bf0e6",
+        "text_fingerprint": "b6b08ac8af5748906d7985ef07f9785e7c61c78b885a79d5601ae41ace223ebc",
         "reason": "name of a private individual and their practice",
         "spans": [[4, 18], [228, 239], [247, 268], [350, 361]]
       },
       {
         "page_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/finance-general/finance-general-decision-logs-2025.html",
         "row_key": "ref:foi-000709-2025",
-        "text_sha256": "2ba9233e84c441e67b1066f833654b61cfef5dddfffc768cee1c9b222c39f0b5",
+        "text_fingerprint": "da87020a4fa4440c11501c92efb653192a5a4b0672042fccc51b1a8084e944e4",
         "reason": "requester's name and email address",
         "spans": [[76, 90], [98, 127]]
       },
       {
         "page_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/finance-general/finance-general-decision-logs-2026.html",
         "row_key": "ref:foi-000291-2026",
-        "text_sha256": "39fe1efa4503881e9fb7cda5990010f07743e7bd374fdd1a70bd9d4e9262290b",
+        "text_fingerprint": "008cce16b2adbf68ba57cf4592c90e120ccab6ba77a0f64c9e7bc6690c9df24b",
         "reason": "requester's email address",
         "spans": [[1287, 1304]]
       },
       {
         "page_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/freedom-of-information-office/freedom-of-information-foi-decision-logs-2017.html",
         "row_key": "ref:foi-000294-2017",
-        "text_sha256": "927ef7cbdaf44639c82edb4fddd40f0bd0821837a1fa1f9d7b1bfc4b4823b704",
+        "text_fingerprint": "22caf7f7c32b22ba3583ef136589224a879d25c8034b84bb7b9f21b36fa0590b",
         "reason": "name of a missing child",
         "spans": [[85, 100]]
       },
       {
         "page_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/human-resource-management/human-resources-general-decision-logs-2024.html",
         "row_key": "ref:foi-000419-2024",
-        "text_sha256": "7a6b984a2014a0ac4ab754f1eceba1d5dfb65d01ebd949a6380bd344359be1b1",
+        "text_fingerprint": "9e149239863ebb455578c97157eb654affd7163669ab8a02356518d0d59f2252",
         "reason": "requester's email address",
         "spans": [[377, 403]]
       },
       {
         "page_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/human-resource-management/human-resources-general-decision-logs-2025.html",
         "row_key": "ref:foi-000189-2025",
-        "text_sha256": "06a17b17b67d600f6dd3c1f95e6762ddf4a9d32bea541d105f05226abb51d0ba",
+        "text_fingerprint": "343160c0f61aa5cd3556626e68dd780f87dd8c519691160917306029567269d1",
         "reason": "requester's email address",
         "spans": [[2041, 2058]]
       },
       {
         "page_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/human-resource-management/human-resources-general-decision-logs-2025.html",
         "row_key": "ref:foi-000224-2025",
-        "text_sha256": "20cc8783c58618735f8db222f7206377b43fdb4526927b182bdd26f5d90085cb",
+        "text_fingerprint": "209690c0cb465c1d44677880bf071d227ef954ac1bd44faffe2b65fd7d6f1ce0",
         "reason": "requester's name",
         "spans": [[36, 48]]
       },
       {
         "page_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/human-resource-management/human-resources-general-decision-logs-2025.html",
         "row_key": "ref:foi-000528-2025",
-        "text_sha256": "20cc6a78c35a38499d54bdc1df7bc8fab784da82803553961268dcfdd8f65a22",
+        "text_fingerprint": "9d1870321645ee25b035b16389da42d8bdf98775dec2a4ee3bd1081dc0f4eb68",
         "reason": "requester's name and email address",
         "spans": [[76, 90], [98, 127]]
       },
       {
         "page_url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/human-resource-management/human-resources-general-decision-logs-2025.html",
         "row_key": "ref:foi-000694-2025",
-        "text_sha256": "7fe5f86e83f8edf5c590ea53e4e6d23532ec2923beed74af8d3071481d447cef",
+        "text_fingerprint": "bea67a6ba1911b6b748b9cdf35df04f80ddfb3f2d058ce5f07aa8e6707cde010",
         "reason": "requester's name and email address",
         "spans": [[76, 90], [98, 127]]
       }

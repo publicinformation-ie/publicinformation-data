@@ -66,7 +66,7 @@ _EXTRACT_OPTIONAL = ("columns", "year_page_pattern", "requester_keep", "row_alia
                      "layout", "page_pattern", "index_pattern", "reference_from", "continuation_rows",
                      "headerless_columns", "exclude_rows", "repeat_rows")
 _REPEAT_KEYS = {"page_url", "row_key", "reason"}
-_REDACTION_KEYS = {"page_url", "row_key", "text_sha256", "spans", "reason"}
+_REDACTION_KEYS = {"page_url", "row_key", "text_fingerprint", "spans", "reason"}
 _IDENTITIES = ("reference", "content")
 _LINKED_FILES = ("hold", "extract")
 _LAYOUTS = ("disclosure-cards",)
@@ -102,9 +102,9 @@ def _redaction_problem(redactions) -> str | None:
         if not all(isinstance(item[k], str) and item[k].strip()
                    for k in ("page_url", "row_key", "reason")):
             return f"redactions entry {number}: page_url, row_key and reason must be text"
-        if not isinstance(item["text_sha256"], str) \
-                or not re.fullmatch("[0-9a-f]{64}", item["text_sha256"]):
-            return f"redactions entry {number}: text_sha256 must be a sha256 hex digest"
+        if not isinstance(item["text_fingerprint"], str) \
+                or not re.fullmatch("[0-9a-f]{64}", item["text_fingerprint"]):
+            return f"redactions entry {number}: text_fingerprint must be 64 hex characters"
         spans = item["spans"]
         if not isinstance(spans, list) or not spans or not all(
                 isinstance(s, list) and len(s) == 2 and all(type(n) is int for n in s)

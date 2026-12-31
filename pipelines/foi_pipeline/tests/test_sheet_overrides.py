@@ -1,10 +1,10 @@
-import hashlib
 import io
 import json
 
 import openpyxl
 import pytest
 
+from lib.redaction_key import fingerprint
 from steps.extract_disclosures_canonicalize.process import add_log_periods, canonicalize_file
 from steps.transform_disclosure_files.process import (
     LOG_PERIOD_HEADER, _extract_xlsx, _load_sheet_overrides, _remove_named_people)
@@ -78,12 +78,12 @@ def test_sheet_year_becomes_log_period_of_undated_rows_only():
 
 
 def test_a_three_word_name_is_removed_once():
-    hashes = frozenset(hashlib.sha256(n).hexdigest() for n in (b"mary ann", b"ann example"))
+    hashes = frozenset(fingerprint(n) for n in ("mary ann", "ann example"))
     assert _remove_named_people("From Mary Ann Example today", hashes) == \
         "From [name removed] today"
 
 
 def test_named_people_match_initials_and_mc_surnames():
-    hashes = frozenset({hashlib.sha256(b"pj mcexample").hexdigest()})
+    hashes = frozenset({fingerprint("pj mcexample")})
     assert _remove_named_people("and PJ McExample today", hashes) == \
         "and [name removed] today"

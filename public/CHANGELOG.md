@@ -4,6 +4,13 @@ All notable changes to the Public Bodies dataset will be documented in this file
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
+## [motions] - 2026-12-30 (more home addresses removed)
+
+Content change. `owl:versionInfo` stays 3.1.0: no schema change. No motion added or removed.
+
+### Changed
+- Home addresses, Eircodes, townlands and a land folio reference in 17 Laois and Kerry County Council motions are replaced with `[address removed]`, in the current files and in the v3.0.0 snapshot.
+
 ## [foi-disclosures 1.2.0] - 2026-12-30 (Tusla 2021 to 2023 logs read again)
 
 Content change. `owl:versionInfo` stays 1.2.0: no schema change. 93,495 -> 93,516 requests.
