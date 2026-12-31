@@ -1,5 +1,7 @@
 # ocr_minutes_files
 
+Tesseract is the only OCR engine to use here ([repository rule](../../../../AGENTS.md#ocr-always-tesseract)).
+
 OCRs image-only minutes PDFs (scanned documents with no text layer) so motions can be extracted downstream.
 
 ## What it does

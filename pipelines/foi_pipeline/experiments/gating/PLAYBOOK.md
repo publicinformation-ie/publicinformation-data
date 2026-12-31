@@ -23,7 +23,7 @@ Definitions:
 - Never run `transform_disclosure_files` or any `process.py` run. The harness calls step functions on in-memory items only.
 - Never run `extract_motions` (paid).
 - Never write, move or delete anything under `steps/`. Scratch output goes to `experiments/gating/scratch/` (gitignored).
-- No network, except `uv run --with docling` (package and weights). No paid OCR: `mistral_cache` reads the cache only.
+- No network, except `uv run --with docling` (package and weights). No paid OCR: `mistral_cache` reads the cache only. Any new image OCR uses Tesseract ([rule](../../../../AGENTS.md#ocr-always-tesseract)).
 - No change to pipeline code, `column_mappings.json`, thresholds or `CANDIDATE_ORDER` from a round.
 - Gate values stay `max_role_contamination = 0.2`, `min_anchored_row_share = 0.8`.
 - Do not stage `steps/transform_disclosure_files/output.json` if it shows as modified. Stage by explicit path.

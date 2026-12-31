@@ -1,5 +1,7 @@
 # fetch_spc_minutes
 
+Tesseract is the only OCR engine to use here ([repository rule](../../../../AGENTS.md#ocr-always-tesseract)).
+
 Downloads each discovered minutes PDF into a git-ignored cache and records its
 content, with the words and coordinates the later steps need. A page with no
 text-layer words is read by OCR, so scanned minutes are ingested too.

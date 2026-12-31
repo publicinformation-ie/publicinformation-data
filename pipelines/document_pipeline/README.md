@@ -86,7 +86,7 @@ documents:
 
 A document may also override individual options of its own converter's
 `config.json`. The committed corpus uses this for two PDFs whose text layer is
-unusable, where the only recoverable text is OCR of the page image:
+unusable, where the only recoverable text is OCR of the page image: (This conversion OCR is the converter's own, not Tesseract; all other image OCR uses Tesseract, see [the rule](../../AGENTS.md#ocr-always-tesseract).)
 
 ```yaml
   - doc_slug: example-scanned-plan-2026
