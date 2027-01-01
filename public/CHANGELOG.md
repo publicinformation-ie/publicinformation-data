@@ -10,6 +10,14 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
 No data file in any version folder changed. The README, methodology, `llms.txt` and catalogue record in `latest/` carry this notice.
 
+## [motions 3.1.0] - 2027-01-01 (16 Kerry notices of motion restored)
+
+Content change. `owl:versionInfo` stays 3.1.0: no schema change. 54,208 -> 54,224.
+
+### Added
+- 16 Kerry County Council notices of motion of 2026 that are in the council's minutes but were not in our data: 16 February (`m067` to `m073`), 23 March (`m050` to `m052`), 21 September (`m066` to `m067`), 19 October (`m050` to `m052`) and 16 November (`m054`). Each is numbered after the last published motion of its meeting, so numbers do not follow the order of the minutes.
+- The minutes record no seconder or outcome for any of them, so `seconder` is empty and `status` is `not_recorded`. The four civic reception notices of 16 February are separate notices by four members (three have almost the same wording). The National Anthem notice keeps both its Irish and English wording.
+
 ## [motions] - 2026-12-30 (more home addresses removed)
 
 Content change. `owl:versionInfo` stays 3.1.0: no schema change. No motion added or removed.

@@ -1,7 +1,7 @@
 # Minutes Pipeline — Coverage Status and Gap Register
 
-**Last updated:** 2026-12-29
-**Published dataset:** 54,208 motions, 27 of 31 local authorities (`public/latest/motions/manifest.json`)
+**Last updated:** 2027-01-01
+**Published dataset:** 54,224 motions, 27 of 31 local authorities (`public/latest/motions/manifest.json`)
 
 This document is the single register of where minutes/motions coverage is incomplete.
 It is the foundation for a series of OpenSpec changes (proposed breakdown in
@@ -38,7 +38,7 @@ meeting calendars is part of the archive-discovery work (GAP-12/13).
 | Fingal | 0 | — | **Absent** — page found, zero files (GAP-03) |
 | Galway City | 1,865 | 2014-04-28 – 2026-10-12 | **2022 missing**; 2023–24 thin (GAP-07) |
 | Galway County | 153 | 2026-01-12 – 2026-11-23 | **2026 incomplete**: nothing for four of five districts, nothing for Loughrea after 13 April (GAP-20); shallow — 2026 only (GAP-12) |
-| Kerry | 2,717 | 2022-01-17 – 2026-10-19 | Shallow — from 2022 (GAP-12) |
+| Kerry | 2,786 | 2022-01-17 – 2026-11-16 | Shallow — from 2022 (GAP-12); 2026 notices left out by extraction restored by hand (GAP-21) |
 | Kildare | 1,951 | 2019-01-28 – 2025-12-15 | **Stale** — no 2026 (GAP-10) |
 | Kilkenny | 1,169 | 2014-01-20 – 2026-10-19 | **2015 & 2017 missing** (GAP-08) |
 | Laois | 680 | 2026-01-14 – 2026-11-30 | 2026 only; some meetings have no posted minutes, Portlaoise February and March included (GAP-12); some motions held (GAP-15) |
@@ -408,6 +408,24 @@ nothing for Loughrea after 13 April. Full council meetings known from held minut
 held: the January meeting (date not known here) and 23 March. The budget meeting of
 27 November and the meeting of 14 December are not confirmed as held. Whether any of these
 minutes are posted is unknown.
+
+### GAP-21 Kerry 2026 notices of motion left out by extraction
+
+The extraction left out 16 notices of motion of the 2026 full council meetings that
+are in the minutes: 16 February (`m067` to `m073`), 23 March (`m050` to `m052`),
+21 September (`m066` to `m067`), 19 October (`m050` to `m052`) and 16 November
+(`m054`). None has a recorded seconder or outcome, so the minutes show
+`status: not_recorded` and `seconder` empty. They are added to
+`public/motions/kerry.json` and numbered after the last published motion of each
+meeting; `keep_published_motions` keeps them. The four civic reception notices of
+16 February are separate notices by four members, three with almost the same wording.
+The National Anthem notice keeps both its Irish and English wording.
+
+Still open:
+
+- The extraction prompt excludes notices that are neither seconded nor put to a
+  decision, so other bodies may also lack such notices. Only Kerry's 2026 full
+  council minutes were checked against the published motions.
 
 ## 4. GAP-15 Held motions queue — extracted but deliberately unpublished
 
