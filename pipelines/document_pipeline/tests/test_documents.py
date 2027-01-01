@@ -733,6 +733,19 @@ def test_converter_options_reject_pipeline_managed_options(tmp_path, key):
         _load(write_yaml(tmp_path, body))
 
 
+def test_converter_options_accept_marker_disable_ocr(tmp_path):
+    """An option kept out of config.json, so no other document's cache key moves."""
+    body = PLAN + "    converter_options:\n      disable_ocr: true\n"
+    (record,) = _load(write_yaml(tmp_path, body))
+    assert record["converter_options"] == {"disable_ocr": True}
+
+
+def test_disable_ocr_is_not_a_docling_option(tmp_path):
+    body = PLAN + "    converter: docling\n    converter_options:\n      disable_ocr: true\n"
+    with pytest.raises(ValueError, match="no such option"):
+        _load(write_yaml(tmp_path, body))
+
+
 @pytest.mark.parametrize("bad", ["[true]", "{a: 1}", "[1, 2]"])
 def test_converter_options_values_must_be_json_scalars(tmp_path, bad):
     body = PLAN + f"    converter_options:\n      force_ocr: {bad}\n"

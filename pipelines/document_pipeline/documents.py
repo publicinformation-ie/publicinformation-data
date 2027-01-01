@@ -54,6 +54,9 @@ VALID_TABLE_FORMATS = ("rss-primary-actions", "cap-further-actions")
 VALID_CONVERTERS = ("marker", "docling")
 # Converter options the pipeline sets itself; a document may not override them.
 MANAGED_CONVERTER_OPTIONS = ("output_format", "page_range")
+# Options one document may set that are deliberately absent from config.json:
+# adding them there would change every other document's cache key.
+DOCUMENT_ONLY_CONVERTER_OPTIONS = {"marker": ("disable_ocr",)}
 VALID_POLICY_ROLES = ("primary", "action-plan", "progress-report")
 # What the document is, for readers. A closed list: adding a type is a minor
 # bundle contract version.
@@ -627,7 +630,8 @@ def load_documents(path=DOCUMENTS_PATH, policy_ids=None, policy_areas=None) -> l
             name = f"{where} ({entry.get('doc_slug')}) has converter_options"
             if not isinstance(options, dict) or not options:
                 raise ValueError(f"{name} {options!r}; must be a non-empty mapping")
-            valid = converter_option_keys(effective_converter) \
+            valid = (converter_option_keys(effective_converter)
+                     | set(DOCUMENT_ONLY_CONVERTER_OPTIONS.get(effective_converter, ()))) \
                 - set(MANAGED_CONVERTER_OPTIONS)
             for key, value in options.items():
                 if not isinstance(key, str) or key not in valid:
