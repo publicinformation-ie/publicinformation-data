@@ -97,6 +97,8 @@ unusable, where the only recoverable text is OCR of the page image: (This conver
 
 `converter_default` is required (`marker` in the committed file); a document may override it with `converter: marker` or `converter: docling`. Any other value, or a missing default, is process-fatal. `converter_options` sets individual options from that converter's `config.json` for one document only — for example `force_ocr: true` on a PDF whose text layer is obfuscated or whose text extraction scrambles the columns. An unknown option, or one the pipeline manages (`output_format`, `page_range`), is process-fatal. The merged configuration is part of the cache key, but only for the document that sets it: every other document keeps its existing conversion. A document that declares `force_ocr` is treated as fully OCR'd — every page is recorded as an OCR page and exempt from the per-page `ocr_pages` declaration and the text-recall guard. There is no automatic failover: if the chosen converter fails on a document, that document fails. `graphic_pages` is opt-in: a non-empty list of unique positive page numbers, and only pages listed there are rasterised. The classifier's candidate list is a prompt for review, so confirm each page against the candidates before listing it. A page number beyond the PDF's page count is a runtime error in the rasterise step, not a validation error.
 
+If the publisher refuses automated requests, add `supplied_file` and download the PDF by hand: see [Hand-supplied files](steps/fetch_pdfs/README.md#hand-supplied-files).
+
 ### What the document is (`doc_type`, `period`, `reported_parts`)
 
 These are published in `index.json`, and `doc_type` sets the colour of the document on the website, so read the document before you choose.

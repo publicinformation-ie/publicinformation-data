@@ -10,7 +10,21 @@ For each document in `documents.yml` (via `documents.load_documents()`):
 2. Otherwise fetches the PDF via `lib.http_utils.fetch` (UA string, SSRF guard, rate limiting, and bot-challenge detection already applied) and streams it to `pdfs/<doc_slug>.pdf`.
 3. Validates the downloaded content actually is a PDF (magic-bytes check), then opens it with `pymupdf` to record `page_count` and `encrypted`, closing the document immediately — this step does not interpret PDF content beyond that.
 
-None of the four failure conditions below is fatal: each logs to `errors.json` and skips that one document, and the step's overall exit code is 0 even if every document fails.
+## Hand-supplied files
+
+Some publishers refuse automated requests. A `documents.yml` entry may then name a PDF that a curator downloaded in a browser:
+
+```yaml
+    url: "https://example.gov.ie/report.pdf"    # the original source, still published as source_url
+    supplied_file:
+      filename: "Report.pdf"                    # bare file name in pipelines/document_pipeline/supplied_pdfs/
+      sha256: "<64 hex digits>"
+      retrieved_on: "2027-01-01"
+```
+
+The step makes no request for such a document. It copies the file only if its sha256 matches, and records `supplied_by_hand: true` and `retrieved_on` (`fetched_at` is that date, so rebuilds are identical). `supplied_pdfs/` is git-ignored: on a fresh clone, open each entry's `url` in a browser, save the file there under `filename`, and run the pipeline. If the publisher has since changed the file, the hash will not match; review the new file before updating the entry.
+
+None of the failure conditions below is fatal: each logs to `errors.json` and skips that one document, and the step's overall exit code is 0 even if every document fails.
 
 | `error_type` | Cause |
 |---|---|
@@ -18,6 +32,8 @@ None of the four failure conditions below is fatal: each logs to `errors.json` a
 | `NotAPdf` | Downloaded bytes do not start with `%PDF-` |
 | `EncryptedPdf` | PDF opens but is password-protected |
 | `UnreadablePdf` | `pymupdf` cannot open the downloaded file |
+| `SuppliedFileMissing` | A `supplied_file` is not in `supplied_pdfs/` |
+| `SuppliedFileMismatch` | A `supplied_file` does not have the declared sha256 |
 
 Supports **incremental resumption** via `IncrementalWriter` (`key_field="doc_slug"`) and `--doc` scoping (`add_doc_arg`).
 

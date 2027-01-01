@@ -31,6 +31,9 @@ from lib.http_utils import fetch
 
 STEP_NAME = "fetch_pdfs"
 
+# PDFs a curator downloaded by hand (documents.yml `supplied_file`). Not committed.
+SUPPLIED_DIR = Path(__file__).resolve().parents[2] / "supplied_pdfs"
+
 # Response bodies with these Content-Types are treated as plausibly-a-PDF and
 # streamed to disk; anything else is rejected before the body is downloaded.
 # The final word on "is this actually a PDF" is always the magic-bytes check
@@ -40,8 +43,8 @@ _PDF_MAGIC = b"%PDF-"
 
 
 class _FetchPdfsError(Exception):
-    """Carries the errors.json `error_type` for one of the four non-fatal
-    failure conditions this step recognises."""
+    """Carries the errors.json `error_type` for one of the non-fatal failure
+    conditions this step recognises."""
 
     def __init__(self, error_type: str, message: str):
         super().__init__(message)
@@ -112,6 +115,25 @@ def _remote_unchanged(url: str, dest: Path) -> bool:
         return int(content_length) == dest.stat().st_size
     except (ValueError, OSError):
         return False
+
+
+def copy_supplied(doc: dict, supplied_dir: Path, dest: Path) -> None:
+    """Copy the document's hand-downloaded PDF to `dest` once its sha256 matches."""
+    supplied = doc["supplied_file"]
+    source = supplied_dir / supplied["filename"]
+    remedy = (f"download {doc['url']} in a browser and save it as {source} "
+              f"(expected sha256 {supplied['sha256']})")
+    if not source.is_file():
+        raise _FetchPdfsError("SuppliedFileMissing",
+                              f"supplied file {source} not found: {remedy}")
+    payload = source.read_bytes()
+    actual = hashlib.sha256(payload).hexdigest()
+    if actual != supplied["sha256"]:
+        raise _FetchPdfsError(
+            "SuppliedFileMismatch",
+            f"supplied file {source} has sha256 {actual}: {remedy}; if the publisher "
+            f"changed the document, review it and update documents.yml")
+    dest.write_bytes(payload)
 
 
 def _cache_hit(doc: dict, dest: Path, prior: dict | None) -> bool:
@@ -202,7 +224,8 @@ def _doc_metadata(doc: dict) -> dict:
     }
 
 
-def process(documents, step_dir, writer, verbose=False, doc_slug=None):
+def process(documents, step_dir, writer, verbose=False, doc_slug=None,
+            supplied_dir=SUPPLIED_DIR):
     """Fetch (or reuse) each document's PDF, appending one record per
     success and one errors.json entry per skipped document. Never raises for
     a single bad document — see module docstring."""
@@ -232,7 +255,8 @@ def process(documents, step_dir, writer, verbose=False, doc_slug=None):
         prior = prior_by_slug.get(slug)
 
         try:
-            if _cache_hit(doc, dest, prior):
+            supplied = doc.get("supplied_file")
+            if not supplied and _cache_hit(doc, dest, prior):
                 record = dict(prior)
                 record.update(_doc_metadata(doc))
                 writer.append([record])
@@ -240,10 +264,13 @@ def process(documents, step_dir, writer, verbose=False, doc_slug=None):
                     print("[cached]", flush=True)
                 continue
 
-            try:
-                download(doc["url"], dest)
-            except Exception as e:
-                raise _FetchPdfsError("FetchFailed", str(e)) from e
+            if supplied:
+                copy_supplied(doc, Path(supplied_dir), dest)
+            else:
+                try:
+                    download(doc["url"], dest)
+                except Exception as e:
+                    raise _FetchPdfsError("FetchFailed", str(e)) from e
 
             payload = dest.read_bytes()
             if not payload.startswith(_PDF_MAGIC):
@@ -267,6 +294,14 @@ def process(documents, step_dir, writer, verbose=False, doc_slug=None):
                 "encrypted": encrypted,
                 "fetched_at": datetime.now(timezone.utc).isoformat(),
             })
+            if supplied:
+                # The curator's retrieval date, not this run's clock, so a
+                # rebuild publishes the same bundle.
+                record.update({
+                    "supplied_by_hand": True,
+                    "retrieved_on": supplied["retrieved_on"],
+                    "fetched_at": f"{supplied['retrieved_on']}T00:00:00+00:00",
+                })
             writer.append([record])
             if verbose:
                 print("[ok]", flush=True)
@@ -319,6 +354,7 @@ def main():
     for doc in documents:
         if doc["doc_slug"] in local_overrides:
             doc["url"] = Path(local_overrides[doc["doc_slug"]]).resolve().as_uri()
+            doc["supplied_file"] = None
 
     writer = IncrementalWriter(output_path, STEP_NAME, key_field="doc_slug",
                                force=args.force, target_key=args.doc,

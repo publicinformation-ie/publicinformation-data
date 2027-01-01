@@ -50,7 +50,7 @@ def test_load_documents_returns_one_normalised_record(tmp_path):
         "doc_type": "plan",
         "policy_area": "transport-strategy-and-funding",
         "period": None,
-        "reported_parts": None,
+        "reported_parts": None, "supplied_file": None,
         "doc_slug": "gda-transport-strategy-2022-2042",
         "title": "GDA Transport Strategy",
         "url": "https://example.org/strategy.pdf",
@@ -1127,3 +1127,24 @@ def test_expected_parts_accepts_entries_with_and_without_absent_from_pdf(tmp_pat
 def test_expected_parts_rejects_malformed_entries_naming_doc_and_part(tmp_path, bad):
     with pytest.raises(ValueError, match=r"a-plan.*expected_parts"):
         _load(write_yaml(tmp_path, PLAN + f"    expected_parts: {bad}\n"))
+
+
+def _supplied_doc(filename="A Report.pdf", sha="a" * 64, date="2027-01-01"):
+    return "documents:\n" + _doc(extra=(
+        f'    supplied_file: {{filename: "{filename}", sha256: "{sha}", '
+        f'retrieved_on: "{date}"}}\n'))
+
+
+def test_supplied_file_is_parsed(tmp_path):
+    (record,) = _load(_write(tmp_path, _supplied_doc()))
+    assert record["supplied_file"] == {
+        "filename": "A Report.pdf", "sha256": "a" * 64, "retrieved_on": "2027-01-01"}
+
+
+@pytest.mark.parametrize("bad", [
+    {"filename": "../a.pdf"}, {"filename": "dir/a.pdf"}, {"sha": "abc"},
+    {"date": "1 Jan 2027"},
+])
+def test_a_malformed_supplied_file_is_fatal(tmp_path, bad):
+    with pytest.raises(ValueError, match="supplied_file"):
+        _load(_write(tmp_path, _supplied_doc(**bad)))

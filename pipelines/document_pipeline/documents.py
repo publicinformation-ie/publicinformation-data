@@ -29,7 +29,8 @@ _OPTIONAL = ("publisher", "public_body_id", "published_date", "role",
              "converter_options", "table_format", "companions", "section_titles",
              "text_alternatives", "status_glyphs", "infographic_subset",
              "action_anchor", "annex_marker_font", "expected_parts",
-             "period", "reported_parts")
+             "period", "reported_parts",
+             "supplied_file")
 _ENTRY_KEYS = set(_REQUIRED) | set(_OPTIONAL) | {"converter"}
 _FILE_KEYS = {"converter_default", "documents"}
 
@@ -302,6 +303,30 @@ def _validate_expected_parts(items, name: str) -> list:
     return out
 
 
+def _validate_supplied_file(value, name: str) -> dict:
+    """{filename, sha256, retrieved_on}: a PDF a curator downloaded by hand.
+
+    `filename` is a bare name in supplied_pdfs/, so a document can never point
+    the pipeline at another part of the disk.
+    """
+    if not isinstance(value, dict) or set(value) != {"filename", "sha256", "retrieved_on"}:
+        raise ValueError(f"{name} has supplied_file {value!r}; must have exactly "
+                         f"filename, sha256 and retrieved_on")
+    filename, sha256 = value["filename"], value["sha256"]
+    retrieved_on = _iso_date(value["retrieved_on"])
+    if (not isinstance(filename, str) or Path(filename).name != filename
+            or not filename.lower().endswith(".pdf")):
+        raise ValueError(f"{name} has supplied_file filename {filename!r}; must be a "
+                         f"bare .pdf file name")
+    if not isinstance(sha256, str) or not re.fullmatch(r"[0-9a-f]{64}", sha256):
+        raise ValueError(f"{name} has supplied_file sha256 {sha256!r}; must be 64 "
+                         f"lower-case hex digits")
+    if retrieved_on is None:
+        raise ValueError(f"{name} has supplied_file retrieved_on "
+                         f"{value['retrieved_on']!r}; must be an ISO date YYYY-MM-DD")
+    return {"filename": filename, "sha256": sha256, "retrieved_on": retrieved_on}
+
+
 def _validate_companions(companions, name: str) -> list:
     """Validate one entry's `companions` list and return it normalised.
 
@@ -466,6 +491,11 @@ def load_documents(path=DOCUMENTS_PATH, policy_ids=None, policy_areas=None) -> l
         url = entry["url"]
         if not isinstance(url, str) or not url.startswith(("http://", "https://")):
             raise ValueError(f"{where} has url {url!r}; must be http(s)")
+
+        supplied = None
+        if "supplied_file" in entry:
+            supplied = _validate_supplied_file(
+                entry["supplied_file"], f"{where} ({entry.get('doc_slug')})")
 
         published = entry.get("published_date")
         if published is not None and not DATE_RE.match(str(published)):
@@ -767,6 +797,7 @@ def load_documents(path=DOCUMENTS_PATH, policy_ids=None, policy_areas=None) -> l
         record["published_date"] = None if published is None else str(published)
         record["period"] = period
         record["reported_parts"] = parts
+        record["supplied_file"] = supplied
         record["policy_area"] = policy_areas[entry["policy_id"]]
         record["role"] = role
         # Effective converter: the document's own, else the file's default.
