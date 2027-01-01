@@ -1,5 +1,5 @@
 {
-  "total_motions": 54208,
+  "total_motions": 54224,
   "total_bodies": 27,
   "total_municipal_districts": 22,
   "files": [
@@ -72,8 +72,8 @@
       "public_body": "https://data.publicinformation.ie/body/kerry-county-council",
       "path": "bodies/kerry-county-council.csv",
       "url": "https://data.publicinformation.ie/latest/motions/bodies/kerry-county-council.csv",
-      "row_count": 2770,
-      "sha256": "af822656738cd41c684346fcfc0e81feece0c70bea110cc91a119c6cea3c06ef"
+      "row_count": 2786,
+      "sha256": "75122acbca0ef7053c86ed2f0d742aa176d8f53f61d6ab97c1b77655797b7ed9"
     },
     {
       "kind": "body",
