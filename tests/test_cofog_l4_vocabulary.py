@@ -135,7 +135,7 @@ def test_scheme_states_the_provenance(payload: dict) -> None:
     assert scheme["version"] == "0.1.0"
     assert scheme["namespace"] == f"{NS}#"
     assert "not official COFOG" in scheme["definition"]
-    assert scheme["source"] == "reference/transport-raci/groupings.csv"
+    assert scheme["source"] == "reference/cofog-l4/transport_groupings.csv"
 
 
 # --- CSV --------------------------------------------------------------------

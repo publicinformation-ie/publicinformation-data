@@ -1,6 +1,10 @@
 """Tests for the COFOG level 4 extension naming pattern."""
 from __future__ import annotations
 
+import csv
+import json
+from pathlib import Path
+
 import pytest
 
 from src.lib.cofog_l4 import (
@@ -10,6 +14,10 @@ from src.lib.cofog_l4 import (
     extension_namespace,
     term_uri,
 )
+
+REPO = Path(__file__).resolve().parents[1]
+GROUPINGS = REPO / "reference" / "cofog-l4" / "transport_groupings.csv"
+PUBLISHED = REPO / "public" / "vocabularies" / "cofog-1999-x-transport.json"
 
 
 def test_namespace_shape() -> None:
@@ -44,15 +52,12 @@ def test_a_coded_subject_is_refused_by_the_uri_helpers() -> None:
         term_uri("451", "04.5.1.1")
 
 
-def test_the_raci_generator_computes_the_same_term_uris() -> None:
-    from scripts.build_transport_raci import l4_uri
-    from src.lib.transport_raci import load_master
-    from src.lib.transport_raci.model import MASTER_DIR
-
-    master = load_master(MASTER_DIR)
-    assert len(master.groupings) == 31
-    for grouping in master.groupings:
-        expected = (
-            "https://data.publicinformation.ie/ns/cofog-1999-x-transport"
-            f"#{grouping.l4_code}")
-        assert l4_uri(grouping) == expected, grouping.grouping_id
+def test_every_grouping_is_a_published_term() -> None:
+    with GROUPINGS.open(encoding="utf-8", newline="") as handle:
+        groupings = list(csv.DictReader(handle))
+    assert len(groupings) == 31
+    payload = json.loads(PUBLISHED.read_text(encoding="utf-8"))
+    published = {concept["uri"] for concept in payload["concepts"]}
+    for grouping in groupings:
+        uri = term_uri(TRANSPORT_SUBJECT, grouping["l4_code"])
+        assert uri in published, grouping["grouping_id"]

@@ -58,7 +58,7 @@ A term SHALL carry a notation of the form `<class code>.<n>`, for example `04.5.
 
 ### Requirement: Notations are permanent
 
-The sequence number SHALL be assigned once and recorded in the source master. A notation SHALL NOT be renumbered, reused or withdrawn: a term that stops being current SHALL keep its notation and be published with a status of `retired`.
+The sequence number SHALL be assigned once and recorded in the source table. A notation SHALL NOT be renumbered, reused or withdrawn: a term that stops being current SHALL keep its notation and be published with a status of `retired`.
 
 #### Scenario: Renumbering is refused
 
@@ -95,15 +95,15 @@ A term whose placement is `confirmed` SHALL be `skos:broader` its anchor's `/ns/
 - **WHEN** the term with notation `x-none` is read
 - **THEN** it has no COFOG URI in any predicate
 
-### Requirement: Terms are generated from the RACI master, never hand-authored twice
+### Requirement: Terms are generated from one grouping table, never hand-authored twice
 
-The terms' labels, anchors, placement statuses and term statuses SHALL come from the committed transport RACI master's grouping table. The extension SHALL NOT hold a second hand-edited copy of any of those fields.
+The terms' labels, anchors, placement statuses and term statuses SHALL come from the committed grouping table `reference/cofog-l4/transport_groupings.csv`. The extension SHALL NOT hold a second hand-edited copy of any of those fields.
 
 Generation SHALL fail rather than publish when a grouping is missing a notation, two terms share a notation or a URI, or a placement status is not one of the three permitted values.
 
-#### Scenario: Label follows the master
+#### Scenario: Label follows the table
 
-- **WHEN** a grouping's name is changed in the master and the generator is rerun
+- **WHEN** a grouping's name is changed in the table and the generator is rerun
 - **THEN** the published term's label changes and nothing else does
 
 #### Scenario: Duplicate notation fails
@@ -182,11 +182,11 @@ Publishing an extension SHALL NOT change any official COFOG term, label, URI, co
 
 ### Requirement: One generator writes every distribution, with a check mode
 
-A single generation command SHALL write the JSON, CSV, CSVW metadata, Turtle and resolver page from the master. A check mode SHALL exit non-zero and name each committed file that differs from what the command would write. Generation SHALL write nothing when validation fails.
+A single generation command SHALL write the JSON, CSV, CSVW metadata, Turtle and resolver page from the table. A check mode SHALL exit non-zero and name each committed file that differs from what the command would write. Generation SHALL write nothing when validation fails.
 
 #### Scenario: Regeneration is a no-op
 
-- **WHEN** the generator runs against an unchanged master
+- **WHEN** the generator runs against an unchanged table
 - **THEN** every committed file is byte-identical and the check mode exits zero
 
 #### Scenario: Hand edit is detected

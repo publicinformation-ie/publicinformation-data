@@ -79,15 +79,15 @@ authoritative for activities; this one is authoritative for the classification.
 ## Source and provenance
 
 The terms are read from
-[`reference/transport-raci/groupings.csv`](../../reference/transport-raci/groupings.csv),
-the committed transport RACI master, which holds each term's id, name, COFOG
+[`reference/cofog-l4/transport_groupings.csv`](../../reference/cofog-l4/transport_groupings.csv),
+the committed grouping table, which holds each term's id, name, COFOG
 anchor, placement status and status. This vocabulary never holds a second
 hand-edited copy of those fields.
 
 The anchors are official COFOG 1999 classes, published in
 [`cofog-1999`](cofog-1999.md) and pinned to the UNSD source. The level 4 terms
-themselves are analysis compiled by PublicInformation.ie, like the
-[transport RACI dataset](../latest/transport-raci/README.md) they come from.
+themselves are analysis compiled by PublicInformation.ie, first developed for the
+[transport RACI dataset](../latest/transport-raci/README.md).
 
 ## Licence
 
@@ -107,7 +107,7 @@ uv run python scripts/build_cofog_l4_vocabulary.py --check   # verify, write not
 
 A write run restamps `dct:modified` in the extension's catalogue record only
 when a distribution's bytes change. `--check` exits non-zero and names any file
-that differs from what the master produces.
+that differs from what the table produces.
 
 ## Versioning
 

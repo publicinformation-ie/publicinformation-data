@@ -29,6 +29,7 @@ EXPORT_PATH = "pipelines/spc_pipeline/steps/export_spc_meetings/output.json"
 FIND_PUBLIC_BODIES_PATH = "pipelines/foi_pipeline/steps/find_public_bodies/output.json"
 SLUG_SEED_PATH = "pipelines/foi_pipeline/steps/db_upload/slug_seed.json"
 CROSSWALK_PATH = "pipelines/spc_pipeline/reference/transport_subdomains.json"
+# This list is frozen. A new topic needs a maintained list of its own.
 ACTIVITY_VOCABULARY_PATH = "public/vocabularies/transport-activity.csv"
 OUTPUT_DIR = "public/v2.0.0/spc-meetings"
 LATEST_DIR = "public/latest/spc-meetings"
