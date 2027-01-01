@@ -92,10 +92,6 @@ def test_every_dataset_writer_absolutizes_the_mirrored_readme():
         encoding="utf-8"
     )
     assert "absolutize_readme(" in public_bodies
-    transport_raci = (REPO_ROOT / "scripts" / "build_transport_raci.py").read_text(
-        encoding="utf-8"
-    )
-    assert "absolutize_data_links(" in transport_raci
 
 
 def test_copy_to_latest_absolutizes_the_copied_readme(tmp_path, monkeypatch):

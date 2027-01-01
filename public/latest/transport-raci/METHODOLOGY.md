@@ -1,5 +1,7 @@
 # Methodology: the transport RACI
 
+> **Frozen dataset.** This is the last open version, 0.17.0. It was frozen on 1 January 2027 and is no longer updated. We still fix serious errors and remove personal data.
+
 This dataset is **analysis compiled by PublicInformation.ie**. It is not
 official data, not a statement of any body's legal duties, and not legal
 advice. Every assignment is a judgement about who appears to decide or act,
@@ -199,7 +201,8 @@ Rail services, aviation, ports, parking and some enforcement rows are largely
 gaps, not findings of "nobody". The README lists every role that is still
 awaiting review.
 
-If you find an error, please report it through the contact route on
+This dataset is frozen, so we now correct only serious errors and remove
+personal data. If you find either, please report it through the contact route on
 PublicInformation.ie and cite the row ID (for example `RT-09.S12`), the role
-and, where possible, the source that contradicts the line. Corrections are
-reviewed and appear in a later version; published URIs do not change.
+and, where possible, the source that contradicts the line. A safety fix is
+released as 0.17.1; published URIs do not change.

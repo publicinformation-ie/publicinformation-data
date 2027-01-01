@@ -1,5 +1,7 @@
 # Transport RACI
 
+> **Frozen dataset.** This is the last open version, 0.17.0. It was frozen on 1 January 2027 and is no longer updated. We still fix serious errors and remove personal data.
+
 > Who is Responsible, Accountable, Consulted and Informed for local transport
 > activities and lifecycle stages. Compiled by PublicInformation.ie as
 > analysis, not official data and not legal advice.

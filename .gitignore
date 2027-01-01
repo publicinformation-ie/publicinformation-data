@@ -1,6 +1,10 @@
 .venv/
 __pycache__/
 *.pyc
+# Published data only: no new interpretive reports or research
+/reports/
+/research_notes/
+
 # Ignore entire docs directory (private planning content)
 docs/
 .worktrees/

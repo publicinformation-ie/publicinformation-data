@@ -134,7 +134,7 @@ The classification is published as a vocabulary: [cofog-1999.json](public/vocabu
 
 The project-defined fourth level beneath COFOG classes is published as its own vocabulary: [cofog-1999-x-transport.json](public/vocabularies/cofog-1999-x-transport.json), [cofog-1999-x-transport.csv](public/vocabularies/cofog-1999-x-transport.csv) and [cofog-1999-x-transport.ttl](public/vocabularies/cofog-1999-x-transport.ttl), with term URIs under `https://data.publicinformation.ie/ns/cofog-1999-x-transport#<notation>` (see the [extension README](public/vocabularies/cofog-1999-x-transport.md)).
 
-**Status:** these terms are analysis compiled by PublicInformation.ie, **not** official COFOG. They are derived from the committed transport RACI master, [`reference/transport-raci/groupings.csv`](reference/transport-raci/groupings.csv), and each term states the official class it extends. The official vocabulary above is unchanged by them.
+**Status:** these terms are analysis compiled by PublicInformation.ie, **not** official COFOG. They are derived from the committed grouping table, [`reference/cofog-l4/transport_groupings.csv`](reference/cofog-l4/transport_groupings.csv), and each term states the official class it extends. The official vocabulary above is unchanged by them.
 
 **Licence:** [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
@@ -145,9 +145,7 @@ The project-defined fourth level beneath COFOG classes is published as its own v
 **Source:** the analysis itself, compiled by PublicInformation.ie from the
 legislation, official guidance and observed practice cited in the dataset
 ([`public/latest/transport-raci/sources.csv`](public/latest/transport-raci/sources.csv)).
-The working model is committed under
-[`reference/transport-raci/`](reference/transport-raci/), and the method is
-described in the dataset's
+The dataset is frozen at 0.17.0, and the method is described in its
 [METHODOLOGY.md](public/latest/transport-raci/METHODOLOGY.md).
 
 The dataset is analytical and derived. It does not republish any single source,

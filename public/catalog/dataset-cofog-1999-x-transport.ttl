@@ -15,11 +15,11 @@
     dct:publisher <https://www.publicinformation.ie/> ;
     dct:creator <https://www.publicinformation.ie/> ;
     dct:issued "2026-12-01"^^xsd:date ;
-    dct:modified "2026-12-01"^^xsd:date ;
+    dct:modified "2027-01-01"^^xsd:date ;
     owl:versionInfo "0.1.0" ;
     dct:language <http://publications.europa.eu/resource/authority/language/ENG> ;
     dct:license <https://creativecommons.org/licenses/by/4.0/> ;
-    dct:source <https://github.com/publicinformation-ie/publicinformation-data/blob/main/reference/transport-raci/groupings.csv> ;
+    dct:source <https://github.com/publicinformation-ie/publicinformation-data/blob/main/reference/cofog-l4/transport_groupings.csv> ;
     dct:relation <https://data.publicinformation.ie/dataset/cofog-1999> ;
     dct:relation <https://data.publicinformation.ie/dataset/transport-raci> ;
     dcat:keyword "COFOG", "classification", "vocabulary", "SKOS", "transport", "level 4", "open data"@en ;
@@ -27,7 +27,7 @@
     adms:status <http://purl.org/adms/status/UnderDevelopment> ;
     dct:provenance [
         a dct:ProvenanceStatement ;
-        rdfs:label "Level 4 terms compiled by PublicInformation.ie from the transport RACI master; anchors are COFOG 1999 classes published in the cofog-1999 vocabulary."@en ;
+        rdfs:label "Level 4 terms compiled by PublicInformation.ie from its grouping table; anchors are COFOG 1999 classes published in the cofog-1999 vocabulary."@en ;
         dct:source <https://data.publicinformation.ie/latest/transport-raci/METHODOLOGY.md> ;
     ] ;
     dcat:contactPoint [

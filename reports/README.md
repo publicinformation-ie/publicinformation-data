@@ -6,4 +6,4 @@ These are agent-written drafts. They are inputs to human rulings, not evidence. 
 
 | Report | Notes | Status |
 |---|---|---|
-| `Transport raci funder research.md` | `research_notes/Transport raci funder research/` | Reviewed in `reference/transport-raci/coverage_research_funder_review.md`. Five rows ruled in transport-raci 0.4.0. |
+| `Transport raci funder research.md` | `research_notes/Transport raci funder research/` | Reviewed independently. Five rows ruled in transport-raci 0.4.0. |

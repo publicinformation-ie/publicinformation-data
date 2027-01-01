@@ -275,5 +275,6 @@ datasets:
       held: {zero_reason: "curated dataset: published as curated, with no hold or withhold step"}
       withheld: {zero_reason: "curated dataset: published as curated, with no hold or withhold step"}
     known_limitations:
+      - {title: "Frozen dataset. This is the last open version, 0.17.0. It was frozen on 1 January 2027 and is no longer updated. We still fix serious errors and remove personal data.", url: "https://data.publicinformation.ie/latest/transport-raci/README.md"}
       - {title: "Dataset README", url: "https://data.publicinformation.ie/latest/transport-raci/README.md"}
       - {title: "Binding caveats", url: "https://data.publicinformation.ie/semantics/bindings.json"}

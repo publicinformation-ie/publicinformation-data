@@ -48,7 +48,7 @@ Start at [`public/README.md`](public/README.md) — the data hub, with one entry
 | Motions | v3.1.0 | 54,208 | [`public/latest/motions/README.md`](public/latest/motions/README.md) |
 | Active Travel Allocations | v1.0.0 | 6,122 | [`public/latest/active-travel-allocations/README.md`](public/latest/active-travel-allocations/README.md) |
 | SPC Meetings | v2.0.0 | 17 | [`public/latest/spc-meetings/README.md`](public/latest/spc-meetings/README.md) |
-| Transport RACI | v0.17.0 | 613 | [`public/latest/transport-raci/README.md`](public/latest/transport-raci/README.md) |
+| Transport RACI | v0.17.0 | 613 | [`public/latest/transport-raci/README.md`](public/latest/transport-raci/README.md) (frozen on 1 January 2027, no longer updated) |
 
 `public-bodies` is regenerated automatically by the FOI pipeline's `export_status` step on every full run (logic in `src/lib/publish_public_bodies.py`), so it always stays in lockstep with `pipeline-data.json`; the other datasets are produced by standalone `scripts/transform_*.py` — one standalone `scripts/transform_*.py` script per dataset (`ls scripts/transform_*.py`).
 
@@ -219,7 +219,7 @@ publicinformation-data/
 │
 ├── scripts/                       # Helper and admin scripts — see scripts/README.md
 │
-├── reference/                     # Hand-authored registers; reference/transport-raci/ holds the transport RACI master and coverage research
+├── reference/                     # Hand-authored registers
 ├── reports/                       # Deep-research reports (agent-written syntheses; inputs to rulings, not evidence)
 ├── research_notes/                # Per-topic notes behind each report, one folder per report
 │

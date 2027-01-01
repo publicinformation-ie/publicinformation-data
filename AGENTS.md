@@ -2,6 +2,8 @@
 
 Top-level instruction file for agents working in this repository. It points to the docs that matter and flags the things most likely to trip up a new session. For human-facing context start at [README.md](README.md); for the end-to-end data flow see [pipelines/foi_pipeline/AGENTS.md](pipelines/foi_pipeline/AGENTS.md).
 
+This repo holds published data. Do not add new interpretive reports or research here; ask the owner.
+
 ## Core Data-Handling Principle
 
 **If a record cannot be reasonably and deterministically reconstructed, write an error and let a human reviewer handle it.** Forcing a manual review is always preferable to risking a false positive or silently losing information.
@@ -391,7 +393,7 @@ pipelines/
   foigovie_pipeline/   # foi.gov.ie body matching
   lobbying_pipeline/   # Lobbying Register body matching
 scripts/               # Helper/admin tools — which script for which question: scripts/AGENTS.md
-reference/             # Hand-authored registers; reference/transport-raci/ is the transport RACI master and its coverage research
+reference/             # Hand-authored registers
 reports/               # Deep-research reports (agent-written syntheses). Inputs to rulings, not evidence
 research_notes/        # Per-topic notes behind each report, one folder per report. Same status as reports/
 src/lib/               # Shared library: pipeline_runner.py, dataset_publish.py, apify_search.py, ...
@@ -501,8 +503,6 @@ Documentation owner: repository maintainers. Last reviewed: 2026-08-14. Re-run `
 | Adding a new step | [pipelines/foi_pipeline/steps/AGENTS.md](pipelines/foi_pipeline/steps/AGENTS.md) |
 | Running / triaging document_pipeline | [pipelines/document_pipeline/README.md](pipelines/document_pipeline/README.md) |
 | Which script answers a data-quality question | [scripts/AGENTS.md](scripts/AGENTS.md) — check before writing a new one-off script |
-| Which body plans, funds, consents, operates or enforces a local transport matter | [.claude/skills/transport-governance/SKILL.md](.claude/skills/transport-governance/SKILL.md) |
-| Continuing transport RACI coverage research | [reference/transport-raci/handoff_funder_followup.md](reference/transport-raci/handoff_funder_followup.md), then [coverage_open_items.md](reference/transport-raci/coverage_open_items.md) |
 | Background research behind a RACI or other ruling | [reports/](reports/) (synthesis) and [research_notes/](research_notes/) (per-topic notes, one folder per report). Drafts only: verify against the primary source before ruling |
 | Data model evolution | [pipelines/foi_pipeline/AGENTS.md#key-concepts](pipelines/foi_pipeline/AGENTS.md#key-concepts) |
 | Troubleshooting data issues | [pipelines/foi_pipeline/AGENTS.md#troubleshooting](pipelines/foi_pipeline/AGENTS.md#troubleshooting) |

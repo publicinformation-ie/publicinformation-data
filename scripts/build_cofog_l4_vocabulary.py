@@ -1,13 +1,13 @@
 #!/usr/bin/env python3
-"""Build the COFOG 1999 level 4 extension vocabulary from the transport RACI master.
+"""Build the COFOG 1999 level 4 extension vocabulary from its grouping table.
 
 Usage:
     uv run python scripts/build_cofog_l4_vocabulary.py
     uv run python scripts/build_cofog_l4_vocabulary.py --check
 
 An extension publishes project-defined terms beneath COFOG 1999 classes. The
-first extension is ``cofog-1999-x-transport``; its terms are the transport
-RACI's level 4 groupings, read from ``reference/transport-raci/groupings.csv``,
+first extension is ``cofog-1999-x-transport``; its terms are the transport level 4
+groupings, read from ``reference/cofog-l4/transport_groupings.csv``,
 so the vocabulary never holds a second hand-edited copy of the labels, anchors
 or statuses.
 
@@ -19,7 +19,7 @@ record is hand-written; its ``dct:modified`` is restamped through
 Validation is fail closed: every anchor must exist in the published COFOG 1999
 vocabulary and be a class, every notation must be a four-segment code or the
 reserved ``x-none``, and notations must be unique. Every output is built in
-memory before anything is written, so an invalid master changes no file.
+memory before anything is written, so an invalid table changes no file.
 
 With --check the script builds the same bytes and compares them with the
 committed files, exiting non-zero and naming any file that differs. It never
@@ -48,13 +48,12 @@ from src.lib.cofog_l4 import (  # noqa: E402
     term_uri,
 )
 from src.lib.dataset_publish import stamp_if_changed  # noqa: E402
-from src.lib.transport_raci.model import TABLE_FIELDS  # noqa: E402
 
 SUBJECT = TRANSPORT_SUBJECT
 NAME = f"{EXTENSION_PREFIX}{SUBJECT}"
 VERSION = "0.1.0"
 
-MASTER = REPO / "reference" / "transport-raci" / "groupings.csv"
+MASTER = REPO / "reference" / "cofog-l4" / "transport_groupings.csv"
 COFOG = REPO / "public" / "vocabularies" / "cofog-1999.json"
 OUT_DIR = REPO / "public" / "vocabularies"
 NS_DIR = REPO / "public" / "ns" / NAME
@@ -68,6 +67,10 @@ ACTIVITY_NAMESPACE = f"{BASE}/ns/transport-activity"
 COFOG_NAMESPACE = f"{BASE}/ns/cofog"
 COFOG_DATASET = f"{BASE}/dataset/cofog-1999"
 RACI_README = f"{BASE}/latest/transport-raci/README.md"
+
+GROUPING_FIELDS: list[str] = [
+    "grouping_id", "name", "cofog_class", "cofog_status", "status", "l4_code",
+]
 
 NO_ANCHOR = "x-none"
 PLACEMENTS = {"confirmed", "candidate", ""}
@@ -95,10 +98,10 @@ PROVENANCE = (
 def load_groupings(path: Path = MASTER) -> list[dict[str, str]]:
     with path.open(encoding="utf-8", newline="") as handle:
         reader = csv.DictReader(handle)
-        if reader.fieldnames != TABLE_FIELDS["groupings"]:
+        if reader.fieldnames != GROUPING_FIELDS:
             raise ValueError(
                 f"{path.name} header is {reader.fieldnames!r}, expected "
-                f"{TABLE_FIELDS['groupings']!r}")
+                f"{GROUPING_FIELDS!r}")
         return list(reader)
 
 

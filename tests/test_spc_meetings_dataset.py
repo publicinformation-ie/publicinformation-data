@@ -1,3 +1,4 @@
+import csv
 import json
 from pathlib import Path
 
@@ -639,3 +640,15 @@ def test_catalogue_and_discovery_pages_state_the_real_scope():
                      "public/GET_THE_DATA.md", "public/get-the-data.html"):
         text = (REPO / relative).read_text(encoding="utf-8")
         assert "Meath County Council" in text, relative
+
+
+def test_every_published_grouping_is_in_the_activity_vocabulary():
+    with (REPO / "public/vocabularies/transport-activity.csv").open(
+            encoding="utf-8", newline="") as handle:
+        known = {row["notation"] for row in csv.DictReader(handle)}
+    with (REPO / "public/latest/spc-meetings/items.csv").open(
+            encoding="utf-8", newline="") as handle:
+        used = {grouping for row in csv.DictReader(handle)
+                for grouping in row["groupings"].split("|") if grouping}
+    assert used
+    assert used <= known, sorted(used - known)
