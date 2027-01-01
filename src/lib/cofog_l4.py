@@ -15,7 +15,7 @@ import re
 
 BASE = "https://data.publicinformation.ie"
 EXTENSION_PREFIX = "cofog-1999-x-"
-# The subject of the first extension, used by the transport RACI generator.
+# The subject of the first extension, used by the level 4 vocabulary builder.
 TRANSPORT_SUBJECT = "transport"
 
 _SUBJECT = re.compile(r"^[a-z0-9]+(?:-[a-z0-9]+)*$")
