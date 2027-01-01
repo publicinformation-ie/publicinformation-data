@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "source": ".claude/skills/transport-governance/vocabulary.md#Subdomains at git tag transport-raci-builder-0.17.0",
+    "source": ".claude/skills/transport-governance/vocabulary.md#Subdomains at git commit 10763de6",
     "retrieved_date": "2026-11-26",
     "frozen": true,
     "frozen_reason": "The transport subdomain vocabulary is retired (see public/vocabularies/transport-subdomain.ttl). extract_spc_items still reads this list as its closed tag vocabulary, so the file stays, but it must not gain, lose or rename a term. The export maps each term to its transport-activity groupings through grouping_ids; an unmapped tag fails the export."
