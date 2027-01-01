@@ -4,6 +4,12 @@ All notable changes to the Public Bodies dataset will be documented in this file
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
+## [transport-raci 0.17.0] - 2027-01-01 (frozen)
+
+**Frozen dataset.** This is the last open version, 0.17.0. It was frozen on 1 January 2027 and is no longer updated. We still fix serious errors and remove personal data.
+
+No data file in any version folder changed. The README, methodology, `llms.txt` and catalogue record in `latest/` carry this notice.
+
 ## [motions] - 2026-12-30 (more home addresses removed)
 
 Content change. `owl:versionInfo` stays 3.1.0: no schema change. No motion added or removed.

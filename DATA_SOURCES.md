@@ -145,9 +145,7 @@ The project-defined fourth level beneath COFOG classes is published as its own v
 **Source:** the analysis itself, compiled by PublicInformation.ie from the
 legislation, official guidance and observed practice cited in the dataset
 ([`public/latest/transport-raci/sources.csv`](public/latest/transport-raci/sources.csv)).
-The working model is committed under
-[`reference/transport-raci/`](reference/transport-raci/), and the method is
-described in the dataset's
+The dataset is frozen at 0.17.0, and the method is described in its
 [METHODOLOGY.md](public/latest/transport-raci/METHODOLOGY.md).
 
 The dataset is analytical and derived. It does not republish any single source,

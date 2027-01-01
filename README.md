@@ -219,7 +219,7 @@ publicinformation-data/
 │
 ├── scripts/                       # Helper and admin scripts — see scripts/README.md
 │
-├── reference/                     # Hand-authored registers; reference/transport-raci/ holds the transport RACI master and coverage research
+├── reference/                     # Hand-authored registers
 ├── reports/                       # Deep-research reports (agent-written syntheses; inputs to rulings, not evidence)
 ├── research_notes/                # Per-topic notes behind each report, one folder per report
 │

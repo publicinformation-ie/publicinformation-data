@@ -1,5 +1,7 @@
 # Transport RACI
 
+> **Frozen dataset.** This is the last open version, 0.17.0. It was frozen on 1 January 2027 and is no longer updated. We still fix serious errors and remove personal data.
+
 Who is Responsible, Accountable, Consulted and Informed for local transport
 activities and lifecycle stages, as compiled by PublicInformation.ie.
 
@@ -153,9 +155,10 @@ is listed with its reason and its evidence.
 
 ## Corrections
 
-If a line is wrong, email dave@publicinformation.ie with the assignment ID (for example
-`RT-09.S12`), the role and, where possible, the source that contradicts it.
-This is the contact point in the dataset's catalogue record. Corrections are
-reviewed and appear in a later version.
+This dataset is frozen, so we now correct only serious errors and remove
+personal data. If a line has a serious error or holds personal data, email
+dave@publicinformation.ie with the assignment ID (for example `RT-09.S12`), the
+role and, where possible, the source that contradicts it. This is the contact
+point in the dataset's catalogue record. A safety fix is released as 0.17.1.
 
 Licence: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).

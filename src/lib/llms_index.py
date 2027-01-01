@@ -57,7 +57,9 @@ def build_llms(repo: Path, bound: set[str], measured: set[str]) -> str:
                 parts.append(f"[{label}]({HOST}{rel})")
         readme = f"latest/{i}/README.md"
         head = f"[{d['title']}]({HOST}{readme})" if _exists(repo, readme) else d["title"]
-        lines.append(f"- {head}: `{i}`" + (". " + ", ".join(parts) if parts else ""))
+        line = f"- {head}: `{i}`" + (". " + ", ".join(parts) if parts else "")
+        frozen = [k["title"] for k in d.get("known_limitations", []) if k["title"].startswith("Frozen dataset.")]
+        lines.append(". ".join([line, *frozen]))
     lines += ["", "## Vocabularies", "",
               f"- [Vocabulary registry]({HOST}vocabularies/registry.json): lists every vocabulary with links to its Turtle, JSON, CSV and resolver page", ""]
     return "\n".join(lines)
