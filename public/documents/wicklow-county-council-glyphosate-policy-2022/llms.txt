@@ -1,0 +1,29 @@
+# Wicklow County Council Glyphosate Policy
+
+> Wicklow County Council — 7 chapters, 13 sections, 16 source pages.
+> Source: https://www.wicklow.ie/Portals/0/adam/Content/VldsPAyUBEKGdXDQxduTOA/Link/WCC%20Glyphosate%20Policy.pdf
+> Full text: full.md (derived from full.html)
+> Converted with Marker 1.10.2. Keep this credit if you republish the text.
+
+## Chapters
+
+- [Front Matter](sections/front-matter/) — pages 1–4
+  - [Front Matter](sections/front-matter/front-matter.html) — pages 1–4
+- [INTRODUCTION](sections/introduction/) — pages 4–8
+  - [INTRODUCTION](sections/introduction/overview.html) — pages 4–4
+  - [Green Infrastructure and Biodiversity policy in County Wicklow](sections/introduction/green-infrastructure-and-biodiversity-policy-in-county-wicklow.html) — pages 5–7
+  - [Working with Communities to Eliminate Glyphosate Use](sections/introduction/working-with-communities-to-eliminate-glyphosate-use.html) — pages 7–8
+- [PROPOSED ACTIONS](sections/proposed-actions/) — pages 8–8
+  - [PROPOSED ACTIONS](sections/proposed-actions/overview.html) — pages 8–8
+- [CASE STUDY – CLERMONT CAMPUS](sections/case-study-clermont-campus/) — pages 8–8
+  - [CASE STUDY – CLERMONT CAMPUS](sections/case-study-clermont-campus/overview.html) — pages 8–8
+- [APPENDIX A](sections/appendix-a/) — pages 9–11
+  - [APPENDIX A](sections/appendix-a/overview.html) — pages 9–9
+  - [Wicklow County Council’s implementation of the All Ireland Pollinator Plan in 2021 – key actions](sections/appendix-a/wicklow-county-council-s-implementation-of-the-all-ireland-pollinator-plan-in-2021-key-actions.html) — pages 9–9
+  - [ALL IRELAND POLLINATOR PLAN: Best Practice pesticide code as taken from Councils Actions for Pollinators- National Biodiversity Data Centre series No. 12](sections/appendix-a/all-ireland-pollinator-plan-best-practice-pesticide-code-as-taken-from-councils-actions-for-pollinators-national-biodiversity-data-centre-series-no-12.html) — pages 10–11
+- [APPENDIX B](sections/appendix-b/) — pages 12–13
+  - [APPENDIX B](sections/appendix-b/overview.html) — pages 12–12
+  - [TEMPLATE FOR A BUSINESS CASE FOR THE APPLICATION OF GLYPHOSATE BY WICKLOW COUNTY COUNCIL](sections/appendix-b/template-for-a-business-case-for-the-application-of-glyphosate-by-wicklow-county-council.html) — pages 12–13
+- [APPENDIX C](sections/appendix-c/) — pages 14–15
+  - [APPENDIX C](sections/appendix-c/overview.html) — pages 14–14
+  - [TEMPLATE FOR GLYPHOSATE APPLICATION RECORD FORM](sections/appendix-c/template-for-glyphosate-application-record-form.html) — pages 14–15

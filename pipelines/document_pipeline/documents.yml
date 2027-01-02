@@ -871,6 +871,49 @@ documents:
     public_body_id: 1196
     # The cover gives only "February 2019", so no published_date.
 
+  - doc_slug: national-biodiversity-action-plan-2023-2030
+    title: "Ireland's 4th National Biodiversity Action Plan 2023–2030"
+    # Marker reads the whole of page 8 (Executive Summary) as a page header and drops it.
+    graphic_pages: [8]
+    # Page 27's targets are published only inside an image.
+    text_alternatives:
+      - page: 27
+        caption: "The EU Biodiversity Strategy: EU targets and commitments for 2030"
+        columns: ["Target or commitment"]
+        rows:
+          - ["Turn at least 30% of any of EU’s land and 30% of seas into effectively managed and coherent protected areas"]
+          - ["Restore degraded ecosystems and stop any further damage to nature"]
+          - ["Reverse the decline of pollinators"]
+          - ["Tackle bycatch and Seabed damage"]
+          - ["Plant over 3 billion diverse biodiversity rich trees"]
+          - ["Reduce the use and risk of pesticides by at least 50%"]
+          - ["Manage 25% of agricultural land under organic farming and promote the uptake of Agro-ecological practices"]
+          - ["Restore at least 25,000 KM of the EU’s rivers to be free flowing"]
+          - ["Establish biodiversity-rich landscape features on at least 10% of farmland"]
+    url: "https://assets.gov.ie/static/documents/4th-national-biodiversity-action-plan.pdf"
+    policy_id: national-biodiversity-action-plan
+    policy_role: primary
+    doc_type: plan
+    period: {start_year: 2023, end_year: 2030}
+    publisher: "National Parks and Wildlife Service"
+    public_body_id: 1207
+
+  - doc_slug: national-biodiversity-action-plan-implementation-report-2025
+    title: "National Biodiversity Action Plan 2023-2030 Implementation Report 2025"
+    url: "https://assets.gov.ie/static/documents/971e9d39/2025_Implementation_Report_for_the_National_Biodiversity_Action_Plan_2023-2030.pdf"
+    policy_id: national-biodiversity-action-plan
+    policy_role: progress-report
+    doc_type: progress-report
+    # The landscape pages are rotated and Marker splits their text into single letters,
+    # so every page is read by OCR. OCR'd text needs checking against the PDF.
+    converter_options: {force_ocr: true}
+    # "As of June 2025" (executive summary).
+    period: {end_year: 2025}
+    publisher: "National Parks and Wildlife Service"
+    public_body_id: 1207
+    role: report
+    reports_on: national-biodiversity-action-plan-2023-2030
+
   - doc_slug: local-authorities-sustainable-use-of-pesticides-directive-guidance
     title: "Local Authorities: Guidance to achieve compliance under the Sustainable Use (Pesticides) Directive"
     url: "https://www.pcs.agriculture.gov.ie/media/pesticides/content/sud/waterprotection/GuidanceforSustainableUseofPesticidesforLocalAuthority150525.pdf"
@@ -884,3 +927,14 @@ documents:
     publisher: "Department of Agriculture, Food and the Marine"
     public_body_id: 1196
     # The leaflet prints no date; its file name says 150525 (15 May 2025).
+
+  - doc_slug: wicklow-county-council-glyphosate-policy-2022
+    title: "Wicklow County Council Glyphosate Policy"
+    url: "https://www.wicklow.ie/Portals/0/adam/Content/VldsPAyUBEKGdXDQxduTOA/Link/WCC%20Glyphosate%20Policy.pdf"
+    policy_id: wicklow-county-council-glyphosate-policy
+    policy_role: primary
+    doc_type: strategy
+    publisher: "Wicklow County Council"
+    public_body_id: 1876
+    # Date: adopted by the council, per the document control sheet (PDF page 2).
+    published_date: "2022-07-04"

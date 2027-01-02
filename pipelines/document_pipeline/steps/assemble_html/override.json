@@ -783,6 +783,20 @@
       }
     ]
   },
+  "wicklow-county-council-glyphosate-policy-2022": {
+    "furniture_pages": [
+      {
+        "page": 16,
+        "reason": "Blank closing page: only the page number. Reviewed against the PDF, 2026-12-24."
+      }
+    ],
+    "accepted_image_loss": [
+      {
+        "page": 4,
+        "reason": "Decorative skeletal-formula diagram of the glyphosate molecule, labelled 'Glyphosate', beside the product photo. The photo and all page text are published. Reviewed against the PDF, 2026-12-24."
+      }
+    ]
+  },
   "irish-national-action-plan-sustainable-use-of-pesticides-2019": {
     "restore_heading_pages": [
       {"page": 10, "reason": "Blue sub-headings (Actions, Indicator of Progress) returned empty by the converter. Reviewed against the PDF, 2027-01-01."},
@@ -803,6 +817,38 @@
         "page": 2,
         "reason": "Blank page: only the page number. Reviewed against the PDF, 2027-01-01."
       }
+    ]
+  },
+  "national-biodiversity-action-plan-2023-2030": {
+    "furniture_pages": [
+      {
+        "page": 127,
+        "reason": "Colour divider page with only a design credit. Reviewed against the PDF, 2027-01-01."
+      }
+    ]
+  },
+  "national-biodiversity-action-plan-implementation-report-2025": {
+    "literal_newlines": true,
+    "ocr_corrections": [
+      {"page": 13, "from": "184", "to": "1B4"},
+      {"page": 14, "from": "185", "to": "1B5"},
+      {"page": 14, "from": "DI LIVER", "to": "DPENDR"},
+      {"page": 15, "from": "186", "to": "1B6"},
+      {"page": 15, "from": "187", "to": "1B7"},
+      {"page": 16, "from": "189", "to": "1B9"},
+      {"page": 17, "from": "neievant", "to": "Relevant"},
+      {"page": 36, "from": "283", "to": "2B3"},
+      {"page": 37, "from": "284", "to": "2B4"},
+      {"page": 38, "from": "287", "to": "2B7"},
+      {"page": 40, "from": "289", "to": "2B9"},
+      {"page": 89, "from": "389", "to": "3B9"},
+      {"page": 95, "from": "481", "to": "4B1"},
+      {"page": 96, "from": "482", "to": "4B2"},
+      {"page": 97, "from": "484", "to": "4B4"},
+      {"page": 98, "from": "486", "to": "4B6"},
+      {"page": 102, "from": "409", "to": "4C9"},
+      {"page": 120, "from": "<td></td><td>DOT", "to": "<td>5B6</td><td>DOT"},
+      {"page": 102, "from": "DAFIVI", "to": "DAFM"}
     ]
   },
   "local-authorities-sustainable-use-of-pesticides-directive-guidance": {
