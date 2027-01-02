@@ -4,6 +4,16 @@ All notable changes to the Public Bodies dataset will be documented in this file
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
+## [documents 3.9.0] - 2027-01-02 (biodiversity and Wicklow documents)
+
+Content change. No contract or schema change. No existing bundle changes.
+
+### Added
+- Three documents: the 4th National Biodiversity Action Plan 2023-2030, its 2025 implementation report, and the Wicklow County Council Glyphosate Policy 2022.
+
+### Notes
+- The implementation report is read by OCR. Its action numbers and figures were checked against the PDF's text layer.
+
 ## [documents 3.9.0] - 2027-01-01 (pesticide policy documents)
 
 Content change. No contract or schema change. No existing bundle changes.

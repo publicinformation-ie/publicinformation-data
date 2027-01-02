@@ -1,0 +1,41 @@
+# Ireland's 4th National Biodiversity Action Plan 2023–2030
+
+> National Parks and Wildlife Service — 11 chapters, 21 sections, 128 source pages.
+> Source: https://assets.gov.ie/static/documents/4th-national-biodiversity-action-plan.pdf
+> Full text: full.md (derived from full.html)
+> Converted with Marker 1.10.2. Keep this credit if you republish the text.
+
+## Chapters
+
+- [Front Matter](sections/front-matter/) — pages 1–8
+  - [Front Matter](sections/front-matter/front-matter.html) — pages 1–8
+- [Executive Summary](sections/executive-summary/) — pages 9–10
+  - [Executive Summary](sections/executive-summary/overview.html) — pages 9–10
+- [The Five Objectives](sections/the-five-objectives/) — pages 11–13
+  - [The Five Objectives](sections/the-five-objectives/overview.html) — pages 11–13
+- [Biodiversity – what is it and why does it matter?](sections/biodiversity-what-is-it-and-why-does-it-matter/) — pages 13–18
+  - [Biodiversity – what is it and why does it matter?](sections/biodiversity-what-is-it-and-why-does-it-matter/overview.html) — pages 13–18
+- [What does science say about biodiversity in Ireland?](sections/what-does-science-say-about-biodiversity-in-ireland/) — pages 18–21
+  - [What does science say about biodiversity in Ireland?](sections/what-does-science-say-about-biodiversity-in-ireland/overview.html) — pages 18–21
+- [Why do we need a National Biodiversity Action Plan?](sections/why-do-we-need-a-national-biodiversity-action-plan/) — pages 21–30
+  - [Why do we need a National Biodiversity Action Plan?](sections/why-do-we-need-a-national-biodiversity-action-plan/overview.html) — pages 21–30
+- [How are we protecting biodiversity now?](sections/how-are-we-protecting-biodiversity-now/) — pages 30–38
+  - [How are we protecting biodiversity now?](sections/how-are-we-protecting-biodiversity-now/overview.html) — pages 30–38
+- [Who is this Plan for?](sections/who-is-this-plan-for/) — pages 38–41
+  - [Who is this Plan for?](sections/who-is-this-plan-for/overview.html) — pages 38–41
+- [How will the NBAP be funded?](sections/how-will-the-nbap-be-funded/) — pages 42–45
+  - [How will the NBAP be funded?](sections/how-will-the-nbap-be-funded/overview.html) — pages 42–45
+- [How did we develop the NBAP?](sections/how-did-we-develop-the-nbap/) — pages 46–54
+  - [How did we develop the NBAP?](sections/how-did-we-develop-the-nbap/overview.html) — pages 46–54
+- [Navigating the NBAP](sections/navigating-the-nbap/) — pages 54–128
+  - [Navigating the NBAP](sections/navigating-the-nbap/overview.html) — pages 54–59
+  - [Ireland in 2050 – A Vision for Biodiversity](sections/navigating-the-nbap/ireland-in-2050-a-vision-for-biodiversity.html) — pages 60–62
+  - [Adopt a Whole-of-Government, Whole-of-Society Approach to Biodiversity](sections/navigating-the-nbap/adopt-a-whole-of-government-whole-of-society-approach-to-biodiversity.html) — pages 62–72
+  - [Meet Urgent Conservation and Restoration Needs](sections/navigating-the-nbap/meet-urgent-conservation-and-restoration-needs.html) — pages 72–94
+  - [Secure Nature’s Contribution to People](sections/navigating-the-nbap/secure-nature-s-contribution-to-people.html) — pages 94–102
+  - [Enhance the Evidence Base for Action on Biodiversity](sections/navigating-the-nbap/enhance-the-evidence-base-for-action-on-biodiversity.html) — pages 102–110
+  - [Strengthen Ireland’s Contribution to International Biodiversity Initiatives](sections/navigating-the-nbap/strengthen-ireland-s-contribution-to-international-biodiversity-initiatives.html) — pages 110–114
+  - [Members of the Biodiversity Working Group](sections/navigating-the-nbap/members-of-the-biodiversity-working-group.html) — pages 115–116
+  - [Members of the Biodiversity Forum](sections/navigating-the-nbap/members-of-the-biodiversity-forum.html) — pages 116–116
+  - [Members of the Business for Biodiversity Platform Advisory Group](sections/navigating-the-nbap/members-of-the-business-for-biodiversity-platform-advisory-group.html) — pages 116–117
+  - [References](sections/navigating-the-nbap/references.html) — pages 117–128
