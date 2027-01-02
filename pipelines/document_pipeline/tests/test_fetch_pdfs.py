@@ -179,3 +179,70 @@ def test_doc_metadata_carries_hold():
         "doc_slug": "d", "title": "D", "url": "https://x/d.pdf",
         "policy_id": "p", "policy_role": "primary", "hold": "Because."})
     assert meta["hold"] == "Because."
+
+
+# --- hand-supplied files (`supplied_file` in documents.yml) -----------------
+
+def _supplied(tmp_path, payload=None, **overrides):
+    """A doc naming a local file, with that file written unless payload is b''."""
+    payload = FIXTURE_PDF.read_bytes() if payload is None else payload
+    step_dir = tmp_path / "step"
+    step_dir.mkdir()
+    folder = tmp_path / "supplied_pdfs"
+    folder.mkdir()
+    if payload:
+        (folder / "a.pdf").write_bytes(payload)
+    supplied = {"filename": "a.pdf",
+                "sha256": hashlib.sha256(FIXTURE_PDF.read_bytes()).hexdigest(),
+                "retrieved_on": "2027-01-01"}
+    supplied.update(overrides)
+    return step_dir, folder, _doc(supplied_file=supplied)
+
+
+def _no_network(monkeypatch):
+    def refuse(*args, **kwargs):
+        raise AssertionError("a supplied file must never touch the network")
+    monkeypatch.setattr("steps.fetch_pdfs.process.download", refuse)
+    monkeypatch.setattr("steps.fetch_pdfs.process.fetch", refuse)
+
+
+def test_a_supplied_file_is_used_and_recorded_as_hand_supplied(
+        tmp_path, make_writer, monkeypatch):
+    _no_network(monkeypatch)
+    step_dir, folder, doc = _supplied(tmp_path)
+    writer = make_writer("fetch_pdfs")
+
+    process([doc], step_dir, writer, supplied_dir=folder)
+    writer.finalize()
+
+    (record,) = json.loads((tmp_path / "output.json").read_text())["results"]
+    assert record["url"] == "https://example.org/fixture.pdf"
+    assert record["supplied_by_hand"] is True
+    assert record["retrieved_on"] == "2027-01-01"
+    assert record["fetched_at"] == "2027-01-01T00:00:00+00:00"
+    assert record["source_sha256"] == doc["supplied_file"]["sha256"]
+    assert (step_dir / record["pdf_path"]).read_bytes() == FIXTURE_PDF.read_bytes()
+
+
+@pytest.mark.parametrize("payload,error_type", [
+    (b"", "SuppliedFileMissing"),
+    (b"%PDF-1.7 a different file", "SuppliedFileMismatch"),
+])
+def test_a_missing_or_wrong_supplied_file_fails_the_document(
+        tmp_path, make_writer, monkeypatch, payload, error_type):
+    _no_network(monkeypatch)
+    step_dir, folder, doc = _supplied(tmp_path, payload=payload)
+    (step_dir / "pdfs").mkdir()
+    (step_dir / "pdfs" / "fixture-doc.pdf").write_bytes(b"%PDF- stale cache")
+    writer = make_writer("fetch_pdfs")
+
+    process([doc], step_dir, writer, supplied_dir=folder)
+    writer.finalize()
+
+    assert json.loads((tmp_path / "output.json").read_text())["results"] == []
+    (error,) = json.loads((step_dir / "errors.json").read_text())
+    assert error["error_type"] == error_type
+    assert "a.pdf" in error["error_message"]
+    assert "https://example.org/fixture.pdf" in error["error_message"]
+    assert doc["supplied_file"]["sha256"] in error["error_message"]
+    assert not (step_dir / "pdfs" / "fixture-doc.pdf").exists()

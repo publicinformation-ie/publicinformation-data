@@ -782,5 +782,32 @@
         "reason": "Both embedded images on page 11 are invisible in the rendered page (reviewed against the PDF, 2026-12-14): xref 193 (bus-interior photograph, 24.7% of page) is placed beneath the page's opaque pale-green panel, which covers the whole lower page; xref 731 (Luas tram photograph, 9.9%) is placed almost entirely off-page (visible sliver ~17pt at the left edge) and is published from page 10 where it is accounted for. Page text is complete in the bundle."
       }
     ]
+  },
+  "irish-national-action-plan-sustainable-use-of-pesticides-2019": {
+    "restore_heading_pages": [
+      {"page": 10, "reason": "Blue sub-headings (Actions, Indicator of Progress) returned empty by the converter. Reviewed against the PDF, 2027-01-01."},
+      {"page": 11, "reason": "Blue sub-headings (Actions, Indicator of Progress) returned empty by the converter. Reviewed against the PDF, 2027-01-01."},
+      {"page": 12, "reason": "Blue sub-headings (Actions, Indicator of Progress) returned empty by the converter. Reviewed against the PDF, 2027-01-01."},
+      {"page": 14, "reason": "Blue sub-headings (Actions, Indicator of Progress) returned empty by the converter. Reviewed against the PDF, 2027-01-01."},
+      {"page": 15, "reason": "Blue sub-headings (Actions, Indicator of Progress) returned empty by the converter. Reviewed against the PDF, 2027-01-01."},
+      {"page": 16, "reason": "Blue sub-headings (Actions, Indicator of Progress) returned empty by the converter. Reviewed against the PDF, 2027-01-01."},
+      {"page": 17, "reason": "Blue sub-headings (Actions, Indicator of Progress) returned empty by the converter. Reviewed against the PDF, 2027-01-01."},
+      {"page": 18, "reason": "Blue sub-headings (Actions, Indicator of Progress) returned empty by the converter. Reviewed against the PDF, 2027-01-01."},
+      {"page": 19, "reason": "Blue sub-headings (Actions, Indicator of Progress) returned empty by the converter. Reviewed against the PDF, 2027-01-01."},
+      {"page": 23, "reason": "Blue sub-headings (Actions, Indicator of Progress) returned empty by the converter. Reviewed against the PDF, 2027-01-01."},
+      {"page": 24, "reason": "Blue sub-headings (Actions, Indicator of Progress) returned empty by the converter. Reviewed against the PDF, 2027-01-01."},
+      {"page": 25, "reason": "Blue sub-headings (Actions, Indicator of Progress) returned empty by the converter. Reviewed against the PDF, 2027-01-01."}
+    ],
+    "furniture_pages": [
+      {
+        "page": 2,
+        "reason": "Blank page: only the page number. Reviewed against the PDF, 2027-01-01."
+      }
+    ]
+  },
+  "local-authorities-sustainable-use-of-pesticides-directive-guidance": {
+    "ocr_corrections": [
+      {"page": 1, "from": "PU  at", "to": "PU – at"}
+    ]
   }
 }

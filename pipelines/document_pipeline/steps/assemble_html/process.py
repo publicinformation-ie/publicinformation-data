@@ -43,6 +43,7 @@ from pathlib import Path
 from lib.cli_utils import add_doc_arg
 from lib.file_utils import IncrementalWriter, read_json, retained_errors, write_json, write_status
 
+from steps.assemble_html.headings import apply_ocr_corrections, restore_empty_headings
 from steps.assemble_html.assets import (
     asset_src_for, assign_figure_ids, convert_to_webp, copy_graphic_assets,
     substitute_graphic_pages)
@@ -280,6 +281,26 @@ def build_document(slug: str, *, convert_record: dict, blocks_payload: dict,
     ocr_pages_all = set(actual_ocr) | {p for p in declared if 1 <= p <= page_count}
 
     # --- cut ---
+    restore_pages = {int(a["page"]) for a in override.get("restore_heading_pages", [])}
+    blocks, restored = restore_empty_headings(blocks, text_pages, restore_pages)
+    for page, text in restored:
+        errors.append(_error(
+            "HeadingTextRestored",
+            f"The converter returned an empty heading on page {page}; its text was taken "
+            "from the PDF's text layer. Informational.", {**ctx, "page": page, "text": text}))
+    for page in sorted(restore_pages - {p for p, _ in restored}):
+        errors.append(_error(
+            "StaleHeadingRestore",
+            f"override.json lists page {page} under restore_heading_pages but it has no "
+            "empty heading. Informational: remove the entry.", {**ctx, "page": page}))
+    blocks, unused = apply_ocr_corrections(
+        blocks, text_pages, override.get("ocr_corrections", []),
+        bool(override.get("literal_newlines")))
+    for fix in unused:
+        errors.append(_error(
+            "StaleOcrCorrection",
+            f"override.json corrects {fix['from']!r} on page {fix['page']} but it was not "
+            "applied. Informational: check the entry.", {**ctx, "page": fix["page"]}))
     blocks = substitute_graphic_pages(blocks, graphic_pages)
     blocks, alt_errors = apply_text_alternatives(blocks, text_alternatives, page_count)
     blocks, subset_errors = apply_infographic_subset(blocks, infographic_subset, page_count)

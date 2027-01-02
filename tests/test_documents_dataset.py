@@ -195,7 +195,8 @@ def test_published_coverage_manifests_match_bundles_and_index_flags():
         assert members["coverage.json"] == loose, slug
         manifest = json.loads(loose)
         assert manifest["doc_slug"] == slug
-        assert manifest["contract_version"] == "3.8.0"
+        # Bundles carry the contract they were published under.
+        assert manifest["contract_version"] in ("3.8.0", "3.9.0")
         assert entry["coverage_flags"] == coverage_flags(manifest), slug
     for entry in index["failed"]:
         assert entry["coverage_flags"] == []

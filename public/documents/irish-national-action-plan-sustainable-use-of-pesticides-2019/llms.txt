@@ -1,0 +1,41 @@
+# Irish National Action Plan for the Sustainable Use of Pesticides (Plant Protection Products)
+
+> Department of Agriculture, Food and the Marine — 5 chapters, 27 sections, 26 source pages.
+> Source: https://www.pcs.agriculture.gov.ie/media/pesticides/content/sud/Irish%20National%20Action%20Plan%20for%20the%20Sustainable%20Use%20of%20Pesticides%20-%20February%202019.pdf
+> Full text: full.md (derived from full.html)
+> Converted with Marker 1.10.2. Keep this credit if you republish the text.
+
+## Chapters
+
+- [Front Matter](sections/front-matter/) — pages 1–4
+  - [Front Matter](sections/front-matter/front-matter.html) — pages 1–4
+- [Executive summary](sections/executive-summary/) — pages 5–6
+  - [Executive summary](sections/executive-summary/overview.html) — pages 5–6
+- [Introduction](sections/introduction/) — pages 7–7
+  - [Introduction](sections/introduction/overview.html) — pages 7–7
+- [Legislative Background](sections/legislative-background/) — pages 8–9
+  - [Legislative Background](sections/legislative-background/overview.html) — pages 8–8
+  - [Pesticide Legislation](sections/legislative-background/pesticide-legislation.html) — pages 8–8
+  - [Other Legislation](sections/legislative-background/other-legislation.html) — pages 8–9
+- [The National Action Plan for the Sustainable Use of Pesticides in Ireland](sections/the-national-action-plan-for-the-sustainable-use-of-pesticides-in-ireland/) — pages 10–26
+  - [The National Action Plan for the Sustainable Use of Pesticides in Ireland](sections/the-national-action-plan-for-the-sustainable-use-of-pesticides-in-ireland/overview.html) — pages 10–10
+  - [Training, Education, Information Exchange and Data Gathering](sections/the-national-action-plan-for-the-sustainable-use-of-pesticides-in-ireland/1-training-education-information-exchange-and-data-gathering.html) — pages 10–10
+  - [1a: Training and Education](sections/the-national-action-plan-for-the-sustainable-use-of-pesticides-in-ireland/1a-training-and-education.html) — pages 10–13
+  - [1b: Information exchange](sections/the-national-action-plan-for-the-sustainable-use-of-pesticides-in-ireland/1b-information-exchange.html) — pages 13–14
+  - [1c: Data Gathering](sections/the-national-action-plan-for-the-sustainable-use-of-pesticides-in-ireland/1c-data-gathering.html) — pages 15–16
+  - [Controls on Application Equipment](sections/the-national-action-plan-for-the-sustainable-use-of-pesticides-in-ireland/2-controls-on-application-equipment.html) — pages 17–17
+  - [2a: Testing and Certification of Application Equipment](sections/the-national-action-plan-for-the-sustainable-use-of-pesticides-in-ireland/2a-testing-and-certification-of-application-equipment.html) — pages 17–18
+  - [2b: Establish and manage register of Equipment Inspectors (EIs)](sections/the-national-action-plan-for-the-sustainable-use-of-pesticides-in-ireland/2b-establish-and-manage-register-of-equipment-inspectors-eis.html) — pages 18–18
+  - [Controls on Storage, Supply & Disposal of PPPs](sections/the-national-action-plan-for-the-sustainable-use-of-pesticides-in-ireland/3-controls-on-storage-supply-disposal-of-ppps.html) — pages 19–19
+  - [3a: Storage of PPPs](sections/the-national-action-plan-for-the-sustainable-use-of-pesticides-in-ireland/3a-storage-of-ppps.html) — pages 19–20
+  - [3b: Supply of PPPs](sections/the-national-action-plan-for-the-sustainable-use-of-pesticides-in-ireland/3b-supply-of-ppps.html) — pages 20–21
+  - [3c: Disposal of PPPs](sections/the-national-action-plan-for-the-sustainable-use-of-pesticides-in-ireland/3c-disposal-of-ppps.html) — pages 21–21
+  - [Controls on Use of PPPs in Specified Areas](sections/the-national-action-plan-for-the-sustainable-use-of-pesticides-in-ireland/4-controls-on-use-of-ppps-in-specified-areas.html) — pages 22–22
+  - [4a: Aerial Application](sections/the-national-action-plan-for-the-sustainable-use-of-pesticides-in-ireland/4a-aerial-application.html) — pages 22–22
+  - [4b: Spray Trains](sections/the-national-action-plan-for-the-sustainable-use-of-pesticides-in-ireland/4b-spray-trains.html) — pages 22–22
+  - [4c: Reduction of risk in Sensitive Areas](sections/the-national-action-plan-for-the-sustainable-use-of-pesticides-in-ireland/4c-reduction-of-risk-in-sensitive-areas.html) — pages 22–23
+  - [4d: Protection of Water](sections/the-national-action-plan-for-the-sustainable-use-of-pesticides-in-ireland/4d-protection-of-water.html) — pages 23–24
+  - [Integrated Pest Management](sections/the-national-action-plan-for-the-sustainable-use-of-pesticides-in-ireland/5-integrated-pest-management.html) — pages 25–25
+  - [5a: Implementing the Principles of Integrated Pest Management](sections/the-national-action-plan-for-the-sustainable-use-of-pesticides-in-ireland/5a-implementing-the-principles-of-integrated-pest-management.html) — pages 25–25
+  - [5b: Monitoring of Harmful Organisms](sections/the-national-action-plan-for-the-sustainable-use-of-pesticides-in-ireland/5b-monitoring-of-harmful-organisms.html) — pages 26–26
+  - [5c: Availability of Decision Support Systems (DSS)](sections/the-national-action-plan-for-the-sustainable-use-of-pesticides-in-ireland/5c-availability-of-decision-support-systems-dss.html) — pages 26–26

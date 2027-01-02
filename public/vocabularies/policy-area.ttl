@@ -11,9 +11,9 @@
     dct:license <https://creativecommons.org/licenses/by/4.0/> ;
     dct:creator "PublicInformation.ie" ;
     dct:issued "2026-12-23"^^xsd:date ;
-    owl:versionInfo "1.0.0" ;
+    owl:versionInfo "1.1.0" ;
     pi:status "active" ;
-    skos:hasTopConcept <https://data.publicinformation.ie/ns/policy-area#climate-action>, <https://data.publicinformation.ie/ns/policy-area#planning-and-regional-development>, <https://data.publicinformation.ie/ns/policy-area#ports-boats-and-aviation>, <https://data.publicinformation.ie/ns/policy-area#public-transport>, <https://data.publicinformation.ie/ns/policy-area#roads-safety-and-freight>, <https://data.publicinformation.ie/ns/policy-area#transport-strategy-and-funding>, <https://data.publicinformation.ie/ns/policy-area#walking-and-cycling> .
+    skos:hasTopConcept <https://data.publicinformation.ie/ns/policy-area#climate-action>, <https://data.publicinformation.ie/ns/policy-area#environment>, <https://data.publicinformation.ie/ns/policy-area#planning-and-regional-development>, <https://data.publicinformation.ie/ns/policy-area#ports-boats-and-aviation>, <https://data.publicinformation.ie/ns/policy-area#public-transport>, <https://data.publicinformation.ie/ns/policy-area#roads-safety-and-freight>, <https://data.publicinformation.ie/ns/policy-area#transport-strategy-and-funding>, <https://data.publicinformation.ie/ns/policy-area#walking-and-cycling> .
 
 <https://data.publicinformation.ie/ns/policy-area#climate-action>
     a skos:Concept ;
@@ -22,6 +22,15 @@
     skos:definition "Reducing greenhouse gas emissions and adapting to climate change: climate plans, their actions and the reports on their delivery."@en ;
     skos:scopeNote "COFOG 1999 has no climate group. The nearest code is 05.6, Environmental protection n.e.c."@en ;
     skos:relatedMatch <https://data.publicinformation.ie/ns/cofog#05.6> ;
+    pi:status "active" ;
+    skos:inScheme <https://data.publicinformation.ie/ns/policy-area> .
+
+<https://data.publicinformation.ie/ns/policy-area#environment>
+    a skos:Concept ;
+    skos:notation "environment" ;
+    skos:prefLabel "Environment"@en ;
+    skos:definition "Protecting nature, land, water and air: biodiversity, pollution, waste and the use of chemicals. Climate change has its own area."@en ;
+    skos:relatedMatch <https://data.publicinformation.ie/ns/cofog#05> ;
     pi:status "active" ;
     skos:inScheme <https://data.publicinformation.ie/ns/policy-area> .
 

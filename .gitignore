@@ -60,6 +60,9 @@ graphify_out/
 # Local caches and scratch (including the document pipeline converter store)
 .cache/
 
+# Hand-downloaded source PDFs (documents.yml supplied_file): verified by sha256, not committed
+pipelines/document_pipeline/supplied_pdfs/
+
 # document_pipeline generated artefacts
 pipelines/document_pipeline/steps/*/pdfs/
 pipelines/document_pipeline/steps/*/pages/
