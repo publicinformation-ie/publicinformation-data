@@ -1,10 +1,10 @@
 # Policy area
 
-This vocabulary holds 7 terms. It is generated from `reference/semantics/schemes/policy-area.yml` and is not edited by hand.
+This vocabulary holds 8 terms. It is generated from `reference/semantics/schemes/policy-area.yml` and is not edited by hand.
 
 Plain-language areas used to group Irish public policies and their documents. Each area is linked to one or more COFOG 1999 codes. A link means the subjects are related, not that they are the same: several areas share a code, and an area may cover only part of one. The list grows as documents on new subjects are added.
 
-- Version: 1.0.0 (active); steward: PublicInformation.ie
+- Version: 1.1.0 (active); steward: PublicInformation.ie
 - Namespace: `https://data.publicinformation.ie/ns/policy-area#`
 - JSON: [policy-area.json](policy-area.json)
 - CSV: [policy-area.csv](policy-area.csv) (CSVW metadata: [policy-area.csv-metadata.json](policy-area.csv-metadata.json))
@@ -20,6 +20,12 @@ Reducing greenhouse gas emissions and adapting to climate change: climate plans,
 Scope: COFOG 1999 has no climate group. The nearest code is 05.6, Environmental protection n.e.c.
 
 COFOG 1999: [05.6](https://data.publicinformation.ie/ns/cofog#05.6)
+
+## `environment`: Environment
+
+Protecting nature, land, water and air: biodiversity, pollution, waste and the use of chemicals. Climate change has its own area.
+
+COFOG 1999: [05](https://data.publicinformation.ie/ns/cofog#05)
 
 ## `planning-and-regional-development`: Planning and regional development
 

@@ -856,3 +856,31 @@ documents:
     role: plan
     expected_action_count: 82
     action_table_layout: [action_number_header, carry_header]
+
+  - doc_slug: irish-national-action-plan-sustainable-use-of-pesticides-2019
+    title: "Irish National Action Plan for the Sustainable Use of Pesticides (Plant Protection Products)"
+    url: "https://www.pcs.agriculture.gov.ie/media/pesticides/content/sud/Irish%20National%20Action%20Plan%20for%20the%20Sustainable%20Use%20of%20Pesticides%20-%20February%202019.pdf"
+    supplied_file:
+      filename: "Irish National Action Plan for the Sustainable Use of Pesticides - February 2019.pdf"
+      sha256: "dd97d3f17bf73153c66ee24ee0c164fe2496da49ba82ae098f11e0f3d68c2b06"
+      retrieved_on: "2027-01-01"
+    policy_id: irish-national-action-plan-for-the-sustainable-use-of-pesticides
+    policy_role: primary
+    doc_type: plan
+    publisher: "Department of Agriculture, Food and the Marine"
+    public_body_id: 1196
+    # The cover gives only "February 2019", so no published_date.
+
+  - doc_slug: local-authorities-sustainable-use-of-pesticides-directive-guidance
+    title: "Local Authorities: Guidance to achieve compliance under the Sustainable Use (Pesticides) Directive"
+    url: "https://www.pcs.agriculture.gov.ie/media/pesticides/content/sud/waterprotection/GuidanceforSustainableUseofPesticidesforLocalAuthority150525.pdf"
+    supplied_file:
+      filename: "GuidanceforSustainableUseofPesticidesforLocalAuthority150525.pdf"
+      sha256: "99e1a2187ed2bc34b8208ed8319448754a6e814c3c9988986f3a9dcb08d2266a"
+      retrieved_on: "2027-01-01"
+    policy_id: local-authority-guidance-on-the-sustainable-use-of-pesticides
+    policy_role: primary
+    doc_type: guide
+    publisher: "Department of Agriculture, Food and the Marine"
+    public_body_id: 1196
+    # The leaflet prints no date; its file name says 150525 (15 May 2025).

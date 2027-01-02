@@ -1,0 +1,25 @@
+# Local Authorities: Guidance to achieve compliance under the Sustainable Use (Pesticides) Directive
+
+> Department of Agriculture, Food and the Marine — 8 chapters, 8 sections, 2 source pages.
+> Source: https://www.pcs.agriculture.gov.ie/media/pesticides/content/sud/waterprotection/GuidanceforSustainableUseofPesticidesforLocalAuthority150525.pdf
+> Full text: full.md (derived from full.html)
+> Converted with Marker 1.10.2. Keep this credit if you republish the text.
+
+## Chapters
+
+- [Front Matter](sections/front-matter/) — pages 1–1
+  - [Front Matter](sections/front-matter/front-matter.html) — pages 1–1
+- [Professional User (PU) training and registration](sections/1-professional-user-pu-training-and-registration/) — pages 1–1
+  - [Professional User (PU) training and registration](sections/1-professional-user-pu-training-and-registration/overview.html) — pages 1–1
+- [Sprayer Testing and Calibration](sections/2-sprayer-testing-and-calibration/) — pages 1–1
+  - [Sprayer Testing and Calibration](sections/2-sprayer-testing-and-calibration/overview.html) — pages 1–1
+- [Record Keeping](sections/3-record-keeping/) — pages 1–1
+  - [Record Keeping](sections/3-record-keeping/overview.html) — pages 1–1
+- [Storage, handling, and disposal of remnants](sections/4-storage-handling-and-disposal-of-remnants/) — pages 2–2
+  - [Storage, handling, and disposal of remnants](sections/4-storage-handling-and-disposal-of-remnants/overview.html) — pages 2–2
+- [Restrictions on use in sensitive areas and Risk Assessments](sections/restrictions-on-use-in-sensitive-areas-and-risk-assessments/) — pages 2–2
+  - [Restrictions on use in sensitive areas and Risk Assessments](sections/restrictions-on-use-in-sensitive-areas-and-risk-assessments/overview.html) — pages 2–2
+- [Using a Contractor](sections/using-a-contractor/) — pages 2–2
+  - [Using a Contractor](sections/using-a-contractor/overview.html) — pages 2–2
+- [The Legal Bit](sections/the-legal-bit/) — pages 2–2
+  - [The Legal Bit](sections/the-legal-bit/overview.html) — pages 2–2

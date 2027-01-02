@@ -118,4 +118,167 @@
   {"slug": "11-can-i-both-submit-and-approve-the-claims-to-be-processed-in-prs", "drop": true},
   {"slug": "allocation-changes-2", "drop": true},
   {"slug": "13-my-project-requires-an-uplift-to-its-current-year-allocation-is-there-any-action-i-need-to-take", "drop": true}
-]}
+],
+  "irish-national-action-plan-sustainable-use-of-pesticides-2019": [
+    {
+      "slug": "1-training-education-information-exchange-and-data-gathering",
+      "number": "1",
+      "title": "Training, Education, Information Exchange and Data Gathering",
+      "level": 2,
+      "parent": "the-national-action-plan-for-the-sustainable-use-of-pesticides-in-ireland",
+      "start_page": 10,
+      "start_y": 101.3,
+      "order": 401
+    },
+    {
+      "slug": "2-controls-on-application-equipment",
+      "number": "2",
+      "title": "Controls on Application Equipment",
+      "level": 2,
+      "parent": "the-national-action-plan-for-the-sustainable-use-of-pesticides-in-ireland",
+      "start_page": 17,
+      "start_y": 74.16,
+      "order": 405
+    },
+    {
+      "slug": "3-controls-on-storage-supply-disposal-of-ppps",
+      "number": "3",
+      "title": "Controls on Storage, Supply & Disposal of PPPs",
+      "level": 2,
+      "parent": "the-national-action-plan-for-the-sustainable-use-of-pesticides-in-ireland",
+      "start_page": 19,
+      "start_y": 74.16,
+      "order": 408
+    },
+    {
+      "slug": "4-controls-on-use-of-ppps-in-specified-areas",
+      "number": "4",
+      "title": "Controls on Use of PPPs in Specified Areas",
+      "level": 2,
+      "parent": "the-national-action-plan-for-the-sustainable-use-of-pesticides-in-ireland",
+      "start_page": 22,
+      "start_y": 74.16,
+      "order": 412
+    },
+    {
+      "slug": "1a-training-and-education",
+      "order": 402
+    },
+    {
+      "slug": "1b-information-exchange",
+      "order": 403
+    },
+    {
+      "slug": "1c-data-gathering",
+      "order": 404
+    },
+    {
+      "slug": "2a-testing-and-certification-of-application-equipment",
+      "order": 406
+    },
+    {
+      "slug": "2b-establish-and-manage-register-of-equipment-inspectors-eis",
+      "order": 407
+    },
+    {
+      "slug": "3a-storage-of-ppps",
+      "order": 409
+    },
+    {
+      "slug": "3b-supply-of-ppps",
+      "order": 410
+    },
+    {
+      "slug": "3c-disposal-of-ppps",
+      "order": 411
+    },
+    {
+      "slug": "4a-aerial-application",
+      "order": 413
+    },
+    {
+      "slug": "4b-spray-trains",
+      "order": 414
+    },
+    {
+      "slug": "4c-reduction-of-risk-in-sensitive-areas",
+      "order": 415
+    },
+    {
+      "slug": "4d-protection-of-water",
+      "order": 416
+    },
+    {
+      "slug": "5-integrated-pest-management",
+      "order": 417
+    },
+    {
+      "slug": "5a-implementing-the-principles-of-integrated-pest-management",
+      "order": 418
+    },
+    {
+      "slug": "5b-monitoring-of-harmful-organisms",
+      "order": 419
+    },
+    {
+      "slug": "5c-availability-of-decision-support-systems-dss",
+      "order": 420
+    }
+  ],
+  "local-authorities-sustainable-use-of-pesticides-directive-guidance": [
+    {
+      "slug": "to-achieve-compliance",
+      "drop": true
+    },
+    {
+      "slug": "under-the-sustainable-use",
+      "drop": true
+    },
+    {
+      "slug": "pesticides-directive",
+      "drop": true
+    },
+    {
+      "slug": "1-professional-user-pu-training-and-registration",
+      "level": 1,
+      "parent": null,
+      "order": 100
+    },
+    {
+      "slug": "2-sprayer-testing-and-calibration",
+      "level": 1,
+      "parent": null,
+      "order": 200
+    },
+    {
+      "slug": "3-record-keeping",
+      "level": 1,
+      "parent": null,
+      "order": 300
+    },
+    {
+      "slug": "4-storage-handling-and-disposal-of-remnants",
+      "level": 1,
+      "parent": null,
+      "order": 400
+    },
+    {
+      "slug": "restrictions-on-use-in-sensitive-areas-and-risk-assessments",
+      "level": 1,
+      "parent": null,
+      "order": 500
+    },
+    {
+      "slug": "using-a-contractor",
+      "level": 1,
+      "parent": null,
+      "order": 600
+    },
+    {
+      "slug": "the-legal-bit",
+      "level": 1,
+      "parent": null,
+      "order": 700
+    }
+  ]
+}

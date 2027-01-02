@@ -410,6 +410,7 @@ Scheme `policy-area`, [https://data.publicinformation.ie/ns/policy-area](https:/
 Plain-language areas used to group Irish public policies and their documents. Each area is linked to one or more COFOG 1999 codes. A link means the subjects are related, not that they are the same: several areas share a code, and an area may cover only part of one. The list grows as documents on new subjects are added.
 
 - **Climate action** (`climate-action`): Reducing greenhouse gas emissions and adapting to climate change: climate plans, their actions and the reports on their delivery. <https://data.publicinformation.ie/ns/policy-area#climate-action>
+- **Environment** (`environment`): Protecting nature, land, water and air: biodiversity, pollution, waste and the use of chemicals. Climate change has its own area. <https://data.publicinformation.ie/ns/policy-area#environment>
 - **Planning and regional development** (`planning-and-regional-development`): Where and how places grow: spatial and economic strategies for regions and local areas. <https://data.publicinformation.ie/ns/policy-area#planning-and-regional-development>
 - **Ports, boats and aviation** (`ports-boats-and-aviation`): Ports, the safety of boats and vessels, and air transport including drones. <https://data.publicinformation.ie/ns/policy-area#ports-boats-and-aviation>
 - **Public transport** (`public-transport`): Scheduled bus and rail services for passengers, their networks and their stops. <https://data.publicinformation.ie/ns/policy-area#public-transport>

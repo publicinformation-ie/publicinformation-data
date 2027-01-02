@@ -4,6 +4,20 @@ All notable changes to the Public Bodies dataset will be documented in this file
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
+## [documents 3.9.0] - 2027-01-01 (pesticide policy documents)
+
+Content change. No contract or schema change. No existing bundle changes.
+
+### Added
+- Two documents: the National Action Plan for the Sustainable Use of Pesticides (2019), and the Department of Agriculture, Food and the Marine's guidance for local authorities under the Sustainable Use Directive.
+
+## [policy-area 1.1.0] - 2027-01-01
+
+Additive (MINOR) vocabulary change. No existing concept changes.
+
+### Added
+- The `environment` area, linked to COFOG 1999 division 05.
+
 ## [transport-raci 0.17.0] - 2027-01-01 (frozen)
 
 **Frozen dataset.** This is the last open version, 0.17.0. It was frozen on 1 January 2027 and is no longer updated. We still fix serious errors and remove personal data.
